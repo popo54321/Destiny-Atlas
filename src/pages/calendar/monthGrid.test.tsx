@@ -82,7 +82,7 @@ describe('Calendar month grid', () => {
   })
 
   it('lists only the cultures in the choice', () => {
-    show('en', 'family:east')
+    show('en', 'mix:chinese+korean+japanese')
     expect(pills()).toEqual(['Chinese', 'Japanese', 'Korean'])
     act(() => button('Japanese').click())
     expect(trad(4)).toBe('大安')
@@ -140,7 +140,7 @@ describe('Calendar month grid', () => {
   })
 
   it('opens a day in Thai, with the Thai date first for a Thai choice', () => {
-    show('th', 'family:south')
+    show('th', 'mix:indian+thai')
     expect(pills()).toEqual(['ไทย', 'อินเดีย'])
     act(() => cell(24).click())
     const s = sheet()!

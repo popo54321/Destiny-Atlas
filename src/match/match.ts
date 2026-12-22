@@ -1,12 +1,13 @@
 // Compatibility: two saved people compared in every art, for a couple, work, friends or family,
 // with a plain summary of where the arts agree.
-import { pick, type Lang } from '../i18n/lang.ts'
+import { pick, tr, type Lang } from '../i18n/lang.ts'
 import { MATCH_WORDS } from './words.ts'
 import type { ArtMatch, MatchPerson, MatchPoint, MatchTone, Purpose } from './types.ts'
 import { safeOr } from '../core/text/index.ts'
 import { MATCH_TONE_WORD } from '../core/tone/index.ts'
 import { combineRow, MATCH_TOPICS, type ArtScore, type MatchTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
-import { ARTS, ART_BASE, ORDER } from '../arts/registry.ts'
+import { ARTS, ART_BASE, FIRST_NINE, ORDER } from '../arts/registry.ts'
+import { systemText } from '../systems/systems.ts'
 import { overallScore } from './types.ts'
 import type { ArtId } from '../arts/ids.ts'
 
@@ -48,7 +49,7 @@ export function matchTogether(arts: ArtMatch[], timesKnown = true, own: Traditio
   const out = {} as Match['together']
   for (const row of MATCH_ROWS) {
     const scores: ArtScore[] = arts.map((m) => {
-      const hour = ARTS[m.art].topics.hour && !timesKnown
+      const hour = ARTS[m.art].topics?.hour && !timesKnown
       const mood = row !== 'overall' && m.mood
       const score = row === 'overall' || m.mood ? overallScore(m.score) : (m.topics?.[row] ?? null)
       return { art: m.art, tradition: ART_BASE[m.art].tradition, score, weight: mood || hour ? 0.5 : 1, ...(mood ? { half: 'mood' as const } : hour ? { half: 'hour' as const } : {}), why: m.headline }
@@ -73,18 +74,22 @@ export function overallTone(arts: ArtMatch[], timesKnown = true, own: TraditionI
 /** The first point of each art, up to four: the summary shows the strongest from different arts. */
 const onePerArt = (xs: Highlight[]) => xs.filter((p, i) => xs.findIndex((q) => q.art === p.art) === i).slice(0, 4)
 
-export function compare(a: MatchPerson, b: MatchPerson, purpose: Purpose, today = new Date(), lang: Lang = 'en', own: TraditionId | null = null, only?: readonly ArtId[]): Match {
+export function compare(a: MatchPerson, b: MatchPerson, purpose: Purpose, today = new Date(), lang: Lang = 'en', own: TraditionId | null = null, only: readonly ArtId[] = FIRST_NINE): Match {
   const w = pick(MATCH_WORDS, lang)
   const arts: ArtMatch[] = []
   const skipped: Match['skipped'] = []
   // Culture by culture, each art under this page's own name for it.
   for (const id of ORDER.culture) {
-    // Only the arts in the app-wide choice of what to see, when one is given (ROADMAP J16).
-    if (only && !only.includes(id)) continue
+    // Only the arts in the app-wide choice of what to see (ROADMAP J16), or the first nine.
+    if (!only.includes(id)) continue
     const art = ARTS[id].match
+    if (!art) {
+      skipped.push({ name: systemText(id, lang).name, why: w.skip.never })
+      continue
+    }
     const r = safeOr(() => art.read(a, b, purpose, { today, lang }), null)
     if (r) arts.push(r)
-    else skipped.push({ name: w.artName[id], why: w.skip[art.skip] })
+    else skipped.push({ name: tr(art.names.name, lang), why: w.skip[art.skip] })
   }
   const all = arts.flatMap((m) => m.points.map((p) => ({ ...p, art: m.name })))
   return {

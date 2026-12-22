@@ -23,6 +23,8 @@ import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { dayCard } from './shareCard.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
+import { noneHas } from '../../arts/registry.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { combinedSlots, nextGood, slotAt } from './today.ts'
@@ -224,7 +226,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
       </p>
 
       <DayControls purpose={purpose} saved={saved} set={set} who={who} allArts={allArts} toggle={toggle} />
-      {arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
+      {noneHas(lens.arts, 'goodDays') ? <NoSlot arts={lens.arts} slot="goodDays" lang={lang} /> : arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
 
       {wide ? (
         // On a computer (ROADMAP J21): the answer beside the hours and the detail.

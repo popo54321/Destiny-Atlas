@@ -113,7 +113,7 @@ export default function GroupPage({
         </header>
       )}
 
-      {together && <TogetherCard group={g} together={notes ? together : { ...together, notes: [] }} onJump={(id) => jump(id as ArtId)} />}
+      {together && together.arts.length > 0 && <TogetherCard group={g} together={notes ? together : { ...together, notes: [] }} onJump={(id) => jump(id as ArtId)} />}
       {arts.includes('bazi') && elements}
 
       {arts.map((id) => {

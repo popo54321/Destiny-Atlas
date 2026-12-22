@@ -2,7 +2,7 @@
 // in the registry's lucky order (ORDER.lucky). Each art's rule is in its own lucky.ts (src/arts/<id>/).
 import type { ChartResult } from '../chart/engine/chart.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
-import { ARTS, ORDER } from '../arts/registry.ts'
+import { ARTS, ORDER, firstNine } from '../arts/registry.ts'
 import type { ArtId } from '../arts/ids.ts'
 import { safeOr } from '../core/text/index.ts'
 import type { ArtLuck } from './lucky.ts'
@@ -19,7 +19,7 @@ export const dayDirections = (date: { year: number; month: number; day: number }
   })
 
 /** The person's lifelong colours and numbers, from the arts given (all of them by default). */
-export function personLuck(chart: ChartResult, arts: readonly ArtId[] = ORDER.lucky): ArtLuck[] {
+export function personLuck(chart: ChartResult, arts: readonly ArtId[] = firstNine(ORDER.lucky)): ArtLuck[] {
   const p = gdPerson(chart)
   return luckyArts(arts).map((id) => ARTS[id].lucky?.person?.(p) ?? null).filter((x): x is ArtLuck => !!x)
 }
@@ -30,6 +30,6 @@ export function personLuck(chart: ChartResult, arts: readonly ArtId[] = ORDER.lu
  * and their personal day number. With no one chosen, the general colours of the day are shown.
  * Only the arts given are read (all of them by default).
  */
-export function dayLuck(date: { year: number; month: number; day: number }, weekday: number, person: GdPerson | null, arts: readonly ArtId[] = ORDER.lucky): ArtLuck[] {
+export function dayLuck(date: { year: number; month: number; day: number }, weekday: number, person: GdPerson | null, arts: readonly ArtId[] = firstNine(ORDER.lucky)): ArtLuck[] {
   return luckyArts(arts).map((id) => ARTS[id].lucky?.day?.(date, weekday, person) ?? null).filter((x): x is ArtLuck => !!x)
 }

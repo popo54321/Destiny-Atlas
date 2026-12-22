@@ -10,14 +10,12 @@ import type { SajuMatchPlainWords } from '../arts/saju/matchWords.ts'
 import type { BaziMatchPlainWords } from '../arts/bazi/matchWords.ts'
 import type { Aspect } from '../arts/western/western.ts'
 import type { BranchKind } from './kinds.ts'
-import type { ArtId } from '../arts/ids.ts'
 
 export interface MatchPlainWords extends BaziMatchPlainWords, NumerologyMatchPlainWords, ThaiMatchPlainWords, VedicMatchPlainWords, NineStarMatchPlainWords, ZiweiMatchPlainWords, FlyingStarsMatchPlainWords, SajuMatchPlainWords {
   // The page
   looksAt: (method: string) => string
   details: (art: string) => string
   compared: (method: string) => string
-  method: Record<ArtId, string> & { vedicWork: string; westernWork: string; vedicKin: string; westernKin: string }
 
   // Bazi and Saju: branches, stems and elements
   branch: Record<BranchKind, string>

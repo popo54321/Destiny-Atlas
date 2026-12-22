@@ -88,7 +88,7 @@ describe('the header button', () => {
     // Korean has one art, so there is nothing to combine.
     expect(box.querySelector('.lens-combine')).toBeNull()
     act(() => button('All of East Asian').click())
-    expect(getLensState().lens).toBe('family:east')
+    expect(getLensState().lens).toBe('mix:chinese+korean+japanese')
     expect(box.querySelector('.lens-combine')).not.toBeNull()
     // Anything can be added to it, and a second tap takes it off.
     act(() => button('Western').click())
@@ -96,7 +96,7 @@ describe('the header button', () => {
     expect(pill.textContent).toContain('+ 3 more')
     expect(button('Western').getAttribute('aria-pressed')).toBe('true')
     act(() => button('Western').click())
-    expect(getLensState().lens).toBe('family:east')
+    expect(getLensState().lens).toBe('mix:chinese+korean+japanese')
     expect(button('Western').getAttribute('aria-pressed')).toBe('false')
     act(() => button('Done').click())
     expect(box.querySelector('[role="dialog"]')).toBeNull()

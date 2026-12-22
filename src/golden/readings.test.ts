@@ -16,6 +16,7 @@ import type { Reading } from '../reading/types.ts'
 import { kuaProfile } from '../arts/flyingstars/flyingstars.ts'
 import type { Home } from '../arts/flyingstars/home.ts'
 import { flyingStarsReading } from '../arts/flyingstars/reading.ts'
+import { firstNine } from '../arts/base.ts'
 import { GROUPS } from '../systems/groups.ts'
 import { nineStarChart, solarYearMonth } from '../arts/ninestar/ninestar.ts'
 import { nineStarReading } from '../arts/ninestar/reading.ts'
@@ -70,7 +71,7 @@ describe('golden: lucky colours and read together', () => {
     await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/lucky-person.txt')
   })
 
-  for (const g of GROUPS) {
+  for (const g of GROUPS.map((g) => ({ ...g, arts: firstNine(g.arts) })).filter((g) => g.arts.length)) {
     it(`read together: ${g.id}`, async () => {
       const out: string[] = []
       for (const p of PEOPLE)

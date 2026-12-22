@@ -20,8 +20,8 @@ export const isBanned = (a: ArtDay) => a.score <= -99 || !!a.bans?.length
 /** How much an art counts: half for a one-mood art, half when it leans on an unknown birth hour. */
 export function artWeight(art: ArtId, person: GdPerson | null): { weight: number; half?: 'mood' | 'hour' } {
   const t = ARTS[art].topics
-  if (t.day === 'mood') return { weight: 0.5, half: 'mood' }
-  if (t.hour && person && !person.timeKnown) return { weight: 0.5, half: 'hour' }
+  if (t?.day === 'mood') return { weight: 0.5, half: 'mood' }
+  if (t?.hour && person && !person.timeKnown) return { weight: 0.5, half: 'hour' }
   return { weight: 1 }
 }
 
@@ -72,7 +72,7 @@ export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
   if (m.size > 20_000) m.clear()
   let out: ArtDay | null
   try {
-    out = ARTS[art].goodDays({ ...ctx, purpose })
+    out = ARTS[art].goodDays?.({ ...ctx, purpose }) ?? null
   } catch {
     out = null // an art outside its date range
   }
@@ -87,7 +87,8 @@ export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
 export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], base: readonly ArtDay[], opts: AgreeOptions = {}): RowResult {
   const scores: ArtScore[] = []
   for (const id of arts) {
-    const map = ARTS[id].topics.day
+    const map = ARTS[id].topics?.day
+    if (!map) continue
     const a = map === 'mood' ? base.find((x) => x.art === id) : run(id, ctx, purposeById(map[topic]) ?? ctx.purpose)
     if (a) scores.push(scoreOf(a, ctx.person))
   }
@@ -103,8 +104,8 @@ export function* readInSteps(ctx: DayCtx, arts: readonly ArtId[], topics = !hasP
   for (const id of arts) {
     run(id, ctx, ctx.purpose)
     yield
-    const map = ARTS[id].topics.day
-    if (!topics || map === 'mood') continue
+    const map = ARTS[id].topics?.day
+    if (!topics || !map || map === 'mood') continue
     for (const t of DAY_TOPICS) {
       run(id, ctx, purposeById(map[t]) ?? ctx.purpose)
       yield
@@ -165,7 +166,7 @@ export function rowOn(key: RowKey, ctx: DayCtx, arts: readonly ArtId[], opts: Ag
     const read = arts.map((id) => run(id, ctx, ctx.purpose)).filter((a): a is ArtDay => !!a)
     return read.length ? purposeRow(read, ctx.purpose, ctx.person, opts) : null
   }
-  const base = arts.map((id) => (ARTS[id].topics.day === 'mood' ? run(id, ctx, ctx.purpose) : null)).filter((a): a is ArtDay => !!a)
+  const base = arts.map((id) => (ARTS[id].topics?.day === 'mood' ? run(id, ctx, ctx.purpose) : null)).filter((a): a is ArtDay => !!a)
   return topicRow(key, ctx, arts, base, opts)
 }
 

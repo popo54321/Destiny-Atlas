@@ -9,7 +9,7 @@ import { TH } from './words.th.ts'
 import type { LpWords } from './words.types.ts'
 import { yearIn } from '../i18n/years.ts'
 
-export type { LpArt, LpTone, LpWords } from './words.types.ts'
+export type { LpTone, LpWords } from './words.types.ts'
 
 const THAI_PLANET: Record<DayPlanet, [string, string]> = {
   1: ['อาทิตย์', 'Sun'], 2: ['จันทร์', 'Moon'], 3: ['อังคาร', 'Mars'], 4: ['พุธ', 'Mercury'],
@@ -21,16 +21,6 @@ const EN: LpWords = {
   intro:
     'Most arts split a life into long stretches, each with its own theme. Here they are side by side, from your birth onwards, with the stretch you are in now marked. The arts count in different ways, so their stretches start and end in different years.',
   introOne: 'This art splits a life into long stretches, each with its own theme. Here they are from your birth onwards, with the stretch you are in now marked.',
-  art: {
-    bazi: { name: 'Bazi', kind: 'ten-year stretches', term: '大運' },
-    saju: { name: 'Korean Saju', kind: 'ten-year stretches', term: '대운 大運' },
-    ziwei: { name: 'Zi Wei Dou Shu', kind: 'ten-year stretches', term: '大限' },
-    vedic: { name: 'Indian astrology', kind: 'chapters, each ruled by a planet', term: 'Vimshottari mahadasha' },
-    numerology: { name: 'Numerology', kind: 'four big chapters', term: 'pinnacles' },
-    western: { name: 'Western astrology', kind: 'long moods, about thirty years each', term: 'progressed Sun' },
-    thai: { name: 'Thai astrology', kind: 'chapters, each ruled by a planet', term: 'ดาวเสวยอายุ, มหาทักษา' },
-    ninestar: { name: 'Nine Star Ki', kind: 'a round of nine years', term: '九星 nine-year cycle' },
-  },
   tone: { good: 'good', mixed: 'mixed', hard: 'needs care', rest: 'a resting year' },
   halves: (a, b) => (a === b ? a : `${a}, then ${b}`),
   focus: {

@@ -4,7 +4,9 @@ import { vedicFromChart } from './reading.ts'
 import { kujaDosha } from './yogas.ts'
 import { SIGN_LORD, type Graha, type VedicChart } from './vedic.ts'
 import { TARAS, taraOf } from './panchang.ts'
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { vedicMatchNames } from './matchNames.ts'
+import { comparedFor } from '../../match/names.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import { VARNA, type BhakootAside, type KootaId, type NadiAside } from './matchWords.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
@@ -254,5 +256,5 @@ export function vedicMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lan
     else if (aside.length) points.push(say(note(w.mangalAside(aside)), pw.mangalAside(aside), pw.doshaTerm.mangal))
     else points.push(say(note(w.mangalNone), pw.mangalNone, pw.doshaTerm.mangal))
   }
-  return finish({ art: 'vedic', name: w.artName.vedic, native: 'गुण मिलान', method: purpose === 'love' ? w.method.vedic : bondOf(purpose) === 'work' ? w.method.vedicWork : w.method.vedicKin, points, purpose, score, tone, headline, topics }, w)
+  return finish({ art: 'vedic', name: tr(vedicMatchNames.name, lang), native: 'गुण मिलान', method: tr(comparedFor(vedicMatchNames, bondOf(purpose)).method, lang), points, purpose, score, tone, headline, topics }, w)
 }

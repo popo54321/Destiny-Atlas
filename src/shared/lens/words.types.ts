@@ -9,6 +9,8 @@ export interface LensWords {
   panelHelp: string
   everything: string
   everythingNote: string
+  /** What "Everything" is called once the app has a tenth art, for people who chose it before. */
+  firstNine: string
   /** A mix of three or more on the header button: the first name and how many more. */
   andMore: (first: string, more: number) => string
   /** The heading over one family's cultures. */

@@ -110,7 +110,7 @@ describe('Home says what Today says', () => {
     expect(box.querySelector('.agree-head-line .agree-badge')?.textContent).toBe(home)
   })
   it('several arts not combined: the card names whose answer it shows, and lists every art', async () => {
-    save('family:east')
+    save('mix:chinese+korean+japanese')
     await showHome()
     const said = [...box.querySelectorAll('.moo-luck-arts li')].map((x) => x.textContent).join(' ')
     for (const a of ['Japanese', 'Zi Wei', 'Korean', 'Feng shui']) expect(said).toContain(a)

@@ -5,7 +5,8 @@
 // A split shows who says what, the nearest day (or month) every tradition agrees on, and
 // "Follow …" buttons that set the user's tradition; a firm don't always shows as a warning.
 import { useState, type ReactNode } from 'react'
-import { ART_BASE } from '../../arts/base.ts'
+import { ART_BASE, firstNine } from '../../arts/base.ts'
+import { useLens } from '../lens/lens.ts'
 import type { ArtId } from '../../arts/ids.ts'
 import { AGREE_WORDS, CUT, followChoices, TRADITIONS, type AgreeWords, type RowResult, type TraditionId, type TraditionView, type Verdict } from '../../core/agree/index.ts'
 import { SOLO_WORD } from './soloWord.ts'
@@ -209,8 +210,10 @@ function RowDetail({ r, rowKey, lang, own, nearest, follow }: { r: RowResult; ro
 
 /** The arts in a tradition, by name, for the picker: "Bazi, Zi Wei, Feng shui, Nine Star Ki". */
 const ASTRO = new Set<ArtId>(['thai', 'vedic', 'western'])
-function artsIn(t: TraditionId, lang: Lang): string {
-  const ids = (Object.keys(ART_BASE) as ArtId[]).filter((id) => ART_BASE[id].tradition === t)
+/** A later art is named only for someone who has it in "What to see" (J97). */
+function artsIn(t: TraditionId, lang: Lang, has: (a: ArtId) => boolean): string {
+  const all = Object.keys(ART_BASE) as ArtId[]
+  const ids = all.filter((id) => ART_BASE[id].tradition === t && (firstNine([id]).length > 0 || has(id)))
   const names = ids.map((id) => (lang === 'th' ? ART_BASE[id].names.exportTh : `${ART_BASE[id].names.exportLabel[0]}${ASTRO.has(id) ? ' astrology' : ''}`))
   return names.join(lang === 'th' ? ' ' : ', ')
 }
@@ -219,6 +222,7 @@ function artsIn(t: TraditionId, lang: Lang): string {
 export function TraditionPicker({ lang, compact = false }: { lang: Lang; compact?: boolean }) {
   const w = words(lang)
   const [own, setOwn] = useTradition()
+  const { has } = useLens()
   return (
     <div className={`agree-picker${compact ? ' compact' : ''}`} data-no-ask>
       <label>
@@ -227,7 +231,7 @@ export function TraditionPicker({ lang, compact = false }: { lang: Lang; compact
           <option value="">{w.pickerNone}</option>
           {TRADITIONS.map((t) => (
             <option key={t} value={t}>
-              {`${w.tradition[t]} (${artsIn(t, lang)})`}
+              {`${w.tradition[t]} (${artsIn(t, lang, has)})`}
             </option>
           ))}
         </select>

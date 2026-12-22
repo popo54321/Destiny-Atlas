@@ -4,7 +4,9 @@
 // The parts are in this folder: ArtPicker, SearchControls, SearchNotes, DayCard
 // (with ArtBlock and AlmanacDetails), CalendarFileCard and SchoolsNote.
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { useLens } from '../../shared/lens/lens.ts'
+import { isWide, useLens } from '../../shared/lens/lens.ts'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
+import { noneHas } from '../../arts/registry.ts'
 import { LENS_WORDS } from '../../shared/lens/words.ts'
 import { shortDate } from '../../i18n/dates.ts'
 import type { ArtId } from '../../arts/types.ts'
@@ -24,7 +26,7 @@ import { useTradition } from '../../shared/tradition.ts'
 import { TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { familyInfo, type FamilyId } from '../../systems/groups.ts'
+import { familyInfo } from '../../systems/groups.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
 import { personFor, usePersonChart } from '../../people/usePerson.ts'
@@ -42,7 +44,7 @@ import { dayEvents, fileName, pairEvents, type EventShape } from './calendarFile
 import { downloadIcs, toIcs } from './ics.ts'
 import { KEYS, write } from '../../core/store/index.ts'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from './handoff.ts'
-import { MAX_ALL, MAX_ONE, artInGroup, chosenArts, loadArt, pageChoice, today, type Choice, type SortBy, type When } from './choices.ts'
+import { MAX_ALL, MAX_ONE, artInGroup, chosenArts, groupOfChoice, loadArt, pageChoice, today, type Choice, type SortBy, type When } from './choices.ts'
 import ArtPicker from './ArtPicker.tsx'
 import ArtMethods from './ArtMethods.tsx'
 import SearchControls from './SearchControls.tsx'
@@ -62,6 +64,18 @@ import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
 export default function GoodDaysView() {
+  const [lang] = useLang()
+  const { arts } = useLens()
+  if (!noneHas(arts, 'goodDays')) return <GoodDays />
+  return (
+    <div className="calendar good-days">
+      <h2>{pickWords(W, lang).goodDayFinder}</h2>
+      <NoSlot arts={arts} slot="goodDays" lang={lang} />
+    </div>
+  )
+}
+
+function GoodDays() {
   const chart = usePersonChart()
   const who = chart.view
   const [lang] = useLang()
@@ -71,11 +85,13 @@ export default function GoodDaysView() {
   // together only when the person combines them; otherwise the page reads one art at a time.
   const lens = useLens()
   const inLens = ART_ORDER.filter(lens.has)
-  const wide = lens.lens === 'all' && lens.combined
+  const wide = isWide(lens.lens) && lens.combined
   const lensId = lens.lens
   const art = pageChoice(savedArt, lens.lens, lens.combined)
-  const chosenGroup = art.startsWith('group:') ? (art.slice(6) as FamilyId) : null
-  usePageArt(art === 'all' ? null : chosenGroup ? GROUP_THEME[familyInfo(chosenGroup).groups[0]] : (art as ArtId))
+  const chosenGroup = groupOfChoice(art)
+  usePageArt(art === 'all' || (art.includes(':') && !chosenGroup) ? null : chosenGroup ? GROUP_THEME[familyInfo(chosenGroup).groups[0]] : (art as ArtId))
+  /** The choice's name in a calendar file's event ids. It never changes, so a file saved again replaces its events. */
+  const fileKey = chosenGroup ? `group-${chosenGroup}` : art.replace(':', '-')
   const setArt = (a: Choice) => {
     setArtState(a)
     write(KEYS.goodDaysArt, a) // storage full or blocked: the choice still holds for this visit
@@ -175,7 +191,7 @@ export default function GoodDaysView() {
       const d = pairDays(findDays(arts, { ...opts, person: two.a }), findDays(arts, { ...opts, person: two.b }))[0] ?? x
       return { d, best: shape === 'best' ? bestForBoth(hoursForBoth(d, two, purpose, own)) : undefined }
     })
-    const events = pairEvents(forFile, names, { purpose, place, lang, key: `${art.replace(':', '-')}-pair` })
+    const events = pairEvents(forFile, names, { purpose, place, lang, key: `${fileKey}-pair` })
     downloadIcs(`good-days-${purpose.id}-for-two.ics`, toIcs(events, fileName(purpose, lang)))
   }
   const tickedDays = results.filter((d) => picked.has(d.iso))
@@ -187,7 +203,7 @@ export default function GoodDaysView() {
       const [y, m, d] = r.iso.split('-').map(Number)
       return findDays(chosenArts(art, wide, lensId), { purpose, from: { year: y, month: m, day: d }, days: 1, person, place, daytimeOnly: daytime })[0] ?? r
     })
-    const events = dayEvents(byDate(forFile), { purpose, place, lang, name: person ? who?.name : undefined, waking: daytime, shape, key: art.replace(':', '-') })
+    const events = dayEvents(byDate(forFile), { purpose, place, lang, name: person ? who?.name : undefined, waking: daytime, shape, key: fileKey })
     downloadIcs(`good-days-${purpose.id}-${list.length === 1 ? list[0].iso : `${byDate(list)[0].iso}-on`}.ics`, toIcs(events, fileName(purpose, lang)))
   }
 

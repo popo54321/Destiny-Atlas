@@ -4,6 +4,7 @@
 // buildExport, so the document is the same to the byte. If no worker can start, the steps run
 // in the page as before (one at a time, with a pause between them for the progress bar).
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
+import { ARTS } from '../../arts/registry.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { exportTasks, type ExportRequest, type ExportTask } from '../calendar/document.ts'
 import { spanDays } from '../calendar/range.ts'
@@ -89,8 +90,8 @@ export function workerCount(estimateMs: number, nav: { hardwareConcurrency?: num
   return n
 }
 
-/** Rough milliseconds per day for each art's day lines on a fast computer (measured 21 December 2026), to hand out the longest jobs first. */
-const MS_PER_DAY: Record<ArtId, number> = { vedic: 6.7, western: 6, bazi: 2.2, flyingstars: 2, ninestar: 0.22, ziwei: 0.11, thai: 0.08, saju: 0.06, numerology: 0.01 }
+/** An art's rough milliseconds per day (ArtModule.exportSize), to hand out the longest jobs first. */
+const msPerDay = (id: ArtId): number => ARTS[id].exportSize?.msPerDay ?? 1
 /** Rough milliseconds per day of Good days, for each art ticked. */
 const GOOD_DAYS_MS_PER_ART_DAY = 9
 
@@ -118,7 +119,7 @@ export function planJobs(tasks: ExportTask[], req: Pick<ExportRequest, 'arts' | 
   const months = groups.filter((g) => tasks[g.steps[0]].found)
   const arts = groups.filter((g) => tasks[g.steps[0]].art)
   const small = groups.filter((g) => !months.includes(g) && !arts.includes(g))
-  const jobs: Job[] = arts.map((g) => ({ steps: g.steps, weight: MS_PER_DAY[tasks[g.steps[0]].art!] * days * (g.steps.length > 1 ? 1 : 0.01) }))
+  const jobs: Job[] = arts.map((g) => ({ steps: g.steps, weight: msPerDay(tasks[g.steps[0]].art!) * days * (g.steps.length > 1 ? 1 : 0.01) }))
   const block = Math.max(1, Math.ceil(months.length / (workers * 4)))
   const perMonth = (GOOD_DAYS_MS_PER_ART_DAY * req.arts.length * days) / Math.max(1, months.length)
   for (let i = 0; i < months.length; i += block) {
@@ -253,6 +254,8 @@ export function runExport(request: ExportRequest, opts: RunOptions = {}): Export
             if (done === toDo) finishAll()
           } else if (m.type === 'done') {
             next(w)
+          } else if (m.type === 'unable') {
+            giveUp()
           } else if (m.type === 'error') {
             end()
             reject(new Error(m.message))

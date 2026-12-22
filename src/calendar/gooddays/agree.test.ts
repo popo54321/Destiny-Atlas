@@ -39,7 +39,7 @@ describe('the arts together, by tradition', () => {
     expect(by('thaiIndian')).toEqual(['thai', 'vedic'])
     expect(by('western')).toEqual(['numerology', 'western'])
     // Every topic an art reads with is a real purpose.
-    for (const a of Object.values(ARTS)) if (a.topics.day !== 'mood') for (const id of Object.values(a.topics.day)) expect(PURPOSES.some((p) => p.id === id), `${a.id} ${id}`).toBe(true)
+    for (const a of Object.values(ARTS)) if (a.topics && a.topics.day !== 'mood') for (const id of Object.values(a.topics.day)) expect(PURPOSES.some((p) => p.id === id), `${a.id} ${id}`).toBe(true)
   })
 
   it('reads a day with no purpose topic by topic, and one with a purpose by its own row first', () => {

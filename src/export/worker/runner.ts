@@ -1,6 +1,8 @@
 // The worker's side of the protocol (protocol.ts), kept apart from the worker file so the
 // tests can drive it without a real worker.
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
+import type { ArtId } from '../../arts/ids.ts'
+import { loadArts } from '../../arts/load.ts'
 import { planNotices } from '../../reminders/plan.ts'
 import { exportTasks, type ExportTask } from '../calendar/document.ts'
 import type { FromWorker, StorageCopy, ToWorker } from './protocol.ts'
@@ -58,18 +60,36 @@ export function createRunner(post: (m: FromWorker) => void, install: (copy: Stor
     post({ type: 'done', job })
   }
 
+  /** Runs the work once these arts are here: at once for the first nine, after a fetch for an art that loads on its own. */
+  function withArts(ids: readonly ArtId[], work: () => void) {
+    const wait = loadArts(ids)
+    if (!wait) return work()
+    wait.then(
+      () => {
+        try {
+          if (!cancelled) work()
+        } catch (e) {
+          fail(e)
+        }
+      },
+      () => post({ type: 'unable' }),
+    )
+  }
+
   return function onMessage(m: ToWorker): void {
     try {
       if (m.type === 'start') {
         install(m.storage)
-        tasks = exportTasks(m.req)
-        post({ type: 'ready', total: tasks.length })
+        withArts(m.req.arts, () => {
+          tasks = exportTasks(m.req)
+          post({ type: 'ready', total: tasks.length })
+        })
       } else if (m.type === 'run') {
         if (!tasks) throw new Error('The export worker got a job before its start message.')
         run(m.job, m.steps).catch(fail)
       } else if (m.type === 'notices') {
         install(m.storage)
-        post({ type: 'notices', notices: planNotices(m.input, m.from, m.days) })
+        withArts([...m.input.arts, ...m.input.goodDayArts], () => post({ type: 'notices', notices: planNotices(m.input, m.from, m.days) }))
       } else if (m.type === 'cancel') {
         cancelled = true
       }

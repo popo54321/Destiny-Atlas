@@ -14,7 +14,8 @@ import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { usePerson } from '../../people/usePerson.ts'
-import { ART_BASE } from '../../arts/registry.ts'
+import { ART_BASE, noneHas } from '../../arts/registry.ts'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
 import { useLens } from '../../shared/lens/lens.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { useInSteps } from '../../shared/useInSteps.ts'
@@ -93,6 +94,7 @@ export default function YourDay() {
   const { iso } = now
   const ask: DayAsk = { iso, saved, who, lens, own, lang }
   const ready = useInSteps(dayAnswerWork(ask))
+  if (noneHas(lens.arts, 'goodDays')) return <NoSlot arts={lens.arts} slot="goodDays" lang={lang} />
   if (!ready) return <p className="moo-luck yd-working">{w.working}</p>
 
   // Quick now: every reading it needs is kept from the steps above.

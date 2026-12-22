@@ -11,10 +11,11 @@ import { dashList as list } from '../../core/text/index.ts'
 import { daysInMonth, isoOf, pad2, type YMD } from '../../core/time/index.ts'
 import { MAX_YEARS, WEEKDAY, daysBetween, monthsOf, spanDays, tooLong } from './range.ts'
 import { ARTS, ORDER } from '../../arts/registry.ts'
+import { isLoaded } from '../../arts/load.ts'
 import type { ArtId } from '../../arts/types.ts'
 
-/** The arts in the app's group order (Chinese, Japanese, Korean, Thai, Indian, Western). */
-export const EXPORT_ARTS: ArtExport[] = ORDER.culture.map((id) => ARTS[id].export)
+/** The arts that load with the app, in its group order (Chinese, Japanese, Korean, Thai, Indian, Western). An art that loads on its own is read from the registry when it is asked for. */
+export const EXPORT_ARTS: ArtExport[] = ORDER.export.filter(isLoaded).map((id) => ARTS[id].export!)
 
 export interface Include {
   /** Each art's full chart data (its "Copy chart data" text). */
@@ -113,7 +114,7 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
   const err = checkRequest(req)
   if (err) throw new Error(err)
   const today = req.today ?? new Date()
-  const arts = EXPORT_ARTS.filter((a) => req.arts.includes(a.id))
+  const arts = ORDER.export.filter((id) => req.arts.includes(id)).map((id) => ARTS[id].export!)
   const main = ctxFor(req, req.person, req.from, req.to, today)
   const second = req.second ? ctxFor(req, { ...req.second, second: true }, req.from, req.to, today) : null
   const inc = req.include
@@ -234,6 +235,8 @@ export function buildExport(req: ExportRequest): string {
 /** Rough characters per day line for each art, measured on real exports; used for the size estimate. */
 const READING_CHARS = 7000
 
+const sizeOf = (id: ArtId) => ARTS[id].exportSize ?? { profile: 0, perDay: 0, msPerDay: 0 }
+
 /** A size estimate in characters, before building. */
 export function estimateChars(req: Pick<ExportRequest, 'arts' | 'from' | 'to' | 'include' | 'second'>): number {
   const n = Math.max(0, spanDays(req.from, req.to))
@@ -241,10 +244,10 @@ export function estimateChars(req: Pick<ExportRequest, 'arts' | 'from' | 'to' | 
   const people = req.second ? 2 : 1
   let total = 2500
   for (const id of req.arts) {
-    if (req.include.profile) total += ARTS[id].exportSize.profile * people
+    if (req.include.profile) total += sizeOf(id).profile * people
     if (req.include.reading) total += READING_CHARS * people
     if (req.include.periods) total += (300 + 150 * months) * people
-    if (req.include.days) total += 300 + ARTS[id].exportSize.perDay * n
+    if (req.include.days) total += 300 + sizeOf(id).perDay * n
   }
   if (req.include.goodDays) total += 1500 + n * (40 + 22 * req.arts.length)
   return Math.round(total)

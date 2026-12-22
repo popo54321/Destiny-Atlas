@@ -55,7 +55,7 @@ export function dayAnswer(ask: DayAsk): DayAnswer {
   const ctx = ctxOf(ask)
   const { person, place, purpose } = ctx
   // The arts and the topics are worked out once per day and choice, not on each 30-second clock tick.
-  const key = `${iso}|${purpose.id}|${place.name}|${place.latitude}|${saved.waking}|${lang}|${lens.lens}`
+  const key = `${iso}|${purpose.id}|${place.name}|${place.latitude}|${saved.waking}|${lang}|${lens.arts}`
   const allArts = memoBy(person, `arts|${key}`, () => idsOf(lens).map((a) => run(a, ctx, purpose)).filter((a): a is ArtDay => !!a))
   const arts = memoBy(allArts, saved.hidden.join(','), () => allArts.filter((a) => !saved.hidden.includes(a.art)))
   const oneAnswer = lens.combined || arts.length === 1
@@ -73,7 +73,7 @@ export function* dayAnswerSteps(ask: DayAsk): Generator<void, DayAnswer> {
 export function dayAnswerWork(ask: DayAsk): () => Generator<void, DayAnswer> {
   const { saved, who, lens, own, lang, iso } = ask
   const place = placeOfSaved(saved, who)
-  return memoBy(who?.views, `steps|${iso}|${purposeOfSaved(saved).id}|${place.name}|${place.latitude}|${saved.waking}|${saved.hidden.join(',')}|${lens.lens}|${lens.combine}|${own}|${lang}`, () => () => dayAnswerSteps(ask))
+  return memoBy(who?.views, `steps|${iso}|${purposeOfSaved(saved).id}|${place.name}|${place.latitude}|${saved.waking}|${saved.hidden.join(',')}|${lens.arts}|${lens.combine}|${own}|${lang}`, () => () => dayAnswerSteps(ask))
 }
 
 /** One art's own answer out of several that are not combined, for the card that shows one at a time. */

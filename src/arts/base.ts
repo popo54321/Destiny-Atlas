@@ -29,10 +29,39 @@ export const ORDER = {
   lucky: ['thai', 'bazi', 'vedic', 'western', 'ninestar', 'numerology'],
   /** About the arts. */
   articles: ['bazi', 'saju', 'ziwei', 'ninestar', 'flyingstars', 'thai', 'vedic', 'western', 'numerology'],
+  /** Life periods: the rows, for the arts that mark long stretches of a life. */
+  lifePeriods: ['thai', 'bazi', 'saju', 'ziwei', 'vedic', 'numerology', 'western', 'ninestar'],
+  // What an art need not do (ArtModule): an art left out of one of these lists shows the page's
+  // "this art doesn't do that" (shared/lens/NoSlot.tsx). registry.test.ts checks each list against the arts' code.
+  /** Good days, Today and the dots on the month grid. */
+  goodDays: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic'],
+  /** The Calendar tab's own calendar for the art. */
+  calendar: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic'],
+  /** Compatibility. */
+  match: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology'],
+  /** Export. */
+  export: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology'],
 } as const satisfies Record<string, readonly ArtId[]>
 
 /** Every art, in the All systems order. */
 export const ART_IDS: readonly ArtId[] = ORDER.info
+
+/**
+ * The arts the app had when a saved choice of `all` could mean only these. "All" keeps meaning
+ * them: an art that comes later joins nobody's answers until they choose it. Never add to this list.
+ * The golden files are read with these nine, so they stay the same, letter for letter, when an art joins.
+ */
+export const FIRST_NINE = ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology'] as const satisfies readonly ArtId[]
+/** Only the first nine of a list of arts, in the list's own order. */
+export const firstNine = (arts: readonly ArtId[]): ArtId[] => arts.filter((a) => (FIRST_NINE as readonly ArtId[]).includes(a))
+
+/** The things an art may leave out, by the name of their list in ORDER. */
+export type ArtSlot = 'goodDays' | 'calendar' | 'match' | 'export' | 'yearAhead'
+
+/** Whether an art does a thing at all, known without loading its code. */
+export const hasSlot = (id: ArtId, slot: ArtSlot): boolean => (ORDER[slot] as readonly ArtId[]).includes(id)
+/** Whether none of the arts does it: the page then shows shared/lens/NoSlot.tsx. */
+export const noneHas = (arts: readonly ArtId[], slot: ArtSlot): boolean => !arts.some((a) => hasSlot(a, slot))
 
 /** Each art's light part, culture by culture. Contrast is checked in themes.test.ts. */
 export const ART_BASE: Record<ArtId, ArtBase> = {

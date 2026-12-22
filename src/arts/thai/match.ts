@@ -1,6 +1,7 @@
 // Compatibility in Thai astrology: the birth-day planets as a Thai pair, each one's place
 // in the other's ทักษา, and the rising (or Moon) signs.
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { thaiMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import type { MatchWords } from '../../match/words.types.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
@@ -87,5 +88,5 @@ export function thaiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
     points.push(signPoint(words.moonSigns, a, ma, b, mb, words, pw, false))
   }
   const years = purpose === 'love' ? safeOr(() => birthYears({ animal: ta.animal, birth: a.birth }, { animal: tb.animal, birth: b.birth }, lang), undefined) : undefined
-  return finish({ ...(years ? { years } : {}), art: 'thai', name: words.artName.thai, native: 'ดวงคู่', method: words.method.thai, points, purpose }, words)
+  return finish({ ...(years ? { years } : {}), art: 'thai', name: tr(thaiMatchNames.name, lang), native: 'ดวงคู่', method: tr(thaiMatchNames.method, lang), points, purpose }, words)
 }

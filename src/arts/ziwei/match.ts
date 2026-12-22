@@ -1,7 +1,8 @@
 // Compatibility in Zi Wei Dou Shu (合盤): each person's birth-year 四化 flying into the other's
 // palaces, and where one person's 命宮 lands in the other's board.
 import type { Stem } from '../../core/ganzhi/index.ts'
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { ziweiMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import type { MatchWords } from '../../match/words.types.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
@@ -91,5 +92,5 @@ export function ziweiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lan
     const one = w.oneWay(ca ? a.name : b.name)
     points.push(say(note(one), one))
   }
-  return finish({ art: 'ziwei', name: w.artName.ziwei, native: '合盤', method: w.method.ziwei, points, purpose }, w)
+  return finish({ art: 'ziwei', name: tr(ziweiMatchNames.name, lang), native: '合盤', method: tr(ziweiMatchNames.method, lang), points, purpose }, w)
 }

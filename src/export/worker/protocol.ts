@@ -11,6 +11,7 @@
 //   progress  one step is finished: its text, and for a Good days month the days it found
 //   done      the job is finished; the worker waits for the next one
 //   cancelled the worker stopped because the page asked it to
+//   unable    an art's file could not be fetched in the worker: the page does the work itself
 //   error     a step failed; the message is the error's
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import type { Notice, PlanInput } from '../../reminders/plan.ts'
@@ -31,5 +32,6 @@ export type FromWorker =
   | { type: 'progress'; job: number; step: number; text: string; found?: DayResult[] }
   | { type: 'done'; job: number }
   | { type: 'cancelled' }
+  | { type: 'unable' }
   | { type: 'notices'; notices: Notice[] }
   | { type: 'error'; message: string }

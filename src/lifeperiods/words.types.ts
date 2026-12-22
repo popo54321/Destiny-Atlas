@@ -4,8 +4,6 @@ import type { PalaceName } from '../arts/ziwei/chart.ts'
 import type { DayPlanet } from '../arts/thai/thai.ts'
 import type { Sign } from '../astro/ephemeris.ts'
 
-export type LpArt = 'bazi' | 'saju' | 'ziwei' | 'vedic' | 'numerology' | 'western' | 'thai' | 'ninestar'
-
 export type LpTone = 'good' | 'mixed' | 'hard' | 'rest' | 'neutral'
 
 export interface LpWords {
@@ -13,8 +11,6 @@ export interface LpWords {
   intro: string
   /** The intro when only one art shows. */
   introOne: string
-  /** The art's name, what its stretches are in plain words, and its own word for them. */
-  art: Record<LpArt, { name: string; kind: string; term: string }>
   tone: Record<Exclude<LpTone, 'neutral'>, string>
   /** Two halves of a Chinese ten-year stretch, from the stem and the branch. */
   halves: (a: string, b: string) => string

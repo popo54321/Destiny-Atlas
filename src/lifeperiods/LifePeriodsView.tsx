@@ -3,6 +3,7 @@
 // each art, plain words first and the art's terms in small grey type.
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { ArtId } from '../arts/ids.ts'
+import { ART_ANSWERS } from '../arts/answers.ts'
 import type { ChartResult } from '../chart/engine/chart.ts'
 import { yearIn } from '../i18n/dates.ts'
 import { pick, useLang, type Lang } from '../i18n/lang.ts'
@@ -30,7 +31,7 @@ export default function LifePeriodsView({ chart, today: at, arts }: { chart: Cha
       <Timeline lp={lp} w={w} lang={lang} />
       <ul className="lp-list">
         {lp.rows.map((r) => (
-          <NowLine key={r.art} row={r} w={w} today={lp.today} />
+          <NowLine key={r.art} row={r} w={w} lang={lang} today={lp.today} />
         ))}
       </ul>
       <AskAi title={w.title[0]} />
@@ -38,6 +39,8 @@ export default function LifePeriodsView({ chart, today: at, arts }: { chart: Cha
   )
 }
 
+/** The art's own words and rules for its row. */
+const of = (r: LpRow) => ART_ANSWERS[r.art]!.lifePeriods!
 const floor = Math.floor
 const years = (s: LpSpan, w: LpWords) => w.years(floor(s.from), floor(s.to))
 
@@ -68,9 +71,9 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
           {lp.rows.map((r) => (
             <div key={r.art} className={`lp-lane lp-${r.art}`}>
               <div className="lp-name">
-                <b>{w.art[r.art].name}</b> <span className="muted">{w.art[r.art].kind}</span>
+                <b>{pick(of(r).name, lang).name}</b> <span className="muted">{pick(of(r).name, lang).kind}</span>
               </div>
-              <div className="lp-bars" data-no-ask={r.art === 'ninestar' || undefined}>
+              <div className="lp-bars" data-no-ask={of(r).yearly}>
                 {r.spans.map((s) => (
                   <div
                     key={s.from}
@@ -80,7 +83,7 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
                     data-ask-say={`${years(s, w)}: ${s.plain} (${s.term})`}
                     title={`${s.plain} · ${years(s, w)} · ${s.term}`}
                   >
-                    {r.art === 'ninestar' ? null : <span>{s.plain}</span>}
+                    {of(r).yearly ? null : <span>{s.plain}</span>}
                   </div>
                 ))}
                 {r.missing ? <span className="lp-missing small muted">{r.missing}</span> : null}
@@ -97,9 +100,9 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
   )
 }
 
-function NowLine({ row: r, w, today }: { row: LpRow; w: LpWords; today: number }) {
-  const a = w.art[r.art]
-  const ns = r.art === 'ninestar'
+function NowLine({ row: r, w, lang, today }: { row: LpRow; w: LpWords; lang: Lang; today: number }) {
+  const a = pick(of(r).name, lang)
+  const ns = of(r).yearly
   const first = r.spans[0]
   return (
     <li className={`lp-item lp-${r.art}`}>

@@ -150,8 +150,8 @@ describe('festivals on the grid', () => {
 describe('Dates from and the dots follow the choice of what to see', () => {
   it('offers only the cultures in the choice', () => {
     expect(dateCultures('all')).toEqual(['chinese', 'japanese', 'korean', 'thai', 'indian', 'western'])
-    expect(dateCultures('family:east')).toEqual(['chinese', 'japanese', 'korean'])
-    expect(dateCultures('family:south')).toEqual(['thai', 'indian'])
+    expect(dateCultures('mix:chinese+korean+japanese')).toEqual(['chinese', 'japanese', 'korean'])
+    expect(dateCultures('mix:indian+thai')).toEqual(['thai', 'indian'])
     expect(dateCultures('culture:thai')).toEqual(['thai'])
     expect(dateCultures('art:ziwei')).toEqual(['chinese'])
     expect(dateCultures('art:numerology')).toEqual(['western'])
@@ -160,11 +160,11 @@ describe('Dates from and the dots follow the choice of what to see', () => {
   it('starts on the one culture, the tradition followed, Thai for Thai readers, or the first', () => {
     expect(startCulture('art:saju', null, 'th')).toBe('korean')
     expect(startCulture('all', 'thaiIndian', 'en')).toBe('thai')
-    expect(startCulture('family:south', 'thaiIndian', 'en')).toBe('thai')
+    expect(startCulture('mix:indian+thai', 'thaiIndian', 'en')).toBe('thai')
     expect(startCulture('all', 'japanese', 'th')).toBe('japanese')
     expect(startCulture('all', null, 'th')).toBe('thai')
     expect(startCulture('all', null, 'en')).toBe('chinese')
-    expect(startCulture('family:east', 'western', 'th')).toBe('chinese')
+    expect(startCulture('mix:chinese+korean+japanese', 'western', 'th')).toBe('chinese')
   })
 
   it('colours the dots by the main art of the dates shown, or every art when combined', () => {
@@ -172,8 +172,8 @@ describe('Dates from and the dots follow the choice of what to see', () => {
     expect(dotArts('all', false, 'chinese')).toEqual(['bazi'])
     expect(dotArts('culture:western', false, 'western')).toEqual(['western'])
     expect(dotArts('art:numerology', false, 'western')).toEqual(['numerology'])
-    expect(dotArts('family:east', true, 'chinese')).toEqual(['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju'])
-    expect(dotArts('family:east', true, 'chinese', ['ziwei'])).toEqual(['bazi', 'flyingstars', 'ninestar', 'saju'])
+    expect(dotArts('mix:chinese+korean+japanese', true, 'chinese')).toEqual(['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju'])
+    expect(dotArts('mix:chinese+korean+japanese', true, 'chinese', ['ziwei'])).toEqual(['bazi', 'flyingstars', 'ninestar', 'saju'])
   })
 
   it('turns a day’s result into a dot', () => {

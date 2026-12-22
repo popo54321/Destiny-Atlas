@@ -2,8 +2,10 @@
 import { useEffect, useState } from 'react'
 import '../../people/people.css'
 import './learn.css'
+import ArtsReady from '../../shared/arts/ArtsReady.tsx'
+import { ART_IDS } from '../../arts/base.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { ARTICLES, articlesFor } from '../../learn/articles/index.ts'
+import { articlesFor } from '../../learn/articles/index.ts'
 import { useLang, type Lang, pick } from '../../i18n/lang.ts'
 import type { Article, ArticleId } from '../../learn/types.ts'
 import { KEYS, read, write } from '../../core/store/index.ts'
@@ -13,7 +15,8 @@ import { writtenYears } from '../../i18n/yearText.ts'
 
 function savedChoice(): ArticleId {
   const v = read(KEYS.learn)
-  return ARTICLES.find((a) => a.id === v)?.id ?? ARTICLES[0].id
+  const all = articlesFor('en')
+  return all.find((a) => a.id === v)?.id ?? all[0].id
 }
 
 const anchor = (a: Article, k: number) => `learn-${a.id}-${k}`
@@ -114,7 +117,16 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
   )
 }
 
+/** The page tells of every art, chosen or not, so it waits for them all. */
 export default function LearnPage() {
+  return (
+    <ArtsReady arts={ART_IDS}>
+      <Articles />
+    </ArtsReady>
+  )
+}
+
+function Articles() {
   const [lang] = useLang()
   const list = mapText(articlesFor(lang), (s) => writtenYears(s, lang))
   const [id, setId] = useState<ArticleId>(savedChoice)

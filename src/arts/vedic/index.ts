@@ -4,6 +4,8 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
+import { vedicMethod } from './goodDaysMethod.ts'
+import { vedicMatchNames } from './matchNames.ts'
 import { vedic as articleEn } from './article.ts'
 import { vedic as articleTh } from './article.th.ts'
 import { vedicBase } from './base.ts'
@@ -18,9 +20,10 @@ export const vedic: ArtModule = {
   ...vedicBase,
   info: { en: systemInfo('vedic'), th: SYSTEMS_TH.vedic },
   goodDays: vedicDay,
-  match: { read: (a, b, purpose, { lang }) => vedicMatch(a, b, purpose, lang), skip: 'unread' },
+  goodDaysMethod: vedicMethod,
+  match: { names: vedicMatchNames, read: (a, b, purpose, { lang }) => vedicMatch(a, b, purpose, lang), skip: 'unread' },
   export: vedicExport,
-  exportSize: { perDay: 400, profile: 3500 },
+  exportSize: { perDay: 400, profile: 3500, msPerDay: 6.7 },
   lucky: { person: vedicPerson, day: vedicLuckDay },
   yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: vedicTopics,

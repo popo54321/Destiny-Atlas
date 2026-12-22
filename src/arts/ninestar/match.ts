@@ -1,6 +1,7 @@
 // Compatibility in Nine Star Ki (相性): the elements of the two main stars and the two
 // month stars.
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { ninestarMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import type { MatchWords } from '../../match/words.types.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
@@ -26,5 +27,5 @@ export function nineStarMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, 
     starPoint(w.monthStars, a, a.nineStar.getsumei, b, b.nineStar.getsumei, byPurpose(purpose, 0.6, 0.4), w, pw, false),
   ]
   // The element bond of the two stars colours everything alike: one mood, counted half in every topic.
-  return finish({ art: 'ninestar', name: w.artName.ninestar, native: '相性', method: w.method.ninestar, points, purpose, mood: true }, w)
+  return finish({ art: 'ninestar', name: tr(ninestarMatchNames.name, lang), native: '相性', method: tr(ninestarMatchNames.method, lang), points, purpose, mood: true }, w)
 }

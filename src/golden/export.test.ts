@@ -11,12 +11,13 @@ vi.hoisted(() => {
 import { toExportChart } from '../chart/engine/toExport.ts'
 import { formatChartForClaude } from '../arts/bazi/claude/index.ts'
 import type { ExportPerson } from '../export/calendar/context.ts'
+import { firstNine } from '../arts/base.ts'
 import { EXPORT_ARTS, buildExport, type ExportRequest } from '../export/calendar/document.ts'
 import type { Home } from '../arts/flyingstars/home.ts'
 import { PEOPLE, TODAY, chartOf, head, type GoldenPerson } from './fixtures.ts'
 
 const HOME: Home = { id: 'h', name: 'Family house', facing: 52, period: 7, year: 1998 }
-const ALL = EXPORT_ARTS.map((a) => a.id)
+const ALL = firstNine(EXPORT_ARTS.map((a) => a.id))
 const exportPerson = (p: GoldenPerson): ExportPerson => ({ id: p.id, name: p.name, chart: chartOf(p), names: { birth: p.birthName }, homes: [HOME] })
 const request = (p: GoldenPerson, place: ExportRequest['place'], second?: GoldenPerson): ExportRequest => ({
   person: exportPerson(p),

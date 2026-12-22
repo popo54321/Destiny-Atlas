@@ -1,48 +1,25 @@
 // "Read together": the headline results of each art in a group side by side, and
 // the points where they agree or differ. Everything comes from the arts' own
-// calculation and reading modules; nothing here recomputes a chart.
+// calculation and reading modules; nothing here recomputes a chart. Each art's own results are in its
+// folder (src/arts/<id>/together.ts); the points where a culture's arts meet are here.
 import type { Point, Sign } from '../astro/ephemeris.ts'
 import type { ChartResult } from '../chart/engine/chart.ts'
-import { pick, type Lang } from '../i18n/lang.ts'
-import { baziReading } from '../arts/bazi/reading.ts'
+import type { Lang } from '../i18n/lang.ts'
 import { stretchNow } from '../arts/bazi/luckNow.ts'
-import { assessPillar } from '../arts/bazi/flow.ts'
 import type { Element } from '../core/ganzhi/index.ts'
-import { BAD_MANSIONS, GOOD_MANSIONS, kuaProfile, type Palace } from '../arts/flyingstars/flyingstars.ts'
-import { homeChart, loadHomes } from '../arts/flyingstars/home.ts'
-import { flyingStarsReading } from '../arts/flyingstars/reading.ts'
+import { BAD_MANSIONS, GOOD_MANSIONS, type Palace } from '../arts/flyingstars/flyingstars.ts'
 import type { GroupId } from './groups.ts'
-import { STARS, boardsAt, nineStarChart, solarYearMonth, yearPeriod } from '../arts/ninestar/ninestar.ts'
-import { nineStarReading } from '../arts/ninestar/reading.ts'
-import type { NameEntry } from '../arts/numerology/names.ts'
-import { cycleLabel, label as numLabel, single as numSingle } from '../arts/numerology/numerology.ts'
-import { numerologyChart, numerologyReading } from '../arts/numerology/reading.ts'
+import { STARS, boardsAt, yearPeriod } from '../arts/ninestar/ninestar.ts'
 import { gzKo } from '../arts/saju/korean.ts'
-import { nextSamjae, sajuReading, sajuYearOf } from '../arts/saju/reading.ts'
-import { sajuChart } from '../arts/saju/chart.ts'
 import { systemText } from './systems.ts'
-import { thaiChart } from '../arts/thai/thai.ts'
-import { thaiReading } from '../arts/thai/reading.ts'
-import { cheiroPlanet, TOGETHER_WORDS, type DirEl, type TogetherWords, type WesternLink } from './togetherWords.ts'
-import type { ZwMains } from '../arts/ziwei/togetherWords.ts'
-import { vedicExtras, vedicFromChart, vedicReading } from '../arts/vedic/reading.ts'
-import { moonSigns, westernFromChart, type ElementW } from '../arts/western/western.ts'
-import { westernReading } from '../arts/western/reading.ts'
-import { themeOn } from '../arts/western/yearLordText.ts'
-import { YEAR_LORD_WORDS } from '../arts/western/yearLordWords.ts'
-import { ymdOf } from '../yearahead/dates.ts'
+import { cheiroPlanet, type DirEl, type WesternLink } from './togetherWords.ts'
 import { MAIN_STAR_TEXT } from '../arts/ziwei/texts.ts'
-import type { Reading } from '../reading/types.ts'
-import { ziweiReading } from '../arts/ziwei/reading.ts'
-import { lunarOf, mainStarsAt, ziweiChart, type ZiweiChart } from '../arts/ziwei/chart.ts'
-import { mod, type MainStar } from '../arts/ziwei/stars.ts'
-import { periodFor } from '../arts/ziwei/flow.ts'
+import { zwMains } from '../arts/ziwei/together.ts'
+import { ART_ANSWERS } from '../arts/answers.ts'
+import { Context, type Fact, type TogetherNote, type TogetherOptions } from './context.ts'
 import type { ArtId } from '../arts/types.ts'
 
-interface Fact {
-  label: string
-  value: string
-}
+export type { NoteKind } from './context.ts'
 
 interface ArtSummary {
   id: ArtId
@@ -52,24 +29,9 @@ interface ArtSummary {
   facts: Fact[]
 }
 
-export type NoteKind = 'agree' | 'differ' | 'note'
-
-interface TogetherNote {
-  kind: NoteKind
-  title: string
-  text: string
-}
-
 export interface Together {
   arts: ArtSummary[]
   notes: TogetherNote[]
-}
-
-export interface TogetherOptions {
-  today?: Date
-  personId?: string
-  /** Numerology names for this person, as the numerology page keeps them. */
-  names?: NameEntry
 }
 
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
@@ -83,204 +45,6 @@ export const ELEMENT_PALACES: Record<Element, Palace[]> = {
   Earth: ['SW', 'NE'],
   Metal: ['W', 'NW'],
   Water: ['N'],
-}
-
-/** Everything an art's summary might need, built once and only when asked for. */
-export class Context {
-  private cache = new Map<string, unknown>()
-  readonly base: ChartResult
-  readonly today: Date
-  readonly opts: TogetherOptions
-  readonly lang: Lang
-  readonly w: TogetherWords
-  constructor(base: ChartResult, today: Date, opts: TogetherOptions, lang: Lang) {
-    this.base = base
-    this.today = today
-    this.opts = opts
-    this.lang = lang
-    this.w = pick(TOGETHER_WORDS, lang)
-  }
-  private once<T>(key: string, make: () => T): T {
-    if (!this.cache.has(key)) this.cache.set(key, make())
-    return this.cache.get(key) as T
-  }
-  bazi = () => this.once('bazi', () => baziReading(this.base, undefined, this.lang))
-  strength = () => this.base.analysis.strength
-  luckNow = () =>
-    this.once('luck', () => {
-      const l = this.base.luck && stretchNow(this.base.luck, this.today)
-      if (!l) return null
-      const simple = this.base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
-      return { l, a: assessPillar(l.stem, l.branch, simple, this.strength()) }
-    })
-  ziwei = () => this.once('ziwei', () => ziweiChart(this.base))
-  ziweiNow = () =>
-    this.once('ziweiNow', () => {
-      const c = this.ziwei()
-      if (!c) return null
-      const t = this.today
-      return periodFor(c, lunarOf(t.getFullYear(), t.getMonth() + 1, t.getDate()).year)
-    })
-  kua = () => this.once('kua', () => kuaProfile(solarYearMonth(this.base.utcMillis).year, this.base.input.gender === 'female' ? 'female' : 'male'))
-  homes = () => this.once('homes', () => (this.opts.personId ? loadHomes(this.opts.personId) : []))
-  nineStar = () => this.once('ns', () => nineStarChart(this.base))
-  saju = () => this.once('saju', () => sajuChart(this.base))
-  thai = () => this.once('thai', () => thaiChart(this.base, this.today))
-  vedic = () => this.once('vedic', () => vedicFromChart(this.base))
-  vedicEx = () => this.once('vedicEx', () => vedicExtras(this.vedic(), this.today))
-  western = () =>
-    this.once('western', () => westernFromChart(this.base))
-  numerology = () => this.once('num', () => numerologyChart(this.base, this.opts.names ?? {}, this.today))
-}
-
-// ---------- One art at a time ----------
-
-const zwMains = (c: ZiweiChart, pos: number): ZwMains => {
-  const own = mainStarsAt(c, pos).map((s) => s.name as MainStar)
-  if (own.length) return { stars: own, borrowed: false }
-  return { stars: mainStarsAt(c, mod(pos + 6)).map((s) => s.name as MainStar), borrowed: true }
-}
-
-/** The everyday headline, which every reader can follow; the art's own terms stay in its reading. */
-const plainFirst = (r: Reading): string => r.plainHeadline || r.headline
-
-function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'native'> {
-  const base = x.base
-  const w = x.w
-  switch (id) {
-    case 'bazi': {
-      const s = x.strength()
-      const dm = base.dayMaster
-      const luck = x.luckNow()
-      const b = w.bazi
-      const facts: Fact[] = [
-        { label: b.dm, value: b.dmValue(dm.stem, dm.polarity, dm.element) },
-        { label: b.strength, value: b.strengthValue(s.label, s.supportPercent) },
-        { label: b.useful, value: b.usefulValue(s.favourable) },
-        { label: b.unhelpful, value: b.elements(s.unfavourable) },
-      ]
-      if (luck) facts.push({ label: b.luck, value: b.luckValue({ gz: `${luck.l.stem}${luck.l.branch}`, start: luck.l.startYear, end: luck.l.endYear + 1, verdict: luck.a.verdict }) })
-      return { headline: plainFirst(x.bazi()), facts }
-    }
-    case 'ziwei': {
-      const c = x.ziwei()
-      const z = w.ziwei
-      if (!c) return { headline: z.noTime, facts: [] }
-      const ming = c.palaces[c.ming]
-      const now = x.ziweiNow()
-      const facts: Fact[] = [
-        { label: z.life, value: z.lifeValue(`${ming.stem}${ming.branch}`, zwMains(c, c.ming)) },
-        { label: z.body, value: z.palace(c.palaces[c.body].name) },
-        { label: z.bureau, value: z.bureauValue(c.bureau) },
-      ]
-      if (now?.decade) {
-        const p = c.palaces[now.decade.pos]
-        facts.push({ label: z.decade, value: z.decadeValue({ palace: p.name, start: now.decade.start, end: now.decade.end, m: zwMains(c, p.pos) }) })
-      }
-      if (now) facts.push({ label: z.year, value: z.yearValue(`${now.yearStem}${now.yearBranch}`, c.palaces[now.year].name) })
-      return { headline: plainFirst(ziweiReading(c, x.today, x.lang)), facts }
-    }
-    case 'flyingstars': {
-      const k = x.kua()
-      const homes = x.homes()
-      const f = w.flyingstars
-      const facts: Fact[] = []
-      facts.push({ label: f.gua, value: f.guaValue(k.kua, k.group) })
-      facts.push({ label: f.good, value: f.goodValue(GOOD_MANSIONS.map((m) => ({ dir: k.dirs[m], m }))) })
-      facts.push({ label: f.avoid, value: f.avoidValue(BAD_MANSIONS.map((m) => ({ dir: k.dirs[m], m }))) })
-      for (const h of homes.slice(0, 2)) {
-        const chart = homeChart(h)
-        facts.push({ label: h.name, value: f.homeValue(chart.facing.palace, `${chart.sitting.zh}山${chart.facing.zh}向`) })
-      }
-      if (!homes.length) facts.push({ label: f.home, value: f.noHome })
-      return { headline: plainFirst(flyingStarsReading({ kua: k, homes, today: x.today }, x.lang)), facts }
-    }
-    case 'ninestar': {
-      const c = x.nineStar()
-      const n = w.ninestar
-      const yp = yearPeriod(c, boardsAt(x.today.getTime()).year)
-      const best = yp.dirs.filter((d) => d.status === 'best' || d.status === 'good').map((d) => d.palace as Palace)
-      return {
-        headline: plainFirst(nineStarReading(c, x.today, x.lang)),
-        facts: [
-          { label: n.main, value: n.starValue(c.honmei) },
-          { label: n.month, value: n.starValue(c.getsumei) },
-          { label: n.tilt, value: n.tiltValue(c.keisha ? (c.keisha as Palace) : null) },
-          { label: n.dirs(yp.solarYear), value: n.dirsValue(best) },
-        ],
-      }
-    }
-    case 'saju': {
-      const c = x.saju()
-      const k = w.saju
-      const day = c.pillars.find((p) => p.key === 'day')!
-      const s = c.base.analysis.strength.label
-      const year = sajuYearOf(x.today)
-      const cur = c.daeun && stretchNow(c.daeun, x.today)
-      const sam = nextSamjae(c, year)
-      const facts: Fact[] = [
-        { label: k.day, value: k.dayValue(day.stem, gzKo(day.stem, day.branch)) },
-        { label: k.strength, value: k.strengthValue(s, `${c.strength.ko} ${c.strength.hanja}`) },
-        { label: k.useful, value: k.usefulValue({ yongsin: c.yongsin.yongsin, method: c.yongsin.method, huisin: c.yongsin.huisin, gisin: c.yongsin.gisin, gusin: c.yongsin.gusin }) },
-      ]
-      if (cur) facts.push({ label: k.luck, value: k.luckValue({ gz: gzKo(cur.stem, cur.branch), start: cur.startYear, end: cur.endYear + 1, verdict: cur.verdict }) })
-      if (sam.length) facts.push({ label: k.samjae, value: k.samjaeValue(sam[0].year, sam[sam.length - 1].year) })
-      return { headline: plainFirst(sajuReading(c, x.today, x.lang)), facts }
-    }
-    case 'thai': {
-      const c = x.thai()
-      const t = w.thai
-      const moon = c.planets.find((p) => p.key === 'moon')
-      const facts: Fact[] = [{ label: t.born, value: t.bornValue(c.weekday.planet) }]
-      if (c.lagna) facts.push({ label: t.rising, value: t.risingValue(c.lagna.sign) })
-      if (moon) facts.push({ label: t.moon, value: t.moonValue(moon.sign, moon.nakshatra.reuk) })
-      facts.push({ label: t.maha, value: t.mahaValue(c.maha.lord.planet, c.maha.lord.start, c.maha.lord.end) })
-      facts.push({ label: t.animal, value: t.animalValue(c.animalEn, c.animal) })
-      return { headline: plainFirst(thaiReading(c, x.lang)), facts }
-    }
-    case 'vedic': {
-      const c = x.vedic()
-      const v = w.vedic
-      const ex = x.vedicEx()
-      const moon = c.grahas.find((g) => g.key === 'Moon')!
-      const at = x.today.getTime()
-      const facts: Fact[] = [
-        { label: v.lagna(c.lagnaKnown), value: v.sign(c.lagna.sign) },
-        { label: v.nak, value: v.nakValue(moon.nak, moon.sign) },
-      ]
-      if (ex.now) facts.push({ label: v.dasha, value: v.dashaValue(ex.now.maha.lord, ex.now.antar.lord, ex.now.antar.end) })
-      const ss = ex.phases.find((p) => p.kind === 'sade-sati' && p.end > at)
-      if (ss) facts.push({ label: v.sadeSati, value: ss.start <= at ? v.sadeSatiNow(ss.end) : v.sadeSatiNext(ss.start, ss.end) })
-      return { headline: plainFirst(vedicReading(c, { gender: base.input.gender, today: x.today, extras: ex }, x.lang)), facts }
-    }
-    case 'western': {
-      const c = x.western()
-      const ww = w.western
-      const p = (k: string) => c.planets.find((q) => q.key === k)!
-      const facts: Fact[] = [
-        { label: ww.sun, value: ww.sign(p('Sun').sign) },
-        { label: ww.moon, value: ww.moonValue(moonSigns(c)) },
-      ]
-      if (c.asc) facts.push({ label: ww.rising, value: ww.risingValue(c.asc.sign) })
-      if (c.chartRuler) facts.push({ label: ww.ruler, value: ww.rulerValue(c.chartRuler) })
-      const els = (Object.entries(c.elements) as [ElementW, number][]).sort((a, b) => b[1] - a[1])
-      facts.push({ label: ww.strongest, value: ww.element(els[0][0]) })
-      const yl = pick(YEAR_LORD_WORDS, x.lang)
-      const theme = themeOn(c, ymdOf(x.today.getTime()), yl)
-      if (theme) facts.push({ label: yl.fact.label, value: yl.fact.value(theme.name, theme.to) })
-      return { headline: plainFirst(westernReading(c, x.today, x.lang)), facts }
-    }
-    case 'numerology': {
-      const c = x.numerology()
-      const n = w.numerology
-      const facts: Fact[] = [{ label: n.lifePath, value: n.themed(numLabel(c.date.lifePath), numSingle(c.date.lifePath.value)) }]
-      if (c.full) facts.push({ label: n.expression, value: n.themed(numLabel(c.full.expression), numSingle(c.full.expression.value)) })
-      facts.push({ label: n.birthday, value: n.themed(numLabel(c.date.birthday), numSingle(c.date.birthday.value)) })
-      if (c.years[0]) facts.push({ label: n.year(c.years[0].year), value: n.yearValue(cycleLabel(c.years[0].py), c.years[0].py.value) })
-      facts.push({ label: n.cheiro, value: n.cheiroValue(c.chaldean.birth.birthNumber) })
-      return { headline: plainFirst(numerologyReading(c, x.lang)), facts }
-    }
-  }
 }
 
 // ---------- Where the arts in a group meet ----------
@@ -440,14 +204,17 @@ function westernNotes(x: Context): TogetherNote[] {
   return out
 }
 
-function notesFor(g: GroupId, x: Context): TogetherNote[] {
-  if (g === 'chinese') return chineseNotes(x)
-  if (g === 'japanese') return japaneseNotes(x)
-  if (g === 'korean') return koreanNotes(x)
-  if (g === 'thai') return siderealNotes(x, 'thai')
-  if (g === 'indian') return siderealNotes(x, 'vedic')
-  return westernNotes(x)
+/** Where each culture's arts meet. A culture added later brings its own, with its art (ArtAnswers.togetherNotes). */
+const NOTES: Partial<Record<GroupId, (x: Context) => TogetherNote[]>> = {
+  chinese: chineseNotes,
+  japanese: japaneseNotes,
+  korean: koreanNotes,
+  thai: (x) => siderealNotes(x, 'thai'),
+  indian: (x) => siderealNotes(x, 'vedic'),
+  western: westernNotes,
 }
+
+const notesFor = (g: GroupId, arts: readonly ArtId[], x: Context): TogetherNote[] => NOTES[g]?.(x) ?? arts.flatMap((id) => ART_ANSWERS[id]?.togetherNotes?.(x) ?? [])
 
 /** Summaries of every art in a group and the points where they meet, in the reader's language. A failing art is skipped, not fatal. */
 export function readTogether(group: GroupId, arts: ArtId[], base: ChartResult, opts: TogetherOptions = {}, lang: Lang = 'en'): Together {
@@ -456,8 +223,10 @@ export function readTogether(group: GroupId, arts: ArtId[], base: ChartResult, o
   for (const id of arts) {
     const info = systemText(id, lang)
     const native = info.native.split(' · ')[0]
+    const read = ART_ANSWERS[id]?.together
+    if (!read) continue // an art with no results for the card: its full reading is still below it
     try {
-      const s = summaryOf(id, x)
+      const s = read(x)
       out.push({ id, name: info.name, native, headline: s.headline, facts: s.facts.map((f) => ({ label: f.label, value: capital(f.value) })) })
     } catch (e) {
       out.push({ id, name: info.name, native, headline: x.w.couldNot((e as Error).message), facts: [] })
@@ -465,7 +234,7 @@ export function readTogether(group: GroupId, arts: ArtId[], base: ChartResult, o
   }
   let notes: TogetherNote[] = []
   try {
-    notes = notesFor(group, x)
+    notes = notesFor(group, arts, x)
   } catch {
     notes = []
   }

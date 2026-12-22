@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useLens } from '../../shared/lens/lens.ts'
-import { ART_BASE, ART_IDS } from '../../arts/registry.ts'
+import { ART_BASE, ORDER, noneHas } from '../../arts/registry.ts'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
 import { ART_CALENDARS } from '../../arts/calendars.ts'
 import type { ArtId, CalendarDayHook } from '../../arts/types.ts'
 import type { CultureId } from '../../arts/ids.ts'
@@ -31,7 +32,7 @@ import { pick as pickWords } from '../../i18n/lang.ts'
 import { longDate } from './longDate.ts'
 
 /** The calendars in the registry's order, each with the Calendar tab's own name for it. */
-const ARTS = ART_IDS.map((id) => ({ id, ...ART_BASE[id].names.calendar }))
+const ARTS = ORDER.calendar.map((id) => ({ id, ...ART_BASE[id].names.calendar }))
 const isArt = (v: string | null): v is ArtId => ARTS.some((a) => a.id === v)
 
 type View = 'plain' | 'arts'
@@ -59,8 +60,8 @@ export default function CalendarPage() {
   const [lang] = useLang()
   const family = familyOf(groupOfArt(art))
   // Calendars of the chosen family, culture by culture.
-  const inGroup = familyArts(family).filter(lens.has).map((id) => ARTS.find((a) => a.id === id)!)
-  const families = FAMILIES.filter((f) => familyArts(f).some(lens.has))
+  const inGroup = familyArts(family).filter(lens.has).flatMap((id) => ARTS.filter((a) => a.id === id))
+  const families = FAMILIES.filter((f) => familyArts(f).some((a) => lens.has(a) && ARTS.some((x) => x.id === a)))
   // A tapped day opens its Today-style reading under the calendar's own day
   // detail. Closing it leaves a button to open it again; tapping a day opens it.
   // Page state only: nothing new is saved.
@@ -99,6 +100,13 @@ export default function CalendarPage() {
         <PlainMonth head={heads.head} culture={culture} cultures={cultures} setCulture={setCulture} dotArts={headArts} />
       </>
     )
+  if (!Calendar || noneHas(lens.arts, 'calendar'))
+    return (
+      <>
+        {switcher}
+        <NoSlot arts={lens.arts} slot="calendar" lang={lang} />
+      </>
+    )
   return (
     <>
       {switcher}
@@ -106,7 +114,7 @@ export default function CalendarPage() {
         <div className="cal-groups">
           <span className="small muted">{pickWords(W, lang).calendarOf}</span>
           {families.map((f) => (
-            <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && pick(familyArts(f).filter(lens.has)[0])}>
+            <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && pick(familyArts(f).filter((a) => lens.has(a) && ARTS.some((x) => x.id === a))[0])}>
               {tr(f.name, lang)} <span className="small">{f.native}</span>
             </button>
           ))}

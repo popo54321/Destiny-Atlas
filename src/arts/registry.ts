@@ -16,15 +16,17 @@ import { numerology } from './numerology/index.ts'
 import { saju } from './saju/index.ts'
 import { thai } from './thai/index.ts'
 import type { ArtId } from './ids.ts'
+import type { FirstArt } from './lateArts.ts'
+import { LATE_IDS, lateArt } from './load.ts'
 import type { ArtModule } from './types.ts'
 import { vedic } from './vedic/index.ts'
 import { western } from './western/index.ts'
 import { ziwei } from './ziwei/index.ts'
 
-export { ART_BASE, ART_IDS, ORDER } from './base.ts'
+export { ART_BASE, ART_IDS, ORDER, FIRST_NINE, firstNine, hasSlot, noneHas } from './base.ts'
 
-/** Every chart art, culture by culture. Read a page's order from ORDER, not from this object. */
-export const ARTS: Record<ArtId, ArtModule> = {
+/** The first nine arts, culture by culture. */
+const FIRST: Record<FirstArt, ArtModule> = {
   bazi,
   ziwei,
   flyingstars,
@@ -35,3 +37,9 @@ export const ARTS: Record<ArtId, ArtModule> = {
   western,
   numerology,
 }
+
+/**
+ * Every chart art. Read a page's order from ORDER, not from this object. An art that loads on its own
+ * (lateArts.ts) can be read here once it has loaded, which the pages wait for (shared/arts/ArtsReady.tsx).
+ */
+export const ARTS = LATE_IDS.reduce((all, id) => Object.defineProperty(all, id, { enumerable: true, get: () => lateArt(id) }), { ...FIRST }) as Record<ArtId, ArtModule>

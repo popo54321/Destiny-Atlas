@@ -12,6 +12,7 @@ import { renderToString } from 'react-dom/server'
 import { todayEvents } from '../pages/gooddays/calendarFile.ts'
 import { combine, findDays } from '../calendar/gooddays/finder.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
+import { firstNine } from '../arts/base.ts'
 import { ART_ORDER, hm, type Place } from '../calendar/gooddays/types.ts'
 import { toIcs } from '../pages/gooddays/ics.ts'
 import { purposeById } from '../calendar/purposes.ts'
@@ -39,7 +40,7 @@ describe('golden: today', () => {
       const now = nowIn(c.place.timeZone, new Date())
       for (const lang of LANGS) {
         inLang(lang, () => {
-          const arts = findDays(ART_ORDER, { purpose, from: now.date, days: 1, person: c.person, place: c.place, daytimeOnly: c.waking, lang })[0]?.arts ?? []
+          const arts = findDays(firstNine(ART_ORDER), { purpose, from: now.date, days: 1, person: c.person, place: c.place, daytimeOnly: c.waking, lang })[0]?.arts ?? []
           const together = combinedSlots(arts, lang)
           const here = slotAt(together, now.minute)
           const next = nextGood(together, now.minute)
