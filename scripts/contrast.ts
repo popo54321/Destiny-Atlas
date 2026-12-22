@@ -358,6 +358,11 @@ async function main() {
               await audit(`${tab}, first entry`)
             }
           }
+          // The clash year (J28) and Your birthday (J29), with their folds open.
+          for (const tab of ['chong', 'birthday']) {
+            await go(tab)
+            await audit(tab)
+          }
           // The feng shui compass (J9): the find card, the typing panel (a browser here has no compass),
           // the Adjust panel, then the answer with "Why?" opened (openAll opens the folds).
           await go('compass')
