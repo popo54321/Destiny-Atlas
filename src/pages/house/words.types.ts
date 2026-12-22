@@ -6,6 +6,8 @@ import type { HouseTopic, HouseTradition } from '../../sections/house/types.ts'
 export interface HouseWords {
   title: string
   intro: string
+  /** Added to the introduction for the traditions shown only when the choice of what to see includes them. */
+  introMore: { indian: string; japanese: string }
   notice: string
   cowAlt: string
   tradition: string

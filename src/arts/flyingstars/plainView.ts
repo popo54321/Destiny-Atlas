@@ -107,7 +107,7 @@ const EN: PlainFlyingStarsView = {
   adjusted: (off) => `It points ${off}° off the middle of that direction, so a slightly adjusted chart is used.`,
   onLine: 'It sits right on the line between two directions, so measure again from a few spots.',
   measure:
-    'How to measure: stand outside the main door (or at the front of the building; for a flat, use the building’s main face or your balcony side, as your teacher prefers) and point a compass straight out, away from the house. Take a few readings away from cars and metal. The front is the side with the most light, view or activity, usually the main door side. Use the year the home was built or the year you moved in; some teachers also count again from a big renovation. Years change on about 4 February.',
+    'How to measure: stand outside the main door (in a condo, at the balcony or the largest window) and point a compass straight out, away from the house. Take a few readings away from cars and metal. The front is the side with the most light, view or activity, usually the main door side. Use the year the home was built or the year you moved in; some teachers also count again from a big renovation. Years change on about 4 February.',
   cell: {
     both: ['good for money', 'and for rest'],
     money: ['good for money', 'keep it busy'],
@@ -213,7 +213,7 @@ const TH: PlainFlyingStarsView = {
   adjusted: (off) => `ชี้ห่างจากกึ่งกลางของทิศนั้น ${off}° จึงใช้ผังที่ปรับเล็กน้อย`,
   onLine: 'ชี้อยู่บนเส้นแบ่งระหว่างสองทิศพอดี ลองวัดใหม่จากหลายๆ จุด',
   measure:
-    'วิธีวัด: ยืนนอกประตูหลัก (หรือหน้าอาคาร ถ้าเป็นคอนโดให้ใช้ด้านหน้าหลักของอาคารหรือด้านระเบียง ตามที่อาจารย์ของคุณแนะนำ) แล้วถือเข็มทิศชี้ตรงออกไปจากบ้าน วัดหลายๆ ครั้งให้ห่างจากรถและโลหะ หน้าบ้านคือด้านที่มีแสง วิว หรือคนเดินผ่านมากที่สุด มักเป็นด้านประตูหลัก ใช้ปีที่สร้างบ้านหรือปีที่ย้ายเข้า บางอาจารย์นับใหม่หลังรีโนเวตใหญ่ ปีเปลี่ยนราว 4 กุมภาพันธ์',
+    'วิธีวัด: ยืนนอกประตูหลัก (คอนโดให้ยืนที่ระเบียงหรือหน้าต่างบานใหญ่ที่สุด) แล้วถือเข็มทิศชี้ตรงออกไปจากบ้าน วัดหลายๆ ครั้งให้ห่างจากรถและโลหะ หน้าบ้านคือด้านที่มีแสง วิว หรือคนเดินผ่านมากที่สุด มักเป็นด้านประตูหลัก ใช้ปีที่สร้างบ้านหรือปีที่ย้ายเข้า บางอาจารย์นับใหม่หลังรีโนเวตใหญ่ ปีเปลี่ยนราว 4 กุมภาพันธ์',
   cell: {
     both: ['ดีเรื่องเงิน', 'และการพัก'],
     money: ['ดีเรื่องเงิน', 'ให้คึกคัก'],

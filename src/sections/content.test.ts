@@ -123,13 +123,13 @@ describe('list section data', () => {
     for (const w of PRAY_WISHES) expect(PLACES.filter((p) => p.askFor.includes(w)).length, w).toBeGreaterThanOrEqual(3)
   })
 
-  it('fills Lucky home: both traditions, every part of the home, something to do and a source to check', () => {
+  it('fills Lucky home: every tradition, every part of the home, something to do and a source to check', () => {
     expect(TIPS.length).toBeGreaterThanOrEqual(20)
-    for (const x of HOUSE_TRADITIONS) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(8)
+    // Indian Vastu and Japanese home lore (J42) are smaller, and shown only when chosen.
+    for (const x of HOUSE_TRADITIONS) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(x === 'thai' || x === 'chinese' ? 8 : 3)
     for (const x of HOUSE_TOPICS) expect(TIPS.some((t) => t.topic === x), x).toBe(true)
-    // Thai first, then Chinese, as the list shows them.
-    const firstChinese = TIPS.findIndex((t) => t.tradition === 'chinese')
-    expect(TIPS.slice(firstChinese).every((t) => t.tradition === 'chinese')).toBe(true)
+    // Tradition by tradition, in the order of the filter.
+    expect(TIPS.map((t) => HOUSE_TRADITIONS.indexOf(t.tradition))).toEqual(TIPS.map((t) => HOUSE_TRADITIONS.indexOf(t.tradition)).sort())
     for (const t of TIPS) {
       expect(t.doThis.length, t.id).toBeGreaterThan(0)
       expect(t.sources.some((s) => s.url?.startsWith('https://')), t.id).toBe(true)

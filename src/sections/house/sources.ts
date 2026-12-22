@@ -72,4 +72,20 @@ export const SRC = {
   singtaoCorners: { title: '四口之家缺西北角 丈夫病弱缺乏魄力 拆解「缺角屋」4大化解法', by: '星島頭條', url: 'https://www.stheadline.com/renovation/3599586/' },
   livingetcArrows: { title: 'This Type of Furniture Will Combat Feng Shui ‘Poison Arrows’', by: 'Livingetc', url: 'https://www.livingetc.com/us/advice/furniture-to-avoid-feng-shui-poison-arrows' },
   wikibooksFlying: { title: 'Feng Shui/Flying Star Feng Shui', by: 'Wikibooks', url: 'https://en.wikibooks.org/wiki/Feng_Shui/Flying_Star_Feng_Shui' },
+  // A condo's front, and what a renter can change (J42): the four disagree, which is why the app shows two readings
+  condoBalcony: { title: '公寓大樓風水 問與答', by: '陳文祥的五術部落格', url: 'https://arger0204.pixnet.net/blog/posts/9250987265' },
+  condoBuilding: { title: '【不動產風水4】陽宅風水坐向、房屋陽台、大門方位', by: 'Ariel Hsu的祕密花園', url: 'https://arielhsu.tw/feng-shui-4/' },
+  condoDoor: { title: '住宅坐向怎麼判斷才準？認清納氣口與門外細節', by: '董易奇命理風水網站', url: 'https://www.dongyiqi.com/course/knowledge-of-feng-shui/19166' },
+  condoLiving: { title: '【置業前要準備】揀樓時，座向真的如此重要?', by: 'Bowtie', url: 'https://www.bowtie.com.hk/blog/zh/租樓置業/買樓-座向/' },
+  // Indian Vastu (J42)
+  vastuDharma: { title: '2 BHK Flat Vastu Plan: Ideal Layout, Directions and No-Demolition Remedies', by: 'Vastu Dharma', url: 'https://vastudharma.com/2-bhk-flat-vastu-plan-layout-directions-remedies/' },
+  vastuPanchang: { title: 'Vastu Shastra for Apartments and Flats: Practical Remedies Without Demolition', by: 'Panchang Vastu', url: 'https://www.panchangvastu.com/blogs/vastu-for-apartments-english.php' },
+  vastuFlats: { title: 'Vastu Remedies for Apartments & Flats (Easy Fixes)', by: 'vastushastra.in', url: 'https://vastushastra.in/vastu-remedies-apartment-flats/' },
+  vastuRent: { title: 'Vastu for Rented Flats: Practical Fixes for Tenants', by: 'Aaditya Interior', url: 'https://www.aadityainterior.com/blog/vastu-for-rented-flats-and-tenants' },
+  // Japanese home lore (J42)
+  kimonAthome: { title: '鬼門や裏鬼門とは？風水的によい間取りは？対策方法まで解説', by: 'アットホーム', url: 'https://www.athome.co.jp/contents/interior-style/kimon/' },
+  kimonLivable: { title: '鬼門・裏鬼門とは？意味や方角、対処法を解説', by: '東急リバブル Lnote', url: 'https://www.livable.co.jp/l-note/life/g21039/' },
+  kimonConcierge: { title: '鬼門・裏鬼門とは？なぜ嫌われる？避けるべき方角の調べ方と対策', by: '家相コンシェルジュ', url: 'https://kasou-concierge.info/kimon-urakimon/' },
+  kimonPolaris: { title: '【家相・風水】トイレのNGと方角', by: 'ポラリス・ハウジングサービス', url: 'https://polaris-hs.jp/kaiteki/kaso_toilet.html' },
+  kimonShikishima: { title: '住宅における鬼門って何？またその対策とは？', by: '敷島住宅の分譲ブログ', url: 'https://shikishima-town.com/blog/word-kimon' },
 } satisfies Record<string, Source>

@@ -166,4 +166,26 @@ describe('the feng shui compass page', () => {
     click('Use the compass')
     expect(go).toHaveBeenCalledWith('compass')
   })
+
+  it('measures a condo from its balcony and saves it as one (J42)', () => {
+    show(<CompassPage tabs={[]} go={() => {}} win={{} as CompassWindow} />)
+    click('Adjust')
+    click('Condo or flat')
+    expect(text()).toContain('Stand at the balcony or the largest window')
+    click('Type the direction in')
+    click('Use this direction')
+    expect(text()).toContain('Your condo faces south')
+    click('Save to my homes')
+    expect(JSON.parse(localStorage.getItem('bazi.flyingstars.homes.v1')!).po[0].kind).toBe('condo')
+  })
+
+  it('shows Vastu and Japanese tips on Lucky home only when chosen (J42)', () => {
+    show(<HousePage tabs={[]} go={() => {}} />, 'en', 'culture:chinese')
+    expect(text()).not.toMatch(/Vastu|Japanese home lore/)
+    act(() => root!.unmount())
+    box.remove()
+    show(<HousePage tabs={[]} go={() => {}} />, 'en', 'culture:indian')
+    expect(text()).toContain('A kitchen in the south-east')
+    expect(text()).not.toContain('Japanese home lore')
+  })
 })
