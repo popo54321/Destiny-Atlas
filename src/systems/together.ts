@@ -11,7 +11,7 @@ import { BAD_MANSIONS, GOOD_MANSIONS, kuaProfile, type Palace } from '../arts/fl
 import { homeChart, loadHomes } from '../arts/flyingstars/home.ts'
 import { chartSummary, flyingStarsReading } from '../arts/flyingstars/reading.ts'
 import type { GroupId } from './groups.ts'
-import { STARS, nineStarChart, solarYearMonth, yearPeriod } from '../arts/ninestar/ninestar.ts'
+import { STARS, boardsAt, nineStarChart, solarYearMonth, yearPeriod } from '../arts/ninestar/ninestar.ts'
 import { nineStarReading } from '../arts/ninestar/reading.ts'
 import type { NameEntry } from '../arts/numerology/names.ts'
 import { cycleLabel, label as numLabel } from '../arts/numerology/numerology.ts'
@@ -190,7 +190,7 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
     case 'ninestar': {
       const c = x.nineStar()
       const n = w.ninestar
-      const yp = yearPeriod(c, solarYearMonth(x.today.getTime()).year)
+      const yp = yearPeriod(c, boardsAt(x.today.getTime()).year)
       const best = yp.dirs.filter((d) => d.status === 'best' || d.status === 'good').map((d) => d.palace as Palace)
       return {
         headline: nineStarReading(c, x.today, x.lang).headline,
@@ -351,7 +351,7 @@ function japaneseNotes(x: Context): TogetherNote[] {
   })
   const k = x.kua()
   if (k) {
-    const yp = yearPeriod(c, solarYearMonth(x.today.getTime()).year)
+    const yp = yearPeriod(c, boardsAt(x.today.getTime()).year)
     const nsGood = yp.dirs.filter((d) => d.status === 'best' || d.status === 'good').map((d) => d.palace as Palace)
     const guaGood = GOOD_MANSIONS.map((m) => k.dirs[m])
     const both = nsGood.filter((p) => guaGood.includes(p))

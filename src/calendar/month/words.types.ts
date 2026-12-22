@@ -31,7 +31,11 @@ export interface MonthGridWords {
 
   // Japanese
   rokuyo: (word: string, text: string) => string
-  jaOld: (month: number, day: number) => string
+  jaOld: (month: number, day: number, leap: boolean) => string
+  /** A day officer's line: what the old almanac says the day is for. */
+  jaOfficer: (text: string) => string
+  /** What the kanji and the small labels on the Japanese grid mean, above the list of them. */
+  jaKey: string
 
   // Hindu calendar
   inShort: (waxing: boolean, day: number) => string
