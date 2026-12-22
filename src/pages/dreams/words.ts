@@ -4,13 +4,13 @@ import { TH } from './words.th.ts'
 
 const EN: DreamsWords = {
   title: 'Dream meanings',
-  intro: 'Type what you dreamt about, or pick a group, and see what three old dream books say it means: the Thai books, the Chinese Duke of Zhou’s dream book and an American dream book from 1901. The Thai books also give lucky numbers for each dream.',
+  intro: 'Type what you dreamt about, or pick a group, and see what three kinds of dream book say it means: the Thai books, the Chinese Duke of Zhou’s dream book and an American dream book from 1901. The Thai books also give lucky numbers for each dream.',
   notice: 'Dream books are beliefs, not facts. A dream cannot tell what will happen, so treat these readings as fun and as food for thought, never as a warning.',
   cowAlt: 'The cow, dreaming of the moon and stars',
   search: 'What did you dream about?',
-  searchHint: 'For example: snake, teeth, water, ช้าง',
+  searchHint: 'For example: snake, teeth, my ex',
   theme: 'Group',
-  themes: { animals: 'Animals', people: 'People and life events', body: 'Your body', spirit: 'Monks, temples and spirits', home: 'Home and things', nature: 'Water, fire and the sky', money: 'Money and luck' },
+  themes: { animals: 'Animals', people: 'People and life events', danger: 'Danger and being chased', travel: 'Getting around', body: 'Your body', spirit: 'Monks, temples and spirits', home: 'Home and things', nature: 'Water, fire and the sky', money: 'Money and luck' },
   booksTitle: 'Where the meanings come from',
   books: {
     thai: 'Thai dream books (ตำราทำนายฝัน): what each dream means, and lucky numbers people use for the lottery. Different books and websites give different numbers, so the page names where each set comes from.',
@@ -29,6 +29,13 @@ const EN: DreamsWords = {
   from: 'From',
   originalLines: 'The book’s own lines',
   notInBook: 'This book says nothing about this dream.',
+  care: {
+    title: 'No fortune is told from this dream',
+    text: 'A dream like this can shake you, and it says nothing about what will happen. If it touches something real, or it stays with you, please talk to someone you trust or to a person who is there to listen.',
+    mind: 'Call 1323 (Thailand, mental health)',
+    abuse: 'Call 1300 (Thailand, abuse and family trouble)',
+    elsewhere: 'Find a helpline in your country',
+  },
   beliefNote: 'These are what the books say people believe. A dream cannot tell what will happen.',
 }
 

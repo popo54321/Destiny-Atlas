@@ -1,7 +1,8 @@
 // Dream meanings (ทำนายฝัน, ROADMAP J4): type or pick what you dreamt, and read
 // what the Thai dream books, the Chinese Duke of Zhou's dream book and Miller's
 // Western dream book (1901) say, with the Thai lucky numbers and where each set
-// comes from. The data is in src/sections/dreams/data.ts.
+// comes from. The search (ROADMAP J31) takes a word or a whole sentence; see filters.ts.
+// The data is in src/sections/dreams/data.ts.
 import { useState, type ReactNode } from 'react'
 import type { CultureId } from '../../arts/ids.ts'
 import { getLensState, lensCultures } from '../../shared/lens/lens.ts'
@@ -9,11 +10,12 @@ import { LENS_WORDS } from '../../shared/lens/words.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
+import { COMMON_DREAMS, DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
 import { DREAM_THEMES, type Dream, type DreamTheme } from '../../sections/dreams/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
-import { filterDreams } from './filters.ts'
+import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources } from '../shelf/Shelf.tsx'
+import { SHELF_WORDS } from '../shelf/words.ts'
+import { searchDreams } from './filters.ts'
 import { DREAMS_WORDS } from './words.ts'
 import './dreams.css'
 
@@ -146,10 +148,27 @@ function About() {
   )
 }
 
+/** In place of a reading, when the dream is about being hurt or wanting to die: a kind word and who to call. */
+function Care() {
+  const w = useWords(DREAMS_WORDS).care
+  return (
+    <section className="dream-care card shelf-care">
+      <h3>{w.title}</h3>
+      <p>{w.text}</p>
+      <div className="dream-calls">
+        <a className="btn" href="tel:1323">{w.mind}</a>
+        <a className="btn" href="tel:1300">{w.abuse}</a>
+        <a className="btn secondary" href="https://findahelpline.com/" target="_blank" rel="noreferrer">{w.elsewhere}</a>
+      </div>
+    </section>
+  )
+}
+
 export default function DreamsPage() {
   usePageArt(null)
   const [lang] = useLang()
   const w = useWords(DREAMS_WORDS)
+  const shelf = useWords(SHELF_WORDS)
   const t = (b: Both) => pick(b, lang)
   const [query, setQuery] = useState('')
   const [theme, setTheme] = useState<DreamTheme | null>(null)
@@ -166,23 +185,30 @@ export default function DreamsPage() {
       </div>
     )
 
-  const found = filterDreams(DREAMS, query, theme)
+  const { found: all, meant, near, care } = searchDreams(DREAMS, query)
+  const inTheme = all.filter((d) => !theme || d.theme === theme)
+  // A group left on must not hide the one dream someone typed the name of.
+  const outside = !inTheme.length && all.length > 0
+  const found = outside ? all : inTheme
+  const reset = () => { setQuery(''); setTheme(null) }
+  const offers = (near.length ? near : COMMON_DREAMS.slice(0, 8).flatMap((id) => DREAMS.filter((d) => d.id === id))).map((d) => ({ id: d.id, label: `${d.icon} ${t(d.names)}` }))
   return (
     <div className="shelf-page dreams-page">
       <ShelfIntro pose="dream" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="shelf-filters dream-filters">
-        <label className="shelf-filter dream-search">
-          <span className="small muted">{w.search}</span>
-          <input type="search" value={query} placeholder={w.searchHint} onChange={(e) => setQuery(e.target.value)} />
-        </label>
+        <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
       </div>
       {/* The kind of dream sits behind Adjust (ROADMAP J20); the search box stays in view. */}
       <ShelfAdjust shown={found.length} total={DREAMS.length} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
         <Picker label={w.theme} options={DREAM_THEMES.map((id) => ({ id, label: w.themes[id] }))} value={theme} onChange={setTheme} />
       </ShelfAdjust>
-      <ShelfList pose="dream" total={DREAMS.length} shown={found.length} onReset={() => { setQuery(''); setTheme(null) }}>
+      {meant && <ShelfNote>{shelf.didYouMean(meant.join(' '))}</ShelfNote>}
+      {outside && <ShelfNote>{shelf.outsideFilter}</ShelfNote>}
+      {care && <Care />}
+      {!care && !found.length && query.trim() && <ShelfNotFound query={query} near={near.length > 0} offers={offers} onOpen={show} onReset={reset} />}
+      {found.length > 0 && <ShelfList pose="dream" total={DREAMS.length} shown={found.length} onReset={reset}>
         {found.map((d) => (
           <ShelfCard
             key={d.id}
@@ -193,7 +219,7 @@ export default function DreamsPage() {
             onOpen={() => show(d.id)}
           />
         ))}
-      </ShelfList>
+      </ShelfList>}
       <About />
     </div>
   )

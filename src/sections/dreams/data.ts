@@ -3,19 +3,24 @@
 // say each dream means, with the Thai lucky numbers. The Chinese lines are copied
 // word for word from Wikisource and Miller's entries were read in the Project
 // Gutenberg text; each Thai page was opened while writing, and each set of
-// numbers names the page it comes from. Built from the research notes in one go;
-// edit it by hand from now on.
+// numbers names the page it comes from. The dreams added in J31 are in more/.
 import type { Dream, DreamTiming } from './types.ts'
 import { MILLER, ZHOU } from './sources.ts'
+import { ANIMAL_DREAMS } from './more/animals.ts'
+import { DANGER_DREAMS } from './more/danger.ts'
+import { PEOPLE_DREAMS } from './more/people.ts'
+import { THING_DREAMS } from './more/things.ts'
+import { TRAVEL_DREAMS } from './more/travel.ts'
+import { THAIRATH_15, WONGNAI } from './thaiPages.ts'
 
 /** In groups: animals, the body, people, spirits, money, nature and the home. */
-export const DREAMS: readonly Dream[] = [
+const FIRST_DREAMS: readonly Dream[] = [
   {
     id: 'snake',
     theme: 'animals',
     icon: '🐍',
     names: { en: 'Snake', th: 'งู', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '蛇' }] },
-    keywords: ['snakes', 'serpent', 'python', 'cobra', 'อสรพิษ', 'งูเหลือม', 'งูกัด', 'snake bite'],
+    keywords: ['snakes', 'serpent', 'python', 'cobra', 'viper', 'อสรพิษ', 'งูเหลือม', 'งูกัด', 'งูรัด', 'งูเห่า', 'งูจงอาง', 'งูไล่', 'งูเขียว', 'งูหลาม', 'งูเข้าบ้าน', 'snake bite', 'snake chasing'],
     thai: {
       says: { en: 'The best-known Thai dream: a snake means you will meet your partner, and a snake coiling round you means love is close. A big snake means someone senior will back you. A bite is read as a warning to watch out for people who mean harm.', th: 'ฝันยอดนิยมของคนไทย ฝันเห็นงูว่าจะได้เจอเนื้อคู่ งูรัดหรืองูพันตัวว่าความรักใกล้เข้ามา งูใหญ่ว่าจะมีผู้ใหญ่อุปถัมภ์ ส่วนถูกงูกัดให้ระวังคนคิดร้าย' },
       numbers: [{ digits: ['5', '6', '45', '56', '65', '98', '459', '559', '566', '568', '658'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['5', '6', '9', '56', '66', '559', '569'], from: { en: 'PPTV', th: 'พีพีทีวี' } }],
@@ -87,7 +92,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'animals',
     icon: '🐕',
     names: { en: 'Dog', th: 'หมา', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '犬' }] },
-    keywords: ['dogs', 'puppy', 'สุนัข', 'ลูกหมา', 'หมากัด', 'dog bite'],
+    keywords: ['dogs', 'puppy', 'สุนัข', 'ลูกหมา', 'หมากัด', 'หมาไล่', 'หมาดำ', 'หมาตาย', 'dog bite'],
     thai: {
       says: { en: 'Mixed. Being bitten means someone close may cause you worry; a dog licking your feet means a rival becomes a friend.', th: 'มีทั้งดีและร้าย ถูกหมากัดให้ระวังคนใกล้ตัวนำเรื่องทุกข์ใจมาให้ หมาเลียแข้งเลียขาว่าศัตรูจะกลายเป็นมิตร' },
       numbers: [{ digits: ['2', '5', '8'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['90', '29', '490', '029', '267'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -105,7 +110,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'animals',
     icon: '🐈',
     names: { en: 'Cat', th: 'แมว', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '貓' }] },
-    keywords: ['cats', 'kitten', 'ลูกแมว'],
+    keywords: ['cats', 'kitten', 'black cat', 'ลูกแมว', 'แมวดำ', 'แมวกัด'],
     thai: {
       says: { en: 'A gentle warning. A black cat is read as a spell of bad luck; other pages say to look after your things and your words.', th: 'เตือนเบาๆ แมวดำว่าจะมีเคราะห์ บางแหล่งว่าให้ระวังทรัพย์สินและคำพูด' },
       numbers: [{ digits: ['4', '9', '1'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['5', '8', '58', '95', '249', '823'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -177,7 +182,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'animals',
     icon: '🐦',
     names: { en: 'Bird', th: 'นก', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '鳥' }] },
-    keywords: ['birds', 'นกบิน', 'flying bird'],
+    keywords: ['birds', 'นกบิน', 'flying bird', 'crow', 'owl', 'parrot', 'pigeon', 'peacock', 'eagle', 'duck', 'อีกา', 'นกฮูก', 'นกยูง', 'เป็ด', 'นกแก้ว', 'นกพิราบ', 'นกอินทรี'],
     thai: {
       says: { en: 'Good. Luck at work, and luck from animals.', th: 'ดี จะมีโชคเรื่องงาน และโชคจากสัตว์' },
       numbers: [{ digits: ['8', '6', '4'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -287,7 +292,7 @@ export const DREAMS: readonly Dream[] = [
       lines: ['白鼠引路人提攜', '鼠咬人衣所求得'],
     },
     western: { says: { en: 'A warning about neighbours or friends who are not honest; catching or killing the rat means you win.', th: 'เตือนเรื่องเพื่อนบ้านหรือเพื่อนที่ไม่ซื่อ ถ้าจับหรือฆ่าหนูได้ว่าจะชนะ' } },
-    calm: { en: 'Mixed: a white rat is lucky everywhere, a plain rat is a nudge to keep the peace at home.', th: 'มีทั้งดีและร้าย หนูขาวว่าดีทุกตำรา หนูธรรมดาเตือนให้รักษาความสงบในบ้าน' },
+    calm: { en: 'Mixed: a white rat is lucky in the Thai and Chinese books, a plain rat is a nudge to keep the peace at home.', th: 'มีทั้งดีและร้าย หนูขาวว่าดีทั้งตำราไทยและจีน หนูธรรมดาเตือนให้รักษาความสงบในบ้าน' },
     sources: [{ title: 'ฝันเห็นหนู ทำนายฝันแม่นๆ จะได้โชคหรือไม่ ตีความหมายพร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2418622' }, ZHOU, MILLER],
   },
   {
@@ -327,7 +332,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'animals',
     icon: '🐝',
     names: { en: 'Bees', th: 'ผึ้ง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '蜂' }] },
-    keywords: ['bee', 'wasp', 'ต่อ', 'แตน', 'ผึ้งต่อย'],
+    keywords: ['bee', 'wasp', 'hornet', 'ตัวต่อ', 'แตน', 'ผึ้งต่อย', 'รังผึ้ง', 'honey', 'น้ำผึ้ง'],
     thai: {
       says: { en: 'You will be popular, and single people will have admirers; couples should mind their hearts, and everyone should check paperwork.', th: 'จะเนื้อหอม คนโสดมีคนเข้ามาให้เลือก คนมีคู่ให้ระวังรักซ้อน และระวังผิดพลาดเรื่องเอกสาร' },
       numbers: [{ digits: ['5', '0', '054'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -348,7 +353,7 @@ export const DREAMS: readonly Dream[] = [
     keywords: ['lizard', 'gecko', 'ตุ๊กแก', 'จิ้งจก', 'กิ้งก่า'],
     thai: {
       says: { en: 'Good. A little lottery luck, and good news at work from a colleague or the boss.', th: 'ดี มีโชคจากการเสี่ยงโชค และข่าวดีเรื่องงานจากเพื่อนร่วมงานหรือหัวหน้า' },
-      numbers: [{ digits: ['1', '7', '149'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
+      numbers: [{ digits: ['1', '4', '7', '9'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
     },
     western: { says: { en: 'A warning about people who work against you; killing the lizard means you win back what you lost.', th: 'เตือนเรื่องคนที่คิดร้าย ถ้าฆ่ามันได้ว่าจะได้สิ่งที่เสียไปคืน' } },
     calm: { en: 'Thai books call it lucky; Miller is warier. Enjoy the Thai reading.', th: 'ตำราไทยว่าดี มิลเลอร์ไม่ค่อยไว้ใจ อ่านแบบไทยไว้ให้สบายใจ' },
@@ -359,9 +364,9 @@ export const DREAMS: readonly Dream[] = [
     theme: 'body',
     icon: '🦷',
     names: { en: 'Teeth falling out', th: 'ฟันหัก ฟันหลุด', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '齒落' }] },
-    keywords: ['tooth', 'teeth', 'ฟัน', 'ฟันร่วง', 'ฟันโยก', 'losing teeth'],
+    keywords: ['tooth', 'teeth', 'ฟัน', 'ฟันร่วง', 'ฟันหลุด', 'ฟันหัก', 'ฟันโยก', 'ฟันแตก', 'ถอนฟัน', 'ฟันผุ', 'losing teeth', 'tooth fell out', 'teeth falling out', 'broken tooth', 'dentist'],
     thai: {
-      says: { en: 'Thai books read it as a nudge to look after loved ones, older relatives above all, and some say to make merit. Upper teeth stand for the father’s side, lower teeth for the mother’s.', th: 'ตำราไทยถือเป็นการเตือนให้ดูแลคนที่รัก โดยเฉพาะผู้ใหญ่ในบ้าน บางแหล่งแนะให้ทำบุญ ฟันบนหมายถึงฝ่ายพ่อ ฟันล่างหมายถึงฝ่ายแม่' },
+      says: { en: 'The old Thai saying is a sad one: you may lose an older relative. People answer it by making merit and looking after the elders at home. Upper teeth stand for the father’s side, lower teeth for the mother’s.', th: 'คนไทยโบราณว่าเป็นฝันไม่ดี อาจเสียญาติผู้ใหญ่ คนที่ฝันจึงมักไปไหว้พระทำบุญและดูแลผู้ใหญ่ในบ้านให้ดี ฟันบนหมายถึงฝ่ายพ่อ ฟันล่างหมายถึงฝ่ายแม่' },
       numbers: [{ digits: ['30', '37', '42', '50', '67', '170', '223', '419', '553', '838'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
     },
     chinese: {
@@ -369,15 +374,15 @@ export const DREAMS: readonly Dream[] = [
       lines: ['齒自落者父母凶', '齒落更生子孫興'],
     },
     western: { says: { en: 'A warning. Miller reads lost or loose teeth as worries and bad news, and urges you to look after your affairs and your health.', th: 'เป็นคำเตือน มิลเลอร์ว่าฟันหลุดหรือฟันโยกหมายถึงเรื่องกังวลและข่าวไม่ดี ให้ดูแลงานและสุขภาพให้ดี' } },
-    calm: { en: 'One of the most common dreams people have. The books treat it as a reminder to care for your family and your health, and the Chinese book adds that new teeth mean a growing family.', th: 'เป็นฝันที่คนฝันกันบ่อยที่สุดแบบหนึ่ง ตำราถือเป็นการเตือนให้ดูแลครอบครัวและสุขภาพ ตำราจีนยังบอกว่าฟันงอกใหม่หมายถึงลูกหลานเจริญ' },
-    sources: [{ title: 'ทำนายฝัน ฝันว่าฟันหลุด ฟันแตกหัก ฟันหลุดบนล่างกี่ซี่ หมายถึงอะไร เลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2793889' }, { title: 'ทำนายฝันว่าฟันหลุด ฟันหัก ฟันแตก จะเสียของรักจริงหรือไม่?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2111671' }, ZHOU, MILLER],
+    calm: { en: 'Many people have this dream and nothing happens afterwards: a dream can’t foretell a death. If it bothers you, call your parents or grandparents. In the Chinese book, teeth growing back mean a growing family.', th: 'คนฝันแบบนี้กันเยอะ ฝันแล้วก็ไม่มีอะไรเกิดขึ้น ความฝันบอกล่วงหน้าไม่ได้ว่าใครจะเป็นอะไร ถ้าไม่สบายใจ โทรหาพ่อแม่ปู่ย่าตายายสักหน่อย ตำราจีนยังบอกว่าฟันงอกใหม่หมายถึงลูกหลานเจริญ' },
+    sources: [{ title: 'ทำนายฝัน ฝันว่าฟันหลุด ฟันแตกหัก ฟันหลุดบนล่างกี่ซี่ หมายถึงอะไร เลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2793889' }, { title: 'ทำนายฝันว่าฟันหลุด ฟันหัก ฟันแตก จะเสียของรักจริงหรือไม่?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2111671' }, THAIRATH_15, ZHOU, MILLER],
   },
   {
     id: 'hair',
     theme: 'body',
     icon: '💇',
     names: { en: 'Hair cut or falling out', th: 'ตัดผม ผมร่วง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '髮' }] },
-    keywords: ['haircut', 'bald', 'hair loss', 'ผม', 'โกนหัว', 'ผมหงอก'],
+    keywords: ['haircut', 'hair', 'bald', 'hair loss', 'shave head', 'long hair', 'grey hair', 'ผม', 'ผมร่วง', 'ตัดผม', 'โกนหัว', 'โกนผม', 'หัวล้าน', 'ผมหงอก', 'ผมยาว', 'เส้นผม', 'ย้อมผม'],
     thai: {
       says: { en: 'Good. Cutting your hair short means life gets better, in work and in love.', th: 'ดี ฝันว่าตัดผมสั้นว่าชีวิตจะดีขึ้น ทั้งงานและความรัก' },
       numbers: [{ digits: ['39', '31', '391'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['0', '4', '8', '01', '42', '44', '83', '732'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -387,7 +392,7 @@ export const DREAMS: readonly Dream[] = [
       lines: ['頭禿髮落皆凶事', '剃頭剪髮家內凶'],
     },
     western: { says: { en: 'Depends. Neat, combed hair means things get better; grey hair or thinning hair mean worry.', th: 'ขึ้นอยู่กับผม ผมหวีเรียบร้อยว่าจะดีขึ้น ผมหงอกหรือผมบางว่าจะมีเรื่องกังวล' } },
-    calm: { en: 'The books disagree: Thai pages say a short haircut makes life better, the Chinese book is wary of losing hair. Neat hair is good in every book.', th: 'ตำราไม่ตรงกัน ฝั่งไทยว่าตัดผมสั้นชีวิตดีขึ้น ตำราจีนไม่ชอบผมร่วง แต่ผมเรียบร้อยดีทุกตำรา' },
+    calm: { en: 'The books disagree. Thai pages say a short haircut makes life better, the Chinese book is wary of losing hair. Miller likes hair that is neat and combed.', th: 'ตำราไม่ตรงกัน ฝั่งไทยว่าตัดผมสั้นชีวิตดีขึ้น ตำราจีนไม่ชอบผมร่วง ส่วนมิลเลอร์ว่าผมหวีเรียบร้อยถึงจะดี' },
     sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
   },
   {
@@ -413,7 +418,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'body',
     icon: '🫣',
     names: { en: 'Being naked', th: 'เปลือยกาย', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '裸體' }] },
-    keywords: ['nude', 'no clothes', 'แก้ผ้า', 'ไม่ใส่เสื้อผ้า'],
+    keywords: ['nude', 'no clothes', 'naked', 'underwear', 'แก้ผ้า', 'โป๊', 'ล่อนจ้อน', 'ไม่ใส่เสื้อผ้า', 'ไม่ได้ใส่เสื้อผ้า', 'เปลือย', 'โป๊เปลือย'],
     thai: {
       says: { en: 'Mixed. A good start to new work, but progress takes time and money may be tight for a while.', th: 'มีทั้งดีและร้าย เริ่มงานใหม่ได้ดีแต่ต้องใช้เวลากว่าจะก้าวหน้า และเงินอาจตึงมือสักพัก' },
       numbers: [{ digits: ['03', '13', '46', '56', '79', '013', '250', '311', '503', '630'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -431,7 +436,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'people',
     icon: '🤰',
     names: { en: 'Being pregnant', th: 'ตั้งท้อง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '孕' }] },
-    keywords: ['pregnancy', 'ท้อง', 'ตั้งครรภ์', 'มีลูก'],
+    keywords: ['pregnancy', 'pregnant', 'expecting', 'ท้อง', 'ตั้งครรภ์', 'ตั้งท้อง', 'ท้องแก่', 'คนท้อง'],
     thai: {
       says: { en: 'Thai pages give lucky numbers for it, usually with a 0. One says someone will bring you luck and travel will go smoothly, but not to take money risks yet.', th: 'มีเลขให้ มักมีเลขศูนย์ด้วย แหล่งหนึ่งว่าจะมีคนนำโชคมาให้และเดินทางราบรื่น แต่ยังไม่ควรลงทุนเสี่ยง' },
       numbers: [{ digits: ['01', '10', '20', '02'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['0', '1', '2', '4', '5', '9', '09', '490'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -440,8 +445,8 @@ export const DREAMS: readonly Dream[] = [
       says: { en: 'Mixed. Holding hands on a bridge, or carrying something up a hill, means a pregnancy; but dreaming your wife is pregnant is read as a secret affair.', th: 'มีทั้งดีและร้าย จูงมือกันขึ้นสะพานหรืออุ้มของขึ้นเขาว่าจะตั้งครรภ์ แต่ฝันว่าภรรยาท้องว่ามีเรื่องลับๆ' },
       lines: ['攜手上橋妻有孕', '抱物上山孕貴子', '妻有孕主外私情'],
     },
-    western: { says: { en: 'If you really are pregnant, the dream means a safe birth and a quick recovery.', th: 'ถ้าตั้งท้องอยู่จริง ว่าจะคลอดง่ายและฟื้นตัวเร็ว' } },
-    calm: { en: 'A dream about something new growing: luck brought by others and plans taking shape.', th: 'เป็นฝันถึงสิ่งใหม่ที่กำลังเติบโต มีคนนำโชคมาให้ และแผนต่างๆ เริ่มเป็นรูปร่าง' },
+    western: { says: { en: 'If you really are pregnant, it means a safe birth and a quick recovery. For anyone else Miller is gloomy: unhappiness at home, or gossip.', th: 'ถ้าตั้งท้องอยู่จริง ว่าจะคลอดปลอดภัยและฟื้นตัวเร็ว ถ้าไม่ได้ท้อง มิลเลอร์ออกไปทางร้าย ว่าจะไม่มีความสุขในบ้านหรือโดนนินทา' } },
+    calm: { en: 'The Thai pages see luck and new things growing, and Miller’s gloom is a hundred years old. The dream is not a pregnancy test.', th: 'ตำราไทยว่าจะมีคนนำโชคมาให้ คำทำนายแง่ร้ายของมิลเลอร์เขียนไว้เกินร้อยปีแล้ว ฝันแบบนี้ไม่ได้แปลว่าท้องจริง' },
     sources: [{ title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
   },
   {
@@ -449,25 +454,25 @@ export const DREAMS: readonly Dream[] = [
     theme: 'people',
     icon: '👶',
     names: { en: 'Baby', th: 'เด็กทารก', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '小兒' }] },
-    keywords: ['babies', 'infant', 'child', 'ลูก', 'เด็ก', 'ทารก'],
+    keywords: ['babies', 'infant', 'child', 'children', 'kid', 'newborn', 'son', 'daughter', 'ลูก', 'เด็ก', 'ทารก', 'ลูกสาว', 'ลูกชาย', 'เด็กเล็ก', 'เลี้ยงเด็ก', 'อุ้มเด็ก'],
     thai: {
-      says: { en: 'A good time to buy or grow a business, but avoid rash moves and quarrels with people close to you.', th: 'เป็นช่วงดีที่จะซื้อของหรือขยายกิจการ แต่อย่าใจร้อนและระวังขัดใจกับคนใกล้ตัว' },
-      numbers: [{ digits: ['0', '15', '32', '90', '94', '45', '69', '885', '054'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
+      says: { en: 'Good. Happiness, luck, a fresh start and a warm family. Another list says money is coming, or a child of your own before long.', th: 'ดี จะมีความสุข โชคดี ได้เริ่มต้นใหม่ และครอบครัวอบอุ่น อีกหน้าหนึ่งว่าจะได้ลาภเรื่องเงินหรือได้ลูกในเร็ววัน' },
+      numbers: [{ digits: ['1', '9', '19', '91'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['17', '13', '33', '317', '311', '513'], from: { en: 'Wongnai', th: 'วงใน' } }],
     },
     chinese: {
-      says: { en: 'Holding a small child is read as gossip and arguments.', th: 'อุ้มเด็กเล็กว่าจะมีปากเสียง' },
-      lines: ['抱小兒女主口舌'],
+      says: { en: 'Mixed. A newborn, boy or girl, is very lucky. Holding a small child is read as gossip and arguments.', th: 'มีทั้งดีและร้าย เด็กแรกเกิดไม่ว่าชายหรือหญิงว่าโชคดีมาก อุ้มเด็กเล็กว่าจะมีปากเสียง' },
+      lines: ['新生男女主大吉', '抱小兒女主口舌'],
     },
     western: { says: { en: 'A bright, clean baby means love returned and good friends; a crying baby means worry and let-downs.', th: 'ทารกหน้าใสสะอาดว่าจะสมหวังในความรักและมีเพื่อนดี ทารกร้องไห้ว่าจะมีเรื่องกังวลและผิดหวัง' } },
-    calm: { en: 'A dream about fresh starts: a good time for new plans, kept calm and steady.', th: 'เป็นฝันของการเริ่มต้นใหม่ เหมาะกับแผนใหม่ๆ แต่ให้ค่อยเป็นค่อยไป' },
-    sources: [{ title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    calm: { en: 'A happy dream about fresh starts. It doesn’t mean a real baby is on the way.', th: 'เป็นฝันดี ได้เริ่มต้นใหม่ ไม่ได้แปลว่าจะมีลูกจริงๆ' },
+    sources: [{ title: 'ฝันแบบนี้มีลุ้น! 10 คำทำนายฝัน มีเกณฑ์ถูกรางวัลที่ 1 พร้อมเลขนำโชคจากความฝัน', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/dream/2898994' }, WONGNAI, ZHOU, MILLER],
   },
   {
     id: 'wedding',
     theme: 'people',
     icon: '💍',
     names: { en: 'Wedding', th: 'แต่งงาน', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '嫁娶' }] },
-    keywords: ['marriage', 'married', 'bride', 'งานแต่ง', 'เจ้าสาว', 'เจ้าบ่าว'],
+    keywords: ['marriage', 'married', 'marry', 'bride', 'groom', 'engaged', 'proposal', 'wedding dress', 'งานแต่ง', 'งานแต่งงาน', 'เจ้าสาว', 'เจ้าบ่าว', 'ชุดเจ้าสาว', 'ขอแต่งงาน', 'หมั้น'],
     thai: {
       says: { en: 'Good for love, but hold back on money: keep some cash and wait before investing.', th: 'ดีเรื่องความรัก แต่เรื่องเงินให้ระวัง เก็บเงินสดไว้ อย่าเพิ่งลงทุน' },
       numbers: [{ digits: ['2', '4', '6', '5'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -477,7 +482,7 @@ export const DREAMS: readonly Dream[] = [
       lines: ['見嫁娶及孝主凶'],
     },
     western: { says: { en: 'Mostly a warning of a let-down. For a young woman a proper, approved marriage means she will rise in others’ eyes.', th: 'ส่วนใหญ่เตือนว่าจะผิดหวัง แต่ถ้าหญิงสาวฝันว่าได้แต่งงานถูกต้องตามประเพณี ว่าคนจะยกย่อง' } },
-    calm: { en: 'Good for love in Thai belief; the books add a word of care about money.', th: 'ตำราไทยว่าดีเรื่องความรัก แต่ทุกตำราเตือนให้ระวังเรื่องเงิน' },
+    calm: { en: 'Good for love in Thai belief, with a word of care about money. The Chinese and American books are gloomier, and none of it is about your own wedding.', th: 'ตำราไทยว่าดีเรื่องความรัก แต่ให้ระวังเรื่องเงิน ส่วนตำราจีนและฝรั่งว่าไม่ค่อยดี ทั้งหมดนี้ไม่เกี่ยวกับงานแต่งของเราจริงๆ' },
     sources: [{ title: 'ฝันว่าแต่งงาน ความหมายและเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2256985' }, ZHOU, MILLER],
   },
   {
@@ -485,7 +490,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'people',
     icon: '😢',
     names: { en: 'Crying', th: 'ร้องไห้', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '哭' }] },
-    keywords: ['cry', 'tears', 'weeping', 'น้ำตา'],
+    keywords: ['cry', 'crying', 'tears', 'weeping', 'sad', 'น้ำตา', 'ร้องไห้', 'เสียใจ'],
     thai: {
       says: { en: 'Good. Bad things are leaving you, and something you lost may come back.', th: 'ดี เรื่องไม่ดีกำลังจะหลุดไป และของที่หายอาจได้คืน' },
       numbers: [{ digits: ['40', '41', '34'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['26', '37', '307'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -503,7 +508,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'people',
     icon: '🕊️',
     names: { en: 'Flying', th: 'บินได้', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '飛' }] },
-    keywords: ['fly', 'float', 'ลอย', 'เหาะ'],
+    keywords: ['fly', 'float', 'floating', 'wings', 'ลอย', 'เหาะ', 'บิน', 'บินได้', 'ลอยได้', 'มีปีก'],
     thai: {
       says: { en: 'Good. Good news or success; if you are stuck, someone senior or a friend will help you through.', th: 'ดี จะได้ข่าวดีหรือประสบความสำเร็จ ถ้ามีเรื่องติดขัดจะมีผู้ใหญ่หรือเพื่อนช่วยให้ผ่านไป' },
       numbers: [{ digits: ['55', '80', '865'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -521,7 +526,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'people',
     icon: '🪂',
     names: { en: 'Falling', th: 'ตกจากที่สูง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '落' }] },
-    keywords: ['fall', 'fell', 'falling down', 'ตกตึก', 'ตกบันได', 'ตกเหว'],
+    keywords: ['fall', 'fell', 'falling down', 'falling off a cliff', 'cliff', 'fall downstairs', 'ตก', 'ตกตึก', 'ตกบันได', 'ตกเหว', 'ร่วง', 'หล่น', 'ตกหลุม', 'ตกจากที่สูง'],
     thai: {
       says: { en: 'A nudge to be careful with work and money. The same page notes that falling dreams often come with the jolt the body gives as you drop off to sleep.', th: 'เตือนให้รอบคอบเรื่องงานและการเงิน หน้าเดียวกันบอกว่าฝันตกจากที่สูงมักมากับอาการสะดุ้งตอนเพิ่งหลับ' },
       numbers: [],
@@ -539,14 +544,14 @@ export const DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '🕯️',
     names: { en: 'Someone who has died', th: 'คนตาย หรือญาติที่ล่วงลับ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '死人' }] },
-    keywords: ['dead', 'dead relative', 'corpse', 'ญาติที่ตาย', 'ศพ', 'คนตาย', 'dead person'],
+    keywords: ['dead', 'dead relative', 'corpse', 'dead body', 'passed away', 'deceased', 'late mother', 'late father', 'late husband', 'late wife', 'late grandmother', 'someone who died', 'dead mother', 'dead father', 'dead grandmother', 'dead grandfather', 'ญาติที่ตาย', 'ศพ', 'คนตาย', 'dead person', 'เสียไปแล้ว', 'ที่เสียไปแล้ว', 'เสียแล้ว', 'ที่เสีย', 'ที่ตาย', 'ตายไปแล้ว', 'ที่ตายไปแล้ว', 'ตายแล้ว', 'คนที่เสียชีวิต', 'ที่เสียชีวิต', 'เสียชีวิตไปแล้ว', 'ล่วงลับ', 'ผู้ล่วงลับ', 'จากไปแล้ว', 'คนตายแล้วฟื้น'],
     thai: {
       says: { en: 'Surprisingly lucky in Thai belief: a stranger’s body means a windfall or good news from far away. A relative who has died, smiling, comes to bring luck; looking sad, they may want you to make merit for them.', th: 'ตามความเชื่อไทยกลับเป็นฝันดี เห็นศพหรือคนตายที่ไม่รู้จักว่าจะได้ลาภก้อนโตหรือข่าวดีจากทางไกล ญาติที่ล่วงลับยิ้มแย้มว่ามาให้โชค ถ้าหน้าเศร้าอาจอยากให้ทำบุญไปให้' },
       numbers: [{ digits: ['0', '4', '1', '14', '10', '40', '410', '041'], from: { en: 'PPTV', th: 'พีพีทีวี' } }, { digits: ['8', '67', '75', '28', '792', '281'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
     },
     chinese: {
-      says: { en: 'Mixed. A dead person coming back to life means news is coming, and a dead person crying in your arms brings money. A dead person standing up, or talking to one in an open coffin, is bad.', th: 'มีทั้งดีและร้าย คนตายฟื้นว่าจะมีข่าวมา คนตายร้องไห้ในอ้อมกอดว่าจะได้เงิน คนตายลุกขึ้นยืน หรือเปิดโลงคุยกับคนตาย ไม่ดี' },
-      lines: ['死人復活主有信', '死人哭懷者得財', '死人立者主大凶', '開棺與死人言凶'],
+      says: { en: 'Mostly good. Seeing parents or elders who have died is very lucky, and an ancestor asking you for food is a good sign. A dead person coming back to life means news is coming, and a dead person crying in your arms brings money. A dead person standing up, or talking to one in an open coffin, is bad.', th: 'ส่วนใหญ่ดี เห็นพ่อแม่หรือผู้ใหญ่ที่ล่วงลับว่าโชคดีมาก บรรพบุรุษมาขอของกินก็ว่าดี คนตายฟื้นว่าจะมีข่าวมา คนตายร้องไห้ในอ้อมกอดว่าจะได้เงิน คนตายลุกขึ้นยืน หรือเปิดโลงคุยกับคนตาย ไม่ดี' },
+      lines: ['見先亡尊長大吉', '先祖考言求食吉', '死人復活主有信', '死人哭懷者得財', '死人立者主大凶', '開棺與死人言凶'],
     },
     western: { says: { en: 'Miller treats it as advice: if a parent or relative who has died speaks to you, take care with deals and listen to the advice.', th: 'มิลเลอร์ถือเป็นคำแนะนำ ถ้าพ่อแม่หรือญาติที่ล่วงลับมาพูดด้วย ให้ระวังเรื่องสัญญาและฟังคำแนะนำนั้น' } },
     calm: { en: 'Thai and Chinese books read most dreams of the dead as luck or news, not as a warning. If it was someone you loved, many people make merit in their name.', th: 'ตำราไทยและจีนส่วนใหญ่ว่าฝันเห็นคนตายเป็นโชคหรือข่าว ไม่ใช่ลางร้าย ถ้าเป็นคนที่รัก หลายคนก็ทำบุญอุทิศไปให้' },
@@ -557,7 +562,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '⚰️',
     names: { en: 'Dying yourself', th: 'ตัวเองตาย', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '自死' }] },
-    keywords: ['death', 'die', 'dying', 'i died', 'ฝันว่าตาย', 'ตาย'],
+    keywords: ['death', 'die', 'dying', 'i died', 'my own funeral', 'ตัวเองตาย', 'ฉันตาย', 'ตัวเองเสียชีวิต', 'ฝันว่าตาย', 'ตาย', 'เสียชีวิต', 'ใกล้ตาย'],
     thai: {
       says: { en: 'Good. Your bad luck is over, illness eases, and life starts afresh. People often use the age or house number in the dream for lucky numbers.', th: 'ดี จะหมดเคราะห์หมดโศก โรคภัยทุเลา เหมือนได้เริ่มชีวิตใหม่ คนมักเอาอายุหรือบ้านเลขที่ในฝันไปเป็นเลขด้วย' },
       numbers: [{ digits: ['0', '7', '9', '07', '09', '709', '907'], from: { en: 'PPTV', th: 'พีพีทีวี' } }, { digits: ['07', '04', '407'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -575,7 +580,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '👻',
     names: { en: 'Ghost', th: 'ผี', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '鬼' }] },
-    keywords: ['ghosts', 'spirit', 'phantom', 'วิญญาณ', 'ผีหลอก'],
+    keywords: ['ghosts', 'spirit', 'phantom', 'haunted', 'haunted house', 'วิญญาณ', 'ผี', 'ผีหลอก', 'ผีเข้า', 'กระสือ', 'ผีตายโหง', 'บ้านผีสิง'],
     thai: {
       says: { en: 'Seeing or running from a ghost means bad luck is ending and luck is coming; have a go, but don’t be overconfident.', th: 'เห็นผีหรือวิ่งหนีผีว่าจะหมดเคราะห์และมีโชค เสี่ยงโชคได้แต่อย่ามั่นใจเกินไป' },
       numbers: [{ digits: ['606', '669', '667'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['1', '6', '48', '84', '97', '515', '093'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -593,7 +598,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '🧘',
     names: { en: 'Monk', th: 'พระสงฆ์', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '僧' }] },
-    keywords: ['monks', 'priest', 'พระ', 'หลวงพ่อ', 'บวช'],
+    keywords: ['monks', 'priest', 'nun', 'ordained', 'พระ', 'พระสงฆ์', 'หลวงพ่อ', 'หลวงปู่', 'หลวงตา', 'บวช', 'บวชพระ', 'เณร', 'แม่ชี', 'ตักบาตร', 'ใส่บาตร'],
     thai: {
       says: { en: 'Mostly good, but one or more monks mean watch your words and be patient at work; change is coming.', th: 'ส่วนใหญ่ดี แต่ฝันเห็นพระสงฆ์ว่าให้ระวังคำพูด อดทนเรื่องงาน และชีวิตจะมีการเปลี่ยนแปลง' },
       numbers: [{ digits: ['27', '78', '88', '287', '288', '289'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['1', '4', '18', '12', '40', '641'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -611,7 +616,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '🛕',
     names: { en: 'Temple or Buddha image', th: 'วัด หรือพระพุทธรูป', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '佛' }] },
-    keywords: ['buddha', 'temple', 'shrine', 'pray', 'วัด', 'พระพุทธรูป', 'ไหว้พระ', 'ศาลเจ้า'],
+    keywords: ['buddha', 'temple', 'shrine', 'pray', 'church', 'วัด', 'พระพุทธรูป', 'พระพุทธเจ้า', 'องค์พระ', 'ไหว้พระ', 'ศาลเจ้า', 'โบสถ์', 'เจดีย์', 'ทำบุญ'],
     thai: {
       says: { en: 'Good. Going to a temple means debts lighten and money gets better; a Buddha image means bad luck ends and luck comes.', th: 'ดี ไปวัดว่าหนี้สินจะเบาลงและการเงินดีขึ้น เห็นพระพุทธรูปว่าจะหมดเคราะห์และมีโชค' },
       numbers: [{ digits: ['97', '474', '907'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['27', '78', '88', '287', '288', '289'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -629,7 +634,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '⚰️',
     names: { en: 'Coffin', th: 'โลงศพ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '棺' }] },
-    keywords: ['funeral', 'casket', 'งานศพ', 'โลง'],
+    keywords: ['funeral', 'casket', 'grave', 'cemetery', 'graveyard', 'cremation', 'งานศพ', 'โลง', 'โลงศพ', 'เผาศพ', 'หลุมศพ', 'ป่าช้า', 'สุสาน', 'เมรุ'],
     thai: {
       says: { en: 'Good. Good news or luck from far away, and a quiet, happy life.', th: 'ดี จะได้ข่าวดีหรือโชคจากทางไกล ชีวิตเรียบๆ แต่มีความสุข' },
       numbers: [{ digits: ['04', '442'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['2', '7', '57', '72', '74', '775', '971', '213'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -647,7 +652,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'money',
     icon: '🪙',
     names: { en: 'Gold or money', th: 'ทอง หรือเงิน', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '金銀' }] },
-    keywords: ['money', 'cash', 'gold', 'jewellery', 'เงิน', 'ทอง', 'สร้อย', 'ได้เงิน', 'find money'],
+    keywords: ['money', 'cash', 'gold', 'coins', 'banknotes', 'rich', 'treasure', 'เงิน', 'ทอง', 'ได้เงิน', 'เก็บเงินได้', 'เก็บเงิน', 'เจอเงิน', 'แบงก์', 'เหรียญ', 'รวย', 'สมบัติ', 'ทองคำ', 'ได้ทอง', 'find money'],
     thai: {
       says: { en: 'Good. Seeing or holding gold means a wish comes true, and a lot of gold means luck. A broken gold necklace is the one bad sign.', th: 'ดี เห็นหรือจับทองว่าจะสมหวัง เห็นทองเยอะว่าจะมีโชค มีแต่สร้อยทองขาดที่ไม่ดี' },
       numbers: [{ digits: ['12', '24', '36', '124', '164', '262', '362'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['0', '1', '3', '4', '5', '23', '94', '936'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -683,7 +688,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'money',
     icon: '🎟️',
     names: { en: 'Winning the lottery', th: 'ถูกหวย' },
-    keywords: ['lottery', 'lotto', 'หวย', 'ลอตเตอรี่', 'ถูกรางวัล', 'jackpot'],
+    keywords: ['lottery', 'lotto', 'lucky numbers', 'gambling', 'casino', 'หวย', 'ถูกหวย', 'ลอตเตอรี่', 'ล็อตเตอรี่', 'ถูกลอตเตอรี่', 'ถูกรางวัล', 'รางวัลที่ 1', 'เลขเด็ด', 'เลข', 'ตัวเลข', 'เล่นไพ่', 'การพนัน', 'jackpot', 'won prize'],
     thai: {
       says: { en: 'Oddly, not lucky: winning in a dream means spending money, so it is not the time to gamble.', th: 'กลับไม่ดี ฝันว่าถูกลอตเตอรี่ว่าจะเสียเงิน ช่วงนี้ไม่ควรเสี่ยงโชค' },
       numbers: [{ digits: ['1', '5', '8', '26', '74', '561'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -697,7 +702,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'money',
     icon: '💩',
     names: { en: 'Poo', th: 'อุจจาระ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '糞' }] },
-    keywords: ['poop', 'poo', 'toilet', 'shit', 'ขี้', 'ห้องน้ำ', 'เหยียบขี้'],
+    keywords: ['poop', 'poo', 'shit', 'excrement', 'step in poop', 'diarrhoea', 'ขี้', 'อึ', 'เหยียบขี้', 'เหยียบอึ', 'ขี้แตก', 'อุจจาระ'],
     thai: {
       says: { en: 'A classic lucky dream in Thai belief: money luck, the end of bad luck, and help at work. Stepping in it counts too.', th: 'ฝันดีตามความเชื่อไทย จะมีโชคเงินทอง หมดเคราะห์ และมีคนช่วยเรื่องงาน เหยียบขี้ก็ถือว่าดี' },
       numbers: [{ digits: ['31', '91', '94', '494', '955'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['1', '4', '5', '6', '7', '07', '56', '02', '621'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -715,7 +720,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'nature',
     icon: '🌊',
     names: { en: 'Water or flood', th: 'น้ำ หรือน้ำท่วม', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '水' }] },
-    keywords: ['flood', 'river', 'sea', 'swimming', 'น้ำท่วม', 'แม่น้ำ', 'ทะเล', 'ว่ายน้ำ', 'จมน้ำ'],
+    keywords: ['flood', 'river', 'sea', 'swimming', 'น้ำท่วม', 'แม่น้ำ', 'ทะเล', 'ว่ายน้ำ', 'น้ำ', 'น้ำท่วมบ้าน', 'คลื่น', 'คลื่นยักษ์', 'สึนามิ', 'น้ำตก', 'คลอง', 'บ่อน้ำ', 'สระน้ำ', 'tsunami', 'wave', 'waves', 'ocean', 'lake', 'waterfall', 'swim', 'pool', 'beach'],
     thai: {
       says: { en: 'A flood means a move or a long trip, for yourself or for work, and it will go well.', th: 'ฝันเห็นน้ำท่วมว่าจะต้องเดินทางไกลหรือย้ายที่อยู่ เพราะเรื่องส่วนตัวหรืองาน และจะไปได้ดี' },
       numbers: [{ digits: ['352', '025', '259'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['0', '1', '4', '6', '9', '24', '44', '45', '90', '64', '064'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
@@ -725,7 +730,7 @@ export const DREAMS: readonly Dream[] = [
       lines: ['大水澄清大吉利', '食水者主得大利', '自在水中大吉利', '水流洋洋有新婚', '自跌水中不出凶'],
     },
     western: { says: { en: 'Clear water means good times; muddy water, or water rising in the house, means a hard patch to get through.', th: 'น้ำใสว่าจะมีความสุข น้ำขุ่นหรือน้ำท่วมบ้านว่าจะมีช่วงลำบากที่ต้องผ่านไปให้ได้' } },
-    calm: { en: 'Clear water is good in every book; a flood in Thai books means a move that goes well.', th: 'น้ำใสดีทุกตำรา ส่วนน้ำท่วมในตำราไทยว่าจะได้ย้ายที่และไปได้ดี' },
+    calm: { en: 'Clear water is a good sign; a flood in Thai books means a move that goes well.', th: 'น้ำใสเป็นฝันดี ส่วนน้ำท่วมในตำราไทยว่าจะได้ย้ายที่และไปได้ดี' },
     sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน รวม 30 ฝันร้าย ที่หลายคุณอาจเคยฝันถึง พร้อมแชร์เลขเด็ด', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66301' }, ZHOU, MILLER],
   },
   {
@@ -751,7 +756,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'nature',
     icon: '🌧️',
     names: { en: 'Rain', th: 'ฝนตก', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '雨' }] },
-    keywords: ['raining', 'storm', 'พายุ', 'เปียกฝน'],
+    keywords: ['raining', 'rain', 'wet in the rain', 'ฝน', 'ฝนตก', 'เปียกฝน', 'ฝนตกหนัก'],
     thai: {
       says: { en: 'Good. Worries and health problems ease and luck is coming; heavy rain means a big gain, with more work.', th: 'ดี ความกังวลและเรื่องสุขภาพจะคลี่คลาย โชคกำลังมา ฝนตกหนักว่าจะได้ลาภก้อนใหญ่แต่งานจะหนักขึ้น' },
       numbers: [{ digits: ['2', '6', '21', '26', '29', '261', '269'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -769,7 +774,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'nature',
     icon: '🌕',
     names: { en: 'Sun or moon', th: 'พระอาทิตย์ หรือพระจันทร์', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '日月' }] },
-    keywords: ['sun', 'moon', 'sunrise', 'พระอาทิตย์', 'พระจันทร์', 'ดวงจันทร์', 'sunset'],
+    keywords: ['sun', 'moon', 'sunrise', 'eclipse', 'ดวงอาทิตย์', 'พระอาทิตย์ขึ้น', 'พระอาทิตย์ตก', 'สุริยุปราคา', 'จันทรุปราคา', 'พระอาทิตย์', 'พระจันทร์', 'ดวงจันทร์', 'sunset'],
     thai: {
       says: { en: 'Good. The moon means luck out of the blue, and news about children for families.', th: 'ดี พระจันทร์ว่าจะได้โชคไม่ทันตั้งตัว และครอบครัวจะได้ข่าวดีเรื่องลูก' },
       numbers: [{ digits: ['07', '78', '708', '738'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -784,7 +789,7 @@ export const DREAMS: readonly Dream[] = [
   },
   {
     id: 'boat',
-    theme: 'nature',
+    theme: 'travel',
     icon: '⛵',
     names: { en: 'Boat', th: 'เรือ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '船' }] },
     keywords: ['ship', 'sailing', 'ล่องเรือ', 'นั่งเรือ'],
@@ -833,7 +838,7 @@ export const DREAMS: readonly Dream[] = [
       lines: ['枯木開花子孫興', '與人分花主分散'],
     },
     western: { says: { en: 'Bright, fresh flowers mean joy and gain; withered flowers mean a let-down.', th: 'ดอกไม้สดสีสวยว่าจะมีความสุขและได้ผลดี ดอกไม้เหี่ยวว่าจะผิดหวัง' } },
-    calm: { en: 'Bright, fresh flowers are good in every book: love and happy news.', th: 'ดอกไม้สดสีสวยดีทุกตำรา หมายถึงความรักและข่าวดี' },
+    calm: { en: 'Bright, fresh flowers mean love and happy news.', th: 'ดอกไม้สดสีสวยหมายถึงความรักและข่าวดี' },
     sources: [{ title: 'รวมคำทำนาย "ฝันเห็นดอกไม้" แต่ละชนิด สื่อถึงอะไรได้บ้าง?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2628375' }, ZHOU, MILLER],
   },
   {
@@ -859,7 +864,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'home',
     icon: '🏠',
     names: { en: 'House', th: 'บ้าน', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '屋' }] },
-    keywords: ['home', 'building', 'new house', 'บ้านใหม่', 'สร้างบ้าน', 'ย้ายบ้าน'],
+    keywords: ['home', 'building', 'new house', 'บ้านใหม่', 'สร้างบ้าน', 'บ้านเก่า', 'old house', 'คอนโด', 'ตึก', 'ห้อง'],
     thai: {
       says: { en: 'A gentle warning to keep the peace at home: a house or new house may mean small family quarrels.', th: 'เตือนเบาๆ ให้รักษาความสงบในบ้าน เห็นบ้านหรือบ้านใหม่ว่าอาจมีเรื่องขัดใจกันในครอบครัว' },
       numbers: [{ digits: ['0'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -913,7 +918,7 @@ export const DREAMS: readonly Dream[] = [
     theme: 'home',
     icon: '🍚',
     names: { en: 'Rice', th: 'ข้าว', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '米' }] },
-    keywords: ['food', 'eating', 'กินข้าว', 'ข้าวสาร', 'อาหาร'],
+    keywords: ['food', 'eating', 'eat', 'rice', 'eating rice', 'hungry', 'cooking', 'restaurant', 'กินข้าว', 'ข้าว', 'ข้าวสาร', 'อาหาร', 'กินอาหาร', 'หุงข้าว', 'ทำกับข้าว', 'หิวข้าว', 'นาข้าว'],
     thai: {
       says: { en: 'Good. Eating rice means work thrives, a promotion, and a caring partner.', th: 'ดี ฝันว่ากินข้าวว่างานจะรุ่งเรือง ได้เลื่อนตำแหน่ง และคนรักจะดูแลเอาใจใส่' },
       numbers: [{ digits: ['5', '6', '3', '063', '99'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -945,6 +950,15 @@ export const DREAMS: readonly Dream[] = [
     sources: [{ title: 'เปิดคำทำนาย "ฝันว่ากระจกรถแตก" ความหมายดีหรือร้าย พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2792296' }, ZHOU, MILLER],
   },
 ]
+
+/** The dreams people ask about most: they lead the list, and the page offers them when a search finds nothing. */
+export const COMMON_DREAMS = ['snake', 'teeth', 'ex-partner', 'being-chased', 'dead-person', 'falling', 'pregnant', 'gold', 'cheating', 'water', 'being-late', 'naked', 'car-crash', 'ghost', 'flying', 'parent-dying'] as const
+
+const every = [...FIRST_DREAMS, ...PEOPLE_DREAMS, ...DANGER_DREAMS, ...TRAVEL_DREAMS, ...ANIMAL_DREAMS, ...THING_DREAMS]
+const isCommon = (id: string) => (COMMON_DREAMS as readonly string[]).includes(id)
+
+/** Every dream, the common ones first. */
+export const DREAMS: readonly Dream[] = [...COMMON_DREAMS.flatMap((id) => every.filter((d) => d.id === id)), ...every.filter((d) => !isCommon(d.id))]
 
 /** The Thai belief about the time of night a dream comes (ยามที่ฝัน). */
 export const DREAM_TIMING: DreamTiming = {

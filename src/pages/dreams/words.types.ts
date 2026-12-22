@@ -32,4 +32,6 @@ export interface DreamsWords {
   /** When a book has nothing on this dream. */
   notInBook: string
   beliefNote: string
+  /** Shown in place of a reading when the dream is about being hurt or wanting to die. */
+  care: { title: string; text: string; mind: string; abuse: string; elsewhere: string }
 }

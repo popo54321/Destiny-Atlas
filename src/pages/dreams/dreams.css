@@ -1,7 +1,5 @@
-/* Dream meanings: the search box, the lucky numbers and the folded notes. */
+/* Dream meanings: the lucky numbers, the folded notes and the care line. */
 .dream-filters { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
-.dream-search input { width: 100%; min-width: 0; box-sizing: border-box; padding: 0.5rem 0.7rem; font: inherit; color: var(--text); border: 2px solid var(--moo-pink-mid); border-radius: 12px; background: var(--card); }
-.dream-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .dreams-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .dream-numbers { margin-top: 0.6rem; padding: 0.5rem 0.7rem; border-radius: 10px; background: var(--moo-gold-soft); }
 .dream-numbers h4 { margin: 0 0 0.3rem; }
@@ -16,4 +14,7 @@
 .dream-about details > summary { cursor: pointer; }
 .dream-about ul, .dream-about p { margin: 0.4rem 0 0; }
 .dream-about li + li { margin-top: 0.3rem; }
-.dream-search input { min-height: 2.75rem; }
+.dream-care { display: grid; gap: 0.6rem; }
+.dream-care p { margin: 0; }
+.dream-calls { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.dream-calls .btn { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
