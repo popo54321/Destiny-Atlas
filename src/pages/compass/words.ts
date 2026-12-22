@@ -1,6 +1,7 @@
 // The English words of the feng shui compass page (J9). The Thai is in words.th.ts.
 import type { CompassWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`)
 
@@ -12,7 +13,7 @@ const EN: CompassWords = {
   lensNote: (chosen) => `This compass reads Chinese feng shui, which is outside what you chose to see (${chosen}). It works the same either way.`,
 
   adjustTitle: 'Your house',
-  summary: (o) => `${o.condo ? 'Condo, reading from the balcony' : o.stance === 'front' ? 'Reading from the front door' : 'Reading from inside, back to the door'} · ${o.year ? `built or moved in ${o.year}` : 'year not given'}, so read for ${o.from} to ${o.to}`,
+  summary: (o) => `${o.condo ? 'Condo, reading from the balcony' : o.stance === 'front' ? 'Reading from the front door' : 'Reading from inside, back to the door'} · ${o.year ? `built or moved in ${yearIn(o.year, 'en')}` : 'year not given'}, so read for ${yearIn(o.from, 'en')} to ${yearIn(o.to, 'en')}`,
   homeType: 'Your home',
   house: 'House',
   condo: 'Condo or flat',
@@ -33,9 +34,11 @@ const EN: CompassWords = {
     back: 'Back to the front door, looking into the house',
   },
   yearLabel: 'Year the home was built or you moved in',
-  yearHelp: (from, to) => `Leave it empty if you don’t know. The reading then uses the present period, ${from} to ${to}.`,
-  yearExample: 'e.g. 2015',
-  periodLine: (from, to, p) => `Feng shui counts time in 20-year periods. This home is read for ${from} to ${to} (period ${p}, 元運).`,
+  yearHelp: (from, to) => `Leave it empty if you don’t know. The reading then uses the present period, ${yearIn(from, 'en')} to ${yearIn(to, 'en')}.`,
+  get yearExample() {
+    return `e.g. ${yearIn(2015, 'en')}`
+  },
+  periodLine: (from, to, p) => `Feng shui counts time in 20-year periods. This home is read for ${yearIn(from, 'en')} to ${yearIn(to, 'en')} (period ${p}, 元運).`,
 
   findTitle: 'Which way does your house face?',
   holdShort: {

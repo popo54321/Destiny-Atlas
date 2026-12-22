@@ -254,10 +254,10 @@ export const CHINESE_TIPS: HouseTip[] = [
     tradition: 'chinese',
     topic: 'facing',
     terms: '玄空飛星 · 九運',
-    summary: b('Flying Stars reads a house from the way it faces and when it was built. Luck moves round every 20 years; the current period began in 2024.', 'ดาวเหินดูบ้านจากทิศที่บ้านหันไปและปีที่สร้าง โชคเปลี่ยนทุก 20 ปี รอบปัจจุบันเริ่มปี ค.ศ. 2024'),
+    summary: b('Flying Stars reads a house from the way it faces and when it was built. Luck moves round every 20 years; the current period began in 2024.', 'ดาวเหินดูบ้านจากทิศที่บ้านหันไปและปีที่สร้าง โชคเปลี่ยนทุก 20 ปี รอบปัจจุบันเริ่มปี พ.ศ. 2567'),
     belief: b(
       'Flying Stars (玄空飛星) holds that a building’s luck depends on the way it faces and the 20-year period it was built in. Each of 24 facing directions gives a different chart of the house’s nine parts. Period 9 runs from 2024 to 2043, so a house that was lucky in the last period can change. The app works this out in the Flying Stars art: open your house chart from the top of this page.',
-      'ดาวเหิน (玄空飛星) ถือว่าโชคของบ้านขึ้นกับทิศที่บ้านหันไปและรอบ 20 ปีที่สร้าง ทิศหน้าบ้านมี 24 ทิศ แต่ละทิศได้ผังบ้าน 9 ช่องไม่เหมือนกัน ยุค 9 คือปี ค.ศ. 2024 ถึง 2043 บ้านที่เคยดีในยุคก่อนจึงอาจเปลี่ยนไป แอปนี้คำนวณให้ในศาสตร์ดาวเหิน กดเปิดผังบ้านของคุณได้ที่ด้านบนของหน้านี้',
+      'ดาวเหิน (玄空飛星) ถือว่าโชคของบ้านขึ้นกับทิศที่บ้านหันไปและรอบ 20 ปีที่สร้าง ทิศหน้าบ้านมี 24 ทิศ แต่ละทิศได้ผังบ้าน 9 ช่องไม่เหมือนกัน ยุค 9 คือปี พ.ศ. 2567 ถึง 2586 บ้านที่เคยดีในยุคก่อนจึงอาจเปลี่ยนไป แอปนี้คำนวณให้ในศาสตร์ดาวเหิน กดเปิดผังบ้านของคุณได้ที่ด้านบนของหน้านี้',
     ),
     doThis: [b('Find which way the front of the house faces and the year it was built or last renovated, then add the house in the Flying Stars art.', 'หาว่าหน้าบ้านหันไปทางไหน และปีที่สร้างหรือรีโนเวตครั้งล่าสุด แล้วเพิ่มบ้านในศาสตร์ดาวเหิน')],
     avoid: [],

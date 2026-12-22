@@ -1,5 +1,7 @@
 // The Thai words of the Flying Stars reading views. The English is in viewWords.ts.
 import type { FlyingstarsViewWords } from './viewWords.types.ts'
+import { thaiYear } from '../../i18n/thai.ts'
+import { eraName, getYears } from '../../i18n/years.ts'
 
 export const TH: FlyingstarsViewWords = {
   fengShuiFlyingStars: 'ฮวงจุ้ยดาวเหิน',
@@ -13,8 +15,12 @@ export const TH: FlyingstarsViewWords = {
   yourDirections: 'ทิศของคุณ ทิศใต้อยู่ด้านบน',
   name: 'ชื่อ',
   facingDegrees: 'องศาหน้าบ้าน',
-  yearBuiltOrMoved: 'ปีที่สร้างหรือย้ายเข้า (พ.ศ.)',
-  yearExample: 'เช่น 2562',
+  get yearBuiltOrMoved() {
+    return `ปีที่สร้างหรือย้ายเข้า (${eraName(getYears('th'), 'th')})`
+  },
+  get yearExample() {
+    return `เช่น ${thaiYear(2019)}`
+  },
   save: 'บันทึก',
   cancel: 'ยกเลิก',
   edit: 'แก้ไข',

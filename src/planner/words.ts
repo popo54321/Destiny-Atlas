@@ -1,6 +1,7 @@
 // English words for "Your month in plain words" and "Print my year" (ROADMAP J15). Thai: words.th.ts.
 import type { PlannerWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { yearIn } from '../i18n/years.ts'
 
 const EN: PlannerWords = {
   tip: {
@@ -26,7 +27,7 @@ const EN: PlannerWords = {
   together: 'All traditions:',
   viewPlain: 'For you, in plain words',
   viewArts: 'Each art’s calendar',
-  title: (m, y) => `Your month: ${m} ${y}`,
+  title: (m, y) => `Your month: ${m} ${yearIn(y, 'en')}`,
   intro: (n) =>
     `Every day of the month for ${n}: what kind of day it is, what it brings you and what to do. Green days suit you and red days take more effort. The badge shows what all the traditions say about the day once it has been worked out.`,
   noPerson: 'The dots are the same for everyone. A month of your own needs your birth details first.',

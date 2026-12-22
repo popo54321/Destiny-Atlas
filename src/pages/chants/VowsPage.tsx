@@ -15,6 +15,7 @@ import { Lines, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { clearVowAsk, openChant, peekVowAsk } from './handoff.ts'
 import { dueLine } from './vowText.ts'
 import { VOW_WORDS } from './words.ts'
+import DateField from '../../core/ui/DateField.tsx'
 import './chants.css'
 
 /** How far ahead "Find a good day to go" looks when the vow has no date, or its date has passed. */
@@ -51,14 +52,8 @@ function VowEditor({ start, title, onSave, onClose }: { start: VowForm; title: s
         {w.promised}
         <textarea rows={2} value={f.promised} placeholder={w.promisedHint} maxLength={600} onChange={set('promised')} />
       </label>
-      <label>
-        {w.made}
-        <input type="date" value={f.made} min="1900-01-01" max="2200-12-31" onChange={set('made')} />
-      </label>
-      <label>
-        {w.due}
-        <input type="date" value={f.due} min="1900-01-01" max="2200-12-31" onChange={set('due')} />
-      </label>
+      <DateField label={w.made} value={f.made} min="1900-01-01" onChange={(made) => setF({ ...f, made })} />
+      <DateField label={w.due} value={f.due} min="1900-01-01" onChange={(due) => setF({ ...f, due })} />
       <p className="small muted">{w.dueNote}</p>
       {short && (
         <p className="small" role="alert">

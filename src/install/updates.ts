@@ -5,6 +5,8 @@
 // (public/sw.js), so updating is a reload.
 import { ANDROID_PACKAGE } from './android.ts'
 import { isNative } from './native.ts'
+import { dateAtOffset } from '../core/time/index.ts'
+import { monthYear } from '../i18n/dates.ts'
 
 export interface BuildStamp {
   /** When the build was made, as an ISO time. */
@@ -86,10 +88,6 @@ export function currentAppKind(): AppKind {
 /** The build's date, in Bangkok time, in the reader's language. */
 export function buildDate(build: BuildStamp, lang: 'en' | 'th'): string {
   if (!build.time) return lang === 'th' ? 'เวอร์ชันทดลองในเครื่อง' : 'a local test build'
-  return new Date(build.time).toLocaleDateString(lang === 'th' ? 'th-TH' : 'en-GB', {
-    timeZone: 'Asia/Bangkok',
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  })
+  const d = dateAtOffset(new Date(build.time).getTime(), 7) // Bangkok
+  return `${d.getUTCDate()} ${monthYear(d.getUTCFullYear(), d.getUTCMonth() + 1, lang)}`
 }

@@ -1,3 +1,4 @@
+import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
@@ -9,7 +10,6 @@ import { PILLAR_KO, sajuChart, type SajuChart } from './chart.ts'
 import { seun, type SeunYear } from './daeun.ts'
 import PeriodCards from '../../core/ui/PeriodCards.tsx'
 import { usePickedInView } from '../../core/ui/pickedInView.ts'
-import { yearIn } from '../../i18n/dates.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { SAJU_WORDS } from './words.ts'
 import { SAJU_VIEW } from './plainView.ts'
@@ -252,7 +252,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         </p>
 
         <h3 ref={yearsRef} className="period-years">
-          {open ? v.yearByYear(open.startYear, open.endYear) : v.seunTitle} <Term>세운</Term>
+          {open ? v.yearByYear(yearIn(open.startYear, lang), yearIn(open.endYear, lang)) : v.seunTitle} <Term>세운</Term>
         </h3>
         <table className="saju-years">
           <thead>

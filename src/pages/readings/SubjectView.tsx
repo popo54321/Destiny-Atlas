@@ -1,6 +1,7 @@
 // The Readings page by subject (ROADMAP J37): love, work, money, health or family, answer first. With
 // "Combine the arts" on (or one art chosen) one answer stands at the top; otherwise each art answers
 // on its own. The sentences come from src/systems/subjects.ts, with each art's reasons behind "Why".
+import { yearsFor } from '../../i18n/yearText.ts'
 import { useEffect, useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { ArtId } from '../../arts/ids.ts'
@@ -138,7 +139,7 @@ function useMonths(person: GdPerson | null, arts: readonly ArtId[], lang: 'en' |
     if (!person) return
     const id = setTimeout(() => {
       const now = new Date()
-      setFull({ key: [person, lang, own], ya: yearAhead(person, { year: now.getFullYear(), month: now.getMonth() + 1 }, 12, lang, own) })
+      setFull({ key: [person, lang, own], ya: yearsFor(yearAhead(person, { year: now.getFullYear(), month: now.getMonth() + 1 }, 12, lang, own), lang) })
     }, 30)
     return () => clearTimeout(id)
   }, [person, lang, own])
@@ -170,7 +171,9 @@ function Months({ months, w, empty }: { months: SubjectMonths; w: SubjectWords; 
   )
 }
 
-function ArtCard({ said, w, months }: { said: ArtSaid; w: SubjectWords; months: SubjectMonths | null }) {
+function ArtCard({ said: words, w, months }: { said: ArtSaid; w: SubjectWords; months: SubjectMonths | null }) {
+  const [lang] = useLang()
+  const said = yearsFor(words, lang)
   return (
     <article className="card art-theme subject-art" data-art={said.art} style={themeStyle(said.art)}>
       <h4>

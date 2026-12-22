@@ -18,8 +18,8 @@ export const vedic: Article = {
     {
       heading: 'Where it comes from',
       paras: [
-        'Jyotish is one of the six Vedāṅgas, the “limbs” of learning needed to perform the Vedic rituals at the right time. Its oldest text is the Vedāṅga Jyotiṣa, credited to Lagadha. It is a calendar manual, about the Sun, the Moon and the nakshatras, with nothing on birth charts. Its date is disputed: the solstice positions it records point to the late second millennium BCE, while many scholars place the text itself in the last centuries BCE.',
-        'Horoscopes cast from the twelve signs reached India after contact with the Greek-speaking world. The Yavanajātaka (“Sayings of the Greeks”), a Sanskrit verse work by Sphujidhvaja usually dated to the third century CE, adapted Greek horoscopic astrology for Indian readers. Indian astronomers built on it: Āryabhaṭa wrote the Āryabhaṭīya in 499 CE, and the Sūrya Siddhānta became the standard text for working out the planets.',
+        'Jyotish is one of the six Vedāṅgas, the “limbs” of learning needed to perform the Vedic rituals at the right time. Its oldest text is the Vedāṅga Jyotiṣa, credited to Lagadha. It is a calendar manual, about the Sun, the Moon and the nakshatras, with nothing on birth charts. Its date is disputed: the solstice positions it records point to the late second millennium BC, while many scholars place the text itself in the last centuries BC.',
+        'Horoscopes cast from the twelve signs reached India after contact with the Greek-speaking world. The Yavanajātaka (“Sayings of the Greeks”), a Sanskrit verse work by Sphujidhvaja usually dated to the third century AD, adapted Greek horoscopic astrology for Indian readers. Indian astronomers built on it: Āryabhaṭa wrote the Āryabhaṭīya in AD 499, and the Sūrya Siddhānta became the standard text for working out the planets.',
         'In the sixth century Varāhamihira, who worked at Ujjain, wrote the Bṛhat Jātaka on birth charts, the Bṛhat Saṃhitā on omens and public matters, and the Pañcasiddhāntikā, a summary of the five astronomical schools of his day. The Bṛhat Jātaka is still taught.',
         'Tradition credits the sage Parāśara with the Bṛhat Parāśara Horā Śāstra, now the main reference for most Indian astrologers. The text in print today was compiled much later than the sage it is named after, and its editions differ. It sets out most of what modern practice uses: the houses, the finer divisional charts, the named planet combinations (yogas) and the 120-year planet periods (Vimshottari dasha). Later works added more, among them Kalyāṇavarman’s Sārāvalī, Mantreśvara’s Phaladīpikā, the Jaimini Sūtras and, for choosing times, Rāma Daivajña’s Muhūrta Cintāmaṇi (around 1600).',
       ],
@@ -122,7 +122,7 @@ export const vedic: Article = {
   sources: [
     'Lagadha, Vedāṅga Jyotiṣa',
     'Sphujidhvaja, Yavanajātaka',
-    'Āryabhaṭa, Āryabhaṭīya (499 CE)',
+    'Āryabhaṭa, Āryabhaṭīya (AD 499)',
     'Sūrya Siddhānta',
     'Varāhamihira, Bṛhat Jātaka, Bṛhat Saṃhitā and Pañcasiddhāntikā (6th century)',
     'Bṛhat Parāśara Horā Śāstra, credited to the sage Parāśara',

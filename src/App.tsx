@@ -6,6 +6,7 @@ import { useSyncMe } from './people/useSyncMe.ts'
 import LensSwitch, { LensWelcome } from './shared/lens/LensSwitch.tsx'
 import { useLens } from './shared/lens/lens.ts'
 import { useLang, pick } from './i18n/lang.ts'
+import { useYears } from './i18n/years.ts'
 import { HOME, TABS, tabOf } from './app/tabs.tsx'
 import { APP_WORDS as UI_WORDS } from './app/words.ts'
 import BottomBar from './app/BottomBar.tsx'
@@ -37,7 +38,9 @@ export default function App() {
   const { lens } = useLens()
   // A new choice opens the page afresh. Settings holds the choice itself, so it stays as it is while
   // the person ticks one tradition after another.
-  const mainKey = tab === 'settings' ? lang : `${lang}|${lens}`
+  // The same goes for the years, พ.ศ. or ค.ศ.
+  const [years] = useYears()
+  const mainKey = tab === 'settings' ? lang : `${lang}|${lens}|${years}`
   // Each tab wears its section's look (today the Holy Moo look everywhere); only the
   // arts' own sections inside a page are themed.
   const current = tabOf(tab)

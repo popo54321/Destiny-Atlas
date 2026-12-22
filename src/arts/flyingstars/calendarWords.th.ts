@@ -1,11 +1,15 @@
 // The Thai words of the Flying Stars calendar. The English is in calendarWords.ts.
 import type { FlyingstarsCalendarWords } from './calendarWords.types.ts'
+import { thaiYear } from '../../i18n/thai.ts'
+import { eraYear } from '../../i18n/years.ts'
 
 export const TH: FlyingstarsCalendarWords = {
   flyingStarCalendar: 'ปฏิทินดาวเหิน',
   year: 'ปี',
   month: 'เดือน',
-  yearRange: 'ปฏิทินนี้ดูได้ตั้งแต่ปี พ.ศ. 2444 ถึง 2642',
+  get yearRange() {
+    return `ปฏิทินนี้ดูได้ตั้งแต่ปี ${eraYear(1901, 'th')} ถึง ${thaiYear(2099)}`
+  },
   avoid: 'เลี่ยง',
   whereTheBadStars: 'เดือนนี้มุมไหนต้องระวัง',
   suitable: 'เหมาะ',

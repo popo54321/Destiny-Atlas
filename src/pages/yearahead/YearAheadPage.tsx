@@ -12,7 +12,7 @@ import { usePerson } from '../../people/usePerson.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { filterYear, fmtYmd, yearAhead, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
+import { filterYear, yearAhead, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
 import type { YearAhead } from '../../yearahead/types.ts'
 import { Sheet } from '../../shared/sheet/Sheet.tsx'
 import { YA_WORDS } from '../../yearahead/words.ts'
@@ -33,6 +33,8 @@ import { PLANNER_WORDS } from '../../planner/words.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { SMALL_WORDS } from '../small/words.ts'
 import type { YMD } from '../../core/time/date.ts'
+import { monthYear, shortDate } from '../../i18n/dates.ts'
+import { yearsFor } from '../../i18n/yearText.ts'
 
 /** Korea's New Year fortune book, with its 144 verses, fetched when it is opened. */
 const KoreanYearBook = lazy(() => import('../small/KoreanYearBook.tsx'))
@@ -59,14 +61,13 @@ const STRIP: Record<Lang, string[]> = {
 
 /** This month in Bangkok, and the twelve after it, as start choices. */
 function startChoices(lang: Lang, now = new Date()) {
-  const w = pick(YA_WORDS, lang)
   const d = dateAtOffset(now.getTime(), 7)
   const y = d.getUTCFullYear()
   const m = d.getUTCMonth() + 1
   return Array.from({ length: 13 }, (_, k) => {
     const year = y + Math.floor((m - 1 + k) / 12)
     const month = ((m - 1 + k) % 12) + 1
-    const name = w.monthLabel(year, month)
+    const name = monthYear(year, month, lang)
     return { year, month, key: `${year}-${month}`, name, label: `${name}${k === 0 ? pick(W, lang).thisMonth : ''}` }
   })
 }
@@ -309,7 +310,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
       )}
       {next && (
         <p className="ya-next">
-          <b>{p.nextDate}</b> {fmtYmd(next.date, lang)} · {w.art[next.art]?.name ?? next.art}: {next.title}
+          <b>{p.nextDate}</b> {shortDate(next.date, lang)} · {w.art[next.art]?.name ?? next.art}: {next.title}
         </p>
       )}
       <div className="print-offer">
@@ -362,7 +363,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const person = who?.views ?? null
   const [own] = useTradition()
   // About half a second of sums, so only when the person, the start month or the tradition changes.
-  const full = useMemo(() => (person ? yearAhead(person, { year: start.year, month: start.month }, 12, lang, own) : null), [person, start.year, start.month, lang, own])
+  const full = useMemo(() => (person ? yearsFor(yearAhead(person, { year: start.year, month: start.month }, 12, lang, own), lang) : null), [person, start.year, start.month, lang, own])
   const [hidden, setHidden] = useState<ArtId[]>(loadHidden)
   const setHide = (next: ArtId[]) => {
     setHidden(next)
@@ -482,7 +483,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           <ul className="ya-events">
             {ya.events.map((e, k) => (
               <li key={k}>
-                <span className="ya-date">{fmtYmd(e.date, lang)}</span>
+                <span className="ya-date">{shortDate(e.date, lang)}</span>
                 <span className="ya-art-name">{w.art[e.art]?.name ?? e.art}</span>
                 <Said title={e.title} text={e.text} term={e.term} lang={lang} />
               </li>

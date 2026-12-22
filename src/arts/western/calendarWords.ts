@@ -1,12 +1,15 @@
 // The English words of the Western astrology calendar. The Thai is in calendarWords.th.ts.
 import type { WesternCalendarWords } from './calendarWords.types.ts'
 import { TH } from './calendarWords.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: WesternCalendarWords = {
   westernAstrologyCalendar: 'Western astrology calendar',
   year: 'Year',
   month: 'Month',
-  yearRange: 'This calendar covers 1700 to 2200.',
+  get yearRange() {
+    return `This calendar covers ${yearIn(1700, 'en')} to ${yearIn(2200, 'en')}.`
+  },
   timesHelp: "Times are in this device's time zone. Each day shows the Moon's sign at noon, moon phases, planets changing sign and planets turning backwards (retrograde) or forwards.",
   retrogradesIn: (year) => `Retrograde periods in ${year}`,
   whenAPlanetSeems: 'When a planet seems to move backwards, its matters slow down and come back for review. Mercury retrograde is the best known: double-check messages, travel and contracts.',

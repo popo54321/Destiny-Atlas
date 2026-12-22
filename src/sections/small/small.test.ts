@@ -68,7 +68,7 @@ describe('the Maya day', () => {
   }
   it('gives the published dates', () => {
     expect(name(2012, 12, 21)).toBe('4 Ajaw') // 13.0.0.0.0
-    expect(name(-3113, 8, 11)).toBe('4 Ajaw') // 11 August 3114 BCE, the start of the count
+    expect(name(-3113, 8, 11)).toBe('4 Ajaw') // 11 August 3114 BC, the start of the count
     expect(name(2026, 12, 21)).toBe('8 B’en') // 13.0.14.3.13, as Wikipedia gives it for the day
     expect(name(2025, 1, 18)).toBe('8 Chuwen') // Waqxaqib' B'atz', Guatemala's state news agency
     expect(name(2025, 10, 5)).toBe('8 Chuwen') // the next two, as the daykeepers' group Saq' B'e lists them

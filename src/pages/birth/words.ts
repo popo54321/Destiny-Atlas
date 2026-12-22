@@ -1,9 +1,10 @@
 // The English words of the clash-year page (ปีชง) and Your birthday. The Thai is in words.th.ts.
 import type { BirthWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: BirthWords = {
-  year: (y) => String(y),
+  year: (y) => String(yearIn(y, 'en')),
   weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
   months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
   date: (weekday, day, month, year) => `${weekday} ${day} ${month} ${year}`,

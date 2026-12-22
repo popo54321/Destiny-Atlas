@@ -1,3 +1,4 @@
+import { shortDate } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { BRANCHES } from '../../core/ganzhi/index.ts'
@@ -8,7 +9,6 @@ import { palaceParagraph, ziweiReading, ziweiText } from './reading.ts'
 import { lunarOf, ziweiChart } from './chart.ts'
 import type { MainStar } from './stars.ts'
 import { periodFor } from './flow.ts'
-import { shortDate } from '../../i18n/dates.ts'
 import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { ZIWEI_WORDS } from './words.ts'
 import { brightWord, starFull, starPlain, stagePlain, ZIWEI_VIEW } from './plainView.ts'
@@ -51,7 +51,7 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
         {name ? ` · ${name}` : ''} <span className="zw-cn">紫微斗數</span>
       </div>
       <div>
-        {lang === 'th' && chart.birth ? shortDate(chart.birth.solar, 'th') : chart.birth?.solar} {lang === 'th' && chart.birth ? `${chart.birth.time}${chart.birth.sunTime ? ` (เวลาสุริยะ ${chart.birth.sunTime})` : ''}` : chart.birth?.clock}
+        {chart.birth && shortDate(chart.birth.solar, lang)} {lang === 'th' && chart.birth ? `${chart.birth.time}${chart.birth.sunTime ? ` (เวลาสุริยะ ${chart.birth.sunTime})` : ''}` : chart.birth?.clock}
       </div>
       <div className="muted">
         {lang === 'th'

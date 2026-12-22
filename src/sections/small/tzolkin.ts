@@ -1,6 +1,6 @@
 // The Maya day of a date (ROADMAP J44): a number from 1 to 13 with one of twenty day signs, which
 // together come round every 260 days. The count is lined up with our calendar by the GMT
-// correlation: 13.0.0.0.0 4 Ajaw 8 Kumk'u is Julian day 584283 (11 August 3114 BCE), the one most
+// correlation: 13.0.0.0.0 4 Ajaw 8 Kumk'u is Julian day 584283 (11 August 3114 BC), the one most
 // scholars use and the one highland daykeepers in Guatemala still keep without a break.
 import { dayNumber, fromDayNumber } from '../../core/lunisolar/index.ts'
 import type { YMD } from '../../core/time/date.ts'

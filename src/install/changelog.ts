@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Choose how years are counted',
+      notes: [
+        'New in Settings: show years as AD or as Thai Buddhist years (BE), whichever language you use. Every page follows your choice.',
+        'Birth dates are now typed as day, month and year. You can type 1994 or 2537: the app understands both, and shows the other one underneath.',
+        'On a phone, the words in the Chinese chart no longer run into each other.',
+      ],
+    },
+    th: {
+      title: 'เลือกได้ว่าจะดูปีเป็น พ.ศ. หรือ ค.ศ.',
+      notes: [
+        'เพิ่มในหน้าตั้งค่า เลือก พ.ศ. หรือ ค.ศ. ได้ไม่ว่าจะใช้ภาษาไหน แล้วปีจะเปลี่ยนตามทุกหน้า',
+        'วันเกิดกรอกแยกเป็นวัน เดือน ปี พิมพ์ 2537 หรือ 1994 ก็ได้ แอปรู้ว่าเป็นปีเดียวกัน และบอกอีกแบบไว้ข้างล่าง',
+        'ตัวหนังสือในผังดวงจีนไม่ทับกันแล้วบนมือถือ',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'All the Thai rewritten',
       notes: [
         'Every page in Thai now reads the way people speak, with no stiff or translated lines, and the same word for the same thing on every page.',

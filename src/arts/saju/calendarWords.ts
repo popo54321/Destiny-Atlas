@@ -1,6 +1,7 @@
 // The English words of the Korean Saju calendar. The Thai is in calendarWords.th.ts.
 import type { SajuCalendarWords } from './calendarWords.types.ts'
 import { TH } from './calendarWords.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: SajuCalendarWords = {
   your: 'your',
@@ -9,7 +10,7 @@ const EN: SajuCalendarWords = {
   year: 'Year',
   month: 'Month',
   thisMonth: 'This month',
-  yearRange: (MIN, MAX) => `This calendar covers ${MIN} to ${MAX}.`,
+  yearRange: (MIN, MAX) => `This calendar covers ${yearIn(Number(MIN), 'en')} to ${yearIn(Number(MAX), 'en')}.`,
   lunarDatesAndSolar: 'Lunar dates (음력) and solar terms (절기) follow Korean Standard Time, as the Korea Astronomy and Space Science Institute publishes them, so a few dates differ by a day from Chinese calendars. Each day shows its 일진 (日辰, day pillar) and its 12직 (十二直), the twelve day officers used to pick days.',
   daysWhoseBranchClashes: (whose, x, dayBranch) => `Days whose branch clashes (충) with ${whose} day branch ${x} (${dayBranch}) are marked 충; open a day to see how it meets that chart.`,
   today: 'today',

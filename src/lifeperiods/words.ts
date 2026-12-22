@@ -7,6 +7,7 @@ import type { DayPlanet } from '../arts/thai/thai.ts'
 import type { Lang } from '../i18n/lang.ts'
 import { TH } from './words.th.ts'
 import type { LpWords } from './words.types.ts'
+import { yearIn } from '../i18n/years.ts'
 
 export type { LpArt, LpTone, LpWords } from './words.types.ts'
 
@@ -48,12 +49,12 @@ const EN: LpWords = {
     Scorpio: 'deep change', Sagittarius: 'travel and big ideas', Capricorn: 'ambition and responsibility',
     Aquarius: 'freedom and friends', Pisces: 'dreams and caring for others',
   },
-  years: (from, to) => `${from} to ${to}`,
+  years: (from, to) => `${yearIn(from, 'en')} to ${yearIn(to, 'en')}`,
   now: (plain, years) => `Now: ${plain}, ${years}.`,
-  next: (plain, from) => `Next: ${plain}, from ${from}.`,
-  inYear: (y) => `in ${y}`,
-  nextGood: (plain, y) => `Next good year: ${y}, ${plain}.`,
-  notYet: (from) => `The first stretch starts in ${from}.`,
+  next: (plain, from) => `Next: ${plain}, from ${yearIn(from, 'en')}.`,
+  inYear: (y) => `in ${yearIn(y, 'en')}`,
+  nextGood: (plain, y) => `Next good year: ${yearIn(y, 'en')}, ${plain}.`,
+  notYet: (from) => `The first stretch starts in ${yearIn(from, 'en')}.`,
   noTime: 'Needs a birth time.',
   none: 'Nothing to show for this person.',
   timeline: 'Timeline of every art’s life periods',

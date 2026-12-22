@@ -4,7 +4,7 @@
 // reading are behind "Why?", and how to hold the phone, front and back, the 24 directions and when
 // the compass reads wrong each fold up. Every reading comes from the Flying Stars art's own code
 // (src/sections/compass/reading.ts).
-import { typedYear } from '../../i18n/thai.ts'
+import { typedYear } from '../../i18n/years.ts'
 import { useId, useMemo, useState } from 'react'
 import { useLang, type Lang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'

@@ -1,12 +1,15 @@
 // The English words of the Flying Stars calendar. The Thai is in calendarWords.th.ts.
 import type { FlyingstarsCalendarWords } from './calendarWords.types.ts'
 import { TH } from './calendarWords.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: FlyingstarsCalendarWords = {
   flyingStarCalendar: 'Flying Star calendar',
   year: 'Year',
   month: 'Month',
-  yearRange: 'This calendar covers 1901 to 2099.',
+  get yearRange() {
+    return `This calendar covers ${yearIn(1901, 'en')} to ${yearIn(2099, 'en')}.`
+  },
   avoid: 'Avoid',
   whereTheBadStars: 'Where the bad stars sit this month',
   suitable: 'suitable',

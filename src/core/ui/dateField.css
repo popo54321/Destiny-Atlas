@@ -1,0 +1,5 @@
+.date-field { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.date-boxes { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.date-year { display: inline-flex; gap: 0.35rem; align-items: center; }
+.date-year input { width: 5.2em; }
+.date-wrong { color: var(--fire); }

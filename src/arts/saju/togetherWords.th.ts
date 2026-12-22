@@ -4,6 +4,7 @@ import type { SajuTogetherWords } from './togetherWords.ts'
 import { elKo } from './korean.ts'
 import { TH as SJ } from './words.th.ts'
 import { STEM_INFO, type Element } from '../../core/ganzhi/index.ts'
+import { thaiYear } from '../../i18n/thai.ts'
 
 const EL: Record<Element, string> = { Wood: 'ไม้', Fire: 'ไฟ', Earth: 'ดิน', Metal: 'ทอง', Water: 'น้ำ' }
 
@@ -15,7 +16,7 @@ export const SAJU_TOGETHER_TH: SajuTogetherWords = {
   useful: 'ธาตุที่ช่วยคุณ (용신)',
   usefulValue: (o) => `${EL[o.yongsin]} รองลงมาคือ${EL[o.huisin]} ส่วน${EL[o.gisin]}กับ${EL[o.gusin]}ใช้แต่น้อย (용신 ${elKo(o.yongsin)} จาก ${o.method})`,
   luck: 'ช่วงสิบปีนี้ (대운)',
-  luckValue: (o) => `ปี ${o.start + 543} ถึง ${o.end + 543}: ${SJ.verdictPlain[o.verdict]} (${o.gz})`,
+  luckValue: (o) => `ปี ${thaiYear(o.start)} ถึง ${thaiYear(o.end)}: ${SJ.verdictPlain[o.verdict]} (${o.gz})`,
   samjae: 'สามปีที่ต้องระวัง (삼재)',
-  samjaeValue: (a, b) => `ปี ${a + 543} ถึง ${b + 543}`,
+  samjaeValue: (a, b) => `ปี ${thaiYear(a)} ถึง ${thaiYear(b)}`,
 }

@@ -1,6 +1,7 @@
 // The English words of the Nine Star Ki calendar. The Thai is in calendarWords.th.ts.
 import type { NinestarCalendarWords } from './calendarWords.types.ts'
 import { TH } from './calendarWords.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: NinestarCalendarWords = {
   you: 'you',
@@ -8,7 +9,9 @@ const EN: NinestarCalendarWords = {
   and: 'and',
   year: 'Year',
   month: 'Month',
-  yearRange: 'This calendar covers 1901 to 2099.',
+  get yearRange() {
+    return `This calendar covers ${yearIn(1901, 'en')} to ${yearIn(2099, 'en')}.`
+  },
   yourDirectionsThisMonth: 'Your directions this month',
   forYou: 'For you:',
   dayBoardForShort: 'Day board (for short trips and errands)',

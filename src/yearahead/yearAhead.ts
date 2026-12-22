@@ -5,7 +5,6 @@
 // Korean or feng shui year, a luck pillar, a dasha change, Sade Sati, a planet's return, a Korean 삼재
 // year, a Thai year of life, a new Personal Year).
 import type { GdPerson } from '../calendar/gooddays/person.ts'
-import type { YMD } from '../calendar/gooddays/types.ts'
 import { thaiWindow, thaiYaMonth, type ThaiWindow } from '../arts/thai/yearAhead.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { YA_WORDS } from './words.ts'
@@ -21,8 +20,6 @@ import type { ArtMonth, MonthTogether, YaEvent, YaMonth, YearAhead } from './typ
 
 export type { ArtMonth, YaMonth, YearAhead } from './types.ts'
 
-/** A date as the page writes it: "15 Mar 2026", or "15 มี.ค. 2026" in Thai. */
-export const fmtYmd = (d: YMD, lang: Lang = 'en') => pick(YA_WORDS, lang).date(d)
 const addMonths = (y: number, m: number, k: number) => ({ year: y + Math.floor((m - 1 + k) / 12), month: ((m - 1 + k) % 12) + 1 })
 
 // ---------- Together ----------

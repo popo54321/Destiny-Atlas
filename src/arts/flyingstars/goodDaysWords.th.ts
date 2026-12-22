@@ -9,6 +9,7 @@ import { thaiList as list, thaiYear } from '../../i18n/thai.ts'
 import type { FlyingStarsGdWords, FsMansion } from './goodDaysWords.ts'
 import { STAR_FS } from './texts.ts'
 import { TH as FS } from './words.th.ts'
+import { eraYear } from '../../i18n/years.ts'
 
 const semi = (xs: string[]) => xs.join(' · ')
 const officer = (zh: string) => (OFFICER_TH[zh] ? `${zh} (${OFFICER_TH[zh]})` : zh)
@@ -85,7 +86,7 @@ const BAD_DIRS = 'ทิศที่ต้องระวัง: 五黃 二黑 �
 export const FLYINGSTARS_GD_PLAIN_TH: FlyingStarsGdWords = {
   ...FLYINGSTARS_GD_TH,
   star: (s: Star) => `${zh2(s)} ${FS_NAME[s]}`,
-  ruling: (name, e) => withTerm('ดาวประจำวันเป็นดาวที่ดีที่สุดในช่วงนี้ เหมาะกับงานฉลอง', `ดาวประจำวัน ${name} ยุค ${e.period} (พ.ศ. ${thaiYear(e.from)}–${thaiYear(e.to)})`),
+  ruling: (name, e) => withTerm('ดาวประจำวันเป็นดาวที่ดีที่สุดในช่วงนี้ เหมาะกับงานฉลอง', `ดาวประจำวัน ${name} ยุค ${e.period} (${eraYear(e.from, 'th')}–${thaiYear(e.to)})`),
   nine: (name) => withTerm('ดาวประจำวันเป็นดาวสว่าง เหมาะกับงานฉลอง', `ดาวประจำวัน ${name}`),
   white: (name) => withTerm('ดาวประจำวันเป็นหนึ่งในสามดาวขาวที่ให้โชค ดีกับเรื่องส่วนใหญ่', `ดาวประจำวัน ${name}`),
   s4Good: (name) => withTerm('ดาวประจำวันช่วยเรื่องการเรียนและความรัก เหมาะกับเรื่องนี้', `ดาวประจำวัน ${name}`),
