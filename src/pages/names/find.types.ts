@@ -6,12 +6,17 @@ export interface FindWords {
   find: string
   intro: string
   choice: string
+  /** Ask the district office before registering. */
+  register: string
   forBaby: string
   wish: string
   wishes: Record<Wish, string>
   usual: string
   usuals: Record<Usual, string>
   usualNote: string
+  age: string
+  ages: { baby: string; grown: string }
+  olderNote: string
   surname: string
   surnamePlaceholder: string
   more: string

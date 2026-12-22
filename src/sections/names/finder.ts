@@ -33,12 +33,14 @@ export interface FindChoice {
   wish: Wish
   kind: NameKind
   usual: Usual
+  /** For a baby, the names more usual among grandparents come lower. */
+  baby: boolean
   /** A first letter, or '' for any. */
   letter: string
   length: Length | null
   surname: string
 }
-export const NO_CHOICE: FindChoice = { wish: 'any', kind: 'first', usual: 'a', letter: '', length: null, surname: '' }
+export const NO_CHOICE: FindChoice = { wish: 'any', kind: 'first', usual: 'a', baby: true, letter: '', length: null, surname: '' }
 
 export interface Found {
   entry: FirstName
@@ -57,8 +59,8 @@ export const withSurname = (name: string, c: Pick<FindChoice, 'surname' | 'kind'
 
 const lengthOf = (e: FirstName): Length => Math.min(e.syllables, 4) as Length
 
-/** What a name is worth for a wish: the checker's score, then the first letter, then the meaning. */
-const worth = (f: Found) => f.read.score + (f.letterFits ? 1 : 0) + (f.meaningFits ? 0.6 : 0)
+/** What a name is worth for a wish: the checker's score, then the first letter, then the meaning, less for an older name when it is for a baby. */
+const worth = (f: Found, baby: boolean) => f.read.score + (f.letterFits ? 1 : 0) + (f.meaningFits ? 0.6 : 0) - (baby && f.entry.older ? 1 : 0)
 
 /** Every name with no bad-luck letter for the birth day that passes the choices, the best fit for the wish first. */
 export function findNames(birth: DayPlanet, c: FindChoice): Found[] {
@@ -74,7 +76,7 @@ export function findNames(birth: DayPlanet, c: FindChoice): Found[] {
     const meaningFits = c.wish !== 'any' && entry.about.some((t) => WISH[c.wish as Exclude<Wish, 'any'>].about.includes(t))
     found.push({ entry, read, letterFits, meaningFits })
   }
-  return found.sort((a, b) => worth(b) - worth(a) || (a.entry.name < b.entry.name ? -1 : 1))
+  return found.sort((a, b) => worth(b, c.baby) - worth(a, c.baby) || (a.entry.name < b.entry.name ? -1 : 1))
 }
 
 /** The first letters that still give a name with the other choices, in the order of the alphabet. */

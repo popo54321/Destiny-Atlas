@@ -5,7 +5,7 @@ import { cleanSurname, findNames, lettersLeft, NO_CHOICE, wishPlace, WISHES, wit
 
 // Names of kings, queens and other royals, and names still tied to one famous person (politicians, a singer).
 const KEPT_OUT =
-  'ภูมิพล สิริกิติ์ สิรินธร วชิราลงกรณ์ วชิราวุธ จุฬาภรณ์ จุฬาลงกรณ์ อุบลรัตน์ โสมสวลี ศรีรัศมิ์ สุทิดา สุธิดา พัชรกิติยาภา ทีปังกร สิริวัณณวรี กัลยาณี กัลยาณิวัฒนา อานันท์ อานันทมหิดล อาภากร รังสิต ดำรง จักรพงษ์ มหิดล รพี อาทิตยา อทิตยาทร สุริโยทัย นเรศวร สว่างวัฒนา มงกุฎ ประชาธิปก ทักษิณ ยิ่งลักษณ์ แพทองธาร ประยุทธ์ อนุทิน พิธา ธนาธร เศรษฐา อภิสิทธิ์ ปรีดี เปรม ชวน บรรหาร ลลิษา ภูริทัต สุดารัตน์'.split(' ')
+  'ภูมิพล สิริกิติ์ สิรินธร วชิราลงกรณ์ วชิราวุธ จุฬาภรณ์ จุฬาลงกรณ์ อุบลรัตน์ โสมสวลี ศรีรัศมิ์ สุทิดา สุธิดา พัชรกิติยาภา ทีปังกร สิริวัณณวรี กัลยาณี กัลยาณิวัฒนา อานันท์ อานันทมหิดล อาภากร รังสิต ดำรง จักรพงษ์ มหิดล รพี อาทิตยา อทิตยาทร สุริโยทัย นเรศวร สว่างวัฒนา มงกุฎ ประชาธิปก ทักษิณ ยิ่งลักษณ์ แพทองธาร ประยุทธ์ อนุทิน พิธา ธนาธร เศรษฐา อภิสิทธิ์ ปรีดี เปรม ชวน บรรหาร ลลิษา ภูริทัต สุดารัตน์ ศรีนครินทร์ สังวาลย์ สินีนาฏ สิริภา สิริภาจุฑาภรณ์ เสาวภา รำไพพรรณี สุวัทนา เพชรรัตน เพชรรัตน์ พลอยไพลิน จักรี ตากสิน นวมินทร์ อดุลยเดช'.split(' ')
 
 describe('the names', () => {
   it('has more than 300 first names and 50 nicknames, each once', () => {
@@ -29,12 +29,28 @@ describe('the names', () => {
     expect(Object.keys(ROOTS).filter((r) => !used.has(r))).toEqual([])
   })
 
+  it('never praises the colour of someone’s skin', () => {
+    for (const n of [...FIRST_NAMES, ...NICKNAMES]) {
+      expect(n.meaning.en, n.name).not.toMatch(/\bskin\b|\bfair\b|complexion/)
+      expect(n.meaning.th, n.name).not.toContain('ผิว')
+    }
+  })
+
   it('leaves out royal names and names tied to one famous person', () => {
     expect([...FIRST_NAMES, ...NICKNAMES].filter((n) => KEPT_OUT.includes(n.name)).map((n) => n.name)).toEqual([])
   })
 })
 
 describe('findNames', () => {
+  it('puts names more usual among grandparents lower for a baby, and never hides them', () => {
+    const at = (baby: boolean) => findNames(7, { ...NO_CHOICE, baby }).map((f) => f.entry)
+    const [forBaby, forGrown] = [at(true), at(false)]
+    expect(forBaby.slice(0, 40).filter((e) => e.older)).toEqual([])
+    expect(forBaby.length).toBe(forGrown.length)
+    expect(forBaby.findIndex((e) => e.name === 'สมพร')).toBeGreaterThan(forGrown.findIndex((e) => e.name === 'สมพร'))
+    expect(FIRST_NAMES.filter((e) => e.older).length).toBe(63)
+  })
+
   it('never offers a name with a bad-luck letter, and has names for everyone', () => {
     for (const birth of BIRTH_DAYS) {
       for (const usual of ['a', 'f', 'm'] as const) {

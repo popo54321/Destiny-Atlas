@@ -131,7 +131,7 @@ describe('Lucky names and numbers', () => {
     await show(page)
     await click(button('Find a name'))
     expect((el('.names-field input') as HTMLInputElement).value).toBe('ใจดี')
-    await pickOption(2, 'nick')
+    await pickOption(3, 'nick')
     expect(host.querySelector('.names-page > .names-field input')).toBeNull()
     expect(host.textContent).not.toContain('With the surname:')
   })
