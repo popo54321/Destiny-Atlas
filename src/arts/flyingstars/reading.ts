@@ -7,6 +7,7 @@ import {
   FLIGHT,
   GOOD_MANSIONS,
   isPastFormation,
+  natalChart,
   monthOverlay,
   timely,
   periodAt,
@@ -20,6 +21,8 @@ import {
 } from './flyingstars.ts'
 import { chartYears, homeAdvice, homeChart, houseFit, layoutMood, mainFormations, readSectors, touchyMoney, visitNote, yearNoBuilding, type Home, type Sector } from './home.ts'
 import { KUA_TEXT, MANSION_TEXT, FORMATION_TEXT, PALACE_EN, STAR_FS } from './texts.ts'
+import { placedRooms, roomFacts, twoFronts } from './rooms.ts'
+import { ROOM_WORDS } from './roomWords.ts'
 import type { VisitSummary } from './words.types.ts'
 import { FLYINGSTARS_WORDS, deg, type FlyingStarsWords, type GoodFor } from './words.ts'
 
@@ -137,6 +140,20 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
   const advice = homeAdvice(sectors, k, yo.afflictions, running)
   const three = [w.now.sleep(advice), w.now.work(advice), w.now.leave(advice, now.year)]
   out.push({ id: `${id}-now`, title: w.now.title(h.name), native: `${running}運`, paragraphs: [...three, w.now.note], plainTitle: w.now.title(h.name), plain: three })
+  const rw = ROOM_WORDS[lang]
+  const fronts = twoFronts(h, k, today)
+  if (fronts) out.push({ id: `${id}-condo`, title: rw.condoReading(h.name), native: '坐向', paragraphs: [rw.frontsWhy, ...rw.condoPlain(fronts)], plainTitle: rw.condoReading(h.name), plain: rw.condoPlain(fronts) })
+  const rooms = roomFacts(h, k, today)
+  if (rooms.length)
+    out.push({
+      id: `${id}-rooms`,
+      title: rw.readingTitle(h.name),
+      native: '門 · 主 · 灶',
+      paragraphs: [rw.readingIntro],
+      bullets: rooms.map((f) => `${rw.roomAt(f.kind, f.at)}: ${[rw.says(f), ...rw.todo(f, false), rw.year(f) ?? '', f.metal ? rw.metal : ''].filter(Boolean).join(' ')}`),
+      plainTitle: rw.readingTitle(h.name),
+      plain: rw.plain(rooms),
+    })
   const overview: string[] = [w.natal.facing({ name: h.name, c, start }), w.natal.method(c), ...(c.voidLine ? [w.natal.voidLine(c)] : []), w.natal.forms(c.formations)]
   const mood = layoutMood(c, running)
   const natalTone: ReadingSection['tone'] = mood === 'challenging' || mood === 'favourable' ? mood : 'mixed'
@@ -273,6 +290,8 @@ export function flyingStarsText({ kua, homes, today = new Date() }: FlyingStarsR
     const c = homeChart(h)
     lines.push('')
     lines.push(`Home "${h.name}": facing ${deg(c.facingDeg)}, ${chartSummary(c)}`)
+    if (h.kind === 'condo') lines.push(`A condo or flat: the facing is the balcony or largest window${h.entrance === undefined ? '' : `; the building's main entrance faces ${deg(h.entrance)}, which gives ${chartSummary(natalChart(h.period, h.entrance))}`}`)
+    if (h.rooms) lines.push(`Rooms: ${placedRooms(h.rooms).map((r) => `${r.kind === 'shelf' ? 'prayer shelf' : r.kind} ${PALACE_EN[r.at]}`).join(', ')}`)
     if (c.voidLine) lines.push(`On a void line (${c.voidLine === 'major' ? '大空亡' : '小空亡'})`)
     lines.push(`Formations: ${c.formations.map((f) => `${FORMATION_TEXT[f].zh} ${FORMATION_TEXT[f].en}${isPastFormation(f, c.period, running) ? ` (of Period ${c.period}, over)` : ''}`).join(', ') || 'none'}`)
     lines.push('Grid rows (south at top: SE S SW / E C W / NE N NW):')

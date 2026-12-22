@@ -197,13 +197,13 @@ export function houseSections(a: HouseAnswer, name: string, lang: Lang, person?:
 /**
  * Saves the house to the person's homes, the list the Flying Stars house chart on Readings reads
  * (`bazi.flyingstars.homes.v1`). A home already saved with the same direction and period is not
- * added twice. Returns the home's name.
+ * added twice. A condo is saved as one, read from its balcony. Returns the home's name.
  */
-export function saveHouse(personId: string, a: HouseAnswer, name: string, year: number | null): string {
+export function saveHouse(personId: string, a: HouseAnswer, name: string, year: number | null, condo = false): string {
   const homes = loadHomes(personId)
   const same = homes.find((h) => Math.abs(h.facing - a.facingDeg) < 0.25 && h.period === a.period)
   if (same) return same.name
-  const home: Home = { id: newHomeId(), name, facing: a.facingDeg, period: a.period, ...(year ? { year } : {}) }
+  const home: Home = { id: newHomeId(), name, facing: a.facingDeg, period: a.period, ...(year ? { year } : {}), ...(condo ? { kind: 'condo' as const } : {}) }
   saveHomes(personId, [...homes, home])
   return name
 }

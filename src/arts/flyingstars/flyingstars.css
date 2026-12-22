@@ -1,5 +1,5 @@
 .fs-kua-body { display: flex; flex-wrap: wrap; gap: 1.2rem; align-items: flex-start; }
-.fs-kua-body > div:first-child { flex: 1; min-width: 240px; }
+.fs-kua-body > div:first-child { flex: 1; min-width: min(100%, 240px); }
 .fs-big { font-size: 1.15rem; font-family: var(--serif); margin: 0.2rem 0; }
 .fs-big b { font-size: 1.6rem; color: var(--accent); }
 .fs-mansions { columns: 2; column-gap: 1.2rem; padding-left: 1.1rem; margin: 0.4rem 0; }
@@ -41,7 +41,7 @@ details.fs-tech { margin-top: 0.4rem; color: var(--muted); }
 details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85em; }
 .fs-visit { position: absolute; bottom: 2px; right: 4px; display: flex; gap: 0.3rem; font-size: 0.66rem; color: var(--accent); }
 .fs-home-body { display: flex; flex-wrap: wrap; gap: 1.2rem; align-items: flex-start; }
-.fs-sector { flex: 1; min-width: 240px; }
+.fs-sector { flex: 1; min-width: min(100%, 240px); }
 .fs-sector h4 { margin-bottom: 0.3rem; }
 .fs-sector p { margin: 0.3rem 0; }
 .fs-forms { display: flex; flex-wrap: wrap; gap: 0.35rem; }
@@ -50,7 +50,7 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
 .fs-form-tag.bad { background: #f3dcd6; color: #7a2419; }
 .fs-form { border: 1px dashed var(--border); border-radius: 8px; padding: 0.7rem; margin: 0.6rem 0; }
 .fs-form-body { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
-.fs-form-body > div { flex: 1; min-width: 240px; }
+.fs-form-body > div { flex: 1; min-width: min(100%, 240px); }
 .fs-form-buttons { margin-top: 0.4rem; }
 
 .fs-ring .ring-out { fill: var(--card); stroke: var(--board-line); stroke-width: 2; }
@@ -75,7 +75,7 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
 .fs-cal .day.fs-clash { background-image: linear-gradient(225deg, var(--fire) 0 9px, transparent 9px); }
 .fs-cal .day.fs-po { background-color: #f9f1ef; }
 .fs-period { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin-bottom: 1rem; }
-.fs-period-text { flex: 1; min-width: 240px; }
+.fs-period-text { flex: 1; min-width: min(100%, 240px); }
 @media (max-width: 640px) {
   .fs-grid { grid-template-columns: repeat(3, minmax(0, 6rem)); grid-template-rows: repeat(3, minmax(5.8rem, auto)); }
   .fs-top { gap: 0.8rem; }
@@ -87,3 +87,27 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
 .fs-visits { margin: 0.3rem 0 0.8rem; padding-left: 1.1rem; }
 .fs-visits li { margin: 0.35rem 0; overflow-wrap: anywhere; }
 .fs-brings summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; color: var(--accent); }
+/* Your rooms on the plan, and a condo's two readings (J42). */
+.fs-rooms h4, .fs-fronts h4 { margin: 1rem 0 0.3rem; }
+.fs-room-picks { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
+.fs-room-picks .person-chip { min-height: 2.75rem; }
+.fs-plan { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; border: 2px solid var(--board-line); background: var(--card); }
+.fs-plan-part { min-height: 5rem; min-width: 0; border: 1px solid var(--border); background: transparent; color: var(--text); font: inherit; padding: 0.3rem; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; text-align: left; overflow-wrap: anywhere; }
+.fs-plan-part:hover { border-color: var(--gold); }
+.fs-plan-part.has { background: #f7eedb; box-shadow: inset 0 0 0 2px var(--accent); }
+.fs-plan-dir { font-size: 0.72rem; color: #665846; }
+.fs-plan-room { font-size: 0.75rem; line-height: 1.25; font-weight: 600; }
+.fs-room-list { list-style: none; padding: 0; margin: 0.4rem 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.fs-room { border: 1px solid var(--border); border-radius: 8px; padding: 0.6rem 0.8rem; background: var(--card); overflow-wrap: anywhere; }
+.fs-room p { margin: 0.35rem 0; }
+.fs-room ul { margin: 0.3rem 0; padding-left: 1.1rem; }
+.fs-room-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.2rem 0.6rem; }
+.fs-room-head h5 { margin: 0; font-size: 1rem; }
+.fs-room-grade { font-size: 0.78rem; padding: 0.1rem 0.5rem; border-radius: 4px; background: #ece7de; color: #4f4334; }
+.fs-room-grade.good { background: #e3f1df; color: #24572c; }
+.fs-room-grade.care { background: #f7e9b5; color: #5a4200; }
+.fs-room .link { min-height: 2.75rem; min-width: 2.75rem; text-align: left; }
+.fs-two { border-collapse: collapse; table-layout: fixed; width: 100%; max-width: 30rem; }
+.fs-two th, .fs-two td { border: 1px solid var(--border); padding: 0.4rem; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.fs-form .adjust-options .person-chip { min-height: 2.75rem; }
+.fs-said { min-height: 1.4em; margin: 0.4rem 0; }
