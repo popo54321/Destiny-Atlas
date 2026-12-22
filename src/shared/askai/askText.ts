@@ -4,13 +4,20 @@ import type { Person } from '../../people/people.ts'
 import { isUnfilled, personLabel } from '../../people/people.ts'
 import { ASK_AI_WORDS } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
+import { isoOf } from '../../core/time/index.ts'
 
-/** Birth details in one line. The date stays as saved (YYYY-MM-DD, AD), whatever count of years the app shows. */
-export function birthLine(p: Person, index: number, lang: Lang): string | null {
+/** Today on this device, YYYY-MM-DD. */
+export const todayIso = () => {
+  const d = new Date()
+  return isoOf({ year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() })
+}
+
+/** Birth details in one line. The date stays as saved (YYYY-MM-DD, AD), whatever count of years the app shows. `called` stands in for the name. */
+export function birthLine(p: Person, index: number, lang: Lang, called?: string): string | null {
   if (isUnfilled(p)) return null
   const w = pick(ASK_AI_WORDS, lang)
   const f = p.form
-  return w.born(personLabel(p, index, lang), f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
+  return w.born(called ?? personLabel(p, index, lang), f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
 }
 
 export interface AskParts {
