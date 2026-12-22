@@ -8,19 +8,29 @@ export interface LocalDateTime {
   minute: number
 }
 
+/** One clock per time zone: making one is slow, and a page of days asks for hundreds of offsets. */
+const clocks = new Map<string, Intl.DateTimeFormat>()
+function clockOf(timeZone: string): Intl.DateTimeFormat {
+  let fmt = clocks.get(timeZone)
+  if (!fmt) {
+    fmt = new Intl.DateTimeFormat('en-GB', {
+      timeZone,
+      hourCycle: 'h23',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+    })
+    clocks.set(timeZone, fmt)
+  }
+  return fmt
+}
+
 /** Offset in minutes (local minus UTC) of an IANA time zone at a given UTC instant. */
 export function zoneOffsetMinutes(timeZone: string, utcMillis: number): number {
-  const fmt = new Intl.DateTimeFormat('en-GB', {
-    timeZone,
-    hourCycle: 'h23',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    hour: '2-digit',
-    minute: '2-digit',
-    second: '2-digit',
-  })
-  const parts = Object.fromEntries(fmt.formatToParts(new Date(utcMillis)).map((p) => [p.type, p.value]))
+  const parts = Object.fromEntries(clockOf(timeZone).formatToParts(new Date(utcMillis)).map((p) => [p.type, p.value]))
   const asUtc = Date.UTC(
     Number(parts.year),
     Number(parts.month) - 1,

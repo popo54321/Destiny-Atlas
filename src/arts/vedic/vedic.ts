@@ -59,11 +59,19 @@ export function siderealLon(g: Graha, ms: number): number {
   return norm(pointLon(g, new Date(ms)) - ay.true)
 }
 
+/** The Sun and Moon at the moments asked for lately: the five limbs of one day look at the same moments. */
+const lately = new Map<number, { readonly sun: number; readonly moon: number }>()
+
 /** Sidereal Sun and Moon together (for the panchang). */
-export function sunMoon(ms: number): { sun: number; moon: number } {
+export function sunMoon(ms: number): { readonly sun: number; readonly moon: number } {
+  const known = lately.get(ms)
+  if (known) return known
   const ay = ayanamsa(ms).true
   const d = new Date(ms)
-  return { sun: norm(pointLon('Sun', d) - ay), moon: norm(pointLon('Moon', d) - ay) }
+  const at = { sun: norm(pointLon('Sun', d) - ay), moon: norm(pointLon('Moon', d) - ay) }
+  if (lately.size >= 400) lately.clear()
+  lately.set(ms, at)
+  return at
 }
 
 function speedOf(g: Graha, ms: number): number {
@@ -431,7 +439,11 @@ export function fmtDate(ms: number, timeZone = 'UTC'): string {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone, year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date(ms)).map((x) => [x.type, x.value]))
   return `${Number(p.day)} ${MONTHS[Number(p.month) - 1]} ${p.year}`
 }
+/** One clock per time zone, because making one is slow. */
+const clocks = new Map<string, Intl.DateTimeFormat>()
 export function fmtTime(ms: number, timeZone = 'UTC'): string {
-  return new Intl.DateTimeFormat('en-GB', { timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(ms))
+  let clock = clocks.get(timeZone)
+  if (!clock) clocks.set(timeZone, (clock = new Intl.DateTimeFormat('en-GB', { timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })))
+  return clock.format(new Date(ms))
 }
 export const ordinal = (n: number) => `${n}${n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th'}`
