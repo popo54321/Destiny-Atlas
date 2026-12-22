@@ -74,7 +74,37 @@ describe('the Maya day', () => {
     // 341 twenties and 5 days back is Men, Tz'ikin in K'iche'.
     expect(text).toContain('4 Tz’ikin')
     expect(text).toContain('daykeepers in Zunil, Guatemala')
+    // What the name means comes first, the number and name after it.
+    expect(text).toMatch(/^.*Your day: the bird4 Tz’ikin/)
+    expect(text).not.toContain('is your day.')
     expect(text).toMatch(/Your day comes round again on \w+ \d+ \w+ 2027/)
+  })
+  it('says so when today is the person’s own day, and not the day before or after (J74)', () => {
+    const on = (iso: string, lang: 'en' | 'th' = 'en') => {
+      vi.setSystemTime(new Date(iso))
+      show('all', lang)
+      const text = open('read-maya')
+      act(() => root?.unmount())
+      root = null
+      box.remove()
+      return text
+    }
+    expect(on('2027-01-11T05:00:00Z')).toContain('Your day comes round again on Tuesday 12 January 2027.')
+    const day = on('2027-01-12T05:00:00Z')
+    expect(day).toContain('Today, Tuesday 12 January 2027, is your day.')
+    expect(day).toContain('The next one is Wednesday 29 September 2027.')
+    expect(day).not.toContain('comes round again')
+    expect(on('2027-01-12T05:00:00Z', 'th')).toContain('วันนี้ วันอังคารที่ 12 มกราคม 2570 ตรงกับวันเกิดของคุณ')
+    expect(on('2027-01-13T05:00:00Z')).toContain('Your day comes round again on Wednesday 29 September 2027.')
+  })
+  it('says when a new round begins today, and leaves 2012 out', () => {
+    vi.setSystemTime(new Date('2027-03-09T05:00:00Z'))
+    show('all')
+    open('read-maya')
+    const text = open('read-maya details')
+    expect(text).toContain('Today is 8 B’atz’, when a new round of 260 days begins. The one after it begins on Wednesday 24 November 2027.')
+    expect(text).toContain('18 January 2025 is 8 B’atz’')
+    expect(text).not.toContain('2012')
   })
   it('reads in Thai', () => {
     show('all', 'th')

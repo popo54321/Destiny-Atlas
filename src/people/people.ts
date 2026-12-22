@@ -4,6 +4,7 @@ import { normaliseGender } from '../chart/engine/chart.ts'
 import { DEFAULT_FORM, type FormState } from '../chart/formState.ts'
 import { tr, type Lang } from '../i18n/lang.ts'
 import { download } from '../core/text/index.ts'
+import { todayIso } from '../core/time/index.ts'
 import { KEYS, createStore, read, remove, useStore, writeJson } from '../core/store/index.ts'
 import { getDiary, importDiary, removeDiaryOf } from './dreamDiary.ts'
 import { cleanVows, getVows, mergeVows, removeVowsOf } from './vows.ts'
@@ -203,7 +204,7 @@ export function importPeople(text: string, mode: 'merge' | 'replace' = 'merge'):
 }
 
 export function downloadPeople(): void {
-  download(`bazi-people-${new Date().toISOString().slice(0, 10)}.json`, exportPeople(), 'application/json')
+  download(`bazi-people-${todayIso()}.json`, exportPeople(), 'application/json')
 }
 
 /** For tests. */

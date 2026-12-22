@@ -4,13 +4,6 @@ import type { Person } from '../../people/people.ts'
 import { isUnfilled, personLabel } from '../../people/people.ts'
 import { ASK_AI_WORDS } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
-import { isoOf } from '../../core/time/index.ts'
-
-/** Today on this device, YYYY-MM-DD. */
-export const todayIso = () => {
-  const d = new Date()
-  return isoOf({ year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() })
-}
 
 /** Birth details in one line. The date stays as saved (YYYY-MM-DD, AD), whatever count of years the app shows. `called` stands in for the name. */
 export function birthLine(p: Person, index: number, lang: Lang, called?: string): string | null {

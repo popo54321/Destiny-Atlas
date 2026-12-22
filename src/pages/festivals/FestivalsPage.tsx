@@ -17,7 +17,7 @@ import { CULTURES, KINDS, type Culture, type Festival, type GoodDaysLink, type K
 import { kindOf } from '../../sections/festivals/upcoming.ts'
 import { downloadIcs, toIcs } from '../gooddays/ics.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
-import { addDays } from '../../core/time/date.ts'
+import { addDays, todayYmd } from '../../core/time/index.ts'
 import { Lines, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { festivalEvents } from './calendarFile.ts'
@@ -27,12 +27,6 @@ import { FESTIVAL_WORDS } from './words.ts'
 import './festivals.css'
 
 const CULTURE_ICON: Record<Culture, string> = { thai: '🪷', chinese: '🏮', indian: '🪔', japanese: '⛩️', korean: '🥮', western: '🕯️' }
-
-/** Today in Thai time, where the app's users mostly are. */
-function todayYmd() {
-  const d = new Date(Date.now() + 7 * 3_600_000)
-  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }
-}
 
 function GoodDaysLinks({ f, year, go }: { f: Festival; year: number; go: (tab: string) => void }) {
   const [lang] = useLang()

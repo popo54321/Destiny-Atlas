@@ -25,7 +25,8 @@ import { usePerson } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
-import { combinedSlots, nextGood, nowIn, slotAt } from './today.ts'
+import { combinedSlots, nextGood, slotAt } from './today.ts'
+import { todayAt } from '../../core/time/index.ts'
 import { todayEvents } from '../gooddays/calendarFile.ts'
 import { tr, useLang, type Tr } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
@@ -69,15 +70,16 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   const purpose = purposeOfSaved(saved)
   const aim: Tr = { en: purpose.en, th: purpose.th }
   const clock = useClock()
-  const now = nowIn(place.timeZone, clock)
+  const now = todayAt(place.timeZone, clock)
   const iso = day ?? now.iso
-  /** The day read is today at the chosen place, so "right now" means something. */
+  /** The day read is today, the reader's own date (core/time/today.ts). */
   const live = iso === now.iso
   const [year, month, dd] = iso.split('-').map(Number)
   const date = live ? now.date : { year, month, day: dd }
   const weekday = live ? now.weekday : weekdayOf(date)
-  /** The minute of the day for the "now" marks: none on any day but today. */
-  const minute = live ? now.minute : undefined
+  /** The minute of the day for the "now" marks: none on any day but today, and none while the place of the hours is on another date. */
+  const minute = live ? (now.minute ?? undefined) : undefined
+  const nowMinute = minute ?? -1
   const pick = (today: Tr, other: Tr) => tr(live ? today : other)
   /** The arts' words speak of today; on another day they speak of that day. */
   const about = <T,>(x: T): T => (live ? x : thatDay(x))
@@ -101,15 +103,15 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
     })
   const hourOpts = { person, purpose, own }
   const together = combinedSlots(arts, lang, hourOpts)
-  const here = live ? slotAt(together, now.minute) : undefined
-  const next = live ? nextGood(together, now.minute) : undefined
+  const here = live ? slotAt(together, nowMinute) : undefined
+  const next = live ? nextGood(together, nowMinute) : undefined
   const goodStretches = (waking ? wakingSlots(together) : together).filter((s) => s.rating === 'good')
   const byGroup = FAMILIES.map((g) => ({ g, arts: arts.filter((a) => familyOf(groupOfArt(a.art)).id === g.id) })).filter((x) => x.arts.length)
   const noSlots = arts.filter((a) => !a.slots?.length)
   // The calendar file stays in English and in the ordinary wording, like Export, so it is built from a run of its own.
   const fileArts = memoBy(arts, 'file', () => ids.map((a) => run(a, { ...ctx, lang: 'en', plain: false }, purpose)).filter((a): a is ArtDay => !!a))
   // A day already gone has no good times left to add; a day ahead keeps all of them.
-  const fileFrom = live ? now.minute : iso > now.iso ? -1 : 1440
+  const fileFrom = minute ?? (iso > now.placeIso ? -1 : 1440)
   const events = todayEvents(date, combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
 
   // Answer first (ROADMAP J18): one card with the verdict, the good hours and what to do.
@@ -128,7 +130,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           pick={pick}
           here={here}
           next={next}
-          nowMinute={now.minute}
+          nowMinute={nowMinute}
           goodStretches={goodStretches}
           hasHours={together.length > 1}
           events={events}
@@ -169,7 +171,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
             </>
           )}
 
-          {live && !solo && <RightNowList arts={arts} nowMinute={now.minute} />}
+          {minute !== undefined && !solo && <RightNowList arts={arts} nowMinute={minute} />}
           {noSlots.length > 0 && !solo && (
             <p className="small muted">
               {pickWords(W).theWholeDayOnly(noSlots.map((a) => artName(a.art)).join(', '), noSlots.length > 1 ? 'judge' : 'judges', noSlots.length > 1 ? 'they are' : 'it is', thaiList(noSlots.map((a) => artName(a.art))))}
@@ -204,7 +206,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
       {head}
       <p className="today-when">
         <b>{longDate(iso)}</b>{' '}
-        · {pick({ en: W.en.in(hm(now.minute), place.name, placeName(place)), th: W.th.in(hm(now.minute), place.name, placeName(place)) }, { en: W.en.timesAreFor(place.name, placeName(place)), th: W.th.timesAreFor(place.name, placeName(place)) })}
+        · {tr(minute !== undefined ? { en: W.en.in(hm(minute), place.name, placeName(place)), th: W.th.in(hm(minute), place.name, placeName(place)) } : { en: W.en.timesAreFor(place.name, placeName(place)), th: W.th.timesAreFor(place.name, placeName(place)) })}
         {who ? (
           <span className="muted"> · {pickWords(W).for(personLabel(who.person, who.index, lang))}</span>
         ) : (

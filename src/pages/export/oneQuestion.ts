@@ -16,9 +16,9 @@ import { combineSubject, subjectHead, subjectMonths, SUBJECT_TOPIC, type Subject
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
 import { systemText } from '../../systems/systems.ts'
 import { filterYear, yearAhead } from '../../yearahead/yearAhead.ts'
-import { answerOfOne, dayAnswer, dayAnswerSteps, placeOfSaved, type DayAsk } from '../today/dayAnswer.ts'
+import { answerOfOne, dayAnswer, dayAnswerSteps, type DayAsk } from '../today/dayAnswer.ts'
 import type { Saved } from '../today/dayParts.ts'
-import { nowIn } from '../today/today.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { ONE_QUESTION_WORDS } from './oneQuestionWords.ts'
 import type { TimeId } from './oneQuestionWords.types.ts'
 
@@ -87,7 +87,7 @@ export function* oneQuestionSteps(q: OneAsk): Generator<void, OneFacts> {
 
   let when: string
   if (time === 'today') {
-    const { iso } = nowIn(placeOfSaved(q.saved, who).timeZone, now)
+    const iso = todayIso(now)
     when = longDate(iso, lang)
     // Read for no one purpose, so that every subject has its own row.
     const ask: DayAsk = { iso, saved: { ...q.saved, purpose: 'any' }, who, lens, own, lang }

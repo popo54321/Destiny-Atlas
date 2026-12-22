@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useWords, copyText, download } from '../../core/text/index.ts'
 import { isNative, shareText } from '../../install/native.ts'
-import { todayIso } from './askText.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { ASK_AI_WORDS } from './words.ts'
 import './askai.css'
 

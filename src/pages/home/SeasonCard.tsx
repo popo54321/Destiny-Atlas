@@ -4,20 +4,18 @@
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
 import { useWords } from '../../core/text/t.ts'
-import { nowIn } from '../../core/time/index.ts'
+import { todayYmd } from '../../core/time/index.ts'
 import { longDate, shortDate, yearIn } from '../../i18n/dates.ts'
 import { tr, useLang } from '../../i18n/lang.ts'
 import { isUnfilled } from '../../people/people.ts'
 import { ANIMAL_TH } from '../../people/thaiNames.ts'
-import { useActivePerson, usePerson } from '../../people/usePerson.ts'
+import { useActivePerson } from '../../people/usePerson.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
 import { animalOfYear, chineseClash, chineseYearOf, startYear, thaiClash, thaiList } from '../../sections/birth/chong.ts'
 import { daysBetween, lastDay } from '../../sections/festivals/upcoming.ts'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
 import { askFestival } from '../festivals/handoff.ts'
-import { placeOfSaved } from '../today/dayAnswer.ts'
-import { load } from '../today/dayParts.ts'
 import { useClock } from '../today/useClock.ts'
 import { seasonOn, type Season } from './season.ts'
 import { SEASON_WORDS } from './seasonWords.ts'
@@ -95,10 +93,9 @@ function Card({ season, today, onGo }: { season: Season; today: YMD; onGo: (tab:
 }
 
 export default function SeasonCard({ onGo }: { onGo: (tab: string) => void }) {
-  const who = usePerson()
   const { lens } = useLens()
   // The same day as the "Your day" card above it.
-  const { date } = nowIn(placeOfSaved(load(), who).timeZone, useClock())
+  const date = todayYmd(useClock())
   const season = seasonOn(date, lensCultures(lens))
   return season && <Card season={season} today={date} onGo={onGo} />
 }

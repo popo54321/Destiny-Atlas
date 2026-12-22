@@ -1,13 +1,11 @@
 // Today's Thai colours for a weekday of birth (ROADMAP J76): the same rule and rows as the "Your
 // day" card gives someone born on it (arts/thai/lucky.ts), and a line on what they rest on.
 import { useWords } from '../../core/text/t.ts'
-import { nowIn } from '../../core/time/index.ts'
+import { BANGKOK, todayAt } from '../../core/time/index.ts'
 import { tr, useLang } from '../../i18n/lang.ts'
 import type { Swatch } from '../../lucky/lucky.ts'
 import '../../lucky/lucky.css'
 import type { BirthDay } from '../../sections/birth/birthday.ts'
-import { placeOfSaved } from '../today/dayAnswer.ts'
-import { load } from '../today/dayParts.ts'
 import { useClock } from '../today/useClock.ts'
 import { QUICK_WORDS } from './quickWords.ts'
 import { weekdayColours } from './weekdayRows.ts'
@@ -26,7 +24,7 @@ const Swatches = ({ colours }: { colours: readonly Swatch[] }) => (
 export default function WeekdayColours({ day, onClear }: { day: BirthDay; onClear: () => void }) {
   const w = useWords(QUICK_WORDS)
   const [lang] = useLang()
-  const now = nowIn(placeOfSaved(load(), null).timeZone, useClock())
+  const now = todayAt(BANGKOK.timeZone, useClock())
   const { lead, wear, skip } = weekdayColours(now.date, now.weekday, day)
   const name = w.day[day]
   return (

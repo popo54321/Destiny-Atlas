@@ -21,7 +21,7 @@ import { YA_WORDS } from '../../yearahead/words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { systemText } from '../../systems/systems.ts'
-import { dateAtOffset } from '../../core/time/index.ts'
+import { todayYmd } from '../../core/time/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { YEAR_TONE_WORD, type Tone } from '../../core/tone/index.ts'
 import { Head } from '../../systems/PlainTerm.tsx'
@@ -62,11 +62,9 @@ const STRIP: Record<Lang, string[]> = {
   th: ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'],
 }
 
-/** This month in Bangkok, and the twelve after it, as start choices. */
+/** This month, and the twelve after it, as start choices. */
 function startChoices(lang: Lang, now = new Date()) {
-  const d = dateAtOffset(now.getTime(), 7)
-  const y = d.getUTCFullYear()
-  const m = d.getUTCMonth() + 1
+  const { year: y, month: m } = todayYmd(now)
   return Array.from({ length: 13 }, (_, k) => {
     const year = y + Math.floor((m - 1 + k) / 12)
     const month = ((m - 1 + k) % 12) + 1
@@ -135,10 +133,10 @@ function SplitSides({ m, lang }: { m: YaMonth; lang: Lang }) {
   )
 }
 
-/** Today in Bangkok, as a UTC midnight time, to compare with the dates to note. */
-function todayInBangkok(now = new Date()) {
-  const d = dateAtOffset(now.getTime(), 7)
-  return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())
+/** Today as a UTC midnight time, to compare with the dates to note. */
+function todayAsUtc() {
+  const d = todayYmd()
+  return Date.UTC(d.year, d.month - 1, d.day)
 }
 
 /** Short month names ("Mar", "มี.ค.") for a list of months. */
@@ -248,7 +246,7 @@ function Silent({ arts, timeKnown, lang }: { arts: ArtId[]; timeKnown: boolean; 
 function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolean; arts: ArtId[]; lang: Lang; onPrint: () => void }) {
   const w = pick(YA_WORDS, lang)
   const p = pick(W, lang)
-  const [todayKey] = useState(todayInBangkok)
+  const [todayKey] = useState(todayAsUtc)
   const lens = useLens()
   /** Some month has a mark. Numerology and feng shui say what each month is about without rating it. */
   const rated = ya.months.some((m) => m.tone !== 'neutral')
