@@ -1,3 +1,4 @@
+import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
@@ -226,7 +227,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
             return (
               <>
                 <span className="period-note muted">
-                  {p.startYear}–{p.endYear + 1}
+                  {yearIn(p.startYear, lang)}–{yearIn(p.endYear + 1, lang)}
                 </span>
                 <span>{v.age(p.ageMan)}</span>
                 <span className="period-note muted">만 {p.ageMan} · 세는 {p.ageKorean}</span>
@@ -251,7 +252,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         </p>
 
         <h3 ref={yearsRef} className="period-years">
-          {open ? v.yearByYear(open.startYear, open.endYear) : v.seunTitle} <Term>세운</Term>
+          {open ? v.yearByYear(yearIn(open.startYear, lang), yearIn(open.endYear, lang)) : v.seunTitle} <Term>세운</Term>
         </h3>
         <table className="saju-years">
           <thead>
@@ -264,7 +265,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
           <tbody>
             {shown.map((s) => (
               <tr key={s.year} className={`v-${s.verdict}${s.year === yNow ? ' this-year' : ''}`}>
-                <td>{s.year}</td>
+                <td>{yearIn(s.year, lang)}</td>
                 <td>
                   {v.sign(el(STEM_INFO[s.stem].element), w.animal[s.branch])} <span className="saju-term">{gzKo(s.stem, s.branch)}</span>
                 </td>

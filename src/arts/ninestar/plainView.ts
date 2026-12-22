@@ -1,6 +1,7 @@
 // Plain words for the Nine Star Ki chart card on the Readings page: what each
 // number stands for, what the squares mean and why a direction is bad, so the
 // card makes sense without knowing the art. The Japanese terms stay as small notes.
+import { yearIn } from '../../i18n/dates.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import type { CycleKind, DirectionInfo } from './ninestar.ts'
 
@@ -83,9 +84,9 @@ const TH: PlainNineStarView = {
   tilt: ['แรงขับลึกๆ ในใจ', 'วังเอียง 傾斜宮'],
   boards:
     'แต่ละช่องด้านล่างคือทิศ ทิศใต้อยู่ด้านบนเหมือนผังของญี่ปุ่น เลขในช่องคือดาวที่อยู่ทิศนั้น เลขของคุณมีกรอบสีทอง ในผังปีนี้และเดือนนี้ ช่องสีเขียวคือทิศที่ดีสำหรับเดินทางหรือย้ายบ้าน ช่องสีแดงคือทิศที่ควรเลี่ยง',
-  birthYear: (y) => `ปีที่คุณเกิด (${y})`,
+  birthYear: (y) => `ปีที่คุณเกิด (${yearIn(y, 'th')})`,
   birthMonth: 'เดือนที่คุณเกิด',
-  thisYear: (y) => `ปีนี้ (ตั้งแต่ 4 กุมภาพันธ์ ${y})`,
+  thisYear: (y) => `ปีนี้ (ตั้งแต่ 4 กุมภาพันธ์ ${yearIn(y, 'th')})`,
   thisMonth: 'เดือนนี้',
   status: { best: 'ดีมาก', good: 'ดี', bad: 'เลี่ยง', neutral: '' },
   you: 'คุณ',
@@ -105,8 +106,8 @@ const TH: PlainNineStarView = {
     intro: 'ดาวของคุณย้ายไปช่องใหม่ทุกปี และกลับมาที่เดิมเมื่อครบเก้าปี รอบเริ่มจากปีพัก ปีในแถบนี้เริ่มราววันที่ 4 กุมภาพันธ์',
     kind: { good: 'ดี', rest: 'พัก', care: 'ระวัง' },
     legend: { good: 'ปีดี เดินหน้าได้', rest: 'ปีพัก ผ่อนลงและวางแผน', care: 'ปีเปลี่ยน ค่อยๆ ไปอย่างระวัง' },
-    now: (y, short) => `ปีนี้ (${y}) เป็น${short}`,
-    next: (k, y) => (k === 'good' ? `ปีดีถัดไปคือปี ${y}` : `ปีพักถัดไปคือปี ${y}`),
+    now: (y, short) => `ปีนี้ (${yearIn(y, 'th')}) เป็น${short}`,
+    next: (k, y) => (k === 'good' ? `ปีดีถัดไปคือปี ${yearIn(y, 'th')}` : `ปีพักถัดไปคือปี ${yearIn(y, 'th')}`),
     step: (n) => `ปีที่ ${n} จาก 9`,
     yearStart: 'ปีนับจาก 立春',
   },

@@ -1,3 +1,4 @@
+import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
@@ -123,7 +124,7 @@ export function NineYearStrip({ chart, solarYear }: { chart: NineStarChart; sola
       <ol className="ns-strip">
         {years.map((y, i) => (
           <li key={y.solarYear} className={`ns-year ${y.kind}${y.now ? ' now' : ''}`} title={`${w.periodPlain[y.palace].short} · ${PALACE_JA[y.palace]} ${CYCLE_JA[y.palace]}`}>
-            <span className="ns-year-n">{y.solarYear}</span>
+            <span className="ns-year-n">{yearIn(y.solarYear, lang)}</span>
             <b>{v.kind[y.kind]}</b>
             <span className="ns-sr">{v.step(i + 1)}</span>
           </li>

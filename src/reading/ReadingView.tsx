@@ -1,6 +1,8 @@
+import { useMemo } from 'react'
 import type { Reading, ReadingSection } from './types.ts'
 import { useReadingMode } from './readingMode.ts'
-import { pick } from '../i18n/lang.ts'
+import { pick, useLang } from '../i18n/lang.ts'
+import { yearsFor } from '../i18n/thaiYears.ts'
 import './reading.css'
 import { READING_VIEW_WORDS as W } from './viewWords.ts'
 
@@ -35,7 +37,9 @@ function ModeSwitch() {
   )
 }
 
-export default function ReadingView({ reading, title }: { reading: Reading; title?: string }) {
+export default function ReadingView({ reading: said, title }: { reading: Reading; title?: string }) {
+  const [lang] = useLang()
+  const reading = useMemo(() => yearsFor(said, lang), [said, lang])
   const [mode] = useReadingMode()
   const plain = mode === 'plain'
   const titleOf = (s: ReadingSection) => (plain && s.plainTitle) || s.title

@@ -222,7 +222,7 @@ export const TH: NumerologyWords = {
   lifepath: {
     title: (l, name) => `เลขเส้นทางชีวิต ${l} ${name}`,
     native: 'ทางเดินชีวิต',
-    comp: (o) => `เดือน ${o.month} ได้ ${o.monthL} วันที่ ${o.day} ได้ ${o.dayL} ปี ${o.year} ได้ ${o.yearL} รวมกัน ${o.m} + ${o.d} + ${o.y} = ${o.compound}${o.value !== undefined ? ` ลดเหลือ ${o.value}` : ''}`,
+    comp: (o) => `เดือน ${o.month} ได้ ${o.monthL} วันที่ ${o.day} ได้ ${o.dayL} ปี ค.ศ. ${o.year} ได้ ${o.yearL} รวมกัน ${o.m} + ${o.d} + ${o.y} = ${o.compound}${o.value !== undefined ? ` ลดเหลือ ${o.value}` : ''}`,
     how: (comp) => `วิธีหา ${comp} ลดเดือน วัน และปีแยกกันก่อนตามที่เดโคซสอน เพราะถ้าบวกทุกหลักพร้อมกันอาจซ่อนเลขมาสเตอร์หรือเลขหนี้กรรมไว้`,
     strengths: (s, sh) => `จุดแข็งที่ควรต่อยอด ได้แก่${list(s)} ด้านมืดที่ต้องระวัง ได้แก่${list(sh)}`,
     master: (v, b, path) => `ในฐานะเลขมาสเตอร์ ${v} ยังพกบทเรียนของเลข ${b} มาด้วย ${path}`,

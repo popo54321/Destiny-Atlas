@@ -1,3 +1,4 @@
+import { yearIn } from '../../i18n/dates.ts'
 import { cycleLabel, personalYear } from './numerology.ts'
 import type { numerologyChart } from './reading.ts'
 import type { NumerologyWords } from './words.ts'
@@ -17,7 +18,7 @@ export default function PersonalYears({ c, w, pv }: { c: NumerologyChart; w: Num
           const py = personalYear(c.birth, y)
           return (
             <div key={y} className={`nu-year${y === c.today.year ? ' now' : ''}`} title={w.personalYear[py.value]?.theme}>
-              <span className="small">{y}</span>
+              <span className="small">{yearIn(y)}</span>
               <b>{cycleLabel(py)}</b>
               <span className="nu-year-theme">{w.personalYear[py.value]?.theme}</span>
             </div>
