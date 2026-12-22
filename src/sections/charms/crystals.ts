@@ -10,8 +10,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['pink'],
     wishes: ['love', 'calm'],
     saidToHelp: b(
-      'The best-known love stone: people wear it to find love, keep it, and be kinder to themselves. Thai lucky-stone lists add charm, cooling anger and healing a broken heart. There is no scientific proof that stones do this.',
-      'หินแห่งความรักที่คนรู้จักมากที่สุด ใส่เพื่อหาคู่ รักษาความรัก และรักตัวเองมากขึ้น บทความหินมงคลของไทยเพิ่มเรื่องเสน่ห์ ช่วยให้ใจเย็น และเยียวยาใจที่อกหัก ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The best-known love stone: people wear it to find love, keep it, and be kinder to themselves. Thai lucky-stone lists add charm, cooling anger and healing a broken heart.',
+      'หินแห่งความรักที่คนรู้จักมากที่สุด ใส่เพื่อหาคู่ รักษาความรัก และรักตัวเองมากขึ้น บทความหินมงคลของไทยเพิ่มเรื่องเสน่ห์ ช่วยให้ใจเย็น และเยียวยาใจที่อกหัก',
     ),
     whatItIs: b(
       'A pink kind of quartz, a common and fairly hard mineral (7 out of 10).',
@@ -29,8 +29,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['purple'],
     wishes: ['calm', 'study', 'protection'],
     saidToHelp: b(
-      'Worn for a calm mind, better sleep and less stress; Thai lists say to put it under your pillow. The ancient Greeks believed it kept you from getting drunk. Thai birthday-gem guides give it to people born on Saturday, whose colour is purple. There is no scientific proof that stones do this.',
-      'ใส่เพื่อให้ใจสงบ หลับง่าย และเครียดน้อยลง บทความไทยแนะนำให้วางไว้ใต้หมอน ชาวกรีกโบราณเชื่อว่าช่วยไม่ให้เมา ตำราพลอยประจำวันเกิดให้คนเกิดวันเสาร์ ซึ่งมีสีประจำวันเป็นสีม่วง ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Worn for a calm mind, better sleep and less stress; Thai lists say to put it under your pillow. The ancient Greeks believed it kept you from getting drunk. Thai birthday-gem guides give it to people born on Saturday, whose colour is purple.',
+      'ใส่เพื่อให้ใจสงบ หลับง่าย และเครียดน้อยลง บทความไทยแนะนำให้วางไว้ใต้หมอน ชาวกรีกโบราณเชื่อว่าช่วยไม่ให้เมา ตำราพลอยประจำวันเกิดให้คนเกิดวันเสาร์ ซึ่งมีสีประจำวันเป็นสีม่วง',
     ),
     whatItIs: b('Purple quartz. Hard: 7 out of 10.', 'ควอตซ์สีม่วง แข็ง 7 จาก 10'),
     goesWith: [
@@ -48,8 +48,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['yellow', 'orange'],
     wishes: ['money', 'work', 'luck'],
     saidToHelp: b(
-      'The money stone: Thai lists say merchants carry it to draw in wealth. Western sellers add confidence, cheerfulness and new ideas. Thai birthday-gem guides give it to people born on Monday, for wisdom and success. There is no scientific proof that stones do this.',
-      'หินเรียกทรัพย์ บทความไทยว่าพ่อค้าแม่ค้าพกไว้เรียกเงิน ฝั่งตะวันตกเพิ่มเรื่องความมั่นใจ อารมณ์ดี และความคิดสร้างสรรค์ ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ใส่ เสริมปัญญาและความสำเร็จ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The money stone: Thai lists say merchants carry it to draw in wealth. Western sellers add confidence, cheerfulness and new ideas. Thai birthday-gem guides give it to people born on Monday, for wisdom and success.',
+      'หินเรียกทรัพย์ บทความไทยว่าพ่อค้าแม่ค้าพกไว้เรียกเงิน ฝั่งตะวันตกเพิ่มเรื่องความมั่นใจ อารมณ์ดี และความคิดสร้างสรรค์ ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ใส่ เสริมปัญญาและความสำเร็จ',
     ),
     whatItIs: b('Yellow to orange quartz. Hard: 7 out of 10.', 'ควอตซ์สีเหลืองถึงส้ม แข็ง 7 จาก 10'),
     goesWith: [
@@ -68,8 +68,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['clear'],
     wishes: ['study', 'protection', 'luck'],
     saidToHelp: b(
-      'Crystal healers call it the "master healer": they say it makes other stones stronger and helps you focus and remember. Thai lucky-stone lists say it clears bad energy from you and your home and brings good fortune. There is no scientific proof that stones do this.',
-      'สายคริสตัลเรียกว่า "หินรักษาสารพัด" เชื่อว่าช่วยขยายพลังของหินอื่น และช่วยเรื่องสมาธิกับความจำ บทความหินมงคลของไทยว่าช่วยล้างสิ่งไม่ดีออกจากตัวและบ้าน และนำโชค ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Crystal healers call it the "master healer": they say it makes other stones stronger and helps you focus and remember. Thai lucky-stone lists say it clears bad energy from you and your home and brings good fortune.',
+      'สายคริสตัลเรียกว่า "หินรักษาสารพัด" เชื่อว่าช่วยขยายพลังของหินอื่น และช่วยเรื่องสมาธิกับความจำ บทความหินมงคลของไทยว่าช่วยล้างสิ่งไม่ดีออกจากตัวและบ้าน และนำโชค',
     ),
     whatItIs: b('Colourless quartz, also called rock crystal. Hard: 7 out of 10.', 'ควอตซ์ไม่มีสี หรือหินเขี้ยวหนุมาน แข็ง 7 จาก 10'),
     wear: [LINE.beads, b('A cluster at home, to cleanse other stones.', 'วางกลุ่มผลึกไว้ในบ้าน ใช้ล้างพลังหินอื่น')],
@@ -80,11 +80,11 @@ export const CRYSTALS: Stone[] = [
   {
     id: 'smoky-quartz',
     names: { en: 'Smoky quartz', th: 'สโมกกี้ควอตซ์' },
-    colours: ['brown'],
+    colours: ['grey', 'brown'],
     wishes: ['calm', 'protection', 'work'],
     saidToHelp: b(
-      'Western crystal sellers say it soaks up bad energy, eases stress and keeps you steady. Thai lucky-stone lists say it helps you reach your goals. There is no scientific proof that stones do this.',
-      'คนขายคริสตัลฝั่งตะวันตกว่าช่วยดูดซับพลังไม่ดี คลายเครียด และทำให้ใจมั่นคง บทความหินมงคลของไทยว่าช่วยให้ไปถึงเป้าหมาย ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Western crystal sellers say it soaks up bad energy, eases stress and keeps you steady. Thai lucky-stone lists say it helps you reach your goals.',
+      'คนขายคริสตัลฝั่งตะวันตกว่าช่วยดูดซับพลังไม่ดี คลายเครียด และทำให้ใจมั่นคง บทความหินมงคลของไทยว่าช่วยให้ไปถึงเป้าหมาย',
     ),
     whatItIs: b(
       'Grey to brown quartz, darkened by natural radiation in the ground. Hard: 7 out of 10.',
@@ -102,8 +102,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['black'],
     wishes: ['protection', 'calm'],
     saidToHelp: b(
-      'One of the most popular protection stones in Western crystal belief: people keep it to block bad energy and feel safe and steady. Some sellers say it shields you from phone and computer signals. There is no scientific proof that stones do this.',
-      'หินคุ้มครองยอดนิยมของสายคริสตัลฝั่งตะวันตก ใช้กันพลังไม่ดี ให้รู้สึกปลอดภัยและมั่นคง คนขายบางเจ้าว่ากันคลื่นจากมือถือและคอมพิวเตอร์ได้ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'One of the most popular protection stones in Western crystal belief: people keep it to block bad energy and feel safe and steady. Some sellers say it shields you from phone and computer signals.',
+      'หินคุ้มครองยอดนิยมของสายคริสตัลฝั่งตะวันตก ใช้กันพลังไม่ดี ให้รู้สึกปลอดภัยและมั่นคง คนขายบางเจ้าว่ากันคลื่นจากมือถือและคอมพิวเตอร์ได้',
     ),
     whatItIs: b(
       'The commonest kind of tourmaline. Hard (7 to 7.5 out of 10), but brittle.',
@@ -120,8 +120,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['blue'],
     wishes: ['study', 'work', 'protection'],
     saidToHelp: b(
-      'A stone of wisdom and truth since ancient Egypt. Thai lists call it a stone of the gods that brings power, honour and protection, and helps you speak with confidence. Thai birthday-gem guides give it to people born on Friday. There is no scientific proof that stones do this.',
-      'หินแห่งปัญญาและความจริงตั้งแต่สมัยอียิปต์โบราณ บทความไทยว่าเป็นหินของเทพเจ้า ให้อำนาจ เกียรติ และความคุ้มครอง และช่วยให้พูดจาได้มั่นใจ ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'A stone of wisdom and truth since ancient Egypt. Thai lists call it a stone of the gods that brings power, honour and protection, and helps you speak with confidence. Thai birthday-gem guides give it to people born on Friday.',
+      'หินแห่งปัญญาและความจริงตั้งแต่สมัยอียิปต์โบราณ บทความไทยว่าเป็นหินของเทพเจ้า ให้อำนาจ เกียรติ และความคุ้มครอง และช่วยให้พูดจาได้มั่นใจ ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่',
     ),
     whatItIs: b(
       'A deep-blue rock, not a single mineral: blue lazurite with white calcite and gold flecks of pyrite. Medium hard: 5 to 6 out of 10.',
@@ -140,8 +140,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['blue', 'green'],
     wishes: ['luck', 'protection', 'love'],
     saidToHelp: b(
-      'An old good-luck and protection charm that is also said to steady your feelings. Thai birthday-gem guides give it to people born on Friday, for wisdom, love and kindness. There is no scientific proof that stones do this.',
-      'เครื่องรางนำโชคและคุ้มครองมาแต่โบราณ เชื่อกันด้วยว่าช่วยให้อารมณ์มั่นคง ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ เสริมปัญญา ความรัก และความเมตตา ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'An old good-luck and protection charm that is also said to steady your feelings. Thai birthday-gem guides give it to people born on Friday, for wisdom, love and kindness.',
+      'เครื่องรางนำโชคและคุ้มครองมาแต่โบราณ เชื่อกันด้วยว่าช่วยให้อารมณ์มั่นคง ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ เสริมปัญญา ความรัก และความเมตตา',
     ),
     whatItIs: b(
       'A blue to green copper mineral. Medium hard: 5 to 6 out of 10.',
@@ -163,8 +163,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['green'],
     wishes: ['money', 'luck', 'calm'],
     saidToHelp: b(
-      'A lucky stone: Thai lists say to keep one in your wallet to draw in money. Western sellers add new chances, growth and a calmer mind. There is no scientific proof that stones do this.',
-      'หินนำโชค บทความไทยแนะนำให้พกไว้ในกระเป๋าสตางค์เรียกเงิน ฝั่งตะวันตกเพิ่มเรื่องโอกาสใหม่ การเติบโต และใจที่สงบขึ้น ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'A lucky stone: Thai lists say to keep one in your wallet to draw in money. Western sellers add new chances, growth and a calmer mind.',
+      'หินนำโชค บทความไทยแนะนำให้พกไว้ในกระเป๋าสตางค์เรียกเงิน ฝั่งตะวันตกเพิ่มเรื่องโอกาสใหม่ การเติบโต และใจที่สงบขึ้น',
     ),
     whatItIs: b(
       'A quartz rock with tiny flakes of green mica that make it glitter. Hard: about 6.5 out of 10.',
@@ -182,8 +182,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['orange', 'red'],
     wishes: ['work', 'study'],
     saidToHelp: b(
-      'Worn for drive, courage and new ideas. Thai birthday-gem guides give it to people born on Thursday, whose colour is orange, for happiness and courage. There is no scientific proof that stones do this.',
-      'ใส่เพื่อให้มีไฟ กล้าหาญ และมีความคิดใหม่ๆ ตำราพลอยประจำวันเกิดให้คนเกิดวันพฤหัสบดี ซึ่งมีสีประจำวันเป็นสีส้ม เสริมความสุขและความกล้า ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Worn for drive, courage and new ideas. Thai birthday-gem guides give it to people born on Thursday, whose colour is orange, for happiness and courage.',
+      'ใส่เพื่อให้มีไฟ กล้าหาญ และมีความคิดใหม่ๆ ตำราพลอยประจำวันเกิดให้คนเกิดวันพฤหัสบดี ซึ่งมีสีประจำวันเป็นสีส้ม เสริมความสุขและความกล้า',
     ),
     whatItIs: b(
       'Orange chalcedony, a kind of quartz made of tiny crystals, coloured by iron. Hard: 6.5 to 7 out of 10.',
@@ -202,8 +202,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['blue', 'green'],
     wishes: ['protection', 'study'],
     saidToHelp: b(
-      'Western crystal sellers call it a stone of change: it is said to sharpen your gut feeling, protect you and help you find hidden strengths. There is no scientific proof that stones do this.',
-      'คนขายคริสตัลฝั่งตะวันตกว่าเป็นหินแห่งความเปลี่ยนแปลง ช่วยให้ลางสังหรณ์แม่นขึ้น คุ้มครอง และช่วยให้เห็นความสามารถที่ซ่อนอยู่ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Western crystal sellers call it a stone of change: it is said to sharpen your gut feeling, protect you and help you find hidden strengths.',
+      'คนขายคริสตัลฝั่งตะวันตกว่าเป็นหินแห่งความเปลี่ยนแปลง ช่วยให้ลางสังหรณ์แม่นขึ้น คุ้มครอง และช่วยให้เห็นความสามารถที่ซ่อนอยู่',
     ),
     whatItIs: b(
       'A grey feldspar that flashes blue, green and gold as it moves. Medium hard (6 to 6.5 out of 10) and splits easily along flat planes.',
@@ -220,8 +220,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['green'],
     wishes: ['protection', 'calm'],
     saidToHelp: b(
-      'A stone of change and fresh starts: it is said to clear bad feelings, break old habits and protect you. Thai lucky-stone lists say much the same. There is no scientific proof that stones do this.',
-      'หินแห่งการเปลี่ยนแปลงและการเริ่มต้นใหม่ เชื่อว่าช่วยล้างอารมณ์ไม่ดี เลิกนิสัยเดิม และคุ้มครอง บทความหินมงคลของไทยก็ว่าไว้คล้ายกัน ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'A stone of change and fresh starts: it is said to clear bad feelings, break old habits and protect you. Thai lucky-stone lists say much the same.',
+      'หินแห่งการเปลี่ยนแปลงและการเริ่มต้นใหม่ เชื่อว่าช่วยล้างอารมณ์ไม่ดี เลิกนิสัยเดิม และคุ้มครอง บทความหินมงคลของไทยก็ว่าไว้คล้ายกัน',
     ),
     whatItIs: b(
       'A banded green copper mineral. Soft (3.5 to 4 out of 10) and it dissolves in weak acids.',
@@ -239,8 +239,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['black'],
     wishes: ['calm', 'protection', 'study'],
     saidToHelp: b(
-      'Worn to stay calm and steady, keep your mind on the job and feel more sure of yourself. One of the most popular stones for bracelets. There is no scientific proof that stones do this.',
-      'ใส่เพื่อให้ใจนิ่ง มั่นคง มีสมาธิกับงาน และมั่นใจในตัวเองมากขึ้น เป็นหินที่นิยมทำกำไลมากที่สุดชนิดหนึ่ง ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Worn to stay calm and steady, keep your mind on the job and feel more sure of yourself. One of the most popular stones for bracelets.',
+      'ใส่เพื่อให้ใจนิ่ง มั่นคง มีสมาธิกับงาน และมั่นใจในตัวเองมากขึ้น เป็นหินที่นิยมทำกำไลมากที่สุดชนิดหนึ่ง',
     ),
     whatItIs: b(
       'An iron ore that polishes to a shiny silver-black. Medium hard (5.5 to 6.5 out of 10) and brittle.',
@@ -258,8 +258,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['white'],
     wishes: ['calm', 'love', 'money'],
     saidToHelp: b(
-      'The gem of the Moon in the Indian nine gems. Western belief links it with purity, wisdom and an even temper. Thai birthday-gem guides choose a pearl by colour: golden for wealth (Monday), pink for gentleness (Tuesday). There is no scientific proof that stones do this.',
-      'พลอยของดวงจันทร์ในนพรัตน์แบบอินเดีย ฝั่งตะวันตกถือว่าเป็นสัญลักษณ์ของความบริสุทธิ์ ปัญญา และอารมณ์ที่มั่นคง ตำราพลอยประจำวันเกิดเลือกมุกตามสี มุกสีทองเสริมความมั่งคั่ง (วันจันทร์) มุกสีชมพูเสริมความอ่อนโยน (วันอังคาร) ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of the Moon in the Indian nine gems. Western belief links it with purity, wisdom and an even temper. Thai birthday-gem guides choose a pearl by colour: golden for wealth (Monday), pink for gentleness (Tuesday).',
+      'พลอยของดวงจันทร์ในนพรัตน์แบบอินเดีย ฝั่งตะวันตกถือว่าเป็นสัญลักษณ์ของความบริสุทธิ์ ปัญญา และอารมณ์ที่มั่นคง ตำราพลอยประจำวันเกิดเลือกมุกตามสี มุกสีทองเสริมความมั่งคั่ง (วันจันทร์) มุกสีชมพูเสริมความอ่อนโยน (วันอังคาร)',
     ),
     whatItIs: b(
       'Not a stone: layers of shell made by an oyster or mussel. Very soft (2.5 to 4.5 out of 10); vinegar dissolves it.',
@@ -287,8 +287,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['orange', 'yellow', 'brown'],
     wishes: ['calm', 'health'],
     saidToHelp: b(
-      'Western crystal sellers say it brings warmth, comfort and energy. Thai birthday-gem guides give it to people born on Monday, whose colour is yellow, for determination. There is no scientific proof that stones do this.',
-      'คนขายคริสตัลฝั่งตะวันตกว่าให้ความอบอุ่น ความสบายใจ และพลังชีวิต ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ ซึ่งมีสีประจำวันเป็นสีเหลือง เสริมความมุ่งมั่น ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Western crystal sellers say it brings warmth, comfort and energy. Thai birthday-gem guides give it to people born on Monday, whose colour is yellow, for determination.',
+      'คนขายคริสตัลฝั่งตะวันตกว่าให้ความอบอุ่น ความสบายใจ และพลังชีวิต ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ ซึ่งมีสีประจำวันเป็นสีเหลือง เสริมความมุ่งมั่น',
     ),
     whatItIs: b(
       'Not a stone: tree resin that hardened over millions of years. Very soft (2 to 2.5 out of 10) and light enough to float in salty water.',
@@ -310,8 +310,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['blue'],
     wishes: ['calm', 'protection', 'work'],
     saidToHelp: b(
-      'Sailors once carried it for a safe voyage. Today it is worn for calm, courage and saying what you mean; Thai lists add that it helps in talks and deals. Thai birthday-gem guides give it to people born on Friday, for love and loyalty. There is no scientific proof that stones do this.',
-      'สมัยก่อนชาวเรือพกไว้ให้เดินทางปลอดภัย ทุกวันนี้ใส่เพื่อให้ใจสงบ กล้า และสื่อสารได้ตรงใจ บทความไทยเพิ่มว่าช่วยเรื่องการเจรจาต่อรอง ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ เสริมความรักและความซื่อสัตย์ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Sailors once carried it for a safe voyage. Today it is worn for calm, courage and saying what you mean; Thai lists add that it helps in talks and deals. Thai birthday-gem guides give it to people born on Friday, for love and loyalty.',
+      'สมัยก่อนชาวเรือพกไว้ให้เดินทางปลอดภัย ทุกวันนี้ใส่เพื่อให้ใจสงบ กล้า และสื่อสารได้ตรงใจ บทความไทยเพิ่มว่าช่วยเรื่องการเจรจาต่อรอง ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ เสริมความรักและความซื่อสัตย์',
     ),
     whatItIs: b('Pale blue beryl, the same mineral as emerald. Hard: 7.5 to 8 out of 10.', 'เบริลสีฟ้าอ่อน แร่ชนิดเดียวกับมรกต แข็ง 7.5 ถึง 8 จาก 10'),
     goesWith: [
@@ -330,8 +330,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['green'],
     wishes: ['money', 'luck', 'love'],
     saidToHelp: b(
-      'Worn since ancient Egypt and once called the "gem of the sun". Western sellers say it brings plenty and a fresh start. Thai birthday-gem guides give it to people born on Wednesday, for success, luck and affection. There is no scientific proof that stones do this.',
-      'ใส่กันมาตั้งแต่สมัยอียิปต์โบราณ และเคยได้ชื่อว่า "อัญมณีแห่งดวงอาทิตย์" ฝั่งตะวันตกว่าช่วยให้อุดมสมบูรณ์และได้เริ่มต้นใหม่ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่ เสริมความสำเร็จ โชค และความรักใคร่ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Worn since ancient Egypt and once called the "gem of the sun". Western sellers say it brings plenty and a fresh start. Thai birthday-gem guides give it to people born on Wednesday, for success, luck and affection.',
+      'ใส่กันมาตั้งแต่สมัยอียิปต์โบราณ และเคยได้ชื่อว่า "อัญมณีแห่งดวงอาทิตย์" ฝั่งตะวันตกว่าช่วยให้อุดมสมบูรณ์และได้เริ่มต้นใหม่ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่ เสริมความสำเร็จ โชค และความรักใคร่',
     ),
     whatItIs: b(
       'Olivine, a mineral that is naturally yellow-green. Fairly hard: 6.5 to 7 out of 10.',
@@ -352,8 +352,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['yellow'],
     wishes: ['money', 'work', 'protection'],
     saidToHelp: b(
-      'Western sellers call it a wealth and success stone that also builds confidence and willpower. Thai lucky-stone lists say it helps memory and health and shields you from bad energy. There is no scientific proof that stones do this.',
-      'คนขายคริสตัลฝั่งตะวันตกว่าเป็นหินเรียกทรัพย์และความสำเร็จ เพิ่มความมั่นใจและความมุ่งมั่น บทความหินมงคลของไทยว่าช่วยเรื่องความจำและสุขภาพ และกันพลังไม่ดี ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'Western sellers call it a wealth and success stone that also builds confidence and willpower. Thai lucky-stone lists say it helps memory and health and shields you from bad energy.',
+      'คนขายคริสตัลฝั่งตะวันตกว่าเป็นหินเรียกทรัพย์และความสำเร็จ เพิ่มความมั่นใจและความมุ่งมั่น บทความหินมงคลของไทยว่าช่วยเรื่องความจำและสุขภาพ และกันพลังไม่ดี',
     ),
     whatItIs: b(
       'An iron and sulphur mineral nicknamed "fool’s gold" for its brassy shine. Fairly hard (6 to 6.5 out of 10) but brittle.',
@@ -371,8 +371,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['purple', 'green', 'blue'],
     wishes: ['study', 'calm'],
     saidToHelp: b(
-      'The study stone: kept on desks for clear thinking, focus and better decisions. Thai lucky-stone lists say it helps you learn and brings people together. There is no scientific proof that stones do this.',
-      'หินสายเรียน วางไว้บนโต๊ะช่วยให้คิดชัด มีสมาธิ และตัดสินใจได้ดีขึ้น บทความหินมงคลของไทยว่าช่วยเรื่องการเรียนรู้และความสามัคคี ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The study stone: kept on desks for clear thinking, focus and better decisions. Thai lucky-stone lists say it helps you learn and brings people together.',
+      'หินสายเรียน วางไว้บนโต๊ะช่วยให้คิดชัด มีสมาธิ และตัดสินใจได้ดีขึ้น บทความหินมงคลของไทยว่าช่วยเรื่องการเรียนรู้และความสามัคคี',
     ),
     whatItIs: b(
       'A colourful mineral, often purple and green in bands. Soft (4 out of 10) and splits easily.',
