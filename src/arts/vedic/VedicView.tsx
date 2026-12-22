@@ -33,6 +33,8 @@ import { Head, Note } from '../../systems/PlainTerm.tsx'
 import '../western/western.css'
 import './vedic.css'
 import { VEDIC_VIEW_WORDS as W } from './viewWords.ts'
+import { borders, clockTwice } from './border.ts'
+import { ranked } from './rarity.ts'
 import { AskPart } from '../../shared/askai/AskPart.tsx'
 
 type Style = 'north' | 'south'
@@ -83,6 +85,18 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
   const date = (ms: number) => yearsFor(th ? w.date(ms, tz) : fmtDate(ms, tz), th ? 'th' : 'en')
   const planet = (p: (typeof GRAHAS)[number]) => (th ? w.graha(p) : p)
   const satHouse = ex.saturn.house
+  const near = borders(chart)
+  const nearMain = near.find((b) => b.part === 'rising' || b.part === 'star')
+  const nearSmall = near.filter((b) => b.part === 'd9' || b.part === 'd10')
+  const twice = clockTwice(chart)
+  const yogas = ranked(ex.yogas, chart.lagnaKnown)
+  const yogaRow = (y: (typeof yogas)[number]) => (
+    <li key={y.id} className={y.strong ? 'good-text' : ''}>
+      <b>{w.cap(w.plain.yogas.meaning(y.id))}</b> <Note>{y.name}</Note>
+      <div className="muted">{y.formedBy}</div>
+    </li>
+  )
+  const softer = yogas.filter((y) => !y.strong)
 
   const v = VEDIC_VIEW[lang]
   const signOf = (n: number) => (th ? w.signName(n) : SIGN_EN[n])
@@ -131,6 +145,11 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
             )}
           </ul>
           {!chart.lagnaKnown && <p className="small muted">{v.noLagna(chart.timeKnown)}</p>}
+          {(nearMain || twice) && (
+            <p className="small">
+              {[nearMain ? w.border.plain(nearMain) : '', twice ? w.border.twice(twice) : '', w.border.check].filter(Boolean).join(' ')}
+            </p>
+          )}
           <div className="vd-toolbar" data-no-ask>
             <span className="small muted">{v.style}</span>
             <button className={`person-chip${style === 'north' ? ' active' : ''}`} onClick={() => setStyle('north')}>{v.north}</button>
@@ -141,6 +160,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
             <Chart title={v.charts.d9[0]} term={v.charts.d9[1]} say={inWords(chart.lagna.d9, (x) => x.d9)} lagnaSign={chart.lagna.d9} marks={marksFor(chart, (p) => chart.grahas.find((x) => x.key === p)!.d9, false, lang)} lagnaKnown={chart.lagnaKnown} />
             <Chart title={v.charts.d10[0]} term={v.charts.d10[1]} say={inWords(chart.lagna.d10, (x) => x.d10)} lagnaSign={chart.lagna.d10} marks={marksFor(chart, (p) => chart.grahas.find((x) => x.key === p)!.d10, false, lang)} lagnaKnown={chart.lagnaKnown} />
           </div>
+          {nearSmall.length > 0 && <p className="small muted">{[...nearSmall.map((b) => v.nearChart(v.charts[b.part as 'd9' | 'd10'][0], b.earlier === null ? '' : signOf(b.earlier), b.later === null ? '' : signOf(b.later))), v.nearCheck].join(' ')}</p>}
           <p className="small muted">
             <span data-no-ask>{style === 'north' ? v.northNote : v.southNote}</span> {v.legend}
           </p>
@@ -271,24 +291,27 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
               {v.extrasTitle[0]} <Note>{v.extrasTitle[1]}</Note>
             </h3>
             <ul className="small">
-              {ex.yogas.map((y) => (
-                <li key={y.id} className={y.strong ? 'good-text' : ''}>
-                  <b>{w.cap(w.plain.yogas.meaning(y.id))}</b> <Note>{y.name}</Note>
-                  <div className="muted">{y.formedBy}</div>
+              {yogas.filter((y) => y.strong).map(yogaRow)}
+              {yogas.length === softer.length && <li>{v.noYoga}</li>}
+              {softer.length > 0 && (
+                <li>
+                  <details>
+                    <summary>{v.softer}</summary>
+                    <ul>{softer.map(yogaRow)}</ul>
+                  </details>
                 </li>
-              ))}
-              {ex.yogas.length === 0 && <li>{v.noYoga}</li>}
+              )}
               {ex.doshas.map((d) => (
-                <li key={d.id} className={d.status === 'present' ? 'bad-text' : ''}>
+                <li key={d.id} className={d.status === 'present' && d.id !== 'kaalsarp' ? 'bad-text' : ''}>
                   <b>{w.cap(w.doshaPlain[d.id] ?? d.name)}</b>: {v.doshaStatus[d.status]} <Note>{d.name}</Note>
                 </li>
               ))}
               <li>
                 <b>{v.saturnTitle[0]}</b>:{' '}
                 {satHouse === 12 || satHouse === 1 || satHouse === 2 ? (
-                  <span className="bad-text">
+                  <>
                     {v.saturnNow} {v.saturnIn(signOf(ex.saturn.sign))}
-                  </span>
+                  </>
                 ) : (
                   v.saturnNot(signOf(ex.saturn.sign), th ? String(satHouse) : ordinal(satHouse))
                 )}{' '}

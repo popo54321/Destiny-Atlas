@@ -83,3 +83,6 @@
 .shelf-part ul:has(.source-link) { list-style: none; padding: 0; }
 .shelf-part ul:has(.source-link) > li + li { margin-top: 0; }
 .source-link + .source-by { margin-top: -0.6rem; }
+/* The rest of the world, folded at the end of a list (J100). The regions stand a little in from its edge. */
+.world-fold .fold { margin: 0 0 0.6rem 0.6rem; }
+.world-fold .fold-body > .sign-readings { padding: 0; }

@@ -104,6 +104,12 @@
 <span class="fold-note">Your verse for the year, from your birthday</span>
 </summary>
 </details>
+<details class="fold ya-maya-year">
+<summary class="fold-summary">
+<span class="fold-title">The Maya year, the same for everyone</span>
+<span class="fold-note">What kind of year it is in the K’iche’ highlands</span>
+</summary>
+</details>
 <p class="small-all" data-no-ask="true">
 <a href="#short">See all short readings</a>
 </p>
@@ -474,10 +480,10 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">4 of 6 say good, 1 says it needs care</p>
+<p class="small muted ya-count">3 of 6 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 4 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -489,7 +495,7 @@
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -501,7 +507,7 @@
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 </span>
@@ -512,7 +518,7 @@
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -523,7 +529,7 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -535,7 +541,7 @@
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -546,7 +552,7 @@
 <span class="agree-row-label">Study</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 </span>
@@ -557,7 +563,7 @@
 <span class="agree-row-label">Home and family</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
@@ -568,9 +574,9 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone good">Good</span>
+<span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>New ideas first, then steady money<!-- -->.</b> Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both go your way. Take care with future plans.<span class="muted ya-term">Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.</span>
+<b>New ideas first, then steady money<!-- -->.</b> Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both go your way. The year as a whole is harder, so go step by step. Take care with future plans.<span class="muted ya-term">Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
@@ -644,24 +650,27 @@
 <span class="ya-month-name">
 <b>March 2027</b> <span class="ya-tone good">Good</span>
 </span>
-<span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Good for work, money, love, health, travel and study; unclear for home and family.</span>
 </summary>
-<p class="small muted ya-count">4 of 7 say good, 2 say it needs care</p>
+<p class="small muted ya-count">3 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; unclear for home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
+<ul class="agree-sides small">
+<li>Home and family: Korean sees a good month; Chinese says it needs care.</li>
+</ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
 <ul>
-<li class="agree-row v-veryGood">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge veryGood">Very good</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -672,7 +681,7 @@
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
@@ -684,7 +693,7 @@
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -696,41 +705,41 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge veryGood">Very good</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge veryGood">Very good</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-split was-split">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge split">Split</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
@@ -741,9 +750,9 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone good">Good</span>
+<span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Talent first, then opportunity<!-- -->.</b> Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both go your way. Take care with work. Help comes through home life and family.<span class="muted ya-term">Month pillar 癸卯 (月柱). The Chinese month starts about the 6th.</span>
+<b>Talent first, then opportunity<!-- -->.</b> Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both go your way. The year as a whole is harder, so go step by step. Take care with work. Help comes through home life and family.<span class="muted ya-term">Month pillar 癸卯 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
@@ -817,27 +826,24 @@
 <span class="ya-month-name">
 <b>April 2027</b> <span class="ya-tone good">Good</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
+<span class="ya-month-line small">Good for work, love, health, travel and home and family; not good for money.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 2 say it needs care</p>
+<p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel and home and family; not good for money.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
-<ul class="agree-sides small">
-<li>Home and family: Western sees a good month; Chinese and Thai and Indian say it needs care.</li>
-</ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
 <ul>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: neither yes nor no">Japanese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -849,19 +855,19 @@
 <span class="agree-row-label">Money</span>
 <span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Western: neither yes nor no">Western<!-- --> <!-- -->—</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: neither yes nor no">Western<!-- --> <!-- -->—</span>
@@ -873,41 +879,41 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-avoid">
+<li class="agree-row v-mixed">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Needs care</span>
+<span class="agree-badge mixed">Mixed</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-split was-split">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge split">Split</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: neither yes nor no">Japanese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
@@ -920,7 +926,7 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Needs care</span>
+<span class="ya-tone mixed">Mixed</span>
 <span class="small">
 <b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it needs care. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
 </span>
@@ -996,12 +1002,12 @@
 <span class="ya-month-name">
 <b>May 2027</b> <span class="ya-tone good">Good</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">3 of 7 say good, 1 says it needs care</p>
+<p class="small muted ya-count">3 of 7 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1013,19 +1019,19 @@
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-mixed">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge mixed">Mixed</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
@@ -1036,7 +1042,7 @@
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -1047,7 +1053,7 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
@@ -1059,29 +1065,29 @@
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
@@ -1093,7 +1099,7 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Needs care</span>
+<span class="ya-tone mixed">Mixed</span>
 <span class="small">
 <b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it needs care. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
 </span>
@@ -1277,7 +1283,7 @@
 <span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<!-- --> Every month up to November 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
+<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<!-- --> Every month up to October 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
@@ -2198,12 +2204,9 @@
 <li>
 <span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
-<div class="small ya-said">
-<b>Growth and learning, with a turn of hard work that lasts</b>
-<details class="ya-same">
-<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
-</details>
-</div>
+<span class="small">
+<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn has stepped away for now, so you get a rest.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+</span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
@@ -2264,9 +2267,16 @@
 </div>
 <details class="card ya-dates" data-ask="true" data-ask-in="Year ahead">
 <summary>
-<b>Dates to note</b> <span class="small muted">(<!-- -->16<!-- -->)</span>
+<b>Dates to note</b> <span class="small muted">(<!-- -->18<!-- -->)</span>
 </summary>
 <ul class="ya-events">
+<li>
+<span class="ya-date">6 Dec 2026</span>
+<span class="ya-art-name">Indian</span>
+<span class="small">
+<b>Two points in the sky change sign<!-- -->.</b> Indian astrologers note this day, about every year and a half. They are the two points where eclipses happen. It is only a date to know, neither good nor bad.<span class="muted ya-term">Rahu enters Capricorn and Ketu Cancer (mean nodes, Lahiri)</span>
+</span>
+</li>
 <li>
 <span class="ya-date">1 Jan 2027</span>
 <span class="ya-art-name">Numerology</span>
@@ -2348,7 +2358,7 @@
 <span class="ya-date">3 Jun 2027</span>
 <span class="ya-art-name">Indian</span>
 <span class="small">
-<b>Seven slower years begin<!-- -->.</b> Money and sleep may feel tighter. Spend less, clear old debts and rest more. This part lasts until 8 Aug 2029. Many people come out of these years steadier, so there is nothing to fear.<span class="muted ya-term">Sade Sati: Saturn enters the 12th sign from your Moon. The whole stretch ends on 13 Jul 2034</span>
+<b>Seven slower years begin<!-- -->.</b> Money and sleep may feel tighter. Spend less, clear old debts and rest more. This part lasts until 8 Aug 2029. By your own chart it’s on the heavy side, so take on one big thing at a time.<span class="muted ya-term">Sade Sati: Saturn enters the 12th sign from your Moon. The whole stretch ends on 13 Jul 2034</span>
 </span>
 </li>
 <li>
@@ -2370,6 +2380,13 @@
 <span class="ya-art-name">Western</span>
 <span class="small">
 <b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+<li>
+<span class="ya-date">20 Oct 2027</span>
+<span class="ya-art-name">Indian</span>
+<span class="small">
+<b>A rest from Saturn’s slower stretch<!-- -->.</b> Saturn steps away until 23 Feb 2028. Use the lighter months to rest, or to finish something you put off.<span class="muted ya-term">Sade Sati: Saturn leaves for a while</span>
 </span>
 </li>
 <li>
@@ -2533,6 +2550,12 @@
 <summary class="fold-summary">
 <span class="fold-title">หนังสือดวงปีใหม่ของเกาหลี</span>
 <span class="fold-note">คำทำนายทั้งปีจากวันเกิด</span>
+</summary>
+</details>
+<details class="fold ya-maya-year">
+<summary class="fold-summary">
+<span class="fold-title">ปีของชาวมายา เหมือนกันทุกคน</span>
+<span class="fold-note">ปีนี้เป็นปีแบบไหนสำหรับชาวกิเชบนที่สูงในกัวเตมาลา</span>
 </summary>
 </details>
 <p class="small-all" data-no-ask="true">
@@ -2905,10 +2928,10 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">4 of 6 say good, 1 says it needs care</p>
+<p class="small muted ya-count">3 of 6 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 4 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -2920,7 +2943,7 @@
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -2932,7 +2955,7 @@
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 </span>
@@ -2943,7 +2966,7 @@
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -2954,7 +2977,7 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -2966,7 +2989,7 @@
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -2977,7 +3000,7 @@
 <span class="agree-row-label">Study</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 </span>
@@ -2988,7 +3011,7 @@
 <span class="agree-row-label">Home and family</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
@@ -2999,9 +3022,9 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone good">ดี</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>New ideas first, then steady money<!-- -->.</b> Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both go your way. Take care with future plans.<span class="muted ya-term">Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.</span>
+<b>New ideas first, then steady money<!-- -->.</b> Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both go your way. The year as a whole is harder, so go step by step. Take care with future plans.<span class="muted ya-term">Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
@@ -3075,24 +3098,27 @@
 <span class="ya-month-name">
 <b>March 2027</b> <span class="ya-tone good">ดี</span>
 </span>
-<span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Good for work, money, love, health, travel and study; unclear for home and family.</span>
 </summary>
-<p class="small muted ya-count">4 of 7 say good, 2 say it needs care</p>
+<p class="small muted ya-count">3 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; unclear for home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
+<ul class="agree-sides small">
+<li>Home and family: Korean sees a good month; Chinese says it needs care.</li>
+</ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
 <ul>
-<li class="agree-row v-veryGood">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge veryGood">Very good</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -3103,7 +3129,7 @@
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
@@ -3115,7 +3141,7 @@
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -3127,41 +3153,41 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge veryGood">Very good</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge veryGood">Very good</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-split was-split">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge split">Split</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
@@ -3172,9 +3198,9 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone good">ดี</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Talent first, then opportunity<!-- -->.</b> Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both go your way. Take care with work. Help comes through home life and family.<span class="muted ya-term">Month pillar 癸卯 (月柱). The Chinese month starts about the 6th.</span>
+<b>Talent first, then opportunity<!-- -->.</b> Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both go your way. The year as a whole is harder, so go step by step. Take care with work. Help comes through home life and family.<span class="muted ya-term">Month pillar 癸卯 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
@@ -3248,27 +3274,24 @@
 <span class="ya-month-name">
 <b>April 2027</b> <span class="ya-tone good">ดี</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
+<span class="ya-month-line small">Good for work, love, health, travel and home and family; not good for money.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 2 say it needs care</p>
+<p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel and home and family; not good for money.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
-<ul class="agree-sides small">
-<li>Home and family: Western sees a good month; Chinese and Thai and Indian say it needs care.</li>
-</ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
 <ul>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: neither yes nor no">Japanese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
@@ -3280,19 +3303,19 @@
 <span class="agree-row-label">Money</span>
 <span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Western: neither yes nor no">Western<!-- --> <!-- -->—</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: neither yes nor no">Western<!-- --> <!-- -->—</span>
@@ -3304,41 +3327,41 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-avoid">
+<li class="agree-row v-mixed">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Needs care</span>
+<span class="agree-badge mixed">Mixed</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-split was-split">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge split">Split</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: neither yes nor no">Japanese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
@@ -3351,7 +3374,7 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">ต้องระวัง</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it needs care. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
 </span>
@@ -3427,12 +3450,12 @@
 <span class="ya-month-name">
 <b>May 2027</b> <span class="ya-tone good">ดี</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">3 of 7 say good, 1 says it needs care</p>
+<p class="small muted ya-count">3 of 7 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3444,19 +3467,19 @@
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-mixed">
+<li class="agree-row v-good">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge mixed">Mixed</span>
+<span class="agree-badge good">Good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 </span>
@@ -3467,7 +3490,7 @@
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
@@ -3478,7 +3501,7 @@
 <span class="agree-row-label">Health</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
@@ -3490,29 +3513,29 @@
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
+<li class="agree-row v-veryGood">
 <button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge good">Good</span>
+<span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
-<span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
@@ -3524,7 +3547,7 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">ต้องระวัง</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it needs care. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
 </span>
@@ -3708,7 +3731,7 @@
 <span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<!-- --> Every month up to November 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
+<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<!-- --> Every month up to October 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
@@ -4629,12 +4652,9 @@
 <li>
 <span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
-<div class="small ya-said">
-<b>Growth and learning, with a turn of hard work that lasts</b>
-<details class="ya-same">
-<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
-</details>
-</div>
+<span class="small">
+<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn has stepped away for now, so you get a rest.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+</span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
@@ -4695,9 +4715,16 @@
 </div>
 <details class="card ya-dates" data-ask="true" data-ask-in="ดวง 12 เดือนข้างหน้า">
 <summary>
-<b>วันที่ควรจดไว้</b> <span class="small muted">(<!-- -->16<!-- -->)</span>
+<b>วันที่ควรจดไว้</b> <span class="small muted">(<!-- -->18<!-- -->)</span>
 </summary>
 <ul class="ya-events">
+<li>
+<span class="ya-date">6 Dec 2026</span>
+<span class="ya-art-name">Indian</span>
+<span class="small">
+<b>Two points in the sky change sign<!-- -->.</b> Indian astrologers note this day, about every year and a half. They are the two points where eclipses happen. It is only a date to know, neither good nor bad.<span class="muted ya-term">Rahu enters Capricorn and Ketu Cancer (mean nodes, Lahiri)</span>
+</span>
+</li>
 <li>
 <span class="ya-date">1 Jan 2027</span>
 <span class="ya-art-name">Numerology</span>
@@ -4779,7 +4806,7 @@
 <span class="ya-date">3 Jun 2027</span>
 <span class="ya-art-name">Indian</span>
 <span class="small">
-<b>Seven slower years begin<!-- -->.</b> Money and sleep may feel tighter. Spend less, clear old debts and rest more. This part lasts until 8 Aug 2029. Many people come out of these years steadier, so there is nothing to fear.<span class="muted ya-term">Sade Sati: Saturn enters the 12th sign from your Moon. The whole stretch ends on 13 Jul 2034</span>
+<b>Seven slower years begin<!-- -->.</b> Money and sleep may feel tighter. Spend less, clear old debts and rest more. This part lasts until 8 Aug 2029. By your own chart it’s on the heavy side, so take on one big thing at a time.<span class="muted ya-term">Sade Sati: Saturn enters the 12th sign from your Moon. The whole stretch ends on 13 Jul 2034</span>
 </span>
 </li>
 <li>
@@ -4801,6 +4828,13 @@
 <span class="ya-art-name">Western</span>
 <span class="small">
 <b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+<li>
+<span class="ya-date">20 Oct 2027</span>
+<span class="ya-art-name">Indian</span>
+<span class="small">
+<b>A rest from Saturn’s slower stretch<!-- -->.</b> Saturn steps away until 23 Feb 2028. Use the lighter months to rest, or to finish something you put off.<span class="muted ya-term">Sade Sati: Saturn leaves for a while</span>
 </span>
 </li>
 <li>

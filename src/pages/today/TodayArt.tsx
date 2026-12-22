@@ -63,8 +63,8 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
             </li>
           ))}
         </ul>
-        {/* When to set out has its own card on this page. */}
-        <DayNotes notes={a.notes?.filter((n) => n.kind !== 'setout')} full />
+        {/* When to set out has its own card on this page, and the cremation note is for Good days alone. */}
+        <DayNotes notes={a.notes?.filter((n) => n.kind !== 'setout' && n.kind !== 'cremation')} full />
       </div>
     </div>
   )

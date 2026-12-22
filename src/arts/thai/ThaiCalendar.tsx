@@ -11,6 +11,7 @@ import { dayScore, kalaClash, rahuNight, taksaFeel, thaiMonth, thaiTime, yamAtta
 import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
 import { useThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { isanDay, ISAN_WORDS } from './isanDays.ts'
+import { northernDay, northSaid } from './northernDays.ts'
 import { moonRhyme } from './moonRhyme.ts'
 import { THAI_WORDS } from './words.ts'
 import { THAI_CAL } from './plainCalendar.ts'
@@ -159,6 +160,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
               {nightCare && <span className="plain-word bad">{pc.cell.night}</span>}
               {d.lunar.holyDay && <span className="term jie" title="วันพระ">{pc.cell.holy}</span>}
               {region === 'isan' && isanDay(d.date) === 'chom' && <span className="cal-term">{pick(W).isanCell}</span>}
+              {region === 'chiangmai' && northernDay(d.date).free && <span className="cal-term">{pick(W).northCell}</span>}
               {d.rules.kala.map((k) => (
                 <span key={k} className="cal-term" title={w.kala[k].text}>{th ? S.KALA_TH[k] : w.kala[k].en}</span>
               ))}
@@ -194,6 +196,7 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
   const r = d.rules
   const [region] = useThaiRegion()
   const isan = region === 'isan' ? isanDay(d.date) : null
+  const north = region === 'chiangmai' ? northSaid(d.date, lang) : null
   const rhyme = moonRhyme(d.date)
   const nak = S.moonNakshatras(d.date)
   const changes = S.signChanges(d.date)
@@ -224,6 +227,11 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
       {isan && (
         <p className="small">
           {ISAN_WORDS[lang].day[isan]} <span className="cal-term">{ISAN_WORDS[lang].term[isan]}</span>
+        </p>
+      )}
+      {north && (
+        <p className="small">
+          {north.text} {north.term && <span className="cal-term">{north.term}</span>}
         </p>
       )}
       {kalaClash(r.kala) && (

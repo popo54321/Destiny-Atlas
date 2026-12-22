@@ -46,6 +46,8 @@ export interface SignTable {
 /** One sign, or one everyday don't. `names` says what happens, in everyday words. */
 export interface Sign extends Entry {
   topic: SignTopic
+  /** Other words people search it by: an entry in a world file says them here (the rest are in searchWords.ts). */
+  search?: string[]
   /** What each tradition says, Thai first. */
   readings: SignReading[]
   /** What people do to undo it, when it is a bad sign. */

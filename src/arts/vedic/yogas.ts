@@ -16,7 +16,7 @@ import {
 } from './vedic.ts'
 import { EN } from './words.ts'
 import type { Cancel, FromPoint, RescueRule, VedicWords, WeakNote } from './words.types.ts'
-import type { Yoga, Dosha, SaturnPhase, KujaDosha, KaalSarp } from './yogas.types.ts'
+import type { Yoga, Yogakaraka, Dosha, SaturnPhase, KujaDosha, KaalSarp } from './yogas.types.ts'
 
 export type { Yoga, Dosha, SaturnPhase, KujaDosha, KaalSarp } from './yogas.types.ts'
 
@@ -45,6 +45,23 @@ function weakNotes(c: VedicChart, p: Graha): WeakNote[] {
   return out
 }
 
+/**
+ * The yogakaraka: the one planet that rules both a kendra and a trikona. Six of the twelve rising
+ * signs have one, so it is a fact of the rising sign and not one of the special patterns.
+ */
+export function yogakaraka(c: VedicChart, w: VedicWords = EN): Yogakaraka | null {
+  if (!c.lagnaKnown) return null
+  const Y = w.yoga.yogakaraka
+  for (const p of SEVEN) {
+    const ruled = housesRuled(c, p)
+    const houses = ruled.filter((h) => [4, 5, 7, 9, 10].includes(h))
+    if (!houses.some((h) => [4, 7, 10].includes(h)) || !houses.some((h) => [5, 9].includes(h))) continue
+    const weak = weakNotes(c, p)
+    return { planet: p, houses, strong: weak.length === 0, text: Y.line(Y.formedBy(p, houses), weak.length ? Y.reduced(weak.map(w.yoga.weak)) : Y.good(p, g(c, p).house)) }
+  }
+  return null
+}
+
 export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
   const out: Yoga[] = []
   const Y = w.yoga
@@ -58,7 +75,7 @@ export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
     const notes = [Y.gajakesari.from(fromMoon('Jupiter'))]
     const weak = j.dignity === 'debilitated' || j.combust || j.dignity === 'enemy' || j.dignity === 'great enemy'
     if (weak) notes.push(Y.gajakesari.weak)
-    out.push({ id: 'gajakesari', name: Y.gajakesari.name, gloss: Y.gajakesari.gloss, formedBy: Y.gajakesari.formedBy, notes, kind: 'lunar', strong: !weak })
+    out.push({ id: 'gajakesari', name: Y.gajakesari.name, gloss: Y.gajakesari.gloss, formedBy: Y.gajakesari.formedBy, notes, kind: 'lunar', strong: !weak, planets: ['Jupiter', 'Moon'] })
   }
 
   // Budhaditya: Sun and Mercury in the same sign.
@@ -72,6 +89,7 @@ export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
       notes: me.combust ? [Y.budhaditya.combust(me.sunDistance)] : [Y.budhaditya.clear(me.sunDistance)],
       kind: 'solar',
       strong: !me.combust,
+      planets: ['Sun', 'Mercury'],
     })
   }
 
@@ -84,30 +102,14 @@ export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
         const [nm, gift] = Y.mahapurusha.names[p]!
         const notes = [Y.mahapurusha.at(p, x.dignity, x.house)]
         if (x.combust) notes.push(Y.mahapurusha.combust(p))
-        out.push({ id: `mahapurusha-${p}`, name: Y.mahapurusha.name(nm), gloss: Y.mahapurusha.gloss(gift), formedBy: Y.mahapurusha.formedBy(p), notes, kind: 'mahapurusha', strong: !x.combust })
+        out.push({ id: `mahapurusha-${p}`, name: Y.mahapurusha.name(nm), gloss: Y.mahapurusha.gloss(gift), formedBy: Y.mahapurusha.formedBy(p), notes, kind: 'mahapurusha', strong: !x.combust, planets: [p] })
       }
     }
   }
 
-  // Raja yogas: a kendra lord linked with a trikona lord, and yogakarakas.
+  // Raja yogas: a kendra lord linked with a trikona lord.
   if (c.lagnaKnown) {
     const seen = new Set<string>()
-    for (const p of SEVEN) {
-      const ruled = housesRuled(c, p)
-      const k = ruled.filter((h) => [4, 7, 10].includes(h))
-      const t = ruled.filter((h) => [5, 9].includes(h))
-      if (k.length && t.length) {
-        out.push({
-          id: `yogakaraka-${p}`,
-          name: Y.yogakaraka.name,
-          gloss: Y.yogakaraka.gloss,
-          formedBy: Y.yogakaraka.formedBy(p, [...k, ...t].sort((a, b) => a - b)),
-          notes: weakNotes(c, p).length ? [Y.yogakaraka.reduced(weakText(weakNotes(c, p)))] : [Y.yogakaraka.good(p, g(c, p).house)],
-          kind: 'raja',
-          strong: weakNotes(c, p).length === 0,
-        })
-      }
-    }
     for (const kh of KENDRA) {
       for (const th of TRIKONA) {
         if (kh === th) continue
@@ -129,6 +131,7 @@ export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
           notes: weak.length ? [Y.raja.mixed(weakText(weak))] : [Y.raja.good],
           kind: 'raja',
           strong: weak.length === 0,
+          planets: [a, b],
         })
       }
     }
@@ -156,6 +159,7 @@ export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
           notes: weak.length ? [Y.dhana.weaker(weakText(weak))] : [Y.dhana.good],
           kind: 'dhana',
           strong: weak.length === 0,
+          planets: [a, b],
         })
       }
     }
@@ -194,6 +198,7 @@ export function findYogas(c: VedicChart, w: VedicWords = EN): Yoga[] {
         notes: [Y.neecha.note(rules.length)],
         kind: 'cancellation',
         strong: rules.length >= 2,
+        planets: [p],
       })
     }
   }
@@ -282,10 +287,7 @@ export function kaalSarp(c: VedicChart, w: VedicWords = EN): KaalSarp {
       cancellations: [],
     }
   }
-  if (ahead.length === 6 || behind.length === 6) {
-    const out = (ahead.length === 6 ? behind : ahead)[0].p
-    return { ...base, status: 'partial', detail: K.partial(out), cancellations: [] }
-  }
+  // One planet outside means it isn't formed; a "partial" one is not reported.
   return { ...base, status: 'absent', detail: K.absent(ahead.length, behind.length), cancellations: [] }
 }
 
@@ -332,7 +334,7 @@ export function saturnPhases(moonSign: number, from: number, to: number): Saturn
     let open: SaturnPhase | null = null
     for (const s of segs) {
       if (houses.includes(h(s.sign))) {
-        if (!open) open = { kind, start: s.start, end: s.end, parts: [] }
+        if (!open) open = { kind, start: s.start, end: s.end, parts: [], breaks: [] }
         open.end = s.end
         // Each phase starts at Saturn's first entry and ends at its last exit (retrograde steps are folded in).
         const part = open.parts.find((x) => x.house === h(s.sign))
@@ -341,7 +343,12 @@ export function saturnPhases(moonSign: number, from: number, to: number): Saturn
       } else if (open) {
         // A short retrograde step back out (under 400 days) does not end the period.
         const next = segs.find((x) => x.start >= s.end && houses.includes(h(x.sign)))
-        if (next && next.start - s.start < 400 * 86400000) continue
+        if (next && next.start - s.start < 400 * 86400000) {
+          const last = open.breaks.at(-1)
+          if (last && last.end === s.start) last.end = s.end
+          else open.breaks.push({ start: s.start, end: s.end })
+          continue
+        }
         out.push(open)
         open = null
       }

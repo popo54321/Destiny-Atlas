@@ -10,6 +10,7 @@ import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { countIsan } from './isanDays.ts'
+import { countNorth, cremationNote } from './northernDays.ts'
 import { setOutNote } from './setOutNote.ts'
 import { WAKING } from '../../core/time/index.ts'
 
@@ -174,8 +175,11 @@ export function thaiDay(ctx: DayCtx): ArtDay {
   if (pid === 'funeral' && wd === 5) t.block(w.noCremationFriday)
   if (pid === 'funeral' && lunar.day === 15) t.bad(2, w.phaophi15)
 
-  // Isan's own days, only for people who chose Isan (ROADMAP J66).
-  const isan = getThaiRegion() === 'isan' ? countIsan(ctx, t, !both && rules.kala.includes('thongchai')) : null
+  // A region's own days, only for people who chose it (ROADMAP J66 and J57).
+  const region = getThaiRegion()
+  const victory = !both && rules.kala.includes('thongchai')
+  const regional = region === 'isan' ? countIsan(ctx, t, victory) : region === 'chiangmai' ? countNorth(ctx, t, rules, victory) : null
+  const cremation = region === 'isan' ? null : cremationNote(ctx)
 
   // The Moon's ฤกษ์ through the day; judge the group in force at 09:00 Thai time.
   const spans = S.moonNakshatras(d)
@@ -211,7 +215,7 @@ export function thaiDay(ctx: DayCtx): ArtDay {
     const s = longestBest(usable)
     if (s) day.anyTime = w.anyTime({ from: hm(s.from), to: hm(s.to), harsh: s.harsh })
   }
-  const notes = [isan, setOutNote(ctx, day)].filter((x) => x !== null)
+  const notes = [regional, cremation, setOutNote(ctx, day)].filter((x) => x !== null)
   return notes.length ? { ...day, notes } : day
 }
 

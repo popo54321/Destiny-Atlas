@@ -17,6 +17,12 @@ export interface MoleReading {
   /** The old Chinese line, as the source prints it. */
   quote?: string
 }
+/** What a people beyond the first six says of a place: `sections/signs/world/` (J104). */
+export interface WorldMole extends MoleReading {
+  place: string
+  tradition: OriginId
+  sources: Source[]
+}
 export interface MolePlace {
   id: string
   part: 'face' | 'body'

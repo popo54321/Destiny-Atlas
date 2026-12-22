@@ -6,7 +6,7 @@ import type { ChartResult } from '../chart/engine/chart.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { baziReading } from '../arts/bazi/reading.ts'
 import { stretchNow } from '../arts/bazi/luckNow.ts'
-import { assessPillar } from '../arts/bazi/flow.ts'
+import { meetPillar } from '../arts/bazi/flow.ts'
 import { kuaProfile } from '../arts/flyingstars/flyingstars.ts'
 import { loadHomes } from '../arts/flyingstars/home.ts'
 import { nineStarChart, solarYearMonth } from '../arts/ninestar/ninestar.ts'
@@ -69,13 +69,13 @@ export class Context {
     return this.cache.get(key) as T
   }
   bazi = () => this.once('bazi', () => baziReading(this.base, undefined, this.lang))
-  strength = () => this.base.analysis.strength
+  strength = () => this.base.analysis.help
   luckNow = () =>
     this.once('luck', () => {
       const l = this.base.luck && stretchNow(this.base.luck, this.today)
       if (!l) return null
       const simple = this.base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
-      return { l, a: assessPillar(l.stem, l.branch, simple, this.strength()) }
+      return { l, a: meetPillar(l.stem, l.branch, simple, this.strength()) }
     })
   ziwei = () => this.once('ziwei', () => ziweiChart(this.base))
   ziweiNow = () =>

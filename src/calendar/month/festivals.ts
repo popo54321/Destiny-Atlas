@@ -1,14 +1,13 @@
 // The festivals of the Festivals section (J8) that fall in a month, for the Calendar's month grid
 // (ROADMAP J19). No React.
-import { FESTIVALS } from '../../sections/festivals/data.ts'
-import { festivalDates, type FestivalDate } from '../../sections/festivals/dates.ts'
+import { datesOf, type FestivalDate } from '../../sections/festivals/dates.ts'
 import type { Festival } from '../../sections/festivals/types.ts'
-import { kindOf } from '../../sections/festivals/upcoming.ts'
+import { kindOf, toldFestivals } from '../../sections/festivals/upcoming.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { CultureId } from '../../arts/ids.ts'
 import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
-import { shownWith, type OriginId } from '../../systems/regions.ts'
+import { toldWith, type OriginId } from '../../systems/regions.ts'
 
 export interface DayFestival {
   festival: Festival
@@ -30,15 +29,15 @@ const n = (d: YMD) => d.year * 10000 + d.month * 100 + d.day
  * days that get a label. The holy days of every month are left out: the traditional date in the
  * cell marks them already.
  */
-export function monthFestivals(year: number, month: number, cultures: readonly OriginId[]): Map<string, DayFestival[]> {
+export function monthFestivals(year: number, month: number, cultures: readonly OriginId[], festivals: readonly Festival[] = toldFestivals()): Map<string, DayFestival[]> {
   const out = new Map<string, DayFestival[]>()
   const first = n({ year, month, day: 1 })
   const last = n({ year, month, day: daysInMonth(year, month) })
   for (const kind of ['festival', 'shrine'] as const)
     for (const c of cultures)
-      for (const f of FESTIVALS)
-        if (shownWith(f).includes(c) && kindOf(f) === kind)
-          for (const d of [year - 1, year].flatMap((y) => festivalDates(f.id, y))) {
+      for (const f of festivals)
+        if (toldWith(f).includes(c) && kindOf(f) === kind)
+          for (const d of [year - 1, year].flatMap((y) => datesOf(f, y))) {
             const s = n(d.start)
             const e = d.end ? n(d.end) : s
             if (e < first || s > last) continue
@@ -63,7 +62,7 @@ export function shortName(f: Pick<DayFestival, 'festival' | 'name'>, lang: Lang)
   return lang === 'th' ? cut.split(' ')[0] : cut
 }
 
-/** The festival calendars of the cultures given, the culture whose dates are shown first. */
-export function festivalCultures(culture: CultureId, cultures: readonly CultureId[]): OriginId[] {
+/** The festival calendars of the cultures given, the culture whose dates are shown first. The peoples followed for their customs come last. */
+export function festivalCultures(culture: CultureId, cultures: readonly OriginId[]): OriginId[] {
   return [culture, ...cultures.filter((c) => c !== culture)]
 }

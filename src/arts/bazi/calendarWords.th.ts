@@ -3,6 +3,7 @@ import { thaiYear } from '../../i18n/thai.ts'
 import type { BaziCalendarWords } from './calendarWords.types.ts'
 
 export const TH: BaziCalendarWords = {
+  sameAnimal: (a) => `วัน เดือน และปี เป็น${a}เหมือนกันหมด เรื่องเด่นของปีนี้จึงเห็นชัดกว่าวันอื่น`,
   enterAtLeastYear: 'ใส่อย่างน้อยเสาปี เสาเดือน และเสาวัน เช่น 庚午 戊寅 甲子 丙寅',
   forYou: (_v, x) => `สำหรับคุณ: ${x}`,
   harmony: 'เข้ากัน',

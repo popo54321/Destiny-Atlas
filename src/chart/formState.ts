@@ -1,4 +1,5 @@
 import { BIRTH_TIME } from './engine/artTime.ts'
+import { bornAt, type BorderPick } from './engine/border.ts'
 import type { ChartInput, Gender } from './engine/chart.ts'
 import { BUILT_IN_PLACES, type Place } from './engine/places.ts'
 import { tr } from '../i18n/lang.ts'
@@ -15,6 +16,8 @@ export interface FormState {
   gender: Gender
   /** The person has said which count the พ.ศ. year of a birth in January to March before 2484 is in, so it is not asked again. */
   thaiYearChecked?: boolean
+  /** Which of two charts the person chose for a birth on a border, and the birth it was chosen for (`bornAt`). A choice for another birth is not read. */
+  borderPick?: BorderPick & { at: string }
 }
 
 export const DEFAULT_FORM: FormState = {
@@ -62,7 +65,7 @@ export function formToInput(f: FormState): ChartInput {
       if (Number.isNaN(latitude) || Math.abs(latitude) > 90) throw new Error(tr({ en: 'Latitude must be between -90 and 90.', th: 'ละติจูดต้องอยู่ระหว่าง -90 ถึง 90' }))
     }
   }
-  return {
+  const input: ChartInput = {
     date: { year, month, day },
     time,
     timeZone,
@@ -72,5 +75,8 @@ export function formToInput(f: FormState): ChartInput {
     gender: f.gender,
     ...BIRTH_TIME,
   }
+  if (f.borderPick?.at !== bornAt(input)) return input
+  const { hour, night, leap } = f.borderPick
+  return { ...input, borderPick: { hour, night, leap } }
 }
 

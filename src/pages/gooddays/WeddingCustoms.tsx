@@ -8,9 +8,10 @@ const ORDER = ['thai', 'bazi', 'ninestar', 'vedic'] as const
  * What families often keep beyond the day itself, for the arts being read (ROADMAP J38).
  * Sources opened: pro360.com.tw/guide/2025_best_wedding_dates (Chinese), zexy.net/article/app000101029
  * (Japanese), dekhopanchang.com/en/learn/vivah-muhurta (Hindu); the Thai rules and their source are in
- * src/arts/thai/goodDays.ts.
+ * src/arts/thai/goodDays.ts. `north` adds what northern calendars advise, for people who chose the north
+ * (ROADMAP J57; docs/world-2026/arts/lanna/sources.md section 3).
  */
-export default function WeddingCustoms({ arts, lang }: { arts: readonly ArtId[]; lang: Lang }) {
+export default function WeddingCustoms({ arts, north = false, lang }: { arts: readonly ArtId[]; north?: boolean; lang: Lang }) {
   const p = pick(PAIR_WORDS, lang)
   const lines = ORDER.filter((a) => arts.includes(a))
   if (!lines.length) return null
@@ -19,7 +20,10 @@ export default function WeddingCustoms({ arts, lang }: { arts: readonly ArtId[];
       <summary>{p.customs}</summary>
       <ul>
         {lines.map((a) => (
-          <li key={a}>{p.customsLines[a]}</li>
+          <li key={a}>
+            {p.customsLines[a]}
+            {a === 'thai' && north && ` ${p.customsNorth}`}
+          </li>
         ))}
       </ul>
     </details>

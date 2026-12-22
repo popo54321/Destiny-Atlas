@@ -75,3 +75,12 @@
 .zw-row.is-hard { border-color: var(--fire); }
 .zw-row dt { font-weight: 700; color: var(--accent); }
 .zw-row dd { margin: 0; }
+/* Two charts for a birth on a border: side by side even on a phone, since the point is to compare them. */
+.zw-borders { margin: 0 0 0.8rem; }
+.zw-border h4 { margin: 0.7rem 0 0.2rem; }
+.zw-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.zw-two > * { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.zw-two > p { padding-left: 0.5rem; border-left: 3px solid var(--border); }
+.zw-two-head > p { border-left-color: var(--gold); }
+.zw-border > .fold-body > .card > p { margin: 0.6rem 0; }
+.zw-two > button { width: 100%; padding: 0.4rem 0.5rem; min-height: 2.75rem; }

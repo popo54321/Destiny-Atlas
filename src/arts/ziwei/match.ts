@@ -1,5 +1,6 @@
 // Compatibility in Zi Wei Dou Shu (合盤): each person's birth-year 四化 flying into the other's
-// palaces, and where one person's 命宮 lands in the other's board.
+// palaces, where one person's 命宮 lands in the other's board, the main stars both share, and (words
+// only) the ten years each is in and what the palace-flight school says (couple.ts).
 import type { Stem } from '../../core/ganzhi/index.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { ziweiMatchNames } from './matchNames.ts'
@@ -12,6 +13,10 @@ import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, typ
 import type { Purpose } from '../../match/kinds.ts'
 import { lunarOf, type PalaceName, type ZiweiChart } from './chart.ts'
 import { huaOf } from './flow.ts'
+import { bondBox, flights, sharedStars, stretchOf, type Stretch } from './couple.ts'
+import { COUPLE_WORDS } from './coupleWords.ts'
+import type { CoupleWords } from './coupleWords.types.ts'
+import { HUAS } from './stars.ts'
 
 const KEY_PALACES: Record<Purpose, PalaceName[]> = {
   love: ['命宮', '夫妻', '福德', '子女'],
@@ -72,13 +77,53 @@ function flyIn(purpose: Purpose, me: MatchPerson, c: ZiweiChart, other: MatchPer
   return out
 }
 
-export function ziweiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en'): ArtMatch | null {
+/** Points for one, two, and three or more shared main stars: more is a stronger tie, and never more than a birth-year 化祿 brings. */
+const SHARED = [0, 3, 5, 7]
+
+/** The older of the two, for a parent and child. */
+const isOlder = (x: MatchPerson, y: MatchPerson) => Date.UTC(x.birth.year, x.birth.month - 1, x.birth.day) <= Date.UTC(y.birth.year, y.birth.month - 1, y.birth.day)
+
+/** The two lives side by side, and the other school's reading: words only, no points. */
+function livesOf(a: MatchPerson, ca: ZiweiChart, boxA: PalaceName, b: MatchPerson, cb: ZiweiChart, boxB: PalaceName, today: Date, w: CoupleWords): ArtMatch['lives'] {
+  const sa = stretchOf(ca, today)
+  const sb = stretchOf(cb, today)
+  if (!sa || !sb) return undefined
+  const tell = (s: Stretch) => (s.area ? w.stretch(s, s.area, s.rating!) : w.child(s.to + 1))
+  const together = !sa.rating || !sb.rating ? w.withChild : sa.rating !== sb.rating ? (sa.rating === 'good' ? w.oneEach(a.name, b.name) : w.oneEach(b.name, a.name)) : sa.rating === 'good' ? w.bothGood : w.bothHard
+  const sent = [
+    { me: a.name, to: b.name, xs: flights(ca, boxA, cb, boxB) },
+    { me: b.name, to: a.name, xs: flights(cb, boxB, ca, boxA) },
+  ]
+  // One line for each kind of change a person sends, with where it goes in small type.
+  const lines = sent.flatMap(({ me, to, xs }) =>
+    HUAS.flatMap((h) => {
+      const same = xs.filter((x) => x.hua === h)
+      return same.length ? [{ text: w.flight[h](me, to), term: w.flightTerm(same) }] : []
+    }),
+  )
+  const [x, y] = sent.map((s) => s.xs.length)
+  const gap = Math.abs(x - y)
+  const last = !lines.length ? w.none : gap >= 2 || !x || !y ? (x > y ? w.more(a.name, b.name) : w.more(b.name, a.name)) : w.even
+  return {
+    title: w.lives,
+    people: [
+      { name: a.name, text: tell(sa) },
+      { name: b.name, text: tell(sb) },
+    ],
+    together,
+    note: w.noScore,
+    school: { title: w.school, lines: [...lines, { text: last }], note: w.schoolNote },
+  }
+}
+
+export function ziweiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en', today: Date = new Date()): ArtMatch | null {
   const w = pick(MATCH_WORDS, lang)
   const pw = pick(MATCH_PLAIN, lang)
   const ca = a.timeKnown ? a.ziwei : null
   const cb = b.timeKnown ? b.ziwei : null
   if (!ca && !cb) return null
   const points: MatchPoint[] = []
+  let lives: ArtMatch['lives']
   if (ca) points.push(...flyIn(purpose, a, ca, b, w, pw))
   if (cb) points.push(...flyIn(purpose, b, cb, a, w, pw))
   if (ca && cb) {
@@ -88,9 +133,16 @@ export function ziweiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lan
       const hit = mine.palaces.find((p) => p.branch === theirMing && targets.includes(p.name))
       if (hit) points.push(say(on(good(w.mingOn(other.name, me.name, hit.name), purpose === 'love' ? 8 : 5), ...PALACE_ABOUT[hit.name]), pw.mingOn(other.name, me.name, purpose === 'love', pw.area[hit.name]), pw.mingTerm(other.name, me.name, hit.name)))
     }
+    const cw = pick(COUPLE_WORDS, lang)
+    const aFirst = isOlder(a, b)
+    const boxA = bondBox(purpose, aFirst)
+    const boxB = bondBox(purpose, !aFirst)
+    const stars = sharedStars(ca, boxA, cb, boxB)
+    if (stars.length) points.push(say(on(good(cw.sharedFull(a.name, b.name, stars, boxA, boxB), SHARED[Math.min(stars.length, 3)]), ...PALACE_ABOUT[boxA]), cw.shared(stars, purpose), cw.sharedTerm(stars)))
+    lives = livesOf(a, ca, boxA, b, cb, boxB, today, cw)
   } else {
     const one = w.oneWay(ca ? a.name : b.name)
     points.push(say(note(one), one))
   }
-  return finish({ art: 'ziwei', name: tr(ziweiMatchNames.name, lang), native: '合盤', method: tr(ziweiMatchNames.method, lang), points, purpose }, w)
+  return finish({ art: 'ziwei', name: tr(ziweiMatchNames.name, lang), native: '合盤', method: tr(ziweiMatchNames.method, lang), points, purpose, ...(lives ? { lives } : {}) }, w)
 }

@@ -13,7 +13,7 @@ import type { DayFestival } from '../../calendar/month/festivals.ts'
 import { MONTH_GRID_WORDS } from '../../calendar/month/words.ts'
 import type { PlanDay } from '../../planner/month.ts'
 import ChineseDay from '../../calendar/month/ChineseDay.tsx'
-import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
+import { firstTimeOf } from '../../sections/festivals/firstTime.ts'
 import { nameOn } from '../../sections/festivals/upcoming.ts'
 import { askFestival } from '../festivals/handoff.ts'
 import { isoOf } from '../../core/time/index.ts'
@@ -97,7 +97,7 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose,
                   {nameOn(f.festival, f.date, { year, month, day })[lang]}
                 </a>
                 {f.end && isoOf(f.end) !== iso && ` (${dw.festivalUntil(dayMonth(isoOf(f.end), lang))})`}
-                <span className="mg-fest-tip small">{FIRST_TIME[f.festival.id][lang]}</span>
+                <span className="mg-fest-tip small">{firstTimeOf(f.festival)[lang]}</span>
               </li>
             ))}
           </ul>

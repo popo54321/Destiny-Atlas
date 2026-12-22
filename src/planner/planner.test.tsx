@@ -51,7 +51,7 @@ describe('month plan', () => {
   })
 
   it('lists the best days: good for Po, no clash, not a no-start day', () => {
-    expect(bestDays(days, (o) => officerTone(o) !== 'bad').map((d) => d.day)).toEqual([4, 6, 7, 16])
+    expect(bestDays(days, (o) => officerTone(o) !== 'bad').map((d) => d.day)).toEqual([4, 6, 7, 16, 28])
   })
 
   it('has a tip for every day officer, in both languages', () => {

@@ -1,0 +1,18 @@
+// The shape of the words in customsWords.ts and customsWords.th.ts, as a type only.
+export interface CustomsWords {
+  /** The closed line at the end of a list, with how many entries it holds. */
+  restOfWorld: (n: number) => string
+  /** The button beside a people's name that adds its customs to every page. */
+  always: (name: string) => string
+  /** Under that button: what it does, and that readings don't change. */
+  alwaysNote: string
+  /** The folded row in "What to see". */
+  title: string
+  help: string
+  /** What one of the first six brings, under its name in that row. */
+  sixNote: string
+  loading: string
+  failed: string
+  /** On a card: how many more peoples have something to say. */
+  moreTags: (n: number) => string
+}

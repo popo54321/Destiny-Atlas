@@ -6,6 +6,7 @@ import { Solar } from 'lunar-typescript'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { naYinOf } from '../../chart/engine/chart.ts'
 import { chartForArt } from '../../chart/engine/artTime.ts'
+import { hourBorder, isLateNight, slotHours, slotOf, type BorderPick } from '../../chart/engine/border.ts'
 import { BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { luCunPos, mod, placeStars, ziweiPos, type StarPlacement } from './stars.ts'
@@ -50,6 +51,8 @@ export interface ZiweiInput {
   hourBranch: Branch
   gender: 'male' | 'female'
   lunarYear: number
+  /** For a birth in a leap month: the month the person chose. Without it the split after day 15 decides. */
+  leapAs?: 'this' | 'next'
 }
 
 export interface ZiweiChart {
@@ -75,15 +78,19 @@ export interface ZiweiChart {
 }
 
 /** A note on how a birth near a boundary was counted. */
-export type ZiweiNote = { kind: 'leap'; month: number; first: boolean } | { kind: 'zi'; nextDay: boolean }
+export type ZiweiNote =
+  | { kind: 'leap'; month: number; first: boolean; chosen?: boolean }
+  | { kind: 'zi'; nextDay: boolean; chosen?: boolean }
+  /** The person chose the other of two hours. */
+  | { kind: 'hour'; from: number; to: number }
 
 /** The English wording of a note (kept here because the chart stores it). */
-export const noteText = (n: ZiweiNote): string =>
-  n.kind === 'leap'
-    ? `Born in a leap month (閏${n.month}月): ${n.first ? 'days 1 to 15 count as that month' : 'days 16 onward count as the next month'}.`
-    : n.nextDay
-      ? 'Born after 23:00: counted as the 子 hour of the next lunar day.'
-      : 'Born after 23:00: counted as the 子 hour of the same lunar day.'
+export function noteText(n: ZiweiNote): string {
+  if (n.kind === 'hour') return `Counted in the slot from ${pad2(n.from)}:00 to ${pad2(n.to)}:00, as the person chose.`
+  const chosen = n.chosen ? ' The person chose this.' : ''
+  if (n.kind === 'leap') return n.chosen ? `Born in a leap month (閏${n.month}月): counted as ${n.first ? 'that month' : 'the next month'}.${chosen}` : `Born in a leap month (閏${n.month}月): ${n.first ? 'days 1 to 15 count as that month' : 'days 16 onward count as the next month'}.`
+  return `Born after 23:00: counted as the 子 hour of the ${n.nextDay ? 'next' : 'same'} lunar day.${chosen}`
+}
 
 const B = (b: Branch) => BRANCHES.indexOf(b)
 const S = (s: Stem) => STEMS.indexOf(s)
@@ -129,8 +136,8 @@ export const sanFang = (p: number) => [p, mod(p + 4), mod(p - 4), mod(p + 6)]
 
 export function buildZiwei(input: ZiweiInput): ZiweiChart {
   const noteFacts: ZiweiNote[] = []
-  const m = fixedMonth(input.lunarMonth, input.isLeap, input.lunarDay)
-  if (input.isLeap) noteFacts.push({ kind: 'leap', month: input.lunarMonth, first: m === input.lunarMonth })
+  const m = input.isLeap && input.leapAs ? (input.leapAs === 'this' ? input.lunarMonth : (input.lunarMonth % 12) + 1) : fixedMonth(input.lunarMonth, input.isLeap, input.lunarDay)
+  if (input.isLeap) noteFacts.push({ kind: 'leap', month: input.lunarMonth, first: m === input.lunarMonth, ...(input.leapAs ? { chosen: true } : {}) })
   const notes = noteFacts.map(noteText)
   const mi = m - 1
   const h = B(input.hourBranch)
@@ -188,8 +195,6 @@ export function buildZiwei(input: ZiweiInput): ZiweiChart {
   }
 }
 
-const HOUR_BRANCH = (hour: number): Branch => BRANCHES[Math.floor((hour + 1) / 2) % 12]
-
 export interface LunarDate {
   year: number
   month: number
@@ -213,15 +218,22 @@ export function lunarOf(y: number, m: number, d: number): LunarDate {
 
 export const lunarText = (l: LunarDate) => `${l.yearStem}${l.yearBranch} year, ${l.isLeap ? 'leap ' : ''}month ${l.month}, day ${l.day}`
 
-/** Builds the chart from the app's birth chart. Null when the birth time is unknown. */
-export function ziweiChart(bazi: ChartResult): ZiweiChart | null {
+/**
+ * Builds the chart from the app's birth chart. Null when the birth time is unknown. For a birth on a
+ * border it follows the choice saved with the person (borders.ts offers it), so every page does.
+ */
+export function ziweiChart(bazi: ChartResult, pick: BorderPick = bazi.input.borderPick ?? {}): ZiweiChart | null {
   if (!bazi.input.time) return null
   // Zi Wei's own way of counting the birth time (chart/engine/artTime.ts).
   const chart = chartForArt(bazi, 'ziwei')
-  const u = chart.usedLocalTime
+  const byRule = chart.usedLocalTime
+  const other = pick.hour ? hourBorder(chart)?.other : undefined
+  const moved = !!other && slotOf(other) === pick.hour
+  const u = moved ? other : byRule
+  const nextDay = pick.night ? pick.night === 'next' : chart.input.ziHourRule === 'next-day'
   // The hour from 23:00 is 子; with the next-day rule it also moves the date on (as for the Bazi day pillar).
   let date = { year: u.year, month: u.month, day: u.day }
-  if (u.hour === 23 && chart.input.ziHourRule === 'next-day') {
+  if (isLateNight(u) && nextDay) {
     const n = Solar.fromYmd(u.year, u.month, u.day).next(1)
     date = { year: n.getYear(), month: n.getMonth(), day: n.getDay() }
   }
@@ -232,24 +244,29 @@ export function ziweiChart(bazi: ChartResult): ZiweiChart | null {
     lunarMonth: l.month,
     isLeap: l.isLeap,
     lunarDay: l.day,
-    hourBranch: HOUR_BRANCH(u.hour),
+    hourBranch: slotOf(u),
     gender: chart.input.gender,
     lunarYear: l.year,
+    ...(l.isLeap && pick.leap ? { leapAs: pick.leap } : {}),
   })
   const t = bazi.input.time
   const bySun = chart.input.useTrueSolarTime
   c.birth = {
     solar: `${chart.input.date.year}-${pad2(chart.input.date.month)}-${pad2(chart.input.date.day)}`,
-    clock: `${pad2(t.hour)}:${pad2(t.minute)}${chart.solarCorrectionMinutes ? ` (${bySun ? 'sun time' : 'without summer time'} ${pad2(u.hour)}:${pad2(u.minute)})` : ''}`,
+    clock: `${pad2(t.hour)}:${pad2(t.minute)}${chart.solarCorrectionMinutes ? ` (${bySun ? 'sun time' : 'without summer time'} ${pad2(byRule.hour)}:${pad2(byRule.minute)})` : ''}`,
     lunarText: lunarText(l),
     time: `${pad2(t.hour)}:${pad2(t.minute)}`,
-    sunTime: bySun && chart.solarCorrectionMinutes ? `${pad2(u.hour)}:${pad2(u.minute)}` : undefined,
+    sunTime: bySun && chart.solarCorrectionMinutes ? `${pad2(byRule.hour)}:${pad2(byRule.minute)}` : undefined,
   }
-  if (u.hour === 23) {
-    const n: ZiweiNote = { kind: 'zi', nextDay: chart.input.ziHourRule === 'next-day' }
+  const add = (n: ZiweiNote) => {
     c.noteFacts.push(n)
     c.notes.push(noteText(n))
   }
+  if (moved) {
+    const [from, to] = slotHours(pick.hour!)
+    add({ kind: 'hour', from, to })
+  }
+  if (isLateNight(u)) add({ kind: 'zi', nextDay, ...(pick.night ? { chosen: true } : {}) })
   return c
 }
 

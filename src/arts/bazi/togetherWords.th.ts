@@ -35,7 +35,7 @@ export const BAZI_TOGETHER_TH: BaziTogetherWords = {
   dm: 'ธาตุประจำตัวของคุณ (日主)',
   dmValue: (stem, polarity, el) => `ธาตุ${E[el]} (${polarity === 'Yang' ? 'หยาง' : 'หยิน'} ${stem})`,
   strength: 'ธาตุประจำตัวแข็งแค่ไหน (旺衰)',
-  strengthValue: (label, percent) => `${STRENGTH[label]} ${STRENGTH_PLAIN[label]} (มีแรงหนุน ${Math.round(percent)}% ของดวง)`,
+  strengthValue: (label, percent, chart) => `${STRENGTH[label]} ${chart === 'follow' ? 'จะไปได้ดีถ้าไปกับคนหรืองานที่กำลังไปได้ดีอยู่แล้ว' : chart === 'self' ? 'จะไปได้ดีถ้าทำในแบบของตัวเอง' : STRENGTH_PLAIN[label]} (มีแรงหนุน ${Math.round(percent)}% ของดวง)`,
   useful: 'ธาตุที่ช่วยคุณ (喜用)',
   usefulValue: (xs) => xs.map((e) => `ธาตุ${E[e]} (${MEANS[e]})`).join(' และ'),
   unhelpful: 'ธาตุที่ควรใช้แต่น้อย (忌)',

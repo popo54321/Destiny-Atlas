@@ -14,5 +14,8 @@ export const tipTopics = (list: readonly HouseTip[], tradition: CultureFilter<Or
 
 const HOUSE_ORIGINS = originsIn(TIPS.map((t) => t.tradition))
 
+/** Whether a tip belongs to a people the choice shows, its own or through the culture it comes under. */
+export const tipFor = (t: HouseTip, shown: readonly OriginId[]): boolean => shownWith({ origins: [t.tradition] }).some((o) => shown.includes(o))
+
 /** Whose tips the page can show: Thai custom and feng shui always, Indian Vastu and Japanese home lore only when the choice of what to see includes them. */
 export const shownTraditions = (cultures: readonly string[]): OriginId[] => HOUSE_ORIGINS.filter((t) => t === 'thai' || t === 'chinese' || cultures.includes(t))

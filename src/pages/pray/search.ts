@@ -132,7 +132,7 @@ function namesOf(p: Place): string[] {
   const th = p.names.th.split(/[()]/).map((x) => x.trim()).filter(Boolean)
   const bare = th.map(bareTh).filter((x) => x.length >= 5 && !EVERYDAY.has(x))
   const en = [p.names.en, ...p.names.en.split(/[()]/), p.names.en.split(',')[0]].map(tidy)
-  return [...th, ...bare, ...en, ...(p.names.local?.map((n) => n.text) ?? []), ...(Object.hasOwn(PLACE_WORDS, p.id) ? list(PLACE_WORDS[p.id]).map(tidy) : [])].map((x) => x.trim()).filter((x) => x.length > 1)
+  return [...th, ...bare, ...en, ...(p.names.local?.map((n) => n.text) ?? []), ...(p.search ?? []).map(tidy), ...(Object.hasOwn(PLACE_WORDS, p.id) ? list(PLACE_WORDS[p.id]).map(tidy) : [])].map((x) => x.trim()).filter((x) => x.length > 1)
 }
 
 export type Facet = 'place' | 'deity' | 'wish' | 'country' | 'area' | 'kind'
@@ -178,13 +178,14 @@ export interface PlacesFound {
 
 const kindOf = (facet: string) => facet.slice(0, facet.indexOf(':')) as Facet
 
-let made: { places: readonly Place[]; index: PlaceIndex } | null = null
+/** One index a list: the app's own places and the world's are searched apart. */
+const made = new WeakMap<readonly Place[], PlaceIndex>()
 
 /** The places a query is about, best first. An empty query: all of them. */
 export function searchPlaces(places: readonly Place[], query: string, given?: PlaceIndex): PlacesFound {
   if (!query.trim()) return { found: [...places] }
-  if (!given && made?.places !== places) made = { places, index: placeIndex(places) }
-  const { index, of } = given ?? made!.index
+  if (!given && !made.has(places)) made.set(places, placeIndex(places))
+  const { index, of } = given ?? made.get(places)!
   const asked = tidy(query)
   // "temples", ขอพรที่ไหนดี: nothing chosen yet, so everything.
   if (!asked.trim() || onlyAsking(asked)) return { found: [...places] }

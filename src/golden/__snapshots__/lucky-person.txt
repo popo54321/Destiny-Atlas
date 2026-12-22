@@ -219,8 +219,8 @@
       "th": "ธาตุประจำตัวของคุณคือธาตุทอง ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ"
     },
     "note": {
-      "en": "The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.",
-      "th": "แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "en": "The app looks at how strong your own element is, whether your chart leans to one side, and the season you were born in. A Bazi master may weigh these differently. Korean astrology uses the same five elements.",
+      "th": "แอปดูว่าธาตุประจำตัวแข็งแค่ไหน ดวงหนักไปข้างเดียวไหม และเกิดฤดูอะไร ซินแสอาจชั่งน้ำหนักต่างจากนี้ ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -1138,8 +1138,8 @@
       "th": "ธาตุประจำตัวของคุณคือธาตุไฟ ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ"
     },
     "note": {
-      "en": "The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.",
-      "th": "แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "en": "The app looks at how strong your own element is, whether your chart leans to one side, and the season you were born in. A Bazi master may weigh these differently. Korean astrology uses the same five elements.",
+      "th": "แอปดูว่าธาตุประจำตัวแข็งแค่ไหน ดวงหนักไปข้างเดียวไหม และเกิดฤดูอะไร ซินแสอาจชั่งน้ำหนักต่างจากนี้ ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -2078,8 +2078,8 @@
       "th": "ธาตุประจำตัวของคุณคือธาตุไฟ ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ"
     },
     "note": {
-      "en": "The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.",
-      "th": "แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "en": "The app looks at how strong your own element is, whether your chart leans to one side, and the season you were born in. A Bazi master may weigh these differently. Korean astrology uses the same five elements.",
+      "th": "แอปดูว่าธาตุประจำตัวแข็งแค่ไหน ดวงหนักไปข้างเดียวไหม และเกิดฤดูอะไร ซินแสอาจชั่งน้ำหนักต่างจากนี้ ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {

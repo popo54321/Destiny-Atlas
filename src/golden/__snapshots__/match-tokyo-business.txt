@@ -82,7 +82,7 @@
     {
       "art": "ziwei",
       "headline": "Workable with clear roles",
-      "method": "each person’s birth-year 四化 flying into the other’s palaces",
+      "method": "each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share",
       "name": "Zi Wei",
       "native": "合盤",
       "points": [
@@ -677,7 +677,7 @@ Bazi 合婚: Workable with clear roles (mixed, 50 of 100). Compared: day masters
 - · Day branches 未 and 巳 (how each of you is in private, day to day) have no special link: neither help nor harm.
 - − Birth-year animals 戌 Dog and 辰 Dragon clash (六沖): opposite instincts, so expect sparks and sudden changes.
 
-Zi Wei 合盤: Workable with clear roles (mixed, 55 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces.
+Zi Wei 合盤: Workable with clear roles (mixed, 55 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.
 - + Tokyo 2000, no time's birth-year stem 庚 turns 太陽 into 化祿 (blessing and money) in Po's 兄弟 palace (siblings).
 - + Tokyo 2000, no time's birth-year stem 庚 turns 太陰 into 化科 (reputation) in Po's 交友 palace (friends).
 - − Tokyo 2000, no time's birth-year stem 庚 turns 天同 into 化忌 (trouble and worry) in Po's 子女 palace (children).
@@ -815,7 +815,7 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
     {
       "art": "ziwei",
       "headline": "ทำงานด้วยกันได้ถ้าแบ่งหน้าที่ชัด",
-      "method": "四化 จากปีเกิดของแต่ละคนที่บินเข้าตำหนักของอีกฝ่าย",
+      "method": "四化 จากปีเกิดของแต่ละคนที่บินเข้าตำหนักของอีกฝ่าย และดาวหลักที่เหมือนกัน",
       "name": "จื่อเวย",
       "native": "合盤",
       "points": [

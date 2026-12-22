@@ -1,7 +1,7 @@
 import { shortDate, yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import { BRANCH_INFO, ELEMENT_CN, STEM_INFO, type TenGod } from '../../core/ganzhi/index.ts'
-import { assessPillar, flowYears } from './flow.ts'
+import { meetPillar, flowYears } from './flow.ts'
 import { lifeStage, type ChartResult } from '../../chart/engine/chart.ts'
 import ChartAnalysisView from './ChartAnalysisView.tsx'
 import { pick, useLang } from '../../i18n/lang.ts'
@@ -48,8 +48,8 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
   const a = chart.analysis
   const simple = useMemo(() => chart.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch })), [chart])
   const luckAssess = useMemo(
-    () => chart.luck.pillars.map((l) => assessPillar(l.stem, l.branch, simple, a.strength)),
-    [chart, simple, a.strength],
+    () => chart.luck.pillars.map((l) => meetPillar(l.stem, l.branch, simple, a.help)),
+    [chart, simple, a.help],
   )
   const [picked, setPicked] = useState<number | null>(null)
   const yearsRef = usePickedInView<HTMLHeadingElement>(picked)
@@ -274,7 +274,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             const idx = picked ?? nowIdx
             const l = chart.luck.pillars[idx]
             if (!l) return null
-            const years = flowYears(l.startYear, l.endYear, chart.input.date.year, simple, a.strength)
+            const years = flowYears(l.startYear, l.endYear, chart.input.date.year, simple, a.help, chart.luck.pillars)
             return (
               <>
                 <h3 ref={yearsRef} className="period-years">
@@ -284,7 +284,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                   </span>
                 </h3>
                 {luckAssess[idx] && (
-                  <p className="plain-period">{pl.period(plainFacts(luckAssess[idx], a.strength), { from: yearIn(l.startYear, lang), to: yearIn(l.endYear + 1, lang), mid: yearIn(l.startYear + 5, lang) })}</p>
+                  <p className="plain-period">{pl.period(plainFacts(luckAssess[idx], a.help), { from: yearIn(l.startYear, lang), to: yearIn(l.endYear + 1, lang), mid: yearIn(l.startYear + 5, lang) })}</p>
                 )}
                 <table className="table small luck-years">
                   <thead>
@@ -307,7 +307,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                           <span className={`verdict-tag ${y.verdict}`}>{w.verdict[y.verdict]}</span>
                         </td>
                         <td>
-                          {pl.year(plainFacts(y, a.strength))}
+                          {pl.year(plainFacts(y, a.help))}
                           <details className="tech">
                             <summary>{ui.detailsForBaziReaders}</summary>
                             <span className="cn" data-ask-say={y.stem + y.branch}>
@@ -315,7 +315,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                               <span className={`el-${y.branchElement}`}>{y.branch}</span>
                             </span>{' '}
                             · {w.tenGod[y.stemTenGod]} / {w.tenGod[y.branchTenGod]} ·{' '}
-                            {[...w.flowNotes(flowNoteFacts(y, a.strength)), ...y.relations.filter((r) => r.type !== 'clash').map((r) => `${r.zh} ${w.relDetail(relFacts(r))}`)].join(
+                            {[...w.flowNotes(flowNoteFacts(y, a.help)), ...y.relations.filter((r) => r.type !== 'clash').map((r) => `${r.zh} ${w.relDetail(relFacts(r))}`)].join(
                               lang === 'th' ? ' / ' : '; ',
                             )}
                           </details>

@@ -38,13 +38,12 @@ import {
 } from './plainTexts.ts'
 import { TH } from './words.th.ts'
 import { andList as list } from '../../core/text/index.ts'
-import type { Strength, FromPoint, VedicWords } from './words.types.ts'
+import type { Weight } from './ashtakavarga.ts'
+import type { PatternSay, Strength, FromPoint, VedicWords } from './words.types.ts'
 
 export type { DoshaStatus, VedicWords } from './words.types.ts'
 
 const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
-const NUM = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
-const num = (n: number) => NUM[n] ?? String(n)
 const verdict = (s: Strength, good: string, bad: string, mid: string) => (s === 'strong' ? good : s === 'weak' ? bad : mid)
 const norm = (x: number) => ((x % 360) + 360) % 360
 const fmtPos = (lon: number) => `${fmtDm(norm(lon) % 30)} ${SIGN_EN[Math.floor(norm(lon) / 30)]}`
@@ -75,10 +74,29 @@ const periodMeaning: VedicWords['periodMeaning'] = (o) => {
   return o.known ? `${rule} and sits in your ${ordinal(o.house)} house (${HOUSE_TEXT[o.house - 1].themes}), so these matters come forward.` : `${rule}.`
 }
 
-const phaseLine: VedicWords['phaseLine'] = (p, tz) => {
-  if (p.kind === 'sade-sati') return `Sade Sati from ${fmtDate(p.start, tz)} to ${fmtDate(p.end, tz)} (${p.parts.map((x) => `${x.house === 12 ? 'rising' : x.house === 1 ? 'peak' : 'setting'} from ${fmtDate(x.start, tz)}`).join(', ')})`
-  return `${p.kind === 'ashtama' ? 'Ashtama Shani (Saturn 8th from the Moon)' : 'Kantaka Shani (Saturn 4th from the Moon)'} from ${fmtDate(p.start, tz)} to ${fmtDate(p.end, tz)}`
+const phaseLine: VedicWords['phaseLine'] = (p, tz, points) => {
+  const pts = (h: number) => {
+    const n = points?.(h) ?? null
+    return n === null ? '' : `, ${n} of 8 points`
+  }
+  const rest = p.breaks.length ? `; Saturn steps out from ${p.breaks.map((b) => `${fmtDate(b.start, tz)} to ${fmtDate(b.end, tz)}`).join(' and ')}` : ''
+  if (p.kind === 'sade-sati') return `Sade Sati from ${fmtDate(p.start, tz)} to ${fmtDate(p.end, tz)} (${p.parts.map((x) => `${x.house === 12 ? 'rising' : x.house === 1 ? 'middle' : 'setting'} from ${fmtDate(x.start, tz)}${pts(x.house)}`).join('; ')})${rest}`
+  return `${p.kind === 'ashtama' ? 'Ashtama Shani (Saturn 8th from the Moon' : 'Kantaka Shani (Saturn 4th from the Moon'}${pts(p.parts[0].house)}) from ${fmtDate(p.start, tz)} to ${fmtDate(p.end, tz)}${rest}`
 }
+
+const WEIGHT: Record<Weight, string> = { heavy: 'on the heavy side', even: 'even', light: 'on the light side' }
+/** "2025 to 2041". */
+const years = (start: number, end: number, tz: string) => [start, end].map((t) => fmtDate(t, tz).slice(-4)).join(' to ')
+/** When a special pattern shows most. */
+const showsWhen = (o: Pick<PatternSay, 'chapter' | 'tz'>) => {
+  const x = o.chapter
+  if (!x) return ''
+  if (x.when === 'now') return ` It shows most now, until ${fmtDate(x.end, o.tz).slice(-4)}, in your chapter of ${PLANET_PLAIN[x.lord].short}.`
+  return ` It ${x.when === 'past' ? 'showed' : 'shows'} most from ${years(x.start, x.end, o.tz)}, in your chapter of ${PLANET_PLAIN[x.lord].short}.`
+}
+const common = (n: number) => (n <= 5 ? `That’s fairly common: about 1 person in ${n} has it as clearly as you.` : `Only about 1 person in ${n} has it as clearly as you.`)
+const BORDER_NAME = { rising: 'your rising sign (lagna)', star: 'your birth star (nakshatra)', d9: 'the rising sign of the marriage chart (navamsa, D9)', d10: 'the rising sign of the career chart (dasamsa, D10)' } as const
+const SADE_PART: Record<number, string> = { 12: 'first', 1: 'middle', 2: 'last' }
 
 export const EN: VedicWords = {
   list,
@@ -138,6 +156,21 @@ export const EN: VedicWords = {
   periodMeaning,
   phaseLine,
 
+  border: {
+    plain: (b) => {
+      const later = b.later !== null
+      const to = (later ? b.later : b.earlier)!
+      return `Your birth time is close to a border. If you were born five minutes ${later ? 'later' : 'earlier'}, ${b.part === 'star' ? 'the dates of your life chapters would change' : `you’d come across as ${SIGN_PLAIN[to].short} instead`}.`
+    },
+    detail: (b) => {
+      const name = b.part === 'star' ? (n: number) => NAKSHATRAS[n] : (n: number) => SIGN_EN[n]
+      const parts = [b.earlier !== null ? `${name(b.earlier)} five minutes earlier` : '', b.later !== null ? `${name(b.later)} five minutes later` : ''].filter(Boolean)
+      return `Close to a border: ${BORDER_NAME[b.part]} would be ${parts.join(' and ')}.`
+    },
+    check: 'If you can, check the time on your birth certificate.',
+    twice: (which) => `The clocks went back that night, so your birth time came round twice. This reading uses the ${which} time. If it was the ${which === 'first' ? 'second' : 'first'}, parts of it would change.`,
+  },
+
   overview: {
     title: 'Your chart at a glance',
     native: 'जन्म कुण्डली · Janma Kundali',
@@ -159,6 +192,7 @@ export const EN: VedicWords = {
       `Your lagna lord (lagnesha), ${o.lord}, is the planet that steers your life. It sits ${PLACEMENT_TONE[o.house - 1]}, and is ${dig(o.dignity)}${o.flags.length ? `, ${list(o.flags)}` : ''}. ${o.strength === 'strong' ? 'A strong lagna lord is one of the best signs in a chart: health, confidence and the ability to recover.' : o.strength === 'weak' ? 'A weaker lagna lord asks you to look after your health and self-belief on purpose; routines and the remedies below help.' : 'It is of middling strength: steady effort brings results.'}`,
     inFirst: (ps) => `${list(ps)} ${ps.length > 1 ? 'sit' : 'sits'} in your first house, colouring your looks and manner with ${list(ps.map((p) => GRAHA_TEXT[p].karaka.split(',')[0]))}.`,
     emptyFirst: 'No planet sits in your first house, so the lagna lord and the sign itself speak loudest.',
+    yogakaraka: (text) => `${text} Six of the twelve rising signs have such a planet, so it belongs to your lagna and is not counted among the special patterns below.`,
     aspected: (ps, jupiter) => `${list(ps)} ${ps.length > 1 ? 'aspect' : 'aspects'} (cast a glance, drishti, on) your first house.${jupiter ? ' Jupiter’s glance is a classic protection.' : ''}`,
   },
   moon: {
@@ -235,16 +269,19 @@ export const EN: VedicWords = {
     none: 'None of the major yogas checked here (Gajakesari, Budhaditya, the five Mahapurusha yogas, Raja, Dhana and Neecha Bhanga) is fully formed. That is common and not a bad sign: the planets’ dignity and the dashas carry the chart.',
     noLagna: 'Raja, Dhana and Mahapurusha yogas need the lagna, so they are not checked without a birth time.',
     bullet: (y) => `${y.name} (${y.gloss}): ${y.formedBy}. ${y.notes.join(' ')}`,
+    share: (has, clear) => `About ${Math.round(has)} in 100 births have it, ${Math.round(clear)} of them without a weakness.`,
+    chapters: (xs, tz) => `Periods of its planets before 80: ${list(xs.map((x) => `${x.lord} ${years(x.start, x.end, tz)}`))}.`,
+    noChapter: 'Its planets have no major period before 80, so it is not counted in the short reading.',
   },
   doshas: {
     title: 'Doshas: afflictions and their cancellations',
     native: 'दोष · Dosha',
     intro: 'Doshas are patterns that astrologers check for, above all before marriage. Most are cancelled or softened by other factors, and none decides a life. They are shown with their status so you can read them calmly.',
     bullet: (d) => {
-      const st = d.status === 'present' ? 'present' : d.status === 'cancelled' ? 'formed but cancelled' : d.status === 'partial' ? 'partial, so not counted' : 'not present'
+      const st = d.status === 'present' ? 'present' : d.status === 'cancelled' ? 'formed but cancelled' : 'not present'
       const extra =
         d.id === 'kaalsarp' && d.status === 'present'
-          ? ' Note that Kaal Sarp is a modern idea not found in the classical texts such as Brihat Parashara Hora Shastra; many astrologers give it little weight.'
+          ? ' It is not in the main old textbook, Brihat Parashara Hora Shastra, and nobody has shown how old it is; B. V. Raman, who wrote about it in 1947, listed good effects as well as bad. About 8 in 100 births have it, and you don’t need a ceremony for it.'
           : d.id === 'kuja' && d.status === 'present'
             ? ' It is traditionally matched with a partner who has the same dosha, and many say it softens after age 28.'
             : ''
@@ -260,6 +297,7 @@ export const EN: VedicWords = {
     antar: (o) =>
       `Antardasha (sub-period): ${o.antar}, from ${fmtDate(o.start, o.tz)} to ${fmtDate(o.end, o.tz)}. ${o.maha === o.antar ? `The first sub-period repeats the major lord, so its themes are at their purest.` : `${cap(GRAHA_TEXT[o.antar].dasha.split(';')[0])}, coloured by ${o.maha}. ${o.meaning}`} ${o.angle === null || o.tense === null ? '' : o.tense ? `${o.antar} sits ${ordinal(o.angle)} from ${o.maha}, a tense angle, so expect some friction between the two agendas.` : `${o.antar} sits ${ordinal(o.angle)} from ${o.maha}, a helpful angle, so the two work together.`}`,
     praty: (lord, end, tz) => `Pratyantardasha (sub-sub-period): ${lord}, until ${fmtDate(end, tz)}.`,
+    pratyList: (maha, antar, xs, tz) => `The nine pratyantardashas inside ${maha}–${antar}, around these dates: ${xs.map((x) => `${x.lord} ${fmtDate(x.start, tz)}`).join(', ')}. A few minutes of birth time can move them by weeks.`,
     next: (lord, start, tz) => `Next major period: ${lord} from ${fmtDate(start, tz)}: ${GRAHA_TEXT[lord].dasha.split(';')[0]}.`,
     bullet: (o) =>
       `${o.maha}–${o.antar} from ${fmtDate(o.start, o.tz)} to ${fmtDate(o.end, o.tz)}: ${GRAHA_TEXT[o.antar].dasha.split(';')[0]}${!o.known ? '' : o.ruled.length ? `; ${o.antar} rules your ${list(o.ruled.map(ordinal))} house${o.ruled.length > 1 ? 's' : ''}` : `; ${o.antar} acts for ${o.signLord}, the lord of its sign`}.`,
@@ -267,11 +305,14 @@ export const EN: VedicWords = {
   sadesati: {
     title: (running) => (running ? 'Sade Sati: now running' : 'Saturn and Sade Sati'),
     native: 'साढ़े साती · Sade Sati',
-    intro: `Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.`,
+    intro: `Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.`,
     now: (o) => {
       const { curr, tz } = o
-      return `Saturn is now in ${signName(o.sign)}, the ${ordinal(o.house)} sign from your Moon. ${curr?.kind === 'sade-sati' ? `Your Sade Sati runs from ${fmtDate(curr.start, tz)} to ${fmtDate(curr.end, tz)}${o.part !== null ? `, and you are in ${SADE_SATI_TEXT[o.part]}` : ''}.` : curr?.kind === 'ashtama' ? `This is Ashtama Shani (Saturn 8th from the Moon, often called small panoti, until ${fmtDate(curr.end, tz)}): a testing two and a half years for health and plans; go carefully.` : curr?.kind === 'kantaka' ? `This is Kantaka Shani (Saturn 4th from the Moon, until ${fmtDate(curr.end, tz)}): home and peace of mind need extra care.` : 'You are not in Sade Sati now.'}`
+      return `Saturn is now in ${signName(o.sign)}, the ${ordinal(o.house)} sign from your Moon. ${curr?.kind === 'sade-sati' ? `Your Sade Sati runs from ${fmtDate(curr.start, tz)} to ${fmtDate(curr.end, tz)}${o.part !== null ? `, and you are in ${SADE_SATI_TEXT[o.part]}` : ''}.` : curr?.kind === 'ashtama' ? `This is Ashtama Shani (Saturn 8th from the Moon, often called small panoti, until ${fmtDate(curr.end, tz)}): two and a half slower years; take big plans one step at a time.` : curr?.kind === 'kantaka' ? `This is Kantaka Shani (Saturn 4th from the Moon, until ${fmtDate(curr.end, tz)}): home and peace of mind need extra care.` : 'You are not in Sade Sati now.'}`
     },
+    points: (n, weight) => `By Ashtakavarga (the eight sources of points, counted here by Parashara’s tables) Saturn has ${n} of 8 points in this sign for you. Present-day practice calls that ${WEIGHT[weight]}: 0 to 3 heavy, 4 even, 5 to 8 light.`,
+    rest: (r, tz) => `Saturn steps out from ${fmtDate(r.start, tz)} to ${fmtDate(r.end, tz)}, which gives you a rest.`,
+    jupiter: (o) => `Jupiter is now in ${signName(o.sign)}, the ${ordinal(o.house)} sign from your Moon${o.points === null || !o.weight ? '' : `, where it has ${o.points} of 8 points for you (${WEIGHT[o.weight]})`}.`,
     next: (start, tz) => `Your next Sade Sati begins on ${fmtDate(start, tz)}.`,
     help: 'Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.',
   },
@@ -296,12 +337,13 @@ export const EN: VedicWords = {
 
   plain: {
     headline: (o) => {
-      const lifeNow = o.now ? `, and right now life is about ${PLANET_PLAIN[o.now].short}` : ''
-      return o.known ? `You come across as ${SIGN_PLAIN[o.lagna].short}, with a ${SIGN_PLAIN[o.moonSign].heartShort} heart${lifeNow}.` : `At heart you’re ${SIGN_PLAIN[o.moonSign].short}${lifeNow}.`
+      const who = o.known ? `You come across as ${SIGN_PLAIN[o.lagna].short}, with a ${SIGN_PLAIN[o.moonSign].heartShort} heart.` : `At heart you’re ${SIGN_PLAIN[o.moonSign].short}.`
+      if (!o.now) return who
+      const { maha, antar, end, area } = o.now
+      return `Until ${monthYear(end, o.tz)} your focus is ${PLANET_PLAIN[antar].short}${area === null ? '' : `, around ${AREA_SHORT[area - 1]}`}${maha === antar ? ', as a long chapter about the same thing opens' : `, inside a longer chapter of ${PLANET_PLAIN[maha].short}`}. ${who}`
     },
     overview: {
       title: 'Your chart at a glance',
-      intro: 'This reading comes from Indian astrology, which maps where the Sun, Moon and planets stood against the stars when you were born.',
       known: (o) => `In short, you come across as ${SIGN_PLAIN[o.lagna].short}, and inside you’re ${SIGN_PLAIN[o.moonSign].heartShort.replace(', ', ' and ')}.`,
       unknown: (o) => `Without ${o.timeKnown ? 'a birth place' : 'a birth time'}, this reading starts from your Moon, which shows your feelings. Inside, you’re ${SIGN_PLAIN[o.moonSign].heartShort.replace(', ', ' and ')}.`,
       chapter: (lord, end, tz) => `Indian astrology splits life into long chapters, each with its own focus. You’re in a chapter about ${PLANET_PLAIN[lord].period}, which runs until ${monthYear(end, tz)}.`,
@@ -311,6 +353,7 @@ export const EN: VedicWords = {
       unknown: (s) => `Without a birth time, your Moon stands in for how you meet the world. ${SIGN_PLAIN[s].like}`,
       lord: (s, house) =>
         `${verdict(s, 'The planet that steers your life is in good shape, a classic sign of stamina, confidence and the knack of bouncing back.', 'The planet that steers your life is under some strain, so look after your energy and self-belief on purpose. Regular routines help.', 'The planet that steers your life is of middling strength, so steady effort is what brings results.')} It points your life towards ${AREA_PLAIN[house - 1]}.`,
+      helper: (o) => `${o.p} is your most helpful planet, because it looks after ${AREA_SHORT[o.houses[0] - 1]} as well as ${AREA_SHORT[o.houses[1] - 1]}.${o.strong ? '' : ' In your chart it works more slowly, so give those two time.'}`,
       touch: (ps, jupiter) => `You also carry a touch of ${list(ps.map((p) => PLANET_PLAIN[p].touch))} in how you come across.${jupiter ? ' There’s a classic sign of protection here too: life tends to catch you when you fall.' : ''}`,
       protection: 'There’s a classic sign of protection here: life tends to catch you when you fall.',
     },
@@ -342,7 +385,7 @@ export const EN: VedicWords = {
     },
     houses: {
       title: 'The areas of your life',
-      intro: (known) => `Your chart splits life into twelve areas${known ? '' : ', counted here from your Moon'}.`,
+      fromMoon: 'Without a birth time, these areas of life are counted from your Moon.',
       best: (hs) => `Life feels most supported around ${list(hs.map((h) => AREA_SHORT[h - 1]))}. Put your energy there first.`,
       noBest: 'No area stands far above the rest, so life is fairly evenly balanced.',
       hard: (hs) => `${cap(list(hs.map((h) => AREA_SHORT[h - 1])))} ${hs.length > 1 ? 'ask' : 'asks'} more effort. That effort builds real strength, so don’t give up on them.`,
@@ -352,15 +395,21 @@ export const EN: VedicWords = {
       title: 'Work and money',
       fields: (fields, s) =>
         `Work that tends to suit you includes ${list(fields)}. ${verdict(s, 'Your career signs are well placed, so steady work tends to get noticed and rewarded.', 'Your career signs are under some strain, so progress comes through persistence. Pick a path and stick with it.', 'Your career signs are mixed, so progress comes through steady, patient effort.')}`,
-      dhana: (n) => `Your chart has ${num(n)} classic sign${n > 1 ? 's' : ''} of building wealth. ${n > 1 ? 'They tend' : 'It tends'} to pay off in certain chapters of life rather than all at once.`,
+      dhana: (o) => {
+        const when = !o.chapter ? '' : o.chapter.when === 'now' ? `It’s at its best now, until ${fmtDate(o.chapter.end, o.tz).slice(-4)}.` : `Its best years ${o.chapter.when === 'past' ? 'were' : 'are'} ${years(o.chapter.start, o.chapter.end, o.tz)}.`
+        return o.clear ? `Your chart has a clear sign of building wealth. ${when}`.trim() : `Your chart has a gentle sign of building wealth, so let steady work carry most of it. ${when}`.trim()
+      },
       noDhana: 'There’s no classic sign of sudden wealth, so money tends to come from steady work rather than windfalls.',
       income: (s) => (s === 'weak' ? 'Income can feel uneven at times, so a simple budget and a cushion of savings help.' : s === 'strong' ? 'Income and helpful contacts are well supported, so keep your network warm.' : 'A steady saving habit suits you better than big gambles.'),
     },
     love: {
       title: 'Love and partnership',
-      partner: (sign, s) => `You’re drawn to someone ${PARTNER_STYLE[sign]}. ${verdict(s, 'Partnership is well supported in your chart.', 'Close partnership asks for patience and clear talking from both sides.', 'Partnership grows with care and honest talk.')}`,
+      partner: (sign, s, area) => {
+        const tied = area === null || area === 7 ? '' : ` It’s closely tied to ${AREA_SHORT[area - 1]}.`
+        return `You’re drawn to someone ${PARTNER_STYLE[sign]}. ${verdict(s, `Partnership is well supported in your chart.${tied}`, `Close partnership asks for patience and clear talking from both sides.${tied}`, tied ? `Love in your life is closely tied to ${AREA_SHORT[area! - 1]}.` : 'Partnership goes the way the two of you tend it.')}`
+      },
       venus: (o) =>
-        `${verdict(o.venus, 'Love and affection are a strong point for you.', 'Love asks for a little more care, so watch for overspending or taking people for granted.', 'Love and affection are steady, with ups and downs like anyone’s.')}${o.combust ? ' You may feel affection more than you show it, so say it out loud now and then.' : ''}${o.jupiter ? ` Traditional texts also read a woman’s partner from Jupiter, which is ${verdict(o.jupiter, 'well placed', 'under some strain', 'of middling strength')} in your chart.` : ''}`,
+        `${verdict(o.venus, 'Love and affection are a strong point for you.', 'Love asks for a little more care, so watch for overspending or taking people for granted.', o.area === null ? 'Love is neither your easiest subject nor your hardest.' : `You show love most through ${AREA_SHORT[o.area - 1]}${o.again ? ' too' : ''}.`)}${o.d9 === 'better' ? ' In the chart read for marriage your love planet stands stronger, so love can feel easier once you’ve settled with someone.' : o.d9 === 'worse' ? ' In the chart read for marriage your love planet is weaker, so keep making time for each other after you settle down.' : ''}${o.combust ? ' You may feel affection more than you show it, so say it out loud now and then.' : ''}${o.jupiter ? ` Traditional texts also read a woman’s partner from Jupiter, which is ${verdict(o.jupiter, 'well placed', 'under some strain', 'of middling strength')} in your chart.` : ''}`,
       kuja: (s) =>
         s === 'present'
           ? 'Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours has that fiery streak. It’s usually matched with a partner who has the same streak, and many say it softens after your late twenties.'
@@ -374,59 +423,71 @@ export const EN: VedicWords = {
         `${o.nWeak >= 2 ? 'Your energy needs looking after on purpose: good sleep, regular meals and movement.' : o.nStrong >= 2 ? 'Your chart points to good basic stamina and the ability to recover.' : 'Your energy looks steady overall, and good habits keep it that way.'} Traditionally your chart links you with ${BODY_PLAIN[o.sign]}, so treat that as a nudge towards good habits, not a diagnosis.`,
       rest: (ps) => `Some signs ask for regular rest, especially during life chapters about ${list(ps.map((p) => PLANET_PLAIN[p].short))}.`,
       calm: 'Nothing in your chart points to special strain, which is a calm sign.',
-      doctor: 'For any health worry, see a doctor. This reading is for reflection only.',
     },
     yogas: {
       title: 'Special strengths in your chart',
-      count: (n, meanings) => `Your chart has ${num(n)} special pattern${n > 1 ? 's' : ''}. ${n > 1 ? 'Together they point' : 'It points'} to ${list(meanings)}.`,
-      allWeak: 'Other factors weaken them, so expect them to show gently rather than dramatically.',
-      someWeak: 'Some are weakened by other factors, so those show more gently.',
-      full: 'They are fully formed, so they’re a real asset.',
-      when: (known) => `They tend to show most during the chapters of life linked to the planets behind them.${known ? '' : ' A few patterns need a birth time, so they weren’t checked.'}`,
+      first: (o) => `What your chart shows most clearly: ${EN.plain.yogas.meaning(o.id)}. ${common(o.oneIn)}${showsWhen(o)}`,
+      second: (o) => `You also have a clear sign of ${EN.plain.yogas.meaning(o.id)}. ${common(o.oneIn)}${showsWhen(o)}`,
+      allSoft: 'Your chart has special patterns that most people have too, and something else softens each of them. None stands out, so the other parts of this reading say more about you.',
+      moreInDetail: 'Gentler patterns are listed in the details.',
+      noTime: 'Some patterns need a birth time, so they weren’t checked.',
       none: 'None of the big special patterns is fully formed in your chart. That’s common and nothing to worry about.',
-      rest: (known) => `The rest of the chart carries the story.${known ? '' : ' A few patterns need a birth time, so they weren’t checked.'}`,
       meaning: (id) => {
         if (id === 'gajakesari') return 'a good name that protects you'
         if (id === 'budhaditya') return 'a sharp mind'
         if (id.startsWith('mahapurusha-')) return MAHAPURUSHA_PLAIN[id.slice(12) as Graha] ?? 'a gift that stands out'
-        if (id.startsWith('yogakaraka-') || id.startsWith('raja-')) return 'rising in status'
+        if (id.startsWith('raja-')) return 'rising in status'
         if (id.startsWith('dhana-')) return 'building wealth'
         if (id.startsWith('neecha-')) return 'turning weakness into strength'
         return 'a special gift'
       },
     },
     doshas: {
-      title: 'Warning signs, checked calmly',
+      title: 'Patterns astrologers check for',
       present: (ids) => {
-        const tips = ids.map((id) => (id === 'kuja' ? 'Matchmakers usually pair a fiery streak with a partner who has the same.' : id === 'kaalsarp' ? 'The bunched-planets idea is modern, and many astrologers give it little weight.' : 'A lonely Moon means feelings can feel unsupported, so keep good company and talk things through.'))
-        return `Of the three warning signs astrologers check for, your chart shows ${list(ids.map((id) => DOSHA_PLAIN[id]))}. ${tips.join(' ')}`
+        const tips = ids.map((id) => (id === 'kuja' ? 'Matchmakers usually pair a fiery streak with a partner who has the same.' : id === 'kaalsarp' ? 'The bunched planets aren’t in the main old textbook, and nobody has shown how old the idea is. You don’t need a ceremony for it.' : 'A lonely Moon means feelings can feel unsupported, so keep good company and talk things through.'))
+        return `Of the three patterns astrologers check for, your chart has ${list(ids.map((id) => DOSHA_PLAIN[id]))}. ${tips.join(' ')}`
       },
-      none: 'None of the three warning signs astrologers check for is active in your chart.',
-      cancelled: (ids) => `${cap(list(ids.map((id) => DOSHA_PLAIN[id])))} ${ids.length > 1 ? 'are' : 'is'} only there in part or cancelled out, so ${ids.length > 1 ? 'they don’t count' : 'it doesn’t count'}.`,
-      calm: 'None of these decides a life. They’re simply things to be aware of.',
+      none: (saturn) => `None of the three patterns astrologers check for is active in your chart.${saturn ? ' Saturn’s slower years are a separate thing, told in the part on Saturn.' : ''}`,
+      cancelled: (ids) => `${cap(list(ids.map((id) => DOSHA_PLAIN[id])))} ${ids.length > 1 ? 'are' : 'is'} cancelled out by other parts of your chart, so ${ids.length > 1 ? 'they don’t count' : 'it doesn’t count'}.`,
     },
     dasha: {
       title: 'This chapter of your life',
       chapter: (o) =>
-        `Indian astrology divides life into long chapters. From ${monthYear(o.start, o.tz)} to ${monthYear(o.end, o.tz)} yours is about ${PLANET_PLAIN[o.lord].period}. ${verdict(o.strength, 'The planet behind it is strong in your chart, so it’s one of your better chapters.', 'The planet behind it is under strain in your chart, so results come with effort.', 'The planet behind it is of middling strength, so steady effort pays.')}`,
+        `From ${monthYear(o.start, o.tz)} to ${monthYear(o.end, o.tz)} your long chapter is about ${PLANET_PLAIN[o.lord].period}.${o.stands === null ? '' : o.rules.includes(o.stands) ? ` For you it centres on ${list(o.rules.map((h) => AREA_SHORT[h - 1]))}.` : o.rules.length ? ` For you it brings ${list(o.rules.map((h) => AREA_SHORT[h - 1]))} forward, and it works through ${AREA_SHORT[o.stands - 1]}.` : ` For you it works through ${AREA_SHORT[o.stands - 1]}.`} ${verdict(o.strength, 'The planet behind it is strong in your chart, so it’s one of your better chapters.', 'The planet behind it is under strain in your chart, so results come with effort.', 'The planet behind it is of middling strength, so steady effort pays.')}`,
       opening: (lord, end, tz) => `Until ${monthYear(end, tz)} you’re in its opening part, where these themes are at their purest. ${PLANET_PLAIN[lord].tip}`,
       within: (o) => `Until ${monthYear(o.end, o.tz)} the focus within it is ${PLANET_PLAIN[o.lord].period}.${o.tense === true ? ' The two pull in slightly different directions, so expect some friction.' : o.tense === false ? ' The two work well together.' : ''} ${PLANET_PLAIN[o.lord].tip}`,
-      next: (lord, start, tz) => `From ${monthYear(start, tz)}, a new chapter about ${PLANET_PLAIN[lord].period} begins.`,
+      next: (rows, tz) => rows.map((r, i) => (r.opensChapter ? `From ${monthYear(r.start, tz)} a new long chapter opens, about ${PLANET_PLAIN[r.lord].short}.` : `From ${monthYear(r.start, tz)} ${i ? 'it’s' : 'the focus moves to'} ${PLANET_PLAIN[r.lord].short}.`)).join(' '),
     },
     sadesati: {
-      title: (running) => (running ? 'Saturn’s testing years: happening now' : 'Saturn’s testing years'),
+      title: (running) => (running ? 'Saturn’s slower years: happening now' : 'Saturn’s slower years'),
       now: (o) => {
-        const phaseTip = o.part === 12 ? ' It’s in the build-up phase now, so clear clutter and prepare.' : o.part === 1 ? ' You’re at its peak, so be patient with yourself and look after your health.' : o.part === 2 ? ' It’s winding down, and money and family get tested, but earlier effort starts to pay off.' : ''
+        const phaseTip = o.part === 12 ? ' You’re in the first part, a good time to clear clutter and old debts.' : o.part === 1 ? ' You’re in the middle part, so be patient with yourself and rest properly.' : o.part === 2 ? ' You’re in the last part. Look after money and family; earlier effort starts to pay off.' : ''
         return o.kind === 'sade-sati'
-          ? `About every thirty years, Saturn brings a stretch of pressure lasting seven and a half years. Yours runs until ${monthYear(o.end, o.tz)}, and it builds maturity.${phaseTip}`
+          ? `About every thirty years, Saturn brings seven and a half slower years. Yours run until ${monthYear(o.end, o.tz)}.${phaseTip}`
           : o.kind === 'ashtama'
-            ? `Saturn is in a testing spot for you until ${monthYear(o.end, o.tz)}. Go carefully with health and big plans.`
+            ? `Saturn asks you to slow down until ${monthYear(o.end, o.tz)}. Take big plans one step at a time.`
             : o.kind === 'kantaka'
-              ? `Until ${monthYear(o.end, o.tz)}, Saturn puts pressure on home and peace of mind, so give both extra care.`
-              : 'You’re not in one of Saturn’s testing stretches right now.'
+              ? `Until ${monthYear(o.end, o.tz)}, Saturn asks for more care at home. Give your family and your rest more time.`
+              : 'You’re not in one of Saturn’s slower stretches right now.'
       },
-      next: (start, tz) => `Your next seven-and-a-half-year testing stretch begins in ${monthYear(start, tz)}.`,
-      help: 'Saturn rewards honest work, patience and helping others, so lean on those when things feel heavy.',
+      weight: (o) =>
+        [
+          o.weight === 'heavy'
+            ? 'By your own chart this part is on the heavy side. Take on one big thing at a time and keep some savings.'
+            : o.weight === 'even'
+              ? 'By your own chart this part is neither heavy nor light, so a steady pace is enough.'
+              : o.weight === 'light'
+                ? 'By your own chart this part is on the light side, so steady work can still go well.'
+                : '',
+          !o.rest ? '' : o.rest.start <= o.at ? `You’re having a rest from it now, until ${monthYear(o.rest.end, o.tz)}.` : `There’s a rest from ${monthYear(o.rest.start, o.tz)} to ${monthYear(o.rest.end, o.tz)}.`,
+        ]
+          .filter(Boolean)
+          .join(' '),
+      next: (o) =>
+        `Your next seven and a half slower years run from ${monthYear(o.start, o.tz)} to ${monthYear(o.end, o.tz)}.${o.easiest === null ? '' : ` By your own chart, the ${SADE_PART[o.easiest]} part looks the easiest.`}${o.rest ? ` There’s a rest from ${monthYear(o.rest.start, o.tz)} to ${monthYear(o.rest.end, o.tz)}.` : ''}`,
+      meets: (o) =>
+        `Around then, in ${monthYear(o.start, o.tz)}, a new stretch about ${PLANET_PLAIN[o.lord].short} begins too. ${verdict(o.strength, 'It’s a strong one for you, so say yes to the big chance and let one other thing go.', 'Keep your plans small that year.', 'Pick one main thing that year and leave the rest for later.')}`,
     },
     panchang: {
       title: 'The day you were born',
@@ -441,7 +502,7 @@ export const EN: VedicWords = {
       title: 'Simple things that may help',
       intro: (ps) => `Traditional remedies are simple: a short prayer, a weekly day, a colour and giving to others. Yours are picked to support ${list(ps.map((p) => PLANET_PLAIN[p].word))}.`,
       example: (p) => `For example, on ${GRAHA_TEXT[p].day}s you could wear ${GRAHA_TEXT[p].colour.replace(' and ', ' or ')}, and give ${PLANET_PLAIN[p].charity}. This is for that one day, and separate from your lucky colours.`,
-      gems: 'This app doesn’t recommend buying gemstones. Kindness, steady habits and giving come first.',
+      end: 'This app doesn’t recommend buying gemstones, and nothing here needs paying for. No reading decides your life. For any health worry, see a doctor.',
     },
   },
 
@@ -488,6 +549,7 @@ export const EN: VedicWords = {
       },
     },
     yogakaraka: {
+      line: (formedBy, note) => `Your yogakaraka, the planet that helps this lagna most, is ${formedBy}. ${note}`,
       name: 'Yogakaraka',
       gloss: 'a single planet that rules both a kendra and a trikona, the best planet for this lagna',
       formedBy: (p, hs) => `${p}, lord of the ${list(hs.map(ord))} houses`,
@@ -548,7 +610,6 @@ export const EN: VedicWords = {
       gloss: 'the serpent of time: every planet on one side of the Rahu–Ketu axis',
       type: (h, known) => `${['Anant', 'Kulik', 'Vasuki', 'Shankhpal', 'Padma', 'Mahapadma', 'Takshak', 'Karkotak', 'Shankhachood', 'Ghatak', 'Vishdhar', 'Sheshnag'][h - 1]}${known ? '' : ' (counted from the Moon)'}`,
       present: (o) => `All seven planets lie between ${o.rahuFirst ? 'Rahu and Ketu' : 'Ketu and Rahu'}. By Rahu's house it is the ${o.type} type${o.rahuFirst ? '' : '; with the planets hemmed from Ketu to Rahu some call it Kaal Amrit, a milder form'}.`,
-      partial: (out) => `Six planets lie on one side of the nodes and only ${out} is outside, so it is not formed; some astrologers call this a partial Kaal Sarp.`,
       absent: (a, b) => `Planets lie on both sides of the Rahu–Ketu axis (${a} on one side, ${b} on the other).`,
     },
     cancel: (c) => {

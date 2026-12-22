@@ -14,6 +14,7 @@ import { makeNotices } from '../../reminders/run.ts'
 import { KINDS, setReminders, useReminders, type ReminderKind } from '../../reminders/settings.ts'
 import { VOWS } from '../../reminders/vows.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
+import { useFollowed } from '../../shared/lens/customs.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { downloadIcs } from '../gooddays/ics.ts'
 import { REMINDERS_WORDS } from './words.ts'
@@ -35,6 +36,7 @@ export default function RemindersPage() {
   const [part, setPart] = useState(0)
   const [next, setNext] = useState<Notice | null | 'working'>('working')
   const lens = useLens()
+  const followed = useFollowed()
   const here = useRef(true)
   useEffect(() => {
     here.current = true
@@ -82,7 +84,7 @@ export default function RemindersPage() {
       live = false
       clearTimeout(wait)
     }
-  }, [s, people, lang, lens])
+  }, [s, people, lang, lens, followed])
 
   const save = async () => {
     setState('working')

@@ -20,6 +20,8 @@ import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import { exportPerson } from '../export/options.ts'
 import { peekFestivalAsk } from '../festivals/handoff.ts'
 import HomePage from './HomePage.tsx'
+import { movesBetween } from '../../arts/planetMoves.ts'
+import { daysBetween } from '../../sections/festivals/upcoming.ts'
 import { seasonOn } from './season.ts'
 import { weekdayColours } from './weekdayRows.ts'
 
@@ -219,7 +221,11 @@ describe('the season', () => {
       // From December to the end of the clash-year card no day is left out.
       for (let d: YMD = { year: y - 1, month: 12, day: 1 }; isoOf(d) <= isoOf(at.to); d = addDays(d, 1)) if (!seasonOn(d, ['thai'])) days.push(d)
       expect(seasonOn({ year: y, month: 4, day: 13 }, ['thai'])).toMatchObject({ id: 'songkran', year: y })
-      expect(seasonOn({ year: y, month: 8, day: 1 }, ['thai', 'chinese'])).toBeNull()
+      // Quiet between the festivals, but for a planet that changes sign within the days Home speaks of it (J77).
+      const august = { year: y, month: 8, day: 1 }
+      expect(seasonOn(august, ['chinese'])).toBeNull()
+      const moves = movesBetween(addDays(august, -7), addDays(august, 14))
+      expect(seasonOn(august, ['thai', 'chinese'])?.move?.ms ?? null).toBe(moves.length ? moves.sort((a, b) => Math.abs(daysBetween(august, a.date)) - Math.abs(daysBetween(august, b.date)))[0].ms : null)
     }
     expect(days).toEqual([])
   })

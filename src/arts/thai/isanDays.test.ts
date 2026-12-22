@@ -62,7 +62,7 @@ describe('with the setting off', () => {
   })
   it('is how it starts, and any value this version doesn’t know means off', () => {
     expect(getThaiRegion()).toBeNull()
-    for (const v of ['chiangmai', 'tailue', '', 'x']) {
+    for (const v of ['tailue', '', 'x']) {
       localStorage.setItem(KEYS.thaiRegion, v)
       expect(getThaiRegion()).toBeNull()
     }

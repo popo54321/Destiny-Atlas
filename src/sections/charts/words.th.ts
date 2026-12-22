@@ -11,7 +11,7 @@ export const TH: ChartsSectionWords = {
   yearAhead: 'ดวง 12 เดือน',
   theNextTwelveMonths: 'เดือนไหนดี เดือนไหนต้องระวัง',
   shortReadings: 'คำทำนายสั้นๆ',
-  shortReadingsNote: 'ศาสตร์เล็กๆ จากหลายที่ เช่น เลข 7 ตัว และวันเกิดแบบมายา',
+  shortReadingsNote: 'ศาสตร์เล็กๆ จากหลายที่ เช่น เลข 7 ตัว และปฏิทินนับวันของชาวมายา',
   compatibility: 'ดวงคู่',
   compareTwoSavedPeople: 'เทียบดวงของสองคน ทั้งแฟน เพื่อน และหุ้นส่วน',
   goodDays: 'หาฤกษ์',

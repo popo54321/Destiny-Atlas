@@ -16,8 +16,9 @@ Plain: Your core nature
 Your Day Master is strong: 56.67% of the chart supports it. Born in 辰 month, Metal is being fed (相).
 Supporting points (Companion and Resource) are 56.67% of the chart.
 The month branch 辰 is Earth, so the Day Master is 相 in its season (supported).
+The points are close, so roots (通根) come next: strong in the hour, light in the year, a weight of 3, and a birth month that feeds you. That makes the Day Master strong.
 Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against.
-The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 Useful elements: Wood 木 and Water 水. Elements to go easy on: Earth 土, Metal 金 and Fire 火.
 Element mix: Wood 18.89%, Fire 11.11%, Earth 38.89%, Metal 17.78%, Water 13.33%. Earth dominates.
 Plain: What gives you energy
@@ -111,20 +112,23 @@ Plain: Where life flows and where it rubs
 ## Ten-year luck (大運) [luck, challenging]
 Your luck pillars run forwards in ten-year steps from 2001.
 Now, 2021 to 2031, the luck pillar 辛未 (Metal over Earth) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 未–戌 destruction (your year pillar); 未–戌 punishment (bullying) (your year pillar); Same pillar as your day pillar (辛未) (your day pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Indirect Resource (偏印): Study, research, spiritual interests and solitude. Good for specialist skills; can feel isolated.
-Next, 2031 to 2041, 壬申 (Water over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+Next, 2031 to 2041, 壬申 (Water over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+- Your strongest decades: 2061 to 2071 (乙亥) and 2071 to 2081 (丙子).
 Plain: Your current ten-year chapter
   From 2021 to 2031 you are in a ten-year stretch that needs care. It brings friends, partners and some healthy competition, as well as study, research and quiet time alone. Move carefully, look after your health and money, and build skills instead of taking big risks.
-  The next stretch, from 2031, needs care, with fresh ideas and breaking out of old routines, as well as bold moves and rivalry.
-  No single decade stands out as easy, so steady effort counts most.
+  The next stretch, from 2031, looks mixed, with fresh ideas and breaking out of old routines, as well as bold moves and rivalry.
+  Your strongest stretches: 2061 to 2071 and 2071 to 2081.
 
 ## The years ahead (流年) [years]
 2026, the year 丙午 (Fire over Fire) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 丙–辛 combine (Water) (your day pillar); 午–未 combine (Fire/Earth) (your day pillar); 午戌 half Fire frame (your year pillar); Completes 巳午未 Fire frame (your hour and day pillar). Themes: Direct Officer (正官): Promotion, recognition, rules and commitments. Seven Killings (七杀): Big tests, competition and chances to take charge. Good for bold moves if prepared; mind health and stress.
 2027, the year 丁未 (Fire over Earth) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 未–戌 destruction (your year pillar); 未–戌 punishment (bullying) (your year pillar); 丁–癸 clash (your hour pillar). Themes: Seven Killings (七杀): Big tests, competition and chances to take charge. Good for bold moves if prepared; mind health and stress. Indirect Resource (偏印): Study, research, spiritual interests and solitude. Good for specialist skills; can feel isolated.
 2028, the year 戊申 (Earth over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 戊–癸 combine (Fire) (your hour pillar); 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Direct Resource (正印): Help from mentors, study, credentials, property and rest. Good for learning; avoid becoming passive. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2032.
 Plain: The next three years
   2026 looks like a year that needs care. Expect recognition, promotion and commitments, as well as big tests and chances to take charge. Play by the rules and keep your word.
   2027 looks like a year that needs care. Expect big tests and chances to take charge, as well as study, research and quiet time alone. Prepare well and keep an eye on stress.
-  2028 looks like a year that needs care. Expect help from mentors, learning and rest, as well as bold moves and rivalry. Accept help, but do not drift.
+  2028 looks like a year that needs care. Expect help from mentors, learning and rest, as well as bold moves and rivalry. After these three, your next good year is 2032.
 
 ## Practical advice (開運) [advice]
 Bring more of your useful elements into daily life, and less of the others.
@@ -871,14 +875,13 @@ Plain: Practical tips
 
 # vedic
 Headline: Vrishabha lagna, Moon in Vrishabha in Rohini; Jupiter–Jupiter period now
-Plain headline: You come across as steady and patient, with a calm, loyal heart, and right now life is about growth and learning.
+Plain headline: Until April 2027 your focus is growth and learning, around daily work, as a long chapter about the same thing opens. You come across as steady and patient, with a calm, loyal heart.
 
 ## Your chart at a glance (जन्म कुण्डली · Janma Kundali) [overview, favourable]
 Vedic astrology (Jyotish, "the science of light") measures the planets against the fixed stars, the sidereal zodiac. The gap between that and the Western zodiac, the ayanamsa, was 23°46′51″ at your birth by the Lahiri (Chitrapaksha) value that the Indian government's calendar and most Indian astrologers use. So most planets fall one sign earlier than in a Western chart.
 Your lagna (the rising sign, the first house) is Vrishabha (Taurus) at 24°27′, in the nakshatra Mrigashira. Your Moon is in Vrishabha (Taurus), in Rohini, and your Sun in Mesha (Aries).
 Indian astrologers read the Moon first: its sign (your rashi) and its nakshatra (lunar mansion) describe your mind and set the clock of your life periods (dashas). You are now in the Jupiter mahadasha (major period) and the Jupiter antardasha (sub-period).
 Plain: Your chart at a glance
-  This reading comes from Indian astrology, which maps where the Sun, Moon and planets stood against the stars when you were born.
   In short, you come across as steady and patient, and inside you’re calm and loyal.
   Indian astrology splits life into long chapters, each with its own focus. You’re in a chapter about growth, learning, teaching, children and faith, which runs until March 2041.
 
@@ -887,10 +890,11 @@ Vrishabha (Taurus) is a fixed earth sign ruled by Venus. As your lagna it makes 
 The rising degree falls in Mrigashira (pada 1), ruled by Mars, which adds its own note: gentle, curious and searching, always looking for the next idea or place.
 Your lagna lord (lagnesha), Venus, is the planet that steers your life. It sits in the 12th, the house of loss and release, so these matters involve expense, distance, foreign places or spiritual life, and is in a friend's sign. It is of middling strength: steady effort brings results.
 Moon and Ketu sit in your first house, colouring your looks and manner with mind and detachment.
+Your yogakaraka, the planet that helps this lagna most, is Saturn, lord of the 9th and 10th houses. Saturn is well placed in the 10th house, so it can deliver, above all in its dasha. Six of the twelve rising signs have such a planet, so it belongs to your lagna and is not counted among the special patterns below.
 Rahu aspects (cast a glance, drishti, on) your first house.
 Plain: How you come across
   You’re like steady earth: reliable, patient and slow to change. You build slowly and keep what you build.
-  The planet that steers your life is of middling strength, so steady effort is what brings results. It points your life towards spending, sleep, travel abroad and quiet time.
+  The planet that steers your life is of middling strength, so steady effort is what brings results. It points your life towards spending, sleep, travel abroad and quiet time. Saturn is your most helpful planet, because it looks after learning and luck as well as your career.
   You also carry a touch of softness and feeling and otherworldly calm in how you come across.
 
 ## Moon sign and nakshatra (चन्द्र राशि · नक्षत्र) [moon]
@@ -942,28 +946,27 @@ Houses are counted whole sign by whole sign from your lagna, as in classical Par
 - 11th house (Labha, gains) in Meena (Pisces), about income, gains, friends, elder siblings and hopes. Its lord Jupiter sits in the 6th, a house of struggle, so these matters come through service, competition and overcoming obstacles. Jupiter is in a great enemy's sign, retrograde (vakri). Planets here: Mars and Mercury (debilitated).
 - 12th house (Vyaya, loss) in Mesha (Aries), about expenses, sleep, foreign lands, retreat and spiritual release. Its lord Mars sits in the 11th, the house of gains, so these matters bring income and helpful friends. Mars is in a neutral sign. Planets here: Sun (strong) and Venus.
 Plain: The areas of your life
-  Your chart splits life into twelve areas.
   Life feels most supported around your career, your skills and your home. Put your energy there first.
   Your income and your savings ask more effort. That effort builds real strength, so don’t give up on them.
 
 ## Work and money (कर्म · धन) [work]
 The 10th house (Karma bhava) shows your work. Yours is Kumbha (Aquarius). Its lord Saturn sits in the 10th, the strongest kendra, so these matters show in your career and public life. Saturn is in moolatrikona (its office sign, very strong), vargottama (same sign in the navamsa, which strengthens it). Saturn in the 10th shapes your public role directly.
-The Dasamsa (D10), the divisional chart for career, rises in Kanya (Virgo), ruled by Mercury. Together these point to fields such as administration, manufacturing, mining (Saturn); writing, media, IT (Mercury).
+The Dasamsa (D10), the divisional chart for career, rises in Kanya (Virgo), ruled by Mercury. Together these point to fields such as administration, manufacturing, mining (Saturn); writing, media, IT (Mercury). Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 Money is read from the 2nd house (savings, Dhana bhava) and the 11th (income, Labha bhava), ruled by Mercury and Jupiter. The 2nd lord Mercury is in the 11th, debilitated (neecha, at its weakest). The 11th lord Jupiter is in the 6th, in a great enemy's sign.
 You have 1 dhana yoga (a wealth combination), listed under Yogas below; it works best in the dashas of the planets that form them.
 Plain: Work and money
   Work that tends to suit you includes administration, manufacturing, long-term projects, writing, media and IT. Your career signs are well placed, so steady work tends to get noticed and rewarded.
-  Your chart has one classic sign of building wealth. It tends to pay off in certain chapters of life rather than all at once.
+  Your chart has a gentle sign of building wealth, so let steady work carry most of it. It’s at its best now, until 2041.
   Income can feel uneven at times, so a simple budget and a cushion of savings help.
 
 ## Love and marriage (कलत्र · विवाह) [love]
 The 7th house (Kalatra bhava) shows your partner and marriage. Yours is Vrishchika (Scorpio), so you are drawn to someone intense and private. Its lord Mars sits in the 11th, the house of gains, so these matters bring income and helpful friends. Mars is in a neutral sign. Rahu in the 7th colours the partner and the way you relate.
 Venus (Shukra), the planet of love, is in a friend's sign in Aries, in your 12th house.
-The Navamsa (D9), the chart of marriage and of your inner strength, rises in Simha (Leo); its 7th sign, Aquarius, ruled by Saturn, is a second view of the spouse.
+The Navamsa (D9), the chart of marriage and of your inner strength, rises in Simha (Leo); its 7th sign, Aquarius, ruled by Saturn, is a second view of the spouse. Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. If you can, check the time on your birth certificate.
 Kuja dosha (the Mars check made before marriage): not present.
 Plain: Love and partnership
-  You’re drawn to someone intense and private. Partnership grows with care and honest talk.
-  Love and affection are steady, with ups and downs like anyone’s.
+  You’re drawn to someone intense and private. Love in your life is closely tied to your income.
+  You show love most through rest and time away. In the chart read for marriage your love planet stands stronger, so love can feel easier once you’ve settled with someone.
   Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours is clear.
 
 ## Wellbeing (आरोग्य · Arogya) [health]
@@ -974,28 +977,24 @@ For any health concern, see a doctor; astrology is for reflection only.
 Plain: Health and energy
   Your chart points to good basic stamina and the ability to recover. Traditionally your chart links you with the throat and neck, so treat that as a nudge towards good habits, not a diagnosis.
   Some signs ask for regular rest, especially during life chapters about growth and learning.
-  For any health worry, see a doctor. This reading is for reflection only.
 
 ## Yogas: special combinations (योग · Yoga) [yogas, favourable]
 A yoga is a combination of planets with a known result. Only those whose conditions are fully met in your chart are listed. A yoga gives most in the dasha of the planets that form it.
-- Sasa yoga (one of the five great-person yogas (Pancha Mahapurusha), for authority, endurance and leadership of many): Saturn in its own or exaltation sign in a kendra. Saturn is moolatrikona in the 10th house.
-- Yogakaraka (a single planet that rules both a kendra and a trikona, the best planet for this lagna): Saturn, lord of the 9th and 10th houses. Saturn is well placed in the 10th house, so it can deliver, above all in its dasha.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign. Its strength is mixed because Sun sits in the 12th house, a house of struggle and Venus sits in the 12th house, a house of struggle.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign. Its strength is mixed because Mars also rules the 12th and Mercury is debilitated.
-- Dhana yoga (a wealth combination: the lords of income and savings joined to lords of fortune): Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect. Weaker because Jupiter sits in the 6th house, a house of struggle and Venus sits in the 12th house, a house of struggle.
+- Sasa yoga (one of the five great-person yogas (Pancha Mahapurusha), for authority, endurance and leadership of many): Saturn in its own or exaltation sign in a kendra. Saturn is moolatrikona in the 10th house. About 9 in 100 births have it, 8 of them without a weakness. Periods of its planets before 80: Saturn 2041 to 2060.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign. Its strength is mixed because Sun sits in the 12th house, a house of struggle and Venus sits in the 12th house, a house of struggle. About 86 in 100 births have it, 30 of them without a weakness. Its planets have no major period before 80, so it is not counted in the short reading.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign. Its strength is mixed because Mars also rules the 12th and Mercury is debilitated. About 86 in 100 births have it, 30 of them without a weakness. Periods of its planets before 80: Mars 2000 to 2007 and Mercury 2060 to 2077.
+- Dhana yoga (a wealth combination: the lords of income and savings joined to lords of fortune): Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect. Weaker because Jupiter sits in the 6th house, a house of struggle and Venus sits in the 12th house, a house of struggle. About 74 in 100 births have it, 34 of them without a weakness. Periods of its planets before 80: Jupiter 2025 to 2041.
 Plain: Special strengths in your chart
-  Your chart has five special patterns. Together they point to hard-won authority, rising in status and building wealth.
-  Some are weakened by other factors, so those show more gently.
-  They tend to show most during the chapters of life linked to the planets behind them.
+  What your chart shows most clearly: hard-won authority. Only about 1 person in 12 has it as clearly as you. It shows most from 2041 to 2060, in your chapter of hard work that lasts.
+  Gentler patterns are listed in the details.
 
 ## Doshas: afflictions and their cancellations (दोष · Dosha) [doshas]
 Doshas are patterns that astrologers check for, above all before marriage. Most are cancelled or softened by other factors, and none decides a life. They are shown with their status so you can read them calmly.
 - Kuja (Mangal) dosha (the Mars affliction checked before marriage): not present. Mars is not in the 1st, 2nd, 4th, 7th, 8th or 12th house from the lagna. It is in one of those places counted from Venus, which most astrologers treat as mild.
 - Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): not present. Planets lie on both sides of the Rahu–Ketu axis (5 on one side, 2 on the other).
 - Kemadruma (the lonely Moon): not present. Not formed: Venus is next to the Moon (2nd or 12th sign from it).
-Plain: Warning signs, checked calmly
-  None of the three warning signs astrologers check for is active in your chart.
-  None of these decides a life. They’re simply things to be aware of.
+Plain: Patterns astrologers check for
+  None of the three patterns astrologers check for is active in your chart.
 
 ## Life periods: Jupiter and Jupiter (विंशोत्तरी दशा · Vimshottari) [dasha]
 Vimshottari dasha divides a 120-year life into nine planetary periods in a fixed order. You were born in Rohini, ruled by Moon, with 5.9 years of the Moon period left. Each period's planet acts through the houses it rules and occupies in your chart.
@@ -1007,24 +1006,25 @@ Next major period: Saturn from 1 Mar 2041: a long period of hard work and slow, 
 - Jupiter–Mercury from 30 Oct 2029 to 5 Feb 2032: a period of study, communication, trade and networking; Mercury rules your 2nd and 5th houses.
 - Jupiter–Ketu from 5 Feb 2032 to 11 Jan 2033: a period of letting go and turning inward; Ketu acts for Venus, the lord of its sign.
 - Jupiter–Venus from 11 Jan 2033 to 12 Sep 2035: a period of relationships, art, comfort and wealth; Venus rules your 1st and 6th houses.
+- The nine pratyantardashas inside Jupiter–Jupiter, around these dates: Jupiter 1 Mar 2025, Saturn 13 Jun 2025, Mercury 14 Oct 2025, Ketu 1 Feb 2026, Venus 19 Mar 2026, Sun 27 Jul 2026, Moon 4 Sep 2026, Mars 8 Nov 2026, Rahu 23 Dec 2026. A few minutes of birth time can move them by weeks.
 Plain: This chapter of your life
-  Indian astrology divides life into long chapters. From March 2025 to March 2041 yours is about growth, learning, teaching, children and faith. The planet behind it is under strain in your chart, so results come with effort.
+  From March 2025 to March 2041 your long chapter is about growth, learning, teaching, children and faith. For you it brings big life changes and your income forward, and it works through daily work. The planet behind it is under strain in your chart, so results come with effort.
   Until April 2027 you’re in its opening part, where these themes are at their purest. Find a good mentor, and be one for someone else.
-  From March 2041, a new chapter about hard work and slow, solid results begins.
+  From April 2027 the focus moves to hard work that lasts. From October 2029 it’s learning and connecting. From February 2032 it’s letting go and looking inward.
 
 ## Saturn and Sade Sati (साढ़े साती · Sade Sati) [sadesati]
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
 Saturn is now in Meena (Pisces), the 11th sign from your Moon. You are not in Sade Sati now.
 Your next Sade Sati begins on 3 Jun 2027.
+Jupiter is now in Simha (Leo), the 4th sign from your Moon, where it has 4 of 8 points for you (even).
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
-- Sade Sati from 17 Apr 1998 to 26 May 2005 (rising from 17 Apr 1998, peak from 7 Jun 2000, setting from 23 Jul 2002)
-- Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, peak from 8 Aug 2029, setting from 31 May 2032)
-- Sade Sati from 7 Apr 2057 to 9 May 2064 (rising from 7 Apr 2057, peak from 28 May 2059, setting from 11 Jul 2061)
-- Sade Sati from 21 May 2086 to 2 Jul 2093 (rising from 21 May 2086, peak from 18 Jul 2088, setting from 19 Sep 2090)
-Plain: Saturn’s testing years
-  You’re not in one of Saturn’s testing stretches right now.
-  Your next seven-and-a-half-year testing stretch begins in June 2027.
-  Saturn rewards honest work, patience and helping others, so lean on those when things feel heavy.
+- Sade Sati from 17 Apr 1998 to 26 May 2005 (rising from 17 Apr 1998, 2 of 8 points; middle from 7 Jun 2000, 3 of 8 points; setting from 23 Jul 2002, 1 of 8 points); Saturn steps out from 6 Sep 2004 to 13 Jan 2005
+- Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, 2 of 8 points; middle from 8 Aug 2029, 3 of 8 points; setting from 31 May 2032, 1 of 8 points); Saturn steps out from 20 Oct 2027 to 23 Feb 2028
+- Sade Sati from 7 Apr 2057 to 9 May 2064 (rising from 7 Apr 2057, 2 of 8 points; middle from 28 May 2059, 3 of 8 points; setting from 11 Jul 2061, 1 of 8 points); Saturn steps out from 24 Aug 2063 to 6 Feb 2064
+- Sade Sati from 21 May 2086 to 2 Jul 2093 (rising from 21 May 2086, 2 of 8 points; middle from 18 Jul 2088, 3 of 8 points; setting from 19 Sep 2090, 1 of 8 points); Saturn steps out from 10 Nov 2086 to 8 Feb 2087
+Plain: Saturn’s slower years
+  You’re not in one of Saturn’s slower stretches right now.
+  Your next seven and a half slower years run from June 2027 to July 2034. By your own chart, the middle part looks the easiest. There’s a rest from October 2027 to February 2028. Around then, in April 2027, a new stretch about hard work that lasts begins too. It’s a strong one for you, so say yes to the big chance and let one other thing go.
 
 ## Birth panchang: the five limbs of your birth day (जन्म पञ्चाङ्ग · Panchang) [panchang]
 The panchang (five limbs) is the Indian almanac of the moment. Each limb of your birth time adds a quality.
@@ -1047,7 +1047,7 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 Plain: Simple things that may help
   Traditional remedies are simple: a short prayer, a weekly day, a colour and giving to others. Yours are picked to support wisdom, love, thinking and ambition.
   For example, on Thursdays you could wear yellow, and give yellow foods such as chickpeas, or support for teachers. This is for that one day, and separate from your lucky colours.
-  This app doesn’t recommend buying gemstones. Kindness, steady habits and giving come first.
+  This app doesn’t recommend buying gemstones, and nothing here needs paying for. No reading decides your life. For any health worry, see a doctor.
 
 # western
 Headline: Sun in Aries, Moon in Gemini and Gemini rising. Strongest element: Fire.
@@ -1344,8 +1344,9 @@ Plain: Your core nature
 Your Day Master is weak: 42.22% of the chart supports it. Born in 戌 month, Fire is resting (休).
 Supporting points (Companion and Resource) are 42.22% of the chart.
 The month branch 戌 is Earth, so the Day Master is 休 in its season (not supported).
+The points are close, so roots (通根) come next: light in the month, 1 of its own kind in the stems, a weight of 1.5. That makes the Day Master weak.
 Earth is the heaviest drain, so Resource (Wood) to support the Day Master comes first, then Fire.
-The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 壬 (Water), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 壬 (Water), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 Useful elements: Wood 木 and Fire 火. Elements to go easy on: Earth 土, Metal 金 and Water 水.
 Element mix: Wood 17.78%, Fire 24.44%, Earth 31.11%, Metal 17.78%, Water 8.89%. Earth dominates.
 Plain: What gives you energy
@@ -1443,11 +1444,13 @@ Plain: Your current ten-year chapter
 ## The years ahead (流年) [years]
 2026, the year 丙午 (Fire over Fire) brings the elements your chart needs, so effort tends to pay off and doors open more easily. Interactions: 午–卯 destruction (your year pillar); 午戌 half Fire frame (your month pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
 2027, the year 丁未 (Fire over Earth) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 未–戌 destruction (your month pillar); 未–戌 punishment (bullying) (your month pillar); Completes 亥卯未 Wood frame (your hour and year pillar). Themes: Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal. Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts.
-2028, the year 戊申 (Earth over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 申–亥 harm (your hour pillar). Themes: Eating God (食神): Creative work, learning by doing, food, fun and health all pick up. Good for starting work you enjoy. Indirect Wealth (偏财): Business chances, side income, travel and social life. Good for deals; do not stretch yourself too thin.
+2028, the year 戊申 (Earth over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–亥 harm (your hour pillar). Themes: Eating God (食神): Creative work, learning by doing, food, fun and health all pick up. Good for starting work you enjoy. Indirect Wealth (偏财): Business chances, side income, travel and social life. Good for deals; do not stretch yourself too thin.
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2034.
 Plain: The next three years
   2026 looks like a good year for you. Expect friends, partners and some healthy competition, as well as bold moves and rivalry. Keep shared money clear.
   2027 looks like a mixed year. Expect bold moves and rivalry, as well as fresh ideas and breaking out of old routines. Be careful with spending and lending.
-  2028 looks like a year that needs care. Expect creativity, enjoyment and better health, as well as opportunities, side income and a busy social life. Start work you really enjoy.
+  2028 looks like a mixed year. Expect creativity, enjoyment and better health, as well as opportunities, side income and a busy social life. After these three, your next good year is 2034.
 
 ## Practical advice (開運) [advice]
 Bring more of your useful elements into daily life, and less of the others.
@@ -2190,14 +2193,13 @@ Plain: Practical tips
 
 # vedic
 Headline: Karka lagna, Moon in Meena in Revati; Sun–Venus period now; Sade Sati running
-Plain headline: You come across as caring and protective, with a dreamy, sensitive heart, and right now life is about stepping up and being seen.
+Plain headline: Until March 2027 your focus is love and enjoying life, around creative projects, inside a longer chapter of stepping up and being seen. You come across as caring and protective, with a dreamy, sensitive heart.
 
 ## Your chart at a glance (जन्म कुण्डली · Janma Kundali) [overview, favourable]
 Vedic astrology (Jyotish, "the science of light") measures the planets against the fixed stars, the sidereal zodiac. The gap between that and the Western zodiac, the ayanamsa, was 23°41′12″ at your birth by the Lahiri (Chitrapaksha) value that the Indian government's calendar and most Indian astrologers use. So most planets fall one sign earlier than in a Western chart.
 Your lagna (the rising sign, the first house) is Karka (Cancer) at 13°40′, in the nakshatra Pushya. Your Moon is in Meena (Pisces), in Revati, and your Sun in Tula (Libra).
 Indian astrologers read the Moon first: its sign (your rashi) and its nakshatra (lunar mansion) describe your mind and set the clock of your life periods (dashas). You are now in the Sun mahadasha (major period) and the Venus antardasha (sub-period).
 Plain: Your chart at a glance
-  This reading comes from Indian astrology, which maps where the Sun, Moon and planets stood against the stars when you were born.
   In short, you come across as caring and protective, and inside you’re dreamy and sensitive.
   Indian astrology splits life into long chapters, each with its own focus. You’re in a chapter about status, recognition and responsibility, which runs until March 2027.
 
@@ -2206,10 +2208,11 @@ Karka (Cancer) is a movable water sign ruled by Moon. As your lagna it makes you
 The rising degree falls in Pushya (pada 4), ruled by Saturn, which adds its own note: nourishing, dutiful and wise; Pushya is held to be the most auspicious nakshatra.
 Your lagna lord (lagnesha), Moon, is the planet that steers your life. It sits in the 9th, the best trikona, so these matters are supported by luck, teachers and faith, and is in an enemy's sign. It is of middling strength: steady effort brings results.
 No planet sits in your first house, so the lagna lord and the sign itself speak loudest.
+Your yogakaraka, the planet that helps this lagna most, is Mars, lord of the 5th and 10th houses. Mars is well placed in the 3rd house, so it can deliver, above all in its dasha. Six of the twelve rising signs have such a planet, so it belongs to your lagna and is not counted among the special patterns below.
 Jupiter and Rahu aspect (cast a glance, drishti, on) your first house. Jupiter’s glance is a classic protection.
 Plain: How you come across
   You’re like the tide: caring, protective and sometimes moody, with strong ties to home and family.
-  The planet that steers your life is of middling strength, so steady effort is what brings results. It points your life towards luck, teachers, faith and long journeys.
+  The planet that steers your life is of middling strength, so steady effort is what brings results. It points your life towards luck, teachers, faith and long journeys. Mars is your most helpful planet, because it looks after creative projects as well as your career.
   There’s a classic sign of protection here: life tends to catch you when you fall.
 
 ## Moon sign and nakshatra (चन्द्र राशि · नक्षत्र) [moon]
@@ -2261,7 +2264,6 @@ Houses are counted whole sign by whole sign from your lagna, as in classical Par
 - 11th house (Labha, gains) in Vrishabha (Taurus), about income, gains, friends, elder siblings and hopes. Its lord Venus sits in the 5th, a trikona of fortune, so these matters are blessed by intelligence and past merit. Venus is in a friend's sign.
 - 12th house (Vyaya, loss) in Mithuna (Gemini), about expenses, sleep, foreign lands, retreat and spiritual release. Its lord Mercury sits in the 4th, a kendra, linking these matters to home, mother and peace of mind. Mercury is in a great friend's sign, retrograde (vakri).
 Plain: The areas of your life
-  Your chart splits life into twelve areas.
   Life feels most supported around learning and luck, your skills and your home. Put your energy there first.
   Your savings asks more effort. That effort builds real strength, so don’t give up on them.
 
@@ -2278,10 +2280,10 @@ Plain: Work and money
 ## Love and marriage (कलत्र · विवाह) [love]
 The 7th house (Kalatra bhava) shows your partner and marriage. Yours is Makara (Capricorn), so you are drawn to someone ambitious and dutiful. Its lord Saturn sits in the 5th, a trikona of fortune, so these matters are blessed by intelligence and past merit. Saturn is in a neutral sign.
 Venus (Shukra), the planet of love, is in a friend's sign in Scorpio, in your 5th house. Classical texts also read the husband from Jupiter, which is in its own sign (swakshetra, comfortable and strong) in Pisces.
-The Navamsa (D9), the chart of marriage and of your inner strength, rises in Vrishchika (Scorpio); its 7th sign, Taurus, ruled by Venus, is a second view of the spouse.
+The Navamsa (D9), the chart of marriage and of your inner strength, rises in Vrishchika (Scorpio); its 7th sign, Taurus, ruled by Venus, is a second view of the spouse. Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Libra five minutes earlier. If you can, check the time on your birth certificate.
 Kuja dosha (the Mars check made before marriage): not present.
 Plain: Love and partnership
-  You’re drawn to someone ambitious and dutiful. Partnership grows with care and honest talk.
+  You’re drawn to someone ambitious and dutiful. Love in your life is closely tied to creative projects.
   Love and affection are a strong point for you. Traditional texts also read a woman’s partner from Jupiter, which is well placed in your chart.
   Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours is clear.
 
@@ -2293,31 +2295,28 @@ For any health concern, see a doctor; astrology is for reflection only.
 Plain: Health and energy
   Your energy looks steady overall, and good habits keep it that way. Traditionally your chart links you with the chest and digestion, so treat that as a nudge towards good habits, not a diagnosis.
   Nothing in your chart points to special strain, which is a calm sign.
-  For any health worry, see a doctor. This reading is for reflection only.
 
 ## Yogas: special combinations (योग · Yoga) [yogas, favourable]
 A yoga is a combination of planets with a known result. Only those whose conditions are fully met in your chart are listed. A yoga gives most in the dasha of the planets that form it.
-- Gajakesari yoga (the elephant and the lion): Jupiter in a kendra (1st, 4th, 7th or 10th) from the Moon. Jupiter is in the 1st sign from the Moon.
-- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in the 4th house. Mercury is 13° from the Sun, clear of combustion, so the yoga is effective.
-- Yogakaraka (a single planet that rules both a kendra and a trikona, the best planet for this lagna): Mars, lord of the 5th and 10th houses. Mars is well placed in the 3rd house, so it can deliver, above all in its dasha.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Moon (lord of the 1st) and Mars (lord of the 5th and 10th), in mutual aspect. Both planets are free of the main weaknesses, so the yoga is strong, above all in their dashas.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Moon (lord of the 1st) and Jupiter (lord of the 9th), together in one sign. Its strength is mixed because Jupiter also rules the 6th.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 5th and 10th) and Jupiter (lord of the 9th), in mutual aspect. Its strength is mixed because Jupiter also rules the 6th.
-- Neecha Bhanga (cancellation of debilitation): Sun, debilitated, is rescued because Mars, lord of Sun's exaltation sign, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met.
+- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in the 4th house. Mercury is 13° from the Sun, clear of combustion, so the yoga is effective. About 51 in 100 births have it, 20 of them without a weakness. Periods of its planets before 80: Mercury 1987 to 1994 and Sun 2021 to 2027.
+- Gajakesari yoga (the elephant and the lion): Jupiter in a kendra (1st, 4th, 7th or 10th) from the Moon. Jupiter is in the 1st sign from the Moon. About 33 in 100 births have it, 23 of them without a weakness. Periods of its planets before 80: Moon 2027 to 2037 and Jupiter 2062 to 2078.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Moon (lord of the 1st) and Mars (lord of the 5th and 10th), in mutual aspect. Both planets are free of the main weaknesses, so the yoga is strong, above all in their dashas. About 86 in 100 births have it, 30 of them without a weakness. Periods of its planets before 80: Moon 2027 to 2037 and Mars 2037 to 2044.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Moon (lord of the 1st) and Jupiter (lord of the 9th), together in one sign. Its strength is mixed because Jupiter also rules the 6th. About 86 in 100 births have it, 30 of them without a weakness. Periods of its planets before 80: Moon 2027 to 2037 and Jupiter 2062 to 2078.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 5th and 10th) and Jupiter (lord of the 9th), in mutual aspect. Its strength is mixed because Jupiter also rules the 6th. About 86 in 100 births have it, 30 of them without a weakness. Periods of its planets before 80: Mars 2037 to 2044 and Jupiter 2062 to 2078.
+- Neecha Bhanga (cancellation of debilitation): Sun, debilitated, is rescued because Mars, lord of Sun's exaltation sign, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met. About 43 in 100 births have it, 35 of them without a weakness. Periods of its planets before 80: Sun 2021 to 2027.
 Plain: Special strengths in your chart
-  Your chart has seven special patterns. Together they point to a good name that protects you, a sharp mind, rising in status and turning weakness into strength.
-  Some are weakened by other factors, so those show more gently.
-  They tend to show most during the chapters of life linked to the planets behind them.
+  What your chart shows most clearly: a sharp mind. That’s fairly common: about 1 person in 5 has it as clearly as you. It shows most now, until 2027, in your chapter of stepping up and being seen.
+  You also have a clear sign of a good name that protects you. That’s fairly common: about 1 person in 4 has it as clearly as you. It shows most from 2027 to 2037, in your chapter of home and feelings.
+  Gentler patterns are listed in the details.
 
 ## Doshas: afflictions and their cancellations (दोष · Dosha) [doshas]
 Doshas are patterns that astrologers check for, above all before marriage. Most are cancelled or softened by other factors, and none decides a life. They are shown with their status so you can read them calmly.
 - Kuja (Mangal) dosha (the Mars affliction checked before marriage): not present. Mars is not in the 1st, 2nd, 4th, 7th, 8th or 12th house from the lagna. It is in one of those places counted from the Moon, which most astrologers treat as mild.
 - Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): not present. Planets lie on both sides of the Rahu–Ketu axis (2 on one side, 5 on the other).
 - Kemadruma (the lonely Moon): formed but cancelled. No planet (other than the Sun and the nodes) stands in the sign before or after the Moon. Cancelled because Jupiter is with the Moon, Mars in a kendra from the Moon and Mercury in a kendra from the lagna.
-Plain: Warning signs, checked calmly
-  None of the three warning signs astrologers check for is active in your chart.
-  A “lonely Moon” is only there in part or cancelled out, so it doesn’t count.
-  None of these decides a life. They’re simply things to be aware of.
+Plain: Patterns astrologers check for
+  None of the three patterns astrologers check for is active in your chart. Saturn’s slower years are a separate thing, told in the part on Saturn.
+  A “lonely Moon” is cancelled out by other parts of your chart, so it doesn’t count.
 
 ## Life periods: Sun and Venus (विंशोत्तरी दशा · Vimshottari) [dasha]
 Vimshottari dasha divides a 120-year life into nine planetary periods in a fixed order. You were born in Revati, ruled by Mercury, with 6.3 years of the Mercury period left. Each period's planet acts through the houses it rules and occupies in your chart.
@@ -2325,24 +2324,27 @@ Mahadasha (major period): Sun, from 6 Mar 2021 to 6 Mar 2027. A period about sta
 Antardasha (sub-period): Venus, from 6 Mar 2026 to 6 Mar 2027. A period of relationships, art, comfort and wealth, coloured by Sun. Venus rules your 4th (mother) and 11th (income) and sits in your 5th house (children, intelligence, creativity, study and past merit), so these matters come forward. 
 Pratyantardasha (sub-sub-period): Saturn, until 23 Dec 2026.
 Next major period: Moon from 6 Mar 2027: a period about home, mother, feelings and the public.
+- The nine pratyantardashas inside Sun–Venus, around these dates: Venus 6 Mar 2026, Sun 6 May 2026, Moon 24 May 2026, Mars 23 Jun 2026, Rahu 15 Jul 2026, Jupiter 8 Sep 2026, Saturn 26 Oct 2026, Mercury 23 Dec 2026, Ketu 13 Feb 2027. A few minutes of birth time can move them by weeks.
 Plain: This chapter of your life
-  Indian astrology divides life into long chapters. From March 2021 to March 2027 yours is about status, recognition and responsibility. The planet behind it is under strain in your chart, so results come with effort.
+  From March 2021 to March 2027 your long chapter is about status, recognition and responsibility. For you it brings your savings forward, and it works through your home. The planet behind it is under strain in your chart, so results come with effort.
   Until March 2027 the focus within it is love, art, comfort and money. Enjoy it, but keep an eye on spending.
-  From March 2027, a new chapter about home, family, feelings and dealing with the public begins.
+  From March 2027 a new long chapter opens, about home and feelings. From January 2028 it’s energy and bold moves. From August 2028 it’s big ambitions and change.
 
 ## Sade Sati: now running (साढ़े साती · Sade Sati) [sadesati, challenging]
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
-Saturn is now in Meena (Pisces), the 1st sign from your Moon. Your Sade Sati runs from 29 Apr 2022 to 17 Apr 2030, and you are in the peak phase, when Saturn passes over your Moon sign: the mind feels heavy and life asks for maturity; health and patience need care, and real character is built.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
+Saturn is now in Meena (Pisces), the 1st sign from your Moon. Your Sade Sati runs from 29 Apr 2022 to 17 Apr 2030, and you are in the middle phase, when Saturn passes over your Moon sign: there is more to carry and the mind can feel heavy; rest and patience help.
+By Ashtakavarga (the eight sources of points, counted here by Parashara’s tables) Saturn has 2 of 8 points in this sign for you. Present-day practice calls that on the heavy side: 0 to 3 heavy, 4 even, 5 to 8 light.
+Saturn steps out from 8 Aug 2029 to 5 Oct 2029, which gives you a rest.
 Your next Sade Sati begins on 24 Feb 2052.
+Jupiter is now in Simha (Leo), the 6th sign from your Moon, where it has 4 of 8 points for you (even).
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
-- Sade Sati from 5 Mar 1993 to 6 Jun 2000 (rising from 5 Mar 1993, peak from 2 Jun 1995, setting from 17 Apr 1998)
-- Sade Sati from 29 Apr 2022 to 17 Apr 2030 (rising from 29 Apr 2022, peak from 29 Mar 2025, setting from 3 Jun 2027)
-- Sade Sati from 24 Feb 2052 to 27 May 2059 (rising from 24 Feb 2052, peak from 14 May 2054, setting from 7 Apr 2057)
-- Sade Sati from 11 Apr 2081 to 5 Apr 2089 (rising from 11 Apr 2081, peak from 19 Mar 2084, setting from 21 May 2086)
-Plain: Saturn’s testing years: happening now
-  About every thirty years, Saturn brings a stretch of pressure lasting seven and a half years. Yours runs until April 2030, and it builds maturity. You’re at its peak, so be patient with yourself and look after your health.
-  Your next seven-and-a-half-year testing stretch begins in February 2052.
-  Saturn rewards honest work, patience and helping others, so lean on those when things feel heavy.
+- Sade Sati from 5 Mar 1993 to 6 Jun 2000 (rising from 5 Mar 1993, 2 of 8 points; middle from 2 Jun 1995, 2 of 8 points; setting from 17 Apr 1998, 4 of 8 points); Saturn steps out from 15 Oct 1993 to 10 Nov 1993
+- Sade Sati from 29 Apr 2022 to 17 Apr 2030 (rising from 29 Apr 2022, 2 of 8 points; middle from 29 Mar 2025, 2 of 8 points; setting from 3 Jun 2027, 4 of 8 points); Saturn steps out from 12 Jul 2022 to 17 Jan 2023 and 8 Aug 2029 to 5 Oct 2029
+- Sade Sati from 24 Feb 2052 to 27 May 2059 (rising from 24 Feb 2052, 2 of 8 points; middle from 14 May 2054, 2 of 8 points; setting from 7 Apr 2057, 4 of 8 points)
+- Sade Sati from 11 Apr 2081 to 5 Apr 2089 (rising from 11 Apr 2081, 2 of 8 points; middle from 19 Mar 2084, 2 of 8 points; setting from 21 May 2086, 4 of 8 points); Saturn steps out from 3 Aug 2081 to 6 Jan 2082 and 18 Jul 2088 to 31 Oct 2088
+Plain: Saturn’s slower years: happening now
+  About every thirty years, Saturn brings seven and a half slower years. Yours run until April 2030. You’re in the middle part, so be patient with yourself and rest properly.
+  By your own chart this part is on the heavy side. Take on one big thing at a time and keep some savings. There’s a rest from August 2029 to October 2029.
 
 ## Birth panchang: the five limbs of your birth day (जन्म पञ्चाङ्ग · Panchang) [panchang]
 The panchang (five limbs) is the Indian almanac of the moment. Each limb of your birth time adds a quality.
@@ -2364,7 +2366,7 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 Plain: Simple things that may help
   Traditional remedies are simple: a short prayer, a weekly day, a colour and giving to others. Yours are picked to support confidence, love and feelings.
   For example, on Sundays you could wear red, copper or gold, and give wheat, or a helping hand to older people. This is for that one day, and separate from your lucky colours.
-  This app doesn’t recommend buying gemstones. Kindness, steady habits and giving come first.
+  This app doesn’t recommend buying gemstones, and nothing here needs paying for. No reading decides your life. For any health worry, see a doctor.
 
 # western
 Headline: Sun in Scorpio, Moon in Aries and Leo rising. Strongest element: Fire.
@@ -2663,8 +2665,9 @@ Plain: Your core nature
 Your Day Master is strong: 60% of the chart supports it. Born in 寅 month, Fire is being fed (相).
 Supporting points (Companion and Resource) are 60% of the chart.
 The month branch 寅 is Wood, so the Day Master is 相 in its season (supported).
+The points are close, so roots (通根) come next: strong in the month, day and hour, 1 of its own kind in the stems, a weight of 6.5, and a birth month that feeds you. That makes the Day Master strong.
 Companions (Fire) are the main source of strength, so Water (Influence) to discipline them comes first, then Earth and Metal.
-The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 Useful elements: Water 水, Earth 土 and Metal 金. Elements to go easy on: Fire 火 and Wood 木.
 Element mix: Wood 16.67%, Fire 43.33%, Earth 24.44%, Metal 14.44%, Water 1.11%. Fire dominates.
 Plain: What gives you energy
@@ -2776,11 +2779,13 @@ Plain: Your current ten-year chapter
 ## The years ahead (流年) [years]
 2026, the year 丙午 (Fire over Fire) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 午–午 self-punishment (your hour pillar); Same pillar as your hour pillar (丙午) (your hour pillar); 午寅 half Fire frame (your month pillar). Themes: Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal. Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money.
 2027, the year 丁未 (Fire over Earth) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 未–午 combine (Fire/Earth) (your hour pillar); Completes 巳午未 Fire frame (your day and hour pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Eating God (食神): Creative work, learning by doing, food, fun and health all pick up. Good for starting work you enjoy.
-2028, the year 戊申 (Earth over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–寅 clash (your month pillar); 申–寅 punishment (ungrateful) (your month pillar); 申–巳 combine (Water) (your day pillar); 申–巳 destruction (your day pillar); 申–巳 punishment (ungrateful) (your day pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Direct Wealth (正财): Stable earnings, careful saving and responsibility. For men, often relationship and marriage themes.
+2028, the year 戊申 (Earth over Metal) brings the elements your chart needs, so effort tends to pay off and doors open more easily. Interactions: 申–寅 clash (your month pillar); 申–寅 punishment (ungrateful) (your month pillar); 申–巳 combine (Water) (your day pillar); 申–巳 destruction (your day pillar); 申–巳 punishment (ungrateful) (your day pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Direct Wealth (正财): Stable earnings, careful saving and responsibility. For men, often relationship and marriage themes.
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2029.
 Plain: The next three years
   2026 looks like a year that needs care. Expect bold moves and rivalry, as well as friends, partners and some healthy competition. Be careful with spending and lending.
   2027 looks like a mixed year. Expect friends, partners and some healthy competition, as well as creativity, enjoyment and better health. Keep shared money clear.
-  2028 looks like a mixed year. Expect fresh ideas and breaking out of old routines, as well as steady earnings and responsibility, and perhaps romance. Choose your words carefully with bosses and contracts.
+  2028 looks like a good year for you. Expect fresh ideas and breaking out of old routines, as well as steady earnings and responsibility, and perhaps romance. After these three, your next good year is 2029.
 
 ## Practical advice (開運) [advice]
 Bring more of your useful elements into daily life, and less of the others.
@@ -3287,14 +3292,13 @@ Plain: Practical tips
 
 # vedic
 Headline: Dhanu Moon (no lagna), Moon in Dhanu in Mula; Sun–Saturn period now
-Plain headline: At heart you’re hopeful and frank, and right now life is about stepping up and being seen.
+Plain headline: Until February 2027 your focus is hard work that lasts, inside a longer chapter of stepping up and being seen. At heart you’re hopeful and frank.
 
 ## Your chart at a glance (जन्म कुण्डली · Janma Kundali) [overview, favourable]
 Vedic astrology (Jyotish, "the science of light") measures the planets against the fixed stars, the sidereal zodiac. The gap between that and the Western zodiac, the ayanamsa, was 23°51′20″ at your birth by the Lahiri (Chitrapaksha) value that the Indian government's calendar and most Indian astrologers use. So most planets fall one sign earlier than in a Western chart.
 Without a birth time the lagna cannot be found, so this reading uses the Moon's sign as the first house (Chandra lagna), an old and respected method. Your Moon is in Dhanu (Sagittarius), in Mula, and your Sun in Kumbha (Aquarius).
 Indian astrologers read the Moon first: its sign (your rashi) and its nakshatra (lunar mansion) describe your mind and set the clock of your life periods (dashas). You are now in the Sun mahadasha (major period) and the Saturn antardasha (sub-period).
 Plain: Your chart at a glance
-  This reading comes from Indian astrology, which maps where the Sun, Moon and planets stood against the stars when you were born.
   Without a birth time, this reading starts from your Moon, which shows your feelings. Inside, you’re hopeful and searching.
   Indian astrology splits life into long chapters, each with its own focus. You’re in a chapter about status, recognition and responsibility, which runs until May 2029.
 
@@ -3356,7 +3360,7 @@ Houses are counted whole sign by whole sign from your Chandra lagna, as in class
 - 11th house (Labha, gains) in Tula (Libra), about income, gains, friends, elder siblings and hopes. Its lord Venus sits in the 2nd, linking these matters to money, family and speech. Venus is in a great friend's sign.
 - 12th house (Vyaya, loss) in Vrishchika (Scorpio), about expenses, sleep, foreign lands, retreat and spiritual release. Its lord Mars sits in the 4th, a kendra, linking these matters to home, mother and peace of mind. Mars is in a great friend's sign.
 Plain: The areas of your life
-  Your chart splits life into twelve areas, counted here from your Moon.
+  Without a birth time, these areas of life are counted from your Moon.
   No area stands far above the rest, so life is fairly evenly balanced.
   Your sense of self and your savings ask more effort. That effort builds real strength, so don’t give up on them.
 
@@ -3375,8 +3379,8 @@ The 7th house (Kalatra bhava) shows your partner and marriage. Yours is Mithuna 
 Venus (Shukra), the planet of love, is in a great friend's sign in Capricorn.
 Kuja dosha (the Mars check made before marriage): present, see Doshas below.
 Plain: Love and partnership
-  You’re drawn to someone witty and curious. Partnership grows with care and honest talk.
-  Love and affection are steady, with ups and downs like anyone’s.
+  You’re drawn to someone witty and curious. Partnership goes the way the two of you tend it.
+  Love is neither your easiest subject nor your hardest.
   Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours has that fiery streak. It’s usually matched with a partner who has the same streak, and many say it softens after your late twenties.
 
 ## Wellbeing (आरोग्य · Arogya) [health]
@@ -3387,27 +3391,23 @@ For any health concern, see a doctor; astrology is for reflection only.
 Plain: Health and energy
   Your energy looks steady overall, and good habits keep it that way. Traditionally your chart links you with the hips and liver, so treat that as a nudge towards good habits, not a diagnosis.
   Some signs ask for regular rest, especially during life chapters about big ambitions and change.
-  For any health worry, see a doctor. This reading is for reflection only.
 
 ## Yogas: special combinations (योग · Yoga) [yogas]
 A yoga is a combination of planets with a known result. Only those whose conditions are fully met in your chart are listed. A yoga gives most in the dasha of the planets that form it.
 Raja, Dhana and Mahapurusha yogas need the lagna, so they are not checked without a birth time.
-- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in one sign. Mercury is 3° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away.
-- Neecha Bhanga (cancellation of debilitation): Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met.
+- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in one sign. Mercury is 3° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away. About 51 in 100 births have it, 20 of them without a weakness. Periods of its planets before 80: Sun 2023 to 2029.
+- Neecha Bhanga (cancellation of debilitation): Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met. About 40 in 100 births have it, 27 of them without a weakness.
 Plain: Special strengths in your chart
-  Your chart has two special patterns. Together they point to a sharp mind and turning weakness into strength.
-  Other factors weaken them, so expect them to show gently rather than dramatically.
-  They tend to show most during the chapters of life linked to the planets behind them. A few patterns need a birth time, so they weren’t checked.
+  Your chart has special patterns that most people have too, and something else softens each of them. None stands out, so the other parts of this reading say more about you.
+  Some patterns need a birth time, so they weren’t checked.
 
 ## Doshas: afflictions and their cancellations (दोष · Dosha) [doshas]
 Doshas are patterns that astrologers check for, above all before marriage. Most are cancelled or softened by other factors, and none decides a life. They are shown with their status so you can read them calmly.
 - Kuja (Mangal) dosha (the Mars affliction checked before marriage): present. Mars is in the 4th house from the Moon. It is traditionally matched with a partner who has the same dosha, and many say it softens after age 28.
-- Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): partial, so not counted. Six planets lie on one side of the nodes and only Moon is outside, so it is not formed; some astrologers call this a partial Kaal Sarp.
+- Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): not present. Planets lie on both sides of the Rahu–Ketu axis (1 on one side, 6 on the other).
 - Kemadruma (the lonely Moon): not present. Not formed: Venus is next to the Moon (2nd or 12th sign from it).
-Plain: Warning signs, checked calmly
-  Of the three warning signs astrologers check for, your chart shows a fiery streak in love. Matchmakers usually pair a fiery streak with a partner who has the same.
-  A bunching of planets on one side of the sky is only there in part or cancelled out, so it doesn’t count.
-  None of these decides a life. They’re simply things to be aware of.
+Plain: Patterns astrologers check for
+  Of the three patterns astrologers check for, your chart has a fiery streak in love. Matchmakers usually pair a fiery streak with a partner who has the same.
 
 ## Life periods: Sun and Saturn (विंशोत्तरी दशा · Vimshottari) [dasha]
 Vimshottari dasha divides a 120-year life into nine planetary periods in a fixed order. You were born in Mula, ruled by Ketu, with 3.2 years of the Ketu period left. Each period's planet acts through the houses it rules and occupies in your chart.
@@ -3419,22 +3419,24 @@ Next major period: Moon from 10 May 2029: a period about home, mother, feelings 
 - Sun–Ketu from 3 Jan 2028 to 10 May 2028: a period of letting go and turning inward.
 - Sun–Venus from 10 May 2028 to 10 May 2029: a period of relationships, art, comfort and wealth.
 Plain: This chapter of your life
-  Indian astrology divides life into long chapters. From May 2023 to May 2029 yours is about status, recognition and responsibility. The planet behind it is of middling strength, so steady effort pays.
+  From May 2023 to May 2029 your long chapter is about status, recognition and responsibility. The planet behind it is of middling strength, so steady effort pays.
   Until February 2027 the focus within it is hard work and slow, solid results. Choose long projects and keep showing up.
-  From May 2029, a new chapter about home, family, feelings and dealing with the public begins.
+  From February 2027 the focus moves to learning and connecting. From January 2028 it’s letting go and looking inward. From May 2028 it’s love and enjoying life.
 
 ## Saturn and Sade Sati (साढ़े साती · Sade Sati) [sadesati]
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
 Saturn is now in Meena (Pisces), the 4th sign from your Moon. This is Kantaka Shani (Saturn 4th from the Moon, until 23 Feb 2028): home and peace of mind need extra care.
+Saturn steps out from 3 Jun 2027 to 20 Oct 2027, which gives you a rest.
 Your next Sade Sati begins on 12 Dec 2043.
+Jupiter is now in Simha (Leo), the 9th sign from your Moon.
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
-- Sade Sati from 3 Nov 2014 to 17 Jan 2023 (rising from 3 Nov 2014, peak from 26 Jan 2017, setting from 24 Jan 2020)
-- Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043, peak from 8 Dec 2046, setting from 6 Mar 2049)
-- Sade Sati from 5 Feb 2073 to 7 Jan 2082 (rising from 5 Feb 2073, peak from 16 Jan 2076, setting from 15 Jan 2079)
-Plain: Saturn’s testing years
-  Until February 2028, Saturn puts pressure on home and peace of mind, so give both extra care.
-  Your next seven-and-a-half-year testing stretch begins in December 2043.
-  Saturn rewards honest work, patience and helping others, so lean on those when things feel heavy.
+- Sade Sati from 3 Nov 2014 to 17 Jan 2023 (rising from 3 Nov 2014; middle from 26 Jan 2017; setting from 24 Jan 2020); Saturn steps out from 29 Apr 2022 to 12 Jul 2022
+- Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043; middle from 8 Dec 2046; setting from 6 Mar 2049); Saturn steps out from 23 Jun 2044 to 30 Aug 2044
+- Sade Sati from 5 Feb 2073 to 7 Jan 2082 (rising from 5 Feb 2073; middle from 16 Jan 2076; setting from 15 Jan 2079); Saturn steps out from 31 Mar 2073 to 23 Oct 2073 and 12 Apr 2081 to 3 Aug 2081
+Plain: Saturn’s slower years
+  Until February 2028, Saturn asks for more care at home. Give your family and your rest more time.
+  There’s a rest from June 2027 to October 2027.
+  Your next seven and a half slower years run from December 2043 to February 2052. There’s a rest from June 2044 to August 2044.
 
 ## Birth panchang: the five limbs of your birth day (जन्म पञ्चाङ्ग · Panchang) [panchang]
 The panchang (five limbs) is the Indian almanac of the moment. Each limb of your birth time adds a quality.
@@ -3457,7 +3459,7 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 Plain: Simple things that may help
   Traditional remedies are simple: a short prayer, a weekly day, a colour and giving to others. Yours are picked to support confidence, patience, wisdom and feelings.
   For example, on Sundays you could wear red, copper or gold, and give wheat, or a helping hand to older people. This is for that one day, and separate from your lucky colours.
-  This app doesn’t recommend buying gemstones. Kindness, steady habits and giving come first.
+  This app doesn’t recommend buying gemstones, and nothing here needs paying for. No reading decides your life. For any health worry, see a doctor.
 
 # western
 Headline: Sun in Pisces and Moon in Sagittarius or Capricorn. Strongest element: Water.

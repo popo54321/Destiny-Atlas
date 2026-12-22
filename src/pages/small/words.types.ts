@@ -27,25 +27,8 @@ export interface SmallWords {
     noTime: string
     ending: string
   }
-  maya: {
-    title: string
-    note: string
-    /** What the day's name means comes first; the number and name follow in small type. */
-    head: (sign: string) => string
-    name: (number: number, name: string) => string
-    names: (kiche: string, yucatec: string) => string
-    day: string
-    born: string
-    next: (date: string) => string
-    /** Today is the person's own Maya day. */
-    todayIsYours: (today: string, next: string) => string
-    today: (number: number, name: string) => string
-    newRound: (date: string) => string
-    newRoundToday: (next: string) => string
-    respectTitle: string
-    respect: readonly string[]
-    count: string
-  }
+  /** What the list of small arts needs of the three Maya cards. Everything else is in mayaWords.ts, fetched with them. */
+  maya: Record<'title' | 'note' | 'todayTitle' | 'todayNote' | 'yearTitle' | 'yearNote', string>
   book: {
     title: string
     note: string

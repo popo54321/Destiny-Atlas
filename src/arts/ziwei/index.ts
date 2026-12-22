@@ -22,7 +22,7 @@ export const ziwei: ArtModule = {
   goodDays: ziweiDay,
   goodDaysMethod: ziweiMethod,
   goodDaysFocus: purposeFocus,
-  match: { names: ziweiMatchNames, read: (a, b, purpose, { lang }) => ziweiMatch(a, b, purpose, lang), skip: 'needsTime' },
+  match: { names: ziweiMatchNames, read: (a, b, purpose, { lang, today }) => ziweiMatch(a, b, purpose, lang, today), skip: 'needsTime' },
   export: ziweiExport,
   exportSize: { perDay: 190, profile: 1200, msPerDay: 0.11 },
   yearAhead: { month: yearMonth, keyDates: yearEvents },

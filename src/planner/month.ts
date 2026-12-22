@@ -13,7 +13,7 @@ import { getCalendar, type CalendarDay } from '../core/almanac/index.ts'
 import { almanacFor } from '../core/almanac/almanac.ts'
 import type { TenGod } from '../core/ganzhi/index.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
-import { assessPillar, type Verdict } from '../arts/bazi/flow.ts'
+import { meetPillar, type Verdict } from '../arts/bazi/flow.ts'
 import { baziDay } from '../arts/bazi/lucky.ts'
 import type { Swatch } from '../lucky/lucky.ts'
 
@@ -68,7 +68,7 @@ function linksOf(rels: { type: string; with: string[] }[]): PlanLink[] {
 /** One day for the person. */
 export function planDay(d: CalendarDay, person: GdPerson): PlanDay {
   const [year, month, day] = d.date.split('-').map(Number)
-  const f = assessPillar(d.day.stem, d.day.branch, person.pillars, person.strength)
+  const f = meetPillar(d.day.stem, d.day.branch, person.pillars, person.strength)
   const a = almanacFor(year, month, day)
   const colours = baziDay({ year, month, day }, 0, person)?.rows[0]?.colours ?? []
   return {

@@ -6,7 +6,8 @@ import { familyInfo } from '../../systems/groups.ts'
 import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
 import { systemText } from '../../systems/systems.ts'
 import { FIRST_NINE } from '../../arts/base.ts'
-import { HAS_LATER_ARTS, getLensState, isWide, lensArts, lensCultures, mixParts, wholeFamily, type CultureFilter, type Lens } from './lens.ts'
+import { getFollowed } from './customs.ts'
+import { HAS_LATER_ARTS, getLensState, isWide, lensArts, lensCultures, mixParts, shownOrigins, wholeFamily, type CultureFilter, type Lens } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
 
 /** A culture's or any other people's name in the reader's language. */
@@ -46,10 +47,18 @@ export function lensLabel(lens: Lens, lang: Lang): string {
   return systemText(id as ArtId, lang).name
 }
 
-/** The "mine" option of a page's culture filter, when the choice holds several cultures; else none. */
+/** What "mine" is called on a page: the choice, with the peoples followed for their customs ("Thai + Turkish", "Thai + 3 more"). */
+export function mineLabel(lang: Lang, lens: Lens = getLensState().lens): string {
+  const more = getFollowed().filter((o) => !(lensCultures(lens) as readonly OriginId[]).includes(o))
+  if (!more.length) return lensLabel(lens, lang)
+  const names = [lensLabel(lens, lang), ...more.map((o) => cultureName(o, lang))]
+  return names.length > 3 ? pick(LENS_WORDS, lang).andMore(names[0], names.length - 1) : names.join(' + ')
+}
+
+/** The "mine" option of a page's culture filter, when it holds several peoples; else none. */
 export const mineOption = (lang: Lang, lens: Lens = getLensState().lens): { id: 'mine'; label: string }[] =>
-  !isWide(lens) && lensCultures(lens).length > 1 ? [{ id: 'mine', label: lensLabel(lens, lang) }] : []
+  !isWide(lens) && shownOrigins(lens).length > 1 ? [{ id: 'mine', label: mineLabel(lang, lens) }] : []
 
 /** What a page's culture filter is called in the line beside "Adjust"; null when it is off. */
 export const filterLabel = <T extends string>(f: CultureFilter<T>, names: Record<T, string>, lang: Lang, lens: Lens = getLensState().lens): string | null =>
-  f === null ? null : f === 'mine' ? lensLabel(lens, lang) : names[f as T]
+  f === null ? null : f === 'mine' ? mineLabel(lang, lens) : names[f as T]

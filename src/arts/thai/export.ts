@@ -7,11 +7,16 @@ import { isoOf, todayIso } from '../../core/time/index.ts'
 import { DAY_PLANET_EN, DAY_PLANET_TH, S, lunarEn, thaiChart, type ThaiChart } from './thai.ts'
 import { thaiReading, thaiText } from './reading.ts'
 import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
+import { northernDay } from './northernDays.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { isanDay } from './isanDays.ts'
 import { boxOf, type Mark } from './ubakong.ts'
 import { taksaFeel, thaiMonth, thaiTime, yamAttakan, type ThaiDay } from './thaiDays.ts'
 
+const northField = (date: ThaiDay['date']) => {
+  const n = northernDay(date)
+  return `month ${n.month}${n.free ? ', วันเสีย' : n.newYear ? ', วันพญาวัน (northern New Year, a good day)' : ''}`
+}
 const ISAN_EXPORT = { chom: 'วันจม, no celebrations', fu: 'วันฟู, good for celebrations', none: '-' }
 /** The day lines' fields. */
 const FIELDS = 'date weekday | day planet | Thai lunar date | วันพระ | กาลโยค | lucky ดิถี | bans on auspicious ceremonies | bad ดิถี names | ดิถีอัคนิโรธ | Moon ฤกษ์ from (Thai time) | the weekday in your ทักษา | ยามอัฐกาล watches good for you'
@@ -28,7 +33,7 @@ const ymd = (d: { year: number; month: number; day: number }) => isoOf(d)
 export const thaiExport: ArtExport = {
   id: 'thai',
   title: 'Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย',
-  school: () => `Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.${getThaiRegion() === 'isan' ? ' The reader follows Isan customs, so วันจม and วันฟู by the Isan books (ตำราอีสาน; other calendars use the same names for other days) count for weddings, new homes, opening a business and ordination.' : ''}`,
+  school: () => `Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.${getThaiRegion() === 'isan' ? ' The reader follows Isan customs, so วันจม and วันฟู by the Isan books (ตำราอีสาน; other calendars use the same names for other days) count for weddings, new homes, opening a business and ordination.' : getThaiRegion() === 'chiangmai' ? ' The reader follows northern Thai (Lanna) customs, so วันเสีย (days the northern calendar keeps free of celebrations, by the Chiang Mai month count) rule a day out for weddings, new homes, opening a business, a new car, ordination and other celebrations, and Chiang Mai’s wedding days (วันหัวเรียงหมอน) count for weddings.' : ''}`,
   timing: () => 'The Thai calendar always runs on Thai time (UTC+07:00), whatever place is chosen. Moon ฤกษ์ change times are Thai time; ยามอัฐกาล watches are 1½ hours from 06:00 (day) and 18:00 (night).',
   profile: (p, today) => thaiText(th(p, today), p.name),
   reading: (p, today) => thaiReading(th(p, today)),
@@ -73,11 +78,11 @@ export const thaiExport: ArtExport = {
     return out
   },
   get dayFields() {
-    return `${FIELDS}${getThaiRegion() === 'isan' ? ' | Isan day (วันจม: no celebrations; วันฟู: good for them)' : ''}`
+    return `${FIELDS}${getThaiRegion() === 'isan' ? ' | Isan day (วันจม: no celebrations; วันฟู: good for them)' : getThaiRegion() === 'chiangmai' ? ' | Northern month, and วันเสีย when northern custom keeps the day free of celebrations' : ''}`
   },
   days: (ctx) => {
     const planet = th(ctx.person, ctx.today).weekday.planet
-    const isanOn = getThaiRegion() === 'isan'
+    const region = getThaiRegion()
     const all: Map<string, ThaiDay> = byMonths(ctx, thaiMonth, (x) => x.iso)
     return ctx.days.map((d) => {
       const x = all.get(d.iso)
@@ -101,7 +106,7 @@ export const thaiExport: ArtExport = {
         list(nak, '; '),
         `${mine.place} ${TAKSA_TEXT[mine.place].en} (${mine.feel})`,
         list(yams, '; '),
-        ...(isanOn ? [ISAN_EXPORT[isanDay(x.date) ?? 'none']] : []),
+        ...(region === 'isan' ? [ISAN_EXPORT[isanDay(x.date) ?? 'none']] : region === 'chiangmai' ? [northField(x.date)] : []),
       ].join(' | ')
     })
   },

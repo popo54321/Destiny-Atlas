@@ -1,0 +1,27 @@
+/* Rahu, Saturn and Jupiter changing sign (ROADMAP J77). Shared colour tokens only; buttons at least 44 px tall. */
+.moves-page { overflow-wrap: anywhere; }
+.moves-page .btn, .moves-page .person-chip, .adjust-sheet .moves-signs .person-chip { min-height: 2.75rem; }
+.moves-page h4 { margin: 0.9rem 0 0.3rem; }
+.moves-next { border: 2px solid var(--moo-gold); }
+.moves-next p { margin: 0.4rem 0 0; }
+.moves-lead { font-family: var(--display); font-size: 1.35rem; color: var(--heading); }
+.moves-count { display: inline-block; padding: 0.05rem 0.65rem; border-radius: 999px; background: var(--moo-gold); color: #4a3405; font-weight: 600; }
+.moves-now, .moves-list { list-style: none; margin: 0; padding: 0; }
+.moves-now li { padding: 0.35rem 0; border-top: 1px dashed var(--moo-pink-mid); }
+.moves-own { padding: 0.2rem 0 0.8rem; border-top: 1px dashed var(--moo-pink-mid); }
+.moves-own p, .moves-list p { margin: 0.3rem 0 0; }
+.moves-part { font-weight: 600; }
+.moves-then { margin-top: 0.6rem; padding-left: 0.7rem; border-left: 3px solid var(--moo-pink-mid); }
+.moves-mark { display: inline-block; padding: 0.05rem 0.6rem; border-radius: 999px; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; background: var(--moo-gold-soft); color: #5a4100; }
+.moves-mark.good { background: var(--moo-green-soft); color: #1f5a37; }
+.moves-mark.care { background: var(--moo-pink); color: #7a1f2b; }
+.moves-list li { margin: 0; padding: 0.6rem 0; border-top: 1px dashed var(--moo-pink-mid); }
+.moves-signs { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); }
+.moves-both { width: 100%; border-collapse: collapse; }
+.moves-both th, .moves-both td { padding: 0.45rem 0.3rem; border-top: 1px dashed var(--moo-pink-mid); text-align: left; vertical-align: top; }
+.moves-both tbody th { font-weight: 400; }
+.moves-both td { font-weight: 600; white-space: nowrap; }
+.moves-page .shelf-part > .fold { margin-top: 0.6rem; }
+.moves-page .shelf-notice .btn { margin-top: 0.4rem; }
+.moves-go { display: grid; gap: 0.5rem; max-width: 24rem; margin-top: 0.7rem; }
+.moves-go .btn { width: 100%; }

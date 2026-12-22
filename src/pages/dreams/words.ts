@@ -17,7 +17,7 @@ const EN: DreamsWords = {
     thai: 'Thai dream books (ตำราทำนายฝัน): what each dream means, and lucky numbers people use for the lottery. Different books and websites give different numbers, so the page names where each set comes from.',
     chinese: 'The Duke of Zhou’s dream book (周公解夢), China’s best-known dream book. It is a list of short lines, each a dream and what it brings. The book is named after the Duke of Zhou, who lived about 3,000 years ago, but it was written down much later.',
     western: 'Ten Thousand Dreams Interpreted by Gustavus Hindman Miller, published in the United States in 1901, the best-known Western dream dictionary. It is often gloomy, so the page gives its meaning in milder words.',
-    others: 'Some dreams also show what people say in Korea and Japan, and in the Agni Purana, an old Hindu book. Each names the page it was read on.',
+    others: 'Some dreams also show what people say in Korea and Japan, and in the Agni Purana, an old Hindu book. From further away come a Greek book about 1,800 years old, Assyrian clay tablets, and sayings collected from Canada to Zambia. Each says where and when it was written down.',
   },
   timingTitle: 'Does the time of night matter?',
   timingNote: 'Thai dream books say it does. This is what they say:',

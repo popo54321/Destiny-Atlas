@@ -1652,3 +1652,160 @@ Rules 4 and 7 of `docs/world-2026/core/korean.md`. All in `src/arts/saju/`, word
 - **Couples:** `couple.ts` and `coupleWords.ts`. `ArtMatch.now` (`MatchNow` in `src/match/types.ts`) is a words-only section, like `years`: no score, topic or advice reads it. It shows each person's square on the year board, a line of advice by the two kinds of year (`CYCLE_KIND`; a hit from `hits.ts` turns a good year into one for care), and the directions good for both. The coming year is added when 立春 is under 60 days away. The advice lines are our own. Tilt against tilt is left out: no source was read.
 - **For J92:** 鬼宿日 is now called "28-day lucky day" / "วันดีรอบ 28 วัน" in the calendar and as the term in Good days, so Sukuyō's own 鬼宿 (27 lodges, restarting each lunar month) can use another name. Its key in `MARKS` is unchanged. `MatchNow` can hold a Sukuyō pair's words too.
 - 仏滅 is glossed "butsumetsu" in English, no longer "Buddha's death".
+
+## The rest of the world, and customs without a fortune art (J100, added 22 December 2026)
+
+**To add an entry (J101 to J106), write one file:** `src/sections/<topic>/world/<name>.ts`, such as `festivals/world/africa.ts`, one per region or job. Its default export holds the lists it fills; the list names and types are in the topic's `world.ts`:
+
+| Folder | Lists | Each entry needs |
+|---|---|---|
+| `festivals` | `festivals` | a `Festival` with `origins`, its own `firstTime`, and `dates: (year) => FestivalDate[]` |
+| `pray` | `places` | a `Place` with `origins`; `search` for other names |
+| `charms` | `charms`, `stones` | `origins` |
+| `signs` | `signs`, `readings`, `undo` | a reading of a sign the app has: `{ sign: 'black-cat', tradition, tone, meaning, sources }`; `search` on a new sign |
+| `house` | `tips` | `tradition` |
+| `dreams` | `readings`, `customs` | `{ dream: 'snake', tradition, says, sources }` |
+
+```ts
+import type { WorldFestivals } from '../world.ts'
+export default { festivals: [ /* … */ ] } satisfies Partial<WorldFestivals>
+```
+
+No list, registry, words file, `RULES` or `FIRST_TIME` needs an edit: every file in the folder is found by itself, and filters, folds, "Customs only", Today and reminders follow. Entries of one of the first six peoples (Korea's rice cooker, India's milk) go in the topic's own files, not here. A new kind of list needs a line in the topic's `world.ts` and in the handle in `sections/world.ts`.
+
+**A topic with no `world.ts` yet** (`birth`, `chants`, `names`, `compass`: J105 and J106). Copy `house/world.ts`, and in the topic's own folder make its handle, `worldOf<WorldX>('birth', { … })` from `sections/world.ts`. A list named after a tab (`birthday`, `vows`) is counted under that tab in "Customs only". The page then uses `useWorld(HANDLE)`, `sortWorld` or `restOf` (`shared/lens/useWorld.ts`), and `<WorldFold>` with `useFolds()` (`pages/shelf/`). Give `ShelfDetail` `origins` for the "Always show … customs" button. A topic that says the same in a part of its own can use `<WorldFold>` alone.
+
+**A people.** About 105 are in `ORIGINS` already, taken from the research, so most entries need no edit. A missing one is one id and one line in `systems/regions.ts`; put it beside its region's others. One without an entry shows nowhere. Check the Thai name before first use: they were written from the research and general knowledge, not checked by a reader of each language.
+
+**How a list is sorted.** With a filter on, matches show, the topic's own first. With none, everything shows as before and only followed peoples' entries join it, at the top. Everything else is in the fold, with any entry of the topic's own list that belongs to none of the first six and isn't showing (the blue eye bead for a Thai reader). A western choice shows Lithuanian or Irish entries in its lists (`withCultures`). World files load after the page has drawn. A search looks through them too, and opens the fold when nothing else matches.
+
+**Following** is `bazi.customs.v1`, a list of peoples (`shared/lens/customs.ts`), any of the first six too. `shownOrigins()` is the choice's cultures plus the followed peoples: ask it for customs, and `lensCultures` or `lensArts` for readings.
+
+**Who is told of a festival** (Today, Home, the Calendar, reminders): `toldWith` in `regions.ts`. A festival of a new people comes only to someone who follows that people or has ticked it as a culture. `withCultures: ['western']` puts it in the look-up list, never in a notice, so nobody on Western or Everything gets new ones. A culture beyond the first six named in `withCultures` (Java and Bali in J61) does count. The world file is fetched for these only when `needsWorld(shownOrigins())`; code of your own that calls `holyDaysOn` or `planNotices` must `await loadToldFestivals(...)` first.
+
+**Festival dates (J101).** `dates` returns exact days only, and `[]` for a year whose date isn't announced: then it reaches no notice, calendar file or list. A festival kept "about this time of year" has no place on the page yet, because the list is made from dates; J101 has to add that, in `FestivalsPage.tsx` and `list.ts`.
+
+**Also for the next jobs.** J102: a new country still needs its lines in `pray/types.ts`, `pages/pray/search.ts` and both words files until the country table comes, and the 14 places of no tradition (Shwedagon and others) still have no `origins`, so they aren't in the fold. J103: Charms has no search box. J104: moles have no world list. The season card on Home follows the choice only, not followed peoples.
+
+**Tests:** `sections/world.test.ts` checks every world entry by itself (both languages, a source with a link, a people beyond the first six, no id used twice). `pages/world.test.tsx` uses pretend entries for the rules above. `shown.test.ts` is unchanged.
+
+## Indian readings that belong to one person (J94, added 22 December 2026)
+
+Rules and sources: `docs/world-2026/core/vedic.md`, 5.4 to 5.7. All in `src/arts/vedic/`. No new page, setting or stored key.
+
+- **`ashtakavarga.ts`**: Parashara's tables of points (BPHS 66). `pointsOf(c, planet)` gives 0 to 8 for each sign, `pointsByHouse` the totals. Without a rising sign both are `null` and nothing about points is said. `weightOf`: 0 to 3 heavy, 4 even, 5 to 8 light; that cut is present-day practice, and no old text gives one. About 58 in 100 signs come out heavy for Saturn, so never write "heavier than for most people".
+- **`saturn.ts`**: `saturnFacts` is what both the detail and the plain text read. The part of Sade Sati is taken from where Saturn stands now, not from the part's dates, because parts overlap when Saturn steps back. `SaturnPhase.breaks` holds the pauses when Saturn leaves the signs for a while.
+- **Year ahead** (`levelAt` in `yearAhead.ts`): the house from the Moon speaks first and the points move it one step at most. The month still changes only when Jupiter and Saturn agree, and the dasha leads. A Saturn stretch is marked hard only when its points are heavy (or unknown), otherwise mixed. New dates: a pause and its end, and Rahu and Ketu changing sign (neutral, no good or bad mark).
+- **`rarity.ts`**: `SHARE` holds measured shares of births. If you change a rule in `findYogas`, measure again: `personal.test.ts` checks 3,000 births against the table and fails when it is more than 3 points out. `headlineYogas` picks at most two: clear ones, rarest first, one of each kind. Weakened ones stay in the details. A raja or dhana yoga whose planets have no major period before 80 isn't told in the short reading.
+- **The yogakaraka is no longer in `findYogas`.** `yogakaraka(c)` gives it, `VedicExtras.helper` carries it, and "How you come across" tells it, since half of all births have one. `Yoga.planets` is new and required.
+- **Kaal Sarp** is `present` or `absent`. The status `partial` is gone from `DoshaStatus`.
+- **`border.ts`**: `borders(c)` works the chart out again five minutes earlier and later. The rising sign or birth star changes for about 9 births in 100 and is said at the top and by the main chart. The marriage (D9) or career chart (D10) changes for about 95 in 100, so that is one small line under the drawings and in their own detail. `clockTwice` spots a time that came round twice when clocks went back.
+- **Plain text**: what everyone got the same is now one line at the end (`plain.remedies.end`). `systems/subjects.ts` takes the plain sentences by position, so keep the order in `love`, `work` and `health`.
+
+## Old European beliefs (J62, added 22 December 2026)
+
+Research: `docs/world-2026/arts/moonbook/`. `sources.md` corrects the other files and is followed: December's dates are 12 and 15, day 25 is a good day and reads "careful in how they live", day 15 suits giving up a bad habit.
+
+- **Where:** sums in `src/sections/small/moonBook.ts`; the 30 days in `moonBookText.ts`; Lithuania, Latvia and Hesiod in `oldEuropeText.ts`; all five cards in `src/pages/small/OldEurope.tsx`, their words in `oldEuropeWords.ts`. Entries at the end of `SMALL_ARTS`: `moon-book`, `moon-baltic` (birth), `moon-book-today`, `greek-days`, `unlucky-dates` (today).
+- **The day of the moon** (`moonDay`) comes from the 1582 European moon table, not the sky. It is usually a day or two behind Thai and Chinese dates, so no other page may use it; a test checks that. In text call it "the old European moon count" / "รอบพระจันทร์ ตามวิธีนับของยุโรปสมัยก่อน", never ขึ้น, แรม or ค่ำ. The table was the church's; the app doesn't say so (Po's rule), only the source paper's own page does.
+- **Birth:** the number changes at the birth place's sunset (18:00 by the clock with no place). With no birth time, or within 15 minutes of sunset, a button swaps to the number next door. The Bazi and Thai day-start settings don't apply.
+- **Today** is the reader's own date (J74). The card always shows the date's daytime number and says what it becomes at sunset, so it needs no place.
+- **Phase at birth** is the real Moon. Full is 168 to 192 degrees, narrower than the Western reading's. If it changed within about six hours, or that day with no birth time, both lines show.
+- **Rules for the text:** never show good, quiet or mixed on a birth card. Never list the 30 birth lines together. Day 5 has no kind line in any book, so its line says what the day is for; don't point that out. Hesiod shows on a birth only for days 9, 10, 14 and 20. No reminder for the unlucky dates, and none on a birth card.
+- With Western or everything chosen, Readings can show small arts of `withCultures: ['western']`: Western alone now shows the first two birth cards there. Everything still shows the seven numbers and the Maya day.
+
+## Northern Thai days (J57, added 22 December 2026)
+
+Research: `docs/world-2026/arts/lanna/`. `sources.md` corrects `rules.md`; the words are from `culture.md`.
+
+- **`src/arts/thai/northernDays.ts`** holds the tables, the words and `countNorth`. The setting is `src/shared/thaiRegion/` with the value `chiangmai`. The setting works as for Isan: one region at a time, no key means off.
+- **Purposes:** by their own id, never through `base`. A free day is `block` for `NORTH_COUNTS`; `NORTH_TELLS` get a note only. The wedding list gives +2, or 0 when ดิถีเรียงหมอน has already given its 2. These numbers are our choice.
+- **`HELD_BY_WEEKDAY` and `HELD_BY_MONTH`** are days on which Chiang Mai's calendar leaves its wedding mark off for grim reasons. They only hold a suggestion back. Never show them, their names or the reason.
+- **วันพญาวัน** (the first day of a new จ.ศ.) is never a free day. It is worked out, not fixed at 16 April.
+- **Off shows nothing about วันเสีย on a day**, as for Isan; `lanna/fit.md` planned a grey line for everyone who reads Thai. The fold under the best days asks about the region instead. To add the line later, return a `north` note from `thaiDay` when the region is null.
+- **The cremation note** (`cremationNote`, kind `cremation`) is for the purpose `cremation` alone, with the region off or north. It has no score and gives no reason. `TodayArt` and both calendar files filter it out; any new place that draws `ArtDay.notes` must too.
+- **Tai Lue and Tai Khuen count:** waits. It is one month lower than Chiang Mai's and gives entirely different days, so the setting says these days won't match theirs. Add `tailue` to `REGIONS` and pass the count to `northernDay`; the wedding list and วันเก้ากอง don't move with it.
+- **`REGION_PURPOSES`** (`src/arts/thai/regionDays.ts`) decides where the fold shows. `About` in `RegionChoice.tsx` shows the chosen region in full and, when off, the first paragraph of each.
+- **Once a year**, compare the free days with the new Lanna calendars of Chiang Mai University and RMUTL.
+
+## Zi Wei: two charts for a birth on a border, and couples (J85, added 22 December 2026)
+
+Research: `docs/world-2026/core/ziwei-fengshui.md`, rules 8 and 9.
+
+**Births on a border**
+- **`src/chart/engine/border.ts`** is shared by every art that counts in two-hour slots. `hourBorder(chart)` gives the other possible slot when the counted time is within 15 minutes of an odd hour, or when the sun and the clock (summer time taken off) fall in two slots. `isLateNight` is 23:00 to midnight. No words in it.
+- **For J82 (Bazi):** use `hourBorder(chart)` and `isLateNight(chart.usedLocalTime)`. `HourBorder.other` is a time in the other slot. The hour before and after a solar term (節) is not in the file yet, since only Bazi needs it.
+- **The choice** is `borderPick` in the person's form (optional; old files have none): `hour`, `night`, `leap`, and `at`, the birth it was made for (`bornAt`). `formToInput` drops it when date, time or place no longer match, so nothing else needs to clear it. `chooseChart` in `people.ts` saves it, for a locked person too, because the birth details stay as they are. It goes into the saved people file.
+- **`ziweiChart(bazi)`** reads the choice from `chart.input.borderPick`, so Today, Good days, the calendar, Year ahead, exports and Compatibility all follow. Always go through `ziweiChart`; never take Zi Wei's hour from `usedLocalTime`. Bazi and Saju ignore the choice. If J82 lets Bazi follow it, change the last line of the box (`follows` in `borderWords`).
+- **`ziweiBorders`** (`borders.ts`) lists the borders with both charts, the earlier first. A pair nobody could tell apart is left out. Someone can be on two borders; the second is asked about the hour they have now.
+- **`Borders.tsx`** draws the folds above the reading. It needs `personId`; without one nothing shows.
+- With the research's rule, about 35% of random Bangkok births get the fold: 17% because the sun and the clock differ, 14% within 15 minutes, 3% before midnight, 3% in a leap month. `NEAR_MINUTES` is the setting to lower if that is too many.
+
+**Couples**
+- **`couple.ts`** has the facts, `coupleWords.ts` / `.th.ts` the words. `ziweiMatch` takes `today` as its last argument.
+- **Shared main stars** in the Life box and the box for the bond (`bondBox`) give 3, 5 or 7 points, under the 10 that a birth 化祿 can give. An empty box borrows from the one opposite. The points and the choice of one box for each bond are our own. The older of a parent and child is taken as the parent.
+- **`ArtMatch.lives`** holds the two ten-year stretches and the other school's palace flights. Like `years`, it is not a `MatchPoint`: no score, topic or advice sees it. Rule 8 would allow flights a few points, but rule 11 says they must not feed any score, so they don't.
+- Nothing here may tell two people to part, stay or put up with things. `couple.test.ts` checks every bond in both languages.
+
+## The larger Maya day count (J63, added 22 December 2026)
+
+Research: `docs/world-2026/arts/maya/`. Where the files differ, `sources.md` and `culture.md` win over `rules.md` and `fit.md`.
+
+**Three entries in `SMALL_ARTS`:** `maya` (the old one, its id unchanged), `maya-today` and `maya-year`. The last two need no birth details, so they take no props. They stand after `korean`, because the first three entries are fixed for Readings and Year ahead. With everything chosen, Year ahead shows `maya-year` as its second small art.
+
+**Sums:** `src/sections/small/tzolkin.ts` has the day, `mayaYear` (365 days, no leap day) and `bornAfterDark`. The main day always changes at midnight; `bornAfterDark` only adds a note naming the next day. `mayaDays.ts` has the finder (`PURPOSES`, `daysFor`, `proposalDays`) and the days everyone keeps (`specialDay`, `specialsAhead`).
+
+**Texts:** `tzolkinText.ts` is the Zunil list. `mayaText.ts` has the numbers, the other two accounts, the subjects and the four years. A day with no sourced line for a subject has none, and the card leaves the subject out: don't fill gaps. `mayaWords.ts` (in `src/pages/small/`) has the cards' own words and is fetched with them; only titles and notes are in `words.ts`.
+
+**Watch for:**
+- The finder lists dates only: no grade, no "avoid", no link to the reader's birth day. Nothing for legal matters, haircuts, treatment, moving or cars.
+- Proposals leave out Kame (its reason can't be printed). "Low" for B'atz' is 1 to 3. The 40-day wedding belongs to Momostenango; E is Zunil's and has no wedding day.
+- Don't use Tedlock's scan as a link. The source list links to the book at its publisher.
+- 2012 and named modern counts are left out of every text, and `mayaCards.test.tsx` checks it. In Thai write ชาวมายา, never มายา alone.
+- `ORIGINS.maya` is now ชาวมายา in Thai.
+- Take out "no Maya reader has checked this page yet" only when one has.
+
+## Rahu, Saturn and Jupiter changing sign (J77, added 22 December 2026)
+
+- **Page:** `src/pages/moves/MovesPage.tsx`, tab `moves` in the `birth` section, under More after Your birthday. Pages import from `src/arts/planetMoves.ts`, never from inside `arts/thai/`.
+- **Dates:** `movesBetween` in `src/arts/thai/moves.ts`, from suriyayatra. It reads one place a day and calls `ingresses` only round a change (about 50 ms for five years, against 200 ms); a test holds it equal to `ingresses` for 2000 to 2040. Times are Thai clock time; the library's own are 18 minutes behind (UTC+06:42).
+- **Checked against** hora.in.th's three pages: every date from 2025 to 2030, to the minute, except 16 April 2029. Jupiter crosses the line three times that afternoon (14:14, 15:29, 16:20 Thai time); hora.in.th prints the first, the library's rule gives the last.
+- **The other calendar:** `lahiriMoves` uses `siderealLon` from the Vedic art. `pairMoves` puts the two together when they are less than 60 days apart. Saturn in พ.ศ. 2570 has no Thai move and two Lahiri ones.
+- **Meanings:** `MOVE_TEXT` in `src/arts/thai/movesText.ts`, 12 parts for each planet, from `docs/world-2026/core/thai.md` part 6 rule 4. The verse's lines on death, illness and fire stay out, in Details too. Some actions ("ask your boss") are our own plain advice for that part of life.
+- **Counted from the rising sign only.** Never from the Sun's sign or birth month. With no birth time nothing is shown as the person's own; they can pick a rising sign. A birth within ten minutes of the next sign gets a warning and a button to see that one.
+- **Year of life** (`yearRole`): when the planet is กาลกิณีจร, a good part becomes "some of each", and part 12 is eased; ศรีจร in part 12 adds that something lost may come back. `isStrong` adds a line for อุจ and มหาจักร.
+- **Home:** a `Season` can now have `move` (`season.ts`), and `MoveSeason.tsx` draws it. Shown when Thai is in "What to see". The nearer day still wins, so Jupiter's move of 9 February 2027 takes the card from Chinese New Year from 8 February for about a week.
+- **For J78:** "Why other sites differ" for the chart can reuse the words in `MOVES_WORDS.why`. The Year ahead months still tell slow planets in their old way.
+
+## Bazi: the helping element and the years (J81, added 22 December 2026)
+
+Research: `docs/world-2026/core/bazi.md`, section 10, jobs 2 and 3. The books give the order of the steps. The numbers are our own settings and stand as constants at the top of each file.
+
+**The helping element.** `helpingElement` in `src/arts/bazi/helping.ts`, kept on every chart as `analysis.help`. It has the same fields as the old `analysis.strength` and more: `roots`, `settledBy`, `chart` (`ordinary`, `follow`, `self`), `climate`, `other` (the second way to read the chart) and `before` (the first element by points alone, which the app gave until J81).
+- **Bazi and every shared page read `analysis.help`. Only Korean Saju reads `analysis.strength`**, which is still the points alone, and only Saju calls `assessPillar`. `helping.test.ts` fails if another file does either. So changes to Bazi can't move Saju.
+- Points between 40% and 60%: roots decide. From 3 strong, under 2 weak, in between the season. A birth month that feeds the Day Master counts as a strong root. That is our addition: without it, 甲申 丙子 乙酉 丙戌 (滴天髓闡微) would be called weak and sent more Water in midwinter.
+- A follow chart leads with its strongest side only when nothing supports it and the birth hour is known. One helper or a hidden root gives `other`, and the ordinary reading stays first. When money, rank and output are within 10 points, the one in season leads, or else money, then rank (從象, 從勢). Output charts take output then money, and support harms them most (順局). `self` charts go against both rank and money (從旺). These three details were read in 滴天髓闡微 on Wikisource on 22 December 2026; the report did not have them.
+- Winter and summer: Fire or Water goes first when it is among the first two stems of `climate.ts` and has under 20 points. With 20 or more it stays helpful but doesn't lead. It is never on the list to go easy on. The helper that would put it out comes last.
+- `favourable` and `unfavourable` no longer cover all five elements for a chart that follows: one can be neutral. The first two favourable elements are the colours. The other way's colours stand in the card's note, never in `rows`, because the wallpaper and the reminders take every row as the person's own.
+- J70's `sidesThatHelp` works on the new list without a change.
+
+**Years.** In `flow.ts`: `meetPillar` for a ten-year stretch or a day, `meetYear` for a year (7 parts the year, 3 parts its ten years, which count as a fifth pillar), `meetMonth` for a month (7 to 3 with its year), `nextGoodYear` for the next good one. J83 should build on `meetYear`. A clash counts by what it hits, and half when a 六合 or a full frame holds either side (`eased`). `behind` says when the ten years (or, for a month, the year) moved the verdict, so that the text doesn't promise more than the badge. `turns` and `repeats` say when a year clashes with its ten years or has the same pillar. A new caller must pass `chart.luck.pillars`, or the year is read alone.
+- Good days and the Chinese calendar use `meetPillar` for the person's part, so some days move a little. The birth-year clash is still J82.
+
+**Telling people.** `HelpChangeNote.tsx` shows once per person, at the top of the Bazi reading and over the lucky colours, to people last saved before 22 December 2026, 18:00 UTC, whose first element changed. The store is `helpChange.ts`. Key `bazi.helpChange.v1` holds the ids that pressed "OK, got it". It can be deleted in a few months; keep the key's name in the list.
+
+**Changes to earlier HANDOVER text:** the J70 section says "with today's strength rules" money costs and rank helps can't happen; now it can. J26 and J37 say strength keeps charge over 窮通寶鑑; in winter and summer it no longer does.
+
+## Dreams and signs from around the world (J104, added 22 December 2026)
+
+**Where.** `sections/dreams/world/` (`europe.ts`, `americas.ts`, `africa-asia.ts`, `shared.ts`) and `sections/signs/world/` (`everyday.ts` new signs and ways to undo, `readings.ts` readings of the app's own signs, `moles.ts`). The books are in one list, `sections/oldBooks.ts`: `from('kentucky', 'boston')` gives a line its sources and its place and time ("Kentucky, 1920 · Boston, 1894"). Only world files import it, so it is fetched with them.
+
+**New lists in the world files.** Dreams: `dreams` (a `WorldDream`: a dream only the rest of the world reads, with `readings`), `shared` (one line on where peoples agree, drawn first in the fold; it may name only peoples that have a reading of that dream) and `notes` (`place: 'timing'` goes under "Does the time of night matter?", `'own'` is a fold of its own). Signs: `moles` (`place` is an id in `moles.ts`). `CountryReading` has `where`, the place and time; give one, so that an old book never reads as what people say today.
+
+**On a dream's page** (`pages/dreams/books.tsx`, `sortBooks`): the chosen cultures' books are open. The rest are in "What other traditions say": the shared line, the first six's books as cards, then one card a region for everyone else, then the pages these come from. With Western chosen, Miller's book is open and the western peoples fold; they open only when Miller has nothing. A followed people's reading is a card of its own. On a sign's page the sources of folded readings stay in the fold too, and "Always show … customs" shows only for a sign of three peoples or fewer (one of seven would have seven buttons).
+
+**A dream or sign that Thailand, China, Japan, Korea, India or Miller has too:** a world entry may not hold a reading of the first six, so say it in the sign's `known` line (see `hare-crosses`), or put the entry in the topic's own files.
+
+**Rules kept.** Nothing about a death, an illness, an accident, blood, war or prison (tests in `sections/dreams/world.test.ts` and `sections/signs/world.test.ts`), nothing that needs a religion to explain it, no lucky number but the one note on Naples that Po allowed. Before adding from the old American and Bolivian lists, know that they also hold lines about race.
+
+**Peoples added to `regions.ts`:** Canadian, Ila, Ekoi, Xhosa, Nahua. No Thai page could be opened to check the Thai names of the last four.

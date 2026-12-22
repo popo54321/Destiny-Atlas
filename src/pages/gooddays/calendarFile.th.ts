@@ -35,7 +35,7 @@ const artLines = (a: ArtDay): string[] => [
   ...(a.best ? [`เวลาดีที่สุด ${withBrackets(a.best)}`] : a.anyTime ? [a.anyTime] : []),
   ...a.reasons.slice(0, MAX_REASONS).map(withBrackets),
   ...a.warnings.slice(0, 1).map((w) => `ข้อควรระวัง ${withBrackets(w)}`),
-  ...(a.notes ?? []).map((n) => n.text),
+  ...(a.notes ?? []).filter((n) => n.kind !== 'cremation').map((n) => n.text),
 ]
 
 const stretch = (s: Stretch) => `${hhmmWrap(s.from)}–${hhmmWrap(s.to)} น.`

@@ -6,6 +6,7 @@ import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { CONTROLS, GENERATES, STEM_INFO, splitGanZhi, type Element } from '../../core/ganzhi/index.ts'
 import type { Tr } from '../../i18n/lang.ts'
 import { generatedBy, sw, type ArtLuck, type LuckRow, type Swatch } from '../../lucky/lucky.ts'
+import type { HelpResult } from './helping.ts'
 import type { StrengthResult } from './strength.ts'
 import type { YMD } from '../../core/time/index.ts'
 
@@ -28,7 +29,7 @@ const controlledBy = (e: Element) => (Object.keys(CONTROLS) as Element[]).find((
 const elRow = (occasion: Tr, el: Element, why: Tr, avoid = false): LuckRow => ({ occasion, colours: ELEMENT_COLOURS[el], numbers: ELEMENT_NUMBERS[el], why, avoid })
 
 /** Lucky colours from the Bazi chart: favourable elements, and the element of each Ten God for its occasion. */
-export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender: 'male' | 'female'): ArtLuck {
+export function chineseLuck(dayMaster: Element, strength: StrengthResult & Partial<Pick<HelpResult, 'chart' | 'climate' | 'other'>>, gender: 'male' | 'female'): ArtLuck {
   const fav = strength.favourable
   const unfav = strength.unfavourable
   const wealth = CONTROLS[dayMaster]
@@ -40,6 +41,9 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
   /** Why an element works against this chart, in the terms the strength call was made on. */
   const against = (el: Element): Tr => {
     const [n, own] = [ELEMENT_NAME[el], ELEMENT_NAME[dayMaster]]
+    // A chart that follows can have an element that neither helps nor harms.
+    if (!unfav.includes(el)) return { en: `${n.en} neither helps nor harms you`, th: `ธาตุ${n.th}ไม่ช่วยและไม่ขวางคุณ` }
+    if (strength.chart === 'follow' || strength.chart === 'self') return { en: `${n.en} pulls against the way your whole chart leans`, th: `ธาตุ${n.th}สวนทางกับทั้งดวงของคุณ` }
     if (strong) {
       // The first element to avoid is what the chart has plenty of; the others feed it or are fed by it.
       const plenty = unfav[0]
@@ -51,6 +55,22 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
     if (el === wealth) return { en: `Handling ${n.en} takes strength from ${light.en}`, th: `การคุมธาตุ${n.th}ต้องดึงแรงจาก${light.th}` }
     return { en: `${n.en} presses on ${light.en}`, th: `ธาตุ${n.th}กด${light.th}` }
   }
+  /** Why the first element comes first, when the season put it there. */
+  const warm = strength.climate?.state === 'first' ? strength.climate : null
+  const bestWhy: Tr = warm
+    ? warm.season === 'cold'
+      ? { en: 'You were born in the cold of winter by the Chinese calendar, so Fire, which warms you, helps you most', th: 'ตามปฏิทินจีนคุณเกิดหน้าหนาว ธาตุไฟให้ความอุ่น จึงช่วยคุณมากที่สุด' }
+      : { en: 'You were born in the heat of summer by the Chinese calendar, so Water, which cools you, helps you most', th: 'ตามปฏิทินจีนคุณเกิดหน้าร้อน ธาตุน้ำให้ความเย็น จึงช่วยคุณมากที่สุด' }
+    : { en: `${ELEMENT_NAME[best].en} is the element that helps you most`, th: `ธาตุ${ELEMENT_NAME[best].th}ช่วยคุณมากที่สุด` }
+  /** The colours of the other way to read a chart that can be read in two, said in the note so that no list takes them for the person's own. */
+  const other = strength.other?.favourable.slice(0, 2) ?? []
+  const names = (k: 'en' | 'th') => other.map((e) => ELEMENT_COLOURS[e].map((c) => c.name[k]))
+  const twoWays: Tr = other.length
+    ? {
+        en: `Your chart can be read in two ways. If these colours don’t suit you, try the other way: ${names('en').map((x) => x.join(', ')).join(', or ')}. `,
+        th: `ดวงคุณดูได้สองทาง ถ้าใช้สีพวกนี้แล้วไม่ถูกกัน ลองอีกทางได้ คือสี${names('th').map((x) => x.join(' ')).join(' หรือ')} `,
+      }
+    : { en: '', th: '' }
   /** An occasion's own element if it helps the chart; otherwise the chart's best element, which has to come first. */
   const occ = (occasion: Tr, el: Element, god: Tr) =>
     fav.includes(el)
@@ -62,8 +82,8 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
   const rows: LuckRow[] = [
     ...fav.slice(0, 2).map((el, i) =>
       elRow(i === 0 ? { en: 'Every day, all-round luck', th: 'ทุกวัน เสริมดวงโดยรวม' } : { en: 'Every day, second choice', th: 'ทุกวัน ตัวเลือกรอง' }, el, {
-        en: i === 0 ? `${ELEMENT_NAME[el].en} is the element that helps you most` : `${ELEMENT_NAME[el].en} also helps you`,
-        th: i === 0 ? `ธาตุ${ELEMENT_NAME[el].th}ช่วยคุณมากที่สุด` : `ธาตุ${ELEMENT_NAME[el].th}ก็ช่วยคุณได้`,
+        en: i === 0 ? bestWhy.en : `${ELEMENT_NAME[el].en} also helps you`,
+        th: i === 0 ? bestWhy.th : `ธาตุ${ELEMENT_NAME[el].th}ก็ช่วยคุณได้`,
       }),
     ),
     occ({ en: 'Money and deals', th: 'การเงินและค้าขาย' }, wealth, { en: 'element for money (財)', th: 'ธาตุการเงิน (財)' }),
@@ -89,8 +109,8 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
     },
     rows,
     note: {
-      en: 'The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.',
-      th: 'แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน',
+      en: twoWays.en + 'The app looks at how strong your own element is, whether your chart leans to one side, and the season you were born in. A Bazi master may weigh these differently. Korean astrology uses the same five elements.',
+      th: twoWays.th + 'แอปดูว่าธาตุประจำตัวแข็งแค่ไหน ดวงหนักไปข้างเดียวไหม และเกิดฤดูอะไร ซินแสอาจชั่งน้ำหนักต่างจากนี้ ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน',
     },
   }
 }

@@ -53,3 +53,12 @@
 
 .lens-only { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
 .lens-only .btn { min-height: 2.75rem; }
+/* Following a people's customs (J100): the buttons on an entry's page, and the folded row in "What to see". */
+/* Under each other they have one width, that of the longest. */
+.lens-follow > div { display: inline-grid; gap: 0.4rem; max-width: 100%; }
+.lens-follow .person-chip { min-height: 2.75rem; }
+.lens-follow p { margin: 0.3rem 0 0; }
+.lens-customs-fold.fold { margin: 0; }
+.lens-customs { display: grid; gap: 0.35rem; margin: 0.6rem 0 0; }
+.lens-customs h5 { margin: 0; font-size: 0.9rem; }
+.lens-customs-fold p { margin: 0; }

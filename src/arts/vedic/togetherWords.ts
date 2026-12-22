@@ -25,7 +25,7 @@ export const VEDIC_TOGETHER_EN: VedicTogetherWords = {
   nakValue: (n) => `${NAKSHATRAS[n]}: ${NAK_PLAIN[n].split('.')[0]}`,
   dasha: 'Your life chapter now (dasha)',
   dashaValue: (maha, antar, end) => maha === antar ? `${PLANET_PLAIN[maha].short} (${maha}). Its opening part runs until ${fmtDate(end)}` : `${PLANET_PLAIN[maha].short} (${maha}); until ${fmtDate(end)}, also ${PLANET_PLAIN[antar].short} (${antar})`,
-  sadeSati: 'Slow, testing years to pace yourself (Sade Sati)',
+  sadeSati: 'Slower years to pace yourself (Sade Sati)',
   sadeSatiNow: (end) => `now, until ${fmtDate(end)}`,
   sadeSatiNext: (start, end) => `not now; next from ${fmtMonth(start)} to ${fmtMonth(end)}`,
 }

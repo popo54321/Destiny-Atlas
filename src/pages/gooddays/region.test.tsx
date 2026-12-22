@@ -11,6 +11,8 @@ import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import { getThaiRegion, setThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
+import type { ArtDay } from '../../calendar/gooddays/types.ts'
+import TodayArt from '../today/TodayArt.tsx'
 import { askGoodDays } from './handoff.ts'
 import GoodDaysView from './GoodDaysView.tsx'
 
@@ -50,13 +52,12 @@ const tap = (text: string) => act(() => [...box.querySelectorAll('button')].find
 describe('the fold on Good days', () => {
   it('asks, and counts Isan at once when it is chosen', () => {
     goodDays('wedding')
-    expect(fold()!.querySelector('summary')!.textContent).toContain('Does your family follow Isan customs?')
+    expect(fold()!.querySelector('summary')!.textContent).toContain('Does your family follow northern or Isan customs?')
     act(() => {
       fold()!.open = true
       fold()!.dispatchEvent(new Event('toggle'))
     })
-    // Off and Isan are all there is: the northern days are not built yet (J57).
-    expect([...fold()!.querySelectorAll('.settings-langs button')].map((b) => b.textContent)).toEqual(['Don’t count', 'Isan'])
+    expect([...fold()!.querySelectorAll('.settings-langs button')].map((b) => b.textContent)).toEqual(['Don’t count', 'Northern', 'Isan'])
     const best = () => box.querySelector('.gd-best')!.textContent!
     const every = () => {
       const f = box.querySelector<HTMLDetailsElement>('.gd-every')!
@@ -98,6 +99,53 @@ describe('the Thai calendar', () => {
     expect(marked()).toEqual([1, 8, 15, 22, 30])
     act(() => box.querySelectorAll<HTMLButtonElement>('.thai-day')[0].click())
     expect(box.querySelector('.detail')!.textContent).toContain('Isan custom: no celebrations')
+  })
+})
+
+describe('the north (J57)', () => {
+  it('is counted at once when chosen, and turns Isan’s days away', () => {
+    goodDays('wedding')
+    act(() => {
+      fold()!.open = true
+      fold()!.dispatchEvent(new Event('toggle'))
+    })
+    const every = box.querySelector<HTMLDetailsElement>('.gd-every')!
+    act(() => {
+      every.open = true
+      every.dispatchEvent(new Event('toggle'))
+    })
+    expect(box.querySelector('.good-list')!.textContent).not.toContain('Northern')
+    tap('Northern')
+    expect(getThaiRegion()).toBe('chiangmai')
+    const north = [...box.querySelectorAll('details.fold > summary')].map((x) => x.textContent).join()
+    expect(north).toContain('Northern customs: counted')
+    expect(box.querySelector('.good-list')!.textContent).toContain('Northern c')
+    expect(box.querySelector('.good-list')!.textContent).not.toContain('Isan')
+    expect(box.querySelector('.gd-customs')!.textContent).toContain('an even northern month')
+  })
+  it('tells of a cremation day on Good days and not on Today, with no question about regions', () => {
+    goodDays('cremation')
+    expect(fold()).toBeUndefined()
+    const every = box.querySelector<HTMLDetailsElement>('.gd-every')!
+    act(() => {
+      every.open = true
+      every.dispatchEvent(new Event('toggle'))
+    })
+    expect(box.querySelector('.good-list')!.textContent).toContain('northern calendars')
+    act(() => root!.unmount())
+    const day: ArtDay = { art: 'thai', score: 0, grade: 'Fair', reasons: ['Why'], warnings: [], notes: [{ kind: 'cremation', text: 'Told elsewhere' }] }
+    show(<TodayArt a={day} aim={{ en: 'x', th: 'x' }} waking today />)
+    expect(box.textContent).toContain('Why')
+    expect(box.textContent).not.toContain('Told elsewhere')
+  })
+  it('marks the days kept free in the Thai calendar', () => {
+    localStorage.setItem('bazi.thaiCalendar', JSON.stringify({ year: 2026, month: 7 }))
+    show(<ThaiCalendar />)
+    act(() => setThaiRegion('chiangmai'))
+    const cells = [...box.querySelectorAll<HTMLButtonElement>('.thai-day')].filter((d) => d.textContent!.includes('North: no events'))
+    expect(cells.map((d) => Number(d.querySelector('.date')!.textContent))).toEqual([7, 14, 21, 28])
+    act(() => cells[0].click())
+    expect(box.querySelector('.detail')!.textContent).toContain('Northern custom: no celebrations wan sia, northern month 10')
   })
 })
 

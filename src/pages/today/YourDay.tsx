@@ -16,6 +16,7 @@ import type { ArtId } from '../../arts/types.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { noneHas } from '../../arts/registry.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
+import { useFollowed } from '../../shared/lens/customs.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { useInSteps } from '../../shared/useInSteps.ts'
@@ -63,18 +64,19 @@ const until = (m: number) => (m >= 1440 ? '' : hm(m))
 /** Today's festival or holy day, for the cultures in the choice; its data loads after the card. */
 function HolyToday({ iso, when, lens }: { iso: string; when: When; lens: DayAsk['lens']['lens'] }) {
   const w = useWords(YOUR_DAY_WORDS)
+  const followed = useFollowed()
   const [on, setOn] = useState<{ festivals: { id: string; name: { en: string; th?: string } }[]; wanPhra: boolean } | null>(null)
   useEffect(() => {
     let live = true
     const [year, month, day] = iso.split('-').map(Number)
-    import('./holyToday.ts').then(
-      (m) => live && setOn(m.holyToday({ year, month, day }, lens)),
+    import('./holyToday.ts').then((m) => m.holyTodayWhenReady({ year, month, day }, lens)).then(
+      (is) => live && setOn(is),
       () => {}, // offline before it was ever loaded: the card does without it
     )
     return () => {
       live = false
     }
-  }, [iso, lens])
+  }, [iso, lens, followed])
   if (!on || (!on.festivals.length && !on.wanPhra)) return null
   return (
     <Row icon="🪷" label={sayOn(when, w.todayIs)}>

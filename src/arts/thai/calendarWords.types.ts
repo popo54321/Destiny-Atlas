@@ -18,4 +18,6 @@ export interface ThaiCalendarWords {
   rhyme: string
   /** A cell on an Isan วันจม, for people who chose Isan. */
   isanCell: string
+  /** And on a northern วันเสีย, for people who chose the north. */
+  northCell: string
 }

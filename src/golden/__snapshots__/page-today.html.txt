@@ -638,6 +638,9 @@
 <li class="harmony">
 <span class="ask-lead">Good<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>
 </li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Today suits your birth chart: the day&#x27;s water element helps you, the day&#x27;s water element helps you.<span class="gd-term">day stem · day branch</span>
+</li>
 <li class="tension">
 <span class="ask-lead">Needs care<!-- -->: </span>An unlucky day in the Chinese almanac.<span class="gd-term">黑道 Black Path, 朱雀 Red Bird</span>
 </li>
@@ -2968,6 +2971,9 @@
 <ul>
 <li class="harmony">
 <span class="ask-lead">ดี<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Today suits your birth chart: the day&#x27;s water element helps you, the day&#x27;s water element helps you.<span class="gd-term">day stem · day branch</span>
 </li>
 <li class="tension">
 <span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day in the Chinese almanac.<span class="gd-term">黑道 Black Path, 朱雀 Red Bird</span>

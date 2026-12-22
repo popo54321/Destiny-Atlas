@@ -126,6 +126,11 @@ export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: stri
     for (const p of art.points) lines.push(`- ${p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'} ${p.text}`)
     if (art.years) lines.push(`- Birth years: ${[`${art.years.pair}. ${art.years.line}`, ...art.years.others].join(' ')} Not counted in the score.`)
     if (art.now) lines.push(...[art.now.first, ...art.now.parts.map((p) => `${p.head}: ${p.lines.join(' ')}`), art.now.basis].filter(Boolean).map((t) => `- ${t}`))
+    if (art.lives) {
+      const { title, people, together, school } = art.lives
+      lines.push(`- ${title}: ${people.map((p) => `${p.name}: ${p.text}`).join(' ')} ${together} Not counted in the score.`)
+      lines.push(`- ${school.title}: ${school.lines.map((l) => `${l.text}${l.term ? ` (${l.term})` : ''}`).join(' ')} Not counted in the score.`)
+    }
   }
   for (const s of m.skipped) lines.push('', `${s.name}: left out (${s.why}).`)
   return lines.join('\n')

@@ -4,6 +4,8 @@
 // plans them itself, one day at a time, so it keeps answering.
 import { realWorker, storageCopy, workerCount, type WorkerLike } from '../export/worker/client.ts'
 import { isLoaded, loadArts } from '../arts/load.ts'
+import { loadToldFestivals } from '../sections/world.ts'
+import type { OriginId } from '../systems/regions.ts'
 import { addDays, type YMD } from '../core/time/index.ts'
 import type { Notice, PlanInput } from './plan.ts'
 
@@ -40,6 +42,7 @@ async function inPage(input: PlanInput, from: YMD, days: number): Promise<Notice
   const { planNotices } = await import('./plan.ts')
   // An art whose file can't be fetched is left out, so the rest of the reminders still come.
   await loadArts([...input.arts, ...input.goodDayArts])?.catch(() => {})
+  await loadToldFestivals(input.cultures as OriginId[])
   const ready = { ...input, arts: input.arts.filter(isLoaded), goodDayArts: input.goodDayArts.filter(isLoaded) }
   const out: Notice[] = []
   for (let i = 0; i < days; i++) {

@@ -183,7 +183,7 @@ export const SYSTEMS: SystemInfo[] = [
     limits: [
       'Needs an accurate birth time: the rising sign changes about every two hours',
       'Teachers measure the stars from slightly different points; this app uses Lahiri, the Indian standard',
-      'Some popular ideas, such as Kaal Sarp, are modern and not in the classical texts',
+      'Some popular ideas, such as Kaal Sarp, are not in the main old textbook, and nobody has shown how old they are',
     ],
     needs: 'Date, time and place of birth.',
   },

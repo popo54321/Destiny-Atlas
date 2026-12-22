@@ -1,7 +1,7 @@
 // Which region's customs the Thai day rules follow (ROADMAP J66): off, which is how everyone starts, or
 // one region at a time (Po, 22 December 2026). Kept under `bazi.thaiRegion.v1`; no key means off, and so
-// does any value this version doesn't know. Isan is the first. To add the northern days (J57), add
-// 'chiangmai' (and later 'tailue') to REGIONS, their words to words.ts and their rules to thaiDay: every
+// does any value this version doesn't know. 'chiangmai' is the north (J57). To add the Tai Lue month
+// count, add 'tailue' to REGIONS, its words to words.ts and its rules to thaiDay: every
 // place that keeps worked-out days already has the region in its key (memo.ts, agree.ts `run`,
 // month/dates.ts `tradMonth`, notify.ts `plan`, GoodDaysView `read`).
 import { createStore } from '../../core/store/createStore.ts'
@@ -9,7 +9,7 @@ import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import { read, remove, write } from '../../core/store/storage.ts'
 
-export const REGIONS = ['isan'] as const
+export const REGIONS = ['chiangmai', 'isan'] as const
 export type ThaiRegion = (typeof REGIONS)[number]
 
 const known = (v: string | null): ThaiRegion | null => ((REGIONS as readonly (string | null)[]).includes(v) ? (v as ThaiRegion) : null)

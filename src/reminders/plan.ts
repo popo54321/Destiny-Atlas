@@ -36,6 +36,7 @@ export interface PlanInput {
   arts: readonly ArtId[]
   /** The arts the good days are read with: all of them when the person combines the arts, else the one the Good days page shows (input.ts). */
   goodDayArts: readonly ArtId[]
+  /** The cultures in the choice and the peoples followed for their customs. The followed ones' festivals must be here first (sections/world.ts, loadToldFestivals). */
   cultures: readonly string[]
   own: TraditionId | null
   lang: Lang

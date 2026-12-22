@@ -1,11 +1,12 @@
 // Deeper chart analysis shared by the chart page and the Claude export: Ten Gods proportions,
 // Day Master strength, favourable elements, symbolic stars, interactions inside the natal chart,
 // Kong Wang and the Ming Gua (life trigram). Pure functions of the pillars, so the export can
-// rebuild them from text. Each part is in its own file (strength.ts, stars.ts, natal.ts,
+// rebuild them from text. Each part is in its own file (strength.ts, helping.ts, stars.ts, natal.ts,
 // mingGua.ts, pattern.ts); the palaces are in palaces.ts.
 import { TEN_GOD_EN, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
 import { type Structure, type Score, weightedPoints, type StrengthResult, dayMasterStrength } from './strength.ts'
+import { helpingElement, type HelpResult } from './helping.ts'
 import { type StarHit, symbolicStars, kongWang } from './stars.ts'
 import { type NatalRelation, natalInteractions } from './natal.ts'
 import { type MingGua, mingGua, yearOfPillar } from './mingGua.ts'
@@ -19,7 +20,10 @@ export interface ChartAnalysis {
   tenGods: (Score<TenGod> & { en: string })[]
   structures: Score<Structure>[]
   elements: Score<Element>[]
+  /** Strength by points alone. Korean Saju starts from this; Bazi reads `help`. */
   strength: StrengthResult
+  /** Bazi's answer: strong or weak with the roots looked at, and what helps the chart (helping.ts). */
+  help: HelpResult
   pattern: Pattern
   stars: StarHit[]
   kongWang: { byDay: [Branch, Branch]; byYear: [Branch, Branch]; hits: { pillar: PillarKey; branch: Branch; by: 'day' | 'year' }[] }
@@ -48,6 +52,7 @@ export function analyseChart(pillars: SimplePillar[], opts: { gender?: 'male' | 
     structures: w.structures,
     elements: w.elements,
     strength: dayMasterStrength(pillars),
+    help: helpingElement(pillars),
     pattern: chartPattern(pillars),
     stars: symbolicStars(pillars),
     kongWang: { byDay, byYear, hits },

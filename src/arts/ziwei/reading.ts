@@ -215,6 +215,17 @@ function decadePlain(c: ZiweiChart, pos: number, w: ZiweiWords): string[] {
   ]
 }
 
+/** A chart in three lines, to tell two charts of one birth apart (Borders.tsx). `later` is null when the Body palace is the Life palace. */
+export function chartBrief(c: ZiweiChart, today: Date, w: ZiweiWords): { like: string; later: string | null; now: string } {
+  const body = c.palaces[c.body]
+  const d = periodFor(c, lunarOf(today.getFullYear(), today.getMonth() + 1, today.getDate()).year).decade
+  return {
+    like: lifeSection(c, w).plain![0],
+    later: body.name === '命宮' ? null : w.core.later(area(body, w)),
+    now: !d ? '' : d.childhood ? w.decade.childPlain(c.input.lunarYear + c.bureau.n - 1, area(c.palaces[d.pos], w)) : decadePlain(c, d.pos, w)[0],
+  }
+}
+
 /** The year's word as the card's colour. */
 const READING_TONE: Record<'good' | 'mixed' | 'hard', ReadingTone> = { good: 'favourable', mixed: 'mixed', hard: 'challenging' }
 

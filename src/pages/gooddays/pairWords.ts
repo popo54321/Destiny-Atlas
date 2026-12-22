@@ -28,6 +28,7 @@ interface PairWords {
   working: (days: number) => string
   customs: string
   customsLines: Record<'thai' | 'bazi' | 'vedic' | 'ninestar', string>
+  customsNorth: string
 }
 
 const EN: PairWords = {
@@ -55,6 +56,7 @@ const EN: PairWords = {
   howItWorks: 'Each day is read for both of you, then marked by the one it suits less. A day either of you should avoid is never offered as a best day.',
   working: (days) => `Checking ${days} days for both of you…`,
   customs: 'Wedding customs to talk over with your families',
+  customsNorth: 'Northern calendars also advise an even northern month, and waiting until Buddhist Lent is over. That isn’t counted here.',
   customsLines: {
     thai: 'Thai: Wednesdays, Buddhist holy days (วันพระ) and the lunar days kept for couples (ดิถีเรียงหมอน) are already counted in each day.',
     bazi: 'Chinese: many families also avoid a day that clashes with the animal year of either set of parents, or that falls on a parent’s birthday. This page checks only the people you choose, so ask them. The odd lunar months from the 1st to the 9th are chosen less often, above all the 7th, the ghost month.',
@@ -88,6 +90,7 @@ const TH: PairWords = {
   howItWorks: 'ดูแต่ละวันให้ทั้งสองคน แล้วให้ผลตามคนที่วันนั้นเหมาะน้อยกว่า วันที่คนใดคนหนึ่งควรเลี่ยงจะไม่อยู่ในวันที่ดีที่สุด',
   working: (days) => `กำลังดู ${days} วันให้ทั้งสองคน…`,
   customs: 'ธรรมเนียมแต่งงานที่ควรคุยกับครอบครัว',
+  customsNorth: 'ปฏิทินเหนือยังแนะนำให้แต่งในเดือนคู่แบบเหนือ และรอให้ออกพรรษาก่อน ข้อนี้ไม่ได้คิดรวมไว้',
   customsLines: {
     thai: 'ไทย วันพุธ วันพระ และดิถีเรียงหมอน (วันทางจันทรคติที่ถือว่าดีกับคู่แต่งงาน) คิดรวมไว้ในแต่ละวันแล้ว',
     bazi: 'จีน หลายครอบครัวเลี่ยงวันที่ชงกับปีเกิดของพ่อแม่ทั้งสองฝ่าย และเลี่ยงวันเกิดของพ่อแม่ด้วย หน้านี้ดูให้เฉพาะคนที่เลือกไว้ จึงควรถามพ่อแม่ก่อน เดือนคี่ตามปฏิทินจีนตั้งแต่เดือน 1 ถึงเดือน 9 มีคนเลือกน้อยกว่า โดยเฉพาะเดือน 7 ซึ่งคนจีนเรียกว่าเดือนผี',

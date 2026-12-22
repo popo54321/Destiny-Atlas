@@ -20,6 +20,7 @@ import {
   type LocalDateTime,
 } from './time.ts'
 import { summerMinutes } from './summerTime.ts'
+import type { BorderPick } from './borderPick.ts'
 
 export type Gender = 'male' | 'female'
 
@@ -42,6 +43,8 @@ export interface ChartInput {
   ziHourRule: ZiHourRule
   /** Count the day and hour the Korean way (see koreanOffsetMinutes) instead of by the sun or the clock. */
   koreanHour?: boolean
+  /** Which of two charts the person chose for a birth on a border (border.ts). Only Zi Wei reads it. */
+  borderPick?: BorderPick
 }
 
 interface HiddenStem {

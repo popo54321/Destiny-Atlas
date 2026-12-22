@@ -1,5 +1,5 @@
 // The season on Home (ROADMAP J76): one card while the New Year, the clash year with Chinese New
-// Year, or Songkran is near, answering for the person when their birth date is in. Loaded after
+// Year, Songkran or a planet's move is near, answering for the person when their birth date is in. Loaded after
 // the page, as it brings the festivals' calendars along.
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
@@ -17,7 +17,8 @@ import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
 import { askFestival } from '../festivals/handoff.ts'
 import { useClock } from '../today/useClock.ts'
-import { seasonOn, type Season } from './season.ts'
+import { MoveSeason } from '../moves/MoveSeason.tsx'
+import { seasonOn, type Season, type SeasonId } from './season.ts'
 import { SEASON_WORDS } from './seasonWords.ts'
 import './season.css'
 
@@ -46,7 +47,7 @@ function Clash({ year }: { year: number }) {
   )
 }
 
-function Card({ season, today, onGo }: { season: Season; today: YMD; onGo: (tab: string) => void }) {
+function Card({ season, today, onGo }: { season: Season & { id: SeasonId }; today: YMD; onGo: (tab: string) => void }) {
   const [lang] = useLang()
   const w = useWords(SEASON_WORDS)
   const { id, year, date } = season
@@ -97,5 +98,6 @@ export default function SeasonCard({ onGo }: { onGo: (tab: string) => void }) {
   // The same day as the "Your day" card above it.
   const date = todayYmd(useClock())
   const season = seasonOn(date, lensCultures(lens))
-  return season && <Card season={season} today={date} onGo={onGo} />
+  if (season?.move) return <MoveSeason move={season.move} today={date} onGo={onGo} />
+  return season && <Card season={season as Season & { id: SeasonId }} today={date} onGo={onGo} />
 }

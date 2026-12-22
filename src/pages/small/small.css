@@ -24,3 +24,12 @@
 .small-all a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .short-part { margin-top: 1.2rem; }
 .short-part > h3 { margin: 0 0 0.6rem; }
+/* The moon and farm work, on the Lithuanian and Latvian card (J62). */
+.moon-farm { display: grid; gap: 0.6rem; margin: 0; }
+.moon-farm dt { font-weight: 600; }
+.moon-farm dd { margin: 0; }
+/* The larger Maya day count (J63). */
+.maya-pick { display: grid; gap: 0.3rem; }
+.maya-pick select { width: 100%; min-height: 44px; }
+.maya-days .small { display: block; }
+.maya-names { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }

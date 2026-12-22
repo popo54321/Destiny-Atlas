@@ -97,3 +97,6 @@ export const FIRST_TIME: Record<string, Both> = {
   saturnalia: b('Serve dinner to the person who usually does it for you.', 'ทำกับข้าวหรือเสิร์ฟมื้อเย็นให้คนที่ปกติทำให้เรา'),
   'winter-solstice': b('Light a candle at dusk and eat with people you love.', 'จุดเทียนตอนเย็น แล้วกินข้าวกับคนที่รัก'),
 }
+
+/** The easy way in to a festival: its own line, for one from a world file (J100), or the line here. */
+export const firstTimeOf = (f: { id: string; firstTime?: Both }): Both => f.firstTime ?? FIRST_TIME[f.id]

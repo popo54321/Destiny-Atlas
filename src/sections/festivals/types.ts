@@ -1,5 +1,6 @@
 // The shape of a festival (ROADMAP J8). Types only, so any file may import this.
 import type { Both, Entry } from '../content.types.ts'
+import type { FestivalDate } from './dates.ts'
 import type { Owned } from '../../systems/regions.ts'
 
 /**
@@ -38,6 +39,13 @@ export interface Festival extends Entry, Owned {
   whatToDo: Both[]
   /** What to avoid or be careful about, where the custom says. */
   avoid?: Both[]
+  /** The easy way in for someone new to it. An entry in a world file says it here; the rest are in firstTime.ts. */
+  firstTime?: Both
+  /**
+   * Its exact days in a Gregorian year, for an entry in a world file; the rest have a rule in dates.ts. An
+   * empty list for a year whose date is not known: such a day never reaches Today, a reminder or a calendar file.
+   */
+  dates?: (year: number) => FestivalDate[]
   /** Good days searches that fit the festival. */
   goodDays?: GoodDaysLink[]
 }

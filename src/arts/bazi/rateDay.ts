@@ -5,7 +5,7 @@ import { Solar } from 'lunar-typescript'
 import { BRANCHES, BRANCH_INFO, STEM_INFO, type Branch, type Stem, SIX_CLASH, pairKey } from '../../core/ganzhi/index.ts'
 import type { SimplePillar } from './pillars.ts'
 import type { StrengthResult } from './strength.ts'
-import { assessPillar, type Verdict } from './flow.ts'
+import { meetPillar, type Verdict } from './flow.ts'
 import { almanacFor, enActivity, type Almanac, type AlmanacHour } from '../../core/almanac/almanac.ts'
 import type { Purpose } from '../../calendar/purposes.ts'
 import type { SlotRating } from '../../core/tone/index.ts'
@@ -130,7 +130,7 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
       score -= 3
       warnings.push(`The day branch ${branch} clashes your year branch ${year.branch} (your animal).`)
     }
-    const f = assessPillar(stem, branch, chart.pillars, chart.strength)
+    const f = meetPillar(stem, branch, chart.pillars, chart.strength)
     personal = f.verdict
     score += f.score
     if (f.verdict === 'favourable') reasons.push(`Good for you: ${f.notes.filter((n) => n.includes('favourable') && !n.includes('unfavourable')).join(', ')}.`)

@@ -358,9 +358,33 @@
 </p>
 </div>
 </section>
+<section>
+<h4 class="mt-sub">The ten years each of you is in</h4>
+<div class="mt-two">
+<p class="small">
+<b data-ask-say="Po:">Po</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>
+<p class="small">
+<b data-ask-say="London 1987:">London 1987</b> <!-- -->2020 to 2029, mostly about home and property. These years look fairly easy.</p>
+</div>
+<p class="small mt-tip">These are good years for plans you share. Agree who does what before you start.</p>
+<p class="small muted">This part is not counted in the score.</p>
+<details class="small mt-tech">
+<summary>How another school reads the two of you</summary>
+<ul>
+<li>London 1987 tends to look after Po and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>
+</li>
+<li>London 1987 tends to admire Po and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>
+</li>
+<li>London 1987 tends to hold on to Po tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>
+</li>
+<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask.</li>
+</ul>
+<p class="muted">Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.</p>
+</details>
+</section>
 <details class="small muted mt-tech">
 <summary>Details for Zi Wei readers</summary>
-<p>Compared: each person’s birth-year 四化 flying into the other’s palaces.</p>
+<p>Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.</p>
 <ul>
 <li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po&#x27;s 交友 palace (friends).</li>
 <li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Po&#x27;s 子女 palace (children).</li>
@@ -1289,9 +1313,33 @@
 </p>
 </div>
 </section>
+<section>
+<h4 class="mt-sub">The ten years each of you is in</h4>
+<div class="mt-two">
+<p class="small">
+<b data-ask-say="Po:">Po</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>
+<p class="small">
+<b data-ask-say="London 1987:">London 1987</b> <!-- -->2020 to 2029, mostly about home and property. These years look fairly easy.</p>
+</div>
+<p class="small mt-tip">These are good years for plans you share. Agree who does what before you start.</p>
+<p class="small muted">This part is not counted in the score.</p>
+<details class="small mt-tech">
+<summary>How another school reads the two of you</summary>
+<ul>
+<li>London 1987 tends to look after Po and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>
+</li>
+<li>London 1987 tends to admire Po and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>
+</li>
+<li>London 1987 tends to hold on to Po tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>
+</li>
+<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask.</li>
+</ul>
+<p class="muted">Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.</p>
+</details>
+</section>
 <details class="small muted mt-tech">
 <summary>Details for Zi Wei readers</summary>
-<p>Compared: each person’s birth-year 四化 flying into the other’s palaces.</p>
+<p>Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.</p>
 <ul>
 <li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po&#x27;s 交友 palace (friends).</li>
 <li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Po&#x27;s 子女 palace (children).</li>

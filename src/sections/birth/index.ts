@@ -1,6 +1,6 @@
 // Your birth day and year (ROADMAP J28 and J29): the clash year (ปีชง) and the birthday page
 // (พระประจำวันเกิด and พระธาตุประจำปีเกิด). The clash-year tab also holds
-// the unlucky ages, เบญจเพส and 厄年 (J44). Two tabs under More, each loaded when first opened.
+// the unlucky ages, เบญจเพส and 厄年 (J44). The third tab is the moves of Rahu, Saturn and Jupiter (J77). Tabs under More, each loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
 import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
@@ -25,6 +25,13 @@ export const birth: SectionModule = {
       icon: '🪷',
       note: { en: 'The Buddha image, prayer, colour and temple of your birth day and year', th: 'พระพุทธรูป บทสวด สี และพระธาตุประจำปีเกิด' },
       Page: lazyPage(() => import('../../pages/birth/BirthdayPage.tsx')),
+    },
+    {
+      id: 'moves',
+      label: { en: 'Rahu, Saturn and Jupiter moves', th: 'ราหูย้าย เสาร์ย้าย พฤหัสย้าย' },
+      icon: '🪐',
+      note: { en: 'The dates these planets change sign, and which part of your life each one turns to', th: 'ย้ายวันไหน มีผลกับเรื่องอะไรของคุณ และควรทำอะไร' },
+      Page: lazyPage(() => import('../../pages/moves/MovesPage.tsx')),
     },
   ],
 }

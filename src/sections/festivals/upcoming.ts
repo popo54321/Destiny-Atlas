@@ -3,9 +3,10 @@
 import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
 import type { Both } from '../content.types.ts'
 import { FESTIVALS } from './data.ts'
-import { festivalDates, type FestivalDate } from './dates.ts'
+import { datesOf, type FestivalDate } from './dates.ts'
 import { KINDS, type Festival, type Kind } from './types.ts'
-import { shownWith, type OriginId } from '../../systems/regions.ts'
+import { toldWith, type OriginId } from '../../systems/regions.ts'
+import { FESTIVALS_WORLD } from '../world.ts'
 
 const dayNumber = (d: YMD) => Date.UTC(d.year, d.month - 1, d.day) / 86_400_000
 
@@ -35,13 +36,26 @@ export function nameOn(f: Festival, date: FestivalDate, day: YMD): Both {
  * year's only matter in January, for the ones that run over New Year. (The Hindu monthly days take
  * about 40 ms a year to work out, so years that can't matter are not asked for.)
  */
-const around = (f: Festival, day: YMD) => [...(day.month === 1 && kindOf(f) !== 'monthly' ? festivalDates(f.id, day.year - 1) : []), ...festivalDates(f.id, day.year)]
+const around = (f: Festival, day: YMD) => [...(day.month === 1 && kindOf(f) !== 'monthly' ? datesOf(f, day.year - 1) : []), ...datesOf(f, day.year)]
 
 /** The order to name things in on one day: festivals first, then the gods' days, then the monthly ones. */
 const byKind = (a: Coming, b: Coming) => KINDS.indexOf(kindOf(a.f)) - KINDS.indexOf(kindOf(b.f))
 
 /** A festival longer than this is only named on its first day, its main day and its last. */
 const LONG = 9
+
+/**
+ * Every festival Today, Home, the Calendar and the reminders can name: the app's own, then those of the
+ * rest of the world once their file is here. Whoever shows them loads that file first when `needsWorld`
+ * (sections/world.ts) says so; toldWith decides who sees which.
+ */
+export function toldFestivals(): readonly Festival[] {
+  const world = FESTIVALS_WORLD.now().festivals
+  if (told.world !== world) told = { world, all: world.length ? [...FESTIVALS, ...world] : FESTIVALS }
+  return told.all
+}
+/** The same list until the world's festivals change. */
+let told: { world: readonly Festival[]; all: readonly Festival[] } = { world: [], all: FESTIVALS }
 
 /**
  * The festivals and holy days worth naming on a day, for the traditions given, in
@@ -51,9 +65,9 @@ export function holyDaysOn(day: YMD, cultures: readonly OriginId[]): Coming[] {
   const iso = isoOf(day)
   const out: Coming[] = []
   for (const c of cultures)
-    for (const f of FESTIVALS)
+    for (const f of toldFestivals())
       // One that belongs to several of the cultures is named once.
-      if (shownWith(f).includes(c) && !out.some((x) => x.f.id === f.id))
+      if (toldWith(f).includes(c) && !out.some((x) => x.f.id === f.id))
         for (const date of around(f, day)) {
           if (daysBetween(date.start, day) < 0 || daysBetween(day, lastDay(date)) < 0) continue
           const long = daysBetween(date.start, lastDay(date)) >= LONG

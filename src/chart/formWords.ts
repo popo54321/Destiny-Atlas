@@ -39,6 +39,8 @@ const EN: FormWords = {
   lateNight: 'From 23:00 these two already count the next day.',
   summerOff: (m) => `Clocks there were ${m === 60 ? 'an hour' : `${m} minutes`} ahead for summer time, and the app takes that off.`,
   clockWithoutSummer: (clock, used) => `${clock} on the clock counts as ${used}.`,
+  ziweiArt: 'Zi Wei on its own',
+  ziweiChosen: 'the chart you chose on the Zi Wei page, out of the two your birth is close to.',
   koreanArt: 'Korean Saju',
   koreanTime: (clock, used) => (clock === used ? `the Korean way, which matches the clock here: ${used}.` : `the Korean way. ${clock} on the clock counts as ${used}.`),
   koreanHalfHour: 'Korean readers take off half an hour, because the sun in Korea runs behind the clock.',

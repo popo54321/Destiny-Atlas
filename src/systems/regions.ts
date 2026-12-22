@@ -48,6 +48,99 @@ export type OriginId =
   | 'turkish'
   | 'greek'
   | 'iranian'
+  // Named in the research of 22 December 2026 (J100), so that a new entry needs no edit here.
+  | 'mon'
+  | 'khmer'
+  | 'lao'
+  | 'vietnamese'
+  | 'malay'
+  | 'dayak'
+  | 'filipino'
+  | 'sri-lankan'
+  | 'nepali'
+  | 'kazakh'
+  | 'kyrgyz'
+  | 'uzbek'
+  | 'turkmen'
+  | 'afghan'
+  | 'tatar'
+  | 'sakha'
+  | 'kurdish'
+  | 'azerbaijani'
+  | 'georgian'
+  | 'armenian'
+  | 'zoroastrian'
+  | 'assyrian'
+  | 'iraqi'
+  | 'ancient-mesopotamian'
+  | 'ancient-egyptian'
+  | 'amazigh'
+  | 'tuareg'
+  | 'mauritanian'
+  | 'ethiopian'
+  | 'oromo'
+  | 'sidama'
+  | 'somali'
+  | 'swahili'
+  | 'rwandan'
+  | 'asante'
+  | 'akuapem'
+  | 'ga'
+  | 'igbo'
+  | 'fon'
+  | 'aawambo'
+  | 'merina'
+  | 'lamba'
+  | 'ila'
+  | 'ekoi'
+  | 'xhosa'
+  | 'ancient-roman'
+  | 'norse'
+  | 'irish'
+  | 'scottish'
+  | 'welsh'
+  | 'manx'
+  | 'english'
+  | 'icelandic'
+  | 'norwegian'
+  | 'swedish'
+  | 'german'
+  | 'dutch'
+  | 'french'
+  | 'spanish'
+  | 'basque'
+  | 'portuguese'
+  | 'italian'
+  | 'sardinian'
+  | 'maltese'
+  | 'polish'
+  | 'slavic'
+  | 'ukrainian'
+  | 'russian'
+  | 'bulgarian'
+  | 'romanian'
+  | 'north-macedonian'
+  | 'roma'
+  | 'american'
+  | 'canadian'
+  | 'african-american'
+  | 'mexican'
+  | 'nahua'
+  | 'haitian'
+  | 'cuban'
+  | 'surinamese'
+  | 'brazilian'
+  | 'ecuadorian'
+  | 'peruvian'
+  | 'bolivian'
+  | 'quechua'
+  | 'aymara'
+  | 'chilean'
+  | 'mapuche'
+  | 'native-hawaiian'
+  | 'maori'
+  | 'tahitian'
+  | 'kanak'
 
 export interface Origin {
   region: RegionId
@@ -81,8 +174,106 @@ export const ORIGINS: Record<OriginId, Origin> = {
   turkish: { region: 'mideastafrica', name: { en: 'Turkish', th: 'ตุรกี' }, withCultures: [] },
   greek: { region: 'west', name: { en: 'Greek', th: 'กรีก' }, withCultures: ['western'] },
   iranian: { region: 'mideastafrica', name: { en: 'Iranian', th: 'อิหร่าน' }, withCultures: [] },
-  maya: { region: 'americaspacific', name: { en: 'Maya', th: 'มายา' }, withCultures: [] },
+  maya: { region: 'americaspacific', name: { en: 'Maya', th: 'ชาวมายา' }, withCultures: [] },
+  // From here on, peoples named in docs/world-2026/ for the topics' world files (J100). One with no entry yet shows nowhere.
+  mon: { region: 'southseasia', name: { en: 'Mon', th: 'มอญ' }, withCultures: [] },
+  khmer: { region: 'southseasia', name: { en: 'Khmer', th: 'กัมพูชา' }, withCultures: [] },
+  lao: { region: 'southseasia', name: { en: 'Lao', th: 'ลาว' }, withCultures: [] },
+  vietnamese: { region: 'southseasia', name: { en: 'Vietnamese', th: 'เวียดนาม' }, withCultures: [] },
+  malay: { region: 'southseasia', name: { en: 'Malay', th: 'มลายู' }, withCultures: [] },
+  dayak: { region: 'southseasia', name: { en: 'Dayak', th: 'ดายัก' }, withCultures: [] },
+  filipino: { region: 'southseasia', name: { en: 'Filipino', th: 'ฟิลิปปินส์' }, withCultures: [] },
+  'sri-lankan': { region: 'southseasia', name: { en: 'Sri Lankan', th: 'ศรีลังกา' }, withCultures: [] },
+  nepali: { region: 'southseasia', name: { en: 'Nepali', th: 'เนปาล' }, withCultures: [] },
+  kazakh: { region: 'highasia', name: { en: 'Kazakh', th: 'คาซัค' }, withCultures: [] },
+  kyrgyz: { region: 'highasia', name: { en: 'Kyrgyz', th: 'คีร์กีซ' }, withCultures: [] },
+  uzbek: { region: 'highasia', name: { en: 'Uzbek', th: 'อุซเบก' }, withCultures: [] },
+  turkmen: { region: 'highasia', name: { en: 'Turkmen', th: 'เติร์กเมน' }, withCultures: [] },
+  afghan: { region: 'highasia', name: { en: 'Afghan', th: 'อัฟกานิสถาน' }, withCultures: [] },
+  tatar: { region: 'highasia', name: { en: 'Tatar', th: 'ตาตาร์' }, withCultures: [] },
+  sakha: { region: 'highasia', name: { en: 'Sakha', th: 'ซาฮา' }, withCultures: [] },
+  kurdish: { region: 'mideastafrica', name: { en: 'Kurdish', th: 'เคิร์ด' }, withCultures: [] },
+  azerbaijani: { region: 'mideastafrica', name: { en: 'Azerbaijani', th: 'อาเซอร์ไบจาน' }, withCultures: [] },
+  georgian: { region: 'mideastafrica', name: { en: 'Georgian', th: 'จอร์เจีย' }, withCultures: [] },
+  armenian: { region: 'mideastafrica', name: { en: 'Armenian', th: 'อาร์เมเนีย' }, withCultures: [] },
+  zoroastrian: { region: 'mideastafrica', name: { en: 'Zoroastrian', th: 'โซโรอัสเตอร์' }, withCultures: [] },
+  assyrian: { region: 'mideastafrica', name: { en: 'Assyrian', th: 'อัสซีเรีย' }, withCultures: [] },
+  iraqi: { region: 'mideastafrica', name: { en: 'Iraqi', th: 'อิรัก' }, withCultures: [] },
+  'ancient-mesopotamian': { region: 'mideastafrica', name: { en: 'Ancient Mesopotamian', th: 'เมโสโปเตเมียโบราณ' }, withCultures: [] },
+  'ancient-egyptian': { region: 'mideastafrica', name: { en: 'Ancient Egyptian', th: 'อียิปต์โบราณ' }, withCultures: [] },
+  amazigh: { region: 'mideastafrica', name: { en: 'Amazigh', th: 'อามาซิก' }, withCultures: [] },
+  tuareg: { region: 'mideastafrica', name: { en: 'Tuareg', th: 'ทัวเร็ก' }, withCultures: [] },
+  mauritanian: { region: 'mideastafrica', name: { en: 'Mauritanian', th: 'มอริเตเนีย' }, withCultures: [] },
+  ethiopian: { region: 'mideastafrica', name: { en: 'Ethiopian', th: 'เอธิโอเปีย' }, withCultures: [] },
+  oromo: { region: 'mideastafrica', name: { en: 'Oromo', th: 'โอโรโม' }, withCultures: [] },
+  sidama: { region: 'mideastafrica', name: { en: 'Sidama', th: 'ซิดามา' }, withCultures: [] },
+  somali: { region: 'mideastafrica', name: { en: 'Somali', th: 'โซมาลี' }, withCultures: [] },
+  swahili: { region: 'mideastafrica', name: { en: 'Swahili', th: 'สวาฮีลี' }, withCultures: [] },
+  rwandan: { region: 'mideastafrica', name: { en: 'Rwandan', th: 'รวันดา' }, withCultures: [] },
+  asante: { region: 'mideastafrica', name: { en: 'Asante', th: 'อาซันตี' }, withCultures: [] },
+  akuapem: { region: 'mideastafrica', name: { en: 'Akuapem', th: 'อากัวเปม' }, withCultures: [] },
+  ga: { region: 'mideastafrica', name: { en: 'Ga', th: 'กา (กานา)' }, withCultures: [] },
+  igbo: { region: 'mideastafrica', name: { en: 'Igbo', th: 'อิกโบ' }, withCultures: [] },
+  fon: { region: 'mideastafrica', name: { en: 'Fon', th: 'ฟอน (เบนิน)' }, withCultures: [] },
+  aawambo: { region: 'mideastafrica', name: { en: 'Aawambo', th: 'โอวัมโบ' }, withCultures: [] },
+  merina: { region: 'mideastafrica', name: { en: 'Merina', th: 'เมรีนา (มาดากัสการ์)' }, withCultures: [] },
+  lamba: { region: 'mideastafrica', name: { en: 'Lamba', th: 'ลัมบา (แซมเบีย)' }, withCultures: [] },
+  ila: { region: 'mideastafrica', name: { en: 'Ila', th: 'อีลา (แซมเบีย)' }, withCultures: [] },
+  ekoi: { region: 'mideastafrica', name: { en: 'Ekoi', th: 'เอโคย (ไนจีเรีย)' }, withCultures: [] },
+  xhosa: { region: 'mideastafrica', name: { en: 'Xhosa', th: 'โคซา (แอฟริกาใต้)' }, withCultures: [] },
+  'ancient-roman': { region: 'west', name: { en: 'Ancient Roman', th: 'โรมันโบราณ' }, withCultures: ['western'] },
+  norse: { region: 'west', name: { en: 'Norse', th: 'นอร์สโบราณ' }, withCultures: ['western'] },
+  irish: { region: 'west', name: { en: 'Irish', th: 'ไอร์แลนด์' }, withCultures: ['western'] },
+  scottish: { region: 'west', name: { en: 'Scottish', th: 'สกอตแลนด์' }, withCultures: ['western'] },
+  welsh: { region: 'west', name: { en: 'Welsh', th: 'เวลส์' }, withCultures: ['western'] },
+  manx: { region: 'west', name: { en: 'Manx', th: 'เกาะแมน' }, withCultures: ['western'] },
+  english: { region: 'west', name: { en: 'English', th: 'อังกฤษ' }, withCultures: ['western'] },
+  icelandic: { region: 'west', name: { en: 'Icelandic', th: 'ไอซ์แลนด์' }, withCultures: ['western'] },
+  norwegian: { region: 'west', name: { en: 'Norwegian', th: 'นอร์เวย์' }, withCultures: ['western'] },
+  swedish: { region: 'west', name: { en: 'Swedish', th: 'สวีเดน' }, withCultures: ['western'] },
+  german: { region: 'west', name: { en: 'German', th: 'เยอรมนี' }, withCultures: ['western'] },
+  dutch: { region: 'west', name: { en: 'Dutch', th: 'เนเธอร์แลนด์' }, withCultures: ['western'] },
+  french: { region: 'west', name: { en: 'French', th: 'ฝรั่งเศส' }, withCultures: ['western'] },
+  spanish: { region: 'west', name: { en: 'Spanish', th: 'สเปน' }, withCultures: ['western'] },
+  basque: { region: 'west', name: { en: 'Basque', th: 'บาสก์' }, withCultures: ['western'] },
+  portuguese: { region: 'west', name: { en: 'Portuguese', th: 'โปรตุเกส' }, withCultures: ['western'] },
+  italian: { region: 'west', name: { en: 'Italian', th: 'อิตาลี' }, withCultures: ['western'] },
+  sardinian: { region: 'west', name: { en: 'Sardinian', th: 'ซาร์ดิเนีย' }, withCultures: ['western'] },
+  maltese: { region: 'west', name: { en: 'Maltese', th: 'มอลตา' }, withCultures: ['western'] },
+  polish: { region: 'west', name: { en: 'Polish', th: 'โปแลนด์' }, withCultures: ['western'] },
+  slavic: { region: 'west', name: { en: 'Slavic', th: 'สลาฟ' }, withCultures: ['western'] },
+  ukrainian: { region: 'west', name: { en: 'Ukrainian', th: 'ยูเครน' }, withCultures: ['western'] },
+  russian: { region: 'west', name: { en: 'Russian', th: 'รัสเซีย' }, withCultures: ['western'] },
+  bulgarian: { region: 'west', name: { en: 'Bulgarian', th: 'บัลแกเรีย' }, withCultures: ['western'] },
+  romanian: { region: 'west', name: { en: 'Romanian', th: 'โรมาเนีย' }, withCultures: ['western'] },
+  'north-macedonian': { region: 'west', name: { en: 'North Macedonian', th: 'มาซิโดเนียเหนือ' }, withCultures: ['western'] },
+  roma: { region: 'west', name: { en: 'Roma', th: 'โรมา' }, withCultures: ['western'] },
+  american: { region: 'americaspacific', name: { en: 'American', th: 'สหรัฐอเมริกา' }, withCultures: ['western'] },
+  canadian: { region: 'americaspacific', name: { en: 'Canadian', th: 'แคนาดา' }, withCultures: ['western'] },
+  'african-american': { region: 'americaspacific', name: { en: 'African American', th: 'แอฟริกันอเมริกัน' }, withCultures: [] },
+  mexican: { region: 'americaspacific', name: { en: 'Mexican', th: 'เม็กซิโก' }, withCultures: [] },
+  nahua: { region: 'americaspacific', name: { en: 'Nahua', th: 'นาวา (เม็กซิโก)' }, withCultures: [] },
+  haitian: { region: 'americaspacific', name: { en: 'Haitian', th: 'เฮติ' }, withCultures: [] },
+  cuban: { region: 'americaspacific', name: { en: 'Cuban', th: 'คิวบา' }, withCultures: [] },
+  surinamese: { region: 'americaspacific', name: { en: 'Surinamese', th: 'ซูรินาม' }, withCultures: [] },
+  brazilian: { region: 'americaspacific', name: { en: 'Brazilian', th: 'บราซิล' }, withCultures: [] },
+  ecuadorian: { region: 'americaspacific', name: { en: 'Ecuadorian', th: 'เอกวาดอร์' }, withCultures: [] },
+  peruvian: { region: 'americaspacific', name: { en: 'Peruvian', th: 'เปรู' }, withCultures: [] },
+  bolivian: { region: 'americaspacific', name: { en: 'Bolivian', th: 'โบลิเวีย' }, withCultures: [] },
+  quechua: { region: 'americaspacific', name: { en: 'Quechua', th: 'เกชัว' }, withCultures: [] },
+  aymara: { region: 'americaspacific', name: { en: 'Aymara', th: 'ไอมารา' }, withCultures: [] },
+  chilean: { region: 'americaspacific', name: { en: 'Chilean', th: 'ชิลี' }, withCultures: [] },
+  mapuche: { region: 'americaspacific', name: { en: 'Mapuche', th: 'มาปูเช' }, withCultures: [] },
+  'native-hawaiian': { region: 'americaspacific', name: { en: 'Native Hawaiian', th: 'ฮาวายดั้งเดิม' }, withCultures: [] },
+  maori: { region: 'americaspacific', name: { en: 'Māori', th: 'เมารี' }, withCultures: [] },
+  tahitian: { region: 'americaspacific', name: { en: 'Tahitian', th: 'ตาฮีตี' }, withCultures: [] },
+  kanak: { region: 'americaspacific', name: { en: 'Kanak', th: 'คานัก' }, withCultures: [] },
 }
+
+/** The six the app began with. An entry of any other people comes from "the rest of the world" in the look-things-up topics. */
+export const FIRST_SIX: readonly OriginId[] = ['thai', 'chinese', 'japanese', 'korean', 'indian', 'western']
+/** Whether an entry belongs to none of the first six. */
+export const fromElsewhere = (origins: readonly OriginId[]): boolean => origins.length > 0 && !origins.some((o) => FIRST_SIX.includes(o))
 
 const IDS = Object.keys(ORIGINS) as OriginId[]
 
@@ -108,6 +299,14 @@ export interface Owned {
 
 /** Every people and culture whose filter shows an entry of these peoples. */
 export const shownWith = ({ origins, withCultures = [] }: Owned): OriginId[] => [...new Set<OriginId>([...origins, ...origins.flatMap((o) => ORIGINS[o]?.withCultures ?? []), ...withCultures])]
+
+/**
+ * Whose choice puts a festival on Today, Home, the Calendar and in the reminders. A list to look things
+ * up in can grow without harm, but a notice on somebody's phone can't: so a festival of a new people comes only
+ * to those who follow that people or have ticked it as a culture, never to everybody on Western or on
+ * the old Everything because `withCultures` names one of the first six (J100).
+ */
+export const toldWith = (e: Owned): OriginId[] => shownWith(e).filter((o) => e.origins.includes(o) || !FIRST_SIX.includes(o))
 
 /** Where a people stands in the table; one it doesn't have comes last. */
 export const originRank = (id: OriginId): number => (IDS.includes(id) ? IDS.indexOf(id) : IDS.length)

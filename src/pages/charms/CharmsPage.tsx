@@ -8,7 +8,7 @@ import { STONES } from '../../sections/charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS, type CharmWish, type Stone, type StoneColour } from '../../sections/charms/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
-import { Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { Lines, OriginPicker, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { PRECIOUS } from '../../sections/charms/braceletRules.ts'
 import { BraceletMaker } from './BraceletMaker.tsx'
 import { MAKER_START, type MakerChoices } from './makerChoices.ts'
@@ -16,19 +16,23 @@ import { CHARMS, CHARM_ORIGINS } from '../../sections/charms/charmList.ts'
 import { BuyGuide, CharmDetail, CharmFinder } from './CharmFinder.tsx'
 import { FINDER_START, type FinderFilters } from './finder.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
-import { filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { STONE_ORIGINS } from '../../sections/charms/traditions.ts'
-import { filterStones } from './filters.ts'
+import { filterStones, stonePeople } from './filters.ts'
 import { CHARMS_WORDS } from './words.ts'
-import { ORIGIN_NAMES } from '../../systems/regions.ts'
+import { CHARMS_WORLD } from '../../sections/world.ts'
+import { sortWorld, useWorld } from '../../shared/lens/useWorld.ts'
+import { useFolds } from '../shelf/useFolds.ts'
+import { WorldFold } from '../shelf/WorldFold.tsx'
+import { ORIGIN_NAMES, originsIn } from '../../systems/regions.ts'
 
 function StoneDetail({ s, onBack }: { s: Stone; onBack: () => void }) {
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
   const t = (b: Both) => pick(b, lang)
   return (
-    <ShelfDetail title={t(s.names)} sub={[lang === 'th' ? s.names.en : s.names.th, s.colours.map((c) => w.colours[c]).join(', ')].join(' · ')} onBack={onBack}>
+    <ShelfDetail title={t(s.names)} sub={[lang === 'th' ? s.names.en : s.names.th, s.colours.map((c) => w.colours[c]).join(', ')].join(' · ')} onBack={onBack} origins={s.origins}>
       <Part title={w.saidToHelp}>
         <p>{t(s.saidToHelp)}</p>
         <p className="small muted">{s.wishes.map((x) => w.wish[x]).join(', ')}</p>
@@ -75,11 +79,16 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
   const [shelf, setShelf] = useState<'charms' | 'stones' | 'maker'>('charms')
   // The charms' own filters live here, so opening a charm keeps them (J34).
   const [finder, setFinder] = useState<FinderFilters>(FINDER_START)
-  const [charmsOf, setCharmsOf] = useCultureFilter(CHARM_ORIGINS)
+  // The rest of the world's charms and stones come once the page has drawn (J100).
+  const world = useWorld(CHARMS_WORLD)
+  const folds = useFolds()
+  const charmOrigins = originsIn([...CHARM_ORIGINS, ...world.charms.flatMap((c) => c.origins)])
+  const stoneOrigins = originsIn([...STONE_ORIGINS, ...world.stones.flatMap((s) => s.origins)])
+  const [charmsOf, setCharmsOf] = useCultureFilter(charmOrigins)
   const [wish, setWish] = useState<CharmWish | null>(null)
   const [colour, setColour] = useState<StoneColour | null>(null)
   // Whose belief: starts on the choice of what to see (ROADMAP J22).
-  const [tradition, setTradition] = useCultureFilter(STONE_ORIGINS)
+  const [tradition, setTradition] = useCultureFilter(stoneOrigins)
   const names = ORIGIN_NAMES[lang]
   const clear = () => {
     setTradition(null)
@@ -100,14 +109,17 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
   useLayoutEffect(() => {
     window.scrollTo({ top: open ? 0 : left.current })
   }, [open])
-  const stone = open ? STONES.find((s) => s.id === open) : undefined
+  const stone = open ? [...STONES, ...world.stones].find((s) => s.id === open) : undefined
   if (stone) return <div className="shelf-page"><StoneDetail s={stone} onBack={() => show(null)} /></div>
 
-  const charm = open ? CHARMS.find((c) => c.id === open) : undefined
+  const charm = open ? [...CHARMS, ...world.charms].find((c) => c.id === open) : undefined
   if (charm) return <div className="shelf-page"><CharmDetail c={charm} onBack={() => show(null)} onGuide={() => { setGuideFrom(charm.id); show(GUIDE) }} go={go} /></div>
   if (open === GUIDE) return <div className="shelf-page"><BuyGuide onBack={() => { setGuideFrom(null); show(guideFrom) }} /></div>
 
-  const stones = filterStones(STONES, wish, colour, tradition)
+  const { shown: stones, rest } = sortWorld<Stone>(STONES, world.stones, tradition, (l, of) => filterStones(l, wish, colour, of), stonePeople)
+  const card = (s: Stone) => (
+    <ShelfCard key={s.id} title={t(s.names)} sub={[...(s.origins ? [s.origins.map((x) => names[x]).join(', ')] : []), s.colours.map((c) => w.colours[c]).join(', ')].join(' · ')} text={t(s.saidToHelp)} tags={s.wishes.map((x) => w.wish[x])} onOpen={() => show(s.id)} />
+  )
   return (
     <div className="shelf-page charms-page">
       <ShelfIntro pose="bracelet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
@@ -121,23 +133,24 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
         ))}
       </div>
       {shelf === 'charms' ? (
-        <CharmFinder filters={finder} onFilters={setFinder} tradition={charmsOf} onTradition={setCharmsOf} onOpen={show} onGuide={() => show(GUIDE)} />
+        <CharmFinder filters={finder} onFilters={setFinder} tradition={charmsOf} onTradition={setCharmsOf} onOpen={show} onGuide={() => show(GUIDE)} folds={folds} origins={charmOrigins} />
       ) : shelf === 'stones' ? (
         <>
           <p>{w.stonesIntro}</p>
-          <ShelfAdjust shown={stones.length} total={STONES.length} on={[filterLabel(tradition, names, lang), wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={clear}>
+          <ShelfAdjust shown={stones.length} total={Math.max(STONES.length, stones.length)} on={[filterLabel(tradition, names, lang), wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={clear}>
             <div className="shelf-filters">
-              <Pills label={w.tradition} options={[...mineOption(lang), ...STONE_ORIGINS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={setTradition} />
+              <OriginPicker pills label={w.tradition} options={stoneOrigins} names={names} value={tradition} onChange={setTradition} />
               <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
               <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
             </div>
           </ShelfAdjust>
-          <LensNote options={STONE_ORIGINS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
+          <LensNote options={stoneOrigins} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
           <ShelfList pose="bracelet" total={STONES.length} shown={stones.length} onReset={clear}>
-            {stones.map((s) => (
-              <ShelfCard key={s.id} title={t(s.names)} sub={s.colours.map((c) => w.colours[c]).join(', ')} text={t(s.saidToHelp)} tags={s.wishes.map((x) => w.wish[x])} onOpen={() => show(s.id)} />
-            ))}
+            {stones.map(card)}
           </ShelfList>
+          <WorldFold id="stones" entries={rest} peopleOf={stonePeople} folds={folds}>
+            {(l) => <div className="shelf-cards">{l.map(card)}</div>}
+          </WorldFold>
         </>
       ) : (
         <BraceletMaker choices={maker} onChoices={setMaker} onOpen={show} />
