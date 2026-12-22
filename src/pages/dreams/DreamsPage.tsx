@@ -1,25 +1,33 @@
 // Dream meanings (ทำนายฝัน, ROADMAP J4): type or pick what you dreamt, and read
 // what the Thai dream books, the Chinese Duke of Zhou's dream book and Miller's
 // Western dream book (1901) say, with the Thai lucky numbers and where each set
-// comes from. The search (ROADMAP J31) takes a word or a whole sentence; see filters.ts.
+// comes from. Inside a dream, "What happened in it?" narrows the answer, and other
+// countries add theirs; the diary and "After a bad dream" open from here too (J32). The search (ROADMAP J31) takes a word or a whole sentence; see filters.ts.
 // The data is in src/sections/dreams/data.ts.
-import { useState, type ReactNode } from 'react'
-import type { CultureId } from '../../arts/ids.ts'
-import { getLensState, lensCultures } from '../../shared/lens/lens.ts'
-import { LENS_WORDS } from '../../shared/lens/words.ts'
-import { pick, useLang, type Lang } from '../../i18n/lang.ts'
+import { useState } from 'react'
+import { useBackCloses } from '../../app/back.ts'
+import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
+import { THAI_UNDO, SANOOK_UNDO } from '../../sections/dreams/after.ts'
+import { DREAM_CHOICES } from '../../sections/dreams/choices/index.ts'
+import { COUNTRY_READINGS } from '../../sections/dreams/countries.ts'
 import { COMMON_DREAMS, DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
 import { DREAM_THEMES, type Dream, type DreamTheme } from '../../sections/dreams/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
+import { AfterBadDream } from './AfterBadDream.tsx'
+import { allSources, FLAG, sortBooks } from './books.tsx'
+import { Care } from './Care.tsx'
+import { Diary } from './Diary.tsx'
 import { searchDreams } from './filters.ts'
+import { OwnLines } from './OwnLines.tsx'
+import { WhatHappened } from './WhatHappened.tsx'
 import { DREAMS_WORDS } from './words.ts'
 import './dreams.css'
 
-function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
+function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: string; onBack: () => void; onDiary: () => void; onAfter: () => void }) {
   const [lang] = useLang()
   const w = useWords(DREAMS_WORDS)
   const t = (b: Both) => pick(b, lang)
@@ -27,79 +35,70 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
   /** Books with nothing on this dream: named in one line, with no card of their own. */
   const missing = (['thai', 'chinese', 'western'] as const).filter((c) => !d[c])
   const local = d.names.local?.map((n) => n.text) ?? []
+  const choices = DREAM_CHOICES[d.id]?.choices
+  const undo = THAI_UNDO[d.id]
+  const books: Parameters<typeof sortBooks>[0] = []
+  if (d.thai)
+    books.push({ id: 'thai', key: 'thai', node: (
+      <Part title={`${FLAG.thai} ${w.thai}`}>
+        <p>{t(d.thai.says)}</p>
+        {d.thai.numbers.length > 0 && (
+          <div className="dream-numbers">
+            <h4>{w.luckyNumbers}</h4>
+            {d.thai.numbers.map((n) => (
+              <p key={n.from.en + n.digits.join()} className="dream-number-row">
+                <span className="dream-digits">
+                  {n.digits.map((x) => (
+                    <span key={x} className="dream-digit">
+                      {x}
+                    </span>
+                  ))}
+                </span>
+                <span className="small muted">
+                  {w.from} {t(n.from)}
+                </span>
+              </p>
+            ))}
+            <p className="small muted">{w.numbersNote}</p>
+          </div>
+        )}
+      </Part>
+    ) })
+  if (d.chinese)
+    books.push({ id: 'chinese', key: 'chinese', node: (
+      <Part title={`${FLAG.chinese} ${w.chinese}`}>
+        <p>{t(d.chinese.says)}</p>
+        <OwnLines lines={d.chinese.lines} />
+      </Part>
+    ) })
+  if (d.western) books.push({ id: 'western', key: 'western', node: <Part title={`${FLAG.western} ${w.western}`}><p>{t(d.western.says)}</p></Part> })
+  for (const c of COUNTRY_READINGS[d.id] ?? [])
+    books.push({ id: c.tradition, key: c.tradition, node: <Part title={`${FLAG[c.tradition]} ${w.countries[c.tradition]}`}><p>{t(c.says)}</p></Part> })
   return (
-    <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} onBack={onBack}>
+    <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} back={back} onBack={onBack}>
       <Part title={w.inPlainWords}>
         <p>{t(d.calm)}</p>
         <p className="small muted">{w.beliefNote}</p>
       </Part>
-      {sortBooks(([
-      { culture: 'thai', node: <Part key="thai" title={`🇹🇭 ${w.thai}`}>
-        {d.thai && (
-          <>
-            <p>{t(d.thai.says)}</p>
-            {d.thai.numbers.length > 0 && (
-              <div className="dream-numbers">
-                <h4>{w.luckyNumbers}</h4>
-                {d.thai.numbers.map((n) => (
-                  <p key={n.from.en + n.digits.join()} className="dream-number-row">
-                    <span className="dream-digits">
-                      {n.digits.map((x) => (
-                        <span key={x} className="dream-digit">
-                          {x}
-                        </span>
-                      ))}
-                    </span>
-                    <span className="small muted">
-                      {w.from} {t(n.from)}
-                    </span>
-                  </p>
-                ))}
-                <p className="small muted">{w.numbersNote}</p>
-              </div>
-            )}
-          </>
-        )}
-      </Part> },
-      { culture: 'chinese', node: <Part key="chinese" title={`🇨🇳 ${w.chinese}`}>
-        {d.chinese && (
-          <>
-            <p>{t(d.chinese.says)}</p>
-            <details className="dream-lines">
-              <summary className="small">{w.originalLines}</summary>
-              <ul lang="zh-Hant">
-                {d.chinese.lines.map((l) => (
-                  <li key={l}>{l}</li>
-                ))}
-              </ul>
-            </details>
-          </>
-        )}
-      </Part> },
-      { culture: 'western', node: <Part key="western" title={`📖 ${w.western}`}>{d.western && <p>{t(d.western.says)}</p>}</Part> },
-      ] satisfies Parameters<typeof sortBooks>[0]).filter((b) => !missing.some((c) => c === b.culture)), lang)}
+      {choices && <WhatHappened key={d.id} choices={choices} />}
+      {sortBooks(books, lang)}
       {missing.length > 0 && <p className="small muted">{w.notInBook(missing.map((c) => w[c]).join(' · '))}</p>}
-      <Sources sources={d.sources} />
+      <Part title={w.nextTitle}>
+        {undo && (
+          <>
+            <p>{w.undo} {t(undo)}</p>
+            <p className="small muted">
+              {w.from} <a className="source-link" href={SANOOK_UNDO.url} target="_blank" rel="noreferrer">{SANOOK_UNDO.title}</a>
+            </p>
+          </>
+        )}
+        <div className="dream-calls">
+          <button type="button" className="btn secondary" onClick={onDiary}>📔 {w.after.write}</button>
+          <button type="button" className="btn secondary" onClick={onAfter}>🌤️ {w.after.title}</button>
+        </div>
+      </Part>
+      <Sources sources={allSources(d)} />
     </ShelfDetail>
-  )
-}
-
-/**
- * The dream books of the cultures chosen in the header come first; the others fold away
- * under "What other traditions say" (ROADMAP J16). With no book from the choice, all show.
- */
-function sortBooks(books: { culture: CultureId; node: ReactNode }[], lang: Lang): ReactNode {
-  const cultures = lensCultures(getLensState().lens)
-  const mine = books.filter((b) => cultures.includes(b.culture))
-  if (!mine.length || mine.length === books.length) return books.map((b) => b.node)
-  return (
-    <>
-      {mine.map((b) => b.node)}
-      <details className="dream-others">
-        <summary>{pick(LENS_WORDS, lang).otherTraditions}</summary>
-        {books.filter((b) => !mine.includes(b)).map((b) => b.node)}
-      </details>
-    </>
   )
 }
 
@@ -117,6 +116,7 @@ function About() {
           <li>{w.books.thai}</li>
           <li>{w.books.chinese}</li>
           <li>{w.books.western}</li>
+          <li>{w.books.others}</li>
         </ul>
       </details>
       <details>
@@ -134,7 +134,7 @@ function About() {
         <p className="small muted">
           {w.from}{' '}
           {DREAM_TIMING.source.url ? (
-            <a href={DREAM_TIMING.source.url} target="_blank" rel="noreferrer">
+            <a className="source-link" href={DREAM_TIMING.source.url} target="_blank" rel="noreferrer">
               {DREAM_TIMING.source.title}
             </a>
           ) : (
@@ -147,21 +147,7 @@ function About() {
   )
 }
 
-/** In place of a reading, when the dream is about being hurt or wanting to die: a kind word and who to call. */
-function Care() {
-  const w = useWords(DREAMS_WORDS).care
-  return (
-    <section className="dream-care card shelf-care">
-      <h3>{w.title}</h3>
-      <p>{w.text}</p>
-      <div className="dream-calls">
-        <a className="btn" href="tel:1323">{w.mind}</a>
-        <a className="btn" href="tel:1300">{w.abuse}</a>
-        <a className="btn secondary" href="https://findahelpline.com/" target="_blank" rel="noreferrer">{w.elsewhere}</a>
-      </div>
-    </section>
-  )
-}
+type Screen = { dream: string } | { page: 'diary'; dreams?: string[] } | { page: 'after' }
 
 export default function DreamsPage() {
   usePageArt(null)
@@ -171,16 +157,28 @@ export default function DreamsPage() {
   const t = (b: Both) => pick(b, lang)
   const [query, setQuery] = useState('')
   const [theme, setTheme] = useState<DreamTheme | null>(null)
-  const [open, setOpen] = useState<string | null>(null)
-  const show = (id: string | null) => {
-    setOpen(id)
+  /** The screens opened over the list, the newest last: a dream, the diary, "After a bad dream". */
+  const [screens, setScreens] = useState<Screen[]>([])
+  const go = (s: Screen) => {
+    setScreens([...screens, s])
     window.scrollTo({ top: 0 })
   }
-  const dream = open ? DREAMS.find((d) => d.id === open) : undefined
-  if (dream)
+  const show = (id: string) => go({ dream: id })
+  const back = () => {
+    setScreens(screens.slice(0, -1))
+    window.scrollTo({ top: 0 })
+  }
+  useBackCloses(screens.length > 0, back)
+  const top = screens.at(-1)
+  /** Opened from another of these screens: the button goes back there, not to the list. */
+  const deep = screens.length > 1 ? w.back : undefined
+  const dream = top && 'dream' in top ? DREAMS.find((d) => d.id === top.dream) : undefined
+  if (top && (dream || !('dream' in top)))
     return (
       <div className="shelf-page dreams-page">
-        <DreamDetail d={dream} onBack={() => show(null)} />
+        {dream && <DreamDetail d={dream} back={deep} onBack={back} onDiary={() => go({ page: 'diary', dreams: [dream.id] })} onAfter={() => go({ page: 'after' })} />}
+        {'page' in top && top.page === 'diary' && <Diary start={top.dreams && { dreams: top.dreams }} back={deep} onBack={back} onDream={show} />}
+        {'page' in top && top.page === 'after' && <AfterBadDream back={deep} onBack={back} onDiary={() => go({ page: 'diary' })} />}
       </div>
     )
 
@@ -198,6 +196,10 @@ export default function DreamsPage() {
       </ShelfIntro>
       <div className="shelf-filters dream-filters">
         <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
+      </div>
+      <div className="dream-calls dream-doors">
+        <button type="button" className="btn secondary" onClick={() => go({ page: 'diary' })}>📔 {w.diary.title}</button>
+        <button type="button" className="btn secondary" onClick={() => go({ page: 'after' })}>🌤️ {w.after.title}</button>
       </div>
       {/* The kind of dream sits behind Adjust (ROADMAP J20); the search box stays in view. */}
       <ShelfAdjust shown={found.length} total={DREAMS.length} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
