@@ -1,7 +1,6 @@
 // The traditions a dream can be read by: their flags, their culture in the header's "What to see",
 // and the order they show in.
 import { Fragment, type ReactNode } from 'react'
-import type { CultureId } from '../../arts/ids.ts'
 import { getLensState, lensCultures } from '../../shared/lens/lens.ts'
 import { LENS_WORDS } from '../../shared/lens/words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
@@ -12,10 +11,9 @@ import type { BadDreamCustom, Dream } from '../../sections/dreams/types.ts'
 
 export type BookId = BadDreamCustom['tradition']
 
-/** The order with nothing chosen in the header. Islam and Judaism have no culture of their own there, so they never lead. */
-export const BOOK_ORDER: readonly BookId[] = ['thai', 'chinese', 'western', 'korean', 'japanese', 'indian', 'islamic', 'jewish']
-export const FLAG: Record<BookId, string> = { thai: '🇹🇭', chinese: '🇨🇳', western: '📖', korean: '🇰🇷', japanese: '🇯🇵', indian: '🇮🇳', islamic: '🕌', jewish: '✡️' }
-const cultureOf = (b: BookId): CultureId | null => (b === 'islamic' || b === 'jewish' ? null : b)
+/** The order with nothing chosen in the header. */
+export const BOOK_ORDER: readonly BookId[] = ['thai', 'chinese', 'western', 'korean', 'japanese', 'indian']
+export const FLAG: Record<BookId, string> = { thai: '🇹🇭', chinese: '🇨🇳', western: '📖', korean: '🇰🇷', japanese: '🇯🇵', indian: '🇮🇳' }
 
 /**
  * The books of the cultures chosen in the header come first; the others fold away
@@ -25,8 +23,7 @@ export function sortBooks(books: { id: BookId; key: string; node: ReactNode }[],
   const cultures = lensCultures(getLensState().lens)
   const show = (list: typeof books) => list.map((b) => <Fragment key={b.key}>{b.node}</Fragment>)
   const mine = books.filter((b) => {
-    const c = cultureOf(b.id)
-    return c !== null && cultures.includes(c)
+    return cultures.includes(b.id)
   })
   if (getLensState().lens === 'all' || !mine.length || mine.length === books.length) return show(books)
   return (

@@ -47,7 +47,6 @@ export const SRC = {
   kwanIm: wiki('Kwan Im Thong Hood Cho Temple', 'Kwan_Im_Thong_Hood_Cho_Temple'),
   kekLokSi: wiki('Kek Lok Si', 'Kek_Lok_Si'),
   batuCaves: wiki('Batu Caves', 'Batu_Caves'),
-  quiapo: wiki('Quiapo Church', 'Quiapo_Church'),
   yonghe: wiki('Yonghe Temple', 'Yonghe_Temple'),
   yongheJobs: { title: 'Jobless young Chinese seek solace in temples, tale of failed scholar', by: 'Reuters (via Kitco)', year: 2023, url: 'https://www.kitco.com/news/off-the-wire/2023-04-26/jobless-young-chinese-seek-solace-temples-tale-failed-scholar' },
   wongTaiSin: wiki('Wong Tai Sin Temple (Hong Kong)', 'Wong_Tai_Sin_Temple_(Hong_Kong)'),

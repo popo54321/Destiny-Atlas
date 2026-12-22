@@ -10,7 +10,7 @@ import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { FESTIVALS } from '../../sections/festivals/data.ts'
+import { FESTIVALS, festivalById } from '../../sections/festivals/data.ts'
 import { FESTIVAL_YEARS, festivalDate, festivalDates, type FestivalDate } from '../../sections/festivals/dates.ts'
 import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
 import { CULTURES, KINDS, type Culture, type Festival, type GoodDaysLink, type Kind } from '../../sections/festivals/types.ts'
@@ -193,7 +193,7 @@ export default function FestivalsPage({ go }: TabProps) {
     setOpen(id)
     window.scrollTo({ top: 0 })
   }
-  const festival = open ? FESTIVALS.find((f) => f.id === open) : undefined
+  const festival = open ? festivalById(open) : undefined
   if (festival)
     return (
       <div className="shelf-page festivals-page">

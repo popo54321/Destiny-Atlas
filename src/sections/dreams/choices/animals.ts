@@ -2,7 +2,7 @@
 // source reads in its own way: the Chinese lines are in 周公解夢, the Western ones in Miller, and
 // the Thai ones on the pages the dream already cites or on those named here.
 import { THAIRATH_ANIMALS, thairath } from '../thaiPages.ts'
-import { KHAN_FIRE, KHAN_PIG, KOREA_HERALD, AGNI, QURAN_COWS } from '../countries.ts'
+import { KHAN_FIRE, KHAN_PIG, KOREA_HERALD, AGNI } from '../countries.ts'
 import type { DreamChoices } from '../types.ts'
 import { choice } from './make.ts'
 
@@ -128,7 +128,6 @@ export const ANIMAL_CHOICES: Readonly<Record<string, DreamChoices>> = {
     ],
   },
   'cow-buffalo': {
-    sources: [QURAN_COWS],
     choices: [
       choice('home', 'A cow came home', 'วัวเดินเข้าบ้าน', { chinese: ['Wealth for the family.', 'ครอบครัวจะร่ำรวย', '黃牛來家主富貴'] }),
       choice('out', 'It walked out of the gate', 'เดินออกจากบ้าน', { chinese: ['Something good is about to happen.', 'เรื่องดีๆ กำลังจะมา', '牛出門好事立至'] }),
@@ -138,7 +137,6 @@ export const ANIMAL_CHOICES: Readonly<Record<string, DreamChoices>> = {
       choice('rode', 'You rode it into town', 'ได้ขี่เข้าเมือง', { chinese: ['Happy news.', 'จะมีข่าวดี', '騎牛入城有喜臨'] }),
       choice('uphill', 'You led it up a hill', 'จูงขึ้นเขา', { chinese: ['Riches.', 'จะร่ำรวย', '牽牛上山主富貴'] }),
       choice('white', 'It was a white bull', 'เป็นวัวตัวผู้สีขาว', { western: ['You grow in wisdom, and there is usually a gain.', 'จะคิดอะไรได้ลึกขึ้น และมักได้กำไรด้วย'] }),
-      choice('fat-thin', 'Some were fat and some were thin', 'มีทั้งตัวอ้วนและตัวผอม', { islamic: ['The king’s dream in the Qur’an: good years, then hard ones. Put something aside while things are going well.', 'เหมือนฝันของกษัตริย์ในอัลกุรอาน ปีที่ดีมาก่อนแล้วตามด้วยปีที่ลำบาก ช่วงที่ยังดีอยู่ให้เก็บออมไว้บ้าง'] }),
     ],
   },
   horse: {

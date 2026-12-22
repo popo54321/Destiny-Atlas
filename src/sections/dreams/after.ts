@@ -11,9 +11,7 @@ const SANOOK_MERIT: Source = { title: 'ทำบุญสะเดาะเค�
 const CHANT: Source = { title: 'อภยปริตร (แปล) สวดแล้วไม่ฝันร้าย', by: 'Cheewajit (ชีวจิต)', url: 'https://cheewajit.com/mind/30336.html' }
 const QIANJIN: Source = { title: '千金要方 (四庫全書本), 卷81', by: '孫思邈 (Sun Simiao), Wikisource (維基文庫)', url: 'https://zh.wikisource.org/wiki/%E5%8D%83%E9%87%91%E8%A6%81%E6%96%B9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B781' }
 const HANABE: Source = { title: '夢とまじない (Dreams and charms)', by: '花部英雄 (Hanabe Hideo), Bulletin of the National Museum of Japanese History 174', year: 2012, url: 'https://rekihaku.repo.nii.ac.jp/records/2046' }
-const TALMUD: Source = { title: 'Dream amelioration', by: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dream_amelioration' }
 const KENTUCKY: Source = { title: 'Kentucky Superstitions: Dream superstitions', by: 'Daniel Lindsey Thomas and Lucy Blayney Thomas', year: 1920, url: 'https://chestofbooks.com/fairy-tale/Kentucky-Superstitions/Dream-Superstitions.html' }
-const MUSLIM: Source = { title: 'Sahih Muslim, the book of dreams', by: 'IslamicFinder', url: 'https://www.islamicfinder.org/hadith/muslim/dreams/' }
 /** When nightmares keep coming: Ireland's public health service. */
 export const HSE: Source = { title: 'Nightmares and night terrors in adults', by: 'HSE, Ireland’s health service', url: 'https://www2.hse.ie/conditions/nightmares-and-night-terrors-in-adults/' }
 
@@ -109,29 +107,6 @@ export const BAD_DREAM_CUSTOMS: readonly BadDreamCustom[] = [
     ],
     why: { en: 'This is the advice of the Agni Purana, an old Hindu book. After a good dream it says to stay up.', th: 'เป็นคำแนะนำในคัมภีร์อัคนีปุราณะของฮินดู ส่วนถ้าฝันดี ตำราบอกว่าอย่าเพิ่งนอนต่อ' },
     source: AGNI,
-  },
-  {
-    id: 'islamic-refuge',
-    tradition: 'islamic',
-    names: { en: 'Seek refuge with Allah and turn over', th: 'ขอความคุ้มครองจากอัลลอฮ์แล้วพลิกตัว' },
-    how: [
-      { en: 'Seek refuge with Allah from the dream, and spit lightly to your left three times.', th: 'ขอความคุ้มครองจากอัลลอฮ์ให้พ้นจากฝันนั้น และถ่มเบาๆ ไปทางซ้าย 3 ครั้ง' },
-      { en: 'Turn over onto your other side.', th: 'พลิกตัวไปนอนอีกข้าง' },
-      { en: 'Don’t tell a bad dream to anyone. Tell a good one only to people you love.', th: 'ฝันร้ายไม่ต้องเล่าให้ใครฟัง ส่วนฝันดีให้เล่าเฉพาะกับคนที่รัก' },
-    ],
-    why: { en: 'From the sayings of the Prophet Muhammad in Sahih Muslim, which add that the dream will then do no harm.', th: 'มาจากคำสอนของท่านนบีมุฮัมมัดในเศาะฮีฮ์มุสลิม ซึ่งบอกว่าทำแล้วฝันนั้นจะไม่เป็นอันตราย' },
-    source: MUSLIM,
-  },
-  {
-    id: 'jewish-three',
-    tradition: 'jewish',
-    names: { en: 'Ask three friends to say it is good', th: 'ให้เพื่อนสามคนบอกว่าเป็นฝันดี' },
-    how: [
-      { en: 'Bring three people together and tell them you had a good dream.', th: 'ชวนคนมาสามคน แล้วบอกว่าเมื่อคืนฝันดี' },
-      { en: 'They answer that it is good, and may it stay good.', th: 'ให้ทุกคนตอบว่าดีแล้ว ขอให้ดีต่อไป' },
-    ],
-    why: { en: 'A Jewish custom from the Talmud, and very close to the Thai one.', th: 'เป็นธรรมเนียมของชาวยิวจากคัมภีร์ทัลมุด คล้ายกับการแก้ฝันของไทยมาก' },
-    source: TALMUD,
   },
   {
     id: 'western-breakfast',

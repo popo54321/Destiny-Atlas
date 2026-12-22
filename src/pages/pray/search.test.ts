@@ -34,6 +34,9 @@ describe('the search of Places to pray', () => {
     for (const [q, id] of god) all(q, (p) => deitiesOf(p.id).includes(id))
   })
 
+  it('says it found nothing for a country with no place, not that some come close', () => {
+    for (const q of ['philippines', 'manila', 'ฟิลิปปินส์']) expect(searchPlaces(PLACES, q), q).toEqual({ found: [] })
+  })
   it('puts a god, a wish and a place together', () => {
     all('ganesha in india', (p) => p.country === 'india' && deitiesOf(p.id).includes('ganesha'))
     expect(ids('Ganesha Pune')).toEqual(['dagdusheth-ganpati-pune'])

@@ -83,7 +83,7 @@ export const FIRST_VISIT: Record<VisitKind, FirstVisit> = {
 }
 
 /**
- * Which first-visit steps suit a place. None for a church, a Sikh temple or the shrine in Si Racha: there is
+ * Which first-visit steps suit a place. None for a Sikh temple or the shrine in Si Racha: there is
  * one of each, and its own entry already starts at the gate.
  */
 export function visitKindOf({ kind, country }: Pick<Place, 'kind' | 'country'>): VisitKind | null {
@@ -91,7 +91,7 @@ export function visitKindOf({ kind, country }: Pick<Place, 'kind' | 'country'>):
   if (kind === 'chinese-shrine') return 'chinese'
   if (kind === 'hindu-shrine') return 'hindu'
   if (kind === 'shinto-shrine') return thai ? null : 'shinto'
-  if (kind === 'church' || kind === 'sikh-temple') return null
+  if (kind === 'sikh-temple') return null
   if (!thai) return 'buddhist-abroad'
   return kind === 'buddhist-temple' ? 'thai-temple' : 'thai-shrine'
 }

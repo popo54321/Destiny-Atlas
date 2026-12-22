@@ -127,7 +127,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
     culture: 'chinese',
     when: b('The seventh day of the seventh Chinese lunar month, in August.', 'วันที่ 7 เดือน 7 ตามปฏิทินจีน มักตรงกับเดือนสิงหาคม'),
     whatFor: b(
-      'The weaver girl and the cowherd, two stars kept apart by the Milky Way, meet on this one night. It is known today as the Chinese Valentine’s Day. In the past girls prayed for skilful hands and a good match.',
+      'The weaver girl and the cowherd, two stars kept apart by the Milky Way, meet on this one night. Today it is the Chinese day of love. In the past girls prayed for skilful hands and a good match.',
       'ตำนานเล่าว่าสาวทอผ้ากับหนุ่มเลี้ยงวัวซึ่งเป็นดาว 2 ดวง ถูกทางช้างเผือกกั้นไว้ ได้เจอกันแค่คืนนี้คืนเดียว ปัจจุบันถือเป็นวันแห่งความรักของจีน สมัยก่อนผู้หญิงขอพรให้มีฝีมือและได้คู่ที่ดี',
     ),
     offerings: [b('Fruit, flowers and small fried pastries, set out under the night sky.', 'ผลไม้ ดอกไม้ และขนมทอดชิ้นเล็ก วางไหว้ใต้ท้องฟ้าตอนกลางคืน')],

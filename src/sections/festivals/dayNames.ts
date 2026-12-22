@@ -9,8 +9,7 @@ export const SEOLLAL_DAYS = [b('Seollal eve', 'วันก่อนซอลล
 export const CHUSEOK_DAYS = [b('Chuseok eve', 'วันก่อนชูซ็อก'), b('Chuseok', 'ชูซ็อก'), b('Day after Chuseok', 'วันหลังชูซ็อก')]
 export const PONGAL_DAYS = [b('Bhogi, clearing out the old', 'โภคี วันทิ้งของเก่า'), b('Pongal, thanks to the Sun', 'โปงกัล วันขอบคุณพระอาทิตย์'), b('Mattu Pongal, thanks to the cattle', 'มัตตุโปงกัล วันขอบคุณวัวควาย'), b('Kaanum Pongal, visiting day', 'กาณุมโปงกัล วันเยี่ยมญาติ')]
 export const CHHATH_DAYS = [b('Chhath: bathing day', 'ฉัฐ วันอาบน้ำชำระกาย'), b('Chhath: fasting day', 'ฉัฐ วันอดอาหาร'), b('Chhath: evening offering', 'ฉัฐ วันบูชาพระอาทิตย์ตก'), b('Chhath: dawn offering', 'ฉัฐ วันบูชาพระอาทิตย์ขึ้น')]
-export const EASTER_DAYS = [b('Good Friday', 'กู๊ดฟรายเดย์'), b('Holy Saturday', 'วันเสาร์ศักดิ์สิทธิ์'), b('Easter Sunday', 'วันอีสเตอร์'), b('Easter Monday', 'อีสเตอร์มันเดย์')]
-export const MIDSUMMER_DAYS = [b('Midsummer Eve', 'คืนก่อนมิดซัมเมอร์'), b('Midsummer Day', 'วันมิดซัมเมอร์')]
+export const SAMHAIN_DAYS = [b('Samhain night', 'คืนซาวิน'), b('Samhain, the first day of winter', 'ซาวิน วันแรกของหน้าหนาว')]
 export const YEAR_END_DAYS = [b('New Year’s Eve', 'คืนส่งท้ายปี'), b('New Year’s Day', 'วันขึ้นปีใหม่')]
 
 export const SAMBOK_NAMES = [b('First hot day (Chobok)', 'วันร้อนที่ 1 (โชบก)'), b('Second hot day (Jungbok)', 'วันร้อนที่ 2 (จุงบก)'), b('Last hot day (Malbok)', 'วันร้อนสุดท้าย (มัลบก)')]

@@ -164,7 +164,7 @@ const SOLAR_HOLIDAYS: { m: number; d: number; h: Holiday; shown?: (y: number) =>
   { m: 8, d: 15, h: { ko: '광복절', en: 'Liberation Day', publicHoliday: true, traditional: false } },
   { m: 10, d: 3, h: { ko: '개천절', en: 'National Foundation Day', publicHoliday: true, traditional: false } },
   { m: 10, d: 9, h: { ko: '한글날', en: 'Hangul Day', publicHoliday: true, traditional: false } },
-  { m: 12, d: 25, h: { ko: '성탄절', en: 'Christmas Day', publicHoliday: true, traditional: false } },
+  { m: 12, d: 25, h: { ko: '공휴일', en: 'Winter holiday', publicHoliday: true, traditional: false } },
 ]
 
 // ---------- One day of the almanac ----------
