@@ -79,7 +79,7 @@ export function thaiYaMonth({ highlights, periods }: ThaiWindow, y: number, m: n
   const ts = highlights.filter((h) => h.window.from.year === y && h.window.from.month === m).map(thaiTrigger)
   if (!main) return null
   const tone = periodTone(main.place)
-  const others = here.filter((x) => x !== main && share(x) >= 86_400_000)
+  const others = here.filter((x) => x !== main && share(x) >= 3 * 86_400_000)
   return {
     art: 'thai',
     tone,
