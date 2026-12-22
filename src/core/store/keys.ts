@@ -57,6 +57,10 @@ export const KEYS = {
   plumHistory: 'bazi.plum.history.v1',
   liuyaoHistory: 'bazi.liuyao.history.v1',
   learn: 'bazi.learn.v1',
+  /** The vows people keep (บนไว้ / แก้บน), one list for everyone, each under its person (src/people/vows.ts). Added 22 December 2026 (J35). */
+  vows: 'bazi.vows.v1',
+  /** The size of the letters in the chants (src/pages/chants/chantSize.ts). Added 22 December 2026 (J35). */
+  chantSize: 'bazi.chantSize.v1',
 } as const
 
 export type StorageKey = (typeof KEYS)[keyof typeof KEYS]

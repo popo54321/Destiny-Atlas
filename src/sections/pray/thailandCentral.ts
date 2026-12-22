@@ -2,6 +2,7 @@
 // checked against the pages listed in sources.ts. Written as belief.
 import type { Place } from './types.ts'
 import { b, SRC } from './sources.ts'
+import { GANESHA_LINE, LAKSHMI_LINE, UMA_LINE } from '../chants/lines.ts'
 
 const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร')
 const SHRINE_DRESS = b('Dress politely. It is an open-air shrine, so shoes can stay on.', 'แต่งกายสุภาพ ศาลอยู่กลางแจ้ง ใส่รองเท้าได้')
@@ -19,7 +20,7 @@ const LAKSHMI = b('Lakshmi, the Hindu goddess of wealth and love, wife of the go
 const LAKSHMI_SET = b('9 sticks of incense, 8 lotuses (pink if you can), and 5–8 red apples or 5 kinds of lucky fruit.', 'ธูป 9 ดอก ดอกบัว 8 ดอก (สีชมพูยิ่งดี) และแอปเปิลแดง 5–8 ลูก หรือผลไม้มงคล 5 อย่าง')
 const LAKSHMI_NAME = b('Tell her your full name, address and date of birth, and describe clearly what you hope for.', 'บอกชื่อ นามสกุล ที่อยู่ และวันเดือนปีเกิดให้ชัด แล้วบอกสิ่งที่ขออย่างละเอียด')
 const LAKSHMI_NO_VOW = b('One guide says to simply ask and not to promise her a gift in return (บน). Instead, plan to make merit, pray, meditate or eat vegetarian for 1–3 months once the wish comes true.', 'มีคู่มือแนะนำให้ขอเฉย ๆ ห้ามบน แต่ตั้งใจไว้ว่าถ้าสมหวังจะทำบุญ สวดมนต์ นั่งสมาธิ หรือกินมังสวิรัติ 1–3 เดือน')
-const LAKSHMI_MANTRA = b('The short prayer is “Om Sri Maha Lakshmi Je Namaha” (โอม ศรี มหาลักษมี เจ นะมะฮา).', 'บทสวดแบบย่อคือ “โอม ศรี มหาลักษมี เจ นะมะฮา”')
+const LAKSHMI_MANTRA = b(`The short prayer is “${LAKSHMI_LINE.sound}” (${LAKSHMI_LINE.text}).`, `บทสวดแบบย่อคือ “${LAKSHMI_LINE.text}”`)
 const LAKSHMI_WAY_OUT = b('When you finish, don’t walk back the way you came. Leave by the other side, passing in front of her: people say this way she sees you and grants the wish.', 'ไหว้เสร็จแล้วอย่าเดินย้อนทางเดิม ให้ออกอีกทางที่ผ่านหน้าพระแม่ เชื่อกันว่าท่านจะเห็นเราและรับคำขอ')
 const LAKSHMI_FRIDAY = b('People suggest going on a Friday and wearing pink or another bright colour, because they say Lakshmi likes pink.', 'คนนิยมไปวันศุกร์ และใส่เสื้อสีชมพูหรือสีสดใส เพราะเชื่อกันว่าพระแม่ลักษมีชอบสีชมพู')
 
@@ -39,7 +40,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     ),
     howToPray: [
       b('Light 9 sticks of incense and a candle.', 'จุดธูป 9 ดอก เทียน 1 เล่ม'),
-      b('Say “Om Sri Ganeshaya Namaha” (โอม ศรี คะเณศายะ นะมะหะ) three times.', 'สวด “โอม ศรี คะเณศายะ นะมะหะ” 3 จบ'),
+      b(`Say “${GANESHA_LINE.sound}” (${GANESHA_LINE.text}) three times.`, `สวด “${GANESHA_LINE.text}” 3 จบ`),
       ONE_WISH,
       b('Offerings and steps can change: read the signs or ask the people looking after the shrine.', 'ของถวายและขั้นตอนอาจเปลี่ยนได้ ดูป้ายหรือถามผู้ดูแลก่อน'),
     ],
@@ -90,7 +91,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     ),
     howToPray: [
       b('Light 10 sticks of incense and offer flowers.', 'จุดธูป 10 ดอก และถวายดอกไม้'),
-      b('Her prayer starts with “Om Tassat” three times; a short line is “Om Uma Devi Namaha” (โอม อุมาเทวี นะมะฮา).', 'บทบูชาขึ้นต้นด้วย “โอม ตัสสัต” 3 จบ บทสั้นคือ “โอม อุมาเทวี นะมะฮา”'),
+      b(`Her prayer starts with “Om Tat Sat” (โอม ตัสสัต) three times; a short line is “${UMA_LINE.sound}” (${UMA_LINE.text}).`, `บทบูชาขึ้นต้นด้วย “โอม ตัสสัต” 3 จบ บทสั้นคือ “${UMA_LINE.text}”`),
       ONE_WISH,
     ],
     offerings: [b('Marigolds or red roses, fruit, grains, and sweets made without meat or eggs.', 'ดอกดาวเรืองหรือกุหลาบแดง ผลไม้ ธัญพืช และขนมหวานที่ไม่มีเนื้อสัตว์และไข่')],

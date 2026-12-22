@@ -363,6 +363,20 @@ async function main() {
             await go(tab)
             await audit(tab)
           }
+          // The chants (J35): the list, one short chant and one long one; then the vows page and its form.
+          await go('chants')
+          await audit('chants')
+          for (const n of [0, 5]) {
+            await go('chants')
+            await page.locator('.shelf-card').nth(n).click()
+            await settle(page)
+            await audit(`chants, chant ${n + 1}`)
+          }
+          await go('vows')
+          await audit('vows')
+          await page.locator('.vows-page .btn').first().click()
+          await settle(page)
+          await audit('vows, a new vow')
           // The feng shui compass (J9): the find card, the typing panel (a browser here has no compass),
           // the Adjust panel, then the answer with "Why?" opened (openAll opens the folds).
           await go('compass')

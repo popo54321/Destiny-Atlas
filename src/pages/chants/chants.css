@@ -1,0 +1,40 @@
+/* The chants, the vows page and the vows card on Today (ROADMAP J35). Shared colour tokens only; buttons at least 44 px tall. */
+.chants-page .btn, .vows-page .btn, .vows-due .btn, .chant-btn { min-height: 2.75rem; }
+.chant-group h3 { margin: 0 0 0.5rem; }
+.chant { display: grid; gap: 0.5rem; padding: 0.7rem 0.9rem; border-left: 4px solid var(--moo-gold); border-radius: 8px; background: var(--moo-gold-soft); }
+.shelf-part .chant p { margin: 0; }
+.chant .chant-thai { font-size: var(--chant-size); line-height: 1.7; }
+/* A word longer than the line may break; any other moves to the next line whole. */
+.chant-word { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+.chant .chant-sound { line-height: 1.5; overflow-wrap: anywhere; }
+.chants-page h4, .birth-page .chant-sizes { margin: 0.9rem 0 0.4rem; }
+.chant-means { margin-top: 0.5rem; }
+.chant-sizes { display: grid; gap: 0.3rem; }
+.chant-sizes > div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chant-sizes .person-chip { min-height: 2.75rem; }
+.chant-facts { display: grid; gap: 0.1rem 1rem; margin: 0; }
+.chant-facts dt, .chant-meanings dt { font-weight: 600; }
+.chant-facts dd { margin: 0 0 0.6rem; min-width: 0; }
+.chant-facts dd:last-child { margin-bottom: 0; }
+.chant-facts ol { margin: 0; padding-left: 1.3rem; }
+@media (min-width: 620px) { .chant-facts { grid-template-columns: 9rem minmax(0, 1fr); } }
+.chant-meanings { display: grid; gap: 0.6rem; margin: 0; }
+.chant-meanings dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
+.chant-links { display: grid; gap: 0.5rem; margin-top: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.chant-link { display: grid; gap: 0.1rem; min-height: 2.75rem; padding: 0.55rem 0.8rem; text-align: left; font: inherit; color: var(--text); text-decoration: none; background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 14px; cursor: pointer; overflow-wrap: anywhere; }
+.chant-link:hover, .chant-link:focus-visible { border-color: var(--accent); }
+a.chant-link span { color: var(--accent); }
+.vow-whose { color: var(--heading); overflow-wrap: anywhere; }
+.vow-form { display: grid; gap: 0.7rem; }
+.vow-form h3, .vow-form p { margin: 0; }
+.vow-form label { display: grid; gap: 0.25rem; min-width: 0; font-weight: 600; }
+.vow-form input, .vow-form textarea { width: 100%; min-width: 0; min-height: 2.75rem; font-weight: 400; }
+.vow-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.vow-card { display: grid; gap: 0.5rem; }
+.vow-card > * { margin: 0; }
+.vow-card h3 { overflow-wrap: anywhere; }
+.vow-due { font-weight: 600; }
+.vows-page .fold-body > .vow-card + .vow-card { margin-top: 0.7rem; }
+.vows-due ul { margin: 0.4rem 0 0.7rem; padding: 0; list-style: none; display: grid; gap: 0.5rem; }
+.vows-due h3 { margin: 0; }
+.vows-due li { overflow-wrap: anywhere; }

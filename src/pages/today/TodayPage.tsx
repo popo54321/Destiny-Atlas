@@ -2,25 +2,31 @@
 // and where right now falls, for the person chosen in the header. The reading
 // itself is DayReading, which the Calendar tab also shows for a tapped day. On a
 // computer the answer card sits beside the hours and the detail (ROADMAP J21).
+// Above it, only when there is one, a vow whose day of thanks is near (J35).
 import { DayReading } from './DayReading.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { pick } from '../../i18n/lang.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
+import type { TabProps } from '../../sections/types.ts'
+import { VowsDue } from '../chants/VowsDue.tsx'
 import { useLayout } from '../../app/layout.ts'
 
 export { DayReading }
 
-export default function TodayPage() {
+export default function TodayPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const wide = useLayout() === 'computer'
   return (
-    <DayReading
-      wide={wide}
-      head={
-        <h2>
-          {pick(W).today} <span className="today-term">今日</span>
-        </h2>
-      }
-    />
+    <>
+      <VowsDue go={go} />
+      <DayReading
+        wide={wide}
+        head={
+          <h2>
+            {pick(W).today} <span className="today-term">今日</span>
+          </h2>
+        }
+      />
+    </>
   )
 }

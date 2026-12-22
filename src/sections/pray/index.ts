@@ -3,7 +3,7 @@
 // loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
 import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
-import type { SectionModule } from '../types.ts'
+import type { SectionModule, TabProps } from '../types.ts'
 
 export const pray: SectionModule = {
   id: 'pray',
@@ -17,7 +17,7 @@ export const pray: SectionModule = {
       label: { en: 'Places to pray', th: 'ที่ขอพร' },
       icon: '🙏',
       note: { en: 'Temples and shrines, and what to ask for at each', th: 'วัดและศาล แต่ละที่ขอเรื่องอะไร' },
-      Page: lazyPage(() => import('../../pages/pray/PrayPage.tsx')),
+      Page: lazyPage<TabProps>(() => import('../../pages/pray/PrayPage.tsx')),
     },
   ],
 }

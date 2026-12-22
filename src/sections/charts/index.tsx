@@ -14,7 +14,7 @@ export const charts: SectionModule = {
   arts: ORDER.culture,
   look: ATLAS_LOOK,
   tabs: [
-    { id: 'today', label: { en: W.en.today, th: W.th.today }, icon: '☀️', note: { en: W.en.goodAndPoorTimes, th: W.th.goodAndPoorTimes }, Page: lazyPage(() => import('../../pages/today/TodayPage.tsx')) },
+    { id: 'today', label: { en: W.en.today, th: W.th.today }, icon: '☀️', note: { en: W.en.goodAndPoorTimes, th: W.th.goodAndPoorTimes }, Page: lazyPage<TabProps>(() => import('../../pages/today/TodayPage.tsx')) },
     {
       id: 'read',
       label: { en: W.en.readings, th: W.th.readings },

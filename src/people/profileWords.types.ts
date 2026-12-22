@@ -8,7 +8,8 @@ export interface ProfileWords {
   loadFromFile: string
   unlock: (label: string | number) => string
   lock: (label: string | number) => string
-  removeFromThisBrowser: (label: string | number) => string
+  /** `vows`: how many vows go with the person. */
+  removeFromThisBrowser: (label: string, vows: number) => string
   remove: (label: string | number) => string
   storageNote: string
   lockedNote: (label: string | number) => string
