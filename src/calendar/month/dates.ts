@@ -4,7 +4,8 @@
 //   its first day, and the Buddhist holy days (วันพระ);
 // - Chinese: the lunar date and the solar terms (getCalendar, lunar-typescript), in China's time;
 // - Korean: the Korean lunar date and holidays (koreanMonth), in Korea's time;
-// - Japanese: the six-day luck cycle (六曜) and the old-calendar date (dayInfo in Nine Star Ki);
+// - Japanese: the six-day luck cycle (六曜) and the old-calendar date, in Japan's time
+//   (dayInfo in Nine Star Ki's almanac.ts, the one source for every page);
 // - Hindu: the lunar day at sunrise in Bangkok (panchangMonth);
 // - Western: the Moon's phase, worked out with astronomy-engine in the device's time zone.
 import type { CultureId } from '../../arts/ids.ts'
@@ -13,9 +14,9 @@ import { getCalendar } from '../../core/almanac/index.ts'
 import { koreanMonth } from '../../arts/saju/almanac.ts'
 import { HOLIDAY_TH, TERM_TH } from '../../arts/saju/almanac.th.ts'
 import { EXTRA_HOLIDAY_TH } from '../../arts/saju/plainCalendar.ts'
-import { dayInfo } from '../../arts/ninestar/ninestar.ts'
-import { MARK_TEXT, ROKUYO_TEXT } from '../../arts/ninestar/texts.ts'
-import { MARK_SHORT, MARK_TH, ROKUYO_SHORT, ROKUYO_TH } from '../../arts/ninestar/plainCalendar.ts'
+import { ROKUYO, dayInfo, type Mark } from '../../arts/ninestar/almanac.ts'
+import { CHOKU_TEXT, MARK_TEXT, ROKUYO_TEXT, SPELL_TEXT } from '../../arts/ninestar/texts.ts'
+import { CHOKU_TH, MARK_SHORT, MARK_TH, MARK_WORD, ROKUYO_SHORT, ROKUYO_TH, ROKUYO_WORD, SPELL_SHORT, SPELL_TH } from '../../arts/ninestar/plainCalendar.ts'
 import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
 import { tithiName } from '../../arts/vedic/vedic.ts'
 import { tithiNameTh } from '../../arts/vedic/texts.th.ts'
@@ -35,12 +36,18 @@ export interface TradDay {
   iso: string
   /** The short date in the day's cell (๕ค่ำ, 初五, 11.5, 大安, Shukla 5, a moon). */
   short: string
+  /** A word under the short date saying what it means, where the short date is a sign most readers can't read (大安). */
+  word?: string
   /** The date in everyday words, for the panel and the cell's label for screen readers. */
   full: Said
   /** A day the calendar marks: a holy day, the 1st or 15th, a full moon. `good` and `bad` colour it. */
   mark?: 'key' | 'good' | 'bad'
   /** A small label for the cell when the day has no festival: วันพระ, a solar term, Full moon. */
   label?: string
+  /** The label is a warning (不成就日), so it is red. */
+  labelBad?: boolean
+  /** The label in fuller words for screen readers, where it is cut short to fit. */
+  labelSaid?: string
   /** More about the day, for the panel. */
   notes: Said[]
 }
@@ -124,21 +131,49 @@ function korean(year: number, month: number, lang: Lang): TradDay[] {
   })
 }
 
+/** The one special day a cell labels, the most telling first (MARK_WORD's order). */
+const GRID_MARKS = Object.keys(MARK_WORD) as Mark[]
+const gridMark = (marks: Mark[]): Mark | undefined => GRID_MARKS.find((m) => marks.includes(m))
+
+/** What a grid's signs and small words mean, for the list under it: only Japan's needs one. */
+export interface GridKey {
+  title: string
+  items: { term: string; word: string; text: string }[]
+}
+export function gridKey(culture: CultureId, days: readonly TradDay[], lang: Lang): GridKey | null {
+  if (culture !== 'japanese') return null
+  const labels = new Set(days.map((d) => d.label))
+  return {
+    title: MONTH_GRID_WORDS[lang].jaKey,
+    items: [
+      ...ROKUYO.map((r) => ({ term: r, word: tr(ROKUYO_WORD[r].word, lang), text: tr(ROKUYO_WORD[r].means, lang) })),
+      ...GRID_MARKS.filter((m) => labels.has(tr(MARK_WORD[m]!.word, lang))).map((m) => ({ term: m, word: tr(MARK_WORD[m]!.word, lang), text: tr(MARK_WORD[m]!.means, lang) })),
+    ],
+  }
+}
+
 function japanese(year: number, month: number, lang: Lang): TradDay[] {
   const w = MONTH_GRID_WORDS[lang]
+  const th = lang === 'th'
   const out: TradDay[] = []
   for (let day = 1; day <= daysInMonth(year, month); day++) {
     const d = dayInfo({ year, month, day })
     const r = ROKUYO_SHORT[d.rokuyo]
-    const text = (lang === 'th' ? ROKUYO_TH : ROKUYO_TEXT)[d.rokuyo].text
-    const notes: Said[] = [{ text: w.jaOld(d.lunar.month, d.lunar.day), term: `旧暦 ${d.lunar.month}月${d.lunar.day}日` }]
-    for (const m of d.marks) notes.push({ text: `${tr(MARK_SHORT[m] ?? { en: m }, lang)}: ${(lang === 'th' ? MARK_TH : MARK_TEXT)[m]?.text ?? ''}`, term: m })
+    const text = (th ? ROKUYO_TH : ROKUYO_TEXT)[d.rokuyo].text
+    const notes: Said[] = [{ text: w.jaOld(d.lunar.month, d.lunar.day, d.lunar.leap), term: `旧暦 ${d.lunar.leap ? '閏' : ''}${d.lunar.month}月${d.lunar.day}日` }]
+    for (const m of d.marks) notes.push({ text: `${tr(MARK_SHORT[m] ?? { en: m }, lang)}: ${(th ? MARK_TH : MARK_TEXT)[m]?.text ?? ''}`, term: m })
+    for (const s of d.spells) notes.push({ text: `${tr(SPELL_SHORT[s], lang)}: ${(th ? SPELL_TH : SPELL_TEXT)[s].text}`, term: s })
+    notes.push({ text: w.jaOfficer((th ? CHOKU_TH : CHOKU_TEXT)[d.choku].text), term: `十二直 ${d.choku}` })
+    const top = gridMark(d.marks)
     out.push({
       iso: isoOf({ year, month, day }),
       short: d.rokuyo,
+      word: tr(ROKUYO_WORD[d.rokuyo].word, lang),
       full: { text: w.rokuyo(tr(r.word, lang), text), term: d.rokuyo },
       mark: r.tone || undefined,
-      label: d.marks.includes('天赦日') ? tr(MARK_SHORT['天赦日'], lang) : undefined,
+      label: top && tr(MARK_WORD[top]!.word, lang),
+      labelBad: top && !MARK_WORD[top]!.good,
+      labelSaid: top && tr(MARK_SHORT[top], lang),
       notes,
     })
   }

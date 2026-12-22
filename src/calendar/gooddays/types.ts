@@ -101,18 +101,30 @@ export class Tally {
   reasons: string[] = []
   warnings: string[] = []
   bans: string[] = []
+  private points = new Map<string, number>()
   good(points: number, text: string) {
     this.score += points
     this.reasons.push(text)
+    this.points.set(text, points)
   }
   bad(points: number, text: string) {
     this.score -= points
     this.warnings.push(text)
+    this.points.set(text, points)
   }
   block(text: string) {
     this.blocked = true
     this.warnings.push(text)
     this.bans.push(text)
+  }
+  /**
+   * Put the reasons in the order of what they counted for, so the first one is what earned the
+   * grade (the short cards show only the first). Bans come first among the warnings; ties stay as written.
+   */
+  heaviestFirst() {
+    const weight = (s: string) => (this.bans.includes(s) ? 99 : (this.points.get(s) ?? 0))
+    this.reasons.sort((a, b) => weight(b) - weight(a))
+    this.warnings.sort((a, b) => weight(b) - weight(a))
   }
   done(art: ArtId, cut: [number, number, number], extra: Partial<ArtDay> = {}): ArtDay {
     return { art, score: this.blocked ? -99 : round1(this.score), grade: gradeOf(this.score, this.blocked, cut), reasons: this.reasons, warnings: this.warnings, ...(this.bans.length ? { bans: this.bans } : {}), ...extra }

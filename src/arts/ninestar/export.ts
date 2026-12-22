@@ -1,16 +1,14 @@
 // Nine Star Ki's section of the calendar export, with the Japanese almanac.
-import { localToUtc } from '../../chart/engine/time.ts'
 import { byMonths, cached, type ExportPerson } from '../../export/calendar/context.ts'
 import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
 import { dashList as list } from '../../core/text/index.ts'
 import { isoOf } from '../../core/time/index.ts'
-import { dayDirections, monthPeriod, nineStarChart, nineStarMonth, PALACE_EN, relation, solarYearMonth, yearPeriod, type DayInfo, type DirectionInfo, type NineStarChart, type Period } from './ninestar.ts'
+import { boardsOn, dayDirections, monthPeriod, nineStarChart, nineStarMonth, PALACE_EN, relation, yearPeriod, type DayInfo, type DirectionInfo, type NineStarChart, type Period } from './ninestar.ts'
 import { nineStarReading, nineStarText, starName } from './reading.ts'
-import { MARK_TEXT, PALACE_THEME, ROKUYO_TEXT } from './texts.ts'
+import { CHOKU_TEXT, MARK_TEXT, PALACE_THEME, ROKUYO_TEXT, SPELL_TEXT } from './texts.ts'
 
 const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
-const noonIn = (d: DayRef, tz: string) => localToUtc({ year: d.year, month: d.month, day: d.day, hour: 12, minute: 0 }, tz)
 
 const ns = (p: ExportPerson): NineStarChart => cached(p.chart, 'ninestar', () => nineStarChart(p.chart))
 const dirLine = (dirs: DirectionInfo[]) => {
@@ -22,8 +20,8 @@ const periodLine = (p: Period) => `centre ${starName(p.center)}; your star in ${
 export const nineStarExport: ArtExport = {
   id: 'ninestar',
   title: 'Nine Star Ki 九星気学 with the Japanese almanac 暦',
-  school: () => 'Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 from the lunar date; 天赦日, 一粒万倍日, 不成就日, 寅の日, 巳の日 and 三隣亡 by the usual almanac tables.',
-  timing: () => 'Day lines follow the calendar date (Japanese almanac days, midnight to midnight). Year and month boards change at the 節 solar terms.',
+  school: () => 'Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).',
+  timing: () => 'Day lines follow the calendar date in Japan (UTC+9), midnight to midnight; the lunar date is Japan’s, not China’s. Year and month boards change at the 節 solar terms; here a term’s whole day has the new board.',
   profile: (p, today) => nineStarText(ns(p), p.name, today),
   reading: (p) => nineStarReading(ns(p)),
   periods: (ctx) => {
@@ -32,19 +30,19 @@ export const nineStarExport: ArtExport = {
     const seenY = new Set<number>()
     const seenM = new Set<string>()
     for (const d of ctx.days) {
-      const s = solarYearMonth(noonIn(d, 'Asia/Tokyo'))
+      const s = boardsOn(d)
       if (!seenY.has(s.year)) {
         seenY.add(s.year)
-        out.push(`Year from 立春 ${s.year} (${s.yearBranch}): ${periodLine(yearPeriod(c, s.year))}`)
+        out.push(`Year from 立春 ${s.year} (${yearPeriod(c, s.year).branch}): ${periodLine(yearPeriod(c, s.year))}`)
       }
       const k = `${s.year}-${s.month}`
       if (seenM.has(k)) continue
       seenM.add(k)
-      out.push(`Month ${s.monthBranch} (in force on ${d.iso}): ${periodLine(monthPeriod(c, s.year, s.month))}`)
+      out.push(`Month ${s.branch} (in force on ${d.iso}): ${periodLine(monthPeriod(c, s.year, s.month))}`)
     }
     return out
   },
-  dayFields: 'date weekday | day stem-branch | lunar month/day | 六曜 | day star | special days | day star against your main star | your day directions (for short trips and errands)',
+  dayFields: 'date weekday | day stem-branch | lunar month/day | 六曜 | day star | special days | spells | day officer 十二直 | day star against your main star | your day directions (for short trips and errands)',
   days: (ctx) => {
     const c = ns(ctx.person)
     const all: Map<string, DayInfo> = byMonths(ctx, nineStarMonth, (x) => isoOf(x.date))
@@ -53,10 +51,12 @@ export const nineStarExport: ArtExport = {
       return [
         wd(d),
         x.ganzhi,
-        `${x.lunar.month}/${x.lunar.day}`,
+        `${x.lunar.leap ? 'leap ' : ''}${x.lunar.month}/${x.lunar.day}`,
         `${x.rokuyo} ${ROKUYO_TEXT[x.rokuyo].en}`,
         starName(x.star),
         list(x.marks.map((m) => `${m} ${MARK_TEXT[m].en} (${MARK_TEXT[m].good ? 'good' : 'bad'})`)),
+        list(x.spells.map((s) => `${s} ${SPELL_TEXT[s].en}`)),
+        `${x.choku} ${CHOKU_TEXT[x.choku].en}`,
         relation(c.honmei, x.star),
         dirLine(dayDirections(c, x)),
       ].join(' | ')

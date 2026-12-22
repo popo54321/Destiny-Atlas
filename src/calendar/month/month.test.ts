@@ -4,7 +4,7 @@ vi.hoisted(() => {
   // The Moon's phase is worked out for the device's day; Bangkok's, as for Po.
   ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'Asia/Bangkok'
 })
-import { chineseDay, tradMonth, DATE_CULTURES } from './dates.ts'
+import { chineseDay, gridKey, tradMonth, DATE_CULTURES } from './dates.ts'
 import { festivalCultures, monthFestivals, shortName } from './festivals.ts'
 import { dateCultures, dotArts, dotOf, startCulture } from './choice.ts'
 import { MONTH_GRID_WORDS } from './words.ts'
@@ -58,6 +58,19 @@ describe('traditional dates, December 2026', () => {
     expect(day('japanese', 'th', 2026, 12, 4).full.text).toContain('ดีทั้งวัน')
     // The cycle runs 先勝 友引 先負 仏滅 大安 赤口 through each lunar month.
     expect(tradMonth('japanese', 2026, 12, 'en').slice(8, 14).map((d) => d.short)).toEqual(['大安', '赤口', '先勝', '友引', '先負', '仏滅'])
+  })
+
+  it('Japanese: a word under the kanji, one label, and a list of what they mean', () => {
+    expect(day('japanese', 'en', 2026, 12, 15)).toMatchObject({ short: '大安', word: 'Lucky', label: 'Grow', labelBad: false })
+    expect(day('japanese', 'en', 2026, 12, 13)).toMatchObject({ label: 'No start', labelBad: true })
+    expect(day('japanese', 'th', 2026, 12, 16)).toMatchObject({ short: '赤口', word: 'เที่ยง', label: 'ดีที่สุด' })
+    // The new moon of 7 February 2027 in Japan, a day after China's.
+    expect(day('japanese', 'en', 2027, 2, 7)).toMatchObject({ short: '先勝', word: 'Early' })
+    expect(day('japanese', 'en', 2027, 2, 7).notes[0].term).toBe('旧暦 1月1日')
+    const key = gridKey('japanese', tradMonth('japanese', 2026, 12, 'en'), 'en')!
+    expect(key.items.slice(0, 2)).toEqual([{ term: '大安', word: 'Lucky', text: 'good all day' }, { term: '赤口', word: 'Noon', text: 'only the hours around noon are good' }])
+    expect(key.items.map((k) => k.term)).toContain('一粒万倍日')
+    expect(gridKey('chinese', tradMonth('chinese', 2026, 12, 'en'), 'en')).toBeNull()
   })
 
   it('Hindu: the lunar day at sunrise, with Ekadashi, full moon and new moon marked', () => {
