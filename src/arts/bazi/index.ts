@@ -7,6 +7,7 @@ import type { ArtModule } from '../types.ts'
 import { bazi as articleEn } from './article.ts'
 import { bazi as articleTh } from './article.th.ts'
 import { baziBase } from './base.ts'
+import { wealthDirection } from './direction.ts'
 import { baziExport } from './export.ts'
 import { chineseDay } from './goodDays.ts'
 import { baziDay, baziPerson } from './lucky.ts'
@@ -23,6 +24,7 @@ export const bazi: ArtModule = {
   exportSize: { perDay: 330, profile: 2400 },
   lucky: { person: baziPerson, day: baziDay },
   yearAhead: { month: baziMonth, keyDates: baziEvents },
+  dayDirection: wealthDirection,
   topics: baziTopics,
   article: { en: articleEn, th: articleTh },
 }

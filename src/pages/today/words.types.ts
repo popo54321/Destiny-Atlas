@@ -74,6 +74,4 @@ export interface TodayPageWords {
   artsDiffer: string
   /** "Each art through the day" when only one art is read. */
   theDayHourByHour: string
-  /** The button to Good days, for the same purpose. */
-  findABetterDay: string
 }

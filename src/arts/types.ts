@@ -9,6 +9,7 @@ import type { ArtExport } from '../export/calendar/arts/types.ts'
 import type { Lang } from '../i18n/lang.ts'
 import type { Article } from '../learn/types.ts'
 import type { ArtLuck } from '../lucky/lucky.ts'
+import type { DayDirection } from '../lucky/direction.ts'
 import type { ArtMatch, MatchPerson } from '../match/types.ts'
 import type { Purpose } from '../match/kinds.ts'
 import type { SystemInfo } from '../systems/systems.types.ts'
@@ -61,6 +62,8 @@ export interface ArtModule extends ArtBase {
     person?: (p: GdPerson) => ArtLuck | null
     day?: (date: YMD, weekday: number, p: GdPerson | null) => ArtLuck | null
   }
+  /** The day's lucky direction, for an art whose own rules give one for a day (src/lucky/direction.ts). */
+  dayDirection?: (date: YMD, p: GdPerson | null) => DayDirection | null
   /**
    * Year ahead: the art's word on one month and its turning dates between two times (Thai's
    * months are still read in yearAhead.ts, which works out its triggers once per window).

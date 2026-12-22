@@ -1,14 +1,15 @@
 import type { Purpose } from '../../calendar/purposes.ts'
-import { hm, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import type { ArtId } from '../../arts/types.ts'
+import { hm, type DayCtx, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import type { Grade } from '../../calendar/gooddays/types.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
-import type { RowResult } from '../../core/agree/index.ts'
+import type { RowResult, TraditionId } from '../../core/agree/index.ts'
 import { AgreeHeadline, type FindNearest } from '../../shared/agree/AgreeBlock.tsx'
-import { askGoodDays } from '../gooddays/handoff.ts'
 import { downloadIcs, toIcs, type IcsEvent } from '../gooddays/ics.ts'
 import { HOUR_ADVICE, dayAdvice } from './plainToday.ts'
 import { WORD, end } from './dayParts.ts'
+import NextGoodDay from './NextGoodDay.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -31,13 +32,17 @@ interface Props {
   events: IcsEvent[]
   iso: string
   purpose: Purpose
+  /** What the next good day is looked for with. */
+  ctx: DayCtx
+  arts: readonly ArtId[]
+  own: TraditionId | null
 }
 
 /**
  * The answer card (ROADMAP J18): the verdict for the day, what to do, right now and the good
  * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayWhy).
  */
-export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose }: Props) {
+export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own }: Props) {
   return (
       <div className={`today-now card grade-${grade.toLowerCase()}`}>
         <div className="today-day">
@@ -66,9 +71,7 @@ export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, 
             : pickWords(W).noStretchLaterToday}
         </div>}
         {(grade === 'Fair' || grade === 'Avoid' || (live ? !next : !goodStretches.length)) && (
-          <a className="btn secondary today-better" href="#gooddays" onClick={() => askGoodDays({ purpose: purpose.id, from: iso, days: 30 })}>
-            {pickWords(W).findABetterDay}
-          </a>
+          <NextGoodDay className="today-better" ctx={ctx} purpose={purpose} arts={arts} own={own} lang={lang} />
         )}
         {events.length > 0 && (
           <div className="small today-ics">

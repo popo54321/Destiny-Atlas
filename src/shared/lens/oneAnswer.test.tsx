@@ -22,7 +22,7 @@ import MatchPage from '../../pages/match/MatchPage.tsx'
 import ReadPage from '../../pages/readings/ReadPage.tsx'
 import PurposeNote from '../../pages/gooddays/PurposeNote.tsx'
 import { PURPOSES } from '../../calendar/purposes.ts'
-import TodayLine from '../../pages/today/TodayLine.tsx'
+import YourDay from '../../pages/today/YourDay.tsx'
 import TodayPage from '../../pages/today/TodayPage.tsx'
 import YearAheadPage from '../../pages/yearahead/YearAheadPage.tsx'
 import { _resetLensCache, setLens, type Lens } from './lens.ts'
@@ -64,10 +64,17 @@ function show(el: React.ReactElement) {
   return box.textContent!
 }
 
+/** Home's card reads the arts in small steps after it has drawn: wait for it. */
+async function showHome() {
+  show(<YourDay />)
+  for (let i = 0; i < 400 && !box.querySelector('.your-day'); i++) await act(() => new Promise((r) => setTimeout(r, 5)))
+  return box.textContent!
+}
+
 describe('Home says what Today says', () => {
-  it.each(ORDER.culture)('%s on its own: the same grade, and no count of arts', (art) => {
+  it.each(ORDER.culture)('%s on its own: the same grade, and no count of arts', async (art) => {
     save(`art:${art}`)
-    show(<TodayLine />)
+    await showHome()
     const home = box.querySelector('.moo-grade')?.textContent
     const text = show(<TodayPage />)
     const today = box.querySelector('.agree-head-line .agree-badge')?.textContent
@@ -75,19 +82,32 @@ describe('Home says what Today says', () => {
     expect(today).toBe(home)
     expect(text).not.toMatch(/\b\d+ of 1\b|arts together|Only one tradition/)
   })
-  it('combined, both show the same verdict', () => {
+  it('combined, both show the same verdict', async () => {
     save('all', true)
-    show(<TodayLine />)
+    await showHome()
     const home = box.querySelector('.moo-grade')?.textContent
     show(<TodayPage />)
     expect(box.querySelector('.agree-head-line .agree-badge')?.textContent).toBe(home)
   })
-  it('several arts not combined: Home lists each, with no single verdict', () => {
+  it('several arts not combined: the card names whose answer it shows, and lists every art', async () => {
     save('family:east')
-    show(<TodayLine />)
+    await showHome()
     const said = [...box.querySelectorAll('.moo-luck-arts li')].map((x) => x.textContent).join(' ')
     for (const a of ['Japanese', 'Zi Wei', 'Korean', 'Feng shui']) expect(said).toContain(a)
-    expect(box.querySelector('p .moo-grade')).toBeNull()
+    // One art's answer at a time, never an unlabelled verdict for all of them.
+    const pick = box.querySelector<HTMLSelectElement>('.yd-by select')!
+    expect(pick).toBeTruthy()
+    const line = [...box.querySelectorAll('.moo-luck-arts li')].find((x) => x.textContent!.includes(pick.selectedOptions[0].textContent!))!
+    expect(line.querySelector('.moo-grade')!.textContent).toBe(box.querySelector('.yd-head .moo-grade')!.textContent)
+    act(() => {
+      pick.value = 'ninestar'
+      pick.dispatchEvent(new Event('change', { bubbles: true }))
+    })
+    expect(localStorage.getItem('bazi.homeArt.v1')).toBe('"ninestar"')
+    const home = box.querySelector('.yd-head .moo-grade')!.textContent
+    save('art:ninestar')
+    show(<TodayPage />)
+    expect(box.querySelector('.agree-head-line .agree-badge')?.textContent).toBe(home)
   })
 })
 

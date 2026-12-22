@@ -63,7 +63,7 @@ export interface DayAgree {
 // Topic runs are kept per person, so the same day is not read twice for one topic.
 const NOBODY = {}
 const runs = new WeakMap<object, Map<string, ArtDay | null>>()
-function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
+export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
   let m = runs.get(ctx.person ?? NOBODY)
   if (!m) runs.set(ctx.person ?? NOBODY, (m = new Map()))
   const key = `${art}|${ctx.iso}|${purpose.id}|${ctx.place.timeZone}|${ctx.place.latitude}|${ctx.daytimeOnly}|${ctx.lang ?? 'en'}|${!!ctx.plain}`
@@ -91,6 +91,24 @@ export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], b
     if (a) scores.push(scoreOf(a, ctx.person))
   }
   return combineRow(scores, { own: opts.own, solo: arts.length === 1 })
+}
+
+/**
+ * Reads a day's arts (and, with no purpose, their topics) one at a time, stopping after each, so a
+ * page can spread the work and stay quick on a cheap phone. The readings stay in the same store
+ * dayAgree looks in, which is then quick.
+ */
+export function* readInSteps(ctx: DayCtx, arts: readonly ArtId[], topics = !hasPurpose(ctx.purpose)): Generator<void, void> {
+  for (const id of arts) {
+    run(id, ctx, ctx.purpose)
+    yield
+    const map = ARTS[id].topics.day
+    if (!topics || map === 'mood') continue
+    for (const t of DAY_TOPICS) {
+      run(id, ctx, purposeById(map[t]) ?? ctx.purpose)
+      yield
+    }
+  }
 }
 
 /** The purpose's row: every art's verdict for the purpose, the traditions known for it counting double. */

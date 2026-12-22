@@ -1,4 +1,4 @@
-// The home page: the Holy Moo cow says hello with today's luck in one line,
+// The home page: the Holy Moo cow says hello with "Your day" (today for the person, in one card),
 // then one big tile per section (from the sections registry) with its tabs, a
 // smaller tile for each planned section, and the shell's other tabs.
 import { Suspense, lazy } from 'react'
@@ -16,8 +16,8 @@ import { SectionPicture } from './pictures.tsx'
 import './home.css'
 import { HOME_PAGE_WORDS as W } from './words.ts'
 
-// Today's line works out every art for today, so its code loads after the page.
-const TodayLine = lazy(() => import('../today/TodayLine.tsx'))
+// "Your day" reads the arts for today, so its code loads after the page and works in small steps.
+const YourDay = lazy(() => import('../today/YourDay.tsx'))
 
 /** A link to one tab, in the reader's language. */
 export interface HomeLink {
@@ -79,12 +79,16 @@ export default function HomePage({ sections, more, onGo }: Props) {
   return (
     <div className="moo-home">
       <section className="moo-hero card">
-        <Cow size={150} title={w.cowHello} className="moo-hero-cow" />
+        <div className="moo-hero-head">
+          <Cow size={150} title={w.cowHello} className="moo-hero-cow" />
+          <div>
+            <p className="moo-hello">{w.hello(name)}</p>
+            <h2>{w.luckToday(name)}</h2>
+          </div>
+        </div>
         <div className="moo-hero-text">
-          <p className="moo-hello">{w.hello(name)}</p>
-          <h2>{w.luckToday(name)}</h2>
-          <Suspense fallback={<p className="moo-luck">…</p>}>
-            <TodayLine />
+          <Suspense fallback={<p className="moo-luck yd-wait">…</p>}>
+            <YourDay />
           </Suspense>
           {!hasPerson && <p className="small muted">{w.generalReading}</p>}
           <div className="moo-hero-actions">

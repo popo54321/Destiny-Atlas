@@ -3,15 +3,19 @@
 .moo-home { display: grid; gap: 1rem; }
 .moo-home > * { min-width: 0; margin: 0; }
 
-.moo-hero { display: flex; align-items: center; gap: 1.2rem; padding: 1.2rem 1.4rem; border: 2px solid var(--moo-pink-mid); background: linear-gradient(135deg, var(--moo-pink) 0%, var(--card) 55%, var(--moo-gold-soft) 100%); }
-.moo-hero-cow { flex: 0 0 auto; animation: moo-bob 2.4s ease-in-out infinite; }
+.moo-hero { display: grid; gap: 0.8rem; padding: 1.2rem 1.4rem; border: 2px solid var(--moo-pink-mid); background: linear-gradient(135deg, var(--moo-pink) 0%, var(--card) 55%, var(--moo-gold-soft) 100%); }
+.moo-hero-head { display: flex; align-items: center; gap: 1.2rem; min-width: 0; }
+.moo-hero-head > div { min-width: 0; overflow-wrap: anywhere; }
+.moo-hero-head h2, .moo-hero-head p { margin: 0; }
+.moo-hero-cow { flex: 0 0 auto; width: 6.5rem; height: auto; animation: moo-bob 2.4s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .moo-hero-cow { animation: none; } }
 .moo-hero-text { display: grid; gap: 0.35rem; min-width: 0; }
-.moo-hero-text h2 { margin: 0; font-size: 1.45rem; }
+.moo-hero-head h2 { font-size: 1.45rem; }
 .moo-hero-text p { margin: 0; }
 .moo-hello { font-family: var(--display); font-size: 1.05rem; color: var(--accent); }
 .moo-luck-arts { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.35rem; }
 .moo-luck-arts li { overflow-wrap: anywhere; }
+.yd-wait { min-height: 14rem; }
 .moo-luck { font-size: 1.05rem; line-height: 1.5; }
 .moo-grade { display: inline-block; padding: 0.05rem 0.65rem; border-radius: 999px; font-family: var(--display); font-weight: 500; }
 .moo-grade.excellent, .moo-grade.good { background: var(--moo-gold); color: #4a3405; box-shadow: 0 0 0 2px #e0a82e inset; }
@@ -20,8 +24,10 @@
 .moo-hero-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
 .moo-hero-actions .btn { font-size: 1.02rem; }
 @media (max-width: 560px) {
-  .moo-hero { flex-direction: column; text-align: center; padding: 1rem; }
-  .moo-hero-actions { justify-content: center; }
+  .moo-hero { padding: 0.9rem 1rem 1.1rem; }
+  .moo-hero-head { gap: 0.8rem; }
+  .moo-hero-cow { width: 4.8rem; }
+  .moo-hero-head h2 { font-size: 1.3rem; }
 }
 
 .moo-fun { color: var(--muted); font-style: italic; text-align: center; }

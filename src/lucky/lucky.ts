@@ -32,6 +32,8 @@ export interface ArtLuck {
   term?: string
   /** What the day means for the person and what to do, in everyday words. Shown before the basis. */
   lead?: Tr
+  /** What the day suits and what to leave, in everyday words, for an art with one mood for the whole day (numerology). */
+  suits?: { yes: Tr; no: Tr }
   /** What the colours rest on, in one sentence. */
   basis: Tr
   rows: LuckRow[]

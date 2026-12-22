@@ -67,7 +67,6 @@ const EN: TodayPageWords = {
   eachArtSaysToday: 'What each art says about today',
   artsDiffer: 'The arts you chose each see today in their own way:',
   theDayHourByHour: 'The day, hour by hour',
-  findABetterDay: 'Find a good day',
   eachArtSaysDay: 'What each art says about the day',
 }
 

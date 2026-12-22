@@ -16,6 +16,7 @@ const TODAY = [
   'bazi.goodDaysArt',
   'bazi.group.v1',
   'bazi.groupOpen.v1',
+  'bazi.homeArt.v1',
   'bazi.lang.v1',
   'bazi.learn.v1',
   'bazi.lens.v1',
