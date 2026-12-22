@@ -10,10 +10,15 @@
 .bracelet-stones { flex: 1 1 14rem; display: grid; gap: 0.5rem; min-width: 0; }
 .bracelet-stones > * { margin: 0; }
 .bracelet-stones ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; }
-.bracelet-stones li { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 0.5rem; align-items: center; }
+.bracelet-stones li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 0.5rem; align-items: center; }
 .bead-dot { width: 1rem; height: 1rem; border-radius: 50%; border: 1px solid var(--text); grid-row: span 2; }
 .bracelet-stone { justify-self: start; min-height: 2.75rem; padding: 0; border: 0; background: none; font: inherit; font-weight: 600; text-align: left; color: var(--accent); text-decoration: underline; cursor: pointer; overflow-wrap: anywhere; }
-.bracelet-why { grid-column: 2; overflow-wrap: anywhere; }
+.bracelet-why { grid-column: 2 / -1; overflow-wrap: anywhere; }
 .bracelet-field input { width: 100%; min-width: 0; box-sizing: border-box; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 2px solid var(--moo-pink-mid); border-radius: 12px; background: var(--card); color: var(--text); font-size: 1.05rem; }
 .bracelet-steps { margin: 0; padding-left: 1.4rem; }
 .bracelet-steps li + li { margin-top: 0.35rem; }
+.bracelet-swap, .bracelet-back { min-height: 2.75rem; }
+.bracelet-back { justify-self: start; }
+.swap-options { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.swap-options .btn { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0.6rem; width: 100%; min-height: 2.75rem; text-align: left; }
+.swap-options .btn > span:last-child { display: grid; min-width: 0; overflow-wrap: anywhere; }

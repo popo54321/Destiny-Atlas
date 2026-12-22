@@ -1,6 +1,6 @@
 // Charms (ROADMAP step 13): lucky stones and gems, and a maker for your own
 // lucky bracelet (J2, BraceletMaker.tsx). The data is in src/sections/charms/data.ts.
-import { useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -8,7 +8,9 @@ import { STONES } from '../../sections/charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS, type CharmWish, type Stone, type StoneColour } from '../../sections/charms/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { PRECIOUS } from '../../sections/charms/braceletRules.ts'
 import { BraceletMaker } from './BraceletMaker.tsx'
+import { MAKER_START, type MakerChoices } from './makerChoices.ts'
 import { filterStones } from './filters.ts'
 import { CHARMS_WORDS } from './words.ts'
 
@@ -33,7 +35,7 @@ function StoneDetail({ s, onBack }: { s: Stone; onBack: () => void }) {
         </Part>
       )}
       <Part title={w.howToWear}>
-        <Lines items={s.wear.map(t)} />
+        <Lines items={[...s.wear.map(t), ...(PRECIOUS[s.id]?.length ? [w.standInFor(w.list(PRECIOUS[s.id].map((id) => t(STONES.find((x) => x.id === id)!.names))))] : [])]} />
       </Part>
       <Part title={w.care}>
         <Lines items={s.care.map(t)} />
@@ -62,10 +64,17 @@ export default function CharmsPage() {
   const [wish, setWish] = useState<CharmWish | null>(null)
   const [colour, setColour] = useState<StoneColour | null>(null)
   const [open, setOpen] = useState<string | null>(null)
+  // The bracelet's choices live here, so opening a stone keeps them (J33).
+  const [maker, setMaker] = useState<MakerChoices>(MAKER_START)
+  // Where the page was when an entry was opened: going back returns there.
+  const left = useRef(0)
   const show = (id: string | null) => {
+    if (id) left.current = window.scrollY
     setOpen(id)
-    window.scrollTo({ top: 0 })
   }
+  useLayoutEffect(() => {
+    window.scrollTo({ top: open ? 0 : left.current })
+  }, [open])
   const stone = open ? STONES.find((s) => s.id === open) : undefined
   if (stone) return <div className="shelf-page"><StoneDetail s={stone} onBack={() => show(null)} /></div>
 
@@ -97,7 +106,7 @@ export default function CharmsPage() {
           </ShelfList>
         </>
       ) : (
-        <BraceletMaker onOpen={show} />
+        <BraceletMaker choices={maker} onChoices={setMaker} onOpen={show} />
       )}
     </div>
   )
