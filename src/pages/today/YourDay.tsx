@@ -24,6 +24,8 @@ import { dayActs, dayHours, dayLucky, type Act } from './dayCard.ts'
 import { artName, load } from './dayParts.ts'
 import { hm } from '../../calendar/gooddays/types.ts'
 import NextGoodDay from './NextGoodDay.tsx'
+import { SetOutLine } from './SetOut.tsx'
+import { SET_OUT_WORDS } from './setOutWords.ts'
 import { artDayLine } from './plainToday.ts'
 import { todayAt } from '../../core/time/index.ts'
 import { useClock } from './useClock.ts'
@@ -164,6 +166,11 @@ export default function YourDay() {
         <Row icon="⏰" label={careful ? w.saferHours : w.bestHours}>
           {!hours.read ? w.noHours : hours.good.length ? hours.good.map(({ slot, now: on }) => (on ? w.nowUntil(until(slot.to)) : w.stretch(hm(slot.from), until(slot.to)))).join(w.thenJoin) : w.noneLeft}
         </Row>
+        {answer.arts.some((a) => a.art === 'thai') && (
+          <Row icon="🚪" label={pick(SET_OUT_WORDS, lang).row}>
+            <SetOutLine clock={clock} art={answer.arts.length > 1 ? artName('thai') : undefined} />
+          </Row>
+        )}
         <Row icon="👍" label={careful ? w.stillFine : w.doIt}>
           {say(acts.doIt)}
         </Row>

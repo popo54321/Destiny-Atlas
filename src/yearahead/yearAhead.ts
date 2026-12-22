@@ -16,7 +16,7 @@ import { combineRow, DAY_TOPICS, overall, VERDICT_RANK, type ArtScore, type DayT
 import { ARTS, ART_BASE, ORDER } from '../arts/registry.ts'
 import type { ArtId } from '../arts/ids.ts'
 
-import type { ArtMonth, MonthTogether, YaEvent, YaMonth, YearAhead } from './types.ts'
+import type { ArtMonth, ArtYear, MonthTogether, YaEvent, YaMonth, YearAhead } from './types.ts'
 
 export type { ArtMonth, YaMonth, YearAhead } from './types.ts'
 
@@ -95,6 +95,12 @@ function eventsOf(id: ArtId, c: YaCtx): YaEvent[] {
   return read ? safeOr(() => read(c.p, c.from, c.to, c.w), []) : []
 }
 
+/** What an art says its years in the window are about, from the registry (yearAhead.year). */
+function yearsOf(id: ArtId, c: YaCtx): ArtYear[] {
+  const read = ARTS[id].yearAhead?.year
+  return read ? safeOr(() => read(c.p, c.from, c.to, c.w), []) : []
+}
+
 export function yearAhead(p: GdPerson, start: { year: number; month: number }, count = 12, lang: Lang = 'en', own: TraditionId | null = null): YearAhead {
   const w = pick(YA_WORDS, lang)
   const from = msOf({ ...start, day: 1 }, 0)
@@ -110,7 +116,7 @@ export function yearAhead(p: GdPerson, start: { year: number; month: number }, c
     months.push({ year, month, label: w.monthLabel(year, month), arts, ...monthTone(arts, c.opts) })
   }
   const events = ORDER.yearAhead.flatMap((id) => eventsOf(id, c)).sort((a, b) => msOf(a.date) - msOf(b.date))
-  return withRanks(months, events, c.opts)
+  return withRanks(months, events, c.opts, ORDER.yearAhead.flatMap((id) => yearsOf(id, c)))
 }
 
 /** A month's place in the ranking: its result first (Split below Good, above Mixed), then its score. */
@@ -119,7 +125,7 @@ const rankOf = (m: YaMonth) => {
   return r.verdict ? VERDICT_RANK[r.verdict] * 10 + r.score : 10
 }
 
-function withRanks(months: YaMonth[], events: YearAhead['events'], opts: YaOptions): YearAhead {
+function withRanks(months: YaMonth[], events: YearAhead['events'], opts: YaOptions, years: ArtYear[] = []): YearAhead {
   // Three months, or more when several share third place: leaving one of them out would say it is
   // better or worse than its equals. Shown in calendar order.
   const top = (tone: Tone, dir: 1 | -1) => {
@@ -129,6 +135,7 @@ function withRanks(months: YaMonth[], events: YearAhead['events'], opts: YaOptio
   return {
     months,
     events,
+    ...(years.length ? { years } : {}),
     opts,
     best: top('good', 1),
     hardest: top('hard', -1),
@@ -145,6 +152,6 @@ export function filterYear(ya: YearAhead, hidden: ArtId[]): YearAhead {
     const arts = m.arts.filter((a) => !hidden.includes(a.art))
     return { ...m, arts, ...monthTone(arts, ya.opts) }
   })
-  return withRanks(months, ya.events.filter((e) => !hidden.includes(e.art)), ya.opts)
+  return withRanks(months, ya.events.filter((e) => !hidden.includes(e.art)), ya.opts, ya.years?.filter((y) => !hidden.includes(y.art)))
 }
 

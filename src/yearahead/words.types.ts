@@ -2,6 +2,7 @@
 // from here, so the English and Thai files no longer import each other.
 import type { YMD } from '../calendar/gooddays/types.ts'
 import type { Aspect } from '../arts/western/western.ts'
+import type { YearLordWords } from '../arts/western/yearLordWords.types.ts'
 import type { NineStarYaWords } from '../arts/ninestar/yearAheadWords.ts'
 import type { NumerologyYaWords } from '../arts/numerology/yearAheadWords.ts'
 import type { ThaiYaWords } from '../arts/thai/yearAheadWords.ts'
@@ -43,6 +44,8 @@ export interface YaWords {
     returnTitle: (body: 'Saturn' | 'Jupiter') => string
     returnText: (body: 'Saturn' | 'Jupiter') => string
     returnTerm: (body: 'Saturn' | 'Jupiter') => string
+    /** The year lord's words (arts/western/yearLordWords.ts). */
+    lord: YearLordWords
     birthdayTitle: string
     /** `sun` is when the Sun comes back to its birth place; null when the birth time is unknown. */
     birthdayText: (sun: SunBack) => string

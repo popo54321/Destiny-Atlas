@@ -2,6 +2,8 @@
 // balances, progressions and current transits.
 import { angles, houseOf, houses, moonPhase, norm, place, placePoint, pointLon, BODIES, SIGNS, type HouseSystem, type Placed, type Point, type Sign } from '../../astro/ephemeris.ts'
 import { bisect } from './westernDays.ts'
+import type { ChartResult } from '../../chart/engine/chart.ts'
+import type { YMD } from '../../core/time/date.ts'
 
 const POINTS: Point[] = [...BODIES, 'Node', 'Lilith']
 
@@ -16,7 +18,7 @@ const SIGN_MODALITY: Record<Sign, Modality> = {
   Scorpio: 'Fixed', Aquarius: 'Fixed', Gemini: 'Mutable', Virgo: 'Mutable', Sagittarius: 'Mutable', Pisces: 'Mutable',
 }
 /** Traditional rulers, with modern rulers where they differ. */
-const RULER: Record<Sign, { traditional: Point; modern?: Point }> = {
+export const RULER: Record<Sign, { traditional: Point; modern?: Point }> = {
   Aries: { traditional: 'Mars' }, Taurus: { traditional: 'Venus' }, Gemini: { traditional: 'Mercury' }, Cancer: { traditional: 'Moon' },
   Leo: { traditional: 'Sun' }, Virgo: { traditional: 'Mercury' }, Libra: { traditional: 'Venus' }, Scorpio: { traditional: 'Mars', modern: 'Pluto' },
   Sagittarius: { traditional: 'Jupiter' }, Capricorn: { traditional: 'Saturn' }, Aquarius: { traditional: 'Saturn', modern: 'Uranus' }, Pisces: { traditional: 'Jupiter', modern: 'Neptune' },
@@ -101,6 +103,14 @@ export interface WesternChart {
   hemispheres: { above: number; below: number; east: number; west: number } | null
   chartRuler: Point | null
   fortune: Placed | null
+  /** The Lot of Spirit: the Part of Fortune counted the other way round. */
+  spirit: Placed | null
+  /** The birth date as typed, which the year lord counts from (yearLord.ts); westernFromChart gives it. */
+  birth: YMD | null
+  /** The rising sign is another one five minutes before or after the birth time. */
+  risingEdge: boolean
+  /** A night birth close enough to sunrise or sunset that some astrologers call it a day birth. */
+  dayEdge: 'sunrise' | 'sunset' | null
   /** Born with the Sun above the horizon, whatever the house system. */
   dayChart: boolean | null
   /** With no birth time: where the Moon stood at the start and at the end of the birth day. Its links are left out. */
@@ -108,9 +118,16 @@ export interface WesternChart {
   moonPhase: { angle: number; name: string; illumination: number }
 }
 
+/** The Part of Fortune and the Lot of Spirit: one is the other turned round, and so is day and night. */
+export function lotsOf(day: boolean, asc: number, sun: number, moon: number): { fortune: number; spirit: number } {
+  const a = norm(asc + moon - sun)
+  const b = norm(asc + sun - moon)
+  return day ? { fortune: a, spirit: b } : { fortune: b, spirit: a }
+}
+
 const WEIGHT: Partial<Record<Point, number>> = { Sun: 3, Moon: 3, Mercury: 2, Venus: 2, Mars: 2, Jupiter: 1, Saturn: 1, Uranus: 0.5, Neptune: 0.5, Pluto: 0.5 }
 
-export function westernChart(utcMillis: number, opts: { timeKnown: boolean; latitude?: number; longitude?: number; houseSystem?: HouseSystem }): WesternChart {
+export function westernChart(utcMillis: number, opts: { timeKnown: boolean; latitude?: number; longitude?: number; houseSystem?: HouseSystem; birth?: YMD }): WesternChart {
   const d = new Date(utcMillis)
   const placeKnown = opts.latitude !== undefined && opts.longitude !== undefined
   const withHouses = opts.timeKnown && placeKnown
@@ -142,6 +159,8 @@ export function westernChart(utcMillis: number, opts: { timeKnown: boolean; lati
   let hemispheres: WesternChart['hemispheres'] = null
   let dayChart: boolean | null = null
   let fortune: Placed | null = null
+  let spirit: Placed | null = null
+  let dayEdge: WesternChart['dayEdge'] = null
   if (hs && ang) {
     hemispheres = { above: 0, below: 0, east: 0, west: 0 }
     for (const p of planets.filter((x) => BODIES.includes(x.key as never))) {
@@ -154,9 +173,15 @@ export function westernChart(utcMillis: number, opts: { timeKnown: boolean; lati
     const sun = planets[0]
     const moon = planets[1]
     dayChart = norm(sun.lon - ang.asc) >= 180
-    fortune = place(dayChart ? ang.asc + moon.lon - sun.lon : ang.asc + sun.lon - moon.lon)
+    // Brennan's working limits: about 6° under the Ascendant, about 3° under the Descendant.
+    const under = norm(sun.lon - ang.asc)
+    dayEdge = under > 0 && under < 6 ? 'sunrise' : under > 177 && under < 180 ? 'sunset' : null
+    const lots = lotsOf(dayChart, ang.asc, sun.lon, moon.lon)
+    fortune = place(lots.fortune)
+    spirit = place(lots.spirit)
   }
   const ascP = ang ? place(ang.asc) : null
+  const risingEdge = !!ascP && [-5, 5].some((m) => place(angles(new Date(utcMillis + m * 60_000), opts.latitude!, opts.longitude!).asc).sign !== ascP.sign)
   return {
     utc: d,
     timeKnown: opts.timeKnown,
@@ -172,11 +197,19 @@ export function westernChart(utcMillis: number, opts: { timeKnown: boolean; lati
     hemispheres,
     chartRuler: ascP ? RULER[ascP.sign].traditional : null,
     fortune,
+    spirit,
+    birth: opts.birth ?? null,
+    risingEdge,
+    dayEdge,
     dayChart,
     ...(moonRange ? { moonRange } : {}),
     moonPhase: moonPhase(d),
   }
 }
+
+/** The Western chart of a person's chart: the way every page makes it, so none forgets the birth date. */
+export const westernFromChart = (c: ChartResult, houseSystem?: HouseSystem): WesternChart =>
+  westernChart(c.utcMillis, { timeKnown: !!c.input.time, latitude: c.input.latitude, longitude: c.input.longitude, houseSystem, birth: c.input.date })
 
 /** Planets at another moment aspecting the natal chart (transits), tight orbs. */
 export function transits(natal: WesternChart, at: Date): Aspect[] {

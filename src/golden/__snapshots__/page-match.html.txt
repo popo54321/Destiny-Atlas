@@ -571,6 +571,19 @@
 <h4 class="mt-sub">Where you may rub</h4>
 <p class="small">This art finds no friction to watch for.</p>
 </section>
+<section>
+<h4 class="mt-sub">Your birth years</h4>
+<p class="mt-years-pair">
+<b>Dog and Rabbit</b>
+</p>
+<p class="small">The old books say this pair start well. When there’s a problem, talk about where to begin.</p>
+<p class="small">Chinese and Thai books read birth years in different ways. Enjoy both as something to talk about.</p>
+<p class="small">This is an old belief. Nobody should put off or call off a wedding over it.</p>
+<details class="small muted mt-tech">
+<summary>About this</summary>
+<p>Old Thai books sort the birth years into three groups: devas, humans and giants (yaksha). These are names for the years and say nothing about anyone’s character. The practice is called สมพงศ์ปีเกิด. It has no part in the score.</p>
+</details>
+</section>
 <details class="small muted mt-tech">
 <summary>Details for Thai readers</summary>
 <p>Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.</p>
@@ -1468,6 +1481,19 @@
 <section>
 <h4 class="mt-sub">Where you may rub</h4>
 <p class="small">This art finds no friction to watch for.</p>
+</section>
+<section>
+<h4 class="mt-sub">ปีเกิดของทั้งคู่</h4>
+<p class="mt-years-pair">
+<b>Dog and Rabbit</b>
+</p>
+<p class="small">The old books say this pair start well. When there’s a problem, talk about where to begin.</p>
+<p class="small">ตำราจีนกับตำราไทยดูปีเกิดคนละแบบ อ่านไว้เป็นเรื่องคุยกันสนุกๆ ได้ทั้งคู่</p>
+<p class="small">เป็นความเชื่อเก่า ไม่ต้องเลื่อนหรือยกเลิกงานแต่งเพราะเรื่องนี้</p>
+<details class="small muted mt-tech">
+<summary>ที่มา</summary>
+<p>ตำราไทยเก่าแบ่งปีเกิดเป็น 3 กลุ่ม คือ เทวดา มนุษย์ และยักษ์ เป็นชื่อกลุ่มปี ไม่ได้บอกว่าใครนิสัยแบบไหน เรียกว่าสมพงศ์ปีเกิด เรื่องนี้ไม่คิดเป็นคะแนน</p>
+</details>
 </section>
 <details class="small muted mt-tech">
 <summary>Details for Thai readers</summary>

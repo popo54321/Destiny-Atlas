@@ -115,7 +115,7 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
   const today = req.today ?? new Date()
   const arts = EXPORT_ARTS.filter((a) => req.arts.includes(a.id))
   const main = ctxFor(req, req.person, req.from, req.to, today)
-  const second = req.second ? ctxFor(req, req.second, req.from, req.to, today) : null
+  const second = req.second ? ctxFor(req, { ...req.second, second: true }, req.from, req.to, today) : null
   const inc = req.include
   const n = main.days.length
   const purpose = inc.goodDays ? PURPOSES.find((p) => p.id === inc.goodDays) ?? null : null

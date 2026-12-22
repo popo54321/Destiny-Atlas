@@ -69,7 +69,16 @@ export const western: Article = {
       paras: [
         'Astrologers have several ways to follow a chart through life. The most used is transits: where the planets are today, compared with where they were at birth. When slow planets such as Saturn or Pluto touch an important point in the birth chart, a reader expects a period of pressure or change in the matching part of life.',
         'Some transits come at nearly the same age for everyone. Saturn takes about 29½ years to go round the zodiac, so the Saturn return, when it comes back to its birth place, falls around ages 29 and 58. Astrologers link it to growing up and taking on responsibility. Jupiter returns about every twelve years.',
-        'Secondary progressions count one day after birth as one year of life, so the chart for the thirtieth day after birth describes the thirtieth year. The progressed Moon moves through a sign in about two and a half years, and readers follow it for changes of mood and focus. Other methods include solar arc directions, the solar return (a chart for the moment the Sun comes back to its birth degree each year) and annual profections, an old Hellenistic technique that has been revived.',
+        'Secondary progressions count one day after birth as one year of life, so the chart for the thirtieth day after birth describes the thirtieth year. The progressed Moon moves through a sign in about two and a half years, and readers follow it for changes of mood and focus. Other methods include solar arc directions, the solar return (a chart for the moment the Sun comes back to its birth degree each year) and annual profections, an old Hellenistic technique that has been revived and has its own section below.',
+      ],
+    },
+    {
+      heading: 'One theme for each year of life',
+      paras: [
+        'Annual profections give each year of life, from one birthday to the next, one area of life and one planet. The rising sign is the first year, the next sign the second, and so on round the twelve; at 12, 24 and 36 the count is back at the start. Firmicus Maternus and Dorotheus of Sidon both describe it.',
+        'Take someone with Leo rising who has just turned 30. The count has gone six signs on, to Aquarius, the seventh house, so the year is about working closely with one other person. The old ruler of Aquarius is Saturn, so Saturn is the lord of the year. Everyone aged 30 has the seventh house. Which planet leads the year, and what it says, depends on the chart.',
+        'Two other old ideas go with it. A person born by day is helped most easily by Jupiter and learns patience from Mars; for someone born by night these are Venus and Saturn. The Part of Fortune, for what tends to come to you, has a partner called the Lot of Spirit, for what you choose and work at.',
+        'The method names a theme. It can’t say what will happen, on which day, or whether one year will be better than another. All of it needs a birth time and place.',
       ],
     },
     {
@@ -98,9 +107,9 @@ export const western: Article = {
     {
       heading: 'In Holy Moo',
       paras: [
-        'Holy Moo draws a tropical birth chart in the browser, using the astronomy-engine library for the planet positions. It places the Sun, Moon and planets out to Pluto, the mean lunar node and Black Moon Lilith, and with a birth time and place it adds the Ascendant, Midheaven, houses and the Part of Fortune. You can choose Placidus (the default), whole sign or equal houses. Without a birth time, houses and angles are left out.',
-        'The chart page shows the wheel, a table of planets with their signs, houses and dignities, and the six aspects listed above with their orbs. It counts elements, modes and hemispheres, names the chart ruler and whether it is a day or night chart, and writes a reading from all of this. For timing it gives the progressed Sun and Moon, the dates of Saturn and Jupiter returns, and the slow planets now aspecting the birth chart.',
-        'Elsewhere in the app, the Western calendar shows the Moon’s sign and phase each day, sign changes, retrogrades and stations, eclipses and planetary hours. The Good days tab also checks for a void-of-course Moon and for transits to your Sun, Moon and Ascendant. The Year ahead page uses transits of Jupiter to Pluto for each month and marks Saturn and Jupiter returns and the solar return. Match compares two people’s charts by synastry aspects and by the elements of their Sun and Moon.',
+        'Holy Moo draws a tropical birth chart in the browser, using the astronomy-engine library for the planet positions. It places the Sun, Moon and planets out to Pluto, the mean lunar node and Black Moon Lilith, and with a birth time and place it adds the Ascendant, Midheaven, houses, the Part of Fortune and the Lot of Spirit. You can choose Placidus (the default), whole sign or equal houses. Without a birth time, houses and angles are left out.',
+        'The chart page shows the wheel, a table of planets with their signs, houses and dignities, and the six aspects listed above with their orbs. It counts elements, modes and hemispheres, names the chart ruler and whether it is a day or night chart, and writes a reading from all of this. For timing it gives the progressed Sun and Moon, the dates of Saturn and Jupiter returns, the slow planets now aspecting the birth chart, and what this birthday year is about. That part, and the part on day and night births and the two lots, always count whole signs.',
+        'Elsewhere in the app, the Western calendar shows the Moon’s sign and phase each day, sign changes, retrogrades and stations, eclipses and planetary hours. The Good days tab also checks for a void-of-course Moon and for transits to your Sun, Moon and Ascendant. The Year ahead page uses transits of Jupiter to Pluto for each month and marks Saturn and Jupiter returns and the solar return. It also shows what each birthday year is about, which isn’t counted in the marks on the months. Match compares two people’s charts by synastry aspects and by the elements of their Sun and Moon.',
       ],
     },
   ],
@@ -120,6 +129,10 @@ export const western: Article = {
     { term: 'Chart ruler', plain: 'The chart’s key planet', meaning: 'The planet that rules the rising sign, read as a key to the whole chart.' },
     { term: 'Transit', plain: 'Where a planet is today', meaning: 'A planet’s position today compared with a point in the birth chart.' },
     { term: 'Secondary progression', plain: 'A day for a year', meaning: 'A timing method that counts each day after birth as one year of life.' },
+    { term: 'Annual profections', plain: 'One area of life for each year', meaning: 'An old count that moves the chart on by one sign at every birthday.' },
+    { term: 'Lord of the year', plain: 'The planet of your year', meaning: 'The planet that rules the sign the yearly count has reached.' },
+    { term: 'Day and night births (sect)', plain: 'Whether the Sun was up when you were born', meaning: 'Decides which planet helps most easily and which teaches patience.' },
+    { term: 'Lot of Spirit', plain: 'Where your choices count most', meaning: 'A point worked out from the rising sign, Sun and Moon, the Part of Fortune turned round. In Greek, klēros Daimonos; say DY-mon.' },
     { term: 'Return', plain: 'A planet coming back', meaning: 'When a planet comes back to the place it held at birth, such as the Saturn return near age 29.' },
     { term: 'Retrograde', plain: 'A planet that seems to go backwards', meaning: 'When a planet seems to move backwards in the sky, as seen from Earth.' },
     { term: 'Void-of-course Moon', plain: 'A quiet Moon', meaning: 'The time after the Moon’s last major aspect in a sign and before it enters the next; thought poor for starting things.' },
@@ -131,6 +144,7 @@ export const western: Article = {
     'Claudius Ptolemy, Tetrabiblos (2nd century AD)',
     'Vettius Valens, Anthology (2nd century AD)',
     'Dorotheus of Sidon, Carmen Astrologicum (1st century AD)',
+    'Firmicus Maternus, Mathesis (4th century AD)',
     'Abu Ma’shar, The Great Introduction to Astrology (9th century)',
     'William Lilly, Christian Astrology (1647)',
     'Alan Leo, the Astrologer’s Manuals and the magazine Modern Astrology (early 20th century)',

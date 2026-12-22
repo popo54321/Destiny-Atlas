@@ -7,6 +7,7 @@ import type { LocalNotificationsPlugin } from '@capacitor/local-notifications'
 import { Capacitor } from '@capacitor/core'
 import { isNative } from '../install/native.ts'
 import { todayYmd, type YMD } from '../core/time/index.ts'
+import { getThaiRegion } from '../shared/thaiRegion/thaiRegion.ts'
 import { pick } from '../i18n/lang.ts'
 import { REMINDER_LINES } from './lines.ts'
 import type { Notice } from './plan.ts'
@@ -73,7 +74,7 @@ async function plan(): Promise<void> {
   const wanted = getReminders().on.length > 0 && (await allowed())
   // The rules of every art load only for someone who wants reminders.
   const input = wanted ? (await import('./input.ts')).planInput() : null
-  const from = JSON.stringify([today, input && { ...input, person: input.person?.chart.input }])
+  const from = JSON.stringify([today, getThaiRegion(), input && { ...input, person: input.person?.chart.input }])
   if (from === sent) return
   const list = input ? toSchedule(await makeNotices(input, today, AHEAD), now, w.last) : []
   // Yesterday's notice, if nobody opened it, is of no more use.

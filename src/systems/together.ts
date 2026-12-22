@@ -26,8 +26,11 @@ import { thaiReading } from '../arts/thai/reading.ts'
 import { cheiroPlanet, TOGETHER_WORDS, type DirEl, type TogetherWords, type WesternLink } from './togetherWords.ts'
 import type { ZwMains } from '../arts/ziwei/togetherWords.ts'
 import { vedicExtras, vedicFromChart, vedicReading } from '../arts/vedic/reading.ts'
-import { moonSigns, westernChart, type ElementW } from '../arts/western/western.ts'
+import { moonSigns, westernFromChart, type ElementW } from '../arts/western/western.ts'
 import { westernReading } from '../arts/western/reading.ts'
+import { themeOn } from '../arts/western/yearLordText.ts'
+import { YEAR_LORD_WORDS } from '../arts/western/yearLordWords.ts'
+import { ymdOf } from '../yearahead/dates.ts'
 import { MAIN_STAR_TEXT } from '../arts/ziwei/texts.ts'
 import type { Reading } from '../reading/types.ts'
 import { ziweiReading } from '../arts/ziwei/reading.ts'
@@ -126,9 +129,7 @@ export class Context {
   vedic = () => this.once('vedic', () => vedicFromChart(this.base))
   vedicEx = () => this.once('vedicEx', () => vedicExtras(this.vedic(), this.today))
   western = () =>
-    this.once('western', () =>
-      westernChart(this.base.utcMillis, { timeKnown: !!this.base.input.time, latitude: this.base.input.latitude, longitude: this.base.input.longitude }),
-    )
+    this.once('western', () => westernFromChart(this.base))
   numerology = () => this.once('num', () => numerologyChart(this.base, this.opts.names ?? {}, this.today))
 }
 
@@ -264,7 +265,10 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       if (c.chartRuler) facts.push({ label: ww.ruler, value: ww.rulerValue(c.chartRuler) })
       const els = (Object.entries(c.elements) as [ElementW, number][]).sort((a, b) => b[1] - a[1])
       facts.push({ label: ww.strongest, value: ww.element(els[0][0]) })
-      return { headline: plainFirst(westernReading(c, undefined, x.lang)), facts }
+      const yl = pick(YEAR_LORD_WORDS, x.lang)
+      const theme = themeOn(c, ymdOf(x.today.getTime()), yl)
+      if (theme) facts.push({ label: yl.fact.label, value: yl.fact.value(theme.name, theme.to) })
+      return { headline: plainFirst(westernReading(c, x.today, x.lang)), facts }
     }
     case 'numerology': {
       const c = x.numerology()

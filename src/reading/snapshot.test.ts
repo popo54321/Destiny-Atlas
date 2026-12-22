@@ -18,7 +18,7 @@ import { thaiReading } from '../arts/thai/reading.ts'
 import { thaiChart } from '../arts/thai/thai.ts'
 import { vedicExtras, vedicFromChart, vedicReading } from '../arts/vedic/reading.ts'
 import { westernReading } from '../arts/western/reading.ts'
-import { westernChart } from '../arts/western/western.ts'
+import { westernFromChart } from '../arts/western/western.ts'
 import { ziweiReading } from '../arts/ziwei/reading.ts'
 import { ziweiChart } from '../arts/ziwei/chart.ts'
 import { baziReading } from '../arts/bazi/reading.ts'
@@ -70,7 +70,7 @@ function readingsFor(p: (typeof PEOPLE)[number]): Reading[] {
   out.push(thaiReading(thaiChart(base, today)))
   const vc = vedicFromChart(base)
   out.push(vedicReading(vc, { gender, today, extras: vedicExtras(vc, today) }))
-  out.push(westernReading(westernChart(base.utcMillis, { timeKnown: !!p.input.time, latitude: p.input.latitude, longitude: p.input.longitude }), today))
+  out.push(westernReading(westernFromChart(base), today))
   out.push(numerologyReading(numerologyChart(base, { birth: p.birthName }, today)))
   return out
 }

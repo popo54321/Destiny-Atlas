@@ -46,8 +46,10 @@ const sheet = () => box.querySelector('.sheet')
 describe('Today, answer first', () => {
   it('opens on one card, with the detail and the choices closed', () => {
     show('en', { lens: 'all', combine: true, chosen: true })
+    // The answer first, then the times to set out (J66).
     const cards = box.querySelectorAll('.today-page > .card')
-    expect(cards.length).toBe(1)
+    expect(cards.length).toBe(2)
+    expect(cards[1].classList.contains('set-out')).toBe(true)
     const card = cards[0]
     expect(card.classList.contains('today-now')).toBe(true)
     expect(card.textContent).toContain('Today overall')

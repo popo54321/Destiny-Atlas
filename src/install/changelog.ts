@@ -12,6 +12,48 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'When to leave the house, and more old Thai customs',
+      notes: [
+        'Home and Today now say when to set out, from an old Thai table that goes by the weekday and the clock. Good days says it too for trips, a new car and meeting someone. It doesn’t change any rating.',
+        'Compatibility tells a couple what the old Thai books say about their two birth years. It isn’t scored. With nobody saved, you can pick two birth years by hand.',
+        'Meet the Songkran lady of each year on the Songkran page, and the one from the year you were born on Your birthday.',
+        'Today has the old elephant rhyme for the day of the moon.',
+        'If your family follows Isan customs, choose Isan in Settings. Good days then counts the days the Isan books keep free of celebrations, so some of your results will change. Leave it off and they stay as they are.',
+      ],
+    },
+    th: {
+      title: 'ออกจากบ้านตอนไหนดี และธรรมเนียมไทยเก่าๆ อีกหลายเรื่อง',
+      notes: [
+        'หน้าแรกกับหน้าวันนี้บอกแล้วว่าออกจากบ้านตอนไหนดี ดูจากตารางเก่าของไทยที่ใช้แค่วันในสัปดาห์กับเวลา หน้าหาฤกษ์ก็บอกด้วยถ้าดูเรื่องเดินทาง ออกรถ หรือไปพบใคร เรื่องนี้ไม่คิดเป็นคะแนน',
+        'หน้าดวงคู่บอกว่าตำราไทยเก่าพูดถึงปีเกิดของทั้งคู่ว่ายังไง ไม่คิดเป็นคะแนน ถ้ายังไม่ได้บันทึกใครไว้ เลือกปีเกิดของสองคนเองก็ได้',
+        'ดูนางสงกรานต์ของแต่ละปีได้ในหน้าสงกรานต์ และดูนางสงกรานต์ปีที่คุณเกิดได้ในหน้าพระประจำวันเกิด',
+        'หน้าวันนี้มีคำกลอนช้างแก้วประจำค่ำ',
+        'ถ้าที่บ้านถือธรรมเนียมอีสาน เลือกอีสานในหน้าตั้งค่า หน้าหาฤกษ์จะนับวันที่ตำราอีสานให้เว้นงานมงคลด้วย ผลบางวันจะเปลี่ยน ถ้าไม่เลือก ผลเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Western astrology says what this birthday year is about',
+      notes: [
+        'Year ahead has a new card: the main theme from this birthday to the next, and the planet that goes with it. It is in Print my year too.',
+        'Your Western reading also says what helps you most easily, where to take your time, and where your own choices count most.',
+        'It needs your birth time and place. It doesn’t change which months or days are marked good or hard.',
+      ],
+    },
+    th: {
+      title: 'ดวงตะวันตกบอกได้แล้วว่าปีนี้เรื่องไหนเด่น',
+      notes: [
+        'หน้าดวง 12 เดือนมีส่วนใหม่ บอกเรื่องเด่นตั้งแต่วันเกิดปีนี้ถึงวันเกิดปีหน้า และดาวที่คู่กับปีนั้น ตอนพิมพ์ทั้งปีก็มีด้วย',
+        'คำทำนายแบบตะวันตกบอกเพิ่มว่าอะไรช่วยคุณได้ง่าย เรื่องไหนควรค่อยๆ ไป และเรื่องไหนขึ้นอยู่กับการตัดสินใจของคุณที่สุด',
+        'ต้องใส่เวลาและสถานที่เกิดก่อนถึงจะเห็น ส่วนผลของเดือนและวันว่าดีหรือต้องระวังยังเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Birth times: the Korean way, and old Thai certificates',
       notes: [
         'Korean Saju now counts the birth hour as Korean readers do: half an hour comes off the clock for a birth in Korea. Elsewhere it goes by how far east or west you were born. If you were born near the end of a two-hour slot or around midnight, your Korean reading may change.',

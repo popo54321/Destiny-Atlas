@@ -32,6 +32,86 @@
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
+<section class="card set-out" data-ask="true">
+<h3>When to set out</h3>
+<p class="small">Next good time:<!-- --> <b>06:00–08:24</b>
+</p>
+<div class="gd-bar" aria-hidden="true">
+<span class="gd-seg fair" style="left:0%;width:20%">
+</span>
+<span class="gd-seg good" style="left:20%;width:20%">
+</span>
+<span class="gd-seg poor" style="left:40%;width:20%">
+</span>
+<span class="gd-seg fair" style="left:60%;width:20%">
+</span>
+<span class="gd-seg good" style="left:80%;width:20%">
+</span>
+<span class="gd-now" style="left:91.66666666666666%">
+</span>
+</div>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">18:00<!-- -->–<!-- -->20:24</span>
+<span class="gd-slot-rate fair">Wait if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">20:24<!-- -->–<!-- -->22:48</span>
+<span class="gd-slot-rate good">Best</span>
+</li>
+<li>
+<span class="gd-slot-time">22:48<!-- -->–<!-- -->01:12</span>
+<span class="gd-slot-rate poor">Skip if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">01:12<!-- -->–<!-- -->03:36</span>
+<span class="gd-slot-rate fair">Ordinary</span>
+</li>
+<li class="now" aria-current="time">
+<span class="gd-slot-time">03:36<!-- -->–<!-- -->06:00</span>
+<span class="gd-slot-rate good">Good</span>
+<b class="gd-now-tag">Now</b>
+</li>
+</ul>
+<p class="small">Before 06:00 it still counts as Monday night.</p>
+<p class="small">By the clock on your phone.</p>
+<p class="small">If you have an appointment, a ticket or need a doctor, just go.</p>
+<p class="small">If you’re sleepy, don’t drive. Rest first.</p>
+<details class="set-out-more small">
+<summary>The daytime, and where this comes from</summary>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">06:00<!-- -->–<!-- -->08:24</span>
+<span class="gd-slot-rate good">Good</span>
+</li>
+<li>
+<span class="gd-slot-time">08:24<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-rate fair">Wait if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">10:48<!-- -->–<!-- -->13:12</span>
+<span class="gd-slot-rate good">Best</span>
+</li>
+<li>
+<span class="gd-slot-time">13:12<!-- -->–<!-- -->15:36</span>
+<span class="gd-slot-rate poor">Skip if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">15:36<!-- -->–<!-- -->18:00</span>
+<span class="gd-slot-rate fair">Ordinary</span>
+</li>
+</ul>
+<p>The table doesn’t make the road any safer. Drive as carefully as ever.</p>
+<p>This is ยามอุบากอง (yam Ubakong), an old Thai table for choosing when to leave. It goes by the weekday and the clock, and needs no birth date. It is named after Ubakong, a Burmese commander in the first reign. The story goes that he taught it while he was held in Bangkok. Some versions also go by the Moon, so their times can differ from ours.</p>
+<p>In the old table:<!-- --> <!-- -->●●●● = Best · ●● = Good · an empty box = Ordinary · ● = Wait if you can · ✕ = Skip if you can</p>
+<p>The Thai hours elsewhere on this page come from another table, which divides the day differently. This one is for leaving home, and the other is for what you plan to do. If you already have an appointment, keep it.<!-- --> <span class="today-term">ยามอัฐกาล</span>
+</p>
+</details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: When to set out">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</section>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
@@ -1962,6 +2042,22 @@
 <p class="today-term">The twelve double hours in Chinese and Korean, the Thai ยามอัฐกาล watches, Indian muhurta periods and Rahu Kalam, Western planetary hours, Japanese 六曜 time windows and Zi Wei 流時.</p>
 </details>
 </details>
+<details class="moon-rhyme" data-ask="true">
+<summary>
+<h3>
+<span aria-hidden="true">🐘</span> <!-- -->Today’s elephant rhyme</h3>
+</summary>
+<p class="small muted">6th day of the waxing moon, 1st month</p>
+<p>
+<b>Boarding a ship to trade</b>
+</p>
+<p>This rhyme calls it a good day for business.</p>
+<p class="small muted">ลงสำเภาไปค้า · <!-- -->From an old rhyme for remembering good days (ไชยฤกษ์). It has no part in the day’s rating.</p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today’s elephant rhyme">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</details>
 <details class="today-luck" data-ask="true">
 <summary>
 <h3>Lucky colours and numbers today</h3>
@@ -2214,6 +2310,86 @@
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
+<section class="card set-out" data-ask="true">
+<h3>ออกจากบ้านตอนไหนดี</h3>
+<p class="small">ช่วงดีถัดไป<!-- --> <b>06:00–08:24 น.</b>
+</p>
+<div class="gd-bar" aria-hidden="true">
+<span class="gd-seg fair" style="left:0%;width:20%">
+</span>
+<span class="gd-seg good" style="left:20%;width:20%">
+</span>
+<span class="gd-seg poor" style="left:40%;width:20%">
+</span>
+<span class="gd-seg fair" style="left:60%;width:20%">
+</span>
+<span class="gd-seg good" style="left:80%;width:20%">
+</span>
+<span class="gd-now" style="left:91.66666666666666%">
+</span>
+</div>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">18:00<!-- -->–<!-- -->20:24</span>
+<span class="gd-slot-rate fair">รอได้ก็รอ</span>
+</li>
+<li>
+<span class="gd-slot-time">20:24<!-- -->–<!-- -->22:48</span>
+<span class="gd-slot-rate good">ดีที่สุด</span>
+</li>
+<li>
+<span class="gd-slot-time">22:48<!-- -->–<!-- -->01:12</span>
+<span class="gd-slot-rate poor">เลี่ยงได้ก็เลี่ยง</span>
+</li>
+<li>
+<span class="gd-slot-time">01:12<!-- -->–<!-- -->03:36</span>
+<span class="gd-slot-rate fair">ธรรมดา</span>
+</li>
+<li class="now" aria-current="time">
+<span class="gd-slot-time">03:36<!-- -->–<!-- -->06:00</span>
+<span class="gd-slot-rate good">ดี</span>
+<b class="gd-now-tag">ตอนนี้</b>
+</li>
+</ul>
+<p class="small">ก่อน 06:00 น. ยังนับเป็นคืนวันจันทร์</p>
+<p class="small">ตามเวลาในเครื่องของคุณ</p>
+<p class="small">มีนัด มีตั๋ว หรือต้องไปหาหมอ ไปได้เลย ไม่ต้องรอเวลา</p>
+<p class="small">ถ้าง่วง อย่าขับ พักก่อนค่อยออก</p>
+<details class="set-out-more small">
+<summary>ช่วงกลางวัน และที่มา</summary>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">06:00<!-- -->–<!-- -->08:24</span>
+<span class="gd-slot-rate good">ดี</span>
+</li>
+<li>
+<span class="gd-slot-time">08:24<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-rate fair">รอได้ก็รอ</span>
+</li>
+<li>
+<span class="gd-slot-time">10:48<!-- -->–<!-- -->13:12</span>
+<span class="gd-slot-rate good">ดีที่สุด</span>
+</li>
+<li>
+<span class="gd-slot-time">13:12<!-- -->–<!-- -->15:36</span>
+<span class="gd-slot-rate poor">เลี่ยงได้ก็เลี่ยง</span>
+</li>
+<li>
+<span class="gd-slot-time">15:36<!-- -->–<!-- -->18:00</span>
+<span class="gd-slot-rate fair">ธรรมดา</span>
+</li>
+</ul>
+<p>ตารางนี้ไม่ได้ช่วยให้ถนนปลอดภัยขึ้น ขับรถระวังเหมือนเดิม</p>
+<p>มาจากยามอุบากอง ตารางเก่าที่ใช้ดูเวลาออกเดินทาง ดูแค่วันในสัปดาห์กับเวลา ไม่ต้องใช้วันเกิด ชื่อมาจากอุบากอง นายทัพพม่าสมัยรัชกาลที่ 1 เล่ากันว่าเขาสอนวิธีนี้ไว้ตอนอยู่กรุงเทพฯ บางตำราดูข้างขึ้นข้างแรมด้วย เวลาจึงอาจไม่ตรงกับที่นี่</p>
+<p>ในตารางเก่า<!-- --> <!-- -->●●●● = ดีที่สุด · ●● = ดี · ช่องว่าง = ธรรมดา · ● = รอได้ก็รอ · ✕ = เลี่ยงได้ก็เลี่ยง</p>
+<p>เวลาของดวงไทยส่วนอื่นในหน้านี้มาจากอีกตาราง ซึ่งแบ่งเวลาคนละแบบ ตารางนี้ใช้ดูตอนออกจากบ้าน ส่วนอีกตารางใช้ดูเรื่องที่จะทำ ถ้ามีนัดแล้ว ไปตามนัดได้เลย<!-- --> <span class="today-term">ยามอัฐกาล</span>
+</p>
+</details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ออกจากบ้านตอนไหนดี">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</section>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
@@ -4144,6 +4320,22 @@
 <p class="today-term">จีนและเกาหลีแบ่งวันเป็น 12 ยาม ไทยใช้ยามอัฐกาล อินเดียใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
 </details>
 </details>
+<details class="moon-rhyme" data-ask="true">
+<summary>
+<h3>
+<span aria-hidden="true">🐘</span> <!-- -->ช้างแก้ววันนี้</h3>
+</summary>
+<p class="small muted">ขึ้น 6 ค่ำ เดือนอ้าย</p>
+<p>
+<b>ลงเรือสำเภาไปค้าขาย</b>
+</p>
+<p>ตำรานี้ว่าเป็นวันดีสำหรับค้าขาย</p>
+<p class="small muted">ลงสำเภาไปค้า · <!-- -->จากตำราไชยฤกษ์ คำกลอนเก่าที่ใช้จำวันดี ไม่เกี่ยวกับคะแนนของวัน</p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ช้างแก้ววันนี้">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</details>
 <details class="today-luck" data-ask="true">
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
@@ -4396,6 +4588,86 @@
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
+<section class="card set-out" data-ask="true">
+<h3>When to set out</h3>
+<p class="small">Next good time:<!-- --> <b>06:00–08:24</b>
+</p>
+<div class="gd-bar" aria-hidden="true">
+<span class="gd-seg fair" style="left:0%;width:20%">
+</span>
+<span class="gd-seg good" style="left:20%;width:20%">
+</span>
+<span class="gd-seg poor" style="left:40%;width:20%">
+</span>
+<span class="gd-seg fair" style="left:60%;width:20%">
+</span>
+<span class="gd-seg good" style="left:80%;width:20%">
+</span>
+<span class="gd-now" style="left:91.66666666666666%">
+</span>
+</div>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">18:00<!-- -->–<!-- -->20:24</span>
+<span class="gd-slot-rate fair">Wait if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">20:24<!-- -->–<!-- -->22:48</span>
+<span class="gd-slot-rate good">Best</span>
+</li>
+<li>
+<span class="gd-slot-time">22:48<!-- -->–<!-- -->01:12</span>
+<span class="gd-slot-rate poor">Skip if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">01:12<!-- -->–<!-- -->03:36</span>
+<span class="gd-slot-rate fair">Ordinary</span>
+</li>
+<li class="now" aria-current="time">
+<span class="gd-slot-time">03:36<!-- -->–<!-- -->06:00</span>
+<span class="gd-slot-rate good">Good</span>
+<b class="gd-now-tag">Now</b>
+</li>
+</ul>
+<p class="small">Before 06:00 it still counts as Monday night.</p>
+<p class="small">By the clock on your phone.</p>
+<p class="small">If you have an appointment, a ticket or need a doctor, just go.</p>
+<p class="small">If you’re sleepy, don’t drive. Rest first.</p>
+<details class="set-out-more small">
+<summary>The daytime, and where this comes from</summary>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">06:00<!-- -->–<!-- -->08:24</span>
+<span class="gd-slot-rate good">Good</span>
+</li>
+<li>
+<span class="gd-slot-time">08:24<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-rate fair">Wait if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">10:48<!-- -->–<!-- -->13:12</span>
+<span class="gd-slot-rate good">Best</span>
+</li>
+<li>
+<span class="gd-slot-time">13:12<!-- -->–<!-- -->15:36</span>
+<span class="gd-slot-rate poor">Skip if you can</span>
+</li>
+<li>
+<span class="gd-slot-time">15:36<!-- -->–<!-- -->18:00</span>
+<span class="gd-slot-rate fair">Ordinary</span>
+</li>
+</ul>
+<p>The table doesn’t make the road any safer. Drive as carefully as ever.</p>
+<p>This is ยามอุบากอง (yam Ubakong), an old Thai table for choosing when to leave. It goes by the weekday and the clock, and needs no birth date. It is named after Ubakong, a Burmese commander in the first reign. The story goes that he taught it while he was held in Bangkok. Some versions also go by the Moon, so their times can differ from ours.</p>
+<p>In the old table:<!-- --> <!-- -->●●●● = Best · ●● = Good · an empty box = Ordinary · ● = Wait if you can · ✕ = Skip if you can</p>
+<p>The Thai hours elsewhere on this page come from another table, which divides the day differently. This one is for leaving home, and the other is for what you plan to do. If you already have an appointment, keep it.<!-- --> <span class="today-term">ยามอัฐกาล</span>
+</p>
+</details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: When to set out">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</section>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
@@ -6367,6 +6639,22 @@
 <p class="today-term">The twelve double hours in Chinese and Korean, the Thai ยามอัฐกาล watches, Indian muhurta periods and Rahu Kalam, Western planetary hours, Japanese 六曜 time windows and Zi Wei 流時.</p>
 </details>
 </details>
+<details class="moon-rhyme" data-ask="true">
+<summary>
+<h3>
+<span aria-hidden="true">🐘</span> <!-- -->Today’s elephant rhyme</h3>
+</summary>
+<p class="small muted">6th day of the waxing moon, 1st month</p>
+<p>
+<b>Boarding a ship to trade</b>
+</p>
+<p>This rhyme calls it a good day for business.</p>
+<p class="small muted">ลงสำเภาไปค้า · <!-- -->From an old rhyme for remembering good days (ไชยฤกษ์). It has no part in the day’s rating.</p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today’s elephant rhyme">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</details>
 <details class="today-luck" data-ask="true">
 <summary>
 <h3>Lucky colours and numbers today</h3>
@@ -6616,6 +6904,86 @@
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
+<section class="card set-out" data-ask="true">
+<h3>ออกจากบ้านตอนไหนดี</h3>
+<p class="small">ช่วงดีถัดไป<!-- --> <b>06:00–08:24 น.</b>
+</p>
+<div class="gd-bar" aria-hidden="true">
+<span class="gd-seg fair" style="left:0%;width:20%">
+</span>
+<span class="gd-seg good" style="left:20%;width:20%">
+</span>
+<span class="gd-seg poor" style="left:40%;width:20%">
+</span>
+<span class="gd-seg fair" style="left:60%;width:20%">
+</span>
+<span class="gd-seg good" style="left:80%;width:20%">
+</span>
+<span class="gd-now" style="left:91.66666666666666%">
+</span>
+</div>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">18:00<!-- -->–<!-- -->20:24</span>
+<span class="gd-slot-rate fair">รอได้ก็รอ</span>
+</li>
+<li>
+<span class="gd-slot-time">20:24<!-- -->–<!-- -->22:48</span>
+<span class="gd-slot-rate good">ดีที่สุด</span>
+</li>
+<li>
+<span class="gd-slot-time">22:48<!-- -->–<!-- -->01:12</span>
+<span class="gd-slot-rate poor">เลี่ยงได้ก็เลี่ยง</span>
+</li>
+<li>
+<span class="gd-slot-time">01:12<!-- -->–<!-- -->03:36</span>
+<span class="gd-slot-rate fair">ธรรมดา</span>
+</li>
+<li class="now" aria-current="time">
+<span class="gd-slot-time">03:36<!-- -->–<!-- -->06:00</span>
+<span class="gd-slot-rate good">ดี</span>
+<b class="gd-now-tag">ตอนนี้</b>
+</li>
+</ul>
+<p class="small">ก่อน 06:00 น. ยังนับเป็นคืนวันจันทร์</p>
+<p class="small">ตามเวลาในเครื่องของคุณ</p>
+<p class="small">มีนัด มีตั๋ว หรือต้องไปหาหมอ ไปได้เลย ไม่ต้องรอเวลา</p>
+<p class="small">ถ้าง่วง อย่าขับ พักก่อนค่อยออก</p>
+<details class="set-out-more small">
+<summary>ช่วงกลางวัน และที่มา</summary>
+<ul class="gd-slot-list small set-out-list">
+<li>
+<span class="gd-slot-time">06:00<!-- -->–<!-- -->08:24</span>
+<span class="gd-slot-rate good">ดี</span>
+</li>
+<li>
+<span class="gd-slot-time">08:24<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-rate fair">รอได้ก็รอ</span>
+</li>
+<li>
+<span class="gd-slot-time">10:48<!-- -->–<!-- -->13:12</span>
+<span class="gd-slot-rate good">ดีที่สุด</span>
+</li>
+<li>
+<span class="gd-slot-time">13:12<!-- -->–<!-- -->15:36</span>
+<span class="gd-slot-rate poor">เลี่ยงได้ก็เลี่ยง</span>
+</li>
+<li>
+<span class="gd-slot-time">15:36<!-- -->–<!-- -->18:00</span>
+<span class="gd-slot-rate fair">ธรรมดา</span>
+</li>
+</ul>
+<p>ตารางนี้ไม่ได้ช่วยให้ถนนปลอดภัยขึ้น ขับรถระวังเหมือนเดิม</p>
+<p>มาจากยามอุบากอง ตารางเก่าที่ใช้ดูเวลาออกเดินทาง ดูแค่วันในสัปดาห์กับเวลา ไม่ต้องใช้วันเกิด ชื่อมาจากอุบากอง นายทัพพม่าสมัยรัชกาลที่ 1 เล่ากันว่าเขาสอนวิธีนี้ไว้ตอนอยู่กรุงเทพฯ บางตำราดูข้างขึ้นข้างแรมด้วย เวลาจึงอาจไม่ตรงกับที่นี่</p>
+<p>ในตารางเก่า<!-- --> <!-- -->●●●● = ดีที่สุด · ●● = ดี · ช่องว่าง = ธรรมดา · ● = รอได้ก็รอ · ✕ = เลี่ยงได้ก็เลี่ยง</p>
+<p>เวลาของดวงไทยส่วนอื่นในหน้านี้มาจากอีกตาราง ซึ่งแบ่งเวลาคนละแบบ ตารางนี้ใช้ดูตอนออกจากบ้าน ส่วนอีกตารางใช้ดูเรื่องที่จะทำ ถ้ามีนัดแล้ว ไปตามนัดได้เลย<!-- --> <span class="today-term">ยามอัฐกาล</span>
+</p>
+</details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ออกจากบ้านตอนไหนดี">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</section>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
@@ -8586,6 +8954,22 @@
 <summary>รายละเอียด: แต่ละศาสตร์นับชั่วโมงอย่างไร</summary>
 <p class="today-term">จีนและเกาหลีแบ่งวันเป็น 12 ยาม ไทยใช้ยามอัฐกาล อินเดียใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
 </details>
+</details>
+<details class="moon-rhyme" data-ask="true">
+<summary>
+<h3>
+<span aria-hidden="true">🐘</span> <!-- -->ช้างแก้ววันนี้</h3>
+</summary>
+<p class="small muted">ขึ้น 6 ค่ำ เดือนอ้าย</p>
+<p>
+<b>ลงเรือสำเภาไปค้าขาย</b>
+</p>
+<p>ตำรานี้ว่าเป็นวันดีสำหรับค้าขาย</p>
+<p class="small muted">ลงสำเภาไปค้า · <!-- -->จากตำราไชยฤกษ์ คำกลอนเก่าที่ใช้จำวันดี ไม่เกี่ยวกับคะแนนของวัน</p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ช้างแก้ววันนี้">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </details>
 <details class="today-luck" data-ask="true">
 <summary>

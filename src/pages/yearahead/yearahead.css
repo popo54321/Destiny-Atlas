@@ -82,3 +82,9 @@
 .ya-how { margin-top: 1rem; }
 .ya-chong { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; }
 .ya-chong .btn { min-height: 2.75rem; }
+
+/* What the birthday year is about (ROADMAP J58): one colour, no marks. */
+.ya-theme-when { color: var(--muted); margin: 0; }
+.ya-theme { margin: 0.2rem 0 0.6rem; }
+.ya-theme-rows { list-style: none; padding: 0; margin: 0 0 0.6rem; display: grid; gap: 0.6rem; }
+.ya-theme-rows b { display: block; }

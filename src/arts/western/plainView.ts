@@ -28,8 +28,8 @@ export interface WesternViewWords {
 
 const EN: WesternViewWords = {
   title: ['Your birth chart', 'natal chart'],
-  noTime: 'No birth time, so the parts of life (houses) and how you come across (the rising sign) are left out, and the Moon is given as the stretch it covered that day, with its links to the other planets left out.',
-  noPlace: 'Add your birth place to see the parts of life (houses) and how you come across (the rising sign).',
+  noTime: 'No birth time, so the parts of life (houses) and how you come across (the rising sign) are left out, along with what helps you and what this year is about, and the Moon is given as the stretch it covered that day, with its links to the other planets left out.',
+  noPlace: 'Add your birth place to see the parts of life (houses), how you come across (the rising sign), what helps you and what this year is about.',
   rising: ['How you come across', 'rising sign, Ascendant'],
   career: ['Where your career points', 'Midheaven, MC'],
   houses: ['How to draw the parts of life (if unsure, leave it as it is)', 'house system'],
@@ -54,8 +54,8 @@ const EN: WesternViewWords = {
 
 const TH: WesternViewWords = {
   title: ['ดวงกำเนิดของคุณ', 'ดวงกำเนิดแบบตะวันตก'],
-  noTime: 'ถ้าใส่เวลาเกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) และดวงแต่ละเรื่องในชีวิต (เรือน) ตอนนี้ดาวจันทร์บอกได้แค่ช่วงที่เดินผ่านในวันนั้น และไม่ได้ใส่มุมกับดาวอื่น',
-  noPlace: 'ถ้าใส่สถานที่เกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) และดวงแต่ละเรื่องในชีวิต (เรือน)',
+  noTime: 'ถ้าใส่เวลาเกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) ดวงแต่ละเรื่องในชีวิต (เรือน) อะไรช่วยคุณ และปีนี้เรื่องไหนเด่น ตอนนี้ดาวจันทร์บอกได้แค่ช่วงที่เดินผ่านในวันนั้น และไม่ได้ใส่มุมกับดาวอื่น',
+  noPlace: 'ถ้าใส่สถานที่เกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) ดวงแต่ละเรื่องในชีวิต (เรือน) อะไรช่วยคุณ และปีนี้เรื่องไหนเด่น',
   rising: ['คนอื่นมองคุณแบบไหน', 'ลัคนา'],
   career: ['การงานไปทางไหน', 'จุดกลางฟ้า'],
   houses: ['วิธีแบ่งเรื่องในชีวิต (ไม่แน่ใจก็ใช้แบบที่เลือกไว้)', 'ระบบเรือน'],

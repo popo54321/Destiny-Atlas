@@ -31,6 +31,7 @@ import { useTradition } from '../../shared/tradition.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { cardPerson } from '../../shared/picture/cardPerson.ts'
 import { SharePicture } from '../../shared/picture/SharePicture.tsx'
+import { BirthYearsPart, BirthYearsPicker } from './BirthYears.tsx'
 import { matchCard } from './shareCard.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
@@ -174,6 +175,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
           </div>
         ))}
       </section>
+      {m.years && <BirthYearsPart y={m.years} />}
       {c.notes.length > 0 && (
         <section>
           <h4 className="mt-sub">{ui.goodToKnow}</h4>
@@ -385,7 +387,10 @@ export default function MatchPage() {
         {ui.twoSavedPeopleCompared}
       </p>
       {people.length < 2 || !pa || !pb ? (
-        <NeedsDetails text={ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
+        <>
+          <NeedsDetails text={ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
+          {lens.has('thai') && <BirthYearsPicker lang={lang} />}
+        </>
       ) : (
         <>
           <AdjustRow

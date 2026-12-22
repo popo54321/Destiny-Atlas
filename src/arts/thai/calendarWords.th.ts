@@ -18,4 +18,6 @@ export const TH: ThaiCalendarWords = {
   forThisLunarMonth: 'ดิถีมหาสูญของเดือนนี้ (บางตำราให้ระวังไว้บ้าง)',
   moonMansion: 'ฤกษ์ของดวงจันทร์ (เวลาประเทศไทย)',
   planetsChangingSign: 'ดาวย้ายราศี',
+  rhyme: 'คำกลอนช้างแก้วของค่ำนี้',
+  isanCell: 'อีสานเว้นงาน',
 }

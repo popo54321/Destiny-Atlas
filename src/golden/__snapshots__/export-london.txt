@@ -27,7 +27,7 @@ This document was made by London 1987's divination app (Holy Moo), which works o
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
-- Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points.
+- Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points. Annual profections (one sign for each birthday, from the rising sign) and lots use whole-sign houses, whatever the choice above.
 - Numerology: Pythagorean numerology by Hans Decoz's method: month, day and year reduced separately; masters 11, 22 and 33 kept; karmic debts 13, 14, 16 and 19; the Personal Year runs 1 January to 31 December; Chaldean numbers by Cheiro's table; Thai เลขศาสตร์ by the common letter table.
 
 
@@ -1112,6 +1112,14 @@ Strengthen your rising-sign lord Moon by growing its qualities: gentleness, imag
 - มหาทักษา on 2026-12-15: ruling Jupiter พฤหัสบดี 2022-11-03 to 2041-11-03, within it Rahu ราหู 2026-03-06 to 2028-04-16
 - ทักษาจร for running age 40: the count lands on Jupiter พฤหัสบดี; places this year: บริวาร Jupiter, อายุ Rahu, เดช Venus, ศรี Sun, มูละ Moon, อุตสาหะ Mars, มนตรี Mercury, กาลกิณี Saturn
 - กาลโยค for CS 1388 (from 2026-12-15 in this range): วันธงชัย Victory day = Mon, วันอธิบดี Lordship day = Sat, วันอุบาทว์ Misfortune day = Sun, วันโลกาวินาศ Ruin day = Mon
+- ยามอุบากอง, good times to set out, the same every week and not counted in any grade. Each weekday runs from 06:00 to 06:00. Its five marks below are for 06:00–08:24, 08:24–10:48, 10:48–13:12, 13:12–15:36 and 15:36–18:00, and again in the same order for 18:00–20:24, 20:24–22:48, 22:48–01:12, 01:12–03:36 and 03:36–06:00
+- ยามอุบากอง Sun: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Mon: wait if you can, best, skip if you can, ordinary, good
+- ยามอุบากอง Tue: good, wait if you can, best, skip if you can, ordinary
+- ยามอุบากอง Wed: ordinary, good, wait if you can, best, skip if you can
+- ยามอุบากอง Thu: skip if you can, ordinary, good, wait if you can, best
+- ยามอุบากอง Fri: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Sat: wait if you can, best, skip if you can, ordinary, good
 
 ### Day by day
 
@@ -1363,6 +1371,8 @@ Pluto: 9°57′ Scorpio, house 4, domicile
 North Node: 0°15′ Aries, house 9
 Lilith: 8°33′ Leo, house 1
 House cusps: 1 7° Leo, 2 24° Leo, 3 16° Vir, 4 16° Lib, 5 26° Sco, 6 6° Cap, 7 7° Aqu, 8 24° Aqu, 9 16° Pis, 10 16° Ari, 11 26° Tau, 12 6° Can
+Born by night: Venus in Scorpio (whole-sign house 4) helps most easily, Saturn in Sagittarius (whole-sign house 5) teaches patience
+Part of Fortune: 29°36′ Aquarius, whole-sign house 7; Lot of Spirit: 15°08′ Capricorn, whole-sign house 6
 Aspects: Moon Trine Saturn (0.13°); Venus Trine North Node (0.29°); Mars Opposition Midheaven (0.56°); Sun Conjunction Pluto (1.01°); Lilith Conjunction Ascendant (1.18°); Pluto Square Lilith (1.4°); Neptune Quincunx Ascendant (1.53°); Jupiter Trine Uranus (1.79°); Moon Opposition Mars (1.87°); Mars Sextile Saturn (2°); Mercury Quincunx North Node (2.29°); Sun Square Lilith (2.41°); Moon Conjunction Midheaven (2.43°); Saturn Trine Midheaven (2.56°); Pluto Square Ascendant (2.58°); Neptune Quincunx Lilith (2.71°); Sun Square Ascendant (3.59°); Mercury Sextile Uranus (3.61°); Jupiter Trine Saturn (3.7°); Moon Conjunction Jupiter (3.83°); Neptune Sextile Pluto (4.11°); Sun Sextile Neptune (5.11°); Mercury Opposition Jupiter (5.41°); Saturn Conjunction Uranus (5.49°); Moon Trine Uranus (5.62°); Mars Opposition Jupiter (5.7°); Jupiter Conjunction Midheaven (6.26°); Moon Opposition Mercury (9.23°)
 
 ### Profile reading
@@ -1417,6 +1427,18 @@ The tightest angles between planets are the strongest patterns in your personali
 - Saturn △ Midheaven (Trine, 2.56°): discipline, limits and maturity and your public path and calling flow together easily, a natural talent that can be taken for granted.
 - Pluto □ Ascendant (Square, 2.58°): power and transformation and your outer manner and first impression clash and create pressure, a source of drive and growth through effort.
 
+#### Day or night birth, Part of Fortune and Lot of Spirit Sect and lots
+
+The Sun was below the horizon when you were born, so this is a night birth. The Sun, Jupiter and Saturn belong to the day, the Moon, Venus and Mars to the night, and Mercury to either (sect).
+
+The planet that helps you most easily is Venus, in Scorpio, the 4th house from the rising sign. The planet that teaches patience is Saturn, in Sagittarius, the 5th house from the rising sign. One old book has a line that says the opposite about the hard planets, but it disagrees with other lines in the same book.
+
+Part of Fortune at 29°36′ Aquarius, the 7th house from the rising sign: what tends to come to you, such as comfort, energy and luck.
+
+Lot of Spirit at 15°08′ Capricorn, the 6th house from the rising sign: what you do on purpose, the things you choose and put effort into.
+
+This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel.
+
 #### Love and relationships ♀ ♂ · 7th house
 
 Venus in Scorpio: you love in an intense, deep and private way and are drawn to focus, loyalty and insight into people.
@@ -1433,11 +1455,20 @@ Saturn in Sagittarius in the 5th house: mastery comes slowly through humour, fai
 
 Jupiter in Aries in the 10th house: luck and growth come through courage, energy and honesty.
 
-Your Part of Fortune is at 29°36′ Aquarius, pointing to where wellbeing and material luck come most easily.
-
 #### Life direction ☊ North Node
 
 North Node in Aries (9th house): your growth lies in becoming more bold, direct and pioneering, and leaving behind the comfort zone of the opposite sign.
+
+#### The year lord Annual profections
+
+4th house from the rising sign, Scorpio. Lord of the year: Mars, in the 3rd house (Libra) when you were born, needing more effort there.
+
+The rising sign is the first year of life, the next sign the second, and so on. After twelve years the count starts again. The old ruler of the sign leads the year, and planets born in that sign have a say.
+
+This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel.
+
+- The Sun was in this area too when you were born. This area is in full view.
+- Venus was in this area too when you were born. It brings warmth and agreement.
 
 #### Now: transits and progressions Timing
 
@@ -1452,6 +1483,7 @@ Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. 
 
 ### Periods in this range
 
+- Birthday year 2026-11-03 to 2027-11-02, age 39: whole-sign house 4, Scorpio; lord of the year Mars, born in Libra (whole-sign house 3); also born in Scorpio: Sun, Venus
 - Slow planets on 2026-12-15: Jupiter 27°01′ Leo R, Saturn 7°57′ Aries, Uranus 2°53′ Gemini R, Neptune 1°37′ Aries, Pluto 3°54′ Aquarius, North Node 23°43′ Aquarius
 
 ### Day by day
@@ -1756,7 +1788,7 @@ This document was made by London 1987's divination app (Holy Moo), which works o
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
-- Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points.
+- Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points. Annual profections (one sign for each birthday, from the rising sign) and lots use whole-sign houses, whatever the choice above.
 - Numerology: Pythagorean numerology by Hans Decoz's method: month, day and year reduced separately; masters 11, 22 and 33 kept; karmic debts 13, 14, 16 and 19; the Personal Year runs 1 January to 31 December; Chaldean numbers by Cheiro's table; Thai เลขศาสตร์ by the common letter table.
 
 
@@ -2841,6 +2873,14 @@ Strengthen your rising-sign lord Moon by growing its qualities: gentleness, imag
 - มหาทักษา on 2026-12-15: ruling Jupiter พฤหัสบดี 2022-11-03 to 2041-11-03, within it Rahu ราหู 2026-03-06 to 2028-04-16
 - ทักษาจร for running age 40: the count lands on Jupiter พฤหัสบดี; places this year: บริวาร Jupiter, อายุ Rahu, เดช Venus, ศรี Sun, มูละ Moon, อุตสาหะ Mars, มนตรี Mercury, กาลกิณี Saturn
 - กาลโยค for CS 1388 (from 2026-12-15 in this range): วันธงชัย Victory day = Mon, วันอธิบดี Lordship day = Sat, วันอุบาทว์ Misfortune day = Sun, วันโลกาวินาศ Ruin day = Mon
+- ยามอุบากอง, good times to set out, the same every week and not counted in any grade. Each weekday runs from 06:00 to 06:00. Its five marks below are for 06:00–08:24, 08:24–10:48, 10:48–13:12, 13:12–15:36 and 15:36–18:00, and again in the same order for 18:00–20:24, 20:24–22:48, 22:48–01:12, 01:12–03:36 and 03:36–06:00
+- ยามอุบากอง Sun: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Mon: wait if you can, best, skip if you can, ordinary, good
+- ยามอุบากอง Tue: good, wait if you can, best, skip if you can, ordinary
+- ยามอุบากอง Wed: ordinary, good, wait if you can, best, skip if you can
+- ยามอุบากอง Thu: skip if you can, ordinary, good, wait if you can, best
+- ยามอุบากอง Fri: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Sat: wait if you can, best, skip if you can, ordinary, good
 
 ### Day by day
 
@@ -3092,6 +3132,8 @@ Pluto: 9°57′ Scorpio, house 4, domicile
 North Node: 0°15′ Aries, house 9
 Lilith: 8°33′ Leo, house 1
 House cusps: 1 7° Leo, 2 24° Leo, 3 16° Vir, 4 16° Lib, 5 26° Sco, 6 6° Cap, 7 7° Aqu, 8 24° Aqu, 9 16° Pis, 10 16° Ari, 11 26° Tau, 12 6° Can
+Born by night: Venus in Scorpio (whole-sign house 4) helps most easily, Saturn in Sagittarius (whole-sign house 5) teaches patience
+Part of Fortune: 29°36′ Aquarius, whole-sign house 7; Lot of Spirit: 15°08′ Capricorn, whole-sign house 6
 Aspects: Moon Trine Saturn (0.13°); Venus Trine North Node (0.29°); Mars Opposition Midheaven (0.56°); Sun Conjunction Pluto (1.01°); Lilith Conjunction Ascendant (1.18°); Pluto Square Lilith (1.4°); Neptune Quincunx Ascendant (1.53°); Jupiter Trine Uranus (1.79°); Moon Opposition Mars (1.87°); Mars Sextile Saturn (2°); Mercury Quincunx North Node (2.29°); Sun Square Lilith (2.41°); Moon Conjunction Midheaven (2.43°); Saturn Trine Midheaven (2.56°); Pluto Square Ascendant (2.58°); Neptune Quincunx Lilith (2.71°); Sun Square Ascendant (3.59°); Mercury Sextile Uranus (3.61°); Jupiter Trine Saturn (3.7°); Moon Conjunction Jupiter (3.83°); Neptune Sextile Pluto (4.11°); Sun Sextile Neptune (5.11°); Mercury Opposition Jupiter (5.41°); Saturn Conjunction Uranus (5.49°); Moon Trine Uranus (5.62°); Mars Opposition Jupiter (5.7°); Jupiter Conjunction Midheaven (6.26°); Moon Opposition Mercury (9.23°)
 
 ### Profile reading
@@ -3146,6 +3188,18 @@ The tightest angles between planets are the strongest patterns in your personali
 - Saturn △ Midheaven (Trine, 2.56°): discipline, limits and maturity and your public path and calling flow together easily, a natural talent that can be taken for granted.
 - Pluto □ Ascendant (Square, 2.58°): power and transformation and your outer manner and first impression clash and create pressure, a source of drive and growth through effort.
 
+#### Day or night birth, Part of Fortune and Lot of Spirit Sect and lots
+
+The Sun was below the horizon when you were born, so this is a night birth. The Sun, Jupiter and Saturn belong to the day, the Moon, Venus and Mars to the night, and Mercury to either (sect).
+
+The planet that helps you most easily is Venus, in Scorpio, the 4th house from the rising sign. The planet that teaches patience is Saturn, in Sagittarius, the 5th house from the rising sign. One old book has a line that says the opposite about the hard planets, but it disagrees with other lines in the same book.
+
+Part of Fortune at 29°36′ Aquarius, the 7th house from the rising sign: what tends to come to you, such as comfort, energy and luck.
+
+Lot of Spirit at 15°08′ Capricorn, the 6th house from the rising sign: what you do on purpose, the things you choose and put effort into.
+
+This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel.
+
 #### Love and relationships ♀ ♂ · 7th house
 
 Venus in Scorpio: you love in an intense, deep and private way and are drawn to focus, loyalty and insight into people.
@@ -3162,11 +3216,20 @@ Saturn in Sagittarius in the 5th house: mastery comes slowly through humour, fai
 
 Jupiter in Aries in the 10th house: luck and growth come through courage, energy and honesty.
 
-Your Part of Fortune is at 29°36′ Aquarius, pointing to where wellbeing and material luck come most easily.
-
 #### Life direction ☊ North Node
 
 North Node in Aries (9th house): your growth lies in becoming more bold, direct and pioneering, and leaving behind the comfort zone of the opposite sign.
+
+#### The year lord Annual profections
+
+4th house from the rising sign, Scorpio. Lord of the year: Mars, in the 3rd house (Libra) when you were born, needing more effort there.
+
+The rising sign is the first year of life, the next sign the second, and so on. After twelve years the count starts again. The old ruler of the sign leads the year, and planets born in that sign have a say.
+
+This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel.
+
+- The Sun was in this area too when you were born. This area is in full view.
+- Venus was in this area too when you were born. It brings warmth and agreement.
 
 #### Now: transits and progressions Timing
 
@@ -3181,6 +3244,7 @@ Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. 
 
 ### Periods in this range
 
+- Birthday year 2026-11-03 to 2027-11-02, age 39: whole-sign house 4, Scorpio; lord of the year Mars, born in Libra (whole-sign house 3); also born in Scorpio: Sun, Venus
 - Slow planets on 2026-12-15: Jupiter 27°01′ Leo R, Saturn 7°57′ Aries, Uranus 2°53′ Gemini R, Neptune 1°37′ Aries, Pluto 3°53′ Aquarius, North Node 23°44′ Aquarius
 
 ### Day by day

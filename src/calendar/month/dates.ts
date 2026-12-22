@@ -24,7 +24,9 @@ import { tithiNameTh } from '../../arts/vedic/texts.th.ts'
 import { A } from '../../astro/ephemeris.ts'
 import { festivalDates } from '../../sections/festivals/dates.ts'
 import { SOLAR_TERM_TH } from '../words.th.ts'
-import { daysInMonth, isoOf } from '../../core/time/index.ts'
+import { isanDay, ISAN_WORDS } from '../../arts/thai/isanDays.ts'
+import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
+import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
 import { tr, type Lang } from '../../i18n/lang.ts'
 import { MONTH_GRID_WORDS } from './words.ts'
 
@@ -59,6 +61,12 @@ export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'kore
 
 /** The Chinese month names lunar-typescript gives, by number. */
 
+/** The Isan day under the Thai date, for people who chose Isan (ROADMAP J66). */
+function isanSaid(date: YMD, lang: Lang): Said[] {
+  const day = getThaiRegion() === 'isan' ? isanDay(date) : null
+  return day ? [{ text: ISAN_WORDS[lang].day[day], term: ISAN_WORDS[lang].term[day] }] : []
+}
+
 function thai(year: number, month: number, lang: Lang): TradDay[] {
   if (year < 1890 || year > 2235) return []
   const w = MONTH_GRID_WORDS[lang]
@@ -72,7 +80,7 @@ function thai(year: number, month: number, lang: Lang): TradDay[] {
       full: { text: w.thaiFull(waxing, l.day, l.month, l.secondEighth, l.label), term: lang === 'th' ? undefined : l.label },
       mark: l.holyDay ? 'key' : undefined,
       label: l.holyDay ? w.holyDay : undefined,
-      notes: l.holyDay ? [{ text: w.holyNote, term: lang === 'th' ? undefined : 'วันพระ' }] : [],
+      notes: [...(l.holyDay ? [{ text: w.holyNote, term: lang === 'th' ? undefined : 'วันพระ' }] : []), ...isanSaid(d.date, lang)],
     }
   })
 }
@@ -249,7 +257,7 @@ const cache = new Map<string, TradDay[]>()
 
 /** Every day of a month in one culture's calendar, in the language given (cached). */
 export function tradMonth(culture: CultureId, year: number, month: number, lang: Lang): TradDay[] {
-  const key = `${culture}|${year}|${month}|${lang}`
+  const key = `${culture}|${year}|${month}|${lang}|${getThaiRegion()}`
   let v = cache.get(key)
   if (!v) {
     v = MAKERS[culture](year, month, lang)

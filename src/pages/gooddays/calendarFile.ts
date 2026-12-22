@@ -33,7 +33,7 @@ const DAY: Record<Grade, string> = { Excellent: 'very good day', Good: 'good day
 /** One art's line in an event's notes. */
 function artLine(a: ArtDay): string {
   const why = [...a.reasons.slice(0, MAX_REASONS), ...a.warnings.slice(0, 1).map((w) => `Watch: ${w}`)]
-  return [`${ART_NAMES[a.art].name}: ${inEnglish(a.grade)}.`, a.best ? `Best time ${sentence(a.best)}` : '', ...why.map(sentence)].filter(Boolean).join(' ')
+  return [`${ART_NAMES[a.art].name}: ${inEnglish(a.grade)}.`, a.best ? `Best time ${sentence(a.best)}` : '', ...why.map(sentence), ...(a.notes ?? []).map((n) => sentence(n.text))].filter(Boolean).join(' ')
 }
 
 function notes(d: DayResult, c: Common, slot?: TimeSlot): string {

@@ -42,4 +42,9 @@ export interface SubjectReading {
   silent: { art: ArtId; needsTime: boolean }[]
   /** What the arts share and where they differ. Empty with one art. */
   meet: Meet[]
+  /**
+   * Lines an art adds beside its answer (the Western year lord and lots). They are kept apart because
+   * nothing that compares or combines the arts may read them.
+   */
+  also?: Partial<Record<ArtId, string[]>>
 }

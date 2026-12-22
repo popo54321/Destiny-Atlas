@@ -8,6 +8,9 @@ import { Tally, hm, type ArtDay, type DayCtx, type SlotRating, type TimeSlot } f
 import { forPurpose, ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
+import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
+import { countIsan } from './isanDays.ts'
+import { setOutNote } from './setOutNote.ts'
 import { WAKING } from '../../core/time/index.ts'
 
 type Place = S.TaksaPlace
@@ -163,6 +166,9 @@ export function thaiDay(ctx: DayCtx): ArtDay {
   if (pid === 'funeral' && wd === 5) t.block(w.noCremationFriday)
   if (pid === 'funeral' && lunar.day === 15) t.bad(2, w.phaophi15)
 
+  // Isan's own days, only for people who chose Isan (ROADMAP J66).
+  const isan = getThaiRegion() === 'isan' ? countIsan(ctx, t, !both && rules.kala.includes('thongchai')) : null
+
   // The Moon's ฤกษ์ through the day; judge the group in force at 09:00 Thai time.
   const spans = S.moonNakshatras(d)
   const r = reukAt(spans, 9 * 60)
@@ -187,7 +193,9 @@ export function thaiDay(ctx: DayCtx): ArtDay {
       best = w.best({ from: y.from, to: hm(to), night: y.night, index: y.index, planet: y.planet as DayPlanet, why: ws.why })
     }
   }
-  return t.done('thai', [6, 3, -1.5], { best, slots: watchSlots(ctx, fit, spans, words), slotsNote: w.slotsNote })
+  const day = t.done('thai', [6, 3, -1.5], { best, slots: watchSlots(ctx, fit, spans, words), slotsNote: w.slotsNote })
+  const notes = [isan, setOutNote(ctx, day)].filter((x) => x !== null)
+  return notes.length ? { ...day, notes } : day
 }
 
 /** One watch's score, as the best-watch search counts it. */

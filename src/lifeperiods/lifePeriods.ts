@@ -11,7 +11,7 @@ import { vedicFromChart, strength as grahaStrength } from '../arts/vedic/reading
 import { VEDIC_WORDS } from '../arts/vedic/words.ts'
 import { dateNumbers, single } from '../arts/numerology/numerology.ts'
 import { NUMEROLOGY_WORDS } from '../arts/numerology/words.ts'
-import { progressed, westernChart } from '../arts/western/western.ts'
+import { progressed, westernFromChart } from '../arts/western/western.ts'
 import { thaiChart } from '../arts/thai/thai.ts'
 import { CYCLE_JA, CYCLE_KIND, PALACE_JA, board, nineStarChart, palaceOf, yearStar } from '../arts/ninestar/ninestar.ts'
 import { NINESTAR_WORDS } from '../arts/ninestar/words.ts'
@@ -112,8 +112,7 @@ function numerology(c: ChartResult, w: LpWords, lang: Lang, birth: number, end: 
 }
 
 function western(c: ChartResult, w: LpWords, birth: number, end: number): Raw[] {
-  const { input } = c
-  const natal = westernChart(c.utcMillis, { timeKnown: !!input.time, latitude: input.latitude, longitude: input.longitude })
+  const natal = westernFromChart(c)
   const t0 = natal.utc.getTime()
   const signAt = (age: number) => progressed(natal, new Date(t0 + age * YEAR_MS)).sun.sign
   const out: Raw[] = []

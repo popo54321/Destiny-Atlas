@@ -28,6 +28,20 @@ export interface TimeSlot {
   split?: boolean
 }
 
+/**
+ * Something an art tells about a day and never counts: no grade, score, reason or best time comes from
+ * it (ROADMAP J66). The pages draw it as a plain line. Any art may add a kind of its own.
+ */
+export interface DayNote {
+  kind: 'setout' | 'isan'
+  /** The line itself, the same for everyone. */
+  text: string
+  /** One more sentence that depends on the person. */
+  own?: string
+  /** An explanation, for the opened day only. */
+  more?: string
+}
+
 /** One art's verdict on one day. */
 export interface ArtDay {
   art: ArtId
@@ -50,6 +64,8 @@ export interface ArtDay {
   slots?: TimeSlot[]
   /** A plain note on the breakdown: what the slots are, or why there are none. */
   slotsNote?: string
+  /** Told and never counted; missing when there is nothing to tell. */
+  notes?: DayNote[]
   /** The Chinese almanac for the day (Chinese art only), for the detail view. */
   almanac?: Almanac
 }

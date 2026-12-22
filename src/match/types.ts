@@ -60,6 +60,8 @@ export interface ArtMatch {
    */
   topics?: Partial<Record<MatchTopic, number>>
   mood?: boolean
+  /** Thai, for a couple only: what the old books say of the two birth years (ROADMAP J66). Words only: it is not a point, so no score, topic or advice ever sees it. */
+  years?: { pair: string; line: string; others: string[]; chinese: 'clash' | 'harmony' | null }
 }
 
 const clamp = (n: number) => Math.max(0, Math.min(100, Math.round(n)))

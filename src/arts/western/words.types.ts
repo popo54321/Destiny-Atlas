@@ -113,7 +113,6 @@ export interface WesternWords {
     mc: (sign: Sign | null) => string
     saturn: (sign: Sign, house: number | null) => string
     jupiter: (sign: Sign, house: number | null) => string
-    fortune: (deg: Deg) => string
     plainTitle: string
     plainMc: (sign: Sign | null) => string
     plainSaturn: (sign: Sign, house: number | null) => string

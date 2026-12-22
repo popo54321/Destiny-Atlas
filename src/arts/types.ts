@@ -16,7 +16,7 @@ import type { SystemInfo } from '../systems/systems.types.ts'
 import type { SystemText } from '../systems/systems.th.ts'
 import type { ArtBase } from './base.types.ts'
 import type { DayTopic } from '../core/agree/types.ts'
-import type { ArtMonth, YaEvent } from '../yearahead/types.ts'
+import type { ArtMonth, ArtYear, YaEvent } from '../yearahead/types.ts'
 import type { YaWords } from '../yearahead/words.types.ts'
 
 export type { ArtId } from './ids.ts'
@@ -72,6 +72,8 @@ export interface ArtModule extends ArtBase {
   yearAhead?: {
     month?: (p: GdPerson, ym: { year: number; month: number; mid: number }, w: YaWords) => ArtMonth | null
     keyDates?: (p: GdPerson, from: number, to: number, w: YaWords) => YaEvent[]
+    /** What each year of the art's own counting is about, for every one that touches the window. No mark or score is read from it. */
+    year?: (p: GdPerson, from: number, to: number, w: YaWords) => ArtYear[]
   }
   /** How the art reads a day topic by topic when the arts are combined. */
   topics: ArtTopics

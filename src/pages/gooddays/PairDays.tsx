@@ -3,11 +3,13 @@
 import { useState } from 'react'
 import { isPersonal, nameDay, nameIn } from '../../calendar/gooddays/named.ts'
 import { oneSided, rankPairs, type PairDay, type PairWhy, type Stretch } from '../../calendar/gooddays/pair.ts'
+import type { DayNote } from '../../calendar/gooddays/types.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import ArtBlock from './ArtBlock.tsx'
+import { DayNotes } from './DayNotes.tsx'
 import { artInGroup, gradeWord } from './choices.ts'
 import { PAIR_WORDS } from './pairWords.ts'
 import { hoursText } from './pairView.ts'
@@ -61,6 +63,15 @@ function Hours({ hours, lang }: { hours: Stretch[] | null; lang: Lang }) {
   return <span className="small gd-best-time">{hours.length ? p.hours(hoursText(hours, lang)) : p.noHours}</span>
 }
 
+/**
+ * The day's notes are about the day and not about either person, so they stand once, without the
+ * sentence that depends on whose hours are read. A day either should avoid takes that person's wording.
+ */
+const pairNotes = (d: PairDay): DayNote[] => {
+  const notes = (d.a.grade === 'Avoid' ? d.a : d.b).arts.flatMap((a) => a.notes ?? []).map((n): DayNote => ({ ...n, own: undefined }))
+  return d.iso === todayIso() ? notes : thatDay(notes)
+}
+
 function PairItem({ d, names, hours, lang }: { d: PairDay; names: Names; hours: (d: PairDay) => Stretch[] | null; lang: Lang }) {
   const many = d.a.arts.length > 1
   const both = d.fit === 'both'
@@ -85,6 +96,7 @@ function PairItem({ d, names, hours, lang }: { d: PairDay; names: Names; hours: 
         </>
       )}
       {d.grade !== 'Avoid' && <Hours hours={hours(d)} lang={lang} />}
+      <DayNotes notes={pairNotes(d)} />
     </li>
   )
 }
@@ -141,6 +153,7 @@ export function PairDayCard({ d, names, hours, waking, picked, onPick, lang, peo
         <OneSide name={names.a} d={d.a} why={d.whyA} plus={d.plusA} many={many} lang={lang} />
         <OneSide name={names.b} d={d.b} why={d.whyB} plus={d.plusB} many={many} lang={lang} />
         {d.grade !== 'Avoid' && <Hours hours={hours} lang={lang} />}
+        {open && <DayNotes notes={pairNotes(d)} full />}
       </div>
       <button type="button" className="link-btn small gd-pair-more" aria-expanded={open} onClick={() => setOpen(!open)}>
         {open ? p.hideDetail : p.showDetail}
@@ -153,7 +166,7 @@ export function PairDayCard({ d, names, hours, waking, picked, onPick, lang, peo
           <div key={i} className="gd-culture">
             <h4 className="gd-culture-name">{p.forPerson(name)}</h4>
             {x.arts.map((a) => (
-              <ArtBlock key={a.art} a={nameDay(a, name, lang)} iso={d.iso} showName={many} waking={waking} lang={lang} />
+              <ArtBlock key={a.art} a={nameDay(a, name, lang)} iso={d.iso} notes={false} showName={many} waking={waking} lang={lang} />
             ))}
           </div>
         ))}

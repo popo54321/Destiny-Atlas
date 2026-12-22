@@ -38,6 +38,8 @@ import { useClock } from './useClock.ts'
 import DayControls from './DayControls.tsx'
 import DayVerdict from './DayVerdict.tsx'
 import DayLuck from './DayLuck.tsx'
+import SetOut from './SetOut.tsx'
+import MoonRhyme from './MoonRhyme.tsx'
 import RightNowList from './RightNowList.tsx'
 import TodayArt from './TodayArt.tsx'
 import TodayTimeline from './TodayTimeline.tsx'
@@ -144,6 +146,10 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
       {!oneAnswer && arts.length > 1 && <EachArtAnswer arts={arts} aim={aim} live={live} lang={lang} />}
     </>
   )
+  // The old Thai table of times to leave home (ROADMAP J66), when Thai is read. It moves no grade and no hour above.
+  const thai = arts.find((a) => a.art === 'thai')
+  const setOut = thai && <SetOut date={date} clock={live ? clock : undefined} timeZone={place.timeZone} slots={thai.slots} waking={waking} />
+  const rhyme = thai && <MoonRhyme date={date} thai={thai} today={live} />
   // Whether it speaks of someone is the reader's to choose in the panel.
   const share = arts.length > 0 && (
     <SharePicture
@@ -225,8 +231,10 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
         <div className="today-cols">
           <div className="today-answer-col">
             {answer}
+            {setOut}
             {after}
             {share}
+            {rhyme}
             {luck}
           </div>
           <div className="today-detail-col">{why}</div>
@@ -234,9 +242,11 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
       ) : (
         <>
           {answer}
+          {setOut}
           {after}
           {share}
           {why}
+          {rhyme}
           {luck}
         </>
       )}

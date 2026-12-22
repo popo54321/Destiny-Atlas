@@ -8,6 +8,7 @@ import type { Lang } from '../i18n/lang.ts'
 import type { YMD } from '../calendar/gooddays/types.ts'
 import type { Aspect } from '../arts/western/western.ts'
 import { WESTERN_WORDS } from '../arts/western/words.ts'
+import { YEAR_LORD_WORDS } from '../arts/western/yearLordWords.ts'
 import { NINESTAR_YA_EN } from '../arts/ninestar/yearAheadWords.ts'
 import { NUMEROLOGY_YA_EN } from '../arts/numerology/yearAheadWords.ts'
 import { THAI_YA_EN } from '../arts/thai/yearAheadWords.ts'
@@ -46,7 +47,7 @@ export const EN: YaWords = {
   art: {
     bazi: { name: 'Bazi', how: 'compares each Chinese month with your birth chart (month pillars, 月柱)' },
     vedic: { name: 'Indian', how: 'follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)' },
-    western: { name: 'Western', how: 'watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)' },
+    western: { name: 'Western', how: 'watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits) and, from your birth time and place, names what each birthday year is about' },
     ninestar: { name: 'Nine Star Ki', how: 'looks at which square of the month’s board your own star sits in' },
     ziwei: { name: 'Zi Wei', how: 'finds which part of your life each lunar month is about, and counts its good days and days to take care (流月)' },
     numerology: { name: 'Numerology', how: 'works out a number for each month from your birth date (Personal Month)' },
@@ -71,6 +72,7 @@ export const EN: YaWords = {
         ? 'This comes round about every 12 years. Say yes to chances to learn, travel and grow.'
         : 'This comes round about every 29 years. Life asks you to take on adult responsibility in a new way, so let go of what no longer works.',
     returnTerm: (body) => `${body} return: ${body} is back where it was when you were born`,
+    lord: YEAR_LORD_WORDS.en,
     birthdayTitle: 'Your birthday',
     birthdayText: (sun) => `A new year of your life starts. A good day to set your aims for the months ahead.${sun && !sun.sameDay ? ` Going by the exact place of the Sun, your year starts on ${date(sun.on)}.` : ''}`,
     birthdayTerm: (sun) => (sun ? `Solar return: the Sun is back where it was when you were born on ${date(sun.on)} at ${sun.time}, Bangkok time` : 'Solar return: about this day the Sun is back where it was when you were born'),

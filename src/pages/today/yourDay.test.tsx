@@ -175,6 +175,16 @@ describe('the card', () => {
     expect(peekGoodDaysAsk()).toEqual({ purpose: 'any', from: bad, days: 31 })
     expect(box.querySelector('a[href="#pray"]')).toBeTruthy()
   })
+  it('says when to set out next, only when the card reads Thai (J66)', async () => {
+    const rows = () => [...box.querySelectorAll('.yd-row')].filter((r) => r.querySelector('dt')!.textContent!.includes('Set out'))
+    await show('art:thai')
+    expect(rows()).toHaveLength(1)
+    expect(rows()[0].querySelector('a')!.getAttribute('href')).toBe('#today')
+    act(() => root!.unmount())
+    root = null
+    await show('culture:chinese')
+    expect(rows()).toHaveLength(0)
+  })
   it('in Thai has no English letters and no art’s term on its own', async () => {
     await show('art:thai', false, 'th')
     // "AI" is always written so, on the button that copies the card.

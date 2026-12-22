@@ -1,0 +1,185 @@
+// The English words for the year lord, day and night births and the two lots (ROADMAP J58). The Thai
+// is in yearLordWords.th.ts. What each line rests on is in docs/world-2026/arts/yearlord/: rules.md
+// for the meanings, culture.md for the wording and sources.md for the care lines. House 12's gentle
+// meaning, and joining the lots with the houses, are the app's own.
+import { SIGNS, type Sign } from '../../astro/ephemeris.ts'
+import type { YearLordWords } from './yearLordWords.types.ts'
+import { TH } from './yearLordWords.th.ts'
+
+const planet = { Sun: 'the Sun', Moon: 'the Moon', Mercury: 'Mercury', Venus: 'Venus', Mars: 'Mars', Jupiter: 'Jupiter', Saturn: 'Saturn' }
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
+export const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
+
+const EN: YearLordWords = {
+  planet,
+  sign: Object.fromEntries(SIGNS.map((s) => [s, s])) as Record<Sign, string>,
+  stop: '. ',
+  area: [
+    { name: 'you and how you look after yourself', theme: 'You: how you look after yourself, how you come across, and what you want to begin.' },
+    { name: 'money and what you own', theme: 'Money and what you own: earning, saving, and what is worth paying for.' },
+    { name: 'the people around you and learning', theme: 'The people around you: brothers and sisters, friends, learning and short trips.' },
+    { name: 'home', theme: 'Home: where you live, the people you call family, and where you come from.' },
+    { name: 'joy and affection', theme: 'Joy: affection, play, the children in your life if there are any, and good things you finish or give.' },
+    { name: 'daily work and habits', theme: 'Daily work and habits: your workload, the people who help you, and your routine.' },
+    { name: 'working closely with one other person', theme: 'Working closely with one other person: a partner, a friend or someone in business.' },
+    { name: 'what you share with others', theme: 'What you share with others: joint money, loans and agreements. Read before you sign.' },
+    { name: 'travel and study', theme: 'Going further: travel, study, people from elsewhere, and what you believe.' },
+    { name: 'your work and your name', theme: 'Your work and your name: what you are known for, and the people above you.' },
+    { name: 'friends and hopes', theme: 'Friends and hopes: groups you join, people who open doors, and plans you share.' },
+    { name: 'rest and a slower pace', theme: 'A slower pace: rest, time for yourself, and useful work that few people see.' },
+  ],
+  childArea: {
+    2: { name: 'the things you own', theme: 'The things you own: pocket money, looking after your things, and what is worth saving for.' },
+    4: { name: 'home', theme: 'Home: where you live, and the people who look after you.' },
+    5: { name: 'joy and play', theme: 'Joy: play, making things, and good things you finish or give.' },
+    6: { name: 'daily habits', theme: 'Daily habits: school, helping at home, and your routine.' },
+    7: { name: 'getting along with one other person', theme: 'Getting along with one other person: a good friend or a teammate.' },
+    8: { name: 'sharing', theme: 'Sharing: taking turns, being fair, and looking after what belongs to everyone.' },
+    10: { name: 'what you do well', theme: 'What you do well: school, sport or a hobby, and the people who teach you.' },
+    12: { name: 'rest and a slower pace', theme: 'A slower pace: rest, quiet play, and time for yourself.' },
+  },
+  lord: {
+    Sun: { well: 'You are seen, and people in charge take notice. Say clearly what you want.', care: 'Let your work speak, and share the credit.' },
+    Moon: { well: 'Small moves add up to a steady year, and people close to you help.', care: 'Plans may change, so leave some room in your diary.' },
+    Mercury: { well: 'Good for learning, writing, selling and agreeing terms. Talking gets things done.', care: 'Check figures, contracts and messages twice.' },
+    Venus: { well: 'People are warm to you. Good for love, friendship and beautiful things.', care: 'Say what you mean, and talk small things over early.' },
+    Mars: { well: 'You have drive. Take on one hard job and finish it.', care: 'Give yourself time before you answer or decide.' },
+    Jupiter: { well: 'Doors open. Ask, apply, teach, be generous.', care: 'Money can slip away in small amounts. Check what you spend, and promise only what you can keep.' },
+    Saturn: { well: 'Slow work lasts. Build, save, and look after what you own.', care: 'Things may take longer. Do them one at a time, and ask for help with what you can.' },
+  },
+  childLord: {
+    Sun: { well: 'You are seen, and teachers and other grown-ups notice you. Say clearly what you want.', care: 'Let what you do speak for itself, and share the praise.' },
+    Mercury: { well: 'Good for learning, reading and writing. Talking things through helps.', care: 'Check your homework and messages twice.' },
+    Venus: { well: 'People are warm to you. Good for friends and beautiful things.', care: 'Say what you mean, and talk small things over early.' },
+    Mars: { well: 'You have drive. Take on one hard thing and finish it.', care: 'Give yourself time before you answer or decide.' },
+    Jupiter: { well: 'Doors open. Ask, try new things, be generous.', care: 'Pocket money can slip away in small amounts. Promise only what you can keep.' },
+    Saturn: { well: 'Slow practice lasts. Do a little every day, and look after your things.', care: 'Things may take longer. Do them one at a time, and ask for help.' },
+  },
+  here: {
+    Sun: 'This area is in full view.',
+    Moon: 'It changes from month to month, and people close to you are part of it.',
+    Mercury: 'Talk, study, papers and trade are part of it.',
+    Venus: 'It brings warmth and agreement.',
+    Mars: 'There is plenty of energy for it. Go one step at a time.',
+    Jupiter: 'It brings extra help and room to grow.',
+    Saturn: 'Steady effort counts, and what you build can last.',
+  },
+  childHere: { Mercury: 'Talk, reading and writing are part of it.' },
+  fortune: [
+    'being yourself and looking after yourself',
+    'what you earn and own',
+    'brothers, sisters, friends and short trips',
+    'home and the people you call family',
+    'play and affection',
+    'regular work and good helpers',
+    'a partner or one close ally',
+    'money and things you share with others',
+    'travel, study and people from elsewhere',
+    'your position and your good name',
+    'friends and groups',
+    'work you do quietly',
+  ],
+  childFortune: { 2: 'looking after your things', 4: 'home and the people who look after you', 5: 'play and making things', 6: 'your routine and people who help', 7: 'one good friend', 8: 'sharing with others', 10: 'what you do well', 12: 'quiet time' },
+  spirit: [
+    'deciding who you want to be',
+    'how you make and use money',
+    'learning, and the people you keep close',
+    'the home you make',
+    'what you create or give',
+    'how you organise your days',
+    'whom you work or live with',
+    'handling what is shared fairly',
+    'what you study and believe',
+    'the work you choose and the name you build',
+    'the people and hopes you back',
+    'what you do out of sight',
+  ],
+  childSpirit: { 2: 'how you look after your things', 4: 'how you help at home', 7: 'whom you spend time with', 10: 'what you practise and get good at' },
+
+  year: {
+    title: 'The year lord',
+    native: 'Annual profections',
+    plainTitle: 'What this year is about',
+    when: (from, to) => `This is the main theme from ${from} until ${to}.`,
+    second: (name) => `This comes into it too: ${name}.`,
+    secondSame: 'Everything points to this one area, so the theme is stronger.',
+    sameAge: 'Everyone your age has the same theme. How it goes for you is your own.',
+    full: (o) =>
+      `${ordinal(o.house)} house from the rising sign, ${o.sign}. Lord of the year: ${planet[o.lord]}, in the ${ordinal(o.lordHouse)} house (${o.lordSign}) when you were born${o.dignity === 'strong' ? ', strong there' : o.dignity === 'effort' ? ', needing more effort there' : ''}.${o.retro ? ` It seemed to be moving backwards at the time.` : ''}`,
+    counted: 'The rising sign is the first year of life, the next sign the second, and so on. After twelve years the count starts again. The old ruler of the sign leads the year, and planets born in that sign have a say.',
+    localCount: null,
+  },
+  helpers: {
+    title: 'Day or night birth, Part of Fortune and Lot of Spirit',
+    native: 'Sect and lots',
+    plainTitle: 'What helps you, and where to take your time',
+    born: (day) => (day ? 'You were born by day.' : 'You were born by night.'),
+    helps: { Jupiter: 'Generous people and chances to learn help you most easily.', Venus: 'Friendship, warmth and beautiful things help you most easily.' },
+    helperArea: (name) => `Look for open doors in this area: ${name}.`,
+    patienceArea: (name) => `In one area an easy pace suits you best: ${name}. That is where patience pays you back most.`,
+    fortune: (x) => `Good things often come through ${x}.`,
+    spirit: (x) => `Your own choices count most in ${x}.`,
+    together: (name) => `What comes to you and what you choose meet in the same area: ${name}.`,
+    edge: (at) => `You were born close to ${at}. Some astrologers would count you as born by day, which changes this part.`,
+    fullTeams: (day) =>
+      `${day ? 'The Sun was above the horizon when you were born, so this is a day birth.' : 'The Sun was below the horizon when you were born, so this is a night birth.'} The Sun, Jupiter and Saturn belong to the day, the Moon, Venus and Mars to the night, and Mercury to either (sect).`,
+    fullHelper: (o) => `The planet that helps you most easily is ${planet[o.planet]}, in ${o.sign}, the ${ordinal(o.house)} house from the rising sign.`,
+    fullPatience: (o) => `The planet that teaches patience is ${planet[o.planet]}, in ${o.sign}, the ${ordinal(o.house)} house from the rising sign.`,
+    fullFortune: (deg, house) => `Part of Fortune at ${deg}, the ${ordinal(house)} house from the rising sign: what tends to come to you, such as comfort, energy and luck.`,
+    fullSpirit: (deg, house) => `Lot of Spirit at ${deg}, the ${ordinal(house)} house from the rising sign: what you do on purpose, the things you choose and put effort into.`,
+    fullEdge: (at, withPatience) => `You were born close to ${at}. Counted as a day birth, Jupiter would be the planet that helps you${withPatience ? ', Mars the one that teaches patience,' : ''} and the Part of Fortune and the Lot of Spirit would change places.`,
+    oldLine: 'One old book has a line that says the opposite about the hard planets, but it disagrees with other lines in the same book.',
+    localDay: null,
+  },
+  risingEdge: 'A few minutes can change this part of the reading. If you can, check the time on your birth certificate.',
+  wheel: 'This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel.',
+
+  card: {
+    heading: 'What this birthday year is about',
+    intro: 'In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.',
+    planet: (p) => `Planet of the year: ${planet[p]}`,
+    term: (sign) => `Lord of the year (annual profections), Western astrology: ${sign}`,
+    also: 'This comes into it too',
+    alsoSame: 'The planet of the year is in the same area, so the theme is stronger.',
+    here: (p) => `${cap(planet[p])} was in this area too when you were born`,
+    sameAge: 'Everyone your age has the same theme. The planet is what makes it yours.',
+    notCounted: 'This isn’t counted in the marks on the months.',
+  },
+  month: 'This touches the planet of your year, so you may notice it more.',
+  birthday: (name) => `A new year of your life starts. The main theme from today: ${name}.`,
+  fact: { label: 'What this birthday year is about', value: (name, to) => `${name}, until ${to}` },
+
+  subject: {
+    year: {
+      love: { 7: 'This birthday year is about one person close to you: a good time to settle how the two of you live, or to meet people one to one.', 5: 'This birthday year is a lighter, more playful one for love.' },
+      work: { 10: 'This birthday year is about your name and your position.', 6: 'This birthday year is about your workload and how you organise it.', 11: 'This birthday year, people you know can help with work.' },
+      money: { 2: 'This birthday year is about what you earn and spend yourself.', 8: 'This birthday year is about shared money, loans and agreements. Read before you sign.' },
+      health: { 1: 'This birthday year is about you, so make time for sleep, good food and rest.', 6: 'This birthday year is about daily habits, a good time to settle your sleep and meals.' },
+      family: { 4: 'This birthday year is about home and the people you call family.', 3: 'This birthday year is about brothers, sisters and others you grew up with.', 5: 'This birthday year has more time for play, with the children in your life if there are any.' },
+    },
+    lord: {
+      love: { Venus: 'This birthday year, people are warm to you. Say what you mean.' },
+      work: { Sun: 'This birthday year, people in charge take notice. Say clearly what you want.', Mars: 'This birthday year, take on one hard job and finish it.', Saturn: 'This birthday year, slow work lasts. Do one thing at a time.' },
+      money: { Jupiter: 'This birthday year, doors open if you ask. Keep an eye on small spending.', Mercury: 'This birthday year is good for selling and agreeing terms. Check the figures twice.' },
+      health: { Moon: 'This birthday year, a steady rhythm of sleep, meals and rest suits you.' },
+      family: { Moon: 'This birthday year, people close to you help. Leave some room for plans to change.' },
+    },
+    helper: {
+      love: 'People tend to meet you halfway.',
+      work: 'Support tends to come from people around your work.',
+      money: 'Help with money is easier to find.',
+      health: 'Good habits come more easily to you.',
+      family: 'Home is a source of support.',
+    },
+    patience: {
+      love: { Mars: 'Say how you feel early, while things are calm.', Saturn: 'Trust takes time, and that’s all right.' },
+      work: { Mars: 'Pick your battles.', Saturn: 'Steady work builds a name that lasts.' },
+      money: { Mars: 'Wait a day before you spend.', Saturn: 'Small, regular saving suits you.' },
+      family: { Mars: 'Take your time with family talks. They don’t all have to happen today.', Saturn: 'You don’t have to carry everything at home yourself.' },
+    },
+    childMoney: 'This birthday year is about pocket money, looking after your things, and what is worth saving for.',
+    energy: (x) => `Your energy often comes from ${x}.`,
+  },
+}
+
+export const YEAR_LORD_WORDS = { en: EN, th: TH }

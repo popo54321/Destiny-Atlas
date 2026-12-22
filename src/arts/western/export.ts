@@ -2,9 +2,9 @@
 import { A, SIGNS, fmtDeg, placePoint, pointLon, type Body, type HouseSystem } from '../../astro/ephemeris.ts'
 import { localToUtc } from '../../chart/engine/time.ts'
 import { vocPeriods } from './goodDays.ts'
-import { transits, westernChart, type WesternChart } from './western.ts'
+import { transits, westernFromChart, type WesternChart } from './western.ts'
 import { westernReading } from './reading.ts'
-import { westernText } from './text.ts'
+import { westernText, yearLines } from './text.ts'
 import { QUARTER, eventsBetween, retroPeriods, type WEvent } from './westernDays.ts'
 import { cached, dateTimeIn, offsetLabel, timeOn, type ExportCtx, type ExportPerson } from '../../export/calendar/context.ts'
 import { dashList as list } from '../../core/text/index.ts'
@@ -21,7 +21,7 @@ const houseSystem = (): HouseSystem => {
   return v === 'whole' || v === 'equal' ? v : 'placidus'
 }
 const natalOf = (p: ExportPerson): WesternChart =>
-  cached(p.chart, `western-${houseSystem()}`, () => westernChart(p.chart.utcMillis, { timeKnown: !!p.chart.input.time, latitude: p.chart.input.latitude, longitude: p.chart.input.longitude, houseSystem: houseSystem() }))
+  cached(p.chart, `western-${houseSystem()}`, () => westernFromChart(p.chart, houseSystem()))
 const PHASES = ['New Moon', 'Waxing Crescent', 'First Quarter', 'Waxing Gibbous', 'Full Moon', 'Waning Gibbous', 'Last Quarter', 'Waning Crescent']
 const phaseName = (angle: number) => PHASES[Math.floor((((angle + 22.5) % 360) + 360) % 360 / 45) % 8]
 const lit = (angle: number) => Math.round(((1 - Math.cos((angle * Math.PI) / 180)) / 2) * 100)
@@ -48,11 +48,11 @@ function midnights(ctx: ExportCtx): number[] {
 export const westernExport: ArtExport = {
   id: 'western',
   title: 'Western astrology',
-  school: () =>
-    `Tropical zodiac; ${HOUSES[houseSystem()]} houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points.`,
+  school: (p) =>
+    `Tropical zodiac; ${HOUSES[houseSystem()]} houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points.${natalOf(p).asc ? ' Annual profections (one sign for each birthday, from the rising sign) and lots use whole-sign houses, whatever the choice above.' : ''}`,
   timing: (ctx) => `Times are local time in ${ctx.place.name} (${ctx.place.timeZone}, ${offsetLabel(ctx.place.timeZone, Date.UTC(ctx.from.year, ctx.from.month - 1, ctx.from.day, 12))}); the Moon's sign and phase are at local noon. Planetary hours are not listed: the first hour after sunrise belongs to the weekday's ruler.`,
-  profile: (p) => westernText(natalOf(p), p.name),
-  reading: (p) => westernReading(natalOf(p)),
+  profile: (p) => westernText(natalOf(p), p.name, p.second),
+  reading: (p, today) => westernReading(natalOf(p), today, 'en', p.second),
   periods: (ctx) => {
     const tz = ctx.place.timeZone
     const ms = midnights(ctx)
@@ -68,6 +68,7 @@ export const westernExport: ArtExport = {
         out.push(`${r.body} retrograde ${dateTimeIn(r.from.getTime(), tz)} to ${dateTimeIn(r.to.getTime(), tz)}`)
       }
     }
+    out.push(...yearLines(natalOf(ctx.person), ctx.from, ctx.to))
     const start = new Date(s + 12 * 3600_000)
     out.push(`Slow planets on ${isoOf(ctx.from)}: ${(['Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto', 'Node'] as const).map((b) => `${pointName(b)} ${fmtDeg(placePoint(b, start))}${placePoint(b, start).speed < 0 && b !== 'Node' ? ' R' : ''}`).join(', ')}`)
     return out

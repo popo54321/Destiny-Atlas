@@ -63,14 +63,16 @@ export const thai: Article = {
       paras: [
         'For timing a life, astrologers use the life periods and the planets moving over the birth chart (ดวงจร), with Saturn and Rahu watched most closely. Some also cast a chart for the moment of each birthday or each Thai new year.',
         'Choosing a day draws on the Thai lunar calendar. Each Thai year names four weekdays as good or bad (กาลโยค): victory (ธงชัย) and lordship (อธิบดี) for important work, misfortune (อุบาทว์) and ruin (โลกาวินาศ) to avoid. The lunar date (ดิถี) brings its own good and bad days, the Moon’s mansion gives the day’s ฤกษ์, and the eight watches (ยามอัฐกาล) cut the day and the night each into eight watches ruled by the planets, so the best hour can be picked too. The person’s own misfortune weekday is avoided.',
-        'Folk rules sit beside the textbook ones and vary by region: no wedding on a Wednesday, no moving house on a Saturday, no haircut on a Wednesday, no funeral on a Friday. The Buddhist holy days (วันพระ), on the 8th and 15th of each lunar half-month, are kept for merit-making.',
+        'For setting out on a journey, collecting a new car or going to see someone important there is another old table, ยามอุบากอง (yam Ubakong). It cuts the day into five and the night into five, and marks each part from best to skip by the weekday alone. It is named after Ubakong, a Burmese commander in the first reign. Its times often differ from those of the eight watches, because the two tables answer different questions. Some versions also go by the Moon.',
+        'For a couple there is also an old practice of reading the two birth years (สมพงศ์ปีเกิด). It sorts the twelve animals into devas, humans and giants (yaksha), which are names for the years and say nothing about anyone’s character. The animal changes on the first waxing day of the fifth lunar month, as King Rama IV’s proclamation of 1864 and today’s palace notices have it. The lists differ from each other in places, and from the Chinese books more often. We left out old lines about parting, illness and death, for every pair.',
+        'Folk rules sit beside the textbook ones and vary by region: no wedding on a Wednesday, no moving house on a Saturday, no haircut on a Wednesday, no funeral on a Friday. The Buddhist holy days (วันพระ), on the 8th and 15th of each lunar half-month, are kept for merit-making. An old rhyme (ไชยฤกษ์) gives each day of the moon a small picture, from a jewelled elephant entering the temple hall to a victory on the 13th. The app shows it for its own sake and never counts it.',
       ],
     },
     {
       heading: 'Schools and disagreements',
       paras: [
         'The biggest split is over where the planets are. Traditional astrologers use the almanac method (สุริยยาตร). Others take true positions from modern astronomy and shift them by an Indian ayanamsa, usually Lahiri. The two can differ by about a degree, enough to move the rising sign or a planet into the next sign near a boundary.',
-        'There are also disagreements over when the birth day starts (06:00, sunrise or midnight), over some lunar-date tables (ดิถี), and over the rules of northern Lanna texts against the central Thai ones. Alongside the main tradition, Thailand has popular systems of its own, such as seven-number astrology (เลข ๗ ตัว) and the fortune manual Phrommachat (พรหมชาติ), and some Thai astrologers use the German Uranian method.',
+        'There are also disagreements over when the birth day starts (06:00, sunrise or midnight), over some lunar-date tables (ดิถี), and over the rules of northern Lanna texts against the central Thai ones. For each lunar month the Isan books name two weekdays, one to keep free of celebrations (วันจม) and one that suits them (วันฟู). Other calendars give the same two names to other days, sometimes the exact opposite, because they follow other books. The app counts the Isan days only if you choose Isan in Settings. Alongside the main tradition, Thailand has popular systems of its own, such as seven-number astrology (เลข ๗ ตัว) and the fortune manual Phrommachat (พรหมชาติ), and some Thai astrologers use the German Uranian method.',
       ],
     },
     {
@@ -92,7 +94,7 @@ export const thai: Article = {
       paras: [
         'The app casts the birth chart with the Thai almanac method (สุริยยาตร), using the open-source suriyayatra library: the ten bodies with their numbers, standings, lunar mansions and navamsa, the rising sign (ลัคนา) and the twelve houses with their lords and directions, aspects and the hidden key planet (ตนุเศษ). Without a birth time it shows the planets but not the rising sign or houses.',
         'From the birth weekday it gives the eight-role wheel (ทักษา) with colours, the life periods (มหาทักษา) with their dates, and a written reading. The Thai day starts at 06:00, by the textbook, so a birth before that counts as the day before. Wednesday after 18:00 counts as Rahu’s day.',
-        'The Thai calendar shows lunar dates, Buddhist holy days (วันพระ), the year’s good and bad weekdays (กาลโยค), the day’s ฤกษ์ and eight watches (ยามอัฐกาล), planets changing sign, and your own days in the wheel. The Good days page scores days by the textbook lunar-date rules, the year’s weekdays, your misfortune day and the folk customs. Compatibility compares two people’s birth planets as a Thai pair, each one’s birth day in the other’s wheel, and the two rising signs. Year ahead lists the planets moving over your chart month by month.',
+        'The Thai calendar shows lunar dates, Buddhist holy days (วันพระ), the year’s good and bad weekdays (กาลโยค), the day’s ฤกษ์ and eight watches (ยามอัฐกาล), planets changing sign, and your own days in the wheel. The Good days page scores days by the textbook lunar-date rules, the year’s weekdays, your misfortune day and the folk customs. Compatibility compares two people’s birth planets as a Thai pair, each one’s birth day in the other’s wheel, and the two rising signs. For a couple it also gives what the old books say of the two birth years, in words only and with no part in the score. Today, and Good days for trips, a new car or meeting someone, also say when to leave home (ยามอุบากอง). That table is told and never counted in a grade. Where its good times meet those of the eight watches the app shows it, and that is our own reading. Year ahead lists the planets moving over your chart month by month.',
       ],
     },
   ],
@@ -114,6 +116,7 @@ export const thai: Article = {
     { term: 'ดิถี', plain: 'The lunar date', meaning: 'A lunar date, counted in the waxing (ขึ้น) and waning (แรม) halves of the month.' },
     { term: 'กาลโยค', plain: 'The year’s good and bad weekdays', meaning: 'Four weekdays named each Thai year as good or bad for important work.' },
     { term: 'ยามอัฐกาล', plain: 'The eight watches', meaning: 'The eight watches of the day and of the night, each ruled by a planet.' },
+    { term: 'ยามอุบากอง', plain: 'Times to set out', meaning: 'Five times by day and five by night, each good or not so good for leaving home, by the weekday.' },
     { term: 'วันพระ', plain: 'Buddhist holy days', meaning: 'Buddhist holy days on the 8th and 15th of each lunar half-month.' },
     { term: 'ดวงจร', plain: 'The planets now', meaning: 'The planets as they move now, read against the birth chart.' },
   ],
@@ -128,5 +131,9 @@ export const thai: Article = {
     'หลวงวิศาลดรุณกร, คัมภีร์โหราศาสตร์ไทยมาตรฐาน',
     'ทองเจือ อ่างแก้ว, ปฏิทินโหราศาสตร์ไทย',
     'ตำราพรหมชาติ, the popular Thai fortune manual',
+    'For ยามอุบากอง: Tri Petch Insurance, Thairath (26 January 2026), ENNXO and Kapook, which retell one Thai tradition, and the Khmer site Hora Khmer, whose table is the same',
+    'For couples by birth year: I e-Paper (2010), and Chap Pin, Kbuon Tumrong Kar (1965), a Khmer book, as reprinted by Nokor Dragon News',
+    'For Isan วันจม and วันฟู: ฮีตครรลองครองอีสาน (2 August 2022), which names ตำรามรดกอีสาน by สวิง บุญเจิม, and Mahamodo’s Isan page',
+    'For the elephant rhyme: the handbook of Chiang Khian, Chiang Rai (2012), and four other pages that count the same days as lucky',
   ],
 }

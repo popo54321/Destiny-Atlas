@@ -14,4 +14,8 @@ export interface ThaiCalendarWords {
   forThisLunarMonth: string
   moonMansion: string
   planetsChangingSign: string
+  /** The elephant rhyme (ROADMAP J66), under Details. */
+  rhyme: string
+  /** A cell on an Isan วันจม, for people who chose Isan. */
+  isanCell: string
 }

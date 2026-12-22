@@ -66,7 +66,8 @@ describe('Today on a computer', () => {
   it('keeps the phone page as it was', () => {
     show(390, { lens: 'all', combine: true, chosen: true })
     expect(box.querySelector('.today-cols')).toBeNull()
-    expect(box.querySelectorAll('.today-page > .card')).toHaveLength(1)
+    // The answer card, then the times to set out (J66).
+    expect([...box.querySelectorAll('.today-page > .card')].map((x) => x.classList.contains('set-out'))).toEqual([false, true])
     expect(box.querySelector<HTMLDetailsElement>('.today-page > details.today-why')!.open).toBe(false)
   })
 })

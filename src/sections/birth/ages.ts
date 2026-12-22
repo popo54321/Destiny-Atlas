@@ -7,6 +7,9 @@
 // 厄年 goes by the counted age (数え年): one at birth, and a year older every 1 January. The year
 // itself is 本厄; the one before it, 前厄, and the one after, 後厄, count as well.
 import { addDays, type YMD } from '../../core/time/date.ts'
+import { birthdayIn, runningAge } from '../../core/time/age.ts'
+
+export { birthdayIn, runningAge }
 
 export const BENJAPHET_AGES = [13, 25, 37, 49, 61] as const
 
@@ -18,22 +21,8 @@ export interface AgeSpan {
   to: YMD
 }
 
-const num = (d: YMD) => d.year * 10000 + d.month * 100 + d.day
-const leap = (y: number) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0
-/** A birthday in a year; 29 February is kept on 1 March when the year has none. */
-export function birthdayIn(birth: YMD, year: number): YMD {
-  if (birth.month === 2 && birth.day === 29 && !leap(year)) return { year, month: 3, day: 1 }
-  return { year, month: birth.month, day: birth.day }
-}
-
 /** The span in which someone is "going on" an age (ย่าง). */
 export const goingOn = (birth: YMD, age: number): AgeSpan => ({ age, from: birthdayIn(birth, birth.year + age - 1), to: addDays(birthdayIn(birth, birth.year + age), -1) })
-
-/** The age someone is going on today. */
-export function runningAge(birth: YMD, today: YMD): number {
-  const full = today.year - birth.year - (num(today) < num(birthdayIn(birth, today.year)) ? 1 : 0)
-  return full + 1
-}
 
 export const thaiAgeSpans = (birth: YMD): AgeSpan[] => BENJAPHET_AGES.map((a) => goingOn(birth, a))
 

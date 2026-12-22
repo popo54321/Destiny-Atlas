@@ -24,6 +24,10 @@
         {
           "label": "Your strongest element",
           "value": "Fire"
+        },
+        {
+          "label": "What this birthday year is about",
+          "value": "Travel and study, until 2027-04-14"
         }
       ],
       "headline": "You are bold, direct and pioneering at heart (your star sign is Aries), and to feel at ease you need conversation and variety. You have a strong streak of get-up-and-go.",
@@ -94,6 +98,10 @@
         {
           "label": "ธาตุที่เด่นที่สุดของคุณ",
           "value": "ไฟ"
+        },
+        {
+          "label": "ปีนี้เรื่องไหนเด่น (นับจากวันเกิด)",
+          "value": "การเดินทางและการเรียน ถึง 2027-04-14"
         }
       ],
       "headline": "คุณเป็นคนกล้า ตรงไปตรงมา และชอบเริ่มก่อน (ราศีเมษ) สิ่งที่ทำให้สบายใจคือการได้คุยและได้เจอเรื่องหลากหลาย และคุณมีความใจสู้และความกระตือรือร้นมาก",
@@ -164,6 +172,10 @@
         {
           "label": "Your strongest element",
           "value": "Fire"
+        },
+        {
+          "label": "What this birthday year is about",
+          "value": "Home, until 2027-11-02"
         }
       ],
       "headline": "You are intense, deep and private at heart (your star sign is Scorpio), and to feel at ease you need action and room to move. You have a strong streak of get-up-and-go.",
@@ -234,6 +246,10 @@
         {
           "label": "ธาตุที่เด่นที่สุดของคุณ",
           "value": "ไฟ"
+        },
+        {
+          "label": "ปีนี้เรื่องไหนเด่น (นับจากวันเกิด)",
+          "value": "บ้าน ถึง 2027-11-02"
         }
       ],
       "headline": "คุณเป็นคนจริงจัง คิดลึก และเก็บตัว (ราศีพิจิก) สิ่งที่ทำให้สบายใจคือการได้ลงมือทำและมีอิสระ และคุณมีความใจสู้และความกระตือรือร้นมาก",

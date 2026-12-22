@@ -46,9 +46,27 @@ export interface YaEvent {
   term: string
 }
 
+/** What one year of an art's own counting is about (birthday to birthday, say). It has no part in the months' marks. */
+export interface ArtYear {
+  art: ArtId
+  from: YMD
+  to: YMD
+  /** The card's title and first line, the same for each of the art's years. */
+  heading: string
+  intro: string
+  /** The theme's short name, and the theme in a sentence. */
+  title: string
+  summary: string
+  /** `mark` is for an art that rates a row; `term` is its own word for it. */
+  rows: { name: string; mark?: Tone; text: string; term?: string }[]
+  notes: string[]
+}
+
 export interface YearAhead {
   months: YaMonth[]
   events: YaEvent[]
+  /** Left out when no art names its years. */
+  years?: ArtYear[]
   /** How the months were combined, so a filtered year is combined the same way. */
   opts: { own?: TraditionId | null; timeKnown?: boolean }
   best: YaMonth[]

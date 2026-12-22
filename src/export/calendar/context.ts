@@ -19,6 +19,8 @@ export interface ExportPerson {
   names?: NameEntry
   /** Feng shui homes kept for this person. */
   homes?: Home[]
+  /** The second person of an export, whom the reader compares with themselves. */
+  second?: boolean
 }
 
 export type PlaceChoice = 'birth' | 'bangkok'

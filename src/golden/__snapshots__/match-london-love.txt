@@ -344,6 +344,12 @@
         "money": 2,
         "passion": 2,
         "talking": 2
+      },
+      "years": {
+        "chinese": "harmony",
+        "line": "The old books say this pair start well. When there’s a problem, talk about where to begin.",
+        "others": [],
+        "pair": "Dog and Rabbit"
       }
     },
     {
@@ -798,6 +804,7 @@ Thai ดวงคู่: A good match (good, 83 of 100). Compared: the birth-day
 - + In Po's ทักษา, London 1987's birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.
 - + In London 1987's ทักษา, Po's birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.
 - + Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.
+- Birth years: Dog and Rabbit. The old books say this pair start well. When there’s a problem, talk about where to begin. Not counted in the score.
 
 Indian गुण मिलान: 19 of 36 gunas: mixed (mixed, 53 of 100). Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.
 - · Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).
@@ -1178,6 +1185,12 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         "money": 2,
         "passion": 2,
         "talking": 2
+      },
+      "years": {
+        "chinese": "harmony",
+        "line": "ตำราว่าคู่นี้เริ่มต้นกันได้ดี เวลามีปัญหา ลองคุยกันว่าจะเริ่มแก้จากตรงไหน",
+        "others": [],
+        "pair": "ปีจอกับปีเถาะ"
       }
     },
     {

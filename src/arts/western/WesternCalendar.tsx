@@ -6,7 +6,7 @@ import { usePerson } from '../../people/usePerson.ts'
 import { POINT_GLYPH, SIGN_GLYPH, placePoint, BODIES, type Point } from '../../astro/ephemeris.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { yearIn } from '../../i18n/dates.ts'
-import { transits, westernChart } from './western.ts'
+import { transits, westernFromChart } from './western.ts'
 import { planetaryHours, retroPeriods, westernMonth, type WDay, type WEvent } from './westernDays.ts'
 import { WESTERN_WORDS, type Key, type WesternWords } from './words.ts'
 import { WESTERN_CAL } from './plainCalendar.ts'
@@ -27,7 +27,7 @@ function useMe() {
     if (!who) return null
     const { person: me, chart } = who
     const { latitude, longitude } = chart.input
-    const natal = westernChart(chart.utcMillis, { timeKnown: !!chart.input.time, latitude, longitude })
+    const natal = westernFromChart(chart)
     return { name: me.form.name.trim() || 'you', natal, place: latitude != null && longitude != null ? { latitude, longitude } : null }
   }, [who])
 }

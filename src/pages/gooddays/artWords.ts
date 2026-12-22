@@ -9,8 +9,8 @@ export const ART_PLAIN: Record<ArtId, Tr> = {
     th: 'เปิดปฏิทินจีนดูทีละวัน ว่าวันนั้นเหมาะหรือไม่เหมาะกับอะไร และวันกับยามนั้นดีหรือไม่ ถ้ามีข้อมูลวันเกิด จะดูด้วยว่าวันนั้นเข้ากับคุณหรือขัดกับคุณ วันที่ขัดกับคุณหรือวันที่ปฏิทินห้ามไว้จะขึ้นว่าต้องระวัง',
   },
   thai: {
-    en: 'Uses Thai custom: this year’s lucky and unlucky weekdays, lucky and unlucky days of the lunar month, Buddhist holy days, and old rules such as no wedding on a Wednesday. With your birth details it checks which weekdays are good or bad for someone born on your day. The best time is the most fitting block of an hour and a half.',
-    th: 'ใช้ตำราไทย ดูวันดีวันร้ายประจำปีนี้ ค่ำดีค่ำร้าย วันพระ และธรรมเนียมอย่างห้ามแต่งงานวันพุธ ถ้ามีข้อมูลวันเกิด จะดูว่าวันไหนดีหรือร้ายกับคนที่เกิดวันเดียวกับคุณ เวลาดีที่สุดคือช่วงชั่วโมงครึ่งที่เหมาะที่สุด',
+    en: 'Uses Thai custom: this year’s lucky and unlucky weekdays, lucky and unlucky days of the lunar month, Buddhist holy days, and old rules such as no wedding on a Wednesday. With your birth details it checks which weekdays are good or bad for someone born on your day. The best time is the most fitting block of an hour and a half. For trips, a new car and meeting someone it also says when to leave home, which doesn’t change the rating. Isan customs count only if you choose Isan in Settings.',
+    th: 'ใช้ตำราไทย ดูวันดีวันร้ายประจำปีนี้ ค่ำดีค่ำร้าย วันพระ และธรรมเนียมอย่างห้ามแต่งงานวันพุธ ถ้ามีข้อมูลวันเกิด จะดูว่าวันไหนดีหรือร้ายกับคนที่เกิดวันเดียวกับคุณ เวลาดีที่สุดคือช่วงชั่วโมงครึ่งที่เหมาะที่สุด ถ้าเป็นเรื่องเดินทาง ออกรถ หรือไปพบใคร จะบอกเวลาออกจากบ้านด้วย แต่ไม่คิดเป็นคะแนน ส่วนธรรมเนียมอีสานนับเฉพาะคนที่เลือกอีสานในหน้าตั้งค่า',
   },
   western: {
     en: 'Western astrology for choosing a time: which sign the Moon is in and whether it is growing or shrinking, times when the Moon is idle, planets that seem to move backwards, eclipses, and how the day’s planets meet your birth chart. The best time is a planet’s hour that suits what you plan.',
