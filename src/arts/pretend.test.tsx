@@ -81,12 +81,12 @@ function show(el: React.ReactElement, lens: string, lang = 'en') {
 
 describe('an art that has only a reading, chosen alone', () => {
   const PAGES: [string, React.ReactElement, string, string][] = [
-    ['Good days', <GoodDaysView />, 'Pretend art doesn’t say which days are good or bad.', 'ศาสตร์สมมติไม่ได้บอกว่าวันไหนดีหรือไม่ดี'],
-    ['Today', <TodayPage />, 'Pretend art doesn’t say which days are good or bad.', 'ศาสตร์สมมติไม่ได้บอกว่าวันไหนดีหรือไม่ดี'],
-    ['Your day on Home', <YourDay />, 'Pretend art doesn’t say which days are good or bad.', 'ศาสตร์สมมติไม่ได้บอกว่าวันไหนดีหรือไม่ดี'],
-    ['Compatibility', <MatchPage />, 'Pretend art doesn’t compare two people.', 'ศาสตร์สมมติไม่ได้ใช้ดูดวงคู่'],
-    ['Export', <ExportPage />, 'Pretend art can’t be exported yet.', 'ศาสตร์สมมติยังเอาไปถาม AI ไม่ได้'],
-    ['Year ahead', <YearAheadPage />, 'Pretend art doesn’t read the year month by month.', 'ศาสตร์สมมติไม่ได้ดูดวงรายเดือน'],
+    ['Good days', <GoodDaysView key="page" />, 'Pretend art doesn’t say which days are good or bad.', 'ศาสตร์สมมติไม่ได้บอกว่าวันไหนดีหรือไม่ดี'],
+    ['Today', <TodayPage key="page" />, 'Pretend art doesn’t say which days are good or bad.', 'ศาสตร์สมมติไม่ได้บอกว่าวันไหนดีหรือไม่ดี'],
+    ['Your day on Home', <YourDay key="page" />, 'Pretend art doesn’t say which days are good or bad.', 'ศาสตร์สมมติไม่ได้บอกว่าวันไหนดีหรือไม่ดี'],
+    ['Compatibility', <MatchPage key="page" />, 'Pretend art doesn’t compare two people.', 'ศาสตร์สมมติไม่ได้ใช้ดูดวงคู่'],
+    ['Export', <ExportPage key="page" />, 'Pretend art can’t be exported yet.', 'ศาสตร์สมมติยังเอาไปถาม AI ไม่ได้'],
+    ['Year ahead', <YearAheadPage key="page" />, 'Pretend art doesn’t read the year month by month.', 'ศาสตร์สมมติไม่ได้ดูดวงรายเดือน'],
   ]
   it.each(PAGES)('%s says so', (_, page, en, th) => {
     expect(show(page, 'art:pretend')).toContain(en)
@@ -109,7 +109,7 @@ describe('an art that has only a reading, chosen alone', () => {
 })
 
 describe('beside an art that does everything', () => {
-  it.each([<GoodDaysView />, <TodayPage />, <MatchPage />, <YearAheadPage />, <ExportPage />, <CalendarPage />])('the page answers from the other art', (page) => {
+  it.each([<GoodDaysView key="GoodDaysView" />, <TodayPage key="TodayPage" />, <MatchPage key="MatchPage" />, <YearAheadPage key="YearAheadPage" />, <ExportPage key="ExportPage" />, <CalendarPage key="CalendarPage" />])('the page answers from the other art', (page) => {
     expect(show(page, 'mix:thai+art.pretend').length).toBeGreaterThan(100)
     expect(box.querySelector('.no-slot')).toBeNull()
   })
@@ -129,7 +129,7 @@ describe('someone who chose Everything before the tenth art came', () => {
     expect(chosenArts('all', true, 'all')).toEqual(ART_ORDER)
   })
   it('sees the tenth art on no page', () => {
-    for (const page of [<GoodDaysView />, <TodayPage />, <MatchPage />, <YearAheadPage />, <ExportPage />, <CalendarPage />, <ReadPage onEdit={() => {}} />]) {
+    for (const page of [<GoodDaysView key="gooddays" />, <TodayPage key="today" />, <MatchPage key="match" />, <YearAheadPage key="year" />, <ExportPage key="ExportPage" />, <CalendarPage key="CalendarPage" />, <ReadPage key="ReadPage" onEdit={() => {}} />]) {
       show(page, 'all')
       box.querySelectorAll('.read-systems').forEach((x) => x.remove())
       expect(box.innerHTML).not.toMatch(/pretend/i)
