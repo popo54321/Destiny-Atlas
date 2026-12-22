@@ -1,5 +1,5 @@
 // Numerology day choosing: the Personal Day number that suits the purpose, then the Universal Day,
-// with the Personal Year and Month as background (Hans Decoz's cycles).
+// with the Personal Month as background and the Personal Year as a note (Hans Decoz's cycles).
 import { ageOn, cycleAt, cycleLabel, personalDay, personalMonth, personalYear, universalDay } from './numerology.ts'
 import { dayFeel } from './calendarDays.ts'
 import { Tally, type ArtDay, type DayCtx } from '../../calendar/gooddays/types.ts'
@@ -61,26 +61,30 @@ export function numerologyDay(ctx: DayCtx): ArtDay {
   const { year, month, day } = ctx.date
   const ud = universalDay(year, month, day)
   const p = ctx.person
+  /** The person's own number is the best one for this: the day is Good by itself, and what speaks against it is told without taking points. */
+  let stands = false
   const judge = (n: { value: number; master?: number }, who: 'Personal' | 'Universal', k: number) => {
     const name = w.name(who, cycleLabel(n as never))
     if (n.master && fit.master?.includes(n.master as 11 | 22)) t.good(3 * k, w.master(name, n.master))
     else if (fit.best.includes(n.value)) t.good(3 * k, w.best(name, n.value))
     else if (fit.good.includes(n.value)) t.good(1.5 * k, w.good(name, n.value))
-    else if (fit.poor.includes(n.value)) t.bad(2 * k, w.poor(name, n.value))
+    else if (fit.poor.includes(n.value)) t.bad(stands ? 0 : 2 * k, w.poor(name, n.value))
   }
   if (p?.numerology) {
     const birth = p.birth
     const pd = personalDay(birth, year, month, day)
     judge(pd, 'Personal', 1)
+    stands = t.score >= 3
     const py = personalYear(birth, year)
     const pm = personalMonth(birth, year, month)
     const ch = p.numerology.challenges[cycleAt(p.numerology.challenges, ageOn(birth, ctx.date))].number.value
     const feel = dayFeel(pd.value, p.numerology.lifePath.value, ch)
     if (feel === 'mine') t.good(1, w.mine(p.numerology.lifePath.value))
-    else if (feel === 'test') t.bad(1, w.test(ch))
+    else if (feel === 'test') t.bad(stands ? 0 : 1, w.test(ch))
     const starts = !['funeral', 'prayer', 'medical'].includes(ruleId(ctx.purpose))
-    if (starts && py.value === 9) t.bad(1, w.year9)
-    if (starts && py.value === 1) t.good(1, w.year1)
+    // These hold for the whole year, so they can't tell one day from another: said, not scored.
+    if (starts && py.value === 9) t.bad(0, w.year9)
+    if (starts && py.value === 1) t.good(0, w.year1)
     if (fit.best.includes(pm.value)) t.good(1, w.month(cycleLabel(pm)))
   }
   judge(ud, 'Universal', p?.numerology ? 0.5 : 1)

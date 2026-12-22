@@ -23,6 +23,10 @@ export const ZIWEI_GD_TH: ZiweiGdWords = {
   luNear: (label, main) => `${label} หนุน${main}`,
   generalGood: (reasons) => `โดยรวมเป็นวันดี: ${semi(reasons)}`,
   generalCaution: (reasons) => `โดยรวมเป็นวันที่ต้องระวัง: ${semi(reasons)}`,
+  generalPlain: (p, reasons) => `วันธรรมดา ตกใน${p}ของคุณ${reasons.length ? `: ${semi(reasons)}` : ''}`,
+  huaLent: (label, p, from) => `${label} ใน${from}ของคุณ ซึ่ง${p}ที่ว่างอยู่ยืมดาวมาใช้ (借星)`,
+  hourJiNear: (star, from) => `${star} 化忌 กดดันจาก${tam(from)}`,
+  hourLuNear: (star, from) => `${star} 化祿 หนุนจาก${tam(from)}`,
   hourJi: (star, palace) => `${star} 化忌 ที่${tam(palace)}ของคุณ`,
   hourHua: (star, h) => `${star} 化${h}`,
   hourPalace: (palace) => `ยามนี้อยู่ที่${tam(palace)}`,
@@ -30,5 +34,5 @@ export const ZIWEI_GD_TH: ZiweiGdWords = {
   noTouch: 'ไม่มีดาวแปรตัวไหนแตะเรื่องนี้',
   hourLabel: (gz, branch, palace, part) => `${hourName(gz, branch, part, 'ยาม 子 ช่วงดึก เป็นยามแรกของวันถัดไป')} ใน${palace}ของคุณ`,
   slotsNote: (palaces) =>
-    `流時 ยามคู่ทั้งสิบสองของวันตามเวลานาฬิกา ให้คะแนนจากก้านของยามว่านำ 化祿 化權 หรือ 化科 มาที่${list(palaces)}ของคุณ หรือนำ 化忌 มาทับ และยามนั้นตกในตำหนักนั้นหรือไม่`,
+    `流時 ยามคู่ทั้งสิบสองของวันตามเวลานาฬิกา ให้คะแนนจากก้านของยามว่านำ 化祿 化權 หรือ 化科 มาที่${list(palaces)}ของคุณ หรือนำ 化忌 มาทับ มี 化祿 หรือ 化忌 ส่งมาจากตำหนักรอบข้าง (三方四正) ไหม และยามนั้นตกในตำหนักนั้นหรือไม่`,
 }

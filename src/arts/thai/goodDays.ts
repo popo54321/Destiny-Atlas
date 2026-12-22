@@ -1,9 +1,9 @@
 // Thai ฤกษ์ (day choosing): the year's กาลโยค weekdays, the lunar-day (ดิถี) rules of the
 // standard textbook, the person's ทักษา weekday roles (วันกาลกิณี above all), วันพระ customs,
 // the Moon's ฤกษ์ group, and the best ยามอัฐกาล watch.
-import { KALAKINI_USE, THAI_WATCH_USE } from '../../calendar/gooddays/hourUse.ts'
+import { HARSH_REUK_USE, KALAKINI_USE, RAHU_NIGHT_USE, THAI_WATCH_USE } from '../../calendar/gooddays/hourUse.ts'
 import { S, type DayPlanet } from './thai.ts'
-import { dayPlanetOf, taksaFeel, yamAttakan, THAI_CLOCK_SHIFT } from './thaiDays.ts'
+import { dayPlanetOf, isRahuNight, kalaClash, rahuNight, taksaFeel, yamAttakan, THAI_CLOCK_SHIFT } from './thaiDays.ts'
 import { Tally, hm, type ArtDay, type DayCtx, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { forPurpose, ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
@@ -44,6 +44,24 @@ const FIT: Record<string, { places: Place[]; reuk: Reuk[]; auspicious?: boolean 
   firstdate: { places: ['ศรี', 'บริวาร', 'มนตรี'], reuk: ['thewi', 'mahatthano'] },
 }
 const BAD_REUK: Reuk[] = ['thalittho', 'choro', 'phetchakhat']
+/**
+ * What the three harsh groups are used for, so they count for these matters and not against them:
+ * ทลิทโท for asking (a hand in marriage, a loan, a job, money owed, a complaint), โจโร for a short
+ * contest, เพชฌฆาต for rulings and for consecrating amulets. Sources: komchadluek.net/amulet/518448,
+ * atime.live/chillon/templeandmutelu/2565.
+ */
+const HARSH_FOR: Record<string, Reuk[]> = {
+  proposal: ['thalittho'],
+  engagement: ['thalittho'],
+  collect: ['thalittho'],
+  loan: ['thalittho'],
+  interview: ['thalittho'],
+  lawsuit: ['thalittho', 'phetchakhat'],
+  court: ['phetchakhat'],
+  consecrate: ['phetchakhat'],
+  competition: ['choro'],
+  ranked: ['choro'],
+}
 /** ดิถีอัคนิโรธ undertakings and the purposes they touch. Only the purposes named here are warned: the list is about particular undertakings, so a flight is not warned off by "travel by water". */
 const AKKHANIROTH: Record<string, { en: string; purposes: string[] }> = {
   ซื้อสัตว์เลี้ยงใหญ่: { en: 'buying large animals', purposes: ['pets', 'livestock'] },
@@ -71,7 +89,8 @@ const toMin = (t: string) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5))
 
 export function thaiDay(ctx: DayCtx): ArtDay {
   const d = ctx.date
-  const fit = forPurpose(FIT, ctx.purpose)
+  const own = forPurpose(FIT, ctx.purpose)
+  const fit = { ...own, reuk: [...own.reuk, ...(HARSH_FOR[ctx.purpose.id] ?? [])] }
   const auspicious = fit.auspicious !== false
   const words = gdWords(ctx.lang, ctx.plain)
   const w = words.thai
@@ -83,7 +102,14 @@ export function thaiDay(ctx: DayCtx): ArtDay {
   const pid = ruleId(ctx.purpose)
 
   // กาลโยค: the year's weekdays of victory, lordship, misfortune and ruin.
-  for (const k of rules.kala) {
+  // When a good one and a bad one share a weekday (every Monday of จ.ศ. 1388), the bad one is taken first.
+  const both = kalaClash(rules.kala)
+  if (both) {
+    const names = rules.kala.map((k) => S.KALA_TH[k])
+    if (auspicious) t.block(w.kalaBoth(names))
+    else t.bad(1, w.kalaBoth(names))
+  }
+  for (const k of both ? [] : rules.kala) {
     if (k === 'thongchai') t.good(3, w.thongchai)
     if (k === 'athibodi') t.good(['job', 'interview', 'lawsuit'].includes(pid) ? 3 : 2, w.athibodi)
     if (k === 'ubat') {
@@ -114,6 +140,13 @@ export function thaiDay(ctx: DayCtx): ArtDay {
       else t.bad(2, w.kalakini(wd))
     } else if (fit.places.includes(place)) t.good(fit.places[0] === place ? 3 : 2, w.placeServes(wd, place))
     else if (feel === 'good') t.good(1, w.placeGood(wd, place))
+  }
+
+  // Wednesday night is Rahu's day in ทักษา: the unlucky time of those born on a Friday, the lucky one of Wednesday-daytime births.
+  if (ctx.person?.thaiPlanet && wd === 3) {
+    const { place, feel } = rahuNight(ctx.person.thaiPlanet)
+    if (place === 'กาลกิณี') t.bad(0, w.rahuNightBad)
+    else if (feel === 'good') t.good(0, w.rahuNightGood(place))
   }
 
   // Customs. Sources: Silpa Wattanatham (silpa-mag.com/?p=82913) on "ห้ามแต่งงานวันพุธ, ห้ามเผาศพวันศุกร์,
@@ -147,7 +180,7 @@ export function thaiDay(ctx: DayCtx): ArtDay {
     const to = from + 90
     if (y.night && from < 18 * 60) continue // night watches 5–8 fall after midnight, on the next civil day
     if (ctx.daytimeOnly && (from < WAKING.from || to > WAKING.to)) continue
-    const ws = watchScore(ctx, fit, y.planet as DayPlanet, reukAt(spans, from + 45), w)
+    const ws = watchScore(ctx, fit, y.planet as DayPlanet, reukAt(spans, from + 45), w, isRahuNight(wd, y.night))
     if (ws.kalakini) continue
     if (ws.s > bestScore) {
       bestScore = ws.s
@@ -158,10 +191,19 @@ export function thaiDay(ctx: DayCtx): ArtDay {
 }
 
 /** One watch's score, as the best-watch search counts it. */
-function watchScore(ctx: DayCtx, fit: { places: Place[]; reuk: Reuk[] }, planet: DayPlanet, rr: Reuk | undefined, w: GoodDaysWords['thai']) {
+function watchScore(ctx: DayCtx, fit: { places: Place[]; reuk: Reuk[] }, planet: DayPlanet, rr: Reuk | undefined, w: GoodDaysWords['thai'], rahu: boolean) {
   let s = 0
   const why: string[] = []
   let kalakini = false
+  let rahuBad = false
+  if (ctx.person?.thaiPlanet && rahu) {
+    const { place, feel } = rahuNight(ctx.person.thaiPlanet)
+    if (place === 'กาลกิณี') kalakini = rahuBad = true
+    else if (feel === 'good') {
+      s += 1
+      why.push(w.rahuTime(place))
+    }
+  }
   if (ctx.person?.thaiPlanet) {
     const { place, feel } = taksaFeel(ctx.person.thaiPlanet, planet)
     if (place === 'กาลกิณี') kalakini = true
@@ -181,7 +223,7 @@ function watchScore(ctx: DayCtx, fit: { places: Place[]; reuk: Reuk[] }, planet:
     s -= 2
     harsh = true
   } else if (rr) s += 0.5
-  return { s, why, kalakini, harsh }
+  return { s, why, kalakini, rahuBad, harsh }
 }
 
 /**
@@ -202,14 +244,14 @@ function watchSlots(ctx: DayCtx, fit: { places: Place[]; reuk: Reuk[] }, spans: 
     const to = from + 90
     const planet = y.planet as DayPlanet
     const rr = reukAt(spans, from + 45)
-    const w = watchScore(ctx, fit, planet, rr, tw)
+    const w = watchScore(ctx, fit, planet, rr, tw, isRahuNight(prev ? prevDay : ctx.weekday, y.night))
     const rating: SlotRating = w.kalakini || w.s <= 0 ? 'poor' : w.s >= 1.5 ? 'good' : 'fair'
     const bits: string[] = []
-    if (w.kalakini) bits.push(tw.kalakiniPlanet)
+    if (w.kalakini) bits.push(w.rahuBad ? tw.rahuTimeBad : tw.kalakiniPlanet)
     bits.push(...w.why)
     if (w.harsh && rr) bits.push(tw.harsh(rr))
     else if (rr && !fit.reuk.includes(rr)) bits.push(tw.reukName(rr))
     const label = tw.watchLabel({ night: y.night, index: y.index, planet, prevWeekday: prev ? prevDay : null })
-    return { from, to, rating, label, note: words.comma(bits), use: w.kalakini ? KALAKINI_USE : THAI_WATCH_USE[planet] }
+    return { from, to, rating, label, note: words.comma(bits), use: w.rahuBad ? RAHU_NIGHT_USE : w.kalakini ? KALAKINI_USE : rating === 'poor' ? HARSH_REUK_USE : THAI_WATCH_USE[planet] }
   })
 }

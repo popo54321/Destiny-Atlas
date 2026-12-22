@@ -31,6 +31,10 @@ export const ZIWEI_GD_PLAIN_TH: ZiweiGdWords = {
   luNear: (label, main) => pt`${label} หนุนเรื่อง${main}ในดวงของคุณ`,
   generalGood: (reasons) => withTerm('โดยรวมเป็นวันดีของคุณ', reasons.join(' · ')),
   generalCaution: (reasons) => withTerm('โดยรวมเป็นวันที่ต้องระวัง', reasons.join(' · ')),
+  generalPlain: (p, reasons) => addTerm(pt`วันธรรมดา ตกที่เรื่อง${p}ในดวงของคุณ`, '流日', reasons.join(' · ')),
+  huaLent: (label, p, from) => addTerm(pt`${label}ที่เรื่อง${from}ในดวงของคุณ ซึ่งแบ่งดาวให้เรื่อง${p}`, '借星'),
+  hourJiNear: (star, from) => withTerm(`มีจุดสะดุดใกล้ๆ ที่เรื่อง${PALACE_PLAIN_TH[from]}`, `${star} 化忌 三方四正`),
+  hourLuNear: (star, from) => withTerm(`มีโชคลาภใกล้ๆ ที่เรื่อง${PALACE_PLAIN_TH[from]}`, `${star} 化祿 三方四正`),
   hourJi: (star, palace) => withTerm(`มีอุปสรรคกับเรื่อง${PALACE_PLAIN_TH[palace]}`, `${star} 化忌`),
   hourHua: (star, h) => withTerm(`นำ${HUA_PLAIN[h]}มา`, `${star} 化${h}`),
   hourPalace: (palace) => withTerm(`ยามนี้ตกที่เรื่อง${PALACE_PLAIN_TH[palace]}`, palace),
@@ -39,7 +43,7 @@ export const ZIWEI_GD_PLAIN_TH: ZiweiGdWords = {
   hourLabel: (gz, branch, palace, part) => addTerm(pt`ยาม${ANIMAL[branch]}${ziPart(branch, part, 'ช่วงดึก เป็นยามแรกของวันถัดไป')} ตกที่เรื่อง${palace}`, gz),
   slotsNote: (palaces) =>
     withTerm(
-      `แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนจากว่ายามนั้นนำโชคลาภ อำนาจ หรือชื่อเสียงมาที่เรื่อง${list(palaces.map(textOf))}ในดวงของคุณ หรือนำอุปสรรคมาทับ และยามนั้นตกที่เรื่องนั้นหรือไม่`,
+      `แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนจากว่ายามนั้นนำโชคลาภ อำนาจ หรือชื่อเสียงมาที่เรื่อง${list(palaces.map(textOf))}ในดวงของคุณหรือเรื่องที่หนุนกันอยู่ หรือนำอุปสรรคมาทับ และยามนั้นตกที่เรื่องนั้นหรือไม่`,
       '流時 化祿 化權 化科 化忌',
       ...palaces.map(termOf),
     ),

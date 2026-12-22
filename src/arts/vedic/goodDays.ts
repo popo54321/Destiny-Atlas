@@ -2,8 +2,9 @@
 // for the activity by the classical rules (Muhurta Chintamani and the common panchang practice),
 // Tara Bala and Chandra Bala for the person, the season bars on weddings and house-warming
 // (Kharmas, Chaturmas, Adhika masa, Venus or Jupiter combust), Panchaka, and the best window of
-// the day in good choghadiya (or Abhijit), clear of Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra).
-import { ABHIJIT_USE, CHOG_USE, RAHU_KALAM_USE } from '../../calendar/gooddays/hourUse.ts'
+// the day in good choghadiya (or Abhijit), clear of Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra). Muhurta reads the limbs at the moment of
+// the act, so the hours are cut where a new star, lunar day, yoga or Moon sign begins.
+import { ABHIJIT_USE, CHOG_USE, MOON8_USE, MUHURTA_WEAK_USE, RAHU_KALAM_USE } from '../../calendar/gooddays/hourUse.ts'
 import { TARAS, panchangMonth, personalDay, type Limb, type PanchangDay } from './panchang.ts'
 import { fmtTime, siderealLon, sunMoon } from './vedic.ts'
 import { sunDay } from '../../calendar/gooddays/sun.ts'
@@ -11,7 +12,7 @@ import { Tally, type ArtDay, type DayCtx, type Place, type SlotRating, type Time
 import { forPurpose, ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import { appendText } from '../../calendar/gooddays/term.ts'
-import type { ChogNote, NakClass, VedicBar, VedicGdWords } from './goodDaysWords.ts'
+import type { ChogNote, NakClass, VedicBar, VedicGdWords, WeakLimb } from './goodDaysWords.ts'
 import { WAKING, addDays } from '../../core/time/index.ts'
 
 const cache = new Map<string, PanchangDay[]>()
@@ -153,6 +154,8 @@ export function vedicDay(ctx: DayCtx): ArtDay {
       if (p.tara === 6 && start) t.block(w.taraBad(p.tara))
       else t.bad(2, w.taraBad(p.tara))
     } else t.warnings.push(w.taraNeutral(p.tara))
+    const ch = d.moonSignChange
+    if (p.cb.house !== 8 && start && ch && houseFrom(pv.moonSign, ch.sign) === 8 && ch.at < localMid + 24 * H) t.bad(1, w.moon8From(fmtTime(ch.at, tz)))
     if (p.cb.house === 8) {
       if (start) t.block(w.chandrashtamaBlock)
       else t.bad(2, w.chandrashtama)
@@ -183,10 +186,10 @@ export function vedicDay(ctx: DayCtx): ArtDay {
     if (pid === 'travel') t.warnings.push(w.panchakaSouth)
   }
 
-  // Best window: inside the usable hours, clear of Rahu Kalam, Yamaganda, Gulika and Vishti, and
-  // within good choghadiya (or Abhijit muhurta), so it falls on slots rated good.
+  // Best window: inside the usable hours, clear of Rahu Kalam, Yamaganda, Gulika, Vishti and
+  // any stretch whose star, lunar day, yoga or Moon sign spoils a start, and within good choghadiya (or Abhijit muhurta), so it falls on slots rated good.
   const prevDay = panchangDay(addDays(ctx.date, -1), ctx.place)
-  const slots = muhurtaSlots(ctx, d, prevDay, localMid, ks, w)
+  const slots = muhurtaSlots(ctx, d, prevDay, localMid, ks, w, start ? limbFaults(d, prevDay, list, pid !== 'lawsuit', pv?.moonSign) : [])
   const ns = spans(d.nakshatras, d.sunrise, d.nextSunrise)
   const free: [number, number][] = []
   for (const sl of slots) {
@@ -216,7 +219,42 @@ export function vedicDay(ctx: DayCtx): ArtDay {
     }
   }
   t.reasons.unshift(w.panchang({ sunrise: fmtTime(d.sunrise, tz), tithi: tn, nak, yoga, karana: d.karanas[0].index }))
-  return t.done('vedic', [6, 3, -1.5], { best, slots, slotsNote: w.slotsNote })
+  // A day with no good hour left for a start can't be a good day for it, however well it began.
+  const spent = start && !best
+  if (spent && !t.blocked && t.score >= 3) t.bad(0, w.noHour)
+  return t.done('vedic', spent ? [Infinity, Infinity, -1.5] : [6, 3, -1.5], { best, slots, slotsNote: w.slotsNote })
+}
+
+const houseFrom = (natalSign: number, sign: number) => ((sign - natalSign + 12) % 12) + 1
+
+/** A stretch in which one limb of the panchang spoils a start: `bar` rules it out, `weak` keeps it at fair. */
+type Fault = { bar: VedicBar } | { weak: WeakLimb }
+type LimbFault = { at: [number, number] } & Fault
+
+/** Those stretches from yesterday's sunrise to tomorrow's. `list` is the activity's own stars, which a fierce or sharp class can't spoil. */
+function limbFaults(d: PanchangDay, prev: PanchangDay, list: number[], stars: boolean, natalMoon?: number): LimbFault[] {
+  const out: LimbFault[] = []
+  const each = (pick: (x: PanchangDay) => { index: number; ends: number | null }[], fault: (i: number) => Fault | null) => {
+    for (const [day, next] of [[prev, d.sunrise], [d, d.nextSunrise]] as const) {
+      let from = day.sunrise
+      for (const l of pick(day)) {
+        const to = Math.min(l.ends ?? next, next)
+        const f = fault(l.index)
+        if (f && to > from) out.push({ at: [from, to], ...f })
+        from = to
+      }
+    }
+  }
+  each((x) => x.tithis, (i) => (i === 30 ? { bar: 'newmoon' } : RIKTA.includes(i) ? { weak: 'rikta' } : null))
+  each((x) => x.yogas, (i) => (i === 16 || i === 26 ? { bar: 'mahapata' } : null))
+  if (stars) each((x) => x.nakshatras, (i) => (!list.includes(i) && (FIERCE.includes(i) || SHARP.includes(i)) ? { weak: 'star' } : null))
+  if (natalMoon !== undefined) {
+    each(
+      (x) => (x.moonSignChange ? [{ index: x.moonSign, ends: x.moonSignChange.at }, { index: x.moonSignChange.sign, ends: null }] : [{ index: x.moonSign, ends: null }]),
+      (i) => (houseFrom(natalMoon, i) === 8 ? { bar: 'moon8' } : null),
+    )
+  }
+  return out
 }
 
 /** The seven choghadiya in their running order, each with its planet and plain meaning. */
@@ -258,9 +296,10 @@ function eight(a: number, b: number, first: number, seq: number[], night: boolea
 /**
  * The civil day (local midnight to midnight) as choghadiya: the end of the previous Hindu day's night
  * until sunrise, the eight day choghadiya, then the night ones until midnight. Rahu Kalam, Yamaganda,
- * Gulika and Vishti karana override to poor; Abhijit muhurta (not on Wednesday) to good.
+ * Gulika and Vishti karana override to poor; Abhijit muhurta (not on Wednesday) to good. A limb that
+ * spoils a start overrides both: to poor, or no better than fair (limbFaults).
  */
-function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: number, ks: ReturnType<typeof spans>, w: VedicGdWords): TimeSlot[] {
+function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: number, ks: ReturnType<typeof spans>, w: VedicGdWords, faults: LimbFault[]): TimeSlot[] {
   const pid = ruleId(ctx.purpose)
   const wd = ctx.weekday
   const pw = (wd + 6) % 7
@@ -276,13 +315,15 @@ function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: numbe
     const y = pv.find((p) => p.index === k.index && p.to > d.sunrise)
     return [y ? Math.max(y.from, k.from) : k.from, k.to] as [number, number]
   })
-  const bar = (k: VedicBar, at: [number, number][]) => ({ ...w.bar[k], at })
-  const bars: { name: string; note: string; at: [number, number][] }[] = [bar('rahu', [d.rahuKalam]), bar('yama', [d.yamaganda]), bar('gulika', [d.gulika]), bar('vishti', vishti)]
+  const bar = (k: VedicBar, at: [number, number][]) => ({ k, ...w.bar[k], at })
+  const bars = [bar('rahu', [d.rahuKalam]), bar('yama', [d.yamaganda]), bar('gulika', [d.gulika]), bar('vishti', vishti), ...faults.flatMap((f) => ('bar' in f ? [bar(f.bar, [f.at])] : []))]
+  const weak = faults.flatMap((f) => ('weak' in f ? [f] : []))
   const abhijit = wd !== 3 ? d.abhijit : null
   const toMin = (t: number) => Math.min(1440, Math.max(0, Math.floor((t - mid) / 60_000)))
   const cuts = new Set<number>([0, 1440])
   for (const c of chog) cuts.add(toMin(c.from)).add(toMin(c.to))
   for (const b of bars) for (const [a, z] of b.at) cuts.add(toMin(a)).add(toMin(z))
+  for (const f of weak) cuts.add(toMin(f.at[0])).add(toMin(f.at[1]))
   if (abhijit) cuts.add(toMin(abhijit[0])).add(toMin(abhijit[1]))
   const pts = [...cuts].sort((a, b) => a - b)
   const inside = (m: number, [a, z]: [number, number]) => toMin(a) <= m && m < toMin(z)
@@ -295,12 +336,14 @@ function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: numbe
     const whose = w.whose(c.vara !== wd ? c.vara : null, c.night)
     const hit = bars.filter((b) => b.at.some((r) => inside(from, r)))
     let slot: TimeSlot
-    if (hit.length) slot = { from, to, rating: 'poor', label: w.barJoin(hit.map((b) => b.name)), note: hit[0].note, use: RAHU_KALAM_USE }
+    if (hit.length) slot = { from, to, rating: 'poor', label: w.barJoin(hit.map((b) => b.name)), note: hit[0].note, use: hit[0].k === 'moon8' ? MOON8_USE : RAHU_KALAM_USE }
     else if (abhijit && inside(from, abhijit)) slot = { from, to, rating: 'good', label: w.abhijit, note: w.abhijitNote, use: ABHIJIT_USE }
     else {
       const r = chogRating(c.c, pid)
       slot = { from, to, label: appendText(cName, whose), rating: r.rating, note: w.chogNote[r.note], use: CHOG_USE[CHOG[c.c].name] }
     }
+    const spoilt = weak.find((f) => inside(from, f.at))
+    if (spoilt && slot.rating === 'good') slot = { ...slot, rating: 'fair', note: w.weakLimb[spoilt.weak], use: MUHURTA_WEAK_USE }
     const last = out[out.length - 1]
     if (last && last.label === slot.label && last.rating === slot.rating && last.note === slot.note && last.to === from) last.to = to
     else out.push(slot)

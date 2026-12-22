@@ -73,14 +73,27 @@ export function taksaFeel(birthPlanet: DayPlanet, planet: DayPlanet): { place: S
   return { place, feel }
 }
 
+/** กาลโยค on one weekday from both sides: the good is not counted, for the bad side is taken first. */
+export function kalaClash(kala: S.KalaKey[]): boolean {
+  return kala.some((k) => k === 'thongchai' || k === 'athibodi') && kala.some((k) => k === 'ubat' || k === 'lokawinat')
+}
+
+/** Rahu's time: Wednesday 18:00 to Thursday 06:00, a "day" of its own in ทักษา. */
+export const isRahuNight = (startWeekday: number, night: boolean) => night && startWeekday === 3
+/** What that night is for the person: กาลกิณี for Friday births, ศรี for Wednesday daytime ones. */
+export const rahuNight = (birthPlanet: DayPlanet) => taksaFeel(birthPlanet, 8)
+
 export function dayScore(d: ThaiDay): number {
   let s = 0
-  if (d.rules.kala.includes('thongchai')) s += 2
-  if (d.rules.kala.includes('athibodi')) s += 1
+  if (!kalaClash(d.rules.kala)) {
+    if (d.rules.kala.includes('thongchai')) s += 2
+    if (d.rules.kala.includes('athibodi')) s += 1
+  }
   if (d.rules.kala.includes('ubat')) s -= 2
   if (d.rules.kala.includes('lokawinat')) s -= 3
   s += d.rules.good.length
   s -= d.rules.bans.length * 2
   s -= Math.min(d.rules.bad.length, 2) * 0.5
-  return s
+  // The bad side comes first, so other good marks don't lift such a day out of "bad".
+  return kalaClash(d.rules.kala) ? Math.min(s, -2) : s
 }

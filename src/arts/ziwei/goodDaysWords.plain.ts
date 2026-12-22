@@ -30,6 +30,10 @@ export const ZIWEI_GD_PLAIN_EN: ZiweiGdWords = {
   luNear: (label, main) => cap(pt`${label} that backs up the ${main} part of your chart.`),
   generalGood: (reasons) => withTerm('A good day for you in general.', reasons.join('; ')),
   generalCaution: (reasons) => withTerm('A day to take care in general.', reasons.join('; ')),
+  generalPlain: (p, reasons) => addTerm(pt`An ordinary day. It falls on the ${p} part of your chart.`, '流日', reasons.join('; ')),
+  huaLent: (label, p, from) => addTerm(cap(pt`${label} to the ${from} part of your chart, which lends its stars to the ${p} part.`), '借星'),
+  hourJiNear: (star, from) => withTerm(`a snag nearby, in ${PALACE_PLAIN[from]}`, `${star} 化忌, 三方四正`),
+  hourLuNear: (star, from) => withTerm(`gain nearby, in ${PALACE_PLAIN[from]}`, `${star} 化祿, 三方四正`),
   hourJi: (star, palace) => withTerm(`an obstacle for ${PALACE_PLAIN[palace]}`, `${star} 化忌`),
   hourHua: (star, h) => withTerm(`brings ${HUA_PLAIN[h]}`, `${star} 化${h}`),
   hourPalace: (palace) => withTerm(`the hour falls on ${PALACE_PLAIN[palace]}`, `${palace}`),
@@ -38,7 +42,7 @@ export const ZIWEI_GD_PLAIN_EN: ZiweiGdWords = {
   hourLabel: (gz, branch, palace, part) => addTerm(pt`${animal(branch)} hour${ziPart(branch, part, "late part, the next day's first hour")}, on ${palace}`, gz),
   slotsNote: (palaces) =>
     withTerm(
-      `The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the ${palaces.map(textOf).join(' and ')} part of your chart, or an obstacle onto it, and whether the hour falls there.`,
+      `The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the ${palaces.map(textOf).join(' and ')} part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.`,
       '流時, 化祿 化權 化科 化忌',
       ...palaces.map(termOf),
     ),

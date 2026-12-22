@@ -1,5 +1,5 @@
-// Zi Wei Dou Shu on the Year ahead page: each month's 流月 palace with its count of good days and
-// days to take care, and each Lunar New Year in the window with the year's 流年 palace.
+// Zi Wei Dou Shu on the Year ahead page: each month's 流月 palace judged by the month's own stem, with its
+// count of good days and days to take care, and each Lunar New Year in the window with the year's 流年 palace.
 // yearAhead.ts reads these through the registry (ARTS.ziwei.yearAhead). The chart is the one the
 // Good days person already keeps (GdPerson.ziwei), so nothing needs working out once per window.
 import { Lunar } from 'lunar-typescript'
@@ -10,7 +10,7 @@ import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
 import type { ZiweiChart } from './chart.ts'
-import { flowMonth, periodFor } from './flow.ts'
+import { flowMonth, judgeMonth, periodFor } from './flow.ts'
 import type { PalaceName } from './chart.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
 
@@ -43,8 +43,10 @@ function ziweiMonth(c: ZiweiChart, y: number, m: number, w: YaWords): ArtMonth {
   const caution = days.filter((d) => d.feel === 'caution').length
   const mid = days[Math.min(14, days.length - 1)]
   const name = c.palaces[mid.monthPos].name
-  const tone: Tone = good >= caution * 1.5 && good > 0 ? 'good' : caution >= good * 1.5 && caution > 0 ? 'hard' : 'mixed'
-  return { art: 'ziwei', tone, title: w.ziwei.monthTitle(name), text: w.ziwei.monthText(good, caution), term: w.ziwei.monthTerm(name), topics: ziweiMonthTopics(tone, name) }
+  // The month itself, by its palace and its own stem, on the days' own scale; the count of days is only told.
+  const v = judgeMonth(c, mid)
+  const tone: Tone = v.feel === 'good' ? 'good' : v.feel === 'caution' ? 'hard' : 'mixed'
+  return { art: 'ziwei', tone, title: w.ziwei.monthTitle(name), text: w.ziwei.monthText(good, caution, v.why), term: w.ziwei.monthTerm(name, v.why), topics: ziweiMonthTopics(tone, name) }
 }
 
 function ziweiEvents(c: ZiweiChart, from: number, to: number, w: YaWords): YaEvent[] {
@@ -64,7 +66,7 @@ function ziweiEvents(c: ZiweiChart, from: number, to: number, w: YaWords): YaEve
 /** The person's chart, or null without a birth time. */
 const chartOf = (p: GdPerson): ZiweiChart | null => (p.timeKnown ? (p.ziwei ?? null) : null)
 
-/** The month's word: its 流月 palace and how many of its days are good or need care. */
+/** The month's word: its 流月 palace, how the month's stem treats it, and how many of its days are good or need care. */
 export function yearMonth(p: GdPerson, { year, month }: { year: number; month: number }, w: YaWords): ArtMonth | null {
   const c = chartOf(p)
   return c ? ziweiMonth(c, year, month, w) : null
