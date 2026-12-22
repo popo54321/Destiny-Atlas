@@ -54,6 +54,7 @@ export const TH: YourDayWords = {
   suits: (what) => `วันนี้เหมาะกับ${what}`,
   notFor: (what) => `ยังไม่ค่อยเหมาะกับ${what}`,
   nextDay: (date) => `วันดีถัดไปคือ${date}`,
+  ownGoodDays: 'ใส่วันเกิดก่อน แล้วแอปจะหาวันดีของคุณให้',
   noNextDay: (n) => `อีก ${n} วันข้างหน้ายังไม่มีวันดีสำหรับเรื่องนี้`,
   looking: 'กำลังหาวันดีถัดไปให้…',
   otherDays: 'ดูวันดีอื่นๆ',

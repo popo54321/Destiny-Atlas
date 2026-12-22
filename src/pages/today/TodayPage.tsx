@@ -9,6 +9,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { pick } from '../../i18n/lang.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import type { TabProps } from '../../sections/types.ts'
+import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { VowsDue } from '../chants/VowsDue.tsx'
 import { useLayout } from '../../app/layout.ts'
 
@@ -27,6 +28,7 @@ export default function TodayPage({ go }: Partial<TabProps>) {
   return (
     <>
       <VowsDue go={go} />
+      <DateOnlyNote />
       <DayReading
         wide={wide}
         after={

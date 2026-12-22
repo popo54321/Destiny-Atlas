@@ -1,4 +1,5 @@
 import { personLabel, type Person } from '../../people/people.ts'
+import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import PersonSelect from '../../people/PersonSelect.tsx'
 import { shortDate } from '../../i18n/dates.ts'
 import type { Lang } from '../../i18n/lang.ts'
@@ -15,6 +16,7 @@ export default function PersonFieldset({ mainP, mainIndex, secondP, setSecondId,
         {w.whoseCalendar}<b>{personLabel(mainP, mainIndex, lang)}</b> · {shortDate(mainP.form.date, lang)}
         {mainP.form.timeUnknown ? '' : ` ${mainP.form.time}`} <span className="muted">{w.changePersonHint}</span>
       </p>
+      <DateOnlyNote />
       <label className="small">
         {w.secondPersonForCompatibility}{' '}
         <PersonSelect value={secondP?.id ?? ''} onChange={setSecondId} lang={lang} exclude={mainP.id} none={w.none} showDate />

@@ -8,6 +8,7 @@ import { lazy, Suspense, useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import './yearahead.css'
+import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
@@ -429,6 +430,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   return (
     <div className="calendar year-ahead" data-ask>
       <h2>{title}</h2>
+      <DateOnlyNote />
       {/* Answer first (ROADMAP J18): the choices behind one button. */}
       <div className="ya-adjust-row">
         <span className="small">

@@ -4,6 +4,7 @@
 // life periods and the small arts (เลข ๗ ตัว, the Maya day), each folded up. With several cultures
 // a row of links jumps to each; "Using your elements" sits under the Chinese card (ROADMAP J47).
 import { useMemo, useState, type ReactNode } from 'react'
+import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import SubjectView from './SubjectView.tsx'
@@ -122,6 +123,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
   return (
     <div className="read-page">
+      <DateOnlyNote />
       {hasChoice ? (
         <AdjustRow
           className="read-adjust"

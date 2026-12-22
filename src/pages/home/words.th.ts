@@ -4,7 +4,7 @@ import type { HomePageWords } from './words.types.ts'
 export const TH: HomePageWords = {
   hello: (name) => (name ? `สวัสดีจ้า ${name}` : 'สวัสดีจ้า'),
   luckToday: (name) => (name ? `ดวงวันนี้ของ ${name}` : 'ดวงวันนี้'),
-  generalReading: 'นี่เป็นดวงแบบทั่วไป ใส่วันเกิดก่อน แล้วน้องวัวจะดูดวงของคุณเองให้ทุกวัน',
+  generalReading: 'ด้านล่างนี้เป็นดวงวันนี้แบบทั่วไป ยังไม่ได้ดูจากวันเกิดของคุณ',
   seeToday: 'ดูช่วงเวลาดีวันนี้',
   enterBirthDetails: 'ใส่ข้อมูลวันเกิด',
   entertainmentOnly: 'เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ',

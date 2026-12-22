@@ -17,7 +17,10 @@ export function birthLine(p: Person, index: number, lang: Lang, called?: string)
   if (isUnfilled(p)) return null
   const w = pick(ASK_AI_WORDS, lang)
   const f = p.form
-  return w.born(called ?? personLabel(p, index, lang), f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
+  const name = called ?? personLabel(p, index, lang)
+  // Only a date was given: the place and sex in the form are nobody's (ROADMAP J76).
+  if (p.dateOnly) return w.bornDateOnly(name, f.date)
+  return w.born(name, f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
 }
 
 export interface AskParts {

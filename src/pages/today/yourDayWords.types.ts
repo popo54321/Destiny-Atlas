@@ -43,6 +43,8 @@ export interface YourDayWords {
   notFor: (what: string) => string
   /** The next good day. */
   nextDay: (date: string) => string
+  /** In place of the next good day, when no birth date is in. */
+  ownGoodDays: string
   noNextDay: (days: number) => string
   looking: string
   otherDays: string

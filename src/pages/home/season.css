@@ -1,0 +1,10 @@
+/* The season on Home (ROADMAP J76). */
+.season { display: grid; gap: 0.6rem; border: 2px solid var(--moo-gold); overflow-wrap: anywhere; }
+.season h2, .season p, .season ul { margin: 0; }
+.season h2 { font-size: 1.3rem; }
+.season-count { display: inline-block; margin-left: 0.3rem; padding: 0.05rem 0.65rem; border-radius: 999px; background: var(--moo-gold); color: #4a3405; font-weight: 600; }
+.season-days { list-style: none; padding: 0; display: grid; gap: 0.25rem; }
+.season-days li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; max-width: 24rem; }
+.season-days .now { font-weight: 600; }
+.season-go { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.season-go .btn { min-height: 2.75rem; }

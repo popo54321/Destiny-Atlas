@@ -17,6 +17,8 @@ export interface Person {
   locked?: boolean
   /** The person said the details are right as they stand, though they equal the example the form opens with. */
   confirmed?: boolean
+  /** Only the birth date was asked for, on Home (ROADMAP J76): the time is unknown, and the place and sex are the form's own, which nobody gave. */
+  dateOnly?: boolean
 }
 
 export interface PeopleState {
@@ -105,13 +107,30 @@ export function isUnfilled(p: Person): boolean {
 /** "Yes, these are the right details", for the few whose birth really equals the example. */
 export function confirmPerson(id: string): void {
   const s = load()
-  save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, confirmed: true } : p)) })
+  save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, confirmed: true, dateOnly: undefined } : p)) })
 }
 
 export function updatePerson(id: string, form: FormState): void {
   const s = load()
   if (s.people.find((p) => p.id === id)?.locked) return
-  save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, form, updated: now() } : p)) })
+  // Still only a date while the time, the place and the sex are all as they were.
+  const only = (p: Person) => (p.dateOnly && form.timeUnknown && form.gender === p.form.gender && form.place?.name === p.form.place?.name ? true : undefined)
+  save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, form, updated: now(), dateOnly: only(p) } : p)) })
+}
+
+/**
+ * Someone new who gave only their birth date (ROADMAP J76). They take the place of the empty
+ * example the app opens with; anyone already filled in, or locked, is left as they are.
+ */
+export function startWithDate(date: string): void {
+  const s = load()
+  const p = activePerson(s)
+  const mine = { form: { ...DEFAULT_FORM, date, time: '', timeUnknown: true }, updated: now(), dateOnly: true }
+  if (isUnfilled(p) && !p.locked) save({ ...s, people: s.people.map((x) => (x.id === p.id ? { ...x, ...mine } : x)) })
+  else {
+    const id = newId()
+    save({ ...s, people: [...s.people, { id, ...mine }], activeId: id })
+  }
 }
 
 export function addPerson(form: FormState = { ...DEFAULT_FORM, name: '' }): string {
@@ -165,7 +184,7 @@ export function importPeople(text: string, mode: 'merge' | 'replace' = 'merge'):
   if (!data || data.kind !== FILE_KIND || !Array.isArray(data.people)) throw new Error(tr({ en: 'This is not a people file from this app.', th: 'ไฟล์นี้ไม่ใช่ไฟล์รายชื่อจากแอปนี้' }))
   const incoming: Person[] = data.people
     .filter((p: Person) => p && p.form && typeof p.form.date === 'string')
-    .map((p: Person) => ({ id: typeof p.id === 'string' ? p.id : newId(), form: normaliseForm(p.form), updated: p.updated ?? now(), ...(p.locked ? { locked: true } : {}), ...(p.confirmed ? { confirmed: true } : {}) }))
+    .map((p: Person) => ({ id: typeof p.id === 'string' ? p.id : newId(), form: normaliseForm(p.form), updated: p.updated ?? now(), ...(p.locked ? { locked: true } : {}), ...(p.confirmed ? { confirmed: true } : {}), ...(p.dateOnly ? { dateOnly: true } : {}) }))
   if (!incoming.length) throw new Error(tr({ en: 'The file has no people in it.', th: 'ในไฟล์ไม่มีรายชื่อใครเลย' }))
   const s = load()
   if (mode === 'replace') {

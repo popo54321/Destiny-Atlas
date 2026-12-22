@@ -13,6 +13,8 @@ export interface ExportPerson {
   /** The name to show, or a plain label such as "Person 1". */
   name: string
   chart: ChartResult
+  /** Only the birth date was given; the place and sex in the chart are the app's own (ROADMAP J76). */
+  dateOnly?: boolean
   /** Numerology names kept for this person. */
   names?: NameEntry
   /** Feng shui homes kept for this person. */

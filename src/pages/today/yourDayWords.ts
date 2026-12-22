@@ -56,6 +56,7 @@ const EN: YourDayWords = {
   suits: (what) => `The day suits ${what}.`,
   notFor: (what) => `It is less good for ${what}.`,
   nextDay: (date) => `Next good day: ${date}`,
+  ownGoodDays: 'Add your birth date to find your own good days.',
   noNextDay: (n) => `No good day for this in the next ${n} days.`,
   looking: 'Looking for the next good day…',
   otherDays: 'See more good days',
