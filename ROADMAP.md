@@ -63,7 +63,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J45 | Korea’s New Year fortune book (토정비결), worked out from the birth date | `main` | Nothing | Open |
 | J46 | A communication expert checks that everyone can understand every page | `main` | J22 to J45 | Waiting for J22 to J45 |
 | J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46, if its expert finds the design in the way | Waiting for J46 |
-| J48 | A Thai cultural expert and a modern Thai language expert go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Taken, 22 December 2026 |
+| J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Taken, 22 December 2026 |
 
 Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
@@ -161,7 +161,7 @@ Po, 22 December 2026: "Walk by yourself and complete the whole process for me." 
 - **J46 Communication expert.** Once the content jobs are done, one agent reads every page in English and Thai as someone who knows nothing about any of the arts, and rewrites whatever they couldn't follow. The detailed readings and the arts' own words stay for people who know the art or want the depth, one tap away from the plain version.
 - **J47 UX and UI experts.** If the communication expert finds the design in the way, two more agents join, one for how the app works (UX) and a different one for how it looks (UI). The three of them talk to each other and decide together. Po has already said yes to design changes that come out of this.
 
-- **J48 The Thai version.** Po asked on 22 December 2026 for two experts, one in Thai culture and one in modern Thai, to work together on weird or inappropriate Thai, and for all of it to be fixed. They read what is there now and write a style guide the other jobs follow; once the new content is in, they fix the old and new text together. Thai can mix in everyday English words (CLAUDE.md "Writing").
+- **J48 The Thai version.** Po asked on 22 December 2026 for two experts, one in Thai culture and one in modern Thai, to work together on weird or inappropriate Thai, and for all of it to be fixed. Po then added a Gen Z reader and a late Gen Y reader to check the choice of words. The four of them read what is there now and write a style guide the other jobs follow; once the new content is in, they fix the old and new text together. Thai can mix in everyday English words (CLAUDE.md "Writing").
 
 **Redesign for phones and computers (J16–J21)**
 
