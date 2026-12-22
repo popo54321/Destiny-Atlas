@@ -17,7 +17,7 @@ export interface SmallWords {
     slowly: string
     noGood: string
     gridTitle: string
-    rows: { day: string; month: string; year: string; sums: string }
+    rows: { day: string; month: string; year: string }
     gridNote: string
     born: (weekday: string, month: string, animal: string) => string
     weekdays: readonly string[]

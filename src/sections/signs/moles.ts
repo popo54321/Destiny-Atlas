@@ -59,7 +59,7 @@ export const MOLES: readonly MolePlace[] = [
   {
     id: 'under-eye', part: 'face', names: b('Under the eye', 'ใต้ตา'), at: [80, 148],
     thai: care('Called the tear mole. Love may bring worries, so share them with someone you trust.', 'เรียกกันว่าไฝเจ้าน้ำตา อาจมีเรื่องความรักให้คิดมาก มีอะไรลองเล่าให้คนที่ไว้ใจฟัง'),
-    chinese: care('Called the tear mole here too: quick to cry. Be gentle with yourself.', 'ตำราจีนก็เรียกว่าไฝน้ำตา หมายถึงร้องไห้ง่าย ใจดีกับตัวเองหน่อย', '眼下有黑痣曰泪痣'),
+    chinese: care('Called the tear mole here too: quick to cry. Be gentle with yourself.', 'ตำราจีนก็เรียกว่าไฝน้ำตา หมายถึงร้องไห้ง่าย เหนื่อยใจก็พักบ้าง', '眼下有黑痣曰泪痣'),
   },
   {
     id: 'ear', part: 'face', names: b('Ear', 'หู'), at: [30, 140],
@@ -101,14 +101,14 @@ export const MOLES: readonly MolePlace[] = [
   },
   {
     id: 'chin', part: 'face', names: b('Chin', 'คาง'), at: [122, 250],
-    thai: good('A settled life, with a home and land of your own, and family close by when you are old.', 'ชีวิตมั่นคง มีบ้านมีที่ดิน แก่ตัวไปมีลูกหลานดูแล'),
+    thai: good('A settled life, with a home and land of your own, and family close by when you are old.', 'ชีวิตมั่นคง มีบ้านมีที่ดิน แก่ตัวไปมีคนในบ้านอยู่ใกล้ๆ'),
     chinese: care('Take care over a house or land. Check the papers before you sign.', 'ระวังเรื่องบ้านและที่ดิน อ่านเอกสารให้ดีก่อนเซ็น'),
   },
   // ---------- Body ----------
   {
     id: 'neck', part: 'body', names: b('Neck', 'คอ'), at: [120, 80],
     thai: good('Clever and good at solving problems, with a good partner.', 'ฉลาด แก้ปัญหาเก่ง และได้แฟนดี'),
-    chinese: good('At the throat, someone helps you up. On the neck itself, people respect what you say.', 'ตรงลำคอหมายถึงมีคนช่วยดัน บนคอหมายถึงพูดแล้วคนเชื่อฟัง', '项上谓之势源，主有威权之吉'),
+    chinese: good('At the throat, someone helps you up. On the neck itself, people respect what you say.', 'ตรงลำคอหมายถึงมีคนคอยสนับสนุน บนคอหมายถึงพูดแล้วคนเชื่อฟัง', '项上谓之势源，主有威权之吉'),
   },
   {
     id: 'shoulder', part: 'body', names: b('Shoulder', 'ไหล่'), at: [74, 104],
@@ -123,7 +123,7 @@ export const MOLES: readonly MolePlace[] = [
   {
     id: 'elbow', part: 'body', names: b('Elbow', 'ข้อศอก'), at: [50, 182],
     thai: good('Clever and very patient, with people behind you.', 'ฉลาด อดทนเก่ง และมีคนคอยหนุน'),
-    chinese: mixed('Just below the inside of the elbow stands for wealth. The book is less kind about the outside.', 'ใต้ข้อศอกด้านในหมายถึงมีเงิน ส่วนด้านนอกตำราว่าไม่ค่อยดี'),
+    chinese: good('Just below the inside of the elbow stands for wealth.', 'ใต้ข้อศอกด้านในหมายถึงมีเงิน'),
   },
   {
     id: 'hand', part: 'body', names: b('Palm', 'ฝ่ามือ'), at: [38, 238],

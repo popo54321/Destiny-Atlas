@@ -73,7 +73,7 @@ describe('the Moles shelf', () => {
     tap('Ear')
     expect(readings().chinese).toContain('两耳轮上主聪慧')
     tap('Tip of the nose')
-    expect(readings().chinese).toContain('left out here')
+    expect(readings().chinese).toContain('left out')
     tap('Smile line')
     expect(readings().chinese).toContain('nothing on this place')
     tap('Body')

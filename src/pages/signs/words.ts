@@ -43,11 +43,11 @@ const EN: SignsWords = {
     thai: 'Thai belief',
     chinese: 'Old Chinese book',
     tone: { good: 'Good sign', care: 'Take a little care', mixed: 'It depends' },
-    harsh: 'The book’s line for this place is a harsh one and helps nobody, so it is left out here.',
+    harsh: 'The old Chinese book’s words for this place don’t suit people today, so they are left out. There is nothing to worry about.',
     silent: 'We found nothing on this place in the texts we read.',
     oldText: 'The old line',
     doctorTitle: 'When to see a doctor',
-    apart: 'Thai lists learned a lot from Chinese face reading, but the two don’t always agree, so they are kept apart. The Chinese book also says that moles hidden from view are luckier than ones on show.',
+    apart: 'Thai lists learned a lot from Chinese face reading, but the two don’t always agree, so they are kept apart.',
   },
 }
 

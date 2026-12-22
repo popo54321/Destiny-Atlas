@@ -11,7 +11,7 @@ export const THAI_AGE_DO: readonly Both[] = [
   b('Drive carefully, and don’t rush the big decisions.', 'ขับรถระวังๆ เรื่องใหญ่ไม่ต้องรีบตัดสินใจ'),
 ]
 export const JAPAN_AGE_DO: readonly Both[] = [
-  b('Go to a shrine for a prayer against bad luck (厄払い). Some shrines need a booking.', 'ไปศาลเจ้าให้นักบวชทำพิธีปัดเคราะห์ (厄払い) บางแห่งต้องจองก่อน'),
+  b('Go to a shrine for a prayer against bad luck (厄払い). Some shrines need a booking.', 'ไปศาลเจ้าให้นักบวชทำพิธีปัดเคราะห์ (厄払い ยาคุบาไร) บางแห่งต้องจองก่อน'),
   b('Have people round for a meal. Feeding guests is believed to let the bad luck drop.', 'ชวนคนรอบตัวมากินข้าว เชื่อกันว่าเลี้ยงข้าวแล้วเคราะห์จะหลุดไป'),
   b('Many places do this around Setsubun, about 3 February, when beans are thrown to drive bad luck out.', 'หลายที่ทำกันช่วงเซ็ตสึบุน ราววันที่ 3 ก.พ. ซึ่งมีการโปรยถั่วไล่สิ่งไม่ดี'),
   b('Have a health check, and keep your diary a little lighter.', 'ไปตรวจสุขภาพ และอย่ารับงานจนแน่นเกินไป'),

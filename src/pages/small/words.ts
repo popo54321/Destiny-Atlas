@@ -16,7 +16,7 @@ const EN: SmallWords = {
     slowly: 'Go slowly here.',
     noGood: 'Every number in your rows has something to watch. The list below says what to do.',
     gridTitle: 'The three rows',
-    rows: { day: 'Birth day', month: 'Lunar month', year: 'Animal year', sums: 'Added up' },
+    rows: { day: 'Birth day', month: 'Lunar month', year: 'Animal year' },
     gridNote: 'The art’s own names are under each number. มรณะ means “death” as a word, but here it stands for things that come to an end. Books differ on the order of the last two places in the year row; both mean people who help you.',
     born: (weekday, month, animal) => `Set from ${weekday}, ${month}, Year of the ${animal}.`,
     weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],

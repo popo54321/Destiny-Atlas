@@ -16,7 +16,7 @@ const p = (term: string, en: string, th: string, tipEn: string, tipTh: string, c
 export const PLACES: Record<'day' | 'month' | 'year', readonly SevenPlace[]> = {
   day: [
     p('อัตตะ', 'yourself', 'ตัวเอง', 'Trust your own judgement.', 'เชื่อการตัดสินใจของตัวเองได้'),
-    p('หินะ', 'your weak spots', 'จุดอ่อนของตัวเอง', 'Watch the habits you already know do you no good.', 'ระวังนิสัยที่รู้อยู่แล้วว่าไม่ดีกับตัวเอง', true),
+    p('หินะ', 'your weak spots', 'จุดอ่อนของตัวเอง', 'Watch the habits you already know do you no good.', 'นิสัยไหนที่อยากแก้ ค่อยๆ ปรับไปทีละนิด', true),
     p('ธะนัง', 'money coming in', 'รายได้', 'Look after the work that pays you.', 'ดูแลงานหลักที่ทำเงินให้ดี'),
     p('ปิตา', 'your father', 'พ่อ', 'Ask your father, or an older man you respect.', 'มีอะไรลองปรึกษาพ่อหรือผู้ใหญ่ที่นับถือ'),
     p('มาตา', 'your mother', 'แม่', 'Ask your mother, or the person who raised you.', 'มีอะไรลองปรึกษาแม่หรือคนที่เลี้ยงมา'),
@@ -28,9 +28,9 @@ export const PLACES: Record<'day' | 'month' | 'year', readonly SevenPlace[]> = {
     p('กฎุมภะ', 'savings and belongings', 'เงินเก็บและข้าวของ', 'Put a little aside first.', 'แบ่งเก็บไว้ก่อนใช้'),
     p('สุหัชชะ', 'friends', 'เพื่อน', 'Let your friends help.', 'ให้เพื่อนช่วยบ้าง'),
     p('พันธุ', 'relatives', 'ญาติพี่น้อง', 'Keep in touch with your relatives.', 'ติดต่อญาติพี่น้องไว้'),
-    p('ปุตตะ', 'children and younger family', 'ลูกหลาน', 'Give the younger ones your time.', 'ให้เวลากับลูกหลาน'),
+    p('ปุตตะ', 'children and younger family', 'ลูกหลาน', 'Give the younger ones your time.', 'ให้เวลากับเด็กๆ ในครอบครัว'),
     p('อริ', 'rivals and obstacles', 'คู่แข่งและอุปสรรค', 'Expect a hurdle or two, and don’t answer in anger.', 'อาจมีเรื่องติดขัดบ้าง อย่าโต้ตอบตอนโกรธ', true),
-    p('ปัตนิ', 'your partner', 'แฟนหรือคู่ชีวิต', 'Decide things together with your partner.', 'มีอะไรตัดสินใจกับแฟน'),
+    p('ปัตนิ', 'your partner', 'แฟนหรือคู่ชีวิต', 'Decide things together with your partner.', 'เรื่องใหญ่ๆ คุยกับแฟนก่อนตัดสินใจ'),
   ],
   year: [
     p('มรณะ', 'things that come to an end', 'เรื่องที่จบลง', 'Let go of what is over, and keep some money in reserve.', 'อะไรที่จบแล้วก็ปล่อยไป และมีเงินสำรองไว้บ้าง', true),

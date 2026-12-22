@@ -12,6 +12,31 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Your day on Home, love and work readings, a wedding day for two, and a name finder',
+      notes: [
+        'Home opens with your day on one card: how today is, the best hours, one thing to do and one to leave. When a day says avoid, you see what is still fine and when the next good day is.',
+        'Year ahead has twelve months for every art.',
+        'Readings can be read by subject: love, work, money, health or family.',
+        'Good days can check a day for two people at once, for a wedding, a move or a trip. Compatibility says more about what goes well and what to do when you clash.',
+        'New: find a Thai name that suits the birth day, for a baby or for yourself, with its meaning.',
+        'New: what moles mean, the unlucky ages in Thailand and Japan, เลข 7 ตัว, your Maya birth day and Korea’s New Year fortune book.',
+      ],
+    },
+    th: {
+      title: 'ดวงวันนี้ที่หน้าแรก ดูดวงความรักการงาน วันแต่งงานของสองคน และหาชื่อมงคล',
+      notes: [
+        'หน้าแรกมีการ์ดดวงวันนี้ บอกว่าวันนี้เป็นยังไง เวลาไหนดี ควรทำอะไร และเรื่องไหนเก็บไว้วันอื่น ถ้าวันไหนควรเลี่ยง จะบอกว่ายังทำอะไรได้บ้าง และวันดีวันต่อไปคือวันไหน',
+        'ดวงปีข้างหน้ามีครบ 12 เดือนทุกศาสตร์แล้ว',
+        'คำทำนายเลือกอ่านตามเรื่องได้: ความรัก การงาน การเงิน สุขภาพ และครอบครัว',
+        'หาวันดีสำหรับสองคนพร้อมกันได้ ทั้งวันแต่งงาน ย้ายบ้าน หรือไปเที่ยว ส่วนหน้าดูดวงคู่บอกละเอียดขึ้นว่าเข้ากันเรื่องไหน และเวลาไม่ลงรอยกันควรทำยังไง',
+        'ใหม่: หาชื่อที่เข้ากับวันเกิด สำหรับตั้งชื่อลูกหรือเปลี่ยนชื่อตัวเอง มีความหมายทุกชื่อ',
+        'ใหม่: ความหมายของไฝ เบญจเพสและปีเคราะห์แบบญี่ปุ่น เลข 7 ตัว วันเกิดแบบมายา และหนังสือดวงปีใหม่ของเกาหลี',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Mix any traditions you like',
       notes: ['What to see now lets you tick as many traditions and single arts as you want, such as Thai with Western, or Korean with Bazi. Tap one again to take it off.'],
     },

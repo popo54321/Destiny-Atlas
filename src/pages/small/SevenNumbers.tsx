@@ -71,16 +71,6 @@ export function SevenNumbers({ chart }: { chart: ChartResult }) {
               </ol>
             </section>
           ))}
-          <section>
-            <h5>{w.rows.sums}</h5>
-            <ol>
-              {me.grid.sums.map((n, i) => (
-                <li key={i}>
-                  <b>{n}</b>
-                </li>
-              ))}
-            </ol>
-          </section>
         </div>
         <p className="small muted">{w.gridNote}</p>
         <p className="small muted">{w.ending}</p>
