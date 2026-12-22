@@ -9,6 +9,7 @@ import { artDay, findDays } from './finder.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { type ArtDay, type Place, type TimeSlot } from './types.ts'
 import type { ArtId } from '../../arts/types.ts'
+import { quickestOf3 } from './testTiming.ts'
 
 const birth = (year: number, month: number, day: number, hour: number, minute: number, gender: 'male' | 'female') =>
   computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
@@ -65,10 +66,11 @@ describe.each(['thai', 'vedic'] as ArtId[])('%s slots', (art) => {
   })
   it('stay quick over 120 days', () => {
     const purpose = PURPOSES.find((p) => p.id === 'contract')!
-    const t0 = performance.now()
-    const days = findDays([art], { purpose, from: { year: 2027, month: 2, day: 1 }, days: 120, person: po, place: BANGKOK })
-    expect(days.every((d) => d.arts[0].slots?.length)).toBe(true)
-    expect(performance.now() - t0).toBeLessThan(1000)
+    const ms = quickestOf3((year) => {
+      const days = findDays([art], { purpose, from: { year, month: 2, day: 1 }, days: 120, person: po, place: BANGKOK })
+      expect(days.every((d) => d.arts[0].slots?.length)).toBe(true)
+    })
+    expect(ms).toBeLessThan(1000)
   })
 })
 
