@@ -48,7 +48,7 @@ Pingree's text: "Say how Saturn harms one who is born by day and Mars one who is
 
 - `rules.md` quotes the first half correctly and drops the condition.
 - The reversal stands alone. In the same book, I.7 gives trouble to Mars by day and Saturn by night, and I.26 calls night the portion of Mars and day the portion of Saturn.
-- Just before the line, the text says that a malefic in its own place does less harm. Feminine signs suit Mars and masculine signs suit Saturn in this scheme (I.4, in the amateur copy's note), so "especially" doesn't fit the paragraph either.
+- Just before the line, the text says that a malefic in its own place does less harm. I.3 treats Saturn as worse in a feminine sign and Mars there as less harsh, so "especially" doesn't fit the paragraph either.
 - The amateur copy turns it into "less harmful". That is its maker's reading. I couldn't check the Arabic or Dykes's newer translation, so nobody should write that Pingree made a mistake.
 
 **Verdict:** follow Valens. For Details: "One old book has a line that says the opposite, but it disagrees with other lines in the same book."

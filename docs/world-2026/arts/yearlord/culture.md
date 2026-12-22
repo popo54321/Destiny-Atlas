@@ -7,7 +7,7 @@ No living community owns this art, so nobody's religion is at stake. The risk is
 ## 1. Before anything is built
 
 1. **Never show a care line alone.** `rules.md` 4.5, step 2, gives only "asking for care" when all signs are of care. In 6,000 made-up Bangkok charts that was about 19% of years. Always give the "going well" line first, then the care line. The ease lines have sources too, so nothing is invented.
-2. **"Planet that asks for the most patience" needs a softer name.** It stays with a person for life, and for half of all users it is Saturn or Mars. Use "the planet that teaches patience", ดาวที่สอนให้ใจเย็น. Always show it with the helper, never by itself, and in the same size and colour.
+2. **"Planet that asks for the most patience" needs a softer name.** It stays with a person for life, and everyone gets one: Mars by day, Saturn by night. Use "the planet that teaches patience", ดาวที่สอนให้ใจเย็น. Always show it with the helper, never by itself, and in the same size and colour.
 3. **Take out every superlative.** "The strongest good sign in the art" tells others that theirs is weaker. So does "helps less than hoped".
 4. **Drop ดาวเจ้าปีเกิด.** It says "ruler of the year you were born" (part 3).
 5. **The year must not turn into a grade.** No red and green, no stars, no "good year" or "bad year", and no comparison with last year.
