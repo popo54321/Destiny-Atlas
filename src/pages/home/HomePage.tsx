@@ -1,5 +1,6 @@
 // The home page: the Holy Moo cow says hello with "Your day" (today for the person, in one card),
-// then one big tile per section (from the sections registry) with its tabs, a
+// then the sections (from the sections registry): the charts across the whole width, a card to tap
+// for each section with one page, a wider card for each with more, a
 // smaller tile for each planned section, and the shell's other tabs.
 import { Suspense, lazy } from 'react'
 import InstallButton from '../../install/InstallButton.tsx'
@@ -70,11 +71,43 @@ export default function HomePage({ sections, more, onGo }: Props) {
   const hasPerson = !isUnfilled(person)
   const name = hasPerson ? person.form.name.trim() : ''
   const ready = sections.filter((s) => !s.placeholder)
+  // A section with one page is one card to tap: a link inside it would only repeat its name.
+  const wide = ready.filter((s) => s.id === 'charts')
+  const single = ready.filter((s) => s.id !== 'charts' && s.links.length === 1)
+  const several = ready.filter((s) => s.id !== 'charts' && s.links.length > 1)
   const planned = sections.filter((s) => s.placeholder)
   const openGroup = (g: GroupId) => {
     saveGroupChoice(g)
     onGo('read')
   }
+
+  const tile = (s: HomeSection) => (
+    <section key={s.id} className={`moo-tile moo-tile-${s.id} card`}>
+      <div className="moo-tile-head">
+        <SectionPicture id={s.id} />
+        <div>
+          <h3>{s.name}</h3>
+          <p className="small muted">{s.note}</p>
+        </div>
+      </div>
+      <Links links={s.links} onGo={onGo} />
+      {s.id === 'charts' && (
+        <div className="moo-cultures">
+          <p className="small">{w.byCulture}</p>
+          <div className="moo-culture-row">
+            {GROUPS.map((g) => {
+              const t = groupText(g, lang)
+              return (
+                <button key={g.id} className="moo-culture" aria-label={w.cultureReadings(t.name)} onClick={() => openGroup(g.id)}>
+                  {t.name}
+                </button>
+              )
+            })}
+          </div>
+        </div>
+      )}
+    </section>
+  )
 
   return (
     <div className="moo-home">
@@ -110,35 +143,21 @@ export default function HomePage({ sections, more, onGo }: Props) {
       </a>
 
       <h2 className="moo-h">{w.pickTopic}</h2>
-      <div className="moo-sections">
-        {ready.map((s) => (
-          <section key={s.id} className={`moo-tile moo-tile-${s.id} card`}>
-            <div className="moo-tile-head">
+      {wide.map(tile)}
+      {single.length > 0 && (
+        <div className="moo-singles">
+          {single.map((s) => (
+            <button key={s.id} className={`moo-single moo-tile-${s.id} card`} onClick={() => onGo(s.links[0].id)}>
               <SectionPicture id={s.id} />
-              <div>
-                <h3>{s.name}</h3>
-                <p className="small muted">{s.note}</p>
-              </div>
-            </div>
-            <Links links={s.links} onGo={onGo} />
-            {s.id === 'charts' && (
-              <div className="moo-cultures">
-                <p className="small">{w.byCulture}</p>
-                <div className="moo-culture-row">
-                  {GROUPS.map((g) => {
-                    const t = groupText(g, lang)
-                    return (
-                      <button key={g.id} className="moo-culture" aria-label={w.cultureReadings(t.name)} onClick={() => openGroup(g.id)}>
-                        {t.name}
-                      </button>
-                    )
-                  })}
-                </div>
-              </div>
-            )}
-          </section>
-        ))}
-      </div>
+              <span>
+                <strong>{s.name}</strong>
+                <span className="small muted">{s.note}</span>
+              </span>
+            </button>
+          ))}
+        </div>
+      )}
+      {several.length > 0 && <div className="moo-sections">{several.map(tile)}</div>}
 
       {planned.length > 0 && (
         <>

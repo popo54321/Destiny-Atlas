@@ -12,6 +12,23 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'All your ten-year periods, and a tidier home page',
+      notes: [
+        'Chinese and Korean readings: every ten-year period now shows, from childhood on, with the one you are in marked “now”. Tap any of them to see its ten years.',
+        'Home: on a computer the cards fill the page with no gaps, and each topic is one card to tap. On a phone, nothing sticks out of the screen or covers the Holy Moo name any more.',
+      ],
+    },
+    th: {
+      title: 'เห็นชีวิตทีละสิบปีครบทุกช่วง และหน้าแรกเป็นระเบียบขึ้น',
+      notes: [
+        'ดวงจีนและซาจูเกาหลีแสดงครบทุกช่วงสิบปีตั้งแต่เด็ก ช่วงที่อยู่ตอนนี้มีป้ายบอก แตะช่วงไหนก็เห็นทีละปีในสิบปีนั้น',
+        'หน้าแรกบนคอมพิวเตอร์จัดการ์ดใหม่ ไม่มีช่องว่างแล้ว เรื่องละหนึ่งการ์ด แตะเข้าไปได้เลย ส่วนในมือถือไม่มีอะไรล้นจอหรือบังชื่อ Holy Moo อีก',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'More festivals and holy days, and places to pray across South Asia',
       notes: [
         'Festivals: Korean and Western ones are new, with more Hindu, Chinese and Thai days. Each has one easy thing to do if it is new to you. Today shows what is on today and tomorrow, and you can save the days to your calendar.',

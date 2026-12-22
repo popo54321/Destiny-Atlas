@@ -111,7 +111,7 @@ export default function LensSwitch() {
   return (
     <div className="lens-switch">
       <button ref={button} type="button" className="lens-pill" aria-expanded={open} aria-haspopup="dialog" aria-label={`${w.whatToSee}: ${lensLabel(lens, lang)}`} onClick={() => setOpen(!open)}>
-        <span aria-hidden="true">👁️ </span>
+        <span className="lens-eye" aria-hidden="true">👁️ </span>
         {shortLensLabel(lens, lang)} <span aria-hidden="true">▾</span>
       </button>
       {open && (

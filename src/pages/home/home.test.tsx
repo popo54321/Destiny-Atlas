@@ -7,6 +7,7 @@ const SECTIONS: HomeSection[] = [
   { id: 'charts', name: 'Destiny', note: 'Your birth chart', links: [{ id: 'today', label: 'Today', note: 'Good times', icon: '☀️' }] },
   { id: 'charms', name: 'Charms', note: 'Stones', links: [{ id: 'charms', label: 'Charms', note: 'x', icon: '📿' }] },
   { id: 'pray', name: 'Places to pray', note: 'Temples', links: [{ id: 'pray', label: 'Places to pray', note: 'x', icon: '🙏' }] },
+  { id: 'chants', name: 'Chants and vows', note: 'Prayers', links: [{ id: 'chants', label: 'Chants', note: 'x', icon: '📿' }, { id: 'vows', label: 'My vows', note: 'x', icon: '📝' }] },
   { id: 'dreams', name: 'Dream meanings', note: 'Dreams', placeholder: true, links: [{ id: 'dreams', label: 'Dream meanings', note: 'Planned', icon: '💭' }] },
 ]
 
@@ -17,8 +18,11 @@ describe('Home page', () => {
     expect(html).toContain('Today’s luck')
     expect(html).toContain('For entertainment only')
   })
-  it('draws one tile per section with its tabs, and the cultures in the Destiny tile', () => {
-    expect(html.match(/class="moo-tile /g)).toHaveLength(SECTIONS.length - 1)
+  it('draws the charts wide, a section with one page as one card, and one with more as a tile', () => {
+    expect(html.match(/class="moo-tile /g)).toHaveLength(2)
+    expect(html.match(/class="moo-single /g)).toHaveLength(2)
+    // One card says its name once: no link inside repeating it.
+    expect(html.match(/Places to pray/g)).toHaveLength(1)
     for (const s of SECTIONS) expect(html).toContain(s.name)
     for (const g of GROUPS) expect(html).toContain(`${g.name} readings`)
     expect(html).toContain('About the arts')
