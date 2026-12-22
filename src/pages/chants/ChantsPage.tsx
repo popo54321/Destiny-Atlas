@@ -130,7 +130,7 @@ export default function ChantsPage({ go }: TabProps) {
     )
   return (
     <div className="shelf-page chants-page">
-      <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+      <ShelfIntro pose="book" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
       {CHANT_GROUPS.map((g) => (

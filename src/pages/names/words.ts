@@ -6,7 +6,7 @@ const EN: NamesWords = {
   title: 'Lucky numbers',
   intro: 'Thai belief gives every digit a planet, and how that planet stands for you depends on the weekday you were born. Check a phone number, a car plate, a house number or a bank account here.',
   notice: 'For fun and for belief. A number has never been shown to change anyone’s luck.',
-  cowAlt: 'The cow, ready to count the digits',
+  cowAlt: 'The cow, holding up a plate with the number 999',
   birthDay: 'Born on',
   bornOn: (day) => `Born on ${day}`,
   fromPerson: (name, day) => `${name}: ${day} (from the birth details)`,

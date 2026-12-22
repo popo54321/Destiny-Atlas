@@ -88,7 +88,7 @@ export default function HousePage({ go }: TabProps) {
   const tips = filterTips(all, tradition, shownTopic)
   return (
     <div className="shelf-page house-page">
-      <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+      <ShelfIntro pose="house" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>
           {w.intro}
           {(['indian', 'japanese'] as const).filter((x) => traditions.includes(x)).map((x) => ` ${w.introMore[x]}`)}
@@ -110,7 +110,7 @@ export default function HousePage({ go }: TabProps) {
           <Picker label={w.topic} options={topics.map((id) => ({ id, label: w.topics[id] }))} value={shownTopic} onChange={setTopic} />
         </div>
       </ShelfAdjust>
-      <ShelfList pose="greet" total={all.length} shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
+      <ShelfList pose="house" total={all.length} shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
         {tips.map((x) => (
           <ShelfCard key={x.id} title={t(x.names)} sub={`${w.traditions[x.tradition]} · ${w.topics[x.topic]}`} text={t(x.summary)} tags={[]} onOpen={() => show(x.id)} />
         ))}

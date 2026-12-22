@@ -11,6 +11,10 @@ describe('the Holy Moo cow', () => {
       if (pose !== 'greet') expect(svg).not.toBe(greet)
     }
   })
+  it('draws no two poses alike', () => {
+    const drawn = (['greet', 'bracelet', 'wai', 'dream', 'lizard', 'number', 'house', 'compass', 'lantern', 'lotus', 'book', 'stars'] as const).map((pose) => renderToStaticMarkup(<Cow pose={pose} />).replace(/data-pose="\w+"/, ''))
+    expect(new Set(drawn).size).toBe(drawn.length)
+  })
   it('is decoration unless it has a title', () => {
     expect(renderToStaticMarkup(<Cow />)).toContain('aria-hidden="true"')
     const named = renderToStaticMarkup(<Cow title="Hello" />)

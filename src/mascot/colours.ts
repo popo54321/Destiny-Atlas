@@ -12,4 +12,7 @@ export const COW = {
   haloLight: '#f8dc7c',
   hoof: '#5a4646',
   leafLight: '#7cc68f',
+  berry: '#a3325f',
+  roof: '#e0504a',
+  roofDeep: '#a8302c',
 } as const

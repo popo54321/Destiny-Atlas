@@ -138,7 +138,7 @@ export default function VowsPage({ go }: TabProps) {
     )
   return (
     <div className="shelf-page vows-page">
-      <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+      <ShelfIntro pose="book" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
       {(people.length > 1 || person.form.name.trim()) && <h3 className="vow-whose">{w.whose(personLabel(person, people.indexOf(person), lang))}</h3>}
