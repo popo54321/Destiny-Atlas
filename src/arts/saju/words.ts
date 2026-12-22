@@ -272,7 +272,7 @@ export const EN: SajuWords = {
       const names = (es: Element[]) => list(es.map((e) => `${ELEMENT_PLAIN[e].word} energy (${ELEMENT_PLAIN[e].gist})`))
       const good = y.good.length ? ` ${v === 'challenging' ? 'What still helps' : 'What helps'} is ${names(y.good)}, which balances you.` : ''
       const areas = y.clash.length ? list(y.clash.map((k) => AREA_PLAIN[k])) : ''
-      const bad = y.bad.length ? ` The hard part is ${names(y.bad)}, which works against you${areas ? `, and friction with ${areas}` : ''}.` : areas ? ` The hard part is friction with ${areas}.` : ''
+      const bad = y.bad.length ? ` The hard part is ${names(y.bad)}, which ${y.bad.length > 1 ? 'work' : 'works'} against you${areas && y.bad.length < 2 ? `, and friction with ${areas}` : ''}.` : areas ? ` The hard part is friction with ${areas}.` : ''
       return `Overall it looks ${VERDICT_PLAIN[v]}, ${YEAR_TIP[v]}${good}${bad}`
     },
     plainSamjae: `It is also one of your three careful years in Korean folk belief. Take extra care with risky deals, contracts and travel, but there is no need to fear it.`,

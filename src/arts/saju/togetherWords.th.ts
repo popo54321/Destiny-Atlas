@@ -3,14 +3,19 @@
 import type { SajuTogetherWords } from './togetherWords.ts'
 import { elKo } from './korean.ts'
 import { TH as SJ } from './words.th.ts'
+import { STEM_INFO, type Element } from '../../core/ganzhi/index.ts'
+
+const EL: Record<Element, string> = { Wood: 'ไม้', Fire: 'ไฟ', Earth: 'ดิน', Metal: 'ทอง', Water: 'น้ำ' }
 
 export const SAJU_TOGETHER_TH: SajuTogetherWords = {
-  day: '일주 เสาวัน',
-  strength: '신강/신약 กำลังของดวง',
-  useful: '용신 ธาตุที่เป็นคุณ',
-  usefulValue: (o) => `${elKo(o.yongsin)} ได้จาก ${o.method}, 희신 ${elKo(o.huisin)}, 기신 ${elKo(o.gisin)}`,
-  luck: '대운 วัยจรตอนนี้',
-  luckValue: (o) => `${o.gz} ปี ${o.start} ถึง ${o.end}: ${SJ.verdictKo[o.verdict]}`,
-  samjae: '삼재 สามภัย',
-  samjaeValue: (a, b) => `ปี ${a} ถึง ${b}`,
+  day: 'ธาตุประจำวันเกิด (일주)',
+  dayValue: (s, gz) => `ธาตุ${EL[STEM_INFO[s].element]}${STEM_INFO[s].polarity === 'Yang' ? 'หยาง' : 'หยิน'} (${gz})`,
+  strength: 'ธาตุประจำตัวแข็งแค่ไหน (신강/신약)',
+  strengthValue: (l, ko) => `${{ 'Very strong': 'แข็งมาก', Strong: 'แข็ง', Balanced: 'พอดี', Weak: 'อ่อน', 'Very weak': 'อ่อนมาก' }[l]} (${ko})`,
+  useful: 'ธาตุที่ช่วยคุณ (용신)',
+  usefulValue: (o) => `${EL[o.yongsin]} รองลงมาคือ${EL[o.huisin]} ส่วน${EL[o.gisin]}กับ${EL[o.gusin]}ใช้แต่น้อย (용신 ${elKo(o.yongsin)} จาก ${o.method})`,
+  luck: 'ช่วงสิบปีนี้ (대운)',
+  luckValue: (o) => `ปี ${o.start + 543} ถึง ${o.end + 543}: ${SJ.verdictPlain[o.verdict]} (${o.gz})`,
+  samjae: 'สามปีที่ต้องระวัง (삼재)',
+  samjaeValue: (a, b) => `ปี ${a + 543} ถึง ${b + 543}`,
 }

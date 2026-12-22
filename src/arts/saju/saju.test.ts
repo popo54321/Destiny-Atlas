@@ -190,7 +190,7 @@ describe('what the year text and the calendar say', () => {
     const next = (lang: 'en' | 'th') => sajuReading(c, new Date(2026, 11, 22), lang).sections.find((s) => s.id === 'nextyear')!
     expect(next('en').paragraphs.join(' ')).toContain('구신')
     expect(next('en').plain!.join(' ')).toContain('The hard part is earth energy (stability, routine and keeping promises), which works against you')
-    expect(next('th').plain!.join(' ')).toContain('ส่วนที่หนักคือพลังธาตุดิน')
+    expect(next('th').plain!.join(' ')).toContain('ที่ต้องระวังคือพลังธาตุดิน')
     expect(next('th').paragraphs[0]).toContain('ปีมะแม (양띠')
   })
   it('has the public holidays of the year shown', () => {

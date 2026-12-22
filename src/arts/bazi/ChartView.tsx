@@ -35,6 +35,8 @@ function RowHead({ label }: { label: [string, string] }) {
 }
 
 export default function ChartView({ chart, currentYear }: { chart: ChartResult; currentYear: number }) {
+  const [today] = useState(() => new Date())
+  const nowIdx = stretchIndex(chart.luck, today)
   // Traditional layout reads right to left: Hour, Day, Month, Year.
   const cols = [...chart.pillars].reverse()
   const dm = chart.dayMaster
@@ -223,7 +225,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
           )}
           <div className="luck">
             {chart.luck.pillars.map((l, i) => {
-              const now = currentYear > 0 && i === stretchIndex(chart.luck, new Date())
+              const now = currentYear > 0 && i === nowIdx
               return (
                 <div
                   key={l.index}
@@ -252,7 +254,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             {ui.periodTapHelp}
           </p>
           {(() => {
-            const idx = picked ?? stretchIndex(chart.luck, new Date())
+            const idx = picked ?? nowIdx
             const l = chart.luck.pillars[idx]
             if (!l) return null
             const years = flowYears(l.startYear, l.endYear, chart.input.date.year, simple, a.strength)

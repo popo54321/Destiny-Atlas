@@ -758,7 +758,7 @@ export const TH: SajuWords = {
     plain2: (v, y) => {
       const good = y.good.length ? ` ${v === 'challenging' ? 'ที่ยังพอช่วยได้คือ' : 'ตัวช่วยของปีนี้คือ'}${list(y.good.map(energy))} ซึ่งช่วยปรับสมดุลให้คุณ` : ''
       const areas = y.clash.length ? list(y.clash.map((k) => AREA_PLAIN[k])) : ''
-      const bad = y.bad.length ? ` ส่วนที่หนักคือ${list(y.bad.map(energy))} ซึ่งไม่ถูกกับดวงคุณ${areas ? ` แถมปีนี้ยังชนกับเรื่อง${areas}` : ''}` : areas ? ` ส่วนที่หนักคือปีนี้ชนกับเรื่อง${areas}` : ''
+      const bad = y.bad.length ? ` ที่ต้องระวังคือ${list(y.bad.map(energy))} ซึ่งไม่ถูกกับดวงคุณ${areas ? ` และปีนี้ยังชนกับเรื่อง${areas}` : ''}` : areas ? ` ที่ต้องระวังคือปีนี้ชนกับเรื่อง${areas}` : ''
       return `โดยรวมดู${VERDICT_PLAIN[v]} ${YEAR_TIP[v]}${good}${bad}`
     },
     plainSamjae: 'ตามความเชื่อพื้นบ้านเกาหลี ปีดังกล่าวยังเป็นหนึ่งในสามปีที่ต้องระวังของคุณ ระวังดีลเสี่ยง สัญญา และการเดินทางเป็นพิเศษ แต่ไม่ต้องกลัว',

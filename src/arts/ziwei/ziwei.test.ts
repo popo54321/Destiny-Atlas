@@ -5,6 +5,7 @@ import { findPatterns } from './patterns.ts'
 import { ziweiReading, ziweiText } from './reading.ts'
 import { buildZiwei, starPos, ziweiChart, type ZiweiChart } from './chart.ts'
 import { ziweiPos } from './stars.ts'
+import { brightMark, brightWord, ZIWEI_VIEW } from './plainView.ts'
 import { flowDay, flowMonth, monthPalace, periodFor } from './flow.ts'
 
 const at = (c: ZiweiChart, star: string) => BRANCHES[starPos(c, star)]
@@ -185,5 +186,31 @@ describe('views', () => {
     expect(html).toContain('命宮')
     expect(renderToString(createElement(ZiweiView, { chart: computeChart({ ...base, time: null }) }))).toContain('needs the birth time')
     expect(renderToString(createElement(ZiweiCalendar))).toContain('Zi Wei calendar')
+  })
+})
+
+describe('harsh stars and what 七殺 faces', () => {
+  // 紫微斗數全書: "火星鈴星入廟加吉無刑，陷地刑剋": a harsh star at home behaves, a fallen one does harm.
+  it('marks a harsh star as well behaved or harsh, never as strong or weak', () => {
+    expect([brightMark('廟', true), brightMark('陷', true)]).toEqual(['✓', '!'])
+    expect([brightMark('廟'), brightMark('陷')]).toEqual(['▲', '▼'])
+    expect(brightWord({ name: '火星', kind: 'malefic', brightness: '廟' }, ZIWEI_VIEW.en)).toBe('well behaved')
+    expect(brightWord({ name: '紫微', kind: 'main', brightness: '廟' }, ZIWEI_VIEW.en)).toBe('at its best')
+    const text = ziweiReading(po, today).sections.flatMap((x) => [...x.paragraphs, ...(x.bullets ?? [])]).join(' ')
+    const fallen = po.palaces.flatMap((p) => p.stars).filter((x) => x.kind === 'malefic' && (x.brightness === '陷' || x.brightness === '不'))
+    expect(fallen.length).toBeGreaterThan(0)
+    expect(text).toContain('at its harshest here, so take care')
+  })
+  it('names the stars that really face 七殺', () => {
+    let seen = 0
+    for (let i = 0; i < 1200 && seen < 40; i++) {
+      const c = buildZiwei({ yearStem: '甲', yearBranch: '子', lunarMonth: 1 + (i % 12), isLeap: false, lunarDay: 1 + (i % 30), hourBranch: BRANCHES[(i * 7) % 12], gender: 'male', lunarYear: 1984 })
+      const p = findPatterns(c).find((x) => x.id === 'qisha-chaodou')
+      if (!p) continue
+      seen++
+      const facing = c.palaces[(c.ming + 6) % 12].stars.map((x) => x.name)
+      for (const star of p.text.match(/facing (\S+) and (\S+)\./)!.slice(1)) expect(facing, `${BRANCHES[c.ming]} ${star}`).toContain(star)
+    }
+    expect(seen).toBeGreaterThan(5)
   })
 })

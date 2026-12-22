@@ -302,7 +302,7 @@ export const TH: WesternWords = {
   plainForce: PLAIN_FORCE,
 
   headline: (o) => `${list([`ดาวอาทิตย์ใน${SIGN[o.sun]}`, `ดาวจันทร์ใน${o.moon.map((s) => SIGN[s]).join('หรือ')}`, ...(o.asc ? [`ลัคนา${SIGN[o.asc]}`] : [])])} ธาตุที่เด่นที่สุดคือธาตุ${ELEMENT[o.element]}`,
-  plainHeadline: (o) => `ลึก ๆ แล้วคุณเป็นคน${kw(o.sun)} (ราศีเกิดของคุณคือ${SIGN[o.sun]}) ${o.moon.length === 1 ? `เวลาจะสบายใจ ${PLAIN_MOON_NEED[o.moon[0]]} และ` : ''}ในตัวคุณมี${PLAIN_ELEMENT[o.element].streak}อยู่มาก`,
+  plainHeadline: (o) => `ลึกๆ แล้วคุณเป็นคน${kw(o.sun)} (ราศีเกิดของคุณคือ${SIGN[o.sun]}) ${o.moon.length === 1 ? `เวลาจะสบายใจ ${PLAIN_MOON_NEED[o.moon[0]]} และ` : ''}ในตัวคุณมี${PLAIN_ELEMENT[o.element].streak}อยู่มาก`,
   core: {
     title: 'สามตำแหน่งหลักของคุณ',
     native: '☉ ☽ ↑',
@@ -319,7 +319,7 @@ export const TH: WesternWords = {
     plainTitle: 'ตัวตนลึก ๆ ของคุณ',
     plainSun: (s) => `ราศีเกิดของคุณคือ${SIGN[s]} ${SIGN_TEXT[s].profile} ที่ต้องระวังคือ${SIGN_TEXT[s].shadow}`,
     plainMoon: ([s, other], timeKnown) =>
-      other ? `ลึก ๆ ข้างในเป็นได้สองแบบ แบบแรก${PLAIN_MOON_NEED[s]} แบบที่สอง${PLAIN_MOON_NEED[other]} ถ้ารู้เวลาเกิดจะบอกได้ว่าแบบไหนคือคุณ` : `ลึก ๆ ข้างใน${PLAIN_MOON_NEED[s]} เวลาเครียดอาจเผลอไปทาง${SIGN_TEXT[s].shadow}${!timeKnown ? ' ข้อนี้ใช้ได้แม้ไม่รู้เวลาเกิด' : ''}`,
+      other ? `ลึกๆ ข้างในเป็นได้สองแบบ แบบแรก${PLAIN_MOON_NEED[s]} แบบที่สอง${PLAIN_MOON_NEED[other]} ถ้ารู้เวลาเกิดจะบอกได้ว่าแบบไหนคือคุณ` : `ลึกๆ ข้างใน${PLAIN_MOON_NEED[s]} เวลาเครียดอาจเผลอไปทาง${SIGN_TEXT[s].shadow}${!timeKnown ? ' ข้อนี้ใช้ได้แม้ไม่รู้เวลาเกิด' : ''}`,
     plainAsc: (a, phase) => `${a ? `คนที่เพิ่งเจอคุณครั้งแรกจะเห็นคนที่${kw(a)}` : 'ใส่เวลาและสถานที่เกิดให้ครบ จะได้รู้ว่าคนอื่นเห็นคุณแบบไหน'} ${PLAIN_PHASE[phase] ?? ''}`.trim(),
   },
   planets: {
