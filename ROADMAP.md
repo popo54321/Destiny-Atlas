@@ -18,7 +18,7 @@ Po moved the work from Claude Duet to Claude Code. This part is the one place to
 |---|---|---|---|---|
 | 1 | J47: the design problems the newcomer read found | Listed, not started | none yet | `docs/clarity-check.md` |
 | 2 | J54: the last check of the live app | Not started | none | `docs/last-check.md` |
-| 3 | J50 to J52: the rest of the world's arts, going west | J50 (the research) is done (#189). Next is J51: Po picks. Building waits for that and for jobs 1 and 2 | none | `docs/world-2026/README.md`, then `docs/world-expansion.md` |
+| 3 | J50 to J52: the rest of the world's arts, going west | Research done (#189) and Po has picked. Expert teams are writing the rules for J55 to J61; building waits for jobs 1 and 2 | `claude/happy-goldberg-437z5u` | `docs/world-expansion.md`, then `docs/world-2026/README.md` |
 
 **Po's decisions on 22 December 2026, in Po's words:**
 
@@ -95,10 +95,17 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Done (#183) |
 | J49 | What to see: mix any traditions and single arts | `main` | Nothing | Done (#174) |
 | J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | Nothing (Po, 22 December 2026: research can start before the building) | Done (#189) |
-| J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 (done) | Waiting for Po's picks from [the summary](docs/world-2026/README.md) |
-| J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
+| J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 (done) | Done, 22 December 2026: the first group in [the summary](docs/world-2026/README.md) |
+| J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 (done) | Taken, 22 December 2026: expert research only. Building is J55 to J61 |
 | J53 | The year setting: พ.ศ. or ค.ศ., apart from the language, with AD and BE in English | `main` | J48 (done) | Done (#186) |
 | J54 | The last check of the live app, on every page, phone and computer (steps in [docs/last-check.md](docs/last-check.md)) | `main` | J46 and J47 | Waiting for those |
+| J55 | World expansion: Northern Thai วันเสีย in Thai Good days | `main` | J47, J54 and the expert research (J52) | Waiting for those |
+| J56 | World expansion: the year lord, day and night charts and the Lot of Spirit in Western astrology | `main` | J47, J54 and the expert research (J52) | Waiting for those |
+| J57 | World expansion: Burmese Mahabote, a full art, and the new culture groups it needs | `main` | J47, J54 and the expert research (J52) | Waiting for those |
+| J58 | World expansion: Tibetan elements, a full art, with the Mongolian seat of the year | `main` | J47, J54 and the expert research (J52) | Waiting for those |
+| J59 | World expansion: Java and Bali day counts, one full art | `main` | J47, J54 and the expert research (J52) | Waiting for those |
+| J60 | World expansion: the medieval moon book, with the Lithuanian moon, Hesiod and the unlucky dates | `main` | J47, J54 and the expert research (J52) | Waiting for those |
+| J61 | World expansion: the larger Maya day count | `main` | J47, J54 and the expert research (J52) | Waiting for those |
 
 **World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs. Po has since decided that arts where something is drawn or cast (tarot, runes) stay out, as do arts that judge a person's name, and that English years are AD, never CE (22 December 2026, #182).
 
@@ -317,8 +324,10 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 22 December 2026 (#188), Po asked that no icon is used twice, then that every topic gets a cow, not only some. All eleven sections on the home page now show the Holy Moo cow, each holding something of its own (sun and moon, bracelet, lantern, number plate, little house, compass, lotus, prayer book and so on), and the same cow is at the top of the section's own pages. Charms and Chants no longer share 📿 in the menus, and Year ahead's icon no longer looks like Calendar's. A test fails if two sections or two menu icons match.
 - 22 December 2026, Po: the research for the world expansion (J50) can start now, split among several agents, "since we just doing the research first before we build". One researcher per region is working, and reports go to `docs/world-2026/`. The app itself has not changed.
 - 22 December 2026 (#190): J46 is done. Every page in English and Thai has been read and rewritten as if by someone who knows none of the arts: about 1,300 lines. A second set of readers then compared every changed line with the old one, put back lost meaning and took out facts no source supports. In the saved example readings only the wording changed, not dates, times or scores. The buttons on Birth details are now "Save people to a file" and "Open people from a file".
+- 22 December 2026 (#191): a fault a user reported. On a computer, Today's left column covered the list of people opened from the menu, and a greyed-out box on the export page showed through the "What to see" panel (Po found that one). Whichever column has a panel open now goes on top (`src/app/wide.css`).
 - 22 December 2026 (#189): J50 is done. Seven regions were researched, the sources of the proposed arts were opened again and their examples reworked, and a culture check covered everything. Three full arts came through: Burmese Mahabote, Tibetan elements, and Java and Bali together. The list, the suggested order and the questions for Po are in `docs/world-2026/README.md`. Notes only; the app has not changed.
-- Left: J47 and J54, and for the world expansion J51 (Po's picks) and then J52.
+- 22 December 2026, Po approved the first group of new arts as recommended (J51 done) and asked for as many experts per art as possible, to work out each art's rules and where it goes in the app. Po works alone, so no outside readers will check the texts. The experts do research only for now: building waits until the work already running (J47, then J54) is finished. The new jobs are J55 to J61.
+- Left: J47 and J54, then the seven new arts and additions, J55 to J61.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.

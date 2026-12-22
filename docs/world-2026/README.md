@@ -1,6 +1,6 @@
 # World expansion, stage 1: what the research found
 
-Written 22 December 2026 for job J50. Seven researchers each took one region, four checkers reopened the sources and worked the examples again, and one more checked culture and respect. This page puts their results together. **Nothing has been built, and nothing will be until Po picks (J51).**
+Written 22 December 2026 for job J50. Seven researchers each took one region, four checkers reopened the sources and worked the examples again, and one more checked culture and respect. This page puts their results together. Po approved the first group on 22 December 2026, along with the recommendations under "Questions for Po". Nothing has been built yet.
 
 Where a regional report and a check disagree, **the check is right**. The corrections are listed in the check files. Apart from two in the Middle East report, they have not been copied into the reports, so read both before building.
 
@@ -75,7 +75,7 @@ Entries for Festivals, Charms, Signs, Dreams, Places to pray and the unlucky age
 - The Zoroastrian thirty days need a Zoroastrian reader.
 - Vintana needs a Malagasy reader, a fuller birth text, and Po's choice between two ways of counting the year. The two give the same birth sign on only about 7% of dates.
 
-## Questions for Po
+## Questions for Po (answered 22 December 2026: as recommended, with no outside readers)
 
 1. **Which arts, and in what order?** The first group above is the recommendation.
 2. **May an art go in if many followers of the local religion object to it?** The culture check suggests a test. A people's custom that some of them dislike can be shown with both views. An art that speaks in the name of God, a prophet or an Imam is left alone. By that test the Shia thirty days and the lunar mansions stay out, and a few Turkish weekday customs can go in Signs.

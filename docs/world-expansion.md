@@ -26,8 +26,8 @@ Update this table in every pull request that belongs to the expansion.
 | Stage | What | Status |
 |---|---|---|
 | 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
-| 2 | Po picks the arts and the order from the list (J51) | Waiting for Po's answer |
-| 3 | For each art: expert team, build, test, publish (J52, then one new job per art) | Waiting for stage 2 |
+| 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J55 to J61 |
+| 3 | For each art: expert team, build, test, publish (J52, then J55 to J61) | Expert research under way. Building waits for J47 and J54 |
 
 ## Already decided by Po
 
@@ -36,11 +36,13 @@ Update this table in every pull request that belongs to the expansion.
 - **Years in English are AD and BC, never CE and BCE.** Po, 22 December 2026: "Since we all about spiritual and believe I don't think using CE is appropriate it is too academic." Reports and app text both follow this. Many sources use CE, so change it when you write.
 - **No herbs, remedies or healing recipes.** Scrapped on 17 December 2026: "I want it to be 100% สายมู".
 
-## Question for Po
-
-Ask this when stage 1 is reported, unless Po has already answered. Write the answer above with the date.
-
-- **Arts that many followers of the local religion object to**, such as the Arabic lunar mansions. The audit said to leave these out (`docs/audit-2026-12/whole-app.md`). It was written before Po asked for the whole globe, so put the question to Po again with what the research found.
+- **The first group is approved** (22 December 2026, "Approve as you say"): northern Thai วันเสีย, the year lord in Western astrology, Burmese Mahabote, Tibetan elements, Java and Bali, the medieval moon book, and the larger Maya day count. The recommendations in `docs/world-2026/README.md` went with it:
+  - Arts that speak in the name of God, a prophet or an Imam stay out, so no Shia thirty days and no lunar mansions. A few Turkish weekday customs can go in Signs.
+  - The Akan birth weekday may be built later, with the traits only and no name given to the person.
+  - Saints' name days get one festival entry. Naples dream numbers get one note. Adinkra signs stay out.
+- **No outside readers.** Po, the same day: "this is just me alone, we don't have any expert reader help checking on this." So the experts are sub-agents, and nobody is to be contacted. The Zoroastrian thirty days and Malagasy vintana, which the culture check would only pass with a reader from the culture, stay on hold. Every new art's page says in plain words where its rules come from.
+- **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
+- **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J47 and J54 are done.
 
 ## What the app has now
 
