@@ -1062,3 +1062,86 @@ A 10-year export with every art and Good days used to run in the page, one step 
 **Limits.** Climate and helper thresholds (10%, 30%) are the app's own choice; schools differ. Thai Bazi and Saju readings still print Western years in ranges (J48).
 
 **Golden files.** 30 files under `src/golden/__snapshots__` and `src/reading/__snapshots__` need `-u` after merging.
+
+## Dream choices, the diary and after a bad dream (J32, added 22 December 2026)
+
+**How it is built.** The data is in `src/sections/dreams/`: `choices/` (`DREAM_CHOICES`, by dream id), `countries.ts` (`COUNTRY_READINGS`), `after.ts` (`BAD_DREAM_CUSTOMS`, and `THAI_UNDO`, the Thai way to undo one particular dream). The page is `src/pages/dreams/DreamsPage.tsx`, with a stack of screens over the list (a dream, `Diary.tsx`, `AfterBadDream.tsx`); Android's back button closes the newest. `books.tsx` orders every tradition by "What to see". Islam and Judaism have no culture of their own there, so with a culture chosen they fold under "What other traditions say".
+
+**The diary.** `src/people/dreamDiary.ts`, storage key `bazi.dreamDiary.v1`. An entry is a person's id, a date, the text and the linked dream ids. `exportPeople` adds it to the people file as `dreamDiary`; the file's version stays 1, so old files load and an older app ignores the field. The key holds `{ entries, drafts }`: what someone is typing is kept as their draft at every change, so switching tabs or closing the app loses nothing; the draft comes back when they open the diary, and goes on Save or Cancel. Drafts are never in the people file. Merging keeps the later change of the same entry. Replacing with an old file that has no diary leaves the diary of the people who are still there. Removing a person removes their diary.
+
+**Rules.**
+- The diary's text never leaves the device except in the file people save themselves. The dreams it offers to link come from the page's own search. A test fails if any other file starts to read the diary, or if its files hold a web address or a network call. Do not feed it to a reading.
+- Words about harm show the helplines in the form and under the saved entry, with no dreams offered (`careInDiary` in `near.ts`: the search box's words and a few more, such as "hits me").
+- Give a dream a choice only where an opened source says something different about it. A Chinese choice carries the book's own line, copied exactly. Leave out lines on wives' faithfulness and on death.
+- Say "customs and beliefs" once on the bad dream page, and nothing that frightens.
+
+**Sources.** The Duke of Zhou's book (Wikisource), Miller (Gutenberg), Thai news pages, the Agni Purana chapter 229, The Korea Herald, JoongAng, Kyunghyang, quran.com 12, Sahih Muslim, 千金要方 81, Hanabe Hideo 2012, Kentucky Superstitions 1920, HSE (Ireland). The Jewish custom and the Japanese first dream of the year rest on Wikipedia.
+
+**Limits.** The diary is not locked: anyone who can open the device can read it, and the page says so. When storage is full the page says the entry was not kept. No Japanese folklore source could be opened for the everyday meanings (snake, teeth, fire), so Japan has only the first dream of the year and the bad dream customs.
+
+**Tests.** `src/sections/dreams/more.test.ts`, `src/people/dreamDiary.test.ts`, `src/pages/dreams/suggest.test.ts`, "more from a dream (J32)" in `src/pages/shelf/shelf.test.tsx`.
+
+## The bracelet maker, rebuilt (J33, added 22 December 2026)
+
+- **Rules** in `src/sections/charms/braceletRules.ts`: `BIRTH_STONES` (planet 1 to 8, 8 is Wednesday night), `PRECIOUS` and `SOFT` with their stand-ins, `clash()` (the five barred pairs, by planet, applied to the stand-ins too). Sources are in the same file: Navratan (a gem seller) for stand-ins, The Daily Jagran for pairs, Shopee and Lazada for birth weekdays, KTC for grey and black.
+- **Picking** in `src/pages/charms/bracelet.ts`: `pickStones(stones, palette, wish, { birth, indian })`. Order: birth stone (only when Thai is in the choice of what to see, and no other chosen art avoids its colour; the card says when it is skipped), a stone in the wish's own colour, then the best of the rest. `alternatives` and `withSwaps` follow the same rules. `indian` turns the barred pairs on only when Indian is in the choice.
+- **Colours**: 'grey' is now a `StoneColour`. A Thai grey to avoid also avoids black, and a stone that can be grey (smoky quartz) is out whole. A wish colour now counts double, as the rule said (it counted three times).
+- **Ring**: the main stone on every other bead.
+- **Wrist**: `WristWay.only` marks a rule that is not for bracelets in general (Chinese: money; Indian: the red thread, so none). `wristWay()` picks; `onlyNote` is shown when nothing fits.
+- **Choices** live in `CharmsPage` (`makerChoices.ts`), not in storage. Swaps are keyed by person, what to see and purpose. Going back also restores the scroll position.
+- **Notice**: one belief notice on the page; the "no scientific proof" sentence is gone from all 34 stones.
+- **Limits**: garnet counts as the Sun's in red and Rahu's in orange; clear quartz for diamond is a colour match, no source calls it a planet's stand-in. No picture to save or share, no pixiu or master bead.
+- **Tests**: `src/pages/charms/bracelet.test.ts`, `src/pages/shelf/shelf.test.tsx`, `src/sections/content.test.ts`.
+
+## Charm finder (J34, added 22 December 2026)
+
+- **Data**: `src/sections/charms/charmList.ts` gathers `charmsThai.ts`, `charmsEastAsia.ts` and `charmsIndiaWest.ts`; the shape is in `charmTypes.ts`, the sources and shared lines in `charmSources.ts`, the buying guide in `buySafely.ts`. Never change an id.
+- **Page**: `CharmsPage` has three switches (Charms, Stones, Make a bracelet) and opens on Charms. `CharmFinder.tsx` holds the list, one charm's page and the guide; `finder.ts` the filters. The tradition uses J22's `useCultureFilter` and `LensNote`, one filter for charms and one for stones; `CharmsPage` holds both, so opening an entry keeps them.
+- **Merged with J22** (`integ2`): the finder's own filter is gone. Label "ตำราไหน" on both shelves; the shared line above filtered lists says "ตำรา" instead of "สาย" on every page that shows it. All six traditions have charms. No stone is Japanese or Korean, so there the stones shelf says so and shows them all.
+- **Rules**: `temple: true` means เช่า/บูชา, never ซื้อ/ขาย (a test checks); `goodDay` opens Good days on "consecrate"; safety notes have the care tone. No chants are quoted. No penalty figures: the sources disagree. Nothing about binding another person's heart. Empty `taboos` means no source gives any, and the part is hidden.
+- **Sources**: every link was opened on 21 or 22 December 2026. Many are shop blogs or Wikipedia, because temples and museums publish little on daily use. Some practical care lines (keep it dry, dust it, fix it firmly) are common sense, not custom.
+- **Limits**: Turkish, North African and Middle Eastern charms sit under Western, because the app has no other tradition for them; each says where it comes from.
+- **Tests**: `src/pages/charms/finder.test.tsx`, `src/sections/content.test.ts`.
+- **Thai cultural check** (`thai/check-j33.md`): all rows applied. Custom without an opened source: who ties sai sin for a woman (laid in her hand or tied by someone else, as monks don't touch women). Four pages opened about sai sin say nothing on it.
+
+## Chants and vows (J35, added 22 December 2026)
+
+**Where.** Section `src/sections/chants/` (id `chants`), two tabs under More: `#chants` (`src/pages/chants/ChantsPage.tsx`) and `#vows` (`VowsPage.tsx`). `src/pages/chants/handoff.ts` opens one chant (`openChant`) or begins a vow with the place filled in (`openVow`), in memory only.
+
+**The chants.** `everyday.ts`, `protect.ts` and `gods.ts` hold the data, `data.ts` joins it and says which chants go with a place (`chantsForPlace`: the place's own, or นะโม and อิติปิโส at a Thai Buddhist temple with none). `text` is Thai letters, one breath to a line; the meanings are our own words. No text is kept twice: the Namo lives in `everyday.ts` (Your birthday reads it), the Ganesha, Lakshmi and Uma lines that Places to pray quotes are in `lines.ts`, and Rahu's short prayer, his moon verse and the bad-dream chant are read from `birthday.ts`. The test guards this.
+
+**The sound.** `sound.ts` works out the English letters from the Thai spelling, as Pali chants write every vowel. The test holds it to all the prayers of Your birthday. Chinese and Indian words carry their own `sound`. Thai readers don't see sounds.
+
+**Text size.** `chantSize.ts`, key `bazi.chantSize.v1`: medium, large (the start), larger, largest; `ChantText.tsx` draws every chant, on Your birthday too. A line breaks at the spaces between words when it can.
+
+**Sources.** `sources.ts`. Each part was checked letter by letter (spaces aside) against a saved copy of a page: พาหุง and มหาการุณิโก from TruePlookpanya, where the news pages carry slips; the full ชินบัญชร from Thai PBS (its Thai translation is a publisher's, so it is not copied). Books differ on a few words.
+
+**Left out.** ไอ้ไข่, หลวงปู่ทวด and พญานาค are links only: no old source or known author found. พระพรหม's long prayer: copies differ and none explains it. พระราหู's สุริยะบัพพา and จันทบัพพา: no page gives a meaning. No chant yet for พระวิษณุ, หลวงพ่อโสธร, กรมหลวงชุมพร or the gods outside Thailand.
+
+**The vows.** `src/people/vows.ts`, key `bazi.vows.v1`: one list, each vow under its person's id. The people file has a new `vows` part; the file's version stays 1, and an older app ignores the part. On loading, the newer copy of a vow wins, a file with no vows takes none away, and a vow whose person isn't there is left out. A vow deleted here comes back if an older file that has it is loaded. Removing a person removes their vows, and the question before it says so. `VowsDue.tsx` on Today shows at most three of the chosen person's open vows, from 7 days before the day and after it has passed, and draws nothing otherwise. The words never speak of bad luck for a late vow (a test checks). Reminders on the phone are J40.
+
+**Tests.** `src/sections/chants/chants.test.ts`, `src/people/vows.test.ts`, `src/pages/chants/chantsPages.test.tsx`. `npm run contrast` now visits both pages.
+
+## Your rooms on the plan (J42, added 22 December 2026)
+
+**What is saved.** `Home` in `src/arts/flyingstars/home.ts` has three new optional fields, under the same key (`bazi.flyingstars.homes.v1`): `rooms` (part of the home to a list of rooms), `kind: 'condo'` and `entrance` (degrees). A house has no `kind`, so older homes are read back unchanged. `cleanHome` drops only what it can't read in the new fields.
+
+**How it is built**
+- `rooms.ts` holds the rules: `toggleRoom`, `roomFacts` (what the chart, the year and the person's own directions say about each room), `twoFronts` (a condo's two readings), `VASTU` and `kimonView`. It has no words in it.
+- `roomWords.ts` and `roomWords.th.ts` hold the words. `RoomPlan.tsx` is the plan: choose a room, press a square, press again to take it off. All real buttons, nothing to drag, 44 px or more. `CondoFronts.tsx` shows the two readings and the renter's list.
+- The full reading gains `home-<id>-rooms` and `home-<id>-condo` only when the home has them. The AI export gains a line for each.
+- The compass page has House or Condo under Adjust, and saves a condo as one.
+- Lucky home has new tips in `indian.ts` and `japanese.ts` (`src/sections/house/`), and "Which side is the front of a condo?" under Chinese. `shownTraditions` in `src/pages/house/filters.ts` hides India and Japan unless the choice includes them.
+
+**Rules**
+- Doors, desks and living rooms want the money side, bedrooms the restful side. A toilet or storage can use up a weak part. A kitchen, toilet or storage in the middle needs the most care. Nothing is graded worse than "Needs a little care".
+- Every room gets something free to do. The year's note follows (五黃, 二黑, or no building work, until 4 February). Something metal comes last, as a custom, with "you don't have to buy anything".
+- The bed never points west (as on Lucky home), and the desk never faces the year's 太歲.
+- A condo's front is the balcony or largest window (Po's decision). What both readings share is said first. Where they differ, the page says to go by the balcony.
+- Vastu and Japanese notes always say the room can stay. Neither writes "demon gate"; 鬼門 is a small note.
+
+**Sources, all opened 22 December 2026** (links in `src/sections/house/sources.ts`). A condo's front: arger0204.pixnet.net (balcony), arielhsu.tw (building entrance), dongyiqi.com (own door), bowtie.com.hk (living room). They disagree, and the tip says so. Vastu: vastudharma.com, panchangvastu.com, vastushastra.in, aadityainterior.com (tenants). Japan: athome.co.jp, livable.co.jp, kasou-concierge.info, polaris-hs.jp, shikishima-town.com. Toilets and kitchens under good and bad stars: taoismandmanifest.com (2026 room by room); a bedroom, kitchen or toilet in the 五黃 part: masterdinghin.com (2027).
+
+**Limits.** Teachers disagree on toilets, so a toilet in a good part gets "some teachers say" and a clean-up tip. Vastu guides disagree on a south door or toilet, so those are "yours can stay", not a warning. The plan uses eight equal 45° parts for the Japanese sides too (some teachers use 60°). The plan sits on the Flying Stars card, so someone who sees only Indian or only Japanese arts reads the Lucky home tips instead. A room in two parts gets advice for each.
+
+**Tests.** `src/arts/flyingstars/rooms.test.ts`, `RoomPlan.test.tsx`, two in `src/pages/compass/compassPage.test.tsx`, and the Lucky home test in `src/sections/content.test.ts`.
