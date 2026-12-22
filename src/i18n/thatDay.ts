@@ -11,10 +11,13 @@ const say = (s: string): string =>
     .replace(/\btoday\b/g, 'that day')
     .replaceAll('วันนี้', 'วันนั้น')
 
-/** Every piece of text in `x` (a string, or a list or an object holding them) said about another day. */
-export function thatDay<T>(x: T): T {
-  if (typeof x === 'string') return say(x) as T
-  if (Array.isArray(x)) return x.map(thatDay) as T
-  if (x && Object.getPrototypeOf(x) === Object.prototype) return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, thatDay(v)])) as T
+/** Every piece of text in `x` (a string, or a list or an object holding them) put through `f`. */
+export function mapText<T>(x: T, f: (s: string) => string): T {
+  if (typeof x === 'string') return f(x) as T
+  if (Array.isArray(x)) return x.map((y) => mapText(y, f)) as T
+  if (x && Object.getPrototypeOf(x) === Object.prototype) return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, mapText(v, f)])) as T
   return x
 }
+
+/** What `x` says, said about another day. */
+export const thatDay = <T>(x: T): T => mapText(x, say)

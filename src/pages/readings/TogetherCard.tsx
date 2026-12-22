@@ -1,3 +1,4 @@
+import { yearsFor } from '../../i18n/yearText.ts'
 import type { GroupInfo } from '../../systems/groups.ts'
 import { tr, useLang, pick } from '../../i18n/lang.ts'
 import { GROUP_THEME, groupThemeStyle, themeStyle } from '../../systems/themes.ts'
@@ -13,8 +14,9 @@ const TAG: Record<NoteKind, { en: string; th: string }> = {
 /**
  * The answer card of a culture's readings (ROADMAP J20): each art's main results side by side. Where
  * the arts agree or differ folds up under it. `group` carries the culture's name in the reader's language (see groupText). */
-export default function TogetherCard({ group, together, onJump }: { group: GroupInfo; together: Together; onJump: (id: string) => void }) {
+export default function TogetherCard({ group, together: said, onJump }: { group: GroupInfo; together: Together; onJump: (id: string) => void }) {
   const [lang] = useLang()
+  const together = yearsFor(said, lang)
   const single = together.arts.length === 1
   return (
     <section className="card together art-theme" id={`together-${group.id}`} style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>

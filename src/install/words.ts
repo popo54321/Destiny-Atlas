@@ -1,6 +1,7 @@
 // The English words of the install button. The Thai is in words.th.ts.
 import type { InstallWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { yearIn } from '../i18n/years.ts'
 
 const EN: InstallWords = {
   installedAsAnApp: 'Installed as an app on this device. It works with no connection.',
@@ -32,8 +33,9 @@ const EN: InstallWords = {
   justUpdated: 'Holy Moo has just updated itself to the newest version.',
   downloadingUpdate: (percent) => `Downloading the new version: ${percent}%. It switches over by itself when the app is next opened or put away.`,
   newAndroidAppNeeded: 'This update needs the new Android app. Tap “Download for Android” below and install it over this one: your saved people stay.',
-  movingFromOldApp:
-    'Had the Android app before 17 December 2026? Your saved people stay in Chrome, not in the new app, so move them once: in the old app, go to Birth details and tap Download all, then install the new app and tap Load from file there.',
+  get movingFromOldApp() {
+    return `Had the Android app before 17 December ${yearIn(2026, 'en')}? Your saved people stay in Chrome, not in the new app, so move them once: in the old app, go to Birth details and tap Download all, then install the new app and tap Load from file there.`
+  },
   jumpToGetTheApp: 'Get the app for Android or iPhone',
 }
 

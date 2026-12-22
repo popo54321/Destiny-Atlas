@@ -7,7 +7,7 @@
 import type { Sign } from '../../astro/ephemeris.ts'
 import { POINT_GLYPH, SIGN_GLYPH } from '../../astro/ephemeris.ts'
 import { PLANET_HOUR_USE } from '../../calendar/gooddays/hourUse.ts'
-import { thaiList } from '../../i18n/thai.ts'
+import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import type { AspectFacts, Deg, Key, SignText, WesternWords } from './words.types.ts'
 
 const list = thaiList
@@ -431,7 +431,7 @@ export const TH: WesternWords = {
     prog: (o) =>
       `ตอนอายุ ${o.age} ดาวอาทิตย์โปรเกรสอยู่${SIGN[o.sun]} และดาวจันทร์โปรเกรสอยู่${SIGN[o.moon]} ดาวจันทร์โปรเกรสย้ายราศีราวทุกสองปีครึ่ง ช่วงที่อยู่${SIGN[o.moon]} คุณจะอยากเป็นคน${kw(o.moon)}`,
     saturnReturn: (ds) =>
-      `ดาวเสาร์จะกลับมาที่ตำแหน่งตอนเกิดราวเดือน${list(ds.map((d) => `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear() + 543}`))} แต่ละครั้งเป็นช่วงที่ต้องรับผิดชอบเรื่องใหญ่ขึ้น`,
+      `ดาวเสาร์จะกลับมาที่ตำแหน่งตอนเกิดราวเดือน${list(ds.map((d) => `${MONTHS[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`))} แต่ละครั้งเป็นช่วงที่ต้องรับผิดชอบเรื่องใหญ่ขึ้น`,
     bullet: (a) =>
       `${POINT[a.a as Key]}จร ${a.glyph} ${POINT[a.b as Key]}ของคุณ (${TH.aspectName[a.name as keyof typeof TH.aspectName]} ${a.applying ? 'กำลังเข้า' : 'กำลังคลาย'}) ${POINT[a.a as Key]}ซึ่งดูแลเรื่อง${role(a.a)} ${TRANSIT[a.name](role(a.b))}`,
     noTransit: 'ตอนนี้ไม่มีดาวเคลื่อนช้าดวงไหนทำมุมตรงกับดวงของคุณ ช่วงนี้จึงค่อนข้างราบเรียบ',

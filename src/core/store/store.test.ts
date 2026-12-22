@@ -46,6 +46,7 @@ const TODAY = [
   'bazi.westernCalendar',
   'bazi.westernHouses',
   'bazi.yearahead.v1',
+  'bazi.years.v1',
   'bazi.ziweiCalendar',
 ]
 

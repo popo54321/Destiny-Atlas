@@ -4,6 +4,7 @@
 import type { Lang } from '../../i18n/lang.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 import type { CycleKind, DirectionInfo } from './ninestar.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 export interface PlainNineStarView {
   intro: string
@@ -46,9 +47,9 @@ const EN: PlainNineStarView = {
   tilt: ['What drives you underneath', 'tilt palace 傾斜宮'],
   boards:
     'Each square below is a direction, with south at the top as on Japanese charts. The number in a square is the star sitting in that direction. Your own number has a gold outline. On the boards for this year and this month, green squares are good directions for trips or a move, and red squares are directions to avoid.',
-  birthYear: (y) => `The year you were born (${y})`,
+  birthYear: (y) => `The year you were born (${yearIn(y, 'en')})`,
   birthMonth: 'The month you were born',
-  thisYear: (y) => `This year (from 4 February ${y})`,
+  thisYear: (y) => `This year (from 4 February ${yearIn(y, 'en')})`,
   thisMonth: 'This month',
   status: { best: 'best', good: 'good', bad: 'avoid', neutral: '' },
   you: 'you',
@@ -68,8 +69,8 @@ const EN: PlainNineStarView = {
     intro: 'Your star moves to a new square every year and is back where it started after nine years. The round opens with a resting year. Each year here starts around 4 February.',
     kind: { good: 'Good', rest: 'Rest', care: 'Care' },
     legend: { good: 'good years, for pushing ahead', rest: 'resting years, for slowing down and planning', care: 'years of change, to take carefully' },
-    now: (y, short) => `This year (${y}) is ${short}.`,
-    next: (k, y) => (k === 'good' ? `Your next good year after this one is ${y}.` : `Your next resting year is ${y}.`),
+    now: (y, short) => `This year (${yearIn(y, 'en')}) is ${short}.`,
+    next: (k, y) => (k === 'good' ? `Your next good year after this one is ${yearIn(y, 'en')}.` : `Your next resting year is ${yearIn(y, 'en')}.`),
     step: (n) => `year ${n} of 9`,
     yearStart: 'year from 立春',
   },

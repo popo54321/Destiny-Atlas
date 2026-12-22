@@ -1,6 +1,7 @@
 // The English words of the small arts on the Readings page (ROADMAP J44). The Thai is in words.th.ts.
 import type { SmallWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: SmallWords = {
   sources: 'Where this comes from',
@@ -43,14 +44,16 @@ const EN: SmallWords = {
       'The meanings here are retold from a list written by daykeepers in Zunil, Guatemala. Other towns tell some of them differently.',
       'What you see here is a first look. A real reading comes from a daykeeper, who will ask about you as well as your date.',
     ],
-    count: 'The number goes from 1 to 13 and the name through twenty signs, so each pair comes back after 260 days. Dates are matched the usual way, with 21 December 2012 as 4 Ajpu. The calendar date where you were born is used.',
+    get count() {
+      return `The number goes from 1 to 13 and the name through twenty signs, so each pair comes back after 260 days. Dates are matched the usual way, with 21 December ${yearIn(2012, 'en')} as 4 Ajpu. The calendar date where you were born is used.`
+    },
   },
   book: {
     title: 'Korea’s New Year fortune book',
     note: 'Your verse for the year, from your birthday',
     intro: 'Around the New Year, many Koreans look up their verse in this old book. Your birthday finds it, so nothing is drawn or thrown and your birth time isn’t needed.',
     pickYear: 'Year to read',
-    yearHead: (y) => `Your verse for ${y}`,
+    yearHead: (y) => `Your verse for ${yearIn(y, 'en')}`,
     from: (date) => `The Korean year starts at Seollal, the lunar New Year: ${date}.`,
     doTitle: 'What to do with it',
     tone: { good: 'A good year', mixed: 'A bit of both', care: 'Take a little care' },

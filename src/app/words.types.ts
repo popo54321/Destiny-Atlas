@@ -38,6 +38,8 @@ export interface AppWords {
   settings: string
   settingsNote: string
   languageHelp: string
+  years: string
+  yearsHelp: string
   /** The avatar in the header: its label for screen readers, and its panel. */
   switchPerson: (name: string) => string
   whoseReading: string

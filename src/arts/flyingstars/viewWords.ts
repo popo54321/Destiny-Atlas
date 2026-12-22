@@ -1,6 +1,7 @@
 // The English words of the Flying Stars reading views. The Thai is in viewWords.th.ts.
 import type { FlyingstarsViewWords } from './viewWords.types.ts'
 import { TH } from './viewWords.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: FlyingstarsViewWords = {
   fengShuiFlyingStars: 'Feng shui Flying Stars',
@@ -15,7 +16,9 @@ const EN: FlyingstarsViewWords = {
   name: 'Name',
   facingDegrees: 'Facing degrees',
   yearBuiltOrMoved: 'Year built or moved in',
-  yearExample: 'e.g. 2019',
+  get yearExample() {
+    return `e.g. ${yearIn(2019, 'en')}`
+  },
   save: 'Save',
   cancel: 'Cancel',
   edit: 'edit',

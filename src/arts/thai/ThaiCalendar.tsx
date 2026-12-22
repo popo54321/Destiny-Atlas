@@ -5,7 +5,7 @@ import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
-import { yearIn } from '../../i18n/dates.ts'
+import { eraYear, yearIn } from '../../i18n/years.ts'
 import { DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, thaiChart, type DayPlanet } from './thai.ts'
 import { dayScore, kalaClash, rahuNight, taksaFeel, thaiMonth, thaiTime, yamAttakan, type ThaiDay } from './thaiDays.ts'
 import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
@@ -31,7 +31,7 @@ const names = (lang: Lang) => ({
   /** A weekday in a sentence: "Tue" in English, "วันอังคาร" in Thai. */
   day: (i: number) => (lang === 'th' ? WEEK_TH_FULL[i] : WEEK_EN[i]),
   /** A calendar date, with the year in พ.ศ. in Thai. */
-  date: (d: { year: number; month: number; day: number }) => (lang === 'th' ? `${d.day} ${MONTHS_TH[d.month - 1]} ${d.year + 543}` : `${d.day} ${MONTHS_EN[d.month - 1]} ${d.year}`),
+  date: (d: { year: number; month: number; day: number }) => (lang === 'th' ? `${d.day} ${MONTHS_TH[d.month - 1]} ${yearIn(d.year, lang)}` : `${d.day} ${MONTHS_EN[d.month - 1]} ${yearIn(d.year, lang)}`),
 })
 const DITHI_EN: Record<string, string> = { amrit: 'nectar luck', sitthi: 'success luck', mahasitthi: 'great success luck', chai: 'victory luck', racha: 'royal luck' }
 const HOLY_TH: Record<string, string> = {
@@ -165,7 +165,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
       {sel && <ThaiDayDetail d={sel} mePlanet={me?.planet} lang={lang} />}
       {sel && hook?.panel(sel.iso)}
       <section>
-        <h3>{th ? `วันสำคัญทางพุทธศาสนา พ.ศ. ${be}` : `Buddhist holy days, BE ${be}`}</h3>
+        <h3>{th ? `วันสำคัญทางพุทธศาสนา ${eraYear(ym.year, 'th')}` : `Buddhist holy days, ${eraYear(ym.year, 'en')}`}</h3>
         <ul className="small">
           {holy.map(([k, d]) => (
             <li key={k}>
@@ -197,7 +197,7 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
   return (
     <section className="detail">
       <h3>
-        {th ? `${w.weekdayShort(d.planet)}ที่ ${d.date.day} ${MONTHS[d.date.month - 1]} พ.ศ. ${d.date.year + 543}` : `${d.date.day} ${MONTHS[d.date.month - 1]} ${d.date.year}, ${WEEK[d.weekday]} (${w.weekdayShort(d.planet)})`}
+        {th ? `${w.weekdayShort(d.planet)}ที่ ${d.date.day} ${MONTHS[d.date.month - 1]} ${eraYear(d.date.year, 'th')}` : `${d.date.day} ${MONTHS[d.date.month - 1]} ${yearIn(d.date.year, lang)}, ${WEEK[d.weekday]} (${w.weekdayShort(d.planet)})`}
       </h3>
       <p className={r.bans.length || sc <= -2 ? 'bad-text' : sc >= 1 ? 'good-text' : ''}>
         <b>{CAL_WORDS[lang].inShort}</b> {sum}

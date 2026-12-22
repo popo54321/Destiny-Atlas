@@ -1,3 +1,4 @@
+import { yearsFor } from '../../i18n/yearText.ts'
 import { useMemo, useState } from 'react'
 import { KEYS, read, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
@@ -77,7 +78,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
   const now = ex.now
   const at = today.getTime()
   const moon = chart.grahas[1]
-  const date = (ms: number) => (th ? w.date(ms, tz) : fmtDate(ms, tz))
+  const date = (ms: number) => yearsFor(th ? w.date(ms, tz) : fmtDate(ms, tz), th ? 'th' : 'en')
   const planet = (p: (typeof GRAHAS)[number]) => (th ? w.graha(p) : p)
   const satHouse = ex.saturn.house
 

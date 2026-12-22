@@ -470,7 +470,7 @@ The language is chosen on the Settings page (More, then Settings; until J17 it w
 - **Thai style:**
   - `thaiList` in `src/i18n/thai.ts` joins lists ("ก ข และค", with commas when the items have spaces);
   - the guide is `docs/thai-style.md` (J48): which word the app uses for each thing (ศาสตร์ for an art, ตำรา for a tradition, ดูดวง, หาฤกษ์, ดวงคู่, กด), how to speak of the Buddha, monks, gods, kings and the dead, and what to write in place of stiff or translated Thai. Read it before writing any Thai;
-  - years about the reader or on any date in the app are พ.ศ., through `yearIn` (`src/i18n/dates.ts`). Years in the history of other countries are Western years and always say ค.ศ. (`src/pages/learn/thai.test.tsx` checks that no bare Western year is left in the articles);
+  - years about the reader or on any date in the app are written in พ.ศ. and follow the year setting, through `yearIn` (see "The year setting"). Years in the history of other countries are Western years and always say ค.ศ. (`src/pages/learn/thai.test.tsx` checks that no bare Western year is left in the articles);
   - the arts' own terms stay in their script in the detailed reading (本命星, 五黄殺), as in English;
   - all Thai goes through the write-like-a-human-thai skill.
 - **Shared pages:** the same pattern covers Compatibility (`src/match/words*.ts`), Good days reasons (`src/calendar/gooddays/words*.ts`, with each art's part in its own `goodDaysWords*.ts`, such as `src/arts/bazi/goodDaysWords*.ts`, `src/arts/western/goodDaysWords*.ts`, `src/arts/thai/goodDaysWords*.ts`, `src/arts/vedic/goodDaysWords*.ts`, `src/arts/ninestar/goodDaysWords*.ts`, `src/arts/ziwei/goodDaysWords*.ts` and `src/arts/flyingstars/goodDaysWords*.ts`, `findDays({ lang })`), Year ahead (`src/yearahead/words*.ts`), the calendars (`src/calendar/words.th.ts`, `activityWord` in `almanac.ts`), Read together (`src/systems/togetherWords*.ts`), the art and culture texts (`systems.th.ts`, `groups.th.ts`) and the About articles (each art's `article.th.ts`, `articlesFor(lang)`).
@@ -981,7 +981,7 @@ A 10-year export with every art and Good days used to run in the page, one step 
 
 **Birth details not filled in.** `isUnfilled(person)` in `people.ts`: the form still equals `DEFAULT_FORM`. Such a person has no chart, so `usePerson()` is null and pages show their general or "enter birth details" state. Someone really born then presses "They are right as they are", saved as `confirmed` on the person.
 
-**Dates.** `src/i18n/dates.ts`: `longDate`, `shortDate`, `monthYear`, `yearIn`. Thai years are พ.ศ. with no label. Exports, calendar files and saved dates stay ISO. `thaiOf(name)` in `src/i18n/thai.ts` puts the space in "ของ Tester".
+**Dates.** `src/i18n/dates.ts`: `longDate`, `shortDate`, `monthYear`, `yearIn`. Years follow the year setting, with no label. Exports, calendar files and saved dates stay ISO. `thaiOf(name)` in `src/i18n/thai.ts` puts the space in "ของ Tester".
 
 **Limits.** Years inside each art's own Readings card are not converted yet. The month grid's "best days" still lists days already past.
 
@@ -1306,3 +1306,16 @@ Po: "remove ชื่อมงคล, We will keep only number. I think name is 
 - The page is **Lucky numbers** (เบอร์มงคล): phone, plate, house and bank account. The tab id, the folders and the address stay `names`, so old links work.
 - Lists of names people had saved stay in `bazi.numberLists.v1` unread; nothing deletes them.
 - Kept: the numerology reading's name numbers (that art is half names), the Good days purposes "Naming a baby" and "Changing your name", and the articles that say Thais choose names by weekday.
+
+## The year setting (J53, added 22 December 2026)
+
+Po: "Thai years: พ.ศ. make it a choice in setting, not use with Thai language". The choice is on the Settings page, stored as `bazi.years.v1` (`be` or `ad`). With nothing stored, Thai shows พ.ศ. and English AD. `<main>` opens afresh after a change, as it does for the language. Dates are kept, sent and worked out in Western years; only what is shown changes.
+
+- **A year in a sentence:** `yearIn(y, lang)`, or `thaiYear(y)` in Thai words. With its label: `eraYear(y, lang)`. Never add 543 by hand. A word file is read once, so a fixed text with a year in it must be a getter (`get yearExample() {…}`).
+- **A date:** `longDate`, `shortDate` and `monthYear` (`src/i18n/dates.ts`).
+- **A finished reading** has Western years in it: put it through `yearsFor(x, lang)` as it is shown (`ReadingView`, the Read together card, Year ahead). Don't do it in the art's own words, because the text copied for an AI chat uses the same words and stays in Western years.
+- **A year typed into a text** (places to pray, articles): write พ.ศ. in Thai, and `tr` and `pick` turn it (`writtenYears`). ค.ศ. in Thai always stays. English may give both counts, "2345 BE (1802)", and the reader sees one. Any other year in English history stays AD.
+- **Typing a date:** `DateField` (`src/core/ui/DateField.tsx`), day, month and year. Either count is understood, since 2537 and 1994 can't be confused.
+- **Labels:** พ.ศ. and ค.ศ., BE and AD, BC. Never CE or BCE (Po).
+- `src/i18n/langChoice.ts` holds the language choice, apart from `lang.ts`, so that the years can read it without a circular import.
+- `node scripts/years.ts` opens every page in the four combinations and lists years shown in the wrong count. The hits left are right: the other count shown under a date box, source titles, and history.

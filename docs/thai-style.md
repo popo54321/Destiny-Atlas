@@ -20,7 +20,7 @@ Use the English words Thais really say, **spelled in Thai**: แอป อัป
 - A name from the user is set off by spaces on both sides: "ดวงของ Tester วันนี้".
 - Thai digits ๐-๙ only in quoted texts. Number, then classifier: "3 ศาสตร์", "2 คน", "วันที่ดีที่สุด 10 วัน" (not "10 วันที่ดีที่สุด").
 - Time "09:00 น.", range "09:00–10:30 น.". Date "22 ธ.ค. 2569", never 2026-12-22.
-- Year: **พ.ศ.** for anything about the reader and any date in the app, no label needed. ค.ศ. for history outside Thailand, always labelled "ค.ศ. 1901". Never a bare 2027 in Thai text. Every art follows this. In code, print a year with `yearIn` (`src/i18n/dates.ts`), never by typing the converted number.
+- Year: write **พ.ศ.** for anything about the reader and any date in the app, no label needed (the app turns it into ค.ศ. for a reader who picked that in Settings). ค.ศ. for history outside Thailand, always labelled "ค.ศ. 1901". Never a bare 2027 in Thai text. Every art follows this. In code, print a year with `yearIn` (`src/i18n/dates.ts`), never by typing the converted number.
 
 ## Buttons and labels
 A button says the action: ดู… เลือก… บันทึก ลบ ดาวน์โหลด แชร์ เปลี่ยนคน. The verb is กด everywhere (not แตะ or คลิก); never ชี้ค้าง. Pair: "ดูเหตุผล / ซ่อนเหตุผล".

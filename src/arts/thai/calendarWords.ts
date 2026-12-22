@@ -1,13 +1,16 @@
 // The English words of the Thai astrology calendar. The Thai is in calendarWords.th.ts.
 import type { ThaiCalendarWords } from './calendarWords.types.ts'
 import { TH } from './calendarWords.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const EN: ThaiCalendarWords = {
   you: 'you',
   thaiCalendar: 'Thai calendar ปฏิทินโหราศาสตร์ไทย',
   year: 'Year',
   month: 'Month',
-  theThaiCalendarHere: 'The Thai calendar here covers 1890 to 2235.',
+  get theThaiCalendarHere() {
+    return `The Thai calendar here covers ${yearIn(1890, 'en')} to ${yearIn(2235, 'en')}.`
+  },
   lunarDatesHolyDays: 'Lunar dates, holy days and day rules follow the traditional Thai calendar (สุริยยาตร์) and the standard textbook of Luang Wisan Darunkorn. วันพระ are the Buddhist observance days on the 8th and 15th of each half-month.',
   aTraditionalWeddingDay: 'A traditional wedding day.',
   watchesOfTheDay: 'Watches of the day (ยามอัฐกาล)',

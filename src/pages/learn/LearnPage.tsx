@@ -8,6 +8,8 @@ import { useLang, type Lang, pick } from '../../i18n/lang.ts'
 import type { Article, ArticleId } from '../../learn/types.ts'
 import { KEYS, read, write } from '../../core/store/index.ts'
 import { LEARN_PAGE_WORDS as W } from './words.ts'
+import { mapText } from '../../i18n/thatDay.ts'
+import { writtenYears } from '../../i18n/yearText.ts'
 
 function savedChoice(): ArticleId {
   const v = read(KEYS.learn)
@@ -114,7 +116,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
 
 export default function LearnPage() {
   const [lang] = useLang()
-  const list = articlesFor(lang)
+  const list = mapText(articlesFor(lang), (s) => writtenYears(s, lang))
   const [id, setId] = useState<ArticleId>(savedChoice)
   const a = list.find((x) => x.id === id) ?? list[0]
   usePageArt(a.id === 'combine' ? null : a.id)

@@ -135,6 +135,13 @@ describe('the vows page', () => {
       el.dispatchEvent(new Event('input', { bubbles: true }))
     })
   }
+  const choose = (n: number, value: string) => {
+    const el = box.querySelectorAll<HTMLSelectElement>('.vow-form select')[n]
+    act(() => {
+      el.value = value
+      el.dispatchEvent(new Event('change', { bubbles: true }))
+    })
+  }
   const submit = () => act(() => box.querySelector('form')!.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })))
   it('writes one down, asks for a day to give thanks, marks it kept and undoes that', () => {
     vowsPage()
@@ -144,7 +151,9 @@ describe('the vows page', () => {
     expect(box.querySelector('[role=alert]')).not.toBeNull()
     fill(0, 'Ganesha')
     fill(3, '9 garlands')
-    fill(5, '2027-01-01')
+    choose(2, '01')
+    choose(3, '01')
+    fill(5, '2027')
     submit()
     expect(getVows()).toMatchObject([{ personId: activePerson().id, to: 'Ganesha', promised: '9 garlands', made: '2026-12-22', due: '2027-01-01' }])
     expect(box.querySelector('.vow-due')!.textContent).toBe('Give thanks by 1 Jan 2027 (in 10 days)')

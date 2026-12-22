@@ -1,6 +1,7 @@
 // The English words of the Lucky home page. The Thai is in words.th.ts.
 import type { HouseWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { yearIn } from '../../i18n/years.ts'
 
 const THAI_VIEW = { favours: 'Thai custom favours it too', accepts: 'Thai custom accepts it too', silent: 'Thai custom does not warn against it' }
 
@@ -39,7 +40,7 @@ const EN: HouseWords = {
   beliefNote: 'This is what people believe and say. Nobody can promise a home will bring luck.',
   dirTitle: 'Your good directions',
   dirIntro: 'Chinese feng shui gives each person four good directions and four to avoid, worked out from the year you were born. People use them to choose which way the front door, the bed and the desk face. (This is the Eight Mansions method, 八宅.)',
-  dirFor: (name, year, male) => `For ${name}, born in the feng shui year ${year}, counted for a ${male ? 'man' : 'woman'}.`,
+  dirFor: (name, year, male) => `For ${name}, born in the feng shui year ${yearIn(year, 'en')}, counted for a ${male ? 'man' : 'woman'}.`,
   dirGood: 'Good for you',
   dirBad: 'Less good for you',
   dirUse: {
@@ -54,8 +55,8 @@ const EN: HouseWords = {
   },
   partTitle: 'Which part of the home, and which way you face',
   partText: 'These are two different things. The part is where a room sits, seen from the middle of the home: the north bedroom, say. The direction is which way you look or point your head once you are in it. Pick the room by the house chart, then turn the bed or the desk to one of your good directions.',
-  disturbedNow: (until) => `Sides of the home to leave alone until 4 February ${until}`,
-  disturbedNext: (year) => `From then until 4 February ${year + 1}`,
+  disturbedNow: (until) => `Sides of the home to leave alone until 4 February ${yearIn(until, 'en')}`,
+  disturbedNext: (year) => `From then until 4 February ${yearIn(year + 1, 'en')}`,
   disturbedMine: 'It is still a good direction for you to face or sleep towards.',
   disturbedNotDesk: 'It is one of your good directions, but turn the desk to another one that year.',
   bothTitle: 'Bed and front door: where Thai custom and feng shui agree for you',

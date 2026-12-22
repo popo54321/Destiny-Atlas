@@ -1,9 +1,9 @@
+import { shortDate, yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import { BRANCH_INFO, ELEMENT_CN, STEM_INFO, type TenGod } from '../../core/ganzhi/index.ts'
 import { assessPillar, flowYears } from './flow.ts'
 import { lifeStage, type ChartResult } from '../../chart/engine/chart.ts'
 import ChartAnalysisView from './ChartAnalysisView.tsx'
-import { shortDate, yearIn } from '../../i18n/dates.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { BAZI_WORDS, type BaziWords } from './words.ts'
 import { flowNoteFacts, relFacts } from './reading.ts'
@@ -70,7 +70,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
           · {w.polEl(dm.polarity, dm.element)}
           {ui.dayAndHourPillars}
           {chart.input.useTrueSolarTime ? ui.trueSolarTime : ui.clockTime}{' '}
-          {lang === 'th' ? shortDate(u, 'th') : `${u.year}-${pad2(u.month)}-${pad2(u.day)}`}
+          {shortDate(u, lang)}
           {chart.input.time && ` ${pad2(u.hour)}:${pad2(u.minute)}`}
           {chart.solarCorrectionMinutes !== 0 &&
             (pick(W, lang).minFromClock(chart.solarCorrectionMinutes > 0 ? '+' : '', chart.solarCorrectionMinutes))}
@@ -221,14 +221,14 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
           {lang === 'th' ? (
             <p className="small muted">
               ช่วงสิบปีแรกของคุณเริ่มหลังเกิด {chart.luck.startAfter.years} ปี {chart.luck.startAfter.months} เดือน{' '}
-              {chart.luck.startAfter.days} วัน ราววันที่ {shortDate(chart.luck.startDate, 'th')} แล้วเปลี่ยนช่วงใหม่ทุกสิบปี
+              {chart.luck.startAfter.days} วัน ราววันที่ {shortDate(chart.luck.startDate, lang)} แล้วเปลี่ยนช่วงใหม่ทุกสิบปี
               (วัยจรของคุณ{chart.luck.forward ? 'เดินหน้า' : 'เดินถอยหลัง'})
             </p>
           ) : (
             <p className="small muted">
               Your first ten-year period starts {chart.luck.startAfter.years} years{' '}
               {chart.luck.startAfter.months} months {chart.luck.startAfter.days} days after birth, around{' '}
-              {chart.luck.startDate.year}-{pad2(chart.luck.startDate.month)}-{pad2(chart.luck.startDate.day)}, and each new one starts ten years later.
+              {shortDate(chart.luck.startDate, lang)}, and each new one starts ten years later.
               (The periods run {chart.luck.forward ? 'forward' : 'backward'} through the cycle.)
             </p>
           )}
@@ -275,13 +275,13 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             return (
               <>
                 <h3 ref={yearsRef} className="period-years">
-                  {ui.yearByYear(l.startYear, l.endYear)}{' '}
+                  {ui.yearByYear(yearIn(l.startYear, lang), yearIn(l.endYear, lang))}{' '}
                   <span className="small muted">
                     ({ui.yearlyPillarsIn} <span className="cn">{l.stem + l.branch}</span>)
                   </span>
                 </h3>
                 {luckAssess[idx] && (
-                  <p className="plain-period">{pl.period(plainFacts(luckAssess[idx], a.strength), { from: l.startYear, to: l.endYear + 1, mid: l.startYear + 5 })}</p>
+                  <p className="plain-period">{pl.period(plainFacts(luckAssess[idx], a.strength), { from: yearIn(l.startYear, lang), to: yearIn(l.endYear + 1, lang), mid: yearIn(l.startYear + 5, lang) })}</p>
                 )}
                 <table className="table small luck-years">
                   <thead>

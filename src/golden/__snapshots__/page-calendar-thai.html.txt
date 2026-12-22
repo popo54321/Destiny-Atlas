@@ -247,7 +247,7 @@
 </button>
 </div>
 <section>
-<h3>Buddhist holy days, BE 2569</h3>
+<h3>Buddhist holy days, AD 2026</h3>
 <ul class="small">
 <li>Makha Bucha<!-- -->: <!-- -->3 March 2026</li>
 <li>Visakha Bucha<!-- -->: <!-- -->31 May 2026</li>
@@ -510,7 +510,7 @@
 </button>
 </div>
 <section>
-<h3>Buddhist holy days, BE 2569</h3>
+<h3>Buddhist holy days, AD 2026</h3>
 <ul class="small">
 <li>Makha Bucha<!-- -->: <!-- -->3 March 2026</li>
 <li>Visakha Bucha<!-- -->: <!-- -->31 May 2026</li>

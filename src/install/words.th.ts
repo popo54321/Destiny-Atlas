@@ -1,5 +1,6 @@
 // The Thai words of the install button. The English is in words.ts.
 import type { InstallWords } from './words.types.ts'
+import { thaiYear } from '../i18n/thai.ts'
 
 export const TH: InstallWords = {
   installedAsAnApp: 'ติดตั้งเป็นแอปในเครื่องนี้แล้ว ไม่มีเน็ตก็ใช้ได้',
@@ -31,7 +32,8 @@ export const TH: InstallWords = {
   justUpdated: 'Holy Moo อัปเดตเป็นเวอร์ชันล่าสุดให้แล้ว',
   downloadingUpdate: (percent) => `กำลังดาวน์โหลดอัปเดต ${percent}% เปิดแอปครั้งหน้าหรือพักแอปไว้ แอปจะอัปเดตให้เอง`,
   newAndroidAppNeeded: 'อัปเดตนี้ต้องใช้แอป Android ตัวใหม่ กด “ดาวน์โหลดแอป Android” ด้านล่าง แล้วติดตั้งทับตัวนี้ได้เลย รายชื่อคนที่บันทึกไว้ยังอยู่ครบ',
-  movingFromOldApp:
-    'เคยลงแอป Android ก่อนวันที่ 17 ธันวาคม 2569? รายชื่อคนที่บันทึกไว้อยู่ใน Chrome ไม่ได้ย้ายไปแอปใหม่เอง ต้องย้ายครั้งเดียว: ในแอปตัวเก่า ไปที่ข้อมูลวันเกิดแล้วกดดาวน์โหลดทั้งหมด จากนั้นติดตั้งแอปใหม่ แล้วกดโหลดจากไฟล์ในแอปใหม่',
+  get movingFromOldApp() {
+    return `เคยลงแอป Android ก่อนวันที่ 17 ธันวาคม ${thaiYear(2026)}? รายชื่อคนที่บันทึกไว้อยู่ใน Chrome ไม่ได้ย้ายไปแอปใหม่เอง ต้องย้ายครั้งเดียว: ในแอปตัวเก่า ไปที่ข้อมูลวันเกิดแล้วกดดาวน์โหลดทั้งหมด จากนั้นติดตั้งแอปใหม่ แล้วกดโหลดจากไฟล์ในแอปใหม่`
+  },
   jumpToGetTheApp: 'ลงแอปใน Android หรือ iPhone',
 }

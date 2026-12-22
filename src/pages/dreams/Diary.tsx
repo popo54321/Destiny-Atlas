@@ -15,6 +15,7 @@ import { diaryDate } from './diaryDate.ts'
 import { careInDiary } from './near.ts'
 import { suggestDreams } from './suggest.ts'
 import { DREAMS_WORDS } from './words.ts'
+import DateField from '../../core/ui/DateField.tsx'
 
 const byIds = (ids: readonly string[]): Dream[] => ids.flatMap((id) => DREAMS.filter((d) => d.id === id))
 
@@ -50,10 +51,7 @@ function EntryForm({ start, onDone }: { start: DiaryDraft; onDone: (kept: boolea
       }}
     >
       {unfinished && <p className="shelf-note">{w.unfinished}</p>}
-      <label>
-        <span className="small muted">{w.date}</span>
-        <input type="date" required value={draft.date} max={todayIso()} onChange={(e) => setDraft({ ...draft, date: e.target.value })} />
-      </label>
+      <DateField label={<span className="small muted">{w.date}</span>} value={draft.date} max={todayIso()} onChange={(date) => setDraft({ ...draft, date })} />
       <label>
         <span className="small muted">{w.text}</span>
         <textarea required rows={6} value={draft.text} placeholder={w.textHint} onChange={(e) => setDraft({ ...draft, text: e.target.value })} />

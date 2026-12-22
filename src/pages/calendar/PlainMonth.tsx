@@ -29,6 +29,7 @@ import { stepDay } from './dayKeys.ts'
 import { currentLayout, useLayout } from '../../app/layout.ts'
 import { openPanels } from '../../app/back.ts'
 import './month.css'
+import { yearIn } from '../../i18n/years.ts'
 
 export interface PlainMonthProps {
   /** Each day's result for the dots: undefined while it is still being worked out. */
@@ -134,7 +135,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         </select>
         <select value={ym.year} onChange={(e) => setYm({ ...ym, year: Number(e.target.value) })} aria-label={String(ym.year)}>
           {(years.includes(ym.year) ? years : [...years, ym.year].sort((a, b) => a - b)).map((y) => (
-            <option key={y} value={y}>{lang === 'th' ? y + 543 : y}</option>
+            <option key={y} value={y}>{yearIn(y, lang)}</option>
           ))}
         </select>
         <button className="btn secondary" onClick={() => setYm(shift(ym, 1))} aria-label={w.nextMonth}>

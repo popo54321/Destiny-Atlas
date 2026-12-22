@@ -34,7 +34,9 @@ export const TH: CompassWords = {
   },
   yearLabel: 'ปีที่สร้างบ้านหรือปีที่ย้ายเข้า',
   yearHelp: (from, to) => `ถ้าไม่รู้ ปล่อยว่างไว้ได้ จะดูตามช่วงปัจจุบัน คือ ${thaiYear(from)} ถึง ${thaiYear(to)}`,
-  yearExample: 'เช่น 2558',
+  get yearExample() {
+    return `เช่น ${thaiYear(2015)}`
+  },
   periodLine: (from, to, p) => `ฮวงจุ้ยนับเวลาเป็นช่วงละ 20 ปี บ้านนี้ดูตามช่วงปี ${thaiYear(from)} ถึง ${thaiYear(to)} (ยุคที่ ${p} 元運)`,
 
   findTitle: 'บ้านของคุณหันไปทางไหน',

@@ -4,7 +4,7 @@
 // Planet names and colours match src/lucky/lucky.ts.
 import { SIGN_TH } from '../../core/text/index.ts'
 import type { AspectKind, DignityKey, Direction, KalaKey, PairKind, ReukGroup, TaksaPlace } from 'suriyayatra'
-import { thaiList } from '../../i18n/thai.ts'
+import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import type { Body, DayPlanet, YMD } from './thai.ts'
 import { DAY_PLANET_BODY, DAY_PLANET_TH, S, THAI_DIGIT } from './thai.ts'
 import type { ThaiWords, WeekdayWords } from './words.types.ts'
@@ -13,7 +13,7 @@ import { hhmm } from '../../core/time/index.ts'
 const list = thaiList
 const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
 /** A date in the Thai way, with the year in พ.ศ.: "15 เม.ย. 2537". */
-const date = (d: YMD) => `${d.day} ${MONTH_SHORT[d.month - 1]} ${d.year + 543}`
+const date = (d: YMD) => `${d.day} ${MONTH_SHORT[d.month - 1]} ${thaiYear(d.year)}`
 
 const body = (b: Body) => `ดาว${S.BODY_TH[b]}`
 const bodyName = (b: Body) => `ดาว${S.BODY_TH[b]} (${THAI_DIGIT[S.BODY_NUMBER[b]]})`

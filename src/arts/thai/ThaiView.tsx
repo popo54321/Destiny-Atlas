@@ -14,6 +14,8 @@ import '../../arts/western/western.css'
 import { pick, useLang } from '../../i18n/lang.ts'
 import './thai.css'
 import { THAI_VIEW_WORDS as W } from './viewWords.ts'
+import { shortDate } from '../../i18n/dates.ts'
+import { eraYear } from '../../i18n/years.ts'
 
 export default function ThaiView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const [lang] = useLang()
@@ -39,7 +41,7 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
             </h2>
             {th ? (
               <p>
-                เกิด<b style={{ color: hex }}>วัน{chart.weekday.dayTh}</b> · {chart.lunar.label} · ปี{chart.animal} · พ.ศ. {chart.be}
+                เกิด<b style={{ color: hex }}>วัน{chart.weekday.dayTh}</b> · {chart.lunar.label} · ปี{chart.animal} · {eraYear(chart.birth.year, 'th')}
               </p>
             ) : (
               <p>
@@ -152,6 +154,7 @@ export function LifeChapter({ chart }: { chart: ThaiChart }) {
   const w = pick(THAI_WORDS, lang)
   const v = THAI_VIEW[lang].chapter
   const { index, now, next, ends } = mahaNowNext(chart)
+  const date = (d: { year: number; month: number; day: number }) => shortDate(d, lang)
   if (!now) return null
   const name = (p: keyof typeof DAY_PLANET_TH) => (lang === 'th' ? `ดาว${DAY_PLANET_TH[p]}` : DAY_PLANET_EN[p])
   return (
@@ -161,11 +164,11 @@ export function LifeChapter({ chart }: { chart: ThaiChart }) {
       </h3>
       <p className="small">{v.intro}</p>
       <p>
-        <b>{v.now({ theme: w.plainMaha[now.lord].theme, from: w.date(now.start), to: w.date(now.end), ageFrom: now.startAge, ageTo: ends[index] })}</b>{' '}
+        <b>{v.now({ theme: w.plainMaha[now.lord].theme, from: date(now.start), to: date(now.end), ageFrom: now.startAge, ageTo: ends[index] })}</b>{' '}
         {w.plainMaha[now.lord].tip} <Note>{v.term(name(now.lord), DAY_PLANET_TH[now.lord])}</Note>
       </p>
       <p className="small">
-        {next ? v.next({ theme: w.plainMaha[next.lord].theme, from: w.date(next.start), age: next.startAge }) : v.last}
+        {next ? v.next({ theme: w.plainMaha[next.lord].theme, from: date(next.start), age: next.startAge }) : v.last}
         {next ? <Note>{v.term(name(next.lord), DAY_PLANET_TH[next.lord])}</Note> : null}
       </p>
       <div className="chapter-bar" role="img" aria-label={v.bar}>
@@ -174,7 +177,7 @@ export function LifeChapter({ chart }: { chart: ThaiChart }) {
             key={r.lord}
             className={`chapter-seg${i === index ? ' now' : ''}`}
             style={{ flexGrow: ends[i] - r.startAge, background: WEEKDAY_TEXT[r.lord].hex }}
-            title={`${name(r.lord)} · ${w.date(r.start)} – ${w.date(r.end)}`}
+            title={`${name(r.lord)} · ${date(r.start)} – ${date(r.end)}`}
           >
             <span>{THAI_DIGIT[r.lord]}</span>
           </div>
