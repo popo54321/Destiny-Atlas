@@ -136,6 +136,24 @@ describe('Zi Wei: one verdict for the plain Calendar, its own calendar and the Y
   })
 })
 
+describe('numerology: a best Personal Day is a good day', () => {
+  it('leaves nobody without a good day for months on end', () => {
+    // Before: the first person, and anyone born on 22 June 1970, had no good day in ten months of 2027.
+    for (const person of PEOPLE)
+      for (const p of ['any', 'contract', 'job']) {
+        const months = new Set(year2027().filter((iso) => ['Good', 'Excellent'].includes(day('numerology', iso, p, person).grade)).map((iso) => iso.slice(0, 7)))
+        expect(months.size, p).toBeGreaterThanOrEqual(11)
+      }
+  })
+  it('never says "the best number for this" of the person’s own day on a day graded below Good', () => {
+    for (const person of PEOPLE)
+      for (const iso of year2027(2)) {
+        const r = day('numerology', iso, 'any', person)
+        if (r.reasons.some((x) => /^Your number.*best number/.test(x))) expect(r.grade, iso).toMatch(/Good|Excellent/)
+      }
+  })
+})
+
 /** Advice that praises an hour, or damns it: neither may sit beside the opposite rating. */
 const PRAISE = /^A lucky|^The best kind|A lucky window|a good time to act|winning hour|luckiest/
 const DAMN = /worst|put off anything|^An unlucky hour:|don’t start|avoid anything important/
