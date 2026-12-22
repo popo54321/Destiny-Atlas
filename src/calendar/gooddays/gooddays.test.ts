@@ -173,13 +173,16 @@ describe('Zi Wei', () => {
 })
 
 describe('Vedic', () => {
-  it('finds Bhadra (Vishti) from 17:56 IST on 2 Mar 2026 and keeps the best window clear of it and of Rahu Kalam', () => {
+  it('finds Bhadra (Vishti) from 17:56 IST on 2 Mar 2026 and offers no best window on a day whose every good hour is spoilt', () => {
     // goodreturns.in (Holika Dahan 2026): Bhadra 2 Mar 17:55 – 3 Mar 05:28 IST. Rahu Kalam on Monday is the 2nd eighth of daylight.
     const r = day('vedic', '2026-03-02', 'business', po, DELHI)
     const v = r.warnings.find((w) => w.startsWith('Vishti'))!
     expect(v).toMatch(/17:5[5-7]/)
-    expect(r.best).toMatch(/–17:5[5-7], clear of Rahu Kalam 08:1\d–09:3\d and Bhadra/)
     expect(text(r)).toContain('Rikta') // Shukla Chaturdashi
+    // Until J25 the best time ran up to 17:56 through the empty (Rikta) lunar day; Bhadra follows it
+    // at once, so no hour of this day is a good one for opening a business.
+    expect(r.best).toBeUndefined()
+    expect(r.slots!.find((s) => s.from <= 1080 && s.to > 1080)).toMatchObject({ rating: 'poor' })
   })
   it('blocks a start on Naidhana tara', () => {
     // Po's birth star is Rohini (4); Ashwini (1) is the 25th from it, 25 mod 9 = 7, Naidhana.

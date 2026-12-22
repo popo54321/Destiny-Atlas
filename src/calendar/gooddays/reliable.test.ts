@@ -5,7 +5,7 @@ import type { ArtId } from '../../arts/ids.ts'
 import { mainStarsAt } from '../../arts/ziwei/chart.ts'
 import { flowDay, inPalace, monthStem } from '../../arts/ziwei/flow.ts'
 import { yearMonth as ziweiYearMonth } from '../../arts/ziwei/yearAhead.ts'
-import { BANGKOK } from '../../arts/vedic/panchang.ts'
+import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { purposeById } from '../purposes.ts'
@@ -32,8 +32,8 @@ const year2027 = (step = 1) =>
 const said = (r: ArtDay) => [...r.reasons, ...r.warnings].join(' | ')
 const banned = (r: ArtDay) => r.score === -99
 
-/** The minutes named by "HH:MM–HH:MM" in a best-time line. */
-const ranges = (best = '') => [...best.matchAll(/(\d\d):(\d\d)[–-](\d\d):(\d\d)/g)].map((m) => [+m[1] * 60 + +m[2], +m[3] * 60 + +m[4] || 1440])
+/** The minutes named by "HH:MM–HH:MM" in a best-time line (Hindu lines go on to name the unlucky stretch they keep clear of). */
+const ranges = (best = '') => [...best.split('clear of')[0].matchAll(/(\d\d):(\d\d)[–-](\d\d):(\d\d)/g)].map((m) => [+m[1] * 60 + +m[2], +m[3] * 60 + +m[4] || 1440])
 
 describe('Chinese: days the almanac closes', () => {
   // 22 December 2026, 庚午 in the 子 month, officer 破. 宜 破屋 坏垣 治病 馀事勿取.
@@ -154,6 +154,45 @@ describe('numerology: a best Personal Day is a good day', () => {
   })
 })
 
+describe('Hindu: the hours are cut where the star, the lunar day or the Moon’s sign turns', () => {
+  const FIERCE_SHARP = [1, 5, 8, 9, 10, 17, 18, 19, 24]
+  it('stops the best time for a contract at 17:47 on 20 January 2027, when the Moon enters Ardra', () => {
+    const r = day('vedic', '2027-01-20', 'contract')
+    for (const [, to] of ranges(r.best)) expect(to).toBeLessThanOrEqual(17 * 60 + 48)
+    const after = r.slots!.filter((s) => s.from >= 17 * 60 + 47)
+    expect(after.length).toBeGreaterThan(0)
+    for (const s of after) expect(s.rating).not.toBe('good')
+  })
+  it('calls no day good for a contract when it has no good hour', () => {
+    for (const iso of year2027()) {
+      const r = day('vedic', iso, 'contract', null)
+      if (!r.best) expect(['Fair', 'Avoid'], iso).toContain(r.grade)
+    }
+    expect(day('vedic', '2027-08-15', 'contract', null).warnings.join()).toContain('none of its hours')
+  })
+  it('says when the Moon enters its hardest sign for the person, and offers nothing after', () => {
+    const r = day('vedic', '2027-07-16', 'contract')
+    expect(r.warnings.join()).toMatch(/From \d\d:\d\d the Moon is in its hardest place for you/)
+    const [, h, m] = r.warnings.join().match(/From (\d\d):(\d\d) the Moon/)!
+    for (const s of r.slots!.filter((x) => x.from >= +h * 60 + +m)) expect(s.rating).toBe('poor')
+  })
+  it('never offers a contract an hour under a fierce or sharp star, an empty or new-moon lunar day, or a Mahapata yoga', () => {
+    for (let m = 1; m <= 12; m += 3)
+      for (const d of panchangMonth(2027, m, BANGKOK)) {
+        const r = day('vedic', d.iso, 'contract', null)
+        for (const [from, to] of ranges(r.best)) {
+          const mid = d.sunrise + (from + to) * 30_000 - minutesOf(d.sunrise) * 60_000
+          const at = (ls: { index: number; ends: number | null }[]) => (ls.find((l) => !l.ends || l.ends > mid) ?? ls[ls.length - 1]).index
+          expect(FIERCE_SHARP, d.iso).not.toContain(at(d.nakshatras))
+          expect([4, 9, 14, 19, 24, 29, 30], d.iso).not.toContain(at(d.tithis))
+          expect([16, 26], d.iso).not.toContain(at(d.yogas))
+        }
+      }
+  })
+})
+/** Minutes after midnight in Bangkok. */
+const minutesOf = (t: number) => Math.round(((t / 60_000) + 420) % 1440)
+
 /** Advice that praises an hour, or damns it: neither may sit beside the opposite rating. */
 const PRAISE = /^A lucky|^The best kind|A lucky window|a good time to act|winning hour|luckiest/
 const DAMN = /worst|put off anything|^An unlucky hour:|don’t start|avoid anything important/
@@ -174,6 +213,7 @@ function hoursAgree(art: ArtId, purposes: string[], step: number) {
 
 describe('the best time, the hour table and the advice agree', () => {
   it('Chinese', () => hoursAgree('bazi', ['any', 'contract', 'wedding', 'surgery'], 9))
+  it('Hindu', () => hoursAgree('vedic', ['any', 'contract', 'wedding', 'surgery'], 24))
   it('Zi Wei', () => hoursAgree('ziwei', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('names the early Rat hour as 00:00 to 01:00 and never the 23:00 half with it', () => {
     for (const iso of year2027(3)) {

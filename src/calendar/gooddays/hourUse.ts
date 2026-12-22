@@ -35,7 +35,7 @@ export const CLASH_USE: Tr = {
 /** The hour clashes the person's own birth day. */
 export const CLASH_YOU_USE: Tr = {
   en: 'This hour clashes with your birth day. It may suit other people, but put off anything important of your own.',
-  th: 'ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่เรื่องสำคัญของคุณให้เลื่อนไปก่อน',
+  th: 'ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน',
 }
 /** The almanac's list for the hour names this very matter among the things to avoid. */
 export const WARNED_USE: Tr = {
@@ -55,7 +55,7 @@ export const LUCKY_WEAK_USE: Tr = {
 /** An unlucky hour god eased by the chart or by the almanac's list. */
 export const UNLUCKY_EASED_USE: Tr = {
   en: 'Unlucky in the almanac, but something else in the hour helps: small things are fine.',
-  th: 'ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็ก ๆ ได้',
+  th: 'ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้',
 }
 
 /** Thai ยามอัฐกาล watch planets, by Thai day-planet number (1 Sun … 8 Rahu). */
@@ -107,6 +107,16 @@ export const RAHU_KALAM_USE: Tr = {
   en: 'A bad period every Hindu almanac marks: don’t start anything important now.',
   th: 'ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้',
 }
+/** The Moon in the 8th sign from the person's own. */
+export const MOON8_USE: Tr = {
+  en: 'The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.',
+  th: 'ดวงจันทร์อยู่ตำแหน่งที่หนักที่สุดสำหรับคุณ พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ',
+}
+/** A good choghadiya held back by the star or the lunar day it falls in. */
+export const MUHURTA_WEAK_USE: Tr = {
+  en: 'The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.',
+  th: 'ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น',
+}
 export const ABHIJIT_USE: Tr = {
   en: 'The winning hour around local noon: good for starting almost anything.',
   th: 'ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง',
@@ -141,5 +151,5 @@ export const ZIWEI_USE: Record<'good' | 'fair' | 'poor', Tr> = {
 /** A Zi Wei hour that brings the matter something good and something bad, or only a little of either. */
 export const ZIWEI_MIXED_USE: Tr = {
   en: 'The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.',
-  th: 'ยามนี้มีทั้งแรงหนุนและจุดสะดุดเล็ก ๆ กับเรื่องนี้ ไม่ถึงกับชี้ขาด ทำธุระประจำวันได้',
+  th: 'ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้',
 }
