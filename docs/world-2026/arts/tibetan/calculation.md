@@ -13,6 +13,7 @@ Written 22 December 2026 for J58. This file covers dates and arithmetic. The mea
 | When does the day start? | 05:00 by the clock at the birth place |
 | Unknown birth time | Use the date as given. It can only matter for a birth on New Year's Day itself |
 | Range | Births from 1900, and years up to 2049 |
+| Each day's Tibetan date and Moon place | Yes, both work. Steps and tests are in section 16 |
 
 ## 1. When the year turns
 
@@ -228,7 +229,7 @@ Use the birth animal and the ordinary weekday.
 | Monkey, Bird | Friday | Thursday | Tuesday |
 | Dog | Monday | Wednesday | Thursday |
 
-Source: Benchen. Wikipedia's best and bad days agree. Erlewine (pp. 65 and 66) differs in two rows: Snake has Monday as the bad day, and Monkey has Monday as good and Thursday as bad. The other ten match. This table uses Benchen.
+Source: Benchen. The [Rabten calendar for 2026](https://www.rabten.eu/downloads/calendarEN.pdf) prints the same three days for all twelve animals, and Wikipedia's best and bad days agree. Erlewine (pp. 65 and 66) differs in two rows: Snake has Monday as the bad day, and Monkey has Monday as good and Thursday as bad. The other ten match. This table uses Benchen.
 
 ## 11. Mongolian seat
 
@@ -323,7 +324,7 @@ First day of the 11th month that opens each of those years by the astrologers' r
 ## 14. What the app already has
 
 - **Usable:** `dayNumber` and `fromDayNumber` in `src/core/lunisolar`, `nowIn` in `src/core/time`, `yearStar` in `src/core/luoshu`, the birth place's time zone, and `null` for an unknown time.
-- **New:** one small file with the constants and steps of section 2. There is no Tibetan calendar in the app. `src/astro/ephemeris.ts` isn't needed, because Losar comes from traditional arithmetic and a real new moon can give another day.
+- **New:** one small file with the constants and steps of sections 2 and 16. There is no Tibetan calendar in the app. `src/astro/ephemeris.ts` isn't needed, because Losar comes from traditional arithmetic and a real new moon can give another day.
 - `src/chart/engine` reads any missing sex as male. This art has to ask, or show both seats, when the person hasn't chosen.
 
 ## 15. Still uncertain
@@ -333,3 +334,81 @@ First day of the 11th month that opens each of those years by the astrologers' r
 - **Erlewine's text** was read in a copy of the journal issue saved by the researcher. No public link to that issue was found, so the historian needs to trace one.
 - **Case 11** proves little about direction, since both counts meet at 115. The direction rests on Berzin and Erlewine, and one Mongolian age is all that could be checked.
 - **Berzin says the 11th month is "four months prior" to the new year.** That fits the Kalachakra new year, in month 3. It is two months before Losar.
+
+## 16. Every day's Tibetan date and Moon place
+
+Added 22 December 2026. **Both can be made reliably, so Good days and Calendar can be built on them.** Sources: Janson, sections 6 to 8 and formulas 10.1 to 10.3, with Henning's daily moon step (Janson, 7.24).
+
+### What the numbers mean
+
+- **The date.** The Moon's cycle has 30 "lunar days", slightly shorter than ordinary days on average. A calendar day takes the number of the lunar day running at its dawn. So a number is sometimes used twice (about 8 times a year) and sometimes missed (about 14 times).
+- **The Moon's place** is a calendar value. It is not where the Moon stands in the sky at dawn. Berzin says so ([part 9](https://studybuddhism.com/en/advanced-studies/history-culture/tibetan-astrology/details-of-tibetan-astrology-9-the-tibetan-almanac)), and Janson explains that it is an estimate which moves the Moon one place a day. Don't call it "the Moon at dawn" on screen. Use "today's Moon place in the Tibetan calendar", and never take it from `src/astro` or from the Hindu art.
+
+### Steps
+
+Use the Phugpa row of constants in section 2, plus `aDay = 3781/105840`. `T` is the table function in section 2.
+
+For the end of lunar day `t`, counted from the calendar's starting point:
+
+1. `sun = t × s1/30 + s0`
+2. `c = T([0, 6, 10, 11], 3, 12 × (sun − 1/4))`
+3. `end(t) = t × m1/30 + m0 + T([0, 5, 10, 15, 19, 22, 24, 25], 7, 28 × (t × aDay + a0))/60 − c/60`
+4. `trueSun(t) = sun − c/1620`
+
+For a printed calendar date, `J = dayNumber(y, m, d) + 2440588`. Then:
+
+5. **Find the lunar day:** the smallest `t` with `floor(end(t)) ≥ J`. Start from `floor((J − m0) × 30/m1) − 3` and step up.
+6. **Date and month:** `n = floor((t − 1)/30)`, `date = t − 30n`, `q = 65n + beta`, `x = ceil(q/67)`, `month = mod(x − 1, 12) + 1`, `year = (x − month)/12 + Y0`. It is a leap month if `mod(q, 67)` is 1 or 2.
+7. **Doubled:** if `floor(end(t)) > J`, this is the first of two days with this number. If `floor(end(t − 1)) = J − 2`, it is the second.
+8. **Skipped:** if this isn't a first day and `floor(end(t + 1)) = J`, the next number is missing. The day after this one has `date + 2`. If 30 is missing, the next day is 1, and if 1 is missing, the next day is 2.
+9. **Moon place:** `back = (end(t) − J)/27`, or `1/27` on the first of two doubled days. `place = mod(floor(27 × mod(trueSun(t) + date/30 − back, 1) + 0.000000001), 27)`. The places run from 0 (Aśvinī, Tha-kar) to 26 (Revatī, Nam-dru), as in `rules.md` 10b.
+10. **Day animal**, for the handbook lists in `rules.md` 10d: `mod(J + 1, 12)`, with Mouse as 0. This is Henning's "Solar" animal, not the lunar-date animal he prints beside it.
+
+The tiny number in step 9 is needed. On 8 October 2027 the Moon sits exactly on a boundary, and ordinary JavaScript numbers round it the wrong way without it.
+
+Use the printed date and weekday for calendar squares and Good days. The 05:00 rule in section 3 only matters for "now": before 05:00, today's Tibetan day is still yesterday's.
+
+**Two versions of the daily moon step.** Janson says printed almanacs usually use 1/28. Henning's calendars use the finer 3781/105840, and so do these steps. The date differs on about one day in ten years, for example 19 November 2025: 29 here, 30 with 1/28. A printed calendar may therefore disagree on such a day. This doesn't change any New Year. It probably explains the 12 different dates in `sources.md` case 9. That case also found 41 Moon places out in 40,191. With the steps above, no date or place differs.
+
+### Tested against published days
+
+| Published source | Year | Dates | Moon place, or the pair of elements it gives |
+|---|---|---|---|
+| Henning, day lists | 1899 to 2049 | 55,163 of 55,163 | 55,163 of 55,163 places |
+| Same | Same | All 2,107 skipped numbers; day animal on every day | Weekday and place elements on every day |
+| Janson, table 8: doubled and skipped days, four calendars | 2012 | 48 of 48 cells | |
+| [Rabten calendar](https://www.rabten.eu/downloads/calendarEN.pdf) | 2026 | 364 of 364 | 364 of 364 pairs |
+| [NgalSo Spain, 2020](https://www.ngalso.es/es/calendario-tibetano-2021.pdf) | 2020 to Feb 2021 | 248 of 251 | 277 of 280 pairs |
+| [NgalSo, 2021](https://www.ngalso.es/es/calendario-tibetano-2021-v3-EN.pdf) | 2021 to Mar 2022 | 231 of 250 | 266 of 283 pairs |
+| [NgalSo, 2019](https://www.ngalso.es/es/calender-en-2019.pdf) | 2019 to Feb 2020 | 318 of 356 | 324 of 362 pairs |
+
+Henning's 1954 and 2019 files call both halves of a doubled month 1 "intercalary". The second is labelled "−1", which looks like a slip. We mark only the first as the leap month, as Janson does. Every other leap month agrees.
+
+The Rabten and NgalSo counts cover the days a script could read from the PDFs. In Rabten's, only 15 April was missed, and by eye it matches too: 28, Earth and Water. NgalSo has whole weeks it couldn't read, and those are not counted.
+
+**The NgalSo differences.** They mostly come in runs. Several contradict the calendar's own moon marks: 4 November 2021 is marked "New moon" but numbered 21 (we get 30), and 19 November 2021 is marked "Full moon" but numbered 6 (we get 15). Those are printing slips. Others, such as 11 to 14 February 2019, have no such proof, so they stay counted as differences. The same pages fit the Tsurphu, Mongolian and Bhutanese versions less well than Phugpa in all three years.
+
+**How independent is this?** Janson took constants from Henning, so those two are one voice. Rabten and NgalSo are printed by other Buddhist groups. Neither says what software or almanac it used, so a shared origin can't be ruled out. No scan of a Men-Tsee-Khang almanac was opened.
+
+### Single cases for a test file
+
+| Date | Tibetan date | Moon place | Kind and source |
+|---|---|---|---|
+| 6 Feb 2000 | Leap month 1, day 1 | 21, Earth | Published, Henning |
+| 26 Feb 2012 | Month 1, first of two 5ths | 26, Water | Published, Henning and Janson table 8 |
+| 27 Feb 2012 | Second of the two 5ths | 0, Wind | Published, same |
+| 19 Nov 2025 | Month 9, day 29, second of two | 14, Wind | Published, Henning |
+| 11 Feb 2026 | Month 12, first of two 25ths | 15, Fire | Published, Henning and Rabten |
+| 12 Feb 2026 | Second of the two 25ths | 16, Earth | Published, same |
+| 18 Feb 2026 | Month 1, day 1 | 22, Water; day animal Pig | Published, Henning and Rabten |
+| 23 Feb 2026 | Month 1, day 6; the 7th is skipped | 0, Wind | Published, same |
+| 24 Feb 2026 | Month 1, day 8 | 1, Fire | Published, same |
+| 3 Mar 2026 | Month 1, day 15 | 9, Fire; day animal Mouse | Published, same |
+| 8 Oct 2027 | The boundary case in step 9 | 19, Water | Published, Henning |
+| 22 Dec 2026 at 04:59, "now" | Still 21 December's date | | Made up |
+
+### Limits
+
+- Tested from 1899 to 2049, the same range as section 13.
+- Only the Phugpa Moon place is tested. Don't show a Mongolian or Tsurphu one from these steps.
+- The meanings of the ten pairs are in `rules.md`, not here.
