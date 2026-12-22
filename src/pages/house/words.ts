@@ -6,16 +6,16 @@ const THAI_VIEW = { favours: 'Thai custom favours it too', accepts: 'Thai custom
 
 const EN: HouseWords = {
   title: 'Lucky home',
-  intro: 'What Thai custom and Chinese feng shui say about a lucky home: where the spirit house goes, which way to sleep, how to move in, and where to put the front door, the bed and the stove. Each tip says what people believe, what to do and what to avoid.',
+  intro: 'What Thai custom and Chinese feng shui say about a lucky home. Each tip says what people believe, what to do and what to avoid.',
   introMore: {
-    indian: 'Indian Vastu is here too, for which side suits each room.',
-    japanese: 'Japanese home lore is here too, for the two sides of a home people keep cleanest.',
+    indian: 'There are tips from Vastu too, India’s old art of laying out a home.',
+    japanese: 'From Japan there are beliefs about the two sides of a home to keep cleanest.',
   },
   notice: 'These are beliefs, not building rules. For anything structural, ask a builder or an architect.',
   cowAlt: 'The cow, saying hello',
   tradition: 'Whose belief',
   topic: 'Part of the home',
-  traditions: { thai: 'Thai', chinese: 'Chinese feng shui', indian: 'Indian Vastu', japanese: 'Japanese home lore' },
+  traditions: { thai: 'Thai', chinese: 'Chinese feng shui', indian: 'Indian Vastu', japanese: 'Japanese home beliefs' },
   topics: {
     'spirit-house': 'Spirit house',
     shrine: 'Buddha shelf',
@@ -68,10 +68,10 @@ const EN: HouseWords = {
   dirHowToFace: 'To find which way your house faces, stand in the front doorway looking out (in a condo, at the balcony or the largest window) and read the direction with the feng shui compass in this app, or with your phone’s own compass app.',
   compassButton: 'Use the compass',
   houseChart: 'Open my house chart',
-  houseChartNote: 'Feng shui’s Flying Stars art reads the whole house from the way it faces and the year it was built. Put your rooms on its plan to see what to do in each one.',
+  houseChartNote: 'A feng shui method called Flying Stars reads the whole house from the way it faces and the year it was built. Put your rooms on its plan to see what to do in each one.',
   numberLink: 'Is my house number lucky?',
   movingTitle: 'Moving day',
-  movingText: 'Thai and Chinese custom both pick the day to move in with care. Good days can look one up for you in every art.',
+  movingText: 'Thai and Chinese custom both pick the day to move in with care. The Good days page can find one for you.',
   movingButton: 'Find a day to move in',
 }
 

@@ -232,7 +232,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
         <h3>
           {v.chaptersTitle[0]} <Note>{v.chaptersTitle[1]}</Note>
         </h3>
-        <p className="small muted">{v.chaptersNote(planet(chart.dasha.balance.lord), chart.dasha.balance.years.toFixed(2))}</p>
+        <p className="small muted">{v.chaptersNote(planet(chart.dasha.balance.lord), v.yearsLeft(chart.dasha.balance.years))}</p>
         <div className="vd-dasha">
           {chart.dasha.mahas.slice(0, 10).map((m, i) => {
             const cur = at >= m.start && at < m.end

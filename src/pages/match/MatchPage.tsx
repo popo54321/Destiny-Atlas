@@ -273,9 +273,12 @@ function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string;
           </div>
         ))}
       </div>
+      <p className="small muted">{ui.scoreScale}</p>
       {first && (
         <p className="small mt-first">
-          <b>{first.title}</b> <span className="muted">({first.arts.join(', ')})</span>
+          <b>
+            {aw.watch}: {first.title}
+          </b> <span className="muted">({first.arts.join(', ')})</span>
           <span className="mt-tip">
             <b>{aw.whatToDo}</b> {first.tip}
           </span>

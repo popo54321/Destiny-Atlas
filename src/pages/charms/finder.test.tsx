@@ -103,7 +103,7 @@ describe('the page', () => {
   it('opens on the charms of the chosen tradition, says so, and shows every one on request', () => {
     show('culture:korean')
     expect(cards()).toEqual(CHARMS.filter((c) => c.traditions.includes('korean')).map((c) => c.names.en))
-    expect(box.textContent).toContain('Showing Korean only, as you chose under “What to see”.')
+    expect(box.textContent).toContain('Showing Korean only, as you chose under “What to see” (the 👁️ button at the top).')
     click('Show all')
     expect(cards()).toHaveLength(CHARMS.length)
   })

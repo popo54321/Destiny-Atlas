@@ -1,28 +1,36 @@
 // Thai astrology's words on the Read together card (systems/togetherWords.ts puts them under `thai`).
+import type { ReukGroup } from 'suriyayatra'
 import { DAY_PLANET_EN, SIGN_EN as THAI_SIGN_EN, type DayPlanet, type YMD } from './thai.ts'
 import { fmtDate as thaiDate } from './reading.ts'
-import { WEEKDAY_TEXT } from './texts.ts'
+import { SIGN_TEXT, WEEKDAY_TEXT } from './texts.ts'
+import { THAI_VIEW } from './plainView.ts'
 
 export interface ThaiTogetherWords {
   born: string
   bornValue: (p: DayPlanet) => string
   rising: string
   moon: string
-  sign: (s: number) => string
+  /** The rising sign with the manner it gives. */
+  risingValue: (s: number) => string
+  /** The Moon's sign with what its star group makes you good at. */
+  moonValue: (s: number, reuk: ReukGroup) => string
   maha: string
   mahaValue: (p: DayPlanet, start: YMD, end: YMD) => string
   animal: string
   animalValue: (en: string, th: string) => string
 }
 
+const low = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
+
 export const THAI_TOGETHER_EN: ThaiTogetherWords = {
-  born: 'Born on',
-  bornValue: (p) => `${WEEKDAY_TEXT[p].day} (${DAY_PLANET_EN[p]}), lucky colour ${WEEKDAY_TEXT[p].colour}`,
-  rising: 'ลัคนา Rising sign',
-  moon: 'Moon',
-  sign: (s) => `${THAI_SIGN_EN[s]}`,
-  maha: 'มหาทักษา Life period',
-  mahaValue: (p, a, b) => `${DAY_PLANET_EN[p]} period, ${thaiDate(a)} to ${thaiDate(b)}`,
-  animal: 'Year animal',
+  born: 'The day you were born',
+  bornValue: (p) => `${WEEKDAY_TEXT[p].day}, lucky colour ${WEEKDAY_TEXT[p].colour}`,
+  rising: 'How you come across (rising sign, ลัคนา)',
+  moon: 'Your feelings and instincts (Moon sign)',
+  risingValue: (s) => `${THAI_SIGN_EN[s]}: ${low(SIGN_TEXT[s].lagna.split('.')[0])}`,
+  moonValue: (s, reuk) => `${THAI_SIGN_EN[s]}, with a feel for ${THAI_VIEW.en.reuk[reuk]}`,
+  maha: 'Your life chapter now (มหาทักษา)',
+  mahaValue: (p, a, b) => `${thaiDate(a)} to ${thaiDate(b)} (${DAY_PLANET_EN[p]})`,
+  animal: 'The animal of your birth year',
   animalValue: (en, th) => `${en} (ปี${th})`,
 }

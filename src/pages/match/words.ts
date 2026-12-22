@@ -34,6 +34,7 @@ const EN: MatchPageWords = {
   and: (a, b) => `${a} and ${b}:`,
   ofArtsSayGood: (good, length, x, score) => `${good} of ${length} arts say good${x}; the average score is ${score} of 100.`,
   scoreInEachArt: 'Score in each art',
+  scoreScale: 'Scores are out of 100: 60 or more is good, 40 or less is hard.',
   compatibility: 'Compatibility',
   twoSavedPeopleCompared: 'Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.',
   compatibilityNeedsTwoPeople: 'Compatibility needs two people. Add the second person’s birth details first.',

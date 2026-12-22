@@ -112,7 +112,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     names: { en: 'Cat', th: 'แมว', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '貓' }] },
     keywords: ['cats', 'kitten', 'black cat', 'ลูกแมว', 'แมวดำ', 'แมวกัด'],
     thai: {
-      says: { en: 'A gentle warning. A black cat is read as a spell of bad luck; other pages say to look after your things and your words.', th: 'เตือนเบาๆ แมวดำ ทายว่าจะมีเคราะห์ บางแหล่งว่าให้ระวังทรัพย์สินและคำพูด' },
+      says: { en: 'A gentle warning. A black cat is read as a spell of bad luck; other sources say to look after your things and your words.', th: 'เตือนเบาๆ แมวดำ ทายว่าจะมีเคราะห์ บางแหล่งว่าให้ระวังทรัพย์สินและคำพูด' },
       numbers: [{ digits: ['4', '9', '1'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['5', '8', '58', '95', '249', '823'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
     },
     chinese: {
@@ -366,7 +366,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     names: { en: 'Teeth falling out', th: 'ฟันหัก ฟันหลุด', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '齒落' }] },
     keywords: ['tooth', 'teeth', 'ฟัน', 'ฟันร่วง', 'ฟันหลุด', 'ฟันหัก', 'ฟันโยก', 'ฟันแตก', 'ถอนฟัน', 'ฟันผุ', 'losing teeth', 'tooth fell out', 'teeth falling out', 'broken tooth', 'dentist'],
     thai: {
-      says: { en: 'The old Thai saying is a sad one: you may lose an older relative. People answer it by making merit and looking after the elders at home. Upper teeth stand for the father’s side, lower teeth for the mother’s.', th: 'คนโบราณว่าเป็นฝันไม่ดี อาจเสียญาติผู้ใหญ่ คนที่ฝันจึงมักไปไหว้พระทำบุญและดูแลผู้ใหญ่ในบ้านให้ดี ฟันบนหมายถึงฝ่ายพ่อ ฟันล่างหมายถึงฝ่ายแม่' },
+      says: { en: 'The old Thai saying is a sad one: you may lose an older relative. People answer it by doing good deeds (making merit) and looking after the elders at home. Upper teeth stand for the father’s side, lower teeth for the mother’s.', th: 'คนโบราณว่าเป็นฝันไม่ดี อาจเสียญาติผู้ใหญ่ คนที่ฝันจึงมักไปไหว้พระทำบุญและดูแลผู้ใหญ่ในบ้านให้ดี ฟันบนหมายถึงฝ่ายพ่อ ฟันล่างหมายถึงฝ่ายแม่' },
       numbers: [{ digits: ['30', '37', '42', '50', '67', '170', '223', '419', '553', '838'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
     },
     chinese: {
@@ -392,7 +392,7 @@ const FIRST_DREAMS: readonly Dream[] = [
       lines: ['頭禿髮落皆凶事', '剃頭剪髮家內凶'],
     },
     western: { says: { en: 'Depends. Neat, combed hair means things get better; grey hair or thinning hair mean worry.', th: 'ขึ้นอยู่กับผม ผมหวีเรียบร้อย ทายว่าจะดีขึ้น ผมหงอกหรือผมบางแปลว่าจะมีเรื่องกังวล' } },
-    calm: { en: 'The books disagree. Thai pages say a short haircut makes life better, the Chinese book is wary of losing hair. Miller likes hair that is neat and combed.', th: 'ตำราไม่ตรงกัน ฝั่งไทยว่าตัดผมสั้นชีวิตดีขึ้น ตำราจีนไม่ชอบผมร่วง ส่วนมิลเลอร์ว่าผมหวีเรียบร้อยถึงจะดี' },
+    calm: { en: 'The books disagree. Thai books say a short haircut makes life better, the Chinese book is wary of losing hair. Miller likes hair that is neat and combed.', th: 'ตำราไม่ตรงกัน ฝั่งไทยว่าตัดผมสั้นชีวิตดีขึ้น ตำราจีนไม่ชอบผมร่วง ส่วนมิลเลอร์ว่าผมหวีเรียบร้อยถึงจะดี' },
     sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
   },
   {
@@ -438,7 +438,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     names: { en: 'Being pregnant', th: 'ตั้งท้อง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '孕' }] },
     keywords: ['pregnancy', 'pregnant', 'expecting', 'ท้อง', 'ตั้งครรภ์', 'ตั้งท้อง', 'ท้องแก่', 'คนท้อง'],
     thai: {
-      says: { en: 'Thai pages give lucky numbers for it, usually with a 0. One says someone will bring you luck and travel will go smoothly, but not to take money risks yet.', th: 'มีเลขให้ มักมีเลขศูนย์ด้วย แหล่งหนึ่งว่าจะมีคนนำโชคมาให้และเดินทางราบรื่น แต่ยังไม่ควรลงทุนเสี่ยง' },
+      says: { en: 'Thai sources give lucky numbers for it, usually with a 0. One says someone will bring you luck and travel will go smoothly, but not to take money risks yet.', th: 'มีเลขให้ มักมีเลขศูนย์ด้วย แหล่งหนึ่งว่าจะมีคนนำโชคมาให้และเดินทางราบรื่น แต่ยังไม่ควรลงทุนเสี่ยง' },
       numbers: [{ digits: ['01', '10', '20', '02'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['0', '1', '2', '4', '5', '9', '09', '490'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
     },
     chinese: {
@@ -446,7 +446,7 @@ const FIRST_DREAMS: readonly Dream[] = [
       lines: ['攜手上橋妻有孕', '抱物上山孕貴子', '妻有孕主外私情'],
     },
     western: { says: { en: 'If you really are pregnant, it means a safe birth and a quick recovery. For anyone else Miller is gloomy: unhappiness at home, or gossip.', th: 'ถ้าตั้งท้องอยู่จริง ทายว่าจะคลอดปลอดภัยและฟื้นตัวเร็ว ถ้าไม่ได้ท้อง มิลเลอร์ออกไปทางร้าย แปลว่าจะไม่มีความสุขในบ้านหรือโดนนินทา' } },
-    calm: { en: 'The Thai pages see luck and new things growing, and Miller’s gloom is a hundred years old. The dream is not a pregnancy test.', th: 'ตำราไทยว่าจะมีคนนำโชคมาให้ คำทำนายแง่ร้ายของมิลเลอร์เขียนไว้เกินร้อยปีแล้ว ฝันแบบนี้ไม่ได้แปลว่าท้องจริง' },
+    calm: { en: 'Thai belief sees luck and new things growing, and Miller’s gloom is a hundred years old. The dream is not a pregnancy test.', th: 'ตำราไทยว่าจะมีคนนำโชคมาให้ คำทำนายแง่ร้ายของมิลเลอร์เขียนไว้เกินร้อยปีแล้ว ฝันแบบนี้ไม่ได้แปลว่าท้องจริง' },
     sources: [{ title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
   },
   {
@@ -528,7 +528,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     names: { en: 'Falling', th: 'ตกจากที่สูง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '落' }] },
     keywords: ['fall', 'fell', 'falling down', 'falling off a cliff', 'cliff', 'fall downstairs', 'ตก', 'ตกตึก', 'ตกบันได', 'ตกเหว', 'ร่วง', 'หล่น', 'ตกหลุม', 'ตกจากที่สูง'],
     thai: {
-      says: { en: 'A nudge to be careful with work and money. The same page notes that falling dreams often come with the jolt the body gives as you drop off to sleep.', th: 'เตือนให้รอบคอบเรื่องงานและการเงิน หน้าเดียวกันบอกว่าฝันตกจากที่สูงมักมากับอาการสะดุ้งตอนเพิ่งหลับ' },
+      says: { en: 'A nudge to be careful with work and money. The same source notes that falling dreams often come with the jolt the body gives as you drop off to sleep.', th: 'เตือนให้รอบคอบเรื่องงานและการเงิน แหล่งเดียวกันบอกว่าฝันตกจากที่สูงมักมากับอาการสะดุ้งตอนเพิ่งหลับ' },
       numbers: [],
     },
     chinese: {
@@ -546,7 +546,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     names: { en: 'Someone who has died', th: 'คนที่เสียชีวิตแล้ว หรือญาติที่ล่วงลับ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '死人' }] },
     keywords: ['dead', 'dead relative', 'corpse', 'dead body', 'passed away', 'deceased', 'late mother', 'late father', 'late husband', 'late wife', 'late grandmother', 'someone who died', 'dead mother', 'dead father', 'dead grandmother', 'dead grandfather', 'ญาติที่ตาย', 'ศพ', 'คนตาย', 'dead person', 'เสียไปแล้ว', 'ที่เสียไปแล้ว', 'เสียแล้ว', 'ที่เสีย', 'ที่ตาย', 'ตายไปแล้ว', 'ที่ตายไปแล้ว', 'ตายแล้ว', 'คนที่เสียชีวิต', 'ที่เสียชีวิต', 'เสียชีวิตไปแล้ว', 'ล่วงลับ', 'ผู้ล่วงลับ', 'จากไปแล้ว', 'คนตายแล้วฟื้น'],
     thai: {
-      says: { en: 'Surprisingly lucky in Thai belief: a stranger’s body means a windfall or good news from far away. A relative who has died, smiling, comes to bring luck; looking sad, they may want you to make merit for them.', th: 'ตามความเชื่อไทยกลับเป็นฝันดี เห็นศพหรือคนตายที่ไม่รู้จัก ทายว่าจะได้ลาภก้อนโตหรือข่าวดีจากทางไกล ญาติที่ล่วงลับยิ้มแย้มแปลว่ามาให้โชค ถ้าหน้าเศร้าอาจอยากให้ทำบุญไปให้' },
+      says: { en: 'Surprisingly lucky in Thai belief: a stranger’s body means a windfall or good news from far away. A relative who has died, smiling, comes to bring luck; looking sad, they may want you to do a good deed in their name (make merit).', th: 'ตามความเชื่อไทยกลับเป็นฝันดี เห็นศพหรือคนตายที่ไม่รู้จัก ทายว่าจะได้ลาภก้อนโตหรือข่าวดีจากทางไกล ญาติที่ล่วงลับยิ้มแย้มแปลว่ามาให้โชค ถ้าหน้าเศร้าอาจอยากให้ทำบุญไปให้' },
       numbers: [{ digits: ['0', '4', '1', '14', '10', '40', '410', '041'], from: { en: 'PPTV', th: 'พีพีทีวี' } }, { digits: ['8', '67', '75', '28', '792', '281'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
     },
     chinese: {
@@ -554,7 +554,7 @@ const FIRST_DREAMS: readonly Dream[] = [
       lines: ['見先亡尊長大吉', '先祖考言求食吉', '死人復活主有信', '死人哭懷者得財', '死人立者主大凶', '開棺與死人言凶'],
     },
     western: { says: { en: 'Miller treats it as advice: if a parent or relative who has died speaks to you, take care with deals and listen to the advice.', th: 'มิลเลอร์ถือเป็นคำแนะนำ ถ้าพ่อแม่หรือญาติที่ล่วงลับมาพูดด้วย ให้ระวังเรื่องสัญญาและฟังคำแนะนำนั้น' } },
-    calm: { en: 'Thai and Chinese books read most dreams of the dead as luck or news, not as a warning. If it was someone you loved, many people make merit in their name.', th: 'ตำราไทยและจีนส่วนใหญ่ว่าฝันเห็นคนตายเป็นโชคหรือข่าว ไม่ใช่ลางร้าย ถ้าเป็นคนที่รัก หลายคนก็ทำบุญอุทิศไปให้' },
+    calm: { en: 'Thai and Chinese books read most dreams of the dead as luck or news, not as a warning. If it was someone you loved, many Thais do a good deed in their name (make merit).', th: 'ตำราไทยและจีนส่วนใหญ่ว่าฝันเห็นคนตายเป็นโชคหรือข่าว ไม่ใช่ลางร้าย ถ้าเป็นคนที่รัก หลายคนก็ทำบุญอุทิศไปให้' },
     sources: [{ title: 'ทำนายฝัน ฝันเห็นงู ฝันเห็นคนตาย หมายถึงอะไร ตีเป็นเลขเด็ดงวดนี้', by: 'PPTV', url: 'https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/274315' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
   },
   {

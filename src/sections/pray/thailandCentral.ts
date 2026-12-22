@@ -19,7 +19,7 @@ const NO_MEAT_EGG = b('No meat, savoury food or eggs among the offerings, not ev
 const LAKSHMI = b('Lakshmi, the Hindu goddess of wealth and love, wife of the god Vishnu', 'พระแม่ลักษมี เทวีแห่งความร่ำรวยและความรัก พระชายาของพระวิษณุ (พระนารายณ์)')
 const LAKSHMI_SET = b('9 sticks of incense, 8 lotuses (pink if you can), and 5–8 red apples or 5 kinds of lucky fruit.', 'ธูป 9 ดอก ดอกบัว 8 ดอก (สีชมพูยิ่งดี) และแอปเปิลแดง 5–8 ลูก หรือผลไม้มงคล 5 อย่าง')
 const LAKSHMI_NAME = b('Tell her your full name, address and date of birth, and describe clearly what you hope for.', 'บอกชื่อ นามสกุล ที่อยู่ และวันเดือนปีเกิดให้ชัด แล้วบอกสิ่งที่ขออย่างละเอียด')
-const LAKSHMI_NO_VOW = b('One guide says to simply ask and not to promise her a gift in return (บน). Instead, plan to make merit, pray, meditate or eat vegetarian for 1–3 months once the wish comes true.', 'มีคู่มือแนะนำให้ขอเฉยๆ ห้ามบน แต่ตั้งใจไว้ว่าถ้าสมหวังจะทำบุญ สวดมนต์ นั่งสมาธิ หรือกินมังสวิรัติ 1–3 เดือน')
+const LAKSHMI_NO_VOW = b('One guide says to simply ask and not to promise her a gift in return (บน). Instead, plan to do good deeds such as giving to a temple (make merit), pray, meditate or eat vegetarian for 1–3 months once the wish comes true.', 'มีคู่มือแนะนำให้ขอเฉยๆ ห้ามบน แต่ตั้งใจไว้ว่าถ้าสมหวังจะทำบุญ สวดมนต์ นั่งสมาธิ หรือกินมังสวิรัติ 1–3 เดือน')
 const LAKSHMI_MANTRA = b(`The short prayer is “${LAKSHMI_LINE.sound}” (${LAKSHMI_LINE.text}).`, `บทสวดแบบย่อคือ “${LAKSHMI_LINE.text}”`)
 const LAKSHMI_WAY_OUT = b('When you finish, don’t walk back the way you came. Leave by the other side, passing in front of her: people say this way she sees you and grants the wish.', 'ไหว้เสร็จแล้วอย่าเดินย้อนทางเดิม ให้ออกอีกทางที่ผ่านหน้าพระแม่ เชื่อกันว่าท่านจะเห็นเราและรับคำขอ')
 const LAKSHMI_FRIDAY = b('People suggest going on a Friday and wearing pink or another bright colour, because they say Lakshmi likes pink.', 'คนนิยมไปวันศุกร์ และใส่เสื้อสีชมพูหรือสีสดใส เพราะเชื่อกันว่าพระแม่ลักษมีโปรดสีชมพู')
@@ -35,7 +35,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('Ganesha, the elephant-headed Hindu god of success, the arts and learning, who clears obstacles', 'พระพิฆเนศ เทพแห่งความสำเร็จ ศิลปะ และความรู้ ผู้ขจัดอุปสรรค'),
     askFor: ['work', 'study', 'money'],
     why: b(
-      'Ganesha is the god Hindus pray to first, and people say he smooths the way for anything new. Office workers and visitors ask him for success at work, in study, in business and in creative work. In the same square stands a five-headed figure that guides disagree about: many call it the Trimurti and ask it for love, but Kapook says it is Sadashiva, a form of the god Shiva. For the Trimurti itself, Thairath points to the shrine at Empire Tower on Sathon Road.',
+      'Ganesha is the god Hindus pray to first, and people say he smooths the way for anything new. Office workers and visitors ask him for success at work, in study, in business and in creative work. In the same square stands a five-headed figure that guides disagree about: many call it the Trimurti and ask it for love, but the website Kapook says it is Sadashiva, a form of the god Shiva. For the Trimurti itself, the newspaper Thairath points to the shrine at Empire Tower on Sathon Road.',
       'พระพิฆเนศเป็นเทพที่ต้องไหว้เป็นองค์แรก (องค์ปฐมบูชา) เชื่อกันว่าช่วยให้การเริ่มต้นใหม่ราบรื่น คนทำงานและนักท่องเที่ยวมาขอเรื่องงาน การเรียน ธุรกิจ และงานสร้างสรรค์ ในลานเดียวกันมีเทวรูปห้าเศียรที่คู่มือพูดไม่ตรงกัน หลายคนเรียกว่าพระตรีมูรติแล้วไปขอความรัก แต่กระปุกบอกว่าเป็นพระสทาศิวะ (พระศิวะห้าเศียร) ส่วนพระตรีมูรติ ไทยรัฐระบุว่าองค์ที่หน้าตึกเอ็มไพร์ทาวเวอร์ ถนนสาทร',
     ),
     howToPray: [
@@ -59,14 +59,14 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('The Trimurti: the Hindu gods Brahma, Vishnu and Shiva in one figure', 'พระตรีมูรติ คือพระพรหม พระวิษณุ และพระศิวะ รวมในองค์เดียว'),
     askFor: ['love', 'visa', 'work'],
     why: b(
-      'Thairath calls this the real Trimurti (ของจริง). Guides disagree about the better-known five-headed figure in front of CentralWorld: some call it the Trimurti, others say it is Sadashiva, a form of Shiva. People come here to ask for love and for success at work, and New Step, a work-and-travel agency, lists it among five places in Bangkok to pray before a US visa interview.',
+      'The newspaper Thairath calls this the real Trimurti (ของจริง). Guides disagree about the better-known five-headed figure in front of CentralWorld: some call it the Trimurti, others say it is Sadashiva, a form of Shiva. People come here to ask for love and for success at work, and New Step, a work-and-travel agency, lists it among five places in Bangkok to pray before a US visa interview.',
       'ไทยรัฐระบุว่าองค์นี้คือพระตรีมูรติ “ของจริง” ส่วนเทวรูปห้าเศียรที่คนรู้จักมากกว่าที่ลานหน้าเซ็นทรัลเวิลด์ คู่มือพูดไม่ตรงกัน บ้างว่าเป็นพระตรีมูรติ บ้างว่าเป็นพระสทาศิวะ (พระศิวะห้าเศียร) คนมาขอเรื่องความรักและการงาน และบริษัทเวิร์กแอนด์ทราเวลชื่อนิวสเต็ป จัดให้เป็นหนึ่งในห้าที่ขอพรในกรุงเทพฯ ก่อนสัมภาษณ์วีซ่าอเมริกา',
     ),
     howToPray: [
       b('Guides say to pray to Ganesha first, every time, before the Trimurti.', 'คู่มือแนะนำให้ไหว้พระพิฆเนศก่อนไหว้พระตรีมูรติทุกครั้ง'),
       b('Say your full name and address, then describe the partner you hope to meet in detail. Some write it on red paper.', 'บอกชื่อ นามสกุล และที่อยู่ แล้วบอกลักษณะคนที่อยากเจอให้ละเอียด บางคนเขียนลงกระดาษสีแดง'),
       b('Say what you will do if the wish comes true, such as coming back to give thanks.', 'บอกด้วยว่าถ้าสมหวังจะทำอะไร เช่น กลับมาไหว้ท่านอีก'),
-      b('Thairath gives Thursday at 9:30 in the evening as the time to pray.', 'ไทยรัฐแนะนำให้ไหว้วันพฤหัสบดี เวลา 21:30 น.'),
+      b('The newspaper Thairath gives Thursday at 9:30 in the evening as the time to pray.', 'ไทยรัฐแนะนำให้ไหว้วันพฤหัสบดี เวลา 21:30 น.'),
     ],
     offerings: [
       b('For the Trimurti, guides list a red tray, 9 red incense sticks, 9 red roses, 9 pieces of fruit and a bottle of red drink.', 'ของไหว้พระตรีมูรติตามคู่มือ ถาดแดง ธูปแดง 9 ดอก กุหลาบแดง 9 ดอก ผลไม้ 9 ผล และน้ำแดง 1 ขวด'),
@@ -109,7 +109,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: LAKSHMI,
     askFor: ['love', 'money', 'work'],
     why: b(
-      'People say Lakshmi was a faithful wife to Vishnu, so they ask her for love that lasts, as well as money and success at work. Thairath reports that in 2023 she was hugely popular with young women hoping for a partner. One guide says many couples have found each other after praying here.',
+      'People say Lakshmi was a faithful wife to Vishnu, so they ask her for love that lasts, as well as money and success at work. The newspaper Thairath reports that in 2023 she was hugely popular with young women hoping for a partner. One guide says many couples have found each other after praying here.',
       'เชื่อกันว่าพระแม่ลักษมีซื่อสัตย์ต่อพระสวามี คนจึงมาขอความรักที่มั่นคง รวมถึงเรื่องเงินและการงาน ไทยรัฐบอกว่าในปี พ.ศ. 2566 สาวๆ ที่อยากมีคู่นิยมมาขอพรท่านมาก มีคู่มือบอกว่าสมหวังจากที่นี่กันมาหลายคู่แล้ว',
     ),
     howToPray: [LAKSHMI_NAME, LAKSHMI_NO_VOW, LAKSHMI_MANTRA, LAKSHMI_WAY_OUT],
@@ -131,7 +131,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: LAKSHMI,
     askFor: ['love', 'money', 'work'],
     why: b(
-      'Thairath lists this among the main places in Bangkok to pray to Lakshmi, who is known for faithful love. People believe praying to her brings good love, luck, work and money. It stays open until 22.00.',
+      'The newspaper Thairath lists this among the main places in Bangkok to pray to Lakshmi, who is known for faithful love. People believe praying to her brings good love, luck, work and money. It stays open until 22.00.',
       'ไทยรัฐจัดให้เป็นที่ไหว้พระแม่ลักษมีหลักแห่งหนึ่งในกรุงเทพฯ ท่านขึ้นชื่อเรื่องความรักที่มั่นคง เชื่อกันว่าบูชาแล้วจะมีความรักที่ดี มีโชค การงาน และการเงิน ที่นี่เปิดถึงสี่ทุ่ม',
     ),
     howToPray: [LAKSHMI_NAME, LAKSHMI_MANTRA, LAKSHMI_WAY_OUT],
@@ -172,7 +172,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('Vishnu, the Hindu god who protects the world and keeps it in balance; his wife Lakshmi is worshipped here too', 'พระวิษณุ เทพผู้รักษาและคุ้มครองโลกตามความเชื่อฮินดู ที่นี่ไหว้พระแม่ลักษมี พระชายาของท่านได้ด้วย'),
     askFor: ['work', 'protection', 'love'],
     why: b(
-      'People pray to Vishnu here for success at work, a steady life and protection, and say he brings balance and calm. Thairath also lists the temple among the main places in Bangkok to pray to Lakshmi for faithful love.',
+      'People pray to Vishnu here for success at work, a steady life and protection, and say he brings balance and calm. The newspaper Thairath also lists the temple among the main places in Bangkok to pray to Lakshmi for faithful love.',
       'คนมาไหว้พระวิษณุเพื่อขอเรื่องงาน ความมั่นคง และให้ท่านคุ้มครอง เชื่อกันว่าท่านนำความสมดุลและความสงบมาสู่ชีวิต ไทยรัฐยังจัดให้วัดนี้เป็นที่ไหว้พระแม่ลักษมีขอความรักแห่งหนึ่งในกรุงเทพฯ ด้วย',
     ),
     howToPray: [b('Offer yellow flowers, clean water and fruit to Vishnu.', 'ถวายดอกไม้สีเหลือง น้ำสะอาด และผลไม้แด่พระวิษณุ'), ONE_WISH, LAKSHMI_WAY_OUT],
@@ -213,7 +213,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('Ya Faeng (Yai Faeng), the woman who built the temple. Her statue is in the Ya Faeng building behind the main chapel', 'ย่าแฟง (ยายแฟง) ผู้สร้างวัด รูปหล่อของท่านอยู่ที่อาคารย่าแฟง หลังพระอุโบสถ'),
     askFor: ['love', 'luck', 'work'],
     why: b(
-      'Yai Faeng was a rich woman of old Bangkok who ran a brothel and liked to make merit. She built this temple, first called Wat Mai Yai Faeng; it was later restored and renamed Wat Kanikaphon. People believe she helps with love, luck and work, and many more came after a hit TV drama, คุณพี่เจ้าขา ดิฉันเป็นห่านมิใช่หงส์, featured her.',
+      'Yai Faeng was a rich woman of old Bangkok who ran a brothel and liked to make merit. She built this temple, first called Wat Mai Yai Faeng; it was later restored and renamed Wat Kanikaphon. People believe she helps with love, luck and work, and many more came after a hit Thai TV drama featured her.',
       'ยายแฟงเป็นคนมีเงินในกรุงเทพฯ สมัยก่อน เป็นเจ้าของโรงคณิกา (โรงยายแฟง) และชอบทำบุญ ท่านสร้างวัดนี้ไว้ ชื่อเดิมว่าวัดใหม่ยายแฟง ภายหลังบูรณะและเปลี่ยนชื่อเป็นวัดคณิกาผล เชื่อกันว่าขอย่าแฟงแล้วจะสมหวังเรื่องความรัก โชคลาภ และการงาน คนมากันมากขึ้นหลังละคร “คุณพี่เจ้าขา ดิฉันเป็นห่านมิใช่หงส์” ออกอากาศ',
     ),
     howToPray: [b('Buy an offering set at the front of the temple and go to the Ya Faeng building behind the chapel.', 'ซื้อชุดของไหว้หน้าวัด แล้วไปที่อาคารย่าแฟงหลังพระอุโบสถ'), LIGHT_INCENSE, ONE_WISH],
@@ -318,12 +318,12 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('Pho Pu Thepharak, a guardian spirit', 'พ่อปู่เทพารักษ์ เทพารักษ์ผู้ดูแลพื้นที่'),
     askFor: ['luck', 'work'],
     why: b(
-      'People here call him Pho Pu Thepharak. About ten years before Thairath wrote about him, he was so famous for luck and success that people gave thanks with outdoor film shows and likay (Thai folk theatre), and stalls lined both sides of the road. Thairath reports that some even won the first prize in the lottery.',
+      'People here call him Pho Pu Thepharak. About ten years before the newspaper Thairath wrote about him, he was so famous for luck and success that people gave thanks with outdoor film shows and likay (Thai folk theatre), and stalls lined both sides of the road. Thairath reports that some even won the first prize in the lottery.',
       'คนแถวนี้เรียกท่านว่า “พ่อปู่เทพารักษ์” ตอนที่ไทยรัฐเขียนถึงท่าน เล่าย้อนไปว่าราวสิบปีก่อนหน้านั้น ท่านดังเรื่องให้โชคลาภและความสำเร็จมาก ถึงขั้นมีคนแก้บนด้วยการเปิดวิกฉายหนังและจ้างลิเกมาเล่น ร้านค้ามาตั้งเต็มสองฝั่งถนน ไทยรัฐบอกว่ามีคนถูกรางวัลที่ 1 ด้วย',
     ),
     howToPray: [LIGHT_INCENSE, ONE_WISH],
     offerings: [FLOWERS],
-    thanks: [b('To give thanks when a wish comes true (แก้บน), Thairath mentions garlands and beer.', 'ถ้าสมหวัง ไทยรัฐเล่าว่าคนแก้บนด้วยพวงมาลัยและเบียร์')],
+    thanks: [b('To give thanks when a wish comes true (แก้บน), the newspaper Thairath mentions garlands and beer.', 'ถ้าสมหวัง ไทยรัฐเล่าว่าคนแก้บนด้วยพวงมาลัยและเบียร์')],
     etiquette: [POLITE, QUIET],
     visitNote: b('From Khae Rai junction, turn towards Sanam Bin Nam before the Chao Phraya bridge; the shrine is opposite Ton Sak market, before the Ministry of Commerce.', 'จากแยกแคราย เลี้ยวไปทางสนามบินน้ำก่อนข้ามแม่น้ำเจ้าพระยา ศาลอยู่ตรงข้ามตลาดนัดต้นสัก ก่อนถึงกระทรวงพาณิชย์'),
     sources: [SRC.poThairath2423600],
@@ -453,7 +453,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('Luang Pho Ruay, a famous monk whose body lies in a glass coffin', 'หลวงพ่อรวย เกจิอาจารย์ชื่อดัง สรีรสังขารบรรจุอยู่ในโลงแก้ว'),
     askFor: ['money', 'work'],
     why: b(
-      'Luang Pho Ruay, a monk many people revere, lived at this temple. People come to pay respect to his body in its glass coffin and ask to become rich and successful (ruay means rich), and many take home amulets for luck in return for a donation. His body rests in the Phra Mahathat Chedi Mongkhon Sitthachan, a two-level chedi open to visitors.',
+      'Luang Pho Ruay, a monk many people revere, lived at this temple. People come to pay respect to his body in its glass coffin and ask to become rich and successful (ruay means rich), and many take home amulets for luck in return for a donation. His body rests in the Phra Mahathat Chedi Mongkhon Sitthachan, a two-level relic tower open to visitors.',
       'หลวงพ่อรวยเคยจำพรรษาที่วัดนี้ ท่านเป็นเกจิอาจารย์ที่คนเคารพมาก คนมากราบสรีรสังขารของท่านที่บรรจุอยู่ในโลงแก้ว ขอให้ร่ำรวยและประสบความสำเร็จ แล้วเช่าวัตถุมงคลไปเสริมดวง โลงแก้วอยู่ในพระมหาธาตุเจดีย์มงคลสิทธาจารย์ เจดีย์ 2 ชั้นที่เปิดให้เข้าไปกราบได้',
     ),
     howToPray: [THREE_INCENSE, b('Pay respect to Luang Pho Ruay’s body in the glass coffin, then ask for one thing.', 'กราบสรีรสังขารหลวงพ่อรวยในโลงแก้ว แล้วขอเรื่องเดียว')],
@@ -469,10 +469,10 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     country: 'thailand',
     region: b('Dong Lakhon, Mueang Nakhon Nayok, Nakhon Nayok', 'ต.ดงละคร อ.เมือง จ.นครนายก'),
     address: 'Moo 2, Dong Lakhon, Mueang Nakhon Nayok, Nakhon Nayok',
-    deity: b('The naga, great serpent spirits, in a man-made cave with a large golden Buddha among them; the cave also houses Phra Rattanamanee Mahabadan', 'พญานาคในถ้ำที่สร้างขึ้น กลางถ้ำมีพระพุทธรูปองค์ใหญ่สีทอง และมีพระรัตนมณีมหาบาดาลให้กราบไหว้'),
+    deity: b('The naga, great serpent spirits, in a man-made cave with a large golden Buddha among them; the cave also has a revered image called Phra Rattanamanee Mahabadan', 'พญานาคในถ้ำที่สร้างขึ้น กลางถ้ำมีพระพุทธรูปองค์ใหญ่สีทอง และมีพระรัตนมณีมหาบาดาลให้กราบไหว้'),
     askFor: ['charm', 'work', 'luck'],
     why: b(
-      'The temple is more than 100 years old and famous for its Naga Palace cave, said to be the largest naga cave in Thailand, with about a thousand naga figures and wax models of famous monks. People believe praying to the naga makes others kind to you (เมตตา) and brings success and luck. The temple also has Luang Pho Pa Lelai, Luang Pho Sivali and Luang Pho Phan Lan, which people come to pray to as well.',
+      'The temple is more than 100 years old and famous for its Naga Palace cave, said to be the largest cave of nagas (great serpents) in Thailand, with about a thousand figures of them and wax models of famous monks. People believe praying to the naga makes others kind to you (เมตตา) and brings success and luck. The temple also has Luang Pho Pa Lelai, Luang Pho Sivali and Luang Pho Phan Lan, which people come to pray to as well.',
       'วัดเก่าแก่อายุกว่า 100 ปี ดังเรื่องวังรัตนมณีมหานครบาดาลนาคราช หรือถ้ำพญานาค ว่ากันว่าใหญ่ที่สุดในไทย มีรูปพญานาคนับพันองค์และหุ่นขี้ผึ้งพระเกจิชื่อดัง เชื่อกันว่าขอพรพญานาคแล้วจะได้รับความเมตตา ประสบความสำเร็จ และมีโชคลาภ ในวัดยังมีหลวงพ่อพระปางป่าเลไลยก์ พระสิวลี และหลวงพ่อพันล้านให้กราบไหว้ด้วย',
     ),
     howToPray: [b('Walk into the Naga Palace cave and pray before the golden Buddha.', 'เดินเข้าถ้ำพญานาค แล้วกราบพระพุทธรูปองค์ใหญ่สีทอง'), LIGHT_INCENSE, ONE_WISH],

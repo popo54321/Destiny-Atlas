@@ -11,13 +11,13 @@ const WHY: Record<DayReason['kind'], string> = {
   'ji-in': 'เรื่องนี้อาจติดขัด',
   'ji-near': 'อาจติดขัดเพราะเรื่องอื่น',
   'ji-ming': 'คุณอาจกังวลหรือเหนื่อยกว่าปกติ',
-  lucky: 'มีดาวคอยช่วย',
-  harsh: 'มีดาวที่ต้องระวัง',
+  lucky: 'มีคนพร้อมช่วย',
+  harsh: 'อาจไม่ค่อยราบรื่น ให้ใจเย็นๆ',
 }
 
 export const ZIWEI_YA_TH: ZiweiYaWords = {
   monthTitle: (name) => `เดือนนี้${PALACE_TH[name].period}`,
-  monthText: (good, caution, why) => `${why.length ? `${[...new Set(why.map((r) => WHY[r.kind]))].join(' ')} · ` : ''}${good ? `มีวันดี ${good} วัน` : 'ไม่มีวันดี'} ${caution ? `และมีวันที่ต้องระวัง ${caution} วัน` : 'และไม่มีวันที่ต้องระวัง'}`,
+  monthText: (good, caution, why) => `${why.length ? `${[...new Set(why.map((r) => WHY[r.kind]))].join(' ')} · ` : ''}${good ? `มีวันดี ${good} วัน` : 'ไม่มีวันดี'} ${caution ? `และมีวันที่ต้องระวัง ${caution} วัน` : 'และไม่มีวันที่ต้องระวัง'} ดูวันได้ในปฏิทินจื่อเวย`,
   monthTerm: (name, why) => `ตำหนักประจำเดือน (流月) ${name} ตำหนัก${PALACE_TH[name].en} นับตามเดือนจันทรคติ${why.length ? `: ${monthStars(why).join(' · ')}` : ''}`,
   yearTitle: (name) => `ตรุษจีน: ปีนี้${PALACE_TH[name].period}`,
   yearText: (name) => `เรื่องที่เด่นคือ${PALACE_TH[name].theme}`,

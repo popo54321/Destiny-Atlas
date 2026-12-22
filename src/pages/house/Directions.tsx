@@ -61,7 +61,7 @@ export function Directions({ go }: { go: (tab: string) => void }) {
   const dirs = useMemo(() => (chart ? personDirections(chart, lang) : null), [chart, lang])
   const row = (r: DirectionRow) => (
     <li key={r.star}>
-      <b>{r.dir}</b>: {r.meaning}. <span className="muted">{w.dirUse[r.star]}</span> <span className="cn small muted">{r.zh}</span>
+      <b>{r.dir}</b>: {r.meaning}{lang === 'th' ? '' : '.'} <span className="muted">{w.dirUse[r.star]}</span> <span className="cn small muted">{r.zh}</span>
     </li>
   )
   return (

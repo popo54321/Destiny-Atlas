@@ -218,7 +218,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     terms: '八宅 · 東四命 西四命',
     summary: b('From your birth year you belong to the East or West group, and do best in a house of the same group. Your own directions are shown at the top of this page.', 'ปีเกิดบอกว่าคุณอยู่กลุ่มตะวันออกหรือตะวันตก และอยู่บ้านกลุ่มเดียวกันจะดีที่สุด ทิศของคุณอยู่ด้านบนของหน้านี้'),
     belief: b(
-      'The Eight Mansions method (八宅) gives each person four good directions and four bad ones from their birth year. People in the East group do best in East-group houses, and West in West. The front door should open towards one of your good directions, best of all your “growth” direction (生氣). The bedroom goes in a good part of the house and the kitchen, toilet and storeroom in a bad one. If the room can’t change, the old advice is to move the bed.',
+      'The Eight Mansions method (八宅) gives each person four good directions and four bad ones from their birth year. People in the East group do best in East-group houses, and West in West. The front door should open towards one of your good directions, best of all the one for success and money (生氣). The bedroom goes in a good part of the house and the kitchen, toilet and storeroom in a bad one. If the room can’t change, the old advice is to move the bed.',
       'วิธีแปดทิศ (八宅) ให้แต่ละคนมีทิศดี 4 ทิศ และทิศที่ควรเลี่ยง 4 ทิศ ตามปีเกิด คนกลุ่มตะวันออกอยู่บ้านกลุ่มตะวันออกจะดี คนกลุ่มตะวันตกก็อยู่บ้านกลุ่มตะวันตก ประตูหน้าบ้านควรหันไปทางทิศดีของคุณ ดีที่สุดคือทิศ "เซิงชี่" (生氣) ห้องนอนควรอยู่ในส่วนที่ดีของบ้าน ส่วนห้องครัว ห้องน้ำ และห้องเก็บของไว้ในส่วนที่ไม่ค่อยดี ถ้าย้ายห้องไม่ได้ ตำราเก่าแนะนำให้ย้ายเตียงแทน',
     ),
     doThis: [

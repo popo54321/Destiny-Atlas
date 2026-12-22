@@ -47,7 +47,7 @@ export const TRAVEL_DREAMS: Dream[] = [
       numbers: [nums('thairath', '41 44 441 418')],
     },
     western: { says: { en: 'Written in 1901, before anyone flew one: a flying machine means your plans move along well, and one that fails means worry for little return.', th: 'เขียนไว้เมื่อ ค.ศ. 1901 ก่อนจะมีเครื่องบินจริง เห็นเครื่องบินได้ ทายว่าแผนการจะคืบหน้าดี ถ้ามันบินไม่ขึ้นแปลว่าจะเหนื่อยใจแล้วได้ผลน้อย' } },
-    calm: { en: 'News, change and a new start. Even the crash is read as success in the Thai page, and it says nothing about a flight you have booked.', th: 'จะมีข่าว ชีวิตจะเปลี่ยน และได้เริ่มใหม่ ฝันว่าเครื่องบินตกตำราไทยก็ยังว่าดี ไม่เกี่ยวกับตั๋วที่จองไว้' },
+    calm: { en: 'News, change and a new start. Even the crash is read as success in Thai belief, and it says nothing about a flight you have booked.', th: 'จะมีข่าว ชีวิตจะเปลี่ยน และได้เริ่มใหม่ ฝันว่าเครื่องบินตกตำราไทยก็ยังว่าดี ไม่เกี่ยวกับตั๋วที่จองไว้' },
     sources: [thairath('belief/2839290', 'ฝันว่าขึ้นเครื่องบิน ไปเที่ยว ไปต่างประเทศ สื่อถึงอะไร อ่านคำทำนายที่นี่'), MILLER],
   },
   {

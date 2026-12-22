@@ -15,14 +15,15 @@ import { pick as pickWords } from '../../i18n/lang.ts'
 export default function DayLuck({ pick, person, whoName, date, weekday, arts, today }: { pick: (today: Tr, other: Tr) => string; person: GdPerson | null; whoName: string | undefined; date: YMD; weekday: number; arts: readonly ArtId[]; today: boolean }) {
   const colourArts = luckyArts(arts)
   const luck = dayLuck(date, weekday, person, arts)
-  const names = arts.map((a) => artName(a))
+  const listed = (ids: readonly ArtId[]) => (getLang() === 'th' ? thaiList(ids.map((a) => artName(a))) : ids.map((a) => artName(a)).join(', '))
   return (
     <details className="today-luck">
       <summary>
         <h3>{pick({ en: W.en.luckyToday, th: W.th.luckyToday }, { en: W.en.luckyForDay, th: W.th.luckyForDay })}</h3>
       </summary>
-      {!colourArts.length && <p className="small">{pickWords(W).noLuckyColours(getLang() === 'th' ? thaiList(names) : names.join(', '), names.length === 1)}</p>}
-      {colourArts.length > 0 && <p className="small">
+      {!colourArts.length && <p className="small">{pickWords(W).noLuckyColours(listed(arts), arts.length === 1)}</p>}
+      {colourArts.length > 0 && !luck.length && <p className="small">{person ? pickWords(W).noDayColours(listed(colourArts), colourArts.length === 1) : pickWords(W).coloursNeedBirth}</p>}
+      {luck.length > 0 && <p className="small">
         {person
           ? pick(
               { en: W.en.workedOutToday(whoName ?? 'you', whoName ?? 'คุณ'), th: W.th.workedOutToday(whoName ?? 'you', whoName ?? 'คุณ') },
@@ -33,7 +34,7 @@ export default function DayLuck({ pick, person, whoName, date, weekday, arts, to
               { en: W.en.noOneChosenDay, th: W.th.noOneChosenDay },
             )}
       </p>}
-      {colourArts.length > 0 && <LuckList list={today ? luck : thatDay(luck)} />}
+      {luck.length > 0 && <LuckList list={today ? luck : thatDay(luck)} />}
       {colourArts.length > 0 && person && (
         <p className="small">
           <a href="#read">{pickWords(W).yourLifelongLuckyColours}</a>

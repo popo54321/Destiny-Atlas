@@ -65,8 +65,8 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     names: { en: 'A house lizard calls', th: 'จิ้งจกทัก' },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'The old saying goes “when a lizard calls, don’t go out” (จิ้งจกร้องทัก ห้ามออกจากบ้าน): a call just as you leave is a warning.', th: 'คนโบราณว่า “จิ้งจกร้องทัก ห้ามออกจากบ้าน” ถ้าจิ้งจกร้องตอนกำลังออกจากบ้าน ถือเป็นคำเตือน' } },
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Thai books read the direction the call comes from, but they don’t agree. A call from behind is a warning in all three: Sanook and Thairath say wait or put the trip off, and Amarin TV says someone may speak ill of you. A call from in front is good in all three. Left and right differ: Thairath has good news from friends on the left and small obstacles on the right; Amarin TV has worry on the left and a visitor from far away on the right.', th: 'ตำราไทยดูทิศที่จิ้งจกร้อง แต่แต่ละตำราว่าไม่ตรงกัน ร้องจากข้างหลังเป็นลางเตือนทั้งสามแห่ง สนุกและไทยรัฐให้รอก่อนหรือเลื่อนการเดินทาง อมรินทร์ทีวีว่าจะมีคนนินทา ร้องจากข้างหน้าดีทั้งสามแห่ง ส่วนซ้ายขวาต่างกัน ไทยรัฐว่าซ้ายได้ข่าวดีจากเพื่อน ขวามีอุปสรรคเล็กน้อย อมรินทร์ทีวีว่าซ้ายมีเรื่องกังวล ขวามีญาติมิตรจากแดนไกลมาหา' } },
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'By the count (Thairath): 1 to 3 calls, be careful; 4 to 6, a small good sign; 7 to 9, the luckiest.', th: 'นับจำนวนครั้ง (ไทยรัฐ) 1 ถึง 3 ครั้งให้ระวังตัว 4 ถึง 6 ครั้งลางดีเล็กน้อย 7 ถึง 9 ครั้งโชคดีที่สุด' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Thai books read the direction the call comes from, but they don’t agree. A call from behind is a warning in all three: the website Sanook and the newspaper Thairath say wait or put the trip off, and Amarin TV says someone may speak ill of you. A call from in front is good in all three. Left and right differ: Thairath has good news from friends on the left and small obstacles on the right; Amarin TV has worry on the left and a visitor from far away on the right.', th: 'ตำราไทยดูทิศที่จิ้งจกร้อง แต่แต่ละตำราว่าไม่ตรงกัน ร้องจากข้างหลังเป็นลางเตือนทั้งสามแห่ง สนุกและไทยรัฐให้รอก่อนหรือเลื่อนการเดินทาง อมรินทร์ทีวีว่าจะมีคนนินทา ร้องจากข้างหน้าดีทั้งสามแห่ง ส่วนซ้ายขวาต่างกัน ไทยรัฐว่าซ้ายได้ข่าวดีจากเพื่อน ขวามีอุปสรรคเล็กน้อย อมรินทร์ทีวีว่าซ้ายมีเรื่องกังวล ขวามีญาติมิตรจากแดนไกลมาหา' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'By the count, from the newspaper Thairath: 1 to 3 calls, be careful; 4 to 6, a small good sign; 7 to 9, the luckiest.', th: 'นับจำนวนครั้ง (ไทยรัฐ) 1 ถึง 3 ครั้งให้ระวังตัว 4 ถึง 6 ครั้งลางดีเล็กน้อย 7 ถึง 9 ครั้งโชคดีที่สุด' } },
       { tradition: 'indian', where: { en: 'Assam, Odisha, Bengal and Nepal', th: 'อัสสัม โอริสสา เบงกอล และเนปาล' }, tone: 'good', meaning: { en: 'A “tik tik tik” right after someone speaks means what they said is true: “thik thik” means “that’s right”.', th: 'ถ้าจิ้งจกร้อง “ติ๊ก ติ๊ก ติ๊ก” หลังมีคนพูดจบ แปลว่าคำพูดนั้นจริง เพราะ “ฐิก ฐิก” แปลว่า “ถูกแล้ว”' } },
       { tradition: 'indian', where: { en: 'South India', th: 'อินเดียใต้' }, tone: 'mixed', meaning: { en: 'The lizard lore called Gowli Shastra reads the call by its direction, the time of day and the day of the week.', th: 'ตำราจิ้งจกที่เรียกว่าเการีศาสตร์ อ่านเสียงร้องตามทิศ ช่วงเวลา และวันในสัปดาห์' } },
     ],
@@ -79,13 +79,13 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     topic: 'animals',
     names: { en: 'A house lizard falls on you', th: 'จิ้งจกตกใส่' },
     readings: [
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'It depends where it lands, and books differ. Thairath: on the head, help from elders or bosses; on the back, gossip; right arm, good chances; left arm, trouble ahead; right hand, money; right foot, gains that go as easily as they came. Amarin TV takes a fall on the head as a warning not to travel.', th: 'ขึ้นกับว่าตกตรงไหน และแต่ละตำราว่าไม่เหมือนกัน ไทยรัฐว่าตกใส่หัว ผู้ใหญ่หรือเจ้านายจะช่วย ตกใส่หลังมีคนนินทา แขนขวามีโอกาสดี แขนซ้ายมีปัญหารออยู่ มือขวาได้เงิน เท้าขวาได้มาง่ายเสียไปง่าย ส่วนอมรินทร์ทีวีว่าตกใส่หัวเป็นลางเตือนว่าอย่าเดินทาง' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'It depends where it lands, and books differ. The newspaper Thairath: on the head, help from elders or bosses; on the back, gossip; right arm, good chances; left arm, trouble ahead; right hand, money; right foot, gains that go as easily as they came. Amarin TV takes a fall on the head as a warning not to travel.', th: 'ขึ้นกับว่าตกตรงไหน และแต่ละตำราว่าไม่เหมือนกัน ไทยรัฐว่าตกใส่หัว ผู้ใหญ่หรือเจ้านายจะช่วย ตกใส่หลังมีคนนินทา แขนขวามีโอกาสดี แขนซ้ายมีปัญหารออยู่ มือขวาได้เงิน เท้าขวาได้มาง่ายเสียไปง่าย ส่วนอมรินทร์ทีวีว่าตกใส่หัวเป็นลางเตือนว่าอย่าเดินทาง' } },
       { tradition: 'indian', tone: 'mixed', meaning: { en: 'Gowli (or Palli) Shastra reads the fall by body part and by sex: a man’s right side or a woman’s left side is lucky, the other side is not. A lizard running across the body means a long life.', th: 'ตำราเการีศาสตร์ (หรือปัลลีศาสตร์) ดูตามส่วนของร่างกายและเพศ ผู้ชายตกด้านขวาหรือผู้หญิงตกด้านซ้ายถือว่าดี อีกด้านไม่ดี ถ้าจิ้งจกวิ่งผ่านตัวจะอายุยืน' } },
       { tradition: 'indian', where: { en: 'Kerala', th: 'เกรละ' }, tone: 'bad', meaning: { en: 'A lizard falling in front of you as a trip starts means put it off, or pray and offer a coin first.', th: 'ถ้าจิ้งจกตกตรงหน้าตอนจะออกเดินทาง ให้เลื่อนไปก่อน หรือสวดภาวนาและถวายเหรียญก่อนไป' } },
     ],
     undo: [
       { tradition: 'indian', text: { en: 'Visit the Varadharaja Perumal temple in Kanchipuram and touch the gold and silver lizards on its ceiling, said to lift the bad luck of a lizard falling on you. Others bathe at once and go to a temple.', th: 'ไปวัดวรทราชเปรุมาลที่กาญจีปุรัม แล้วแตะจิ้งจกทองและเงินบนเพดาน เชื่อว่าจะล้างเคราะห์จากจิ้งจกตกใส่ได้ บางคนอาบน้ำทันทีแล้วไปวัด' } },
-      { tradition: 'thai', text: { en: 'The Thai pages give no ritual, only to take care that day.', th: 'ตำราไทยไม่ได้ให้พิธีแก้ บอกเพียงให้ระวังตัวในวันนั้น' } },
+      { tradition: 'thai', text: { en: 'The Thai sources we read give no ritual, only to take care that day.', th: 'ตำราไทยไม่ได้ให้พิธีแก้ บอกเพียงให้ระวังตัวในวันนั้น' } },
     ],
     sources: [S.thairathFall, S.amarinLizard, S.sanookFall, S.asianet, S.boldsky, S.onmanorama, S.dtnext, S.kanchi],
   },
@@ -131,7 +131,7 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     topic: 'animals',
     names: { en: 'A black cat crosses your path', th: 'แมวดำเดินตัดหน้า', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '黒猫' }] },
     readings: [
-      { tradition: 'thai', tone: 'good', meaning: { en: 'The old Thai book of cats counts black cats, such as the โกญจา and the นิลรัตน์, as lucky: they bring money to their owners.', th: 'ตำราแมวไทยโบราณถือว่าแมวดำ เช่น โกญจา และนิลรัตน์ เป็นแมวมงคล นำทรัพย์มาให้เจ้าของ' } },
+      { tradition: 'thai', tone: 'good', meaning: { en: 'The old Thai book of cats counts black cats, of two all-black breeds (โกญจา and นิลรัตน์), as lucky: they bring money to their owners.', th: 'ตำราแมวไทยโบราณถือว่าแมวดำ เช่น โกญจา และนิลรัตน์ เป็นแมวมงคล นำทรัพย์มาให้เจ้าของ' } },
       { tradition: 'japanese', tone: 'mixed', meaning: { en: 'Black cats were once lucky cats that kept evil away and brought in trade, but today many also say a black cat crossing in front of you is bad luck.', th: 'แมวดำเคยเป็นแมวนำโชค ไล่สิ่งไม่ดีและเรียกลูกค้า แต่ทุกวันนี้ก็มีคนเชื่อกันมากว่าแมวดำเดินตัดหน้าเป็นลางร้าย' } },
       { tradition: 'indian', tone: 'bad', meaning: { en: 'A black cat crossing the road is bad luck.', th: 'แมวดำเดินตัดถนนเป็นลางร้าย' } },
       { tradition: 'western', where: { en: 'United States', th: 'สหรัฐอเมริกา' }, tone: 'bad', meaning: { en: 'Bad luck, a belief from medieval Europe, which linked black cats to witches and the Devil.', th: 'โชคร้าย มาจากยุโรปยุคกลางที่โยงแมวดำกับแม่มดและปีศาจ' } },
@@ -171,11 +171,11 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     topic: 'animals',
     names: { en: 'A bird poops on you', th: 'นกขี้ใส่' },
     readings: [
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Old belief: a bird pooping on your head as you set out warns of an accident. Thairath gives both sides: on the head, take care with decisions, though some say sudden luck; on the shoulder, success at work.', th: 'ความเชื่อเก่า นกขี้ใส่หัวตอนกำลังออกเดินทาง เป็นลางเตือนว่าอาจเกิดอุบัติเหตุ ส่วนไทยรัฐว่าไว้สองทาง ถ้าใส่หัวให้ระวังเรื่องตัดสินใจ แต่บางคนว่าจะมีโชค ถ้าใส่ไหล่งานจะสำเร็จ' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Old belief: a bird pooping on your head as you set out warns of an accident. The newspaper Thairath gives both sides: on the head, take care with decisions, though some say sudden luck; on the shoulder, success at work.', th: 'ความเชื่อเก่า นกขี้ใส่หัวตอนกำลังออกเดินทาง เป็นลางเตือนว่าอาจเกิดอุบัติเหตุ ส่วนไทยรัฐว่าไว้สองทาง ถ้าใส่หัวให้ระวังเรื่องตัดสินใจ แต่บางคนว่าจะมีโชค ถ้าใส่ไหล่งานจะสำเร็จ' } },
       { tradition: 'indian', tone: 'good', meaning: { en: 'It brings good luck.', th: 'ถือว่าโชคดี' } },
       { tradition: 'western', where: RUSSIA, tone: 'good', meaning: { en: 'Good luck, perhaps money, whether it lands on you or your car.', th: 'โชคดี อาจได้เงิน ไม่ว่าจะใส่ตัวหรือใส่รถ' } },
     ],
-    undo: [{ tradition: 'thai', text: { en: 'Wash it off quickly, say something lucky out loud and make merit; the old books say put off the trip until the next day.', th: 'ล้างออกเร็วๆ พูดคำมงคล และทำบุญ ตำราเก่าให้เลื่อนการเดินทางไปวันรุ่งขึ้น' } }],
+    undo: [{ tradition: 'thai', text: { en: 'Wash it off quickly, say something lucky out loud and do a good deed (make merit); the old books say put off the trip until the next day.', th: 'ล้างออกเร็วๆ พูดคำมงคล และทำบุญ ตำราเก่าให้เลื่อนการเดินทางไปวันรุ่งขึ้น' } }],
     sources: [S.sanookOmens, S.thairathPoop, S.bwc, S.russia],
   },
   {

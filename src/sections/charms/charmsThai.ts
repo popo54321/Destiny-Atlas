@@ -21,14 +21,14 @@ export const THAI_CHARMS: readonly Charm[] = [
     care: [b('Take it off before you bathe, and say the same short prayer as you do.', 'ถอดก่อนอาบน้ำ และพนมมือสวดบทเดิมตอนถอดด้วย'), CLINE.precepts],
     taboos: [b('Don’t wear it to places that don’t suit a Buddha image, or leave it in a room where people sleep together as a couple.', 'ไม่สวมไปสถานที่ที่ไม่เหมาะสม และไม่วางไว้ในห้องนอนของคู่รัก')],
     buying: [
-      b('Temples give an amulet to people who make a donation, so the word is เช่า (rent) or บูชา (worship), never "buy".', 'วัดมอบพระให้ผู้ที่ร่วมทำบุญ จึงใช้คำว่า "เช่า" หรือ "บูชา"'),
+      b('Temples give an amulet to people who make a donation, so Thais say “rent” (เช่า) or “worship” (บูชา), never “buy”.', 'วัดมอบพระให้ผู้ที่ร่วมทำบุญ จึงใช้คำว่า "เช่า" หรือ "บูชา"'),
       b('Copies are common, above all of the famous old ones. A new amulet from a temple you know is the safest start.', 'พระปลอมมีมาก ยิ่งเป็นพระเก่าชื่อดังยิ่งต้องระวัง เริ่มจากพระรุ่นใหม่ที่เช่าจากวัดโดยตรงจะสบายใจกว่า'),
     ],
     sources: [CSRC.buddhaAmulet, CSRC.shopeeAmulet],
   },
   {
     id: 'takrut',
-    names: { en: 'Takrut', th: 'ตะกรุด' },
+    names: { en: 'Takrut, the rolled metal charm', th: 'ตะกรุด' },
     traditions: ['thai'],
     uses: ['protection', 'work', 'luck'],
     kept: 'worn',
@@ -72,7 +72,7 @@ export const THAI_CHARMS: readonly Charm[] = [
     care: [b('Speak kindly: the charm is about good words.', 'พูดจาดีๆ กับคนรอบตัว เพราะเครื่องรางนี้เป็นเรื่องของคำพูด')],
     taboos: [b('Don’t speak rudely, set people against each other, or insult your parents and teachers.', 'ไม่พูดคำหยาบ ไม่ยุให้คนทะเลาะกัน และไม่ลบหลู่พ่อแม่และครูบาอาจารย์')],
     safety: [
-      b('Some are advertised as holding น้ำมันพราย, an oil said to come from a dead body. Don’t accept one: choose only a carved or cast one.', 'บางแบบโฆษณาว่ามี "น้ำมันพราย" ซึ่งอ้างว่าทำจากศพ ไม่ควรรับ เลือกแบบที่แกะหรือหล่อเท่านั้น'),
+      b('Some are advertised as holding an oil (น้ำมันพราย) said to come from a dead body. Don’t accept one: choose only a carved or cast one.', 'บางแบบโฆษณาว่ามี "น้ำมันพราย" ซึ่งอ้างว่าทำจากศพ ไม่ควรรับ เลือกแบบที่แกะหรือหล่อเท่านั้น'),
       b('Be wary of anyone who sells one as a way to make a certain person love you.', 'ระวังคนที่ขายโดยอ้างว่าทำให้ใครมารักได้'),
     ],
     sources: [CSRC.shopeeSarika],
@@ -105,7 +105,7 @@ export const THAI_CHARMS: readonly Charm[] = [
     meaning: b('He guards the north and its treasure, so people ask him to keep bad things away and help trade. An old custom hangs his picture by a child’s bed.', 'ทรงเป็นท้าวโลกบาลประจำทิศเหนือและผู้ดูแลทรัพย์ คนจึงขอให้คุ้มครองจากสิ่งไม่ดีและช่วยเรื่องค้าขาย แต่ก่อนนิยมแขวนผ้ายันต์รูปท้าวเวสสุวรรณไว้ที่เปลเด็ก'),
     place: [b('Worn on the neck, or on a shelf of its own, a little lower than the Buddha shelf.', 'สวมคอ หรือตั้งบนหิ้งแยก ให้ต่ำกว่าหิ้งพระเล็กน้อย')],
     firstUse: [b('Set out 9 red roses, water and 5 or 9 kinds of fruit, light 9 incense sticks and invite him in. A Buddhist holy day (วันพระ) or a Thursday is usual.', 'เตรียมกุหลาบแดง 9 ดอก น้ำเปล่า และผลไม้ 5 หรือ 9 อย่าง จุดธูป 9 ดอกแล้วเชิญ นิยมทำวันพระหรือวันพฤหัสบดี')],
-    care: [b('Keep the five precepts and earn your money honestly.', 'รักษาศีล 5 และทำมาหากินสุจริต')],
+    care: [b('Keep the five Buddhist rules (no killing, stealing, cheating on a partner, lying or alcohol) and earn your money honestly.', 'รักษาศีล 5 และทำมาหากินสุจริต')],
     taboos: [b('Don’t ask him for anything dishonest. Women may pray to him too.', 'ไม่ขอเรื่องทุจริต ผู้หญิงบูชาได้เหมือนกัน')],
     sources: [CSRC.krungsriWessuwan, CSRC.pptvWessuwan, CSRC.thWessuwan],
   },
@@ -162,7 +162,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   },
   {
     id: 'phra-rahu',
-    names: { en: 'Phra Rahu', th: 'พระราหู' },
+    names: { en: 'Phra Rahu, the god of eclipses', th: 'พระราหู' },
     traditions: ['thai'],
     uses: ['protection', 'luck'],
     kept: 'both',
@@ -198,7 +198,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   },
   {
     id: 'palad-khik',
-    names: { en: 'Palad khik', th: 'ปลัดขิก' },
+    names: { en: 'Palad khik, the phallus charm', th: 'ปลัดขิก' },
     traditions: ['thai'],
     uses: ['protection', 'money', 'luck'],
     kept: 'both',

@@ -97,7 +97,7 @@ export const VEDIC_GD_EN: VedicGdWords = {
   taraGood: (tara, birthNak) => `Tara Bala: ${TARAS[tara].name} (${TARAS[tara].en}) from your birth star ${NAKSHATRAS[birthNak]}, ${TARAS[tara].text}.`,
   taraBad: (tara) => `Tara Bala: ${TARAS[tara].name} (${TARAS[tara].en}) from your birth star, ${TARAS[tara].text}.`,
   taraNeutral: (tara) => `Tara Bala: ${TARAS[tara].name} (${TARAS[tara].en}), ${TARAS[tara].text}.`,
-  chandrashtamaBlock: `Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.`,
+  chandrashtamaBlock: `The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)`,
   chandrashtama: 'Chandrashtama: the Moon is in the 8th sign from your Moon.',
   moon8From: (time) => `Chandrashtama from ${time}: the Moon enters the 8th sign from your Moon, so finish before then.`,
   noHour: 'The day opens well, but none of its usable hours holds a good muhurta.',

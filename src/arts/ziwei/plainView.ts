@@ -57,7 +57,7 @@ const EN: ZiweiViewWords = {
   more: (n) => `+${n} more`,
   ages: (a, b) => `age ${a}–${b}`,
   intro:
-    'The twelve boxes are twelve areas of your life. The gold outline is you, and “later life” marks the area life pulls you towards after about 30. Blue is the area for your current ten years and green the area for this Chinese year. Bold names are the main stars: ▲ means a star is strong in that box and ▼ that it is weak. Six stars, such as haste and delays, bring trouble: ✓ means one is well behaved there and ! that it is harsh. The coloured badges show gain, power, fame and a snag, set by the year you were born. Tap a box to read about it.',
+    'The twelve boxes are twelve areas of your life. The gold outline is you, blue is what these ten years are about and green is what this year is about. “Later life” marks the area that matters more after about 30. Bold names are the main stars: ▲ is strong there, ▼ is weak. Stars that bring trouble have ✓ when they are mild and ! when they are harsh. The coloured badges mark gain, power, fame and a snag.',
   introTerms: '命宮 · 身宮 · 大限 · 流年 · 廟 to 陷 · 化祿 化權 化科 化忌',
   title: 'Zi Wei Dou Shu',
   centreTitle: 'Your Zi Wei chart',
@@ -90,7 +90,7 @@ const TH: ZiweiViewWords = {
   more: (n) => `อีก ${n} ดวง`,
   ages: (a, b) => `อายุ ${a}–${b}`,
   intro:
-    'สิบสองช่องคือสิบสองเรื่องในชีวิต กรอบสีทองคือตัวคุณ กดที่ช่องเพื่ออ่านต่อ',
+    'สิบสองช่องคือสิบสองเรื่องในชีวิต กรอบสีทองคือตัวคุณ สีน้ำเงินคือเรื่องเด่นของช่วงสิบปีนี้ สีเขียวคือเรื่องเด่นของปีนี้ “ช่วงหลัง” คือเรื่องที่สำคัญขึ้นหลังอายุราว 30 ชื่อตัวหนาคือดาวหลัก ▲ คือส่งผลมาก ▼ คือส่งผลน้อย ดาวที่ต้องระวังมี ✓ ถ้าไม่แรง และ ! ถ้าแรง ป้ายสีบอกลาภ อำนาจ ชื่อเสียง และอุปสรรค',
   key: 'ช่องที่เขียนว่า “ช่วงหลัง” คือเรื่องที่จะสำคัญกับคุณมากขึ้นหลังอายุราว 30 สีฟ้าคือเรื่องของช่วงสิบปีนี้ สีเขียวคือเรื่องของปีจีนนี้ ชื่อตัวหนาคือดาวหลัก ▲ คือดาวแรงในช่องนั้น ▼ คือดาวเบา มีดาวหกดวงที่มักพาเรื่องยุ่งมา เช่น ใจร้อนกับความล่าช้า ถ้ามี ✓ คือไม่ค่อยก่อเรื่อง ถ้ามี ! คือต้องระวัง ป้ายสีบอกลาภ อำนาจ ชื่อเสียง และอุปสรรคตามปีเกิดของคุณ',
   introTerms: '命宮 · 身宮 · 大限 · 流年 · 廟 ถึง 陷 · 化祿 化權 化科 化忌',
   title: 'จื่อเวยโต้วซู่',

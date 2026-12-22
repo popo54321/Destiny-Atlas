@@ -17,7 +17,7 @@ export const THAI_CLASH: Record<ThaiClash, ClashText> = {
   direct: {
     name: b('Full clash', 'ชงโดยตรง'),
     term: 'ชง 100%',
-    means: b('Your animal stands straight across from the year’s animal. People expect more change than usual: plans that shift, or work, health and family matters that need sorting out.', 'ปีเกิดอยู่ตรงข้ามกับปีนั้นพอดี เชื่อกันว่าจะเจอเรื่องเปลี่ยนแปลงเยอะกว่าปกติ แผนที่วางไว้อาจขยับ และมีเรื่องงาน สุขภาพ หรือคนใกล้ตัวให้ต้องจัดการ'),
+    means: b('Your animal is opposite the year’s animal in the circle of twelve. People expect more change than usual: plans that shift, or work, health and family matters that need sorting out.', 'ปีเกิดอยู่ตรงข้ามกับปีนั้นพอดี เชื่อกันว่าจะเจอเรื่องเปลี่ยนแปลงเยอะกว่าปกติ แผนที่วางไว้อาจขยับ และมีเรื่องงาน สุขภาพ หรือคนใกล้ตัวให้ต้องจัดการ'),
   },
   own: {
     name: b('Your own animal’s year', 'ปีของตัวเอง'),
@@ -27,13 +27,13 @@ export const THAI_CLASH: Record<ThaiClash, ClashText> = {
   part: {
     name: b('Part clash', 'ชงร่วม'),
     term: 'ปีเฮ้ง ปีผั่ว',
-    means: b('Your animal shares in the clash from the side, so it counts as milder than a full clash. People say to watch for tiredness, small friction with others and extra work.', 'ปีเกิดชงจากด้านข้าง ถือว่าเบากว่าชงโดยตรง เชื่อกันว่าให้ระวังเรื่องเหนื่อยสะสม กระทบกระทั่งกับคน และงานที่เพิ่มขึ้น'),
+    means: b('Your animal clashes with the year only in part, so it counts as milder than a full clash. People say to watch for tiredness, small friction with others and extra work.', 'ปีเกิดชงกับปีนั้นแค่บางส่วน ถือว่าเบากว่าชงโดยตรง เชื่อกันว่าให้ระวังเรื่องเหนื่อยสะสม กระทบกระทั่งกับคน และงานที่เพิ่มขึ้น'),
   },
 }
 
 export const CHINESE_CLASH: Record<ChineseClash, ClashText> = {
   same: { name: b('Same animal as the year', 'นักษัตรเดียวกับปีนั้น'), term: '值太歲', means: b('More to be responsible for, and things to adjust to.', 'มีเรื่องให้รับผิดชอบและต้องปรับตัวมากขึ้น') },
-  clash: { name: b('Straight across', 'อยู่ตรงข้ามกัน'), term: '沖太歲', means: b('The bigger changes: a job, a home or feelings.', 'เปลี่ยนแปลงเรื่องใหญ่ เช่น งาน บ้าน หรือความรู้สึก') },
+  clash: { name: b('Opposite animal', 'อยู่ตรงข้ามกัน'), term: '沖太歲', means: b('The bigger changes: a job, a home or feelings.', 'เปลี่ยนแปลงเรื่องใหญ่ เช่น งาน บ้าน หรือความรู้สึก') },
   punish: { name: b('Friction', 'ขัดกัน'), term: '刑太歲', means: b('Arguments, and trouble over contracts or rules.', 'มีปากเสียง หรือติดขัดเรื่องสัญญากับกฎระเบียบ') },
   harm: { name: b('Quiet trouble', 'เรื่องกวนใจ'), term: '害太歲', means: b('Misunderstandings, and snags in money dealings that are easy to miss.', 'เข้าใจผิดกัน หรือมีเรื่องเงินที่สะดุดแบบไม่ทันสังเกต') },
   break: { name: b('Plans that come apart', 'แผนสะดุด'), term: '破太歲', means: b('Plans or partnerships that change, and small losses.', 'แผนหรือหุ้นส่วนเปลี่ยน เสียเงินเล็กๆ น้อยๆ') },

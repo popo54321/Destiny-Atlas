@@ -4,6 +4,7 @@ import { thaiYear } from '../../i18n/thai.ts'
 import { NAKSHATRA_TH } from 'suriyayatra'
 import type { Graha } from './vedic.ts'
 import type { VedicTogetherWords } from './togetherWords.ts'
+import { NAK_PLAIN_TH, PLANET_PLAIN_TH } from './plainTexts.th.ts'
 
 const GRAHA: Record<Graha, string> = { Sun: 'อาทิตย์', Moon: 'จันทร์', Mars: 'อังคาร', Mercury: 'พุธ', Jupiter: 'พฤหัสบดี', Venus: 'ศุกร์', Saturn: 'เสาร์', Rahu: 'ราหู', Ketu: 'เกตุ' }
 const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
@@ -19,13 +20,13 @@ const monthYear = (ms: number) => {
 const thSign = (s: number) => `ราศี${SIGN_TH[s]}`
 
 export const VEDIC_TOGETHER_TH: VedicTogetherWords = {
-  lagna: (known) => (known ? 'ลัคนา' : 'จันทรลัคนา (ใช้ดาวจันทร์เป็นภพแรก)'),
+  lagna: (known) => (known ? 'คนอื่นมองคุณแบบไหน (ลัคนา)' : 'ราศีของดาวจันทร์ ใช้แทนลัคนาเพราะไม่มีเวลาเกิด (จันทรลัคนา)'),
   sign: thSign,
-  nak: 'กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด',
-  nakValue: (n, s) => `นักษัตร${NAKSHATRA_TH[n]} ใน${thSign(s)}`,
-  dasha: 'ทศาตอนนี้',
-  dashaValue: (maha, antar, end) => `${GRAHA[maha]}–${GRAHA[antar]} ถึง ${date(end)}`,
-  sadeSati: 'ช่วงเจ็ดปีครึ่งของดาวเสาร์ (สาเฑสาตี)',
-  sadeSatiNow: (end) => `อยู่ในช่วงนี้ ถึง ${date(end)}`,
-  sadeSatiNext: (start, end) => `รอบหน้า ${monthYear(start)} ถึง ${monthYear(end)}`,
+  nak: 'กลุ่มดาวที่ดวงจันทร์อยู่ตอนคุณเกิด (นักษัตร)',
+  nakValue: (n) => `${NAKSHATRA_TH[n]} ${NAK_PLAIN_TH[n].split(' คุณ')[0]}`,
+  dasha: 'ช่วงชีวิตตอนนี้ (ทศา)',
+  dashaValue: (maha, antar, end) => maha === antar ? `เด่นเรื่อง${PLANET_PLAIN_TH[maha].short} (${GRAHA[maha]}) ช่วงเริ่มต้นยาวถึง ${date(end)}` : `เด่นเรื่อง${PLANET_PLAIN_TH[maha].short} (${GRAHA[maha]}) และจนถึง ${date(end)} มีเรื่อง${PLANET_PLAIN_TH[antar].short}ด้วย (${GRAHA[antar]})`,
+  sadeSati: 'ช่วงเจ็ดปีครึ่งที่ต้องอดทนกว่าปกติ (สาเฑสาตี)',
+  sadeSatiNow: (end) => `ตอนนี้อยู่ในช่วงนี้ ถึง ${date(end)}`,
+  sadeSatiNext: (start, end) => `ตอนนี้ไม่ใช่ รอบหน้า ${monthYear(start)} ถึง ${monthYear(end)}`,
 }

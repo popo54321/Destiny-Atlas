@@ -14,7 +14,7 @@ const CHANT_EN: ChantWords = {
     gods: 'For one god or goddess',
     steps: 'Small prayers around an offering or a vow',
   },
-  otherTitle: 'Chants on other pages',
+  otherTitle: 'Chants on other websites',
   otherText: 'We couldn’t find an old book with these prayers, or who wrote them, so we link to a page that has the words.',
   readAt: (by) => `Read it at ${by}`,
   birthdayTitle: 'The prayer of your birth day',
@@ -47,7 +47,7 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const VOW_EN: VowWords = {
   title: 'My vows',
   intro: 'Asked for something and promised a gift in return (บน)? Write it down here, so you remember who to thank and what you promised (แก้บน).',
-  notice: 'Your vows stay on this phone and are never sent anywhere. “Download all” in Birth details saves them in the same file as your people.',
+  notice: 'Your vows stay on this phone and are never sent anywhere. “Save people to a file” in Birth details puts them in the same file as your people.',
   cowAlt: 'The cow, hands together in a wai',
   whose: (name) => `Vows made by ${name}`,
   add: '+ Write down a vow',

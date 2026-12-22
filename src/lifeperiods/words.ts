@@ -24,7 +24,7 @@ const EN: LpWords = {
     bazi: { name: 'Bazi', kind: 'ten-year stretches', term: '大運' },
     saju: { name: 'Korean Saju', kind: 'ten-year stretches', term: '대운 大運' },
     ziwei: { name: 'Zi Wei Dou Shu', kind: 'ten-year stretches', term: '大限' },
-    vedic: { name: 'Hindu astrology', kind: 'chapters, each ruled by a planet', term: 'Vimshottari mahadasha' },
+    vedic: { name: 'Vedic astrology', kind: 'chapters, each ruled by a planet', term: 'Vimshottari mahadasha' },
     numerology: { name: 'Numerology', kind: 'four big chapters', term: 'pinnacles' },
     western: { name: 'Western astrology', kind: 'long moods, about thirty years each', term: 'progressed Sun' },
     thai: { name: 'Thai astrology', kind: 'chapters, each ruled by a planet', term: 'ดาวเสวยอายุ, มหาทักษา' },

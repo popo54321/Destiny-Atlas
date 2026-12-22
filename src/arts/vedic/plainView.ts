@@ -36,7 +36,9 @@ export interface VedicViewWords {
   limbs: { tithi: string; vara: string; nak: string; yoga: string; karana: string }
   limbTerm: { tithi: string; vara: string; nak: string; yoga: string; karana: string }
   chaptersTitle: Labelled
+  /** `years` is ready to read: "8 years", "5 months". */
   chaptersNote: (lord: string, years: string) => string
+  yearsLeft: (years: number) => string
   extrasTitle: Labelled
   noYoga: string
   yogaLead: string
@@ -56,7 +58,7 @@ const EN: VedicViewWords = {
   starTerm: (pada) => `pada ${pada}`,
   noLagna: (timeKnown) =>
     `${timeKnown ? 'Add your birth place to find how you come across (the lagna).' : 'No birth time, so how you come across (the lagna) is unknown.'} The chart counts the parts of life from the Moon’s sign instead (Chandra lagna). If the Moon changed birth star that day, the star and the life-chapter dates may be off.`,
-  style: 'Chart style:',
+  style: 'Two ways to draw the same chart. Pick the one you find easier to read:',
   north: 'North Indian',
   south: 'South Indian',
   charts: { d1: ['Main chart', 'Rasi D1'], d9: ['Marriage chart', 'Navamsa D9'], d10: ['Career chart', 'Dasamsa D10'] },
@@ -100,8 +102,12 @@ const EN: VedicViewWords = {
   limbs: { tithi: 'Moon day', vara: 'Weekday', nak: 'Moon’s star', yoga: 'Sun and Moon together', karana: 'Half of the Moon day' },
   limbTerm: { tithi: 'tithi', vara: 'vara', nak: 'nakshatra', yoga: 'yoga', karana: 'karana' },
   chaptersTitle: ['Your life chapters', 'विंशोत्तरी दशा, Vimshottari dasha'],
+  yearsLeft: (y) => {
+    const n = y < 1 ? Math.max(1, Math.round(y * 12)) : Math.round(y)
+    return `${n} ${y < 1 ? 'month' : 'year'}${n === 1 ? '' : 's'}`
+  },
   chaptersNote: (lord, years) =>
-    `Each chapter of life is ruled by a planet. At birth you had ${years} years of the ${lord} chapter left. Tap a chapter to see its shorter sub-chapters (antardashas). Years are counted as 365.25 days.`,
+    `Each chapter of life is ruled by a planet. You were born partway through the ${lord} chapter, with about ${years} left of it. Tap a chapter to see the shorter ones inside it (antardashas).`,
   extrasTitle: ['Special strengths and warning signs', 'योग yogas and दोष doshas'],
   noYoga: 'No special strength is fully formed in your chart.',
   yogaLead: 'brings',
@@ -121,14 +127,14 @@ const TH: VedicViewWords = {
   starTerm: (pada) => `บาทที่ ${pada}`,
   noLagna: (timeKnown) =>
     `ถ้าใส่${timeKnown ? 'สถานที่เกิด' : 'เวลาเกิด'} จะรู้ว่าคนอื่นมองคุณแบบไหน (ลัคนา) ตอนนี้แอปนับเรื่องต่างๆ ในชีวิตจากราศีของดาวจันทร์แทน (จันทรลัคนา) ถ้าวันนั้นดวงจันทร์ย้ายกลุ่มดาว วันที่ของแต่ละช่วงชีวิตอาจคลาดได้`,
-  style: 'แบบผังดวง:',
+  style: 'ดวงเดียวกันวาดได้สองแบบ เลือกแบบที่อ่านง่ายสำหรับคุณ:',
   north: 'แบบอินเดียเหนือ',
   south: 'แบบอินเดียใต้',
   charts: { d1: ['ผังหลัก', 'ราศีจักร D1'], d9: ['ผังเรื่องคู่', 'นวางศ์ D9'], d10: ['ผังการงาน', 'ทศางศ์ D10'] },
   northNote: 'แบบอินเดียเหนือ ช่องข้าวหลามตัดบนสุดคือตัวคุณ (ภพที่ 1 ลัคนา) แล้วเรื่องอื่นๆ อีก 11 เรื่องเวียนทวนเข็มนาฬิกา ตัวเลขเล็กๆ คือราศี (1 เมษ ถึง 12 มีน)',
   southNote: 'แบบอินเดียใต้ ราศีอยู่กับที่ (มีนอยู่มุมซ้ายบน แล้วเวียนตามเข็มนาฬิกา) ช่องที่เขียนว่าลัคนาและมีเส้นเฉียงบอกว่าคนอื่นมองคุณแบบไหน (ถ้าไม่รู้ลัคนาจะเขียนว่า ล.จันทร์)',
   legend:
-    'ดาวแต่ละดวงใช้ตัวย่อ: อา จ อ พ พฤ ศ ส รา เก สีเขียวคือดวงดีในเรื่องนั้น สีแดงคือต้องระวัง ᴿ คือดาวที่ดูเหมือนเดินถอยหลัง (พักร์) ᶜ คือดาวที่อยู่ใกล้ดวงอาทิตย์จนมองไม่เห็น (อัสตังคต) ผังเรื่องคู่ดูเรื่องแต่งงาน ผังการงานดูเรื่องอาชีพ',
+    'ชื่อดาวใช้ตัวย่อ อา อาทิตย์ จ จันทร์ อ อังคาร พ พุธ พฤ พฤหัสบดี ศ ศุกร์ ส เสาร์ รา ราหู เก เกตุ สีเขียวคือดวงดีในเรื่องนั้น สีแดงคือต้องระวัง ᴿ คือดาวที่ดูเหมือนเดินถอยหลัง (พักร์) ᶜ คือดาวที่อยู่ใกล้ดวงอาทิตย์จนมองไม่เห็น (อัสตังคต) ผังเรื่องคู่ดูเรื่องแต่งงาน ผังการงานดูเรื่องอาชีพ',
   details: 'รายละเอียดสำหรับคนที่ดูดวงอินเดียเป็น',
   method: (a) =>
     `คำนวณแบบที่โหรและโปรแกรมของอินเดียส่วนใหญ่ใช้กัน คือวัดราศีเทียบกับดาวฤกษ์ (จักรราศีนิรายนะ อยนางศ์ลาหิรีหรือจิตรปักษ์ ${a}) นับหนึ่งราศีเป็นหนึ่งภพ และใช้ราหูเกตุแบบเฉลี่ย`,
@@ -164,7 +170,8 @@ const TH: VedicViewWords = {
   limbs: { tithi: 'วันทางจันทรคติ', vara: 'วันในสัปดาห์', nak: 'กลุ่มดาวที่ดวงจันทร์อยู่', yoga: 'ดวงอาทิตย์รวมกับดวงจันทร์', karana: 'ครึ่งวันทางจันทรคติ' },
   limbTerm: { tithi: 'ดิถี', vara: 'วาร', nak: 'นักษัตร', yoga: 'โยค', karana: 'กรณ' },
   chaptersTitle: ['ช่วงต่างๆ ของชีวิต', 'विंशोत्तरी दशा วิมโศตตรีทศา'],
-  chaptersNote: (lord, years) => `แต่ละช่วงของชีวิตมีดาวประจำ ช่วงแรกของชีวิตคุณเป็นช่วงของ${lord} ยาว ${years} ปี กดที่แต่ละช่วงเพื่อดูช่วงย่อย (อันตรทศา) นับปีละ 365.25 วัน`,
+  yearsLeft: (y) => (y < 1 ? `${Math.max(1, Math.round(y * 12))} เดือน` : `${Math.round(y)} ปี`),
+  chaptersNote: (lord, years) => `แต่ละช่วงของชีวิตมีดาวประจำ คุณเกิดกลางช่วงของ${lord} ซึ่งเหลืออีกราว ${years} กดที่แต่ละช่วงเพื่อดูช่วงย่อยข้างใน (อันตรทศา)`,
   extrasTitle: ['จุดเด่นพิเศษและข้อที่ต้องระวัง', 'योग โยค และ दोष โทษ'],
   noYoga: 'ในดวงไม่มีจุดเด่นพิเศษที่ครบเงื่อนไข',
   yogaLead: 'ช่วยเรื่อง',

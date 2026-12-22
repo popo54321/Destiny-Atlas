@@ -56,7 +56,7 @@ export const HOME_SIGNS: readonly Sign[] = [
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'A broken mirror stands for a relationship breaking, so a mirror is a poor gift. The saying “a broken mirror made whole” (破镜重圆) comes from an old story of a couple who split a bronze mirror when they were forced apart, and found each other again by the two halves.', th: 'กระจกแตกหมายถึงความสัมพันธ์แตกหัก จึงไม่นิยมให้กระจกเป็นของขวัญ สำนวน “กระจกแตกกลับมาประกบกัน” (破镜重圆) มาจากเรื่องเก่าของสามีภรรยาที่ถูกพรากจากกัน ทั้งคู่หักกระจกทองแดงคนละครึ่ง แล้วได้กลับมาพบกันเพราะกระจกสองซีกนั้น' } },
     ],
     undo: [
-      { tradition: 'thai', text: { en: 'Sweep up every piece and throw them away out of sight, and don’t keep broken glass at home. Light incense and pray, give alms the next morning and pour water to share the merit (กรวดน้ำ), then buy a new mirror.', th: 'เก็บเศษให้หมดแล้วทิ้งให้พ้นตา อย่าเก็บกระจกแตกไว้ในบ้าน จุดธูปขอพร รุ่งเช้าใส่บาตรแล้วกรวดน้ำอุทิศให้เจ้ากรรมนายเวร จากนั้นซื้อกระจกบานใหม่' } },
+      { tradition: 'thai', text: { en: 'Sweep up every piece and throw them away out of sight, and don’t keep broken glass at home. Light incense and pray, give food to monks the next morning and pour water to share the good deed with the dead (กรวดน้ำ), then buy a new mirror.', th: 'เก็บเศษให้หมดแล้วทิ้งให้พ้นตา อย่าเก็บกระจกแตกไว้ในบ้าน จุดธูปขอพร รุ่งเช้าใส่บาตรแล้วกรวดน้ำอุทิศให้เจ้ากรรมนายเวร จากนั้นซื้อกระจกบานใหม่' } },
       { tradition: 'western', text: { en: 'Gather up the pieces and bury them by moonlight.', th: 'เก็บเศษกระจกไปฝังตอนกลางคืนใต้แสงจันทร์' } },
     ],
     known: { en: 'In England the belief is on record from 1777, and “seven years” first appears in print in 1813. The story that it goes back to the Romans is often told but has no early records behind it.', th: 'ในอังกฤษมีบันทึกความเชื่อนี้ตั้งแต่ ค.ศ. 1777 และคำว่า “เจ็ดปี” เพิ่งพบในสิ่งพิมพ์เมื่อ ค.ศ. 1813 เรื่องที่เล่ากันว่ามาจากชาวโรมันไม่มีหลักฐานเก่ารองรับ' },
@@ -91,7 +91,7 @@ export const HOME_SIGNS: readonly Sign[] = [
       { tradition: 'western', where: { en: 'Greece', th: 'กรีซ' }, tone: 'good', meaning: { en: 'Smashing plates was a party custom, at its height in the 1960s and 1970s; today it lives on mostly at weddings, often with plaster plates.', th: 'การทุบจานเป็นธรรมเนียมงานรื่นเริงที่นิยมที่สุดช่วง ค.ศ. 1960 ถึง 1979 ทุกวันนี้เหลือในงานแต่งงานเป็นหลัก และมักใช้จานปูนปลาสเตอร์' } },
       { tradition: 'western', where: { en: 'Jewish weddings', th: 'งานแต่งงานชาวยิว' }, tone: 'neutral', meaning: { en: 'The groom breaks a glass underfoot. It is not about luck: it recalls the destruction of the Temple in Jerusalem, so that joy is tempered.', th: 'เจ้าบ่าวเหยียบแก้วให้แตก ไม่ได้เกี่ยวกับโชค แต่เพื่อระลึกถึงพระวิหารในเยรูซาเลมที่ถูกทำลาย จะได้ดีใจกันแต่พอดี' } },
     ],
-    undo: [{ tradition: 'chinese', text: { en: 'Say 碎碎平安 straight away. If it happens on New Year’s Day, wrap the pieces in red paper, say something lucky and throw them out after the fifth day of the new year (破五).', th: 'พูด “碎碎平安” ทันที ถ้าแตกวันชิวอิด ให้ห่อเศษด้วยกระดาษแดง พูดคำมงคล แล้วรอทิ้งหลังวันที่ห้าของปีใหม่ (破五)' } }],
+    undo: [{ tradition: 'chinese', text: { en: 'Say “suì suì píng ān” (碎碎平安) straight away. If it happens on New Year’s Day, wrap the pieces in red paper, say something lucky and throw them out after the fifth day of the new year (破五).', th: 'พูด “碎碎平安” ทันที ถ้าแตกวันชิวอิด ให้ห่อเศษด้วยกระดาษแดง พูดคำมงคล แล้วรอทิ้งหลังวันที่ห้าของปีใหม่ (破五)' } }],
     sources: [S.chinaTimes, S.supertaste, S.polterabend, S.plates, S.jewishWedding],
   },
   {
@@ -153,7 +153,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     id: 'gift-handkerchief',
     topic: 'home',
     names: { en: 'Someone gives you a handkerchief', th: 'ได้ผ้าเช็ดหน้าเป็นของขวัญ' },
-    readings: [{ tradition: 'thai', tone: 'bad', meaning: { en: 'A handkerchief is for wiping away tears and sweat, so it hints at sorrow and hard times; it is also what you wave goodbye with, so it hints at parting. Thairath says Chinese belief holds the same.', th: 'ผ้าเช็ดหน้าใช้ซับน้ำตาและเหงื่อ จึงสื่อถึงความเศร้าและความลำบาก ทั้งยังใช้โบกลา จึงสื่อถึงการจากกัน ไทยรัฐบอกว่าความเชื่อจีนก็ถือเหมือนกัน' } }],
+    readings: [{ tradition: 'thai', tone: 'bad', meaning: { en: 'A handkerchief is for wiping away tears and sweat, so it hints at sorrow and hard times; it is also what you wave goodbye with, so it hints at parting. The newspaper Thairath says Chinese belief holds the same.', th: 'ผ้าเช็ดหน้าใช้ซับน้ำตาและเหงื่อ จึงสื่อถึงความเศร้าและความลำบาก ทั้งยังใช้โบกลา จึงสื่อถึงการจากกัน ไทยรัฐบอกว่าความเชื่อจีนก็ถือเหมือนกัน' } }],
     sources: [S.thairathHanky],
   },
   {

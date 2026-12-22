@@ -178,7 +178,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         ))}
       </div>
       <p className="small muted mg-legend">
-        {dw.legend} {dotSource}
+        {dw.legend} {dotArts.length > 1 && `${dw.legendSplit} `}{dotSource}
         {chinese && views && ` ${dw.legendClash}`}
       </p>
       {key && (

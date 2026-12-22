@@ -1,5 +1,6 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
+import type { ArtId } from '../../arts/ids.ts'
 
 export interface LensWords {
   /** The header button's label for screen readers, and the panel's title. */
@@ -16,6 +17,8 @@ export interface LensWords {
   allOfFamily: (name: string) => string
   /** The line under the cultures with more than one art: tick single arts. */
   orOneArt: string
+  /** What an art reads, after its name where a culture has several. */
+  artNote: Partial<Record<ArtId, string>>
   combine: string
   combineHelp: string
   done: string

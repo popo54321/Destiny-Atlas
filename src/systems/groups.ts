@@ -30,7 +30,7 @@ export const GROUPS: GroupInfo[] = [
     native: '中國',
     arts: artsOf('chinese'),
     origin:
-      'Bazi, Zi Wei Dou Shu and Feng shui all grew from the same Chinese roots: yin and yang, the five elements, the stems and branches of the Chinese calendar and the eight trigrams of the I Ching. Bazi weighs the elements of your birth moment, Zi Wei places stars in twelve life palaces, and Feng shui reads the directions of you and your home. Masters have long used them side by side.',
+      'Bazi, Zi Wei Dou Shu and Feng shui all grew from the same Chinese roots: yin and yang, the five elements, the Chinese calendar and the I Ching, the old Book of Changes. Bazi weighs the elements of the moment you were born, Zi Wei places stars in twelve areas of life, and Feng shui looks at your directions and your home. Masters have long used them side by side.',
   },
   {
     id: 'japanese',
@@ -38,7 +38,7 @@ export const GROUPS: GroupInfo[] = [
     native: '日本',
     arts: artsOf('japanese'),
     origin:
-      'Nine Star Ki (九星気学) came to Japan with the Chinese Lo Shu magic square and nine-star calendar, and was set in its modern form by Sonoda Shinjirō in the 1920s. It shares its nine stars with Chinese Feng shui but reads them for character, timing and lucky directions of travel.',
+      'Nine Star Ki (九星気学) came to Japan with a Chinese calendar that gives each year, month and day one of nine stars. It was set in its modern form by Sonoda Shinjirō in the 1920s. It shares its nine stars with Chinese Feng shui but reads them for character, timing and lucky directions of travel.',
   },
   {
     id: 'korean',
@@ -46,7 +46,7 @@ export const GROUPS: GroupInfo[] = [
     native: '한국',
     arts: artsOf('korean'),
     origin:
-      'Saju (사주팔자, "four pillars, eight characters") is the Korean reading of the Chinese four pillars. It reads the same eight characters as Bazi, but with Korean terms, the 월률분야 day counts for hidden stems, 12신살 and 삼재, and a strong place for 조후 (climate balance).',
+      'Saju (사주팔자, "four pillars, eight characters") is the Korean way of reading Chinese Bazi. It starts from the same eight characters, taken from your birth year, month, day and hour, but has rules of its own. It cares more about whether a chart is too hot or too cold, and it warns of three careful years that come round every twelve (삼재).',
   },
   {
     id: 'thai',
@@ -54,7 +54,7 @@ export const GROUPS: GroupInfo[] = [
     native: 'ไทย',
     arts: artsOf('thai'),
     origin:
-      'Thai astrology (โหราศาสตร์ไทย) came from Indian Jyotish through the Khmer and Mon courts and was reshaped by Thai court astrologers. It keeps the sidereal zodiac of India but adds Thai rules of its own: the weekday of birth, ทักษา and the มหาทักษา life periods.',
+      'Thai astrology (โหราศาสตร์ไทย) came from India through the Khmer and Mon courts and was reshaped by Thai court astrologers. It measures the signs as India does and adds Thai rules of its own: lucky colours from the weekday you were born (ทักษา), and life chapters counted from that day (มหาทักษา).',
   },
   {
     id: 'indian',
@@ -62,7 +62,7 @@ export const GROUPS: GroupInfo[] = [
     native: 'भारत',
     arts: artsOf('indian'),
     origin:
-      'Vedic astrology (ज्योतिष, Jyotish, "science of light") is one of the six limbs of the Vedas. It reads the planets against the fixed stars, gives the Moon and its 27 nakshatras pride of place, and times life with the Vimshottari dasha. Thai astrology is its close cousin.',
+      'Vedic astrology (ज्योतिष, Jyotish, "science of light") is one of six studies that go with the Vedas, India’s oldest scriptures. It measures the planets against the stars, gives the Moon and the 27 star groups it passes through (nakshatra) pride of place, and divides life into chapters ruled by planets (dasha). Thai astrology is its close cousin.',
   },
   {
     id: 'western',
@@ -70,7 +70,7 @@ export const GROUPS: GroupInfo[] = [
     native: 'Western',
     arts: artsOf('western'),
     origin:
-      'Western astrology and numerology both come down from the Hellenistic world: Babylonian sky-watching met Greek geometry in Alexandria, and Pythagoras taught that numbers hold the pattern of things. Modern numerology was shaped in the early 20th century, and Cheiro linked each number to a planet, so the two are often read together.',
+      'Western astrology and numerology both come down from the ancient Greek world: Babylonian sky-watching met Greek geometry in Alexandria, and Pythagoras taught that numbers hold the pattern of things. Modern numerology was shaped in the early 20th century, and Cheiro linked each number to a planet, so the two are often read together.',
   },
 ]
 
@@ -93,8 +93,8 @@ export const FAMILIES: FamilyInfo[] = [
     native: '中 · 한 · 日',
     groups: ['chinese', 'korean', 'japanese'],
     origin: {
-      en: 'Chinese, Korean and Japanese astrology share one root: yin and yang, the five elements and the Chinese calendar of stems and branches. Korea’s Saju and Japan’s Nine Star Ki took Chinese methods and added rules of their own.',
-      th: 'โหราศาสตร์จีน เกาหลี และญี่ปุ่นมีรากเดียวกัน คือหยินหยาง ธาตุทั้งห้า และปฏิทินจีนที่นับด้วยก้านฟ้ากิ่งดิน ซาจูของเกาหลีและเก้าดาวของญี่ปุ่นรับวิธีของจีนไปแล้วเพิ่มกฎของตัวเอง',
+      en: 'Chinese, Korean and Japanese astrology share one root: yin and yang, the five elements and the Chinese calendar. Korea’s Saju and Japan’s Nine Star Ki took Chinese methods and added rules of their own.',
+      th: 'โหราศาสตร์จีน เกาหลี และญี่ปุ่นมีรากเดียวกัน คือหยินหยาง ธาตุทั้งห้า และปฏิทินจีน ซาจูของเกาหลีและเก้าดาวของญี่ปุ่นรับวิธีของจีนไปแล้วเพิ่มกฎของตัวเอง',
     },
   },
   {
@@ -103,8 +103,8 @@ export const FAMILIES: FamilyInfo[] = [
     native: 'भा · ไทย',
     groups: ['indian', 'thai'],
     origin: {
-      en: 'Thai astrology came from India’s Jyotish through the Khmer and Mon courts. Both read the planets against the fixed stars and use the same lunar mansions; Thai astrologers added the weekday of birth, ทักษา and มหาทักษา.',
-      th: 'โหราศาสตร์ไทยรับมาจากโหราศาสตร์อินเดีย (โชฺยติษ) ผ่านราชสำนักเขมรและมอญ ทั้งสองแบบดูดาวเทียบกับดาวฤกษ์ที่อยู่กับที่ และใช้ฤกษ์ชุดเดียวกัน โหรไทยเพิ่มวันเกิด ทักษา และมหาทักษาเข้าไป',
+      en: 'Thai astrology came from India through the Khmer and Mon courts. Both measure the planets against the stars and watch the Moon closely. Thai astrologers added the weekday of birth, which gives your lucky colours and your life chapters.',
+      th: 'โหราศาสตร์ไทยรับมาจากอินเดียผ่านราชสำนักเขมรและมอญ ทั้งสองตำราวัดตำแหน่งดาวเทียบกับดาวฤกษ์ และให้ความสำคัญกับดวงจันทร์ โหรไทยเพิ่มเรื่องวันเกิดในสัปดาห์ ซึ่งใช้ดูสีมงคล (ทักษา) และช่วงชีวิต (มหาทักษา)',
     },
   },
   {

@@ -27,6 +27,14 @@ const THAI_PLANET: Record<ThaiPlanet, Tr> = {
   5: { en: 'Jupiter', th: 'พฤหัสบดี' }, 6: { en: 'Venus', th: 'ศุกร์' }, 7: { en: 'Saturn', th: 'เสาร์' }, 8: { en: 'Rahu', th: 'ราหู' },
 }
 
+/** A planet's name inside a sentence: "the Sun", "Mars". */
+const nameIn = (p: ThaiPlanet) => (p <= 2 ? `the ${THAI_PLANET[p].en}` : THAI_PLANET[p].en)
+/** The birth day behind a planet, in everyday words (Rahu stands for Wednesday night). */
+const BORN: Record<ThaiPlanet, Tr> = {
+  1: { en: 'a Sunday', th: 'วันอาทิตย์' }, 2: { en: 'a Monday', th: 'วันจันทร์' }, 3: { en: 'a Tuesday', th: 'วันอังคาร' }, 4: { en: 'a Wednesday', th: 'วันพุธ' },
+  5: { en: 'a Thursday', th: 'วันพฤหัสบดี' }, 6: { en: 'a Friday', th: 'วันศุกร์' }, 7: { en: 'a Saturday', th: 'วันเสาร์' }, 8: { en: 'a Wednesday night', th: 'คืนวันพุธ' },
+}
+
 /** The ทักษา places in the order the occasions are shown, with what each is worn for. */
 const THAI_PLACES: { place: S.TaksaPlace; occasion: Tr }[] = [
   { place: 'เดช', occasion: { en: 'Work, authority and winning', th: 'การงาน อำนาจ และการแข่งขัน' } },
@@ -39,7 +47,8 @@ const THAI_PLACES: { place: S.TaksaPlace; occasion: Tr }[] = [
   { place: 'กาลกิณี', occasion: { en: 'Avoid', th: 'สีที่ควรเลี่ยง' } },
 ]
 
-function thaiRows(from: ThaiPlanet): LuckRow[] {
+/** `mine`: counted from the person's birth day, not from the day's own planet. */
+function thaiRows(from: ThaiPlanet, mine: boolean): LuckRow[] {
   const t = S.taksa(from) as Record<S.TaksaPlace, ThaiPlanet>
   return THAI_PLACES.map(({ place, occasion }) => {
     const p = t[place]
@@ -48,7 +57,14 @@ function thaiRows(from: ThaiPlanet): LuckRow[] {
       term: place,
       colours: [THAI_COLOUR[p]],
       numbers: [p],
-      why: { en: `${THAI_PLANET[p].en} sits in ${place}`, th: `ดาว${THAI_PLANET[p].th}อยู่ตำแหน่ง${place}` },
+      why:
+        place === 'กาลกิณี'
+          ? mine
+            ? { en: `the colour of ${nameIn(p)}, which is unlucky for people born on your day`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งไม่ถูกโฉลกกับคนเกิดวันเดียวกับคุณ` }
+            : { en: `the colour of ${nameIn(p)}, the unlucky planet today`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งไม่ถูกโฉลกกับวันนี้` }
+          : mine
+            ? { en: `the colour of ${nameIn(p)}, your planet for this`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งดูแลเรื่องนี้ให้คุณ` }
+            : { en: `the colour of ${nameIn(p)}, the planet for this today`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งดูแลเรื่องนี้วันนี้` },
       avoid: place === 'กาลกิณี',
     }
   })
@@ -58,22 +74,23 @@ function thaiRows(from: ThaiPlanet): LuckRow[] {
 export function thaiPersonLuck(birthPlanet: ThaiPlanet): ArtLuck {
   return {
     art: 'thai',
-    title: { en: 'Thai ทักษา', th: 'ทักษา' },
+    title: { en: 'Thai lucky colours', th: 'สีมงคลแบบไทย' },
+    term: 'ทักษา',
     basis: {
-      en: `Counted from your birth planet, ${THAI_PLANET[birthPlanet].en}, around the eight planets of ทักษา. Each place has its planet’s colour and number (Sun 1 to Rahu 8).`,
-      th: `นับจากดาวประจำวันเกิดของคุณ คือดาว${THAI_PLANET[birthPlanet].th} เวียนไปตามดาวแปดดวงของทักษา แต่ละตำแหน่งใช้สีและเลขของดาวที่อยู่ตรงนั้น (อาทิตย์ 1 ถึงราหู 8)`,
+      en: `You were born on ${BORN[birthPlanet].en}. In Thai astrology, your birth day decides which planet looks after each part of your life. That planet’s colour and number are your lucky ones for it.`,
+      th: `คุณเกิด${BORN[birthPlanet].th} ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น`,
     },
-    rows: thaiRows(birthPlanet),
+    rows: thaiRows(birthPlanet, true),
     note: {
-      en: 'These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.',
-      th: 'ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น',
+      en: 'These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.',
+      th: 'ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว',
     },
   }
 }
 
 /** Today’s colours for everyone, counted from the day’s planet, plus the person’s own colour to avoid. */
 export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): ArtLuck {
-  const rows = thaiRows(dayPlanet)
+  const rows = thaiRows(dayPlanet, false)
   if (birthPlanet) {
     const bad = (S.taksa(birthPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
     rows.push({
@@ -81,7 +98,7 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
       term: 'กาลกิณี',
       colours: [THAI_COLOUR[bad]],
       numbers: [bad],
-      why: { en: `born on a ${THAI_PLANET[birthPlanet].en} day`, th: `คนเกิดวัน${THAI_PLANET[birthPlanet].th}` },
+      why: { en: `because you were born on ${BORN[birthPlanet].en}`, th: `เพราะคุณเกิด${BORN[birthPlanet].th}` },
       avoid: true,
     })
   }
@@ -94,8 +111,8 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
       th: 'สีที่ควรใส่วันนี้ แยกตามเรื่อง เลือกแถวของเรื่องที่สำคัญกับคุณที่สุดวันนี้ และเลี่ยงสีที่ไม่ถูกโฉลก',
     },
     basis: {
-      en: `Today is ruled by ${THAI_PLANET[dayPlanet].en}. Counting the ทักษา from it gives the colour for each occasion; this is the chart printed in Thai newspapers.`,
-      th: `วันนี้ดาว${THAI_PLANET[dayPlanet].th}เป็นเจ้าวัน นับทักษาจากดาวนี้ได้สีสำหรับแต่ละเรื่อง แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์`,
+      en: `Every day of the week has its own planet. Today’s is ${nameIn(dayPlanet)}, and it decides the colour for each matter below. Thai newspapers print the same table.`,
+      th: `แต่ละวันมีดาวประจำวัน วันนี้คือดาว${THAI_PLANET[dayPlanet].th} สีของแต่ละเรื่องจึงเริ่มนับจากดาวนี้ แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์`,
     },
     rows,
   }
@@ -123,11 +140,11 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
   const todayBad = (S.taksa(dayPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
   const myBad = mine['กาลกิณี']
   const where = (Object.keys(mine) as S.TaksaPlace[]).find((k) => mine[k] === dayPlanet)!
-  const rows: LuckRow[] = thaiRows(birthPlanet)
+  const rows: LuckRow[] = thaiRows(birthPlanet, true)
     .filter((r) => !r.avoid)
     .map((r) =>
       r.numbers![0] === todayBad
-        ? { ...r, avoid: true, why: { en: `skip it today: ${THAI_PLANET[todayBad].en} is the day's unlucky planet (กาลกิณี)`, th: `วันนี้งดไว้ก่อน ดาว${THAI_PLANET[todayBad].th}ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)` } }
+        ? { ...r, avoid: true, why: { en: `skip ${THAI_COLOUR[todayBad].name.en} today: it is usually yours for this, but it is unlucky today`, th: `วันนี้งดสี${THAI_COLOUR[todayBad].name.th}ไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้` } }
         : r,
     )
   rows.push({
@@ -136,8 +153,8 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
     colours: [...new Map([myBad, todayBad].map((p) => [THAI_COLOUR[p].hex, THAI_COLOUR[p]])).values()],
     numbers: [...new Set([myBad, todayBad])],
     why: {
-      en: myBad === todayBad ? `${THAI_PLANET[myBad].en} is the unlucky planet (กาลกิณี) both for you and for today` : `${THAI_PLANET[myBad].en} is your own unlucky planet (กาลกิณี); ${THAI_PLANET[todayBad].en} is today's`,
-      th: myBad === todayBad ? `ดาว${THAI_PLANET[myBad].th}ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)` : `ดาว${THAI_PLANET[myBad].th}ไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาว${THAI_PLANET[todayBad].th}ไม่ถูกโฉลกกับวันนี้`,
+      en: myBad === todayBad ? `${THAI_COLOUR[myBad].name.en} is unlucky for you every day, and for everyone today` : `${THAI_COLOUR[myBad].name.en} is unlucky for you every day; ${THAI_COLOUR[todayBad].name.en} is unlucky for everyone today`,
+      th: myBad === todayBad ? `สี${THAI_COLOUR[myBad].name.th}ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้` : `สี${THAI_COLOUR[myBad].name.th}ไม่ถูกโฉลกกับคุณทุกวัน ส่วนสี${THAI_COLOUR[todayBad].name.th}ไม่ถูกโฉลกเฉพาะวันนี้`,
     },
     avoid: true,
   })
@@ -150,8 +167,8 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
       th: `${PLACE_TODAY[where].th} ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง`,
     },
     basis: {
-      en: `You were born on a ${THAI_PLANET[birthPlanet].en} day. Today's planet, ${THAI_PLANET[dayPlanet].en}, sits in your ${where}. The colours below are your own ทักษา, with today's กาลกิณี taken out.`,
-      th: `คุณเกิดวัน${THAI_PLANET[birthPlanet].th} ดาวประจำวันนี้คือดาว${THAI_PLANET[dayPlanet].th} ซึ่งอยู่ตำแหน่ง${where}ในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว`,
+      en: `You were born on ${BORN[birthPlanet].en}. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.`,
+      th: `คุณเกิด${BORN[birthPlanet].th} ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้`,
     },
     rows,
   }

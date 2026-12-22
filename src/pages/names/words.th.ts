@@ -25,10 +25,10 @@ export const TH: NamesWords = {
   rowTotal: (n, grade) => (grade ? `ผลรวม ${n} (${grade})` : `ผลรวม ${n}`),
   rowDigitLast: (d) => `มีเลขที่ไม่ถูกโฉลก ${d} ในสี่ตัวท้าย`,
   rowDigitMiddle: (d) => `มีเลขที่ไม่ถูกโฉลก ${d} กลางเบอร์`,
-  rowDigitPrefix: (d) => `มี ${d} แค่ส่วนเครือข่าย`,
+  rowDigitPrefix: (d) => `มี ${d} แค่ในหลักแรกๆ ซึ่งไม่นับ`,
   rowDigit: (d) => `มีเลขที่ไม่ถูกโฉลก ${d}`,
   rowLetters: (letters) => `มีอักษรที่ไม่ถูกโฉลก ${letters}`,
   rowCarPair: (pair) => `มีคู่ ${pair} ไม่เหมาะกับรถ`,
-  rowHouse: (n) => `รวมเหลือ ${n}`,
+  rowHouse: (n) => `บวกจนเหลือหลักเดียวได้ ${n}`,
   goodDay: { phone: 'หาฤกษ์เริ่มใช้เบอร์ใหม่', plate: 'หาฤกษ์เปลี่ยนป้ายทะเบียน' },
 }

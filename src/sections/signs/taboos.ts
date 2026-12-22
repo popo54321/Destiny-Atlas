@@ -116,7 +116,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     readings: [
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'On the first day: no sweeping or taking out rubbish, so the new luck stays in; no washing your hair, because “wash” (洗) sounds close to “death” (死) and washes the luck away; no breaking things; no knives or scissors; no unlucky words such as “death” or “four”.', th: 'วันแรกของปี ห้ามกวาดบ้านหรือทิ้งขยะ โชคใหม่จะได้อยู่ในบ้าน ห้ามสระผม เพราะ “ล้าง” (洗) ออกเสียงคล้าย “ตาย” (死) และจะล้างโชคทิ้ง ห้ามทำของแตก ห้ามใช้มีดหรือกรรไกร ห้ามพูดคำไม่ดี เช่น “ตาย” หรือ “สี่”' } },
     ],
-    undo: [{ tradition: 'chinese', text: { en: 'If you must sweep, sweep from the door inwards. If something breaks, say 碎碎平安, wrap the pieces in red paper and throw them out on the fifth day.', th: 'ถ้าจำเป็นต้องกวาด ให้กวาดจากประตูเข้ามาในบ้าน ถ้าของแตก ให้พูด “碎碎平安” ห่อเศษด้วยกระดาษแดงแล้วทิ้งวันที่ห้า' } }],
+    undo: [{ tradition: 'chinese', text: { en: 'If you must sweep, sweep from the door inwards. If something breaks, say “suì suì píng ān” (碎碎平安, “peace year after year”), wrap the pieces in red paper and throw them out on the fifth day.', th: 'ถ้าจำเป็นต้องกวาด ให้กวาดจากประตูเข้ามาในบ้าน ถ้าของแตก ให้พูด “碎碎平安” ห่อเศษด้วยกระดาษแดงแล้วทิ้งวันที่ห้า' } }],
     sources: [S.newYear, S.zhNewYear, S.supertasteNewYear],
   },
   {

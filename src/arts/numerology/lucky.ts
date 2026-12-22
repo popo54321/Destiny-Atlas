@@ -20,14 +20,17 @@ function numerologyLuck(lifePath: number, birthday: number): ArtLuck {
   return {
     art: 'numerology',
     title: { en: 'Numerology', th: 'เลขศาสตร์' },
-    basis: { en: 'Your Life Path and Birthday numbers are your lucky numbers. The colours are the ones most numerology books give for each number.', th: 'เลขเส้นทางชีวิตและเลขวันเกิดคือเลขมงคลของคุณ ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข' },
+    basis: { en: 'You have two lucky numbers, both from your birth date. The colours are the ones most numerology books give for each number.', th: 'คุณมีเลขมงคลสองตัว คิดจากวันเกิดทั้งคู่ ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข' },
     rows: [
-      { occasion: { en: 'Every day, your Life Path', th: 'ทุกวัน เลขเส้นทางชีวิต' }, colours: [NUM_COLOUR[lp]], numbers: [...new Set([lifePath, lp])], why: { en: 'the number of your whole life', th: 'เลขที่ใช้ได้ทั้งชีวิต' } },
-      { occasion: { en: 'Your natural gift, your Birthday number', th: 'พรสวรรค์ เลขวันเกิด' }, colours: [NUM_COLOUR[bd]], numbers: [...new Set([birthday, bd])], why: { en: 'the day of the month you were born', th: 'วันที่ที่คุณเกิด' } },
+      { occasion: { en: 'Every day, your Life Path', th: 'ทุกวัน เลขเส้นทางชีวิต' }, colours: [NUM_COLOUR[lp]], numbers: [...new Set([lifePath, lp])], why: { en: 'added up from your whole birth date', th: 'รวมจากวันเดือนปีเกิดทั้งหมด' } },
+      { occasion: { en: 'Your natural gift, your Birthday number', th: 'พรสวรรค์ เลขวันเกิด' }, colours: [NUM_COLOUR[bd]], numbers: [...new Set([birthday, bd])], why: { en: 'from the day of the month you were born', th: 'มาจากวันที่ที่คุณเกิด' } },
     ],
     note: { en: 'Number colours are a modern custom and vary between books.', th: 'สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน' },
   }
 }
+
+/** "applying, launching, working alone" as a sentence says it: "… and working alone". */
+const said = (s: string) => (/ and | or /.test(s) ? s : s.replace(/, ([^,]*)$/, ' and $1'))
 
 /** Today's numerology colour for one person: their personal day number (personal month + the day). */
 function numerologyDayLuck(personalDayValue: number): ArtLuck {
@@ -35,10 +38,10 @@ function numerologyDayLuck(personalDayValue: number): ArtLuck {
   return {
     art: 'numerology',
     title: { en: 'Numerology for you today', th: 'เลขศาสตร์ของคุณวันนี้' },
-    lead: { en: `Today suits ${DAY_SUITS[n].suits}. It is less good for ${DAY_SUITS[n].avoid}.`, th: `วันนี้เหมาะจะ${DAY_SUITS_TH[n].suits} ไม่ค่อยเหมาะกับ${DAY_SUITS_TH[n].avoid}` },
-    suits: { yes: { en: DAY_SUITS[n].suits, th: `การ${DAY_SUITS_TH[n].suits}` }, no: { en: DAY_SUITS[n].avoid, th: DAY_SUITS_TH[n].avoid } },
+    lead: { en: `Today suits ${said(DAY_SUITS[n].suits)}. It is less good for ${DAY_SUITS[n].avoid}.`, th: `วันนี้เหมาะจะ${DAY_SUITS_TH[n].suits} ไม่ค่อยเหมาะกับ${DAY_SUITS_TH[n].avoid}` },
+    suits: { yes: { en: said(DAY_SUITS[n].suits), th: `การ${DAY_SUITS_TH[n].suits}` }, no: { en: DAY_SUITS[n].avoid, th: DAY_SUITS_TH[n].avoid } },
     basis: { en: `Your personal day number today is ${n}, worked out from your birth date and today's date.`, th: `เลขวันส่วนตัวของคุณวันนี้คือ ${n} คิดจากวันเกิดของคุณกับวันที่วันนี้` },
-    rows: [{ occasion: { en: 'Wear today', th: 'ควรใส่วันนี้' }, colours: [NUM_COLOUR[n]], numbers: [n], why: { en: `the colour of ${n}`, th: `สีของเลข ${n}` } }],
+    rows: [{ occasion: { en: 'Wear today', th: 'ควรใส่วันนี้' }, colours: [NUM_COLOUR[n]], numbers: [n], why: { en: `the colour of the number ${n}`, th: `สีของเลข ${n}` } }],
     note: { en: 'Number colours are a modern custom and vary between books.', th: 'สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน' },
   }
 }

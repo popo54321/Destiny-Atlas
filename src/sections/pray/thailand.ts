@@ -12,7 +12,7 @@ const HALL_DRESS = b('Dress politely, and take off your shoes where a sign or th
 const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
 const ONE_WISH = b('Say your name, then ask for one thing, clearly.', 'บอกชื่อ นามสกุล แล้วขอเรื่องเดียวให้ชัด')
 const THREE_INCENSE = b('Light three sticks of incense, a candle, and offer flowers.', 'จุดธูป 3 ดอก เทียน 1 เล่ม และถวายดอกไม้')
-const NAMO = b('Say Namo three times (นะโม ตัสสะ…), then the prayer for the image if you know it.', 'ตั้งนะโม 3 จบ แล้วสวดบทบูชาองค์พระ ถ้าสวดได้')
+const NAMO = b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”), then the prayer for the image if you know it.', 'ตั้งนะโม 3 จบ แล้วสวดบทบูชาองค์พระ ถ้าสวดได้')
 const BASIC_SET = b('A set of incense, candles and flowers, sold at the temple.', 'ชุดธูปเทียนดอกไม้ ที่วัดมีขาย')
 
 export const THAI_PLACES: Place[] = [
@@ -54,7 +54,7 @@ export const THAI_PLACES: Place[] = [
     deity: b('Most people call it the Trimurti: the Hindu gods Brahma, Vishnu and Shiva in one figure. Some guides call the five-headed figure Sadashiva, a form of Shiva, and say the Trimurti is the one in front of Empire Tower on Sathon Road.', 'คนส่วนใหญ่เรียกว่าพระตรีมูรติ คือพระพรหม พระวิษณุ และพระศิวะ รวมในองค์เดียว แต่บางแหล่งเรียกองค์ห้าเศียรนี้ว่าพระสทาศิวะ ซึ่งเป็นพระศิวะปางหนึ่ง และบอกว่าพระตรีมูรติอยู่หน้าตึกเอ็มไพร์ทาวเวอร์ ถนนสาทร'),
     askFor: ['love', 'work', 'money', 'visa'],
     why: b(
-      'This is the best-known place in Bangkok to ask for love. Single people come to find a partner, and couples come so the relationship lasts. People also ask for work and money here. People also pray here before a visa interview.',
+      'This is the best-known place in Bangkok to ask for love. Single people come to find a partner, and couples come so the relationship lasts. They ask for work and money too, and some pray here before a visa interview.',
       'ที่ขอความรักที่ดังที่สุดในกรุงเทพฯ คนโสดมาขอคู่ คนมีคู่มาขอให้รักกันยืดยาว ขอเรื่องงานและเงินก็ได้ บางคนมาไหว้ก่อนไปสัมภาษณ์วีซ่า',
     ),
     howToPray: [
@@ -124,7 +124,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Silom, Bang Rak, Bangkok', 'ถนนสีลม เขตบางรัก กรุงเทพฯ'),
     address: '2 Pan Rd, Silom, Bang Rak, Bangkok 10500',
-    deity: b('Sri Maha Mariamman (Uma Devi), with Ganesha, Shiva, Krishna, Lakshmi and other Hindu gods', 'พระศรีมหาอุมาเทวี มีพระพิฆเนศ พระศิวะ พระกฤษณะ พระแม่ลักษมี และเทพฮินดูองค์อื่นด้วย'),
+    deity: b('Sri Maha Mariamman, a mother goddess also known as Uma Devi, wife of Shiva, with Ganesha, Shiva, Krishna, Lakshmi and other Hindu gods', 'พระศรีมหาอุมาเทวี มีพระพิฆเนศ พระศิวะ พระกฤษณะ พระแม่ลักษมี และเทพฮินดูองค์อื่นด้วย'),
     askFor: ['love', 'work', 'money', 'children', 'visa'],
     why: b(
       'A Tamil Hindu temple finished in 1879. Thai and Chinese visitors come to ask for a partner, help at work and in business, and a baby. People say Tuesdays and Fridays are good days to come. People also pray here before a visa interview.',
@@ -158,7 +158,7 @@ export const THAI_PLACES: Place[] = [
     ),
     howToPray: [
       b('Light the pair of red candles and the incense, pray, and put them where the staff show you.', 'จุดเทียนแดงคู่และธูป อธิษฐาน แล้วปักตามจุดที่ศาลกำหนด'),
-      b('Hand your offerings to the staff, who offer them again and bless you with “heng, heng, heng”.', 'ส่งของไหว้ให้เจ้าหน้าที่ถวายอีกครั้ง เจ้าหน้าที่จะอวยพรว่า "เฮง เฮง เฮง"'),
+      b('Hand your offerings to the staff, who offer them again and bless you with “heng, heng, heng” (good luck).', 'ส่งของไหว้ให้เจ้าหน้าที่ถวายอีกครั้ง เจ้าหน้าที่จะอวยพรว่า "เฮง เฮง เฮง"'),
       b('Top up the oil in the lamps, then take the fruit home.', 'เติมน้ำมันตะเกียง แล้วนำผลไม้กลับบ้าน'),
     ],
     offerings: [
@@ -216,7 +216,7 @@ export const THAI_PLACES: Place[] = [
     kind: 'city-pillar',
     country: 'thailand',
     region: b('Ratchadamnoen Nai Road, Phra Nakhon, Bangkok', 'ถนนราชดำเนินใน เขตพระนคร กรุงเทพฯ'),
-    deity: b('The city pillar of Bangkok and the guardian spirits of the city', 'เสาหลักเมืองกรุงเทพฯ และเทพารักษ์ผู้ดูแลเมือง'),
+    deity: b('The city pillar, a sacred post that guards the city, and Bangkok’s guardian spirits', 'เสาหลักเมืองกรุงเทพฯ และเทพารักษ์ผู้ดูแลเมือง'),
     askFor: ['protection', 'work', 'money'],
     why: b(
       'People come to shake off bad luck, to steady their lives, and for success at work and in trade. It stands opposite Wat Phra Kaew, so many visit both on the same day.',
@@ -258,14 +258,14 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Sichon, Nakhon Si Thammarat', 'อ.สิชล จ.นครศรีธรรมราช'),
     address: '36/1 Tambon Chalong, Sichon, Nakhon Si Thammarat',
-    deity: b('Ai Khai, the spirit of a young boy in a wooden statue. Stories differ: a pupil of Luang Pu Thuat left to guard the temple, or a local boy who drowned', 'ไอ้ไข่ ดวงวิญญาณเด็กชายที่เชื่อกันว่าสถิตอยู่ในรูปไม้แกะสลัก เรื่องเล่ามีหลายแบบ บ้างว่าเป็นลูกศิษย์หลวงปู่ทวดที่เฝ้าวัด บ้างว่าเป็นเด็กในพื้นที่ที่จมน้ำ'),
+    deity: b('Ai Khai, the spirit of a young boy in a wooden statue. Stories differ: a pupil of the famous monk Luang Pu Thuat, left to guard the temple, or a local boy who drowned', 'ไอ้ไข่ ดวงวิญญาณเด็กชายที่เชื่อกันว่าสถิตอยู่ในรูปไม้แกะสลัก เรื่องเล่ามีหลายแบบ บ้างว่าเป็นลูกศิษย์หลวงปู่ทวดที่เฝ้าวัด บ้างว่าเป็นเด็กในพื้นที่ที่จมน้ำ'),
     askFor: ['luck', 'money', 'work'],
     why: b(
       'Villagers first asked Ai Khai to find lost cattle, and people say the animals came back. Now people from all over Thailand ask for lottery luck, money and success in trade.',
       'แต่เดิมชาวบ้านบนไอ้ไข่ให้ช่วยหาวัวที่หาย และเล่ากันว่าได้คืนทุกครั้ง ทุกวันนี้คนทั่วประเทศมาขอโชคลาภ เลขเด็ด เงินทอง และการค้าขาย',
     ),
     howToPray: [
-      b('To ask: light 3 sticks of incense, say Namo three times and the Ai Khai prayer.', 'ตอนขอ: จุดธูป 3 ดอก ตั้งนะโม 3 จบ แล้วสวดคาถาบูชาไอ้ไข่'),
+      b('To ask: light 3 sticks of incense. Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”), then the Ai Khai prayer if you know it.', 'ตอนขอ: จุดธูป 3 ดอก ตั้งนะโม 3 จบ แล้วสวดคาถาบูชาไอ้ไข่'),
       b('Ask for one thing and be exact, for example how much money.', 'ขอเรื่องเดียว และบอกให้ละเอียด เช่น จำนวนเงิน'),
     ],
     offerings: [
@@ -286,11 +286,11 @@ export const THAI_PLACES: Place[] = [
     deity: b('Pu Si Sutho and Ya Si Pathumma, the naga (serpent) king and queen of local belief', 'พญานาคราชปู่ศรีสุทโธ และองค์แม่ศรีปทุมมานาคราชเทวี'),
     askFor: ['luck', 'money', 'work'],
     why: b(
-      'A small forest island of chanot palms. People believe it is a gate between our world and the naga world under the water. They come for lottery luck, money and work.',
+      'A small forest island of chanot palms. People believe it is a gate between our world and the world of the nagas, great serpents who live under the water. They come for lottery luck, money and work.',
       'ป่าต้นชะโนดบนเกาะเล็กๆ คนเชื่อว่าเป็นประตูระหว่างเมืองมนุษย์กับเมืองบาดาลของพญานาค คนมาขอโชคลาภ เลขเด็ด เงินทอง และการงาน',
     ),
     howToPray: [ONE_WISH, b('Offer your tray at the shrine of Pu Si Sutho, then walk through the forest.', 'ถวายพานที่ศาลปู่ศรีสุทโธ แล้วเดินชมป่า'), b('Take your offering tray home with you afterwards.', 'ไหว้เสร็จให้นำพานบายศรีกลับไปด้วย')],
-    offerings: [b('A naga baisri (banana-leaf tray), garlands, betel nut and jasmine (people say jasmine is a must).', 'พานบายศรีพญานาคหรือพวงมาลัย พานหมากพลู และดอกมะลิ (ว่ากันว่าขาดไม่ได้)')],
+    offerings: [b('A tray folded from banana leaves in the shape of a naga (baisri), garlands, betel nut and jasmine (people say jasmine is a must).', 'พานบายศรีพญานาคหรือพวงมาลัย พานหมากพลู และดอกมะลิ (ว่ากันว่าขาดไม่ได้)')],
     etiquette: [
       b('No incense or candles in the forest, no shoes, hats, sunglasses or umbrellas.', 'ห้ามจุดธูปเทียนในป่า ห้ามใส่รองเท้า หมวก แว่นกันแดด และกางร่ม'),
       b('Don’t throw coins in the pond, release animals, tie cloth on the trees or take any part of a palm home.', 'ห้ามโยนเหรียญลงบ่อ ห้ามปล่อยสัตว์ ห้ามผูกผ้าที่ต้นไม้ และห้ามเก็บส่วนใดของต้นชะโนดกลับ'),
@@ -382,7 +382,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Chakkraphong Road, Banglamphu, Bangkok', 'ถนนจักรพงษ์ บางลำพู กรุงเทพฯ'),
     address: 'Banglamphu, Phra Nakhon, Bangkok',
-    deity: b('The main Buddha image of the chapel, and a statue of the Prince of the Front Palace under King Rama I', 'พระประธานในพระอุโบสถ และพระบวรราชานุสาวรีย์ สมเด็จพระบวรราชเจ้ามหาสุรสิงหนาท'),
+    deity: b('The main Buddha image of the chapel, and a statue of the Prince of the Front Palace, the deputy king under King Rama I', 'พระประธานในพระอุโบสถ และพระบวรราชานุสาวรีย์ สมเด็จพระบวรราชเจ้ามหาสุรสิงหนาท'),
     askFor: ['court', 'work'],
     why: b(
       'The name means “the temple of winning the war”, so people come when they want to win: a court case, a dispute, a contest or a job against rivals.',
@@ -407,7 +407,7 @@ export const THAI_PLACES: Place[] = [
       'Rakhang means bell. People say a wish made here spreads far like the sound of a bell, so they ask for a name at work and success in study. Thai students going abroad pray here so that people will be kind and help them when things go wrong.',
       'ระฆังดังไปไกล คนจึงเชื่อว่าขอพรที่นี่แล้วชื่อเสียงจะขจรขจาย นิยมขอเรื่องงาน ชื่อเสียง และการเรียน นักศึกษาที่จะไปต่างประเทศนิยมมาขอให้คนรอบตัวเมตตาและช่วยเหลือเมื่อมีปัญหา',
     ),
-    howToPray: [b('Chant the Chinabanchon prayer if you know it.', 'สวดคาถาชินบัญชร ถ้าสวดได้'), THREE_INCENSE, b('Press gold leaf on the image as shown.', 'ปิดทองตามจุดที่วัดจัดไว้')],
+    howToPray: [b('If you know it, chant the Chinabanchon, a long Thai prayer for protection.', 'สวดคาถาชินบัญชร ถ้าสวดได้'), THREE_INCENSE, b('Press gold leaf on the image as shown.', 'ปิดทองตามจุดที่วัดจัดไว้')],
     offerings: [b('3 sticks of incense, a pair of candles and 3 sheets of gold leaf.', 'ธูป 3 ดอก เทียน 1 คู่ และทองคำเปลว 3 แผ่น')],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('Take the ferry from Tha Chang to the Wat Rakhang pier.', 'นั่งเรือข้ามฟากจากท่าช้างมาท่าวัดระฆัง'),
@@ -456,7 +456,7 @@ export const THAI_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Pom Prap Sattru Phai, Bangkok', 'เขตป้อมปราบศัตรูพ่าย กรุงเทพฯ'),
-    deity: b('The chedi on top of the Golden Mount, which holds relics of the Buddha', 'พระบรมสารีริกธาตุในเจดีย์บนยอดภูเขาทอง'),
+    deity: b('The chedi (relic tower) on top of the Golden Mount, which holds relics of the Buddha', 'พระบรมสารีริกธาตุในเจดีย์บนยอดภูเขาทอง'),
     askFor: ['luck', 'work'],
     why: b(
       'People climb the stairs to the top and pay respect to the relics. They believe the climb earns great merit and brings luck and progress in life. The top also has a wide view over the old city.',
@@ -496,10 +496,10 @@ export const THAI_PLACES: Place[] = [
     deity: b('Luang Pho Than Jai, a Buddha image whose name means “right away”', 'หลวงพ่อทันใจ'),
     askFor: ['luck', 'work', 'money', 'children', 'health'],
     why: b(
-      'Than jai means “in time”, and people say wishes here come true fast. They ask for work, money, lottery luck, a baby and health. Thanks are paid in jasmine garlands, often dozens at a time.',
+      'Than Jai means “right away”, and people say wishes here come true fast. They ask for work, money, lottery luck, a baby and health. Thanks are paid in jasmine garlands, often dozens at a time.',
       'ชื่อหลวงพ่อทันใจ คนจึงเชื่อว่าขอแล้วได้เร็ว นิยมขอเรื่องงาน เงิน เสี่ยงโชค ขอลูก และสุขภาพ คนแก้บนด้วยพวงมาลัยมะลิ ทีละหลายสิบพวง',
     ),
-    howToPray: [b('Light 3 sticks of incense and say Namo three times.', 'จุดธูป 3 ดอก ตั้งนะโม 3 จบ'), b('Say your name, tell the whole story, and ask for one thing.', 'บอกชื่อ นามสกุล เล่าเรื่องให้ละเอียด แล้วขอเรื่องเดียว'), b('Say how many jasmine garlands you will bring if the wish comes true.', 'บอกว่าถ้าสมหวังจะถวายพวงมาลัยมะลิกี่พวง')],
+    howToPray: [b('Light 3 sticks of incense. Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”).', 'จุดธูป 3 ดอก ตั้งนะโม 3 จบ'), b('Say your name, tell the whole story, and ask for one thing.', 'บอกชื่อ นามสกุล เล่าเรื่องให้ละเอียด แล้วขอเรื่องเดียว'), b('Say how many jasmine garlands you will bring if the wish comes true.', 'บอกว่าถ้าสมหวังจะถวายพวงมาลัยมะลิกี่พวง')],
     offerings: [b('Fresh jasmine garlands, 50 or more when giving thanks.', 'พวงมาลัยดอกมะลิสด แก้บน 50 พวงขึ้นไป')],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('On a hill south-west of Chiang Mai city, near Royal Park Rajapruek.', 'อยู่บนดอยทางตะวันตกเฉียงใต้ของตัวเมืองเชียงใหม่ ใกล้อุทยานหลวงราชพฤกษ์'),
@@ -517,7 +517,7 @@ export const THAI_PLACES: Place[] = [
       'The mural of a man whispering in a woman’s ear is known as “the whisper of love”. Couples come to ask for a love that lasts.',
       'ภาพชายหนุ่มกระซิบข้างหูหญิงสาวได้ชื่อว่า "กระซิบรักบันลือโลก" คู่รักนิยมมาขอให้รักกันมั่นคงยืนยาว',
     ),
-    howToPray: [b('Walk through the double naga stair in front of the chapel and round the chapel clockwise three times.', 'เดินลอดซุ้มพญานาคคู่หน้าพระอุโบสถ แล้วเวียนรอบพระอุโบสถตามเข็มนาฬิกา 3 รอบ'), b('Pray to the Buddha images inside.', 'เข้าไปไหว้พระประธาน'), b('Stand at the Pu Man Ya Man mural and whisper your wish for your love.', 'ไปยืนที่ภาพปู่ม่านย่าม่าน แล้วกระซิบขอพรเรื่องความรัก')],
+    howToPray: [b('Walk through the stair guarded by two nagas (great serpents) in front of the chapel and round the chapel clockwise three times.', 'เดินลอดซุ้มพญานาคคู่หน้าพระอุโบสถ แล้วเวียนรอบพระอุโบสถตามเข็มนาฬิกา 3 รอบ'), b('Pray to the Buddha images inside.', 'เข้าไปไหว้พระประธาน'), b('Stand at the Pu Man Ya Man mural and whisper your wish for your love.', 'ไปยืนที่ภาพปู่ม่านย่าม่าน แล้วกระซิบขอพรเรื่องความรัก')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, b('Don’t touch the murals or use a flash.', 'ห้ามจับภาพจิตรกรรมและห้ามใช้แฟลช')],
     visitNote: b('Next to the Nan National Museum.', 'อยู่ใกล้พิพิธภัณฑสถานแห่งชาติน่าน'),
@@ -530,10 +530,10 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Dan Sai, Loei', 'อ.ด่านซ้าย จ.เลย'),
     address: 'Man Riverbank, Dan Sai, Loei',
-    deity: b('A chedi built in the 1500s when the kingdoms of Ayutthaya and Lan Xang swore friendship', 'พระธาตุที่สร้างขึ้นในพุทธศตวรรษที่ 22 เมื่ออยุธยากับล้านช้างสาบานเป็นไมตรีกัน'),
+    deity: b('A chedi (relic tower) built in the 1500s when the kingdoms of Ayutthaya and Lan Xang swore friendship', 'พระธาตุที่สร้างขึ้นในพุทธศตวรรษที่ 22 เมื่ออยุธยากับล้านช้างสาบานเป็นไมตรีกัน'),
     askFor: ['love'],
     why: b(
-      'The name means “the chedi of two loves”, so people come to ask for love and a good life together.',
+      'The name means “the relic tower (chedi) of two loves”, so people come to ask for love and a good life together.',
       'ชื่อพระธาตุแปลว่าความรักของสองแผ่นดิน คนจึงนิยมมาขอเรื่องความรักและชีวิตคู่',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
@@ -584,7 +584,7 @@ export const THAI_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'thailand',
     region: b('Kudi Chin, Thonburi, Bangkok', 'ชุมชนกุฎีจีน ฝั่งธนบุรี กรุงเทพฯ'),
-    deity: b('Guanyin carved in wood, with Chao Mae Thapthim and the 18 arhats', 'เจ้าแม่กวนอิมไม้แกะสลัก เจ้าแม่ทับทิม และพระอรหันต์ 18 องค์'),
+    deity: b('Guanyin carved in wood, with Chao Mae Thapthim, the sea goddess, and the 18 arhats, disciples of the Buddha', 'เจ้าแม่กวนอิมไม้แกะสลัก เจ้าแม่ทับทิม และพระอรหันต์ 18 องค์'),
     askFor: ['safety', 'work', 'money'],
     why: b(
       'An old riverside shrine of the Hokkien community. People ask for safe travel, success at work and good business.',
@@ -663,7 +663,7 @@ export const THAI_PLACES: Place[] = [
       'People ask the prince for success in study and good health, and also for work, trade and money.',
       'คนมาขอเรื่องการเรียนและสุขภาพเป็นพิเศษ ขอเรื่องงาน การค้า และการเงินก็ได้',
     ),
-    howToPray: [b('Say the Chumphon prayer and Namo three times, then your name and your wish.', 'สวดคาถาบูชากรมหลวงชุมพร ตั้งนะโม 3 จบ แล้วบอกชื่อและคำขอ'), b('Light 9 or 19 sticks of incense.', 'จุดธูป 9 หรือ 19 ดอก')],
+    howToPray: [b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”) and the prince’s prayer if you know it, then your name and your wish.', 'สวดคาถาบูชากรมหลวงชุมพร ตั้งนะโม 3 จบ แล้วบอกชื่อและคำขอ'), b('Light 9 or 19 sticks of incense.', 'จุดธูป 9 หรือ 19 ดอก')],
     offerings: [b('Red roses, palm toddy (น้ำตาลเมา, an alcoholic drink), and rice noodles with nam phrik.', 'กุหลาบแดง น้ำตาลเมา และขนมจีนน้ำพริก')],
     etiquette: [HALL_DRESS, QUIET],
     visitNote: b('By the sea at Hat Sai Ri.', 'อยู่ริมทะเลหาดทรายรี'),
@@ -693,13 +693,13 @@ export const THAI_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Doi Suthep, Chiang Mai', 'ดอยสุเทพ จ.เชียงใหม่'),
-    deity: b('A golden chedi said to hold half of a shoulder-bone relic of the Buddha', 'พระธาตุเจดีย์สีทอง เชื่อกันว่าบรรจุพระบรมสารีริกธาตุส่วนพระอังสา (ไหล่)'),
+    deity: b('A golden chedi (relic tower) said to hold half of a shoulder-bone relic of the Buddha', 'พระธาตุเจดีย์สีทอง เชื่อกันว่าบรรจุพระบรมสารีริกธาตุส่วนพระอังสา (ไหล่)'),
     askFor: ['luck', 'health'],
     why: b(
-      'Legend says a white elephant carried the relic up the mountain, trumpeted three times and died, and the temple was built there. It is the birth-year chedi for people born in the Year of the Goat, who come to pay respect for luck in life.',
+      'Legend says a white elephant carried the relic up the mountain, trumpeted three times and died, and the temple was built there. It is the birth-year relic tower (chedi) for people born in the Year of the Goat, who come to pay respect for luck in life. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
       'ตำนานเล่าว่าช้างเผือกอัญเชิญพระธาตุขึ้นดอย ร้องสามครั้งแล้วล้มลง จึงสร้างวัดตรงนั้น เป็นพระธาตุประจำปีเกิดของคนเกิดปีมะแม ซึ่งนิยมมาสักการะเสริมดวง',
     ),
-    howToPray: [b('Climb the 309 steps (or take the tram) and take off your shoes.', 'เดินขึ้นบันได 309 ขั้น (หรือขึ้นรถราง) แล้วถอดรองเท้า'), b('Walk round the chedi clockwise three times with flowers, incense and candles.', 'ถือดอกไม้ธูปเทียน เดินเวียนรอบพระธาตุตามเข็มนาฬิกา 3 รอบ'), b('Say Namo three times and the birth-year prayer, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิด แล้วอธิษฐาน')],
+    howToPray: [b('Climb the 309 steps (or take the tram) and take off your shoes.', 'เดินขึ้นบันได 309 ขั้น (หรือขึ้นรถราง) แล้วถอดรองเท้า'), b('Walk round the chedi clockwise three times with flowers, incense and candles.', 'ถือดอกไม้ธูปเทียน เดินเวียนรอบพระธาตุตามเข็มนาฬิกา 3 รอบ'), b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”). Add the prayer for the relic if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิด แล้วอธิษฐาน')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, b('Shoes off on the chedi terrace.', 'ถอดรองเท้าบนลานพระธาตุ')],
     visitNote: b('About 15 km from Chiang Mai city, over 1,000 metres up. Visitors pay a fee.', 'ห่างตัวเมืองเชียงใหม่ราว 15 กม. สูงกว่า 1,000 เมตร ชาวต่างชาติเสียค่าเข้า'),
@@ -712,13 +712,13 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('That Phanom, Nakhon Phanom', 'อ.ธาตุพนม จ.นครพนม'),
     address: 'Chayangkun Rd, That Phanom, Nakhon Phanom',
-    deity: b('Phra That Phanom, a tall chedi in the Isan and Lao style', 'องค์พระธาตุพนม เจดีย์ทรงอีสานและลาว'),
+    deity: b('Phra That Phanom, a tall chedi (relic tower) in the style of Laos and the north-east', 'องค์พระธาตุพนม เจดีย์ทรงอีสานและลาว'),
     askFor: ['luck', 'protection'],
     why: b(
-      'The most revered chedi in Isan, on both banks of the Mekong. It fell in a storm in 1975 and was rebuilt. It is the birth-year chedi for people born in the Year of the Monkey.',
+      'The most revered relic tower (chedi) of the north-east (Isan), for people on both banks of the Mekong. It fell in a storm in 1975 and was rebuilt. It is the birth-year relic tower (chedi) for people born in the Year of the Monkey. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
       'พระธาตุที่คนอีสานและคนลาวสองฝั่งโขงนับถือมากที่สุด ล้มลงเพราะพายุเมื่อ พ.ศ. 2518 แล้วสร้างขึ้นใหม่ เป็นพระธาตุประจำปีเกิดของคนเกิดปีวอก',
     ),
-    howToPray: [b('Make your offerings on the platform east of the chedi.', 'ถวายเครื่องสักการะที่ลานด้านทิศตะวันออกขององค์พระธาตุ'), b('Say Namo three times and the birth-year prayer, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิด แล้วอธิษฐาน')],
+    howToPray: [b('Make your offerings on the platform east of the chedi.', 'ถวายเครื่องสักการะที่ลานด้านทิศตะวันออกขององค์พระธาตุ'), b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”). Add the prayer for the relic if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิด แล้วอธิษฐาน')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('About 50 km south of Nakhon Phanom town. The yearly festival starts on the 10th day of the third lunar month and hotels fill up.', 'ห่างตัวเมืองนครพนมไปทางใต้ราว 50 กม. งานนมัสการประจำปีเริ่มวันขึ้น 10 ค่ำ เดือน 3 ที่พักเต็มเร็ว'),
@@ -754,7 +754,7 @@ export const THAI_PLACES: Place[] = [
       'People come for lottery and gambling luck, lucky numbers, and money and work.',
       'คนนิยมมาขอโชคลาภ เลขเด็ด และเรื่องเงินและงาน',
     ),
-    howToPray: [b('Say Namo three times, then “Phuttang prasitthime, thammang prasitthime, sangkhang prasitthime”.', 'ตั้งนะโม 3 จบ แล้วสวด "พุทธังประสิทธิเม ธัมมังประสิทธิเม สังฆังประสิทธิเม"'), ONE_WISH],
+    howToPray: [b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”), then “Phuttang prasitthime, thammang prasitthime, sangkhang prasitthime”.', 'ตั้งนะโม 3 จบ แล้วสวด "พุทธังประสิทธิเม ธัมมังประสิทธิเม สังฆังประสิทธิเม"'), ONE_WISH],
     offerings: [b('Nine bunches of bananas, nine betel-nut sets, nine garlands and a bottle of red soft drink.', 'กล้วย 9 หวี หมากพลู 9 คำ พวงมาลัย 9 พวง และน้ำแดง 1 ขวด')],
     etiquette: [TEMPLE_DRESS, QUIET],
     sources: [SRC.wongnaiMutelu, SRC.poGenieprope2566174],

@@ -19,10 +19,10 @@ export const THAI_EAST_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Sanam Chai Khet, Chachoengsao', 'อ.สนามชัยเขต จ.ฉะเชิงเทรา'),
-    deity: b('Luang Pho Plot Ni, a Buddha image whose name means “the one who frees you from debt”, and the Phra That Wayo stupa', 'หลวงพ่อปลดหนี้ และพระเจดีย์พระธาตุวาโย'),
+    deity: b('Luang Pho Plot Ni, a Buddha image whose name means “the one who frees you from debt”, and the Phra That Wayo chedi (relic tower)', 'หลวงพ่อปลดหนี้ และพระเจดีย์พระธาตุวาโย'),
     askFor: ['money', 'luck'],
     why: b(
-      'People come here to ask to get out of debt and for luck with money. They pray to Luang Pho Plot Ni, who is believed to ease money troubles. The temple has a large Buddha image and a stupa that stands out in the open countryside.',
+      'People come here to ask to get out of debt and for luck with money. They pray to Luang Pho Plot Ni, who is believed to ease money troubles. The temple has a large Buddha image and a relic tower that stands out in the open countryside.',
       'คนมาขอให้ปลดหนี้และขอโชคลาภเรื่องเงิน โดยไหว้หลวงพ่อปลดหนี้ ที่เชื่อกันว่าช่วยปลดทุกข์เรื่องเงินได้ ในวัดมีพระพุทธรูปองค์ใหญ่ และพระเจดีย์ตั้งอยู่กลางธรรมชาติ',
     ),
     howToPray: [INCENSE, b('Pray to Luang Pho Plot Ni and say what debt you want to be free of.', 'ไหว้หลวงพ่อปลดหนี้ แล้วบอกว่าอยากปลดหนี้ก้อนไหน'), ONE_WISH],
@@ -57,7 +57,7 @@ export const THAI_EAST_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mueang Chonburi, Chonburi', 'อ.เมือง จ.ชลบุรี'),
     address: 'Bang Pla Soi, Mueang Chonburi, Chonburi',
-    deity: b('The city pillar, the guardian of the town, given the royal name Siri Maha Mongkhon Chonburi, and other gods in the shrine', 'เจ้าพ่อหลักเมือง นามพระราชทานว่า "สิริมหามงคลชลบุรี" และองค์เทพต่างๆ ในศาล'),
+    deity: b('The city pillar, a sacred post that guards the town, given the royal name Siri Maha Mongkhon Chonburi, and other gods in the shrine', 'เจ้าพ่อหลักเมือง นามพระราชทานว่า "สิริมหามงคลชลบุรี" และองค์เทพต่างๆ ในศาล'),
     askFor: ['work'],
     why: b(
       'People come to ask for a steady job and a firm footing in life, as solid as the pillar itself. Anyone starting a new project comes to ask for things to go smoothly. The shrine is thought to date from late Ayutthaya times: a raised red-and-gold Thai wooden house facing the sea, with a big bodhi tree beside it and a well behind.',
@@ -125,7 +125,7 @@ export const THAI_EAST_PLACES: Place[] = [
     deity: b('Phra Upakut, a monk believed to bring wealth, sitting in a koi pond; and on the hilltop a pearl-white walking Buddha with a great naga (serpent) statue', 'พระอุปคุตกลางบ่อปลาคาร์ป และบนยอดเขามีพระพุทธลีลานาคะบารมี องค์สีขาวมุก กับรูปปั้นพญานาคองค์ใหญ่'),
     askFor: ['luck', 'money'],
     why: b(
-      'A quiet meditation centre on a hill. People pray to Phra Upakut on the way up, believing he brings luck, money and property. At the top is a wide terrace with a white Buddha image, a big naga statue and a view over Si Racha.',
+      'A quiet meditation centre on a hill. People pray to Phra Upakut on the way up, believing he brings luck, money and property. At the top is a wide terrace with a white Buddha image, a big naga (serpent) statue and a view over Si Racha.',
       'สำนักปฏิบัติธรรมบนเนินเขา เงียบและร่มรื่น ทางขึ้นมีพระอุปคุตอยู่กลางบ่อปลาคาร์ป เชื่อกันว่าไหว้ขอพรแล้วช่วยเสริมโชคลาภและทรัพย์สิน บนยอดเขาเป็นลานกว้าง มีพระพุทธรูปองค์สีขาว รูปปั้นพญานาค และเป็นจุดชมวิวเมืองศรีราชา',
     ),
     howToPray: [
@@ -169,7 +169,7 @@ export const THAI_EAST_PLACES: Place[] = [
     deity: b('A giant sacred turtle (พญาเต่า) statue, and a white chapel ringed with naga (serpent) carvings', 'พญาเต่า และอุโบสถสีขาวที่มีพญานาคล้อมรอบ'),
     askFor: ['health'],
     why: b(
-      'The thing to do here is crawl under the belly of the giant turtle statue. People believe it brings a long life like a turtle’s, and good health. The white chapel, ringed by naga sculptures, is worth seeing too.',
+      'The thing to do here is crawl under the belly of the giant turtle statue. People believe it brings a long life like a turtle’s, and good health. The white chapel, ringed by naga (serpent) sculptures, is worth seeing too.',
       'จุดเด่นคือการลอดท้องพญาเต่า เชื่อกันว่าลอดแล้วจะอายุยืนเหมือนเต่า สุขภาพแข็งแรง อุโบสถสีขาวที่มีพญานาคล้อมรอบก็สวยมาก',
     ),
     howToPray: [
@@ -269,14 +269,14 @@ export const THAI_EAST_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mueang Chonburi, Chonburi', 'อ.เมือง จ.ชลบุรี'),
     address: 'Bang Pla Soi, Mueang Chonburi, Chonburi',
-    deity: b('Luang Pho Thong in the Maha-Ut chapel, a reclining Buddha, the hermit Pho Pu Ruesi Narot and Thao Wessuwan, a guardian god of wealth', 'หลวงพ่อทองในโบสถ์มหาอุตม์ พระพุทธไสยาสน์ พ่อปู่ฤาษีนารอด และท้าวเวสสุวรรณ'),
+    deity: b('Luang Pho Thong, a Buddha image in the one-door (Maha-Ut) chapel, a reclining Buddha, the hermit Pho Pu Ruesi Narot and Thao Wessuwan, a guardian god of wealth', 'หลวงพ่อทองในโบสถ์มหาอุตม์ พระพุทธไสยาสน์ พ่อปู่ฤาษีนารอด และท้าวเวสสุวรรณ'),
     askFor: ['work', 'money', 'luck', 'protection'],
     why: b(
-      'People whose life feels blocked come to the Maha-Ut chapel of Luang Pho Thong to say sorry for past wrongs, lift curses and open the way for work and money. They ask Pho Pu Ruesi Narot and Thao Wessuwan for work, money and luck. Once a year the temple holds a ceremony to ward off bad luck and lengthen life.',
+      'People whose life feels blocked come to the one-door (Maha-Ut) chapel of the Buddha image Luang Pho Thong to say sorry for past wrongs, lift curses and open the way for work and money. They ask Pho Pu Ruesi Narot and Thao Wessuwan for work, money and luck. Once a year the temple holds a ceremony to ward off bad luck and lengthen life.',
       'คนที่ชีวิตติดขัด ทำอะไรไม่ราบรื่น นิยมมาโบสถ์มหาอุตม์หลวงพ่อทอง อธิษฐานขอขมา ถอนคำสาปแช่ง เปิดดวงการงานการเงิน และขอพรพ่อปู่ฤาษีนารอดกับท้าวเวสสุวรรณเรื่องงาน เงิน และโชคลาภ วัดจัดพิธีสะเดาะเคราะห์ต่อชะตาปีละครั้ง',
     ),
     howToPray: [
-      b('In the Maha-Ut chapel, say sorry for past wrongs and ask for any curse to be lifted.', 'เข้าโบสถ์มหาอุตม์ อธิษฐานขอขมา และขอถอนคำสาปแช่ง'),
+      b('In the one-door chapel, say sorry for past wrongs and ask for any curse to be lifted.', 'เข้าโบสถ์มหาอุตม์ อธิษฐานขอขมา และขอถอนคำสาปแช่ง'),
       b('Then ask Pho Pu Ruesi Narot and Thao Wessuwan for help with work and money.', 'แล้วไปขอพรพ่อปู่ฤาษีนารอดและท้าวเวสสุวรรณเรื่องงานและเงิน'),
     ],
     offerings: [BASIC_SET],
@@ -329,7 +329,7 @@ export const THAI_EAST_PLACES: Place[] = [
     deity: b('A great Garuda (พญาครุฑ, a mythical bird), Phra Kaew Mani Daeng (a red gem Buddha), Luang Pu Thuat and Luang Pu Sopha', 'พญาครุฑ พระแก้วมณีแดง หลวงปู่ทวด และหลวงปู่โสภา'),
     askFor: ['money', 'work', 'luck', 'house'],
     why: b(
-      'People say that here you ask for a job and get one, ask for money and get it, and that many have paid off their debts. Each sacred figure has its own wish: the Garuda for business and money, Luang Pu Sopha for luck and the lottery, and the red gem Buddha for protection. Kapook adds that people planning to buy or sell land come here too.',
+      'People say that here you ask for a job and get one, ask for money and get it, and that many have paid off their debts. Each sacred figure has its own wish: the Garuda for business and money, Luang Pu Sopha for luck and the lottery, and the red gem Buddha for protection. The website Kapook adds that people planning to buy or sell land come here too.',
       'เล่ากันว่าที่นี่ของานได้งาน ขอเงินได้เงิน ปลดหนี้กันมาหลายรายแล้ว สิ่งศักดิ์สิทธิ์แต่ละองค์ขอคนละเรื่อง พญาครุฑเสริมธุรกิจและการเงิน หลวงปู่โสภาเด่นเรื่องโชคลาภและหวย พระแก้วมณีแดงช่วยคุ้มครอง คนที่กำลังจะซื้อหรือขายที่ดินก็มาขอพรที่นี่ด้วย',
     ),
     howToPray: [INCENSE, b('Go to the figure that matches your wish: the Garuda for business, Luang Pu Sopha for luck.', 'ไปไหว้องค์ที่ตรงกับเรื่องที่ขอ เช่น พญาครุฑเรื่องธุรกิจ หลวงปู่โสภาเรื่องโชคลาภ'), ONE_WISH],

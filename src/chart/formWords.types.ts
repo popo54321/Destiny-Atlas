@@ -9,6 +9,8 @@ export interface FormWords {
   birthTime: string
   asOnTheClock: string
   timeUnknown: string
+  /** Under the tick, once it is on. */
+  timeUnknownHelp: string
   gender: string
   male: string
   female: string

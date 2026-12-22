@@ -45,6 +45,10 @@ export interface TodayPageWords {
   noOneChosenDay: string
   yourLifelongLuckyColours: string
   /** The chosen arts give no lucky colours: their names, and whether it is one art. */
+  /** The arts chosen have lifelong colours only. */
+  noDayColours: (arts: string, one: boolean) => string
+  /** The arts chosen need a person for their colours. */
+  coloursNeedBirth: string
   noLuckyColours: (arts: string, one: boolean) => string
   good: string
   fair: string

@@ -2,7 +2,7 @@
 import type { Festival } from './types.ts'
 import { b, SRC } from './sources.ts'
 
-const NO_ALCOHOL = b('Thai law bans selling alcohol on this day, except in some places such as hotels, licensed nightspots and international airports. Many people keep the five precepts.', 'วันนี้กฎหมายห้ามขายเหล้า ยกเว้นบางที่ เช่น โรงแรม สถานบันเทิงที่มีใบอนุญาต และสนามบินนานาชาติ หลายคนยังถือศีล 5 ในวันนี้ด้วย')
+const NO_ALCOHOL = b('Thai law bans selling alcohol on this day, except in some places such as hotels, licensed nightspots and international airports. Many people keep the five Buddhist rules that day: no killing, stealing, cheating on a partner, lying or alcohol.', 'วันนี้กฎหมายห้ามขายเหล้า ยกเว้นบางที่ เช่น โรงแรม สถานบันเทิงที่มีใบอนุญาต และสนามบินนานาชาติ หลายคนยังถือศีล 5 ในวันนี้ด้วย')
 const TEMPLE_DRESS = b('Wear white or plain, polite clothes that cover your shoulders and knees.', 'ใส่ชุดขาวหรือชุดสุภาพสีเรียบ ปิดไหล่และเข่า')
 const ALMS = b('Food for the monks in the morning: rice, savoury dishes, sweets, fruit and drinking water.', 'อาหารใส่บาตรตอนเช้า ข้าว กับข้าว ขนม ผลไม้ และน้ำดื่ม')
 const WIAN_TIAN = b('In the evening, walk three times round the ordination hall clockwise, holding a candle, three sticks of incense and flowers.', 'ตอนค่ำ เวียนเทียนรอบโบสถ์ 3 รอบ ตามเข็มนาฬิกา ถือเทียน ธูป 3 ดอก และดอกไม้')
@@ -26,9 +26,9 @@ export const THAI_FESTIVALS: Festival[] = [
     ],
     whatToDo: [
       b('Clean the house before the 13th, so the new year starts clean.', 'ทำความสะอาดบ้านก่อนวันที่ 13 ให้ปีใหม่เริ่มต้นอย่างสะอาด'),
-      b('Give alms to the monks and make merit for relatives who have died.', 'ตักบาตรและทำบุญอุทิศให้ญาติที่ล่วงลับ'),
+      b('Give food to the monks, and dedicate the good deed (merit) to relatives who have died.', 'ตักบาตรและทำบุญอุทิศให้ญาติที่ล่วงลับ'),
       b('Pour scented water gently over Buddha images at the temple or at home.', 'สรงน้ำพระที่วัดหรือที่บ้าน รินน้ำเบาๆ'),
-      b('Pour a little water over the hands of parents and elders, wai them and ask for their blessing (รดน้ำดำหัว).', 'รดน้ำดำหัวพ่อแม่และผู้ใหญ่ ไหว้และขอพร'),
+      b('Pour a little water over the hands of parents and elders, press your palms together to them (a wai) and ask for their blessing (รดน้ำดำหัว).', 'รดน้ำดำหัวพ่อแม่และผู้ใหญ่ ไหว้และขอพร'),
     ],
     avoid: [b('Splash water gently, never at monks, babies, elderly people or riders on motorbikes, and never with ice or dirty water.', 'สาดน้ำแต่พอดี ไม่สาดใส่พระสงฆ์ เด็กเล็ก ผู้สูงอายุ หรือคนขี่มอเตอร์ไซค์ และไม่ใช้น้ำแข็งหรือน้ำสกปรก')],
     goodDays: [
@@ -43,11 +43,11 @@ export const THAI_FESTIVALS: Festival[] = [
     culture: 'thai',
     when: b('The full moon of the third Thai lunar month (the fourth in a year with an extra month), usually in February or March.', 'ขึ้น 15 ค่ำ เดือน 3 (ปีที่มีเดือน 8 สองหน เลื่อนเป็นเดือน 4) มักตรงกับกุมภาพันธ์หรือมีนาคม'),
     whatFor: b(
-      'The day 1,250 monks came to see the Buddha without being called, and he gave them the heart of his teaching: do good, avoid evil, and keep the mind clear. People make merit and walk round the temple with candles in the evening.',
+      'The day 1,250 monks came to see the Buddha without being called, and he gave them the heart of his teaching: do good, avoid evil, and keep the mind clear. People do good deeds (make merit), such as giving to monks, and walk round the temple with candles in the evening.',
       'วันที่พระสงฆ์ 1,250 รูปมาเฝ้าพระพุทธเจ้าโดยไม่ได้นัดหมาย และพระองค์ทรงแสดงโอวาทปาติโมกข์ หัวใจของคำสอน คือ ละชั่ว ทำดี ทำใจให้ผ่องใส คนไปทำบุญ และเวียนเทียนรอบวัดตอนค่ำ',
     ),
     offerings: [ALMS, CANDLE_SET],
-    whatToDo: [b('Give alms in the morning and listen to a sermon.', 'ตักบาตรตอนเช้า และฟังเทศน์'), b('Keep the five precepts (or eight) for the day.', 'ถือศีล 5 หรือศีล 8 หนึ่งวัน'), WIAN_TIAN],
+    whatToDo: [b('Give food to the monks in the morning and listen to a sermon.', 'ตักบาตรตอนเช้า และฟังเทศน์'), b('Keep the five Buddhist rules for the day (no killing, stealing, cheating on a partner, lying or alcohol), or the stricter eight.', 'ถือศีล 5 หรือศีล 8 หนึ่งวัน'), WIAN_TIAN],
     avoid: [NO_ALCOHOL, TEMPLE_DRESS],
     sources: [SRC.makha],
   },
@@ -61,7 +61,7 @@ export const THAI_FESTIVALS: Festival[] = [
       'วันประสูติ ตรัสรู้ และปรินิพพานของพระพุทธเจ้า ซึ่งคัมภีร์บอกว่าตรงกับวันเพ็ญเดือนนี้ทั้งสามเหตุการณ์ เป็นวันพระที่สำคัญที่สุดของปี องค์การสหประชาชาติก็ยกให้เป็นวันวิสาขบูชาโลก',
     ),
     offerings: [ALMS, CANDLE_SET],
-    whatToDo: [b('Give alms in the morning and listen to a sermon.', 'ตักบาตรตอนเช้า และฟังเทศน์'), b('Keep the precepts and meditate for the day.', 'ถือศีลและนั่งสมาธิหนึ่งวัน'), WIAN_TIAN],
+    whatToDo: [b('Give food to the monks in the morning and listen to a sermon.', 'ตักบาตรตอนเช้า และฟังเทศน์'), b('Keep the five Buddhist rules (no killing, stealing, cheating on a partner, lying or alcohol) and meditate.', 'ถือศีลและนั่งสมาธิหนึ่งวัน'), WIAN_TIAN],
     avoid: [NO_ALCOHOL, TEMPLE_DRESS],
     sources: [SRC.vesak],
   },
@@ -71,11 +71,11 @@ export const THAI_FESTIVALS: Festival[] = [
     culture: 'thai',
     when: b('The full moon of the eighth Thai lunar month (the second eighth month in a year with an extra month), usually in July.', 'ขึ้น 15 ค่ำ เดือน 8 (ปีที่มีเดือน 8 สองหน ใช้เดือน 8 หลัง) มักตรงกับกรกฎาคม'),
     whatFor: b(
-      'The day the Buddha gave his first sermon, to five ascetics, and the first of them became a monk. People make merit and walk round the temple with candles, as on the other great Buddhist days.',
+      'The day the Buddha gave his first sermon, to five ascetics, and the first of them became a monk. People do good deeds (make merit), such as giving to monks, and walk round the temple with candles, as on the other great Buddhist days.',
       'วันที่พระพุทธเจ้าทรงแสดงปฐมเทศนาโปรดปัญจวัคคีย์ และมีพระสงฆ์รูปแรก คนไปทำบุญและเวียนเทียนเหมือนวันพระใหญ่วันอื่น',
     ),
     offerings: [ALMS, CANDLE_SET],
-    whatToDo: [b('Give alms and listen to a sermon.', 'ตักบาตรและฟังเทศน์'), WIAN_TIAN],
+    whatToDo: [b('Give food to the monks and listen to a sermon.', 'ตักบาตรและฟังเทศน์'), WIAN_TIAN],
     avoid: [NO_ALCOHOL, TEMPLE_DRESS],
     sources: [SRC.asalha],
   },
@@ -89,7 +89,7 @@ export const THAI_FESTIVALS: Festival[] = [
       'พระสงฆ์อยู่จำพรรษาที่วัดเดียวตลอดสามเดือนของหน้าฝน เพื่อศึกษาและปฏิบัติธรรม ชาวบ้านถวายของที่พระต้องใช้ในช่วงนี้ และหลายคนตั้งใจทำความดีของตัวเองสามเดือน เช่น งดเหล้าเข้าพรรษา',
     ),
     offerings: [
-      b('A large Lent candle (เทียนพรรษา) to burn through the three months.', 'เทียนพรรษา จุดได้ตลอดสามเดือน'),
+      b('A large candle (เทียนพรรษา) to burn in the temple through the three months.', 'เทียนพรรษา จุดได้ตลอดสามเดือน'),
       b('Rain-bathing cloths (ผ้าอาบน้ำฝน) for the monks.', 'ผ้าอาบน้ำฝน'),
       b('Everyday things monks use: soap, toothpaste, medicine and light bulbs.', 'ของใช้ประจำวันของพระ สบู่ ยาสีฟัน ยา และหลอดไฟ'),
     ],
@@ -108,7 +108,7 @@ export const THAI_FESTIVALS: Festival[] = [
     culture: 'thai',
     when: b('The last day of the tenth Thai lunar month (the 15th night of the waning moon), in September or October.', 'แรม 15 ค่ำ เดือน 10 ตรงกับกันยายนหรือตุลาคม'),
     whatFor: b(
-      'A day to make merit for relatives who have died, at the time the first rice of the year ripens. In the South, where it is called the Tenth Month Festival, people believe the spirits of the dead come back for fifteen days and go home on this day.',
+      'A day to do good deeds, such as giving to monks, on behalf of relatives who have died (making merit), at the time the first rice of the year ripens. In the South, where it is called the Tenth Month Festival, people believe the spirits of the dead come back for fifteen days and go home on this day.',
       'วันทำบุญอุทิศให้ญาติที่ล่วงลับ ช่วงที่ข้าวเริ่มออกรวง ทางภาคใต้เรียกว่าประเพณีสารทเดือนสิบ เชื่อกันว่าวิญญาณบรรพบุรุษกลับมาเยี่ยมลูกหลาน 15 วัน และกลับไปในวันนี้',
     ),
     offerings: [
@@ -117,7 +117,7 @@ export const THAI_FESTIVALS: Festival[] = [
       b('In the South, a decorated basket of food and household goods for the temple (หมฺรับ), with five kinds of sweets.', 'ทางใต้ จัดหมฺรับ สำรับอาหารและของใช้ใส่ขนม 5 อย่าง ยกไปถวายวัด'),
     ],
     whatToDo: [
-      b('Give alms and pour water (กรวดน้ำ) to pass the merit to the dead.', 'ตักบาตรและกรวดน้ำอุทิศส่วนกุศลให้ผู้ล่วงลับ'),
+      b('Give food to the monks, then pour water (กรวดน้ำ) to pass the good deed on to the dead.', 'ตักบาตรและกรวดน้ำอุทิศส่วนกุศลให้ผู้ล่วงลับ'),
       b('Share krayasart with neighbours and relatives.', 'แบ่งกระยาสารทให้เพื่อนบ้านและญาติ'),
     ],
     sources: [SRC.sartThai],
@@ -126,7 +126,7 @@ export const THAI_FESTIVALS: Festival[] = [
     id: 'ok-phansa',
     names: { en: 'End of the rains retreat (Ok Phansa)', th: 'วันออกพรรษา' },
     culture: 'thai',
-    when: b('The full moon of the eleventh Thai lunar month, in October. The alms round of Tak Bat Thewo is the next morning.', 'ขึ้น 15 ค่ำ เดือน 11 ตรงกับตุลาคม ตักบาตรเทโวเช้าวันรุ่งขึ้น'),
+    when: b('The full moon of the eleventh Thai lunar month, in October. The big food giving to monks, Tak Bat Thewo, is the next morning.', 'ขึ้น 15 ค่ำ เดือน 11 ตรงกับตุลาคม ตักบาตรเทโวเช้าวันรุ่งขึ้น'),
     whatFor: b(
       'The three months of the retreat end. The next morning is Tak Bat Thewo, which remembers the Buddha coming back down to earth after teaching his mother in heaven, when everyone came to give him food.',
       'ครบสามเดือนของพรรษา เช้าวันรุ่งขึ้นเป็นวันตักบาตรเทโว ระลึกถึงวันที่พระพุทธเจ้าเสด็จลงจากสวรรค์ หลังเสด็จขึ้นไปโปรดพระพุทธมารดา และผู้คนมารอใส่บาตรกันมาก',
@@ -136,7 +136,7 @@ export const THAI_FESTIVALS: Festival[] = [
       b('For Tak Bat Thewo, sticky rice wrapped in palm leaves with a tail (ข้าวต้มลูกโยน), which people threw to reach the Buddha through the crowd.', 'ตักบาตรเทโว นิยมใส่ข้าวต้มลูกโยน ข้าวเหนียวห่อใบมะพร้าวมีหาง ตามเรื่องที่คนโยนข้าวให้ถึงบาตรเพราะคนแน่น'),
     ],
     whatToDo: [
-      b('Give alms on the morning after the full moon; many temples hold the round down a hill or a long stair.', 'ตักบาตรเช้าวันรุ่งขึ้น หลายวัดนิมนต์พระสงฆ์เดินลงจากเขาหรือบันไดยาว'),
+      b('Give food to the monks on the morning after the full moon; at many temples they walk down a hill or a long stair to receive it.', 'ตักบาตรเช้าวันรุ่งขึ้น หลายวัดนิมนต์พระสงฆ์เดินลงจากเขาหรือบันไดยาว'),
       b('In Nong Khai, people watch the Mekong for the naga fireballs (บั้งไฟพญานาค).', 'ที่หนองคาย คนไปรอดูบั้งไฟพญานาคริมแม่น้ำโขง'),
     ],
     avoid: [NO_ALCOHOL],
@@ -148,7 +148,7 @@ export const THAI_FESTIVALS: Festival[] = [
     culture: 'thai',
     when: b('The month after the rains retreat: from the day after Ok Phansa to the full moon of the twelfth lunar month (Loy Krathong).', 'หนึ่งเดือนหลังออกพรรษา ตั้งแต่แรม 1 ค่ำ เดือน 11 ถึงขึ้น 15 ค่ำ เดือน 12 (วันลอยกระทง)'),
     whatFor: b(
-      'Lay people give new robes to the monks who spent the retreat in a temple. A temple can receive a Kathin only once a year, in this month, so it counts as one of the greatest kinds of merit.',
+      'Lay people give new robes to the monks who spent the retreat in a temple. A temple can receive a Kathin only once a year, in this month, so it counts as one of the best good deeds (merit) a Buddhist can do.',
       'ถวายผ้าไตรจีวรแด่พระสงฆ์ที่จำพรรษาครบสามเดือน วัดหนึ่งรับกฐินได้ปีละครั้ง และทำได้แค่ในเดือนนี้ จึงถือเป็นบุญใหญ่',
     ),
     offerings: [

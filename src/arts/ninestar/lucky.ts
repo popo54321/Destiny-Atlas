@@ -28,7 +28,7 @@ function nineStarLuck(honmei: number, starName: string | Tr): ArtLuck {
         occasion: { en: 'Support and recovery', th: 'ให้มีคนช่วยและฟื้นแรง' },
         colours: [...new Map(feeders.map((s) => [NS_COLOUR[s].hex, NS_COLOUR[s]])).values()],
         numbers: feeders,
-        why: { en: 'stars whose element feeds yours (相生)', th: 'ดาวที่ธาตุหนุนธาตุของคุณ (相生)' },
+        why: { en: 'the colours of the stars that give yours strength (相生)', th: 'สีของดาวที่หนุนดาวของคุณ (相生)' },
       },
     ],
   }

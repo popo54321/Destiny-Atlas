@@ -6,7 +6,6 @@ import { SIGN_TH } from '../core/text/index.ts'
 import type { Point, Sign } from '../astro/ephemeris.ts'
 import { thaiList } from '../i18n/thai.ts'
 import type { Palace } from '../arts/flyingstars/flyingstars.ts'
-import { TH as FS } from '../arts/flyingstars/words.th.ts'
 import { PALACE_TH as DIR_TH } from '../core/luoshu/index.ts'
 import { FLYINGSTARS_TOGETHER_TH } from '../arts/flyingstars/togetherWords.th.ts'
 import { NINESTAR_TOGETHER_TH } from '../arts/ninestar/togetherWords.th.ts'
@@ -16,9 +15,11 @@ import { SAJU_TOGETHER_TH } from '../arts/saju/togetherWords.th.ts'
 import { THAI_TOGETHER_TH } from '../arts/thai/togetherWords.th.ts'
 import { VEDIC_TOGETHER_TH } from '../arts/vedic/togetherWords.th.ts'
 import { TH as WT } from '../arts/western/words.th.ts'
-import { BAZI_TOGETHER_TH, E, VERDICT, els } from '../arts/bazi/togetherWords.th.ts'
-import { ZIWEI_TOGETHER_TH, tam, zwStars } from '../arts/ziwei/togetherWords.th.ts'
-import { MAIN_STAR_TH, PALACE_TH } from '../arts/ziwei/texts.th.ts'
+import { BAZI_TOGETHER_TH, E, STRETCH, els } from '../arts/bazi/togetherWords.th.ts'
+import { ZIWEI_TOGETHER_TH, zwStars } from '../arts/ziwei/togetherWords.th.ts'
+import { MAIN_STAR_TH } from '../arts/ziwei/texts.th.ts'
+import { PLAIN_AREA_TH } from '../arts/ziwei/plainTexts.th.ts'
+import { TH as ZW } from '../arts/ziwei/words.th.ts'
 import type { MainStar } from '../arts/ziwei/stars.ts'
 import type { DirEl, TogetherWords } from './togetherWords.types.ts'
 import { NUMEROLOGY_TOGETHER_TH } from '../arts/numerology/togetherWords.th.ts'
@@ -43,67 +44,78 @@ export const TH: TogetherWords = {
   thai: THAI_TOGETHER_TH,
   vedic: VEDIC_TOGETHER_TH,
   western: {
-    sun: 'ดาวอาทิตย์',
-    moon: 'ดาวจันทร์',
-    rising: 'ลัคนา',
-    ruler: 'เจ้าเรือนลัคนา',
-    strongest: 'ธาตุที่เด่นที่สุด',
+    sun: 'ตัวตนของคุณ (ราศีเกิด ดาวอาทิตย์)',
+    moon: 'ความรู้สึกและสิ่งที่ใจต้องการ (ดาวจันทร์)',
+    rising: 'คนที่เพิ่งเจอมองคุณแบบไหน (ลัคนา)',
+    ruler: 'ดาวที่มีผลกับทั้งดวง (เจ้าเรือนลัคนา)',
+    strongest: 'ธาตุที่เด่นที่สุดของคุณ',
     sign: wSign,
-    point: wPoint,
+    moonValue: (ss) => ss.map(wSign).join(' หรือ'),
+    risingValue: (s) => `${wSign(s)} ${WT.signText[s].keywords}`,
+    rulerValue: (p) => `${wPoint(p)} จึงเด่นเรื่อง${WT.plainPoint[p]}`,
     element: (e) => WT.element[e],
   },
   numerology: NUMEROLOGY_TOGETHER_TH,
   notes: {
     dirAgreeTitle: 'ทิศ: ดวงจีนกับฮวงจุ้ยตรงกัน',
     dirAgree: (o) =>
-      `ธาตุที่เป็นคุณในดวงจีนของคุณ (${els(o.fav)}) อยู่ที่${describe(o.meet)} และทิศเหล่านี้ก็เป็นทิศดีของเลขกัว ${o.kua} ด้วย หันหน้า นั่ง หรือนอนไปทางนั้นดีทั้งสองศาสตร์`,
-    dirPartlyTitle: 'ทิศ: ตรงกันบางส่วน',
+      `ธาตุที่ช่วยคุณในดวงจีนอยู่ที่${describe(o.meet)} ฮวงจุ้ยก็นับว่าเป็นทิศดีของคุณ นั่งทำงานหันหน้าไปทางนั้น หรือหันหัวเตียงไปทางนั้นได้เลย`,
+    dirPartlyTitle: 'ทิศ: ดวงจีนกับฮวงจุ้ยตรงกันบางทิศ',
     dirPartly: (o) =>
-      `ดวงจีนกับฮวงจุ้ยเห็นตรงกันที่${describe(o.meet)} แต่เห็นไม่ตรงกันที่${describe(o.clash)} ธาตุที่เป็นคุณของคุณอยู่ทางนั้นก็จริง แต่เป็นทิศที่ไม่ค่อยดีของเลขกัว ${o.kua} ใช้ทิศที่ตรงกันก่อน`,
-    dirDifferTitle: 'ทิศ: ดวงจีนกับฮวงจุ้ยต่างกัน',
+      `ทั้งสองศาสตร์เห็นตรงกันว่า${describe(o.meet)}ดีกับคุณ แต่เห็นไม่ตรงกันที่${describe(o.clash)} ธาตุที่ช่วยคุณอยู่ทางนั้น แต่ฮวงจุ้ยไม่ให้หันหน้าหรือหันหัวเตียงไป เลือกทิศที่ตรงกันก่อน`,
+    dirDifferTitle: 'ทิศ: ดวงจีนกับฮวงจุ้ยเห็นไม่ตรงกัน',
     dirDiffer: (o) =>
-      `ธาตุที่เป็นคุณในดวงจีนของคุณ (${els(o.fav)}) อยู่ที่${describe(o.clash)} แต่ทิศเหล่านี้เป็นทิศที่ไม่ค่อยดีของเลขกัว ${o.kua} ซึ่งมีทิศดีคือ${dirs(o.good)} ครูหลายคนแก้เรื่องนี้โดยใช้ทิศของเลขกัวกับทางที่หันหน้าและที่นอน ส่วนธาตุที่เป็นคุณให้เติมผ่านสี วัสดุ งาน และสิ่งรอบตัวแทน`,
-    trigramTitle: 'ลักษณ์ของคุณกับธาตุที่เป็นคุณ',
+      `ธาตุที่ช่วยคุณในดวงจีนอยู่ที่${describe(o.clash)} แต่ฮวงจุ้ยไม่ให้หันหน้าหรือหันหัวเตียงไปทางนั้น ทิศดีของคุณในฮวงจุ้ยคือ${dirs(o.good)} ครูหลายคนให้ใช้ทิศของฮวงจุ้ยตอนนั่งและนอน ส่วนธาตุที่ช่วยคุณให้เติมด้วยสี วัสดุ งาน และของรอบตัว`,
+    trigramTitle: 'เลขทิศประจำตัวกับธาตุของคุณ',
     trigram: (o) =>
-      `เลขกัว ${o.kua} คือลักษณ์ ${FS.kua[o.kua].trigram} เป็นธาตุ${E[o.el]} ในดวงจีน ธาตุ${E[o.el]}${o.state === 'useful' ? 'เป็นธาตุที่เป็นคุณ ทิศของตัวเอง (伏位) จึงยิ่งเหมาะกับคุณ' : o.state === 'unhelpful' ? 'เป็นธาตุที่คุณมีมากเกินอยู่แล้ว ให้พึ่งทิศดีทิศอื่นมากกว่าทิศของลักษณ์ตัวเอง' : 'ไม่ดีไม่ร้ายกับคุณ'}`,
-    lifeStarsTitle: 'ดาวในตำหนักชีวิตกับธาตุในดวงจีน',
+      `ในฮวงจุ้ย เลขทิศประจำตัวของคุณคือ ${o.kua} (เลขกัว) เป็นธาตุ${E[o.el]} ในดวงจีน ธาตุ${E[o.el]}${o.state === 'useful' ? 'เป็นธาตุที่ช่วยคุณ ทิศที่ให้ความสงบและการนอน (伏位) จึงยิ่งเหมาะกับคุณ' : o.state === 'unhelpful' ? 'เป็นธาตุที่คุณมีพออยู่แล้ว ให้เลือกทิศดีทิศอื่นก่อนทิศที่ให้ความสงบและการนอน (伏位)' : 'ไม่ได้ช่วยและไม่ได้ขัดกับคุณ'}`,
+    lifeStarsTitle: 'ดาวในจื่อเวยกับธาตุของคุณ',
     lifeStars: (o) => {
-      const desc = (xs: MainStar[]) => list(xs.map((st) => `${st} (${MAIN_STAR_TH[st].element})`))
-      const parts = [`ตำหนักชีวิตในจื่อเวยของคุณ${o.borrowed ? 'ยืมดาว' : 'มีดาว'} ${desc(o.all)}`]
-      if (o.good.length) parts.push(`${desc(o.good)} มีธาตุที่เป็นคุณในดวงจีน นิสัยข้อนี้จึงช่วยคุณ`)
-      if (o.bad.length) parts.push(`${desc(o.bad)} มีธาตุที่ดวงจีนบอกว่าคุณมีพอแล้ว นิสัยข้อนี้จึงควรใช้แต่พอดี`)
+      const names = (xs: MainStar[]) => list(xs.map((st) => ZW.mainStar[st].en))
+      const parts = [`ในจื่อเวย ดาวที่บอกว่าคุณเป็นคนแบบไหนคือ${list(o.all.map((st) => `${ZW.mainStar[st].en} (${st} ธาตุ${MAIN_STAR_TH[st].element})`))}`]
+      if (o.good.length) parts.push(`ดวงจีนบอกว่าธาตุของ${names(o.good)}ช่วยคุณ นิสัยด้านนี้จึงส่งผลดี`)
+      if (o.bad.length) parts.push(`ดวงจีนบอกว่าคุณมีธาตุของ${names(o.bad)}พอแล้ว นิสัยด้านนี้จึงควรใช้แต่พอดี`)
       return parts.join(' ')
     },
-    stageTitle: 'ช่วงชีวิตนี้ มองได้สองแบบ',
+    stageTitle: 'ช่วงสิบปีนี้ มองได้สองแบบ',
     stage: (o) =>
-      `ดวงจีน: วัยจร ${o.gz} (ปี ${o.start} ถึง ${o.end}) ${VERDICT[o.verdict]}สำหรับคุณ จื่อเวย: รอบสิบปีนี้อยู่ที่${tam(o.palace)} (${PALACE_TH[o.palace].theme}) มี${zwStars(o.m)}${o.ji ? ` ส่วน 化忌 ของปีนี้ (จุดที่มีเรื่องให้ระวัง) ตกที่${tam(o.ji)}` : ''} ดวงจีนบอกว่าช่วงนี้ดีแค่ไหน ส่วนจื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร`,
-    elementTitle: 'เทียบกับศาสตร์อื่น: ธาตุของคุณ',
+      `ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ของคุณ${STRETCH[o.verdict]} (${o.gz}) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือ${PLAIN_AREA_TH[o.palace].area} (${o.palace} ${zwStars(o.m)})${o.ji ? ` ปีนี้ให้ใส่ใจเรื่อง${PLAIN_AREA_TH[o.ji].area.replace(/^เรื่อง/, '')}เป็นพิเศษ (化忌 ที่ ${o.ji})` : ''}`,
+    elementTitle: 'ธาตุของคุณในเก้าดาวและในดวงจีน',
     element: (o) =>
-      `ดาวประจำปีเกิด ${o.ja} ของคุณเป็นธาตุ${E[o.nsEl]} ได้จากปีเกิด ส่วนธาตุประจำตัวในดวงจีน ${o.stem} ได้จากวันเกิด เป็นธาตุ${E[o.dm]} ${o.nsEl === o.dm ? 'ทั้งสองศาสตร์ให้ธาตุเดียวกัน ลักษณะของธาตุนี้จึงเด่นในตัวคุณ' : 'เก้าดาวพูดถึงตัวตนด้านนอกที่มากับปีเกิด ส่วนดวงจีนพูดถึงตัวตนข้างใน ธาตุทั้งสองจึงมีให้เห็นในตัวคุณ'}`,
-    nsDirsTitle: (y) => `เทียบกับศาสตร์อื่น: ทิศในปี ${y}`,
+      `เก้าดาวดูจากปีเกิด คุณเป็นธาตุ${E[o.nsEl]} (${o.ja}) ดวงจีนดูจากวันเกิด คุณเป็นธาตุ${E[o.dm]} (${o.stem}) ${o.nsEl === o.dm ? 'ทั้งสองศาสตร์ให้ธาตุเดียวกัน นิสัยของธาตุนี้จึงเด่นในตัวคุณ' : 'เก้าดาวพูดถึงด้านที่คนอื่นเห็น ดวงจีนพูดถึงตัวตนข้างใน คุณจึงมีนิสัยของทั้งสองธาตุ'}`,
+    nsDirsTitle: () => 'ทิศดีของปีนี้',
     nsDirs: (o) =>
       o.both.length
-        ? `ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมี${dirs(o.both)} ซึ่งเป็นทิศดีของเลขกัว ${o.kua} ในฮวงจุ้ยจีนด้วย ย้ายหรือเดินทางไปทางนั้นจึงดีทั้งสองศาสตร์`
-        : `ทิศของเก้าดาวปีนี้ไม่ตรงกับทิศของเลขกัว ${o.kua} ในฮวงจุ้ยจีนเลย เก้าดาวใช้กับการเดินทางและย้ายบ้านในปีนี้ ส่วนทิศของเลขกัวใช้กับทางที่หันหน้าและที่นอนไปตลอดชีวิต`,
-    sajuTitle: 'เทียบกับศาสตร์อื่น: ซาจูกับดวงจีน',
+        ? `ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมี${dirs(o.both)} ฮวงจุ้ยจีนก็นับว่าเป็นทิศดีของคุณ เดินทางหรือย้ายไปทางนั้นจึงดีทั้งสองศาสตร์`
+        : 'ทิศดีของเก้าดาวปีนี้ไม่ตรงกับทิศดีของคุณในฮวงจุ้ยจีน เดินทางและย้ายบ้านปีนี้ให้ใช้ทิศของเก้าดาว ส่วนทางที่หันหน้าและหันหัวเตียงให้ใช้ทิศของฮวงจุ้ย ซึ่งใช้ได้ตลอดชีวิต',
+    sajuTitle: 'ธาตุที่ช่วยคุณ ตามตำราเกาหลีและจีน',
     saju: (o) =>
-      `ซาจูอ่านแปดตัวอักษรชุดเดียวกับดวงจีน 용신 (ธาตุที่เป็นคุณ) ของซาจูคือ ${elKo(o.yongsin)} ได้จาก${o.method === '조후' ? ' 조후 (ปรับร้อนหนาว)' : ' 억부 (เสริมหรือลดกำลัง)'} ส่วนธาตุที่เป็นคุณในดวงจีนคือ${els(o.fav)} ${o.agree ? 'สองศาสตร์ตรงกัน' : 'ที่ต่างกันเพราะซาจูดูเรื่องร้อนหนาวก่อน ถ้าเกิดหน้าหนาวแล้วแทบไม่มีไฟ หรือเกิดหน้าร้อนแล้วแทบไม่มีน้ำ ทั้งสองแบบเป็นวิธีตามตำราดั้งเดิม'}`,
-    sajuLuckTitle: 'เทียบกับศาสตร์อื่น: วัยจรตอนนี้',
+      `ซาจูของเกาหลีกับดวงจีนดูจากดวงเดียวกัน ซาจูบอกว่าธาตุ${E[o.yongsin]}ช่วยคุณมากที่สุด (용신 ${elKo(o.yongsin)}) ดวงจีนบอกว่าธาตุที่ช่วยคุณคือ${els(o.fav)} ${o.agree ? 'สองศาสตร์ตรงกัน' : 'ที่ต่างกันเพราะซาจูดูเรื่องร้อนหนาวก่อน ถ้าเกิดหน้าหนาวแล้วแทบไม่มีไฟ หรือเกิดหน้าร้อนแล้วแทบไม่มีน้ำ ทั้งสองแบบเป็นวิธีตามตำราดั้งเดิม'}`,
+    sajuLuckTitle: 'ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน',
     sajuLuck: (o) =>
-      `대운 ของเกาหลี ${o.gzKo} อ่านว่า ${SJ.verdictKo[o.verdictKo]} ส่วนวัยจรของจีน ${o.gz} อ่านว่า${VERDICT[o.verdict]} ${o.verdictKo === o.verdict ? 'สองศาสตร์ตรงกัน' : 'ที่ให้น้ำหนักต่างกันเพราะซาจูวัดเทียบกับ 용신 ของตัวเอง'}`,
-    risingTitle: 'เทียบกับศาสตร์อื่น: ลัคนา',
+      `ซาจูบอกว่าช่วงนี้${SJ.verdictPlain[o.verdictKo]} (${o.gzKo}) ดวงจีนบอกว่า${STRETCH[o.verdict]} (${o.gz}) ${o.verdictKo === o.verdict ? 'สองศาสตร์ตรงกัน' : 'ที่ต่างกันเพราะซาจูวัดเทียบกับธาตุที่ช่วยคุณมากที่สุด'}`,
+    risingTitle: 'ลัคนาของคุณ ตามตำราไทยและอินเดีย',
     rising: (o) =>
-      `โหราศาสตร์ไทยให้ลัคนาของคุณอยู่${thSign(o.thai)} โหราศาสตร์อินเดียให้ลัคนาอยู่${thSign(o.vedic)} ${o.thai === o.vedic ? `ดวงแบบ${o.from === 'thai' ? 'อินเดีย' : 'ไทย'}ก็ตรงกัน` : 'ที่ต่างกันเพราะโหราศาสตร์ไทยใช้ตำแหน่งดาวแบบสุริยยาตร์ ส่วนโหราศาสตร์อินเดียใช้อยนางศะลาหิรี ต่างกันไม่กี่องศา แต่มีผลเมื่อดาวอยู่ใกล้ขอบราศี'}`,
-    moonTitle: 'เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์',
+      o.thai === o.vedic
+        ? `ลัคนาบอกว่าคนอื่นมองคุณแบบไหน ของคุณอยู่${thSign(o.thai)}ทั้งในดวงไทยและดวงอินเดีย`
+        : `ลัคนาบอกว่าคนอื่นมองคุณแบบไหน ในดวงไทยอยู่${thSign(o.thai)} ในดวงอินเดียอยู่${thSign(o.vedic)} ที่ต่างกันเพราะสองตำราวางตำแหน่งดาวห่างกันไม่กี่องศา ถ้าเกิดตอนลัคนาอยู่ใกล้ขอบราศี ผลจะต่างกัน`,
+    moonTitle: 'ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย',
     moon: (o) =>
-      `ดาวจันทร์ของคุณอยู่${thSign(o.thai)}ในดวงแบบไทย และอยู่${thSign(o.vedic)}ในดวงแบบอินเดีย${o.thai === o.vedic ? ' ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน' : ''}`,
-    westernTitle: (o) => `${o.what === 'lifePath' ? 'เลขเส้นทางชีวิต' : 'เลขวันเกิดแบบไคโร'} ${o.single} กับ${wPoint(o.planet)}`,
+      o.thai === o.vedic
+        ? `ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่${thSign(o.thai)}ทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน`
+        : `ดาวจันทร์บอกเรื่องความรู้สึก ในดวงไทยอยู่${thSign(o.thai)} ในดวงอินเดียอยู่${thSign(o.vedic)}`,
+    westernTitle: (o) => `${o.what === 'lifePath' ? 'เลขหลัก' : 'เลขวันเกิด'} ${o.single} กับ${wPoint(o.planet)}`,
     western: (o) => {
-      const links = o.links.map((l) =>
-        l.kind === 'sun' ? `เป็นเจ้าราศีของดาวอาทิตย์ (${wSign(l.sign)})` : l.kind === 'ruler' ? 'เป็นเจ้าเรือนลัคนาของคุณ' : `มีกำลังใน${wSign(l.sign)} (${l.own ? 'เป็นเกษตร อยู่ราศีของตัวเอง' : 'เป็นอุจ'})`,
-      )
       const p = wPoint(o.planet)
-      return `ไคโรผูกเลข ${o.single} กับ${p} ในดวงกำเนิดของคุณ ${p}อยู่${wSign(o.sign)}${o.house ? ` เรือนที่ ${o.house}` : ''}${o.dignity === 'detriment' || o.dignity === 'fall' ? ` (เป็น${WT.dignityName[o.dignity]} ข้อดีของดาวนี้ต้องใช้ความพยายามถึงจะเห็น)` : ''} ${links.length ? `โหราศาสตร์หนุนเลขนี้ เพราะดาวนี้${list(links)}` : 'ให้อ่านความหมายของเลขผ่านตำแหน่งดาวนี้'}`
+      const hard = o.dignity === 'detriment' || o.dignity === 'fall'
+      const links = o.links.map((l) =>
+        l.kind === 'sun' ? `เป็นเจ้าของราศีเกิดของคุณ (${wSign(l.sign)})` : l.kind === 'ruler' ? 'เป็นดาวที่มีผลกับทั้งดวง' : `อยู่${wSign(l.sign)}ซึ่งส่งผลได้เต็มที่`,
+      )
+      const parts = [`เลขศาสตร์ให้เลข ${o.single} คู่กับ${p}`]
+      if (links.length) parts.push(`ดวงเกิดของคุณก็ไปทางเดียวกัน เพราะ${p}${links.join(' และ')}`)
+      if (o.house) parts.push(`ในดวงของคุณ ${p}อยู่ตรงเรื่อง${WT.houseText[o.house - 1]} ความหมายของเลขนี้จึงน่าจะเห็นชัดในเรื่องนั้น${hard ? ' แต่ต้องใช้ความพยายามหน่อย' : ''}`)
+      else if (!links.length) parts.push(`ในดวงของคุณ ${p}อยู่${wSign(o.sign)}${hard ? ' ข้อดีของดาวนี้ต้องใช้ความพยายามถึงจะเห็น' : ''}`)
+      return parts.join(' ')
     },
   },
 }

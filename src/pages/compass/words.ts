@@ -7,12 +7,12 @@ const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1
 const EN: CompassWords = {
   title: 'Feng shui compass',
   cowAlt: 'The cow, saying hello',
-  intro: 'Point your phone out of the front door and this page tells you which way the house faces, then reads the house the way a feng shui teacher does with a luopan (羅盤): which parts suit the front door and a desk, which suit bedrooms, and which to keep quiet.',
+  intro: 'Point your phone out of the front door and this page tells you which way the house faces. It then says what each part of the house suits, the way a feng shui teacher would: the front door and a desk, bedrooms, and the parts to keep quiet.',
   notice: 'Feng shui is a belief. Nobody can promise that a house will bring luck.',
   lensNote: (chosen) => `This compass reads Chinese feng shui, which is outside what you chose to see (${chosen}). It works the same either way.`,
 
   adjustTitle: 'Your house',
-  summary: (o) => `${o.condo ? 'Condo, reading from the balcony' : o.stance === 'front' ? 'Reading from the front door' : 'Reading from inside, back to the door'} · ${o.year ? `built or moved in ${o.year}` : 'year not given'}, so read for ${o.from} to ${o.to}`,
+  summary: (o) => `${o.condo ? 'Condo, reading from the balcony' : o.stance === 'front' ? 'Reading from the front door' : 'Reading from inside, back to the door'} · ${o.year ? `built or moved in ${o.year}, so it uses the 20 years from ${o.from} to ${o.to}` : `no year given, so it uses the 20 years we are in now, ${o.from} to ${o.to}`}`,
   homeType: 'Your home',
   house: 'House',
   condo: 'Condo or flat',
