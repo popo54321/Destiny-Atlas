@@ -76,6 +76,17 @@ export const KALAKINI_USE: Tr = {
   th: 'ดาวเจ้ายามเป็นกาลกิณีของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง',
 }
 
+/** Wednesday night, Rahu's time, for someone whose กาลกิณี is Rahu (born on a Friday). */
+export const RAHU_NIGHT_USE: Tr = {
+  en: 'Wednesday night is your unlucky time of the week: leave anything important for another day.',
+  th: 'คืนวันพุธเป็นช่วงกาลกิณีของคุณ เรื่องสำคัญเก็บไว้ทำวันอื่น',
+}
+/** A watch inside a harsh ฤกษ์ with nothing to outweigh it. */
+export const HARSH_REUK_USE: Tr = {
+  en: 'The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.',
+  th: 'ช่วงนี้ดวงจันทร์อยู่ในฤกษ์ร้าย ทำงานประจำไปก่อน เรื่องใหม่รอช่วงอื่น',
+}
+
 /** Western planetary hours, by ruler. */
 export const PLANET_HOUR_USE: Record<string, Tr> = {
   Sun: { en: 'Sun hour: good for job interviews, asking a boss, and matters of standing and health.', th: 'ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ' },

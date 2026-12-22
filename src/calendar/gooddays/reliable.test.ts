@@ -5,6 +5,7 @@ import type { ArtId } from '../../arts/ids.ts'
 import { mainStarsAt } from '../../arts/ziwei/chart.ts'
 import { flowDay, inPalace, monthStem } from '../../arts/ziwei/flow.ts'
 import { yearMonth as ziweiYearMonth } from '../../arts/ziwei/yearAhead.ts'
+import { dayScore, thaiMonth } from '../../arts/thai/thaiDays.ts'
 import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { pad2 } from '../../core/time/index.ts'
@@ -193,8 +194,44 @@ describe('Hindu: the hours are cut where the star, the lunar day or the Moon’s
 /** Minutes after midnight in Bangkok. */
 const minutesOf = (t: number) => Math.round(((t / 60_000) + 420) % 1440)
 
+describe('Thai: when the books disagree, the bad side first', () => {
+  // Every Monday of จ.ศ. 1388 (to 15 April 2027) is both วันธงชัย and วันโลกาวินาศ.
+  it('says one thing about a weekday that is both best and worst', () => {
+    const r = day('thai', '2027-01-11', 'business', null)
+    expect(banned(r)).toBe(true)
+    expect(r.warnings.join()).toContain('both lucky and unlucky')
+    expect(r.reasons.join()).not.toContain('luckiest weekday')
+    expect(day('thai', '2027-01-11', 'business', null, { lang: 'th' }).warnings.join()).toContain('วันนี้ตำราให้ทั้งดีและร้าย ถือข้างร้ายไว้ก่อน งดงานมงคล')
+    const d = thaiMonth(2027, 1)[10]
+    expect(d.rules.kala).toEqual(['thongchai', 'lokawinat'])
+    expect(dayScore({ ...d, rules: { ...d.rules, good: [], bad: [], bans: [] } })).toBe(-3)
+  })
+  it('does not call ทลิทโทฤกษ์ harsh for a proposal, a loan or collecting a debt', () => {
+    const harsh = (p: string) => year2027().filter((iso) => day('thai', iso, p, null).warnings.some((x) => x.includes('ทลิทโท')))
+    const base = harsh('wedding')
+    expect(base.length).toBeGreaterThan(20)
+    for (const p of ['proposal', 'loan', 'collect', 'interview']) {
+      expect(harsh(p), p).toEqual([])
+      expect(day('thai', base[0], p, null).reasons.join(), p).toContain('ทลิทโท')
+    }
+  })
+  it('warns Friday births of Wednesday night, and rates its watches poor', () => {
+    // 6 January 2027 is a Wednesday.
+    const r = day('thai', '2027-01-06', 'contract')
+    expect(r.warnings.join()).toContain('From 18:00 tonight is your unlucky time')
+    expect(r.slots!.filter((s) => s.from >= 1080).map((s) => s.rating)).toEqual(['poor', 'poor', 'poor', 'poor'])
+    const thursday = day('thai', '2027-01-07', 'contract')
+    expect(thursday.slots!.filter((s) => s.to <= 360).map((s) => s.rating)).toEqual(['poor', 'poor', 'poor', 'poor'])
+    expect(day('thai', '2027-01-06', 'contract', null).warnings.join()).not.toContain('18:00')
+  })
+  it('calls the same night a good one for a Wednesday-daytime birth', () => {
+    const wednesday = born(1994, 4, 13, 9)
+    expect(day('thai', '2027-01-06', 'contract', wednesday).reasons.join()).toContain('From 18:00 tonight is a good time')
+  })
+})
+
 /** Advice that praises an hour, or damns it: neither may sit beside the opposite rating. */
-const PRAISE = /^A lucky|^The best kind|A lucky window|a good time to act|winning hour|luckiest/
+const PRAISE = /^A lucky|(?<!not )good for|^The best kind|A lucky window|a good time to act|winning hour|luckiest/
 const DAMN = /worst|put off anything|^An unlucky hour:|don’t start|avoid anything important/
 
 function hoursAgree(art: ArtId, purposes: string[], step: number) {
@@ -213,6 +250,7 @@ function hoursAgree(art: ArtId, purposes: string[], step: number) {
 
 describe('the best time, the hour table and the advice agree', () => {
   it('Chinese', () => hoursAgree('bazi', ['any', 'contract', 'wedding', 'surgery'], 9))
+  it('Thai', () => hoursAgree('thai', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('Hindu', () => hoursAgree('vedic', ['any', 'contract', 'wedding', 'surgery'], 24))
   it('Zi Wei', () => hoursAgree('ziwei', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('names the early Rat hour as 00:00 to 01:00 and never the 23:00 half with it', () => {
