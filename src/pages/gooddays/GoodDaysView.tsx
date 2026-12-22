@@ -12,7 +12,7 @@ import '../../calendar/calendar.css'
 import './gooddays.css'
 import '../../people/people.css'
 import { PURPOSES, purposeById } from '../../calendar/purposes.ts'
-import { BANGKOK } from '../../core/time/index.ts'
+import { BANGKOK, addDays } from '../../core/time/index.ts'
 import type { Place } from '../../chart/engine/places.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
@@ -30,11 +30,13 @@ import PersonSelect from '../../people/PersonSelect.tsx'
 import { useZiHourRule } from '../../shared/settings.ts'
 import { byPair, pairDays, rankPairs, type PairDay } from '../../calendar/gooddays/pair.ts'
 import { PairBest, PairDayCard } from './PairDays.tsx'
+import { memoBy } from '../../shared/agree/memo.ts'
 import { PAIR_WORDS } from './pairWords.ts'
+import { usePairDays } from './usePairDays.ts'
 import { FOR_TWO, WEDDING, bestForBoth, hoursForBoth } from './pairView.ts'
 import WeddingCustoms from './WeddingCustoms.tsx'
 import { timesPlace, type TimesChoice } from './timesPlace.ts'
-import { dayEvents, pairEvents, type EventShape } from './calendarFile.ts'
+import { dayEvents, fileName, pairEvents, type EventShape } from './calendarFile.ts'
 import { downloadIcs, toIcs } from './ics.ts'
 import { KEYS, write } from '../../core/store/index.ts'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from './handoff.ts'
@@ -105,18 +107,19 @@ export default function GoodDaysView() {
   const second = secondId && secondId !== chart.person.id ? people.people.find((x) => x.id === secondId) : undefined
   const whoB = useMemo(() => (second ? personFor(people, second, zi).view : null), [people, second, zi])
   const personB = person && whoB ? whoB.views : null
-  const two = person && personB ? { a: person, b: personB } : null
+  const two = useMemo(() => (person && personB ? { a: person, b: personB } : null), [person, personB])
   const names = { a: personLabel(chart.person, people.people.indexOf(chart.person), lang), b: second ? personLabel(second, people.people.indexOf(second), lang) : '' }
   const p2 = pickWords(PAIR_WORDS, lang)
   const [hideSplit, setHideSplit] = useState(false)
 
-  const read = useCallback((forWhom: GdPerson | null) => {
+  /** The search read for a person: all its days, or `n` of them starting `skip` days in. */
+  const read = useCallback((forWhom: GdPerson | null, skip = 0, n = span) => {
     const [y, m, d] = from.split('-').map(Number)
     if (!y || !m || !d) return []
     return findDays(chosenArts(art, wide, lensId), {
       purpose,
-      from: { year: y, month: m, day: d },
-      days: span,
+      from: addDays({ year: y, month: m, day: d }, skip),
+      days: n,
       person: forWhom,
       place,
       weekdaysOnly: when === 'weekdays',
@@ -127,8 +130,10 @@ export default function GoodDaysView() {
       own,
     })
   }, [art, wide, lensId, purpose, from, span, when, daytime, place, lang, own])
-  const results = useMemo(() => read(person), [read, person])
-  const pairs = useMemo(() => (personB ? pairDays(results, read(personB)) : []), [read, results, personB])
+  const results = useMemo(() => (two ? [] : read(person)), [read, person, two])
+  // Two people are twice the work, so their days are read in slices and the page stays free.
+  const forPair = usePairDays(two, read, span)
+  const pairs = forPair.days
 
   /** A split day: the headline result is Split (the traditions disagree, and the user's tradition has not settled it). */
   const isSplit = (d: DayResult) => d.together?.head.verdict === 'split'
@@ -142,7 +147,7 @@ export default function GoodDaysView() {
   const keptPairs = hideSplit ? pairs.filter((d) => !isSplit(d.a) && !isSplit(d.b)) : pairs
   const rankedPairs = rankPairs(keptPairs)
   const shownPairs = (showAll ? keptPairs : rankedPairs.slice(0, 10)).slice().sort(sortBy === 'score' ? byPair : (a, b) => a.iso.localeCompare(b.iso))
-  const hours = (d: PairDay) => (two ? hoursForBoth(d, two, purpose, own) : null)
+  const hours = (d: PairDay) => (two ? memoBy(d, `hours|${purpose.id}|${own}`, () => hoursForBoth(d, two, purpose, own)) : null)
   const noZiwei = !!person && !person.ziwei
   const [picked, setPicked] = useState<Set<string>>(() => new Set())
   const [shape, setShape] = useState<EventShape>('best')
@@ -156,26 +161,27 @@ export default function GoodDaysView() {
   const tickedPairs = pairs.filter((d) => picked.has(d.iso))
   const savePairs = (list: PairDay[]) => {
     if (!list.length || !two) return
-    // English, like the file for one person.
-    const inEnglish = list.map((x) => {
+    // The file is in the app's language. Thai uses the screen's own plain words, English the ordinary wording.
+    const forFile = list.map((x) => {
+      if (lang === 'th') return { d: x, best: shape === 'best' ? bestForBoth(hours(x)) : undefined }
       const opts = { purpose, from: x.a.date, days: 1, place, daytimeOnly: daytime, own }
       const d = pairDays(findDays(arts, { ...opts, person: two.a }), findDays(arts, { ...opts, person: two.b }))[0] ?? x
       return { d, best: shape === 'best' ? bestForBoth(hoursForBoth(d, two, purpose, own)) : undefined }
     })
-    const events = pairEvents(inEnglish, names, { purpose, place, key: `${art.replace(':', '-')}-pair` })
-    downloadIcs(`good-days-${purpose.id}-for-two.ics`, toIcs(events, `Good days: ${purpose.en}`))
+    const events = pairEvents(forFile, names, { purpose, place, lang, key: `${art.replace(':', '-')}-pair` })
+    downloadIcs(`good-days-${purpose.id}-for-two.ics`, toIcs(events, fileName(purpose, lang)))
   }
   const tickedDays = results.filter((d) => picked.has(d.iso))
   const save = (list: DayResult[]) => {
     if (!list.length) return
-    // The calendar file stays in English, like Export, and in the ordinary wording (the screen's plain
-    // words carry term marks), so every day is worked out again for it.
-    const inEnglish = list.map((r) => {
+    // The file is in the app's language. Thai uses the screen's own plain words, with each art's term in
+    // brackets. English keeps the ordinary wording, so every day is worked out again for it.
+    const forFile = lang === 'th' ? list : list.map((r) => {
       const [y, m, d] = r.iso.split('-').map(Number)
       return findDays(chosenArts(art, wide, lensId), { purpose, from: { year: y, month: m, day: d }, days: 1, person, place, daytimeOnly: daytime })[0] ?? r
     })
-    const events = dayEvents(byDate(inEnglish), { purpose, place, name: person ? who?.name : undefined, waking: daytime, shape, key: art.replace(':', '-') })
-    downloadIcs(`good-days-${purpose.id}-${list.length === 1 ? list[0].iso : `${byDate(list)[0].iso}-on`}.ics`, toIcs(events, `Good days: ${purpose.en}`))
+    const events = dayEvents(byDate(forFile), { purpose, place, lang, name: person ? who?.name : undefined, waking: daytime, shape, key: art.replace(':', '-') })
+    downloadIcs(`good-days-${purpose.id}-${list.length === 1 ? list[0].iso : `${byDate(list)[0].iso}-on`}.ics`, toIcs(events, fileName(purpose, lang)))
   }
 
   const artChoice = wide ? (
@@ -263,7 +269,14 @@ export default function GoodDaysView() {
       )}
       {two ? (
         <>
-          <PairBest days={keptPairs} names={names} hours={hours} searched={span} lang={lang} />
+          {forPair.ready ? (
+            <PairBest days={keptPairs} names={names} hours={hours} searched={span} lang={lang} />
+          ) : (
+            <section className="card gd-best">
+              <p role="status">{p2.working(span)}</p>
+              <progress className="gd-pair-progress" value={forPair.done} max={1} aria-label={p2.working(span)} />
+            </section>
+          )}
           <p className="small muted">{p2.howItWorks}</p>
         </>
       ) : (
@@ -275,7 +288,7 @@ export default function GoodDaysView() {
         <PurposeNote purpose={purpose} lang={lang} arts={arts} />
         {art === 'ziwei' && <ZiweiNote purpose={purpose} lang={lang} />}
         <p>
-          {two ? p2.found(keptPairs.filter((d) => d.fit === 'both').length, pairs.length) : w.goodOrFairDays(ranked.length, results.length)}{' '}
+          {two ? !forPair.ready ? p2.working(span) : p2.found(keptPairs.filter((d) => d.fit === 'both').length, pairs.length) : w.goodOrFairDays(ranked.length, results.length)}{' '}
           <button className="link-btn" onClick={() => setShowAll(!showAll)}>
             {showAll
               ? w.showBest10

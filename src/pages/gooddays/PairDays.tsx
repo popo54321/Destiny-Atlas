@@ -1,6 +1,7 @@
 // Good days for two people (ROADMAP J38): the answer card (days good for both, then days good for
 // one of them and why) and one day in the full list.
 import { useState } from 'react'
+import { isPersonal, nameDay, nameIn } from '../../calendar/gooddays/named.ts'
 import { oneSided, rankPairs, type PairDay, type PairWhy, type Stretch } from '../../calendar/gooddays/pair.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
@@ -23,14 +24,16 @@ function OneSide({ name, d, why: bad, plus, many, lang }: { name: string; d: Pai
   const p = pick(PAIR_WORDS, lang)
   // A good day leads with what makes it good for this person, any other day with what holds it back.
   const good = d.grade === 'Good' || d.grade === 'Excellent'
-  const why = good ? (plus ?? bad) : bad
+  // Both good for the same personal reason: neither has one of their own, so the day's first reason stands.
+  const own = d.arts.length === 1 && d.arts[0].reasons[0]
+  const why = good ? (plus ?? bad ?? (own ? { art: d.arts[0].art, text: own } : null)) : bad
   return (
     <span className="small gd-pair-side">
       <b>{name}</b> <span className={`grade ${d.grade.toLowerCase()}`}>{gradeWord(d.grade, lang)}</span>{' '}
       {why ? (
         <>
           {many && <span className="muted">{artInGroup(why.art, lang)} </span>}
-          <TermText s={why.text} />
+          <TermText s={nameIn(why.text, name, lang)} />
         </>
       ) : (
         !good && p.nothingSpecial
@@ -57,15 +60,15 @@ function Hours({ hours, lang }: { hours: Stretch[] | null; lang: Lang }) {
 function PairItem({ d, names, hours, lang }: { d: PairDay; names: Names; hours: (d: PairDay) => Stretch[] | null; lang: Lang }) {
   const many = d.a.arts.length > 1
   const both = d.fit === 'both'
-  // One art: its first reason that holds for both people.
-  const shared = both && !many ? d.a.arts[0].reasons.find((r) => d.b.arts[0].reasons.includes(r)) : undefined
+  // One art: its first reason about the day itself, the same for both people. Without one, each person's own.
+  const shared = both && !many ? d.a.arts[0].reasons.find((r) => d.b.arts[0].reasons.includes(r) && !isPersonal(r, lang)) : undefined
   return (
     <li className={`grade-${d.grade.toLowerCase()}`}>
       <span className="gd-best-head">
         <b>{longDate(d.iso, lang)}</b> {both && <span className={`grade ${d.grade.toLowerCase()}`}>{gradeWord(d.grade, lang)}</span>}
       </span>
       <span className="small">{fitLine(d, names, lang)}</span>
-      {both ? (
+      {both && (many || shared) ? (
         shared && (
           <span className="small">
             <TermText s={shared} />
@@ -145,7 +148,7 @@ export function PairDayCard({ d, names, hours, waking, picked, onPick, lang }: {
           <div key={i} className="gd-culture">
             <h4 className="gd-culture-name">{p.forPerson(name)}</h4>
             {x.arts.map((a) => (
-              <ArtBlock key={a.art} a={a} iso={d.iso} showName={many} waking={waking} lang={lang} />
+              <ArtBlock key={a.art} a={nameDay(a, name, lang)} iso={d.iso} showName={many} waking={waking} lang={lang} />
             ))}
           </div>
         ))}

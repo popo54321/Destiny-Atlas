@@ -24,6 +24,8 @@ interface PairWords {
   hideDetail: string
   forPerson: (name: string) => string
   howItWorks: string
+  /** While the days are read for the two, a few at a time. */
+  working: (days: number) => string
   customs: string
   customsLines: Record<'thai' | 'bazi' | 'vedic' | 'ninestar', string>
 }
@@ -51,6 +53,7 @@ const EN: PairWords = {
   hideDetail: 'Hide each person’s reasons and hours',
   forPerson: (name) => `For ${name}`,
   howItWorks: 'Each day is read for both of you, then marked by the one it suits less. A day either of you should avoid is never offered as a best day.',
+  working: (days) => `Checking ${days} days for both of you…`,
   customs: 'Wedding customs to talk over with your families',
   customsLines: {
     thai: 'Thai: Wednesdays, Buddhist holy days (วันพระ) and the lunar days kept for couples (ดิถีเรียงหมอน) are already counted in each day.',
@@ -83,6 +86,7 @@ const TH: PairWords = {
   hideDetail: 'ซ่อนเหตุผลและเวลาของแต่ละคน',
   forPerson: (name) => `ของ ${name}`,
   howItWorks: 'ดูแต่ละวันให้ทั้งสองคน แล้วให้ผลตามคนที่วันนั้นเหมาะน้อยกว่า วันที่คนใดคนหนึ่งควรเลี่ยงจะไม่อยู่ในวันที่ดีที่สุด',
+  working: (days) => `กำลังดู ${days} วันให้ทั้งสองคน…`,
   customs: 'ธรรมเนียมแต่งงานที่ควรคุยกับครอบครัว',
   customsLines: {
     thai: 'ไทย วันพุธ วันพระ และดิถีเรียงหมอน (วันทางจันทรคติที่ถือว่าดีกับคู่แต่งงาน) คิดรวมไว้ในแต่ละวันแล้ว',

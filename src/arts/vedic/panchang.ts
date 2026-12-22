@@ -111,17 +111,20 @@ export function amantaMonth(ms: number): { month: number; adhika: boolean; newMo
 }
 
 
-export function panchangMonth(year: number, month: number, place: Place): PanchangDay[] {
+/** The days of a month, or only days `first` to `last` of it (the same values, for a page that must not stop for a whole month). */
+export function panchangMonth(year: number, month: number, place: Place, first = 1, last = Infinity): PanchangDay[] {
   const obs = new A.Observer(place.latitude, place.longitude, 0)
   const nDays = daysInMonth(year, month)
   const midnight = (d: number) => localToUtc({ year, month, day: d, hour: 0, minute: 0 }, place.timeZone)
+  const end = Math.min(last, nDays)
+  // Sunrises by day of the month, from the day before the first one wanted.
   const rises: number[] = []
-  for (let d = 1; d <= nDays + 2; d++) rises.push(sunEvent(obs, 1, midnight(d)))
+  for (let d = Math.max(1, first - 1); d <= end + 1; d++) rises[d - 1] = sunEvent(obs, 1, midnight(d))
   const tithiAt = (t: number) => panchangIndices(t).tithi
   const tAtRise = rises.map(tithiAt)
   const days: PanchangDay[] = []
   let monthCache: { from: number; to: number; m: ReturnType<typeof amantaMonth> } | null = null
-  for (let d = 1; d <= nDays; d++) {
+  for (let d = first; d <= end; d++) {
     const sunrise = rises[d - 1]
     const next = rises[d]
     const sunset = sunEvent(obs, -1, sunrise)
