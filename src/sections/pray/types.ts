@@ -2,7 +2,7 @@
 import type { Both, Entry } from '../content.types.ts'
 
 /** The countries, Thailand first, then South-East Asia, then East Asia, then South Asia. */
-export const COUNTRIES = ['thailand', 'myanmar', 'laos', 'cambodia', 'vietnam', 'malaysia', 'singapore', 'indonesia', 'philippines', 'china', 'hong-kong', 'macau', 'taiwan', 'japan', 'korea', 'india', 'nepal', 'sri-lanka'] as const
+export const COUNTRIES = ['thailand', 'myanmar', 'laos', 'cambodia', 'vietnam', 'malaysia', 'singapore', 'indonesia', 'philippines', 'china', 'hong-kong', 'macau', 'taiwan', 'japan', 'korea', 'india', 'nepal', 'sri-lanka', 'bhutan'] as const
 export type Country = (typeof COUNTRIES)[number]
 
 /**
@@ -16,7 +16,7 @@ export const PRAY_WISHES = ['love', 'work', 'money', 'luck', 'study', 'health', 
 export type PrayWish = (typeof PRAY_WISHES)[number]
 
 /** What kind of place it is. */
-export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 'shinto-shrine' | 'spirit-shrine' | 'city-pillar' | 'royal-shrine' | 'church'
+export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 'shinto-shrine' | 'spirit-shrine' | 'city-pillar' | 'royal-shrine' | 'church' | 'sikh-temple'
 
 /** One temple or shrine. */
 export interface Place extends Entry {
@@ -36,7 +36,7 @@ export interface Place extends Entry {
   address?: string
   /** Who is worshipped there, in plain words. */
   deity: Both
-  /** What people ask for there, the main reason first. */
+  /** What people ask for there, the main reason first. Empty for a place of pilgrimage, where people go to pay respects (the Buddha's birthplace). */
   askFor: PrayWish[]
   /** Why people go there for those things. */
   why: Both
@@ -46,6 +46,22 @@ export interface Place extends Entry {
   offerings: Both[]
   /** What to wear and how to behave there. */
   etiquette: Both[]
-  /** Opening hours and anything else to check before going. */
-  visitNote: Both
+  /** Opening hours, when a source gives them. */
+  hours?: Both
+  /** What it costs to go in, for Thai people and for others. */
+  fee?: Both
+  /** How to get there. */
+  getThere?: Both
+  /** What not to do there, one line each. */
+  dont?: Both[]
+  /**
+   * What to do when the wish comes true. A place with no custom of its own shows the
+   * common way for its kind (thanks.ts).
+   */
+  thanks?: Both[]
+  /**
+   * Anything else worth knowing before going. Never "check the hours before you go":
+   * the page says that once (w.notice), not on every place.
+   */
+  visitNote?: Both
 }

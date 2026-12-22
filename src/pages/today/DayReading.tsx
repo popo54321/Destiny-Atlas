@@ -46,9 +46,10 @@ import { pick as pickWords } from '../../i18n/lang.ts'
  * if that day is today at the chosen place it still shows "right now", and on
  * any other day the parts about the present moment are left out. With `wide`
  * (the Today tab on a computer, ROADMAP J21) the answer card and the lucky
- * colours sit in a column beside "Why?", which starts open.
+ * colours sit in a column beside "Why?", which starts open. `after` is shown right
+ * under the answer (the Today tab's festivals, J39).
  */
-export function DayReading({ iso: day, head, wide = false }: { iso?: string; head?: ReactNode; wide?: boolean }) {
+export function DayReading({ iso: day, head, after, wide = false }: { iso?: string; head?: ReactNode; after?: ReactNode; wide?: boolean }) {
   const who = usePerson()
   const [lang] = useLang()
   const [saved, setSaved] = useState(load)
@@ -206,6 +207,7 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
         <div className="today-cols">
           <div className="today-answer-col">
             {answer}
+            {after}
             {luck}
           </div>
           <div className="today-detail-col">{why}</div>
@@ -213,6 +215,7 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
       ) : (
         <>
           {answer}
+          {after}
           {why}
           {luck}
         </>

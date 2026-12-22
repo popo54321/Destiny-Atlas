@@ -9,3 +9,9 @@
 .festival-next { min-height: 2.75rem; }
 .festival-year .btn { min-height: 2.75rem; }
 .festival-goodday-list .btn { min-height: 2.75rem; }
+/* Dates, the calendar file and the folded lists (ROADMAP J39). */
+.festival-dates { list-style: none; margin: 0 0 0.6rem; padding: 0; display: grid; gap: 0.25rem; }
+.festival-add { margin: 0.6rem 0 0; }
+.festival-add .btn { min-height: 2.75rem; }
+.festival-add p { margin: 0.3rem 0 0; }
+.festival-all > summary, .festival-past > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; font-weight: 600; color: var(--heading); text-decoration: underline; text-underline-offset: 0.2em; }

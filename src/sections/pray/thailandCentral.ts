@@ -7,7 +7,7 @@ import { GANESHA_LINE, LAKSHMI_LINE, UMA_LINE } from '../chants/lines.ts'
 const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร')
 const SHRINE_DRESS = b('Dress politely. It is an open-air shrine, so shoes can stay on.', 'แต่งกายสุภาพ ศาลอยู่กลางแจ้ง ใส่รองเท้าได้')
 const POLITE = b('Dress politely.', 'แต่งกายสุภาพ')
-const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบา ๆ และอย่ายืนบังคนที่กำลังไหว้')
+const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
 const ONE_WISH = b('Say your name, then ask for one thing, clearly.', 'บอกชื่อ นามสกุล แล้วขอเรื่องเดียวให้ชัด')
 const THREE_INCENSE = b('Light three sticks of incense, a candle, and offer flowers.', 'จุดธูป 3 ดอก เทียน 1 เล่ม และถวายดอกไม้')
 const LIGHT_INCENSE = b('Light incense and a candle, and offer flowers.', 'จุดธูปเทียน และถวายดอกไม้')
@@ -19,10 +19,10 @@ const NO_MEAT_EGG = b('No meat, savoury food or eggs among the offerings, not ev
 const LAKSHMI = b('Lakshmi, the Hindu goddess of wealth and love, wife of the god Vishnu', 'พระแม่ลักษมี เทวีแห่งความร่ำรวยและความรัก พระชายาของพระวิษณุ (พระนารายณ์)')
 const LAKSHMI_SET = b('9 sticks of incense, 8 lotuses (pink if you can), and 5–8 red apples or 5 kinds of lucky fruit.', 'ธูป 9 ดอก ดอกบัว 8 ดอก (สีชมพูยิ่งดี) และแอปเปิลแดง 5–8 ลูก หรือผลไม้มงคล 5 อย่าง')
 const LAKSHMI_NAME = b('Tell her your full name, address and date of birth, and describe clearly what you hope for.', 'บอกชื่อ นามสกุล ที่อยู่ และวันเดือนปีเกิดให้ชัด แล้วบอกสิ่งที่ขออย่างละเอียด')
-const LAKSHMI_NO_VOW = b('One guide says to simply ask and not to promise her a gift in return (บน). Instead, plan to make merit, pray, meditate or eat vegetarian for 1–3 months once the wish comes true.', 'มีคู่มือแนะนำให้ขอเฉย ๆ ห้ามบน แต่ตั้งใจไว้ว่าถ้าสมหวังจะทำบุญ สวดมนต์ นั่งสมาธิ หรือกินมังสวิรัติ 1–3 เดือน')
+const LAKSHMI_NO_VOW = b('One guide says to simply ask and not to promise her a gift in return (บน). Instead, plan to make merit, pray, meditate or eat vegetarian for 1–3 months once the wish comes true.', 'มีคู่มือแนะนำให้ขอเฉยๆ ห้ามบน แต่ตั้งใจไว้ว่าถ้าสมหวังจะทำบุญ สวดมนต์ นั่งสมาธิ หรือกินมังสวิรัติ 1–3 เดือน')
 const LAKSHMI_MANTRA = b(`The short prayer is “${LAKSHMI_LINE.sound}” (${LAKSHMI_LINE.text}).`, `บทสวดแบบย่อคือ “${LAKSHMI_LINE.text}”`)
 const LAKSHMI_WAY_OUT = b('When you finish, don’t walk back the way you came. Leave by the other side, passing in front of her: people say this way she sees you and grants the wish.', 'ไหว้เสร็จแล้วอย่าเดินย้อนทางเดิม ให้ออกอีกทางที่ผ่านหน้าพระแม่ เชื่อกันว่าท่านจะเห็นเราและรับคำขอ')
-const LAKSHMI_FRIDAY = b('People suggest going on a Friday and wearing pink or another bright colour, because they say Lakshmi likes pink.', 'คนนิยมไปวันศุกร์ และใส่เสื้อสีชมพูหรือสีสดใส เพราะเชื่อกันว่าพระแม่ลักษมีชอบสีชมพู')
+const LAKSHMI_FRIDAY = b('People suggest going on a Friday and wearing pink or another bright colour, because they say Lakshmi likes pink.', 'คนนิยมไปวันศุกร์ และใส่เสื้อสีชมพูหรือสีสดใส เพราะเชื่อกันว่าพระแม่ลักษมีโปรดสีชมพู')
 
 export const THAI_CENTRAL_PLACES: Place[] = [
   {
@@ -46,7 +46,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     ],
     offerings: [b('A marigold garland, fresh flowers, fruit such as bananas, sugarcane or mango, grains, fresh milk, and sweets made without meat or eggs.', 'พวงมาลัยดาวเรือง ดอกไม้สด ผลไม้ เช่น กล้วย อ้อย มะม่วง ธัญพืช นมสด และขนมหวานที่ไม่มีเนื้อสัตว์และไข่')],
     etiquette: [SHRINE_DRESS, NO_MEAT_EGG, b('It is a public square in the city centre: mind the traffic.', 'เป็นลานสาธารณะกลางเมือง ระวังรถ')],
-    visitNote: b('In front of CentralWorld, near BTS Chit Lom. Check before you go.', 'อยู่ลานหน้าเซ็นทรัลเวิลด์ ใกล้ BTS ชิดลม ควรเช็กก่อนไป'),
+    visitNote: b('In front of CentralWorld, near BTS Chit Lom.', 'อยู่ลานหน้าเซ็นทรัลเวิลด์ ใกล้ BTS ชิดลม'),
     sources: [SRC.poKapook279982, SRC.poCentral15popula],
   },
   {
@@ -59,21 +59,21 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('The Trimurti: the Hindu gods Brahma, Vishnu and Shiva in one figure', 'พระตรีมูรติ คือพระพรหม พระวิษณุ และพระศิวะ รวมในองค์เดียว'),
     askFor: ['love', 'visa', 'work'],
     why: b(
-      'Thairath calls this the real Trimurti (ของจริง). Guides disagree about the better-known five-headed figure in front of CentralWorld: some call it the Trimurti, others say it is Sadashiva, a form of Shiva. People come here to ask for love and for success at work, and New Step, a work-and-travel agency, lists it among five places in Bangkok to pray before a US visa interview.',
-      'ไทยรัฐระบุว่าองค์นี้คือพระตรีมูรติ “ของจริง” ส่วนเทวรูปห้าเศียรที่คนรู้จักมากกว่าที่ลานหน้าเซ็นทรัลเวิลด์ คู่มือพูดไม่ตรงกัน บ้างว่าเป็นพระตรีมูรติ บ้างว่าเป็นพระสทาศิวะ (พระศิวะห้าเศียร) คนมาขอเรื่องความรักและการงาน และบริษัทเวิร์กแอนด์ทราเวล New Step จัดให้เป็นหนึ่งในห้าที่ขอพรในกรุงเทพฯ ก่อนสัมภาษณ์วีซ่าอเมริกา',
+      'Thairath calls this the real Trimurti (ของจริง). Guides disagree about the better-known five-headed figure in front of CentralWorld: some call it the Trimurti, others say it is Sadashiva, a form of Shiva. People come here to ask for love and for success at work, and นิวสเต็ป, a work-and-travel agency, lists it among five places in Bangkok to pray before a US visa interview.',
+      'ไทยรัฐระบุว่าองค์นี้คือพระตรีมูรติ “ของจริง” ส่วนเทวรูปห้าเศียรที่คนรู้จักมากกว่าที่ลานหน้าเซ็นทรัลเวิลด์ คู่มือพูดไม่ตรงกัน บ้างว่าเป็นพระตรีมูรติ บ้างว่าเป็นพระสทาศิวะ (พระศิวะห้าเศียร) คนมาขอเรื่องความรักและการงาน และบริษัทเวิร์กแอนด์ทราเวลชื่อนิวสเต็ป จัดให้เป็นหนึ่งในห้าที่ขอพรในกรุงเทพฯ ก่อนสัมภาษณ์วีซ่าอเมริกา',
     ),
     howToPray: [
       b('Guides say to pray to Ganesha first, every time, before the Trimurti.', 'คู่มือแนะนำให้ไหว้พระพิฆเนศก่อนไหว้พระตรีมูรติทุกครั้ง'),
       b('Say your full name and address, then describe the partner you hope to meet in detail. Some write it on red paper.', 'บอกชื่อ นามสกุล และที่อยู่ แล้วบอกลักษณะคนที่อยากเจอให้ละเอียด บางคนเขียนลงกระดาษสีแดง'),
       b('Say what you will do if the wish comes true, such as coming back to give thanks.', 'บอกด้วยว่าถ้าสมหวังจะทำอะไร เช่น กลับมาไหว้ท่านอีก'),
-      b('Thairath gives Thursday at 9.30 in the evening as the time to pray.', 'ไทยรัฐแนะนำให้ไหว้วันพฤหัสบดี เวลา 21.30 น.'),
+      b('Thairath gives Thursday at 9:30 in the evening as the time to pray.', 'ไทยรัฐแนะนำให้ไหว้วันพฤหัสบดี เวลา 21:30 น.'),
     ],
     offerings: [
       b('For the Trimurti, guides list a red tray, 9 red incense sticks, 9 red roses, 9 pieces of fruit and a bottle of red drink.', 'ของไหว้พระตรีมูรติตามคู่มือ ถาดแดง ธูปแดง 9 ดอก กุหลาบแดง 9 ดอก ผลไม้ 9 ผล และน้ำแดง 1 ขวด'),
       b('One red candle if you are single, or two pressed together if you already have a partner.', 'เทียนแดง 1 เล่มสำหรับคนโสด หรือ 1 คู่วางประกบกันสำหรับคนมีคู่'),
     ],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b('Open 24 hours, in front of Empire Tower on South Sathon Road. Check before you go.', 'เปิด 24 ชั่วโมง อยู่หน้าตึกเอ็มไพร์ทาวเวอร์ ถนนสาทรใต้ ควรเช็กก่อนไป'),
+    visitNote: b('Open 24 hours, in front of Empire Tower on South Sathon Road.', 'เปิด 24 ชั่วโมง อยู่หน้าตึกเอ็มไพร์ทาวเวอร์ ถนนสาทรใต้'),
     sources: [SRC.poNewstepBangkokm, SRC.poThairath2761342],
   },
   {
@@ -96,7 +96,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     ],
     offerings: [b('Marigolds or red roses, fruit, grains, and sweets made without meat or eggs.', 'ดอกดาวเรืองหรือกุหลาบแดง ผลไม้ ธัญพืช และขนมหวานที่ไม่มีเนื้อสัตว์และไข่')],
     etiquette: [SHRINE_DRESS, NO_MEAT_EGG, b('Don’t offer fruit with a thorny skin.', 'ห้ามถวายผลไม้ที่มีหนาม')],
-    visitNote: b('In front of Big C Ratchadamri, across the road from CentralWorld. Check the hours before you go.', 'อยู่หน้าห้างบิ๊กซี ราชดำริ ตรงข้ามเซ็นทรัลเวิลด์ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('In front of Big C Ratchadamri, across the road from CentralWorld.', 'อยู่หน้าห้างบิ๊กซี ราชดำริ ตรงข้ามเซ็นทรัลเวิลด์'),
     sources: [SRC.poKapook279982],
   },
   {
@@ -110,7 +110,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['love', 'money', 'work'],
     why: b(
       'People say Lakshmi was a faithful wife to Vishnu, so they ask her for love that lasts, as well as money and success at work. Thairath reports that in 2023 she was hugely popular with young women hoping for a partner. One guide says many couples have found each other after praying here.',
-      'เชื่อกันว่าพระแม่ลักษมีซื่อสัตย์ต่อพระสวามี คนจึงมาขอความรักที่มั่นคง รวมถึงเรื่องเงินและการงาน ไทยรัฐบอกว่าในปี พ.ศ. 2566 ท่านเป็นที่ขอพรยอดนิยมของสาว ๆ ที่อยากมีคู่ มีคู่มือบอกว่าสมหวังจากที่นี่กันมาหลายคู่แล้ว',
+      'เชื่อกันว่าพระแม่ลักษมีซื่อสัตย์ต่อพระสวามี คนจึงมาขอความรักที่มั่นคง รวมถึงเรื่องเงินและการงาน ไทยรัฐบอกว่าในปี พ.ศ. 2566 สาวๆ ที่อยากมีคู่นิยมมาขอพรท่านมาก มีคู่มือบอกว่าสมหวังจากที่นี่กันมาหลายคู่แล้ว',
     ),
     howToPray: [LAKSHMI_NAME, LAKSHMI_NO_VOW, LAKSHMI_MANTRA, LAKSHMI_WAY_OUT],
     offerings: [
@@ -118,7 +118,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
       b('Pink things are popular: pink milk or another pink drink, strawberry yoghurt, strawberry Pocky or chocolate, and incense resin.', 'ของสีชมพูเป็นที่นิยม เช่น นมชมพูหรือเครื่องดื่มสีชมพู โยเกิร์ตสตรอว์เบอร์รี ป๊อกกี้หรือช็อกโกแลตรสสตรอว์เบอร์รี และกำยาน'),
     ],
     etiquette: [b('Dress politely. The shrine is inside a shopping building, so follow the building’s rules.', 'แต่งกายสุภาพ ศาลอยู่ในอาคารศูนย์การค้า ทำตามกฎของอาคาร'), LAKSHMI_FRIDAY],
-    visitNote: b('Open daily 10.00–18.00. From BTS Chit Lom take exit 6, follow the skywalk into Gaysorn Village and take the lift to the fourth floor. Check before you go.', 'เปิดทุกวัน 10.00–18.00 น. ลง BTS ชิดลม ทางออก 6 เดินตามสกายวอล์กเข้าตึกเกษรวิลเลจ แล้วขึ้นลิฟต์ไปชั้น 4 ควรเช็กก่อนไป'),
+    visitNote: b('Open daily 10:00–18:00. From BTS Chit Lom take exit 6, follow the skywalk into Gaysorn Village and take the lift to the fourth floor.', 'เปิดทุกวัน 10:00–18:00 น. ลง BTS ชิดลม ทางออก 6 เดินตามสกายวอล์กเข้าตึกเกษรวิลเลจ แล้วขึ้นลิฟต์ไปชั้น 4'),
     sources: [SRC.poKrungsrifi8locatio, SRC.poThairath2761342],
   },
   {
@@ -137,7 +137,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [LAKSHMI_NAME, LAKSHMI_MANTRA, LAKSHMI_WAY_OUT],
     offerings: [LAKSHMI_SET],
     etiquette: [POLITE, LAKSHMI_FRIDAY],
-    visitNote: b('Open daily 10.00–22.00. Check before you go.', 'เปิดทุกวัน 10.00–22.00 น. ควรเช็กก่อนไป'),
+    visitNote: b('Open daily 10:00–22:00.', 'เปิดทุกวัน 10:00–22:00 น.'),
     sources: [SRC.poThairath2761342],
   },
   {
@@ -159,7 +159,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
       b('Pink milk, honey, coconut water or sugarcane juice, strawberry sweets, and gifts such as jewellery, lipstick, perfume or make-up.', 'นมชมพู น้ำผึ้ง น้ำมะพร้าวหรือน้ำอ้อย ขนมรสสตรอว์เบอร์รี และของอย่างเครื่องประดับ ลิปสติก น้ำหอม หรือเครื่องสำอาง'),
     ],
     etiquette: [TEMPLE_DRESS, LAKSHMI_FRIDAY],
-    visitNote: b('Guides give different hours: 7.00–22.00 or 8.00–20.00. From BTS Saphan Taksin, take a bus or a motorcycle taxi. Check before you go.', 'เวลาเปิดแต่ละแหล่งไม่ตรงกัน บ้างว่า 07.00–22.00 น. บ้างว่า 08.00–20.00 น. ลง BTS สะพานตากสิน แล้วต่อรถเมล์หรือมอเตอร์ไซค์รับจ้าง ควรเช็กก่อนไป'),
+    visitNote: b('Guides give different hours: 7:00–22:00 or 8:00–20:00. From BTS Saphan Taksin, take a bus or a motorcycle taxi.', 'เวลาเปิดแต่ละแหล่งไม่ตรงกัน บ้างว่า 07:00–22:00 น. บ้างว่า 08:00–20:00 น. ลง BTS สะพานตากสิน แล้วต่อรถเมล์หรือมอเตอร์ไซค์รับจ้าง'),
     sources: [SRC.poThairath2761342, SRC.poKrungsrifi8locatio],
   },
   {
@@ -178,7 +178,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [b('Offer yellow flowers, clean water and fruit to Vishnu.', 'ถวายดอกไม้สีเหลือง น้ำสะอาด และผลไม้แด่พระวิษณุ'), ONE_WISH, LAKSHMI_WAY_OUT],
     offerings: [b('For Vishnu: yellow flowers, clean water and fruit.', 'พระวิษณุ: ดอกไม้สีเหลือง น้ำสะอาด และผลไม้'), LAKSHMI_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open daily in two sessions, 6.00–12.00 and 15.00–20.30. Check before you go.', 'เปิดทุกวัน 2 ช่วง 06.00–12.00 น. และ 15.00–20.30 น. ควรเช็กก่อนไป'),
+    visitNote: b('Open daily in two sessions, 6:00–12:00 and 15:00–20:30.', 'เปิดทุกวัน 2 ช่วง 06:00–12:00 น. และ 15:00–20:30 น.'),
     sources: [SRC.poThairath2761342, SRC.poOceanlife20sacred],
   },
   {
@@ -194,13 +194,13 @@ export const THAI_CENTRAL_PLACES: Place[] = [
       'People come to ask Krishna for a partner. The story is that he stayed true to Radha, the cowherd girl who was his first love, and the guide says many have found love after praying here.',
       'คนมาขอคู่กับพระกฤษณะ เพราะท่านมีรักมั่นคงต่อพระแม่ราธา รักแรกของท่าน ว่ากันว่ามาขอเรื่องคู่ที่นี่แล้วสมหวังกันมาเยอะ',
     ),
-    howToPray: [b('Bring your own offerings: the temple doesn’t sell them.', 'เตรียมของไหว้ไปเอง ที่วัดไม่มีขาย'), b('Place them before Krishna and pray quietly.', 'วางของถวายหน้าพระกฤษณะ แล้วอธิษฐานเงียบ ๆ'), ONE_WISH],
+    howToPray: [b('Bring your own offerings: the temple doesn’t sell them.', 'เตรียมของไหว้ไปเอง ที่วัดไม่มีขาย'), b('Place them before Krishna and pray quietly.', 'วางของถวายหน้าองค์พระกฤษณะ แล้วอธิษฐานเงียบๆ'), ONE_WISH],
     offerings: [
       b('Fruit such as bananas, sugarcane, pineapple, dragon fruit, apples, pears, oranges, grapes or strawberries.', 'ผลไม้ เช่น กล้วย อ้อย สับปะรด แก้วมังกร แอปเปิล สาลี่ ส้ม องุ่น หรือสตรอว์เบอร์รี'),
       b('Flowers, garlands, milk, water, sweet drinks, grains and sweets.', 'ดอกไม้ พวงมาลัย นม น้ำ น้ำหวาน ธัญพืช และขนม'),
     ],
     etiquette: [TEMPLE_DRESS, b('Don’t light incense here, and bring no meat or savoury food.', 'งดจุดธูป และงดถวายเนื้อสัตว์และของคาวทุกชนิด')],
-    visitNote: b('Open daily 6.00–20.00, opposite Wat Suthat. About 6–8 minutes’ walk from MRT Sam Yot. Check before you go.', 'เปิดทุกวัน 06.00–20.00 น. อยู่ตรงข้ามวัดสุทัศน์ฯ เดินจาก MRT สามยอดราว 6–8 นาที ควรเช็กก่อนไป'),
+    visitNote: b('Open daily 6:00–20:00, opposite Wat Suthat. About 6–8 minutes’ walk from MRT Sam Yot.', 'เปิดทุกวัน 06:00–20:00 น. อยู่ตรงข้ามวัดสุทัศน์ฯ เดินจาก MRT สามยอดราว 6–8 นาที'),
     sources: [SRC.poKrungsrifi8locatio],
   },
   {
@@ -222,7 +222,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
       b('Or bring your own: garlands, a cone of champak flowers, red drink, incense and candles, betel nut, cigarettes, scented water, make-up, jewellery, a sarong (ผ้าถุง), perfume, or a pair of Thai dancer dolls.', 'หรือเตรียมไปเอง เช่น พวงมาลัย พุ่มดอกจำปี น้ำแดง ธูปเทียน หมากพลู บุหรี่ น้ำอบ เครื่องสำอาง เครื่องประดับ ผ้าถุง น้ำหอม หรือตุ๊กตานางรำ 1 คู่'),
     ],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open daily 7.00–22.00, opposite Phlapphla Chai police station. From MRT Wat Mangkon exit 3, walk about 350 metres along Phlapphla Chai Road. Check before you go.', 'เปิดทุกวัน 07.00–22.00 น. ตรงข้าม สน.พลับพลาไชย จาก MRT วัดมังกร ทางออก 3 เดินไปตามถนนพลับพลาไชยราว 350 เมตร ควรเช็กก่อนไป'),
+    visitNote: b('Open daily 7:00–22:00, opposite Phlapphla Chai police station. From MRT Wat Mangkon exit 3, walk about 350 metres along Phlapphla Chai Road.', 'เปิดทุกวัน 07:00–22:00 น. ตรงข้าม สน.พลับพลาไชย จาก MRT วัดมังกร ทางออก 3 เดินไปตามถนนพลับพลาไชยราว 350 เมตร'),
     sources: [SRC.poKrungsrifi8locatio],
   },
   {
@@ -248,7 +248,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
       b('Two kinds of lucky fruit, but not mangosteen, salak (ระกำ), sapodilla, mango or jujube (พุทรา). On holy days or special occasions, Chinese pastries (ขนมเปี๊ยะ).', 'ผลไม้มงคล 2 ชนิด ห้ามมังคุด ระกำ ละมุด มะม่วง และพุทรา ถ้าเป็นวันพระหรือโอกาสพิเศษ ใช้ขนมเปี๊ยะได้'),
     ],
     etiquette: [POLITE, QUIET],
-    visitNote: b('Open daily 8.00–16.00. From MRT Wat Mangkon exit 1, cross the road and walk about 200 metres along Phlapphla Chai Road. Check before you go.', 'เปิดทุกวัน 08.00–16.00 น. จาก MRT วัดมังกร ทางออก 1 เดินข้ามถนนไปตามถนนพลับพลาไชยราว 200 เมตร ควรเช็กก่อนไป'),
+    visitNote: b('Open daily 8:00–16:00. From MRT Wat Mangkon exit 1, cross the road and walk about 200 metres along Phlapphla Chai Road.', 'เปิดทุกวัน 08:00–16:00 น. จาก MRT วัดมังกร ทางออก 1 เดินข้ามถนนไปตามถนนพลับพลาไชยราว 200 เมตร'),
     sources: [SRC.poKrungsrifi8locatio],
   },
   {
@@ -267,7 +267,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [b('Light the incense and red candles, and set the fruit before the goddess.', 'จุดธูปและเทียนแดง แล้ววางผลไม้ถวายเจ้าแม่'), ONE_WISH],
     offerings: [b('45 sticks of incense, a pair of red candles and 5 kinds of sweet fruit.', 'ธูป 45 ดอก เทียนแดง 1 คู่ และผลไม้รสหวาน 5 ชนิด')],
     etiquette: [POLITE, QUIET],
-    visitNote: b('Open 7.00–17.00, in the Talat Kao (old market) part of Yaowarat. Check before you go.', 'เปิด 07.00–17.00 น. อยู่ย่านตลาดเก่า เยาวราช ควรเช็กก่อนไป'),
+    visitNote: b('Open 7:00–17:00, in the Talat Kao (old market) part of Yaowarat.', 'เปิด 07:00–17:00 น. อยู่ย่านตลาดเก่า เยาวราช'),
     sources: [SRC.poKapook215741],
   },
   {
@@ -285,8 +285,8 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     ),
     howToPray: [LIGHT_INCENSE, ONE_WISH],
     offerings: [FLOWERS],
-    etiquette: [POLITE, b('It is a working police station: keep quiet and follow what the staff say.', 'อยู่ในสถานีตำรวจที่เปิดทำงานจริง พูดเบา ๆ และทำตามที่เจ้าหน้าที่บอก')],
-    visitNote: b('Open daily 8.00–17.00. From MRT Wat Mangkon, walk into Soi Charoen Krung 16 to Phlapphla Chai 2 police station. Check before you go.', 'เปิดทุกวัน 08.00–17.00 น. จาก MRT วัดมังกร เดินเข้าซอยเจริญกรุง 16 ไปจนถึง สน.พลับพลาไชย 2 ควรเช็กก่อนไป'),
+    etiquette: [POLITE, b('It is a working police station: keep quiet and follow what the staff say.', 'อยู่ในสถานีตำรวจที่เปิดทำงานจริง พูดเบาๆ และทำตามที่เจ้าหน้าที่บอก')],
+    visitNote: b('Open daily 8:00–17:00. From MRT Wat Mangkon, walk into Soi Charoen Krung 16 to Phlapphla Chai 2 police station.', 'เปิดทุกวัน 08:00–17:00 น. จาก MRT วัดมังกร เดินเข้าซอยเจริญกรุง 16 ไปจนถึง สน.พลับพลาไชย 2'),
     sources: [SRC.poCimbthai9placemu],
   },
   {
@@ -305,7 +305,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [b('Offer flowers or a garland and pay respect to the statue.', 'ถวายดอกไม้หรือพวงมาลัย แล้วถวายความเคารพพระบรมรูป'), b('Ask with an honest heart, for one thing.', 'อธิษฐานด้วยใจบริสุทธิ์ ขอเรื่องเดียว')],
     offerings: [b('Flowers or a garland.', 'ดอกไม้หรือพวงมาลัย')],
     etiquette: [b('It is a royal monument: dress politely and behave with respect.', 'เป็นพระบรมรูป แต่งกายสุภาพและสำรวมกิริยา')],
-    visitNote: b('In the open plaza in front of the Ananta Samakhom Throne Hall. Check before you go.', 'อยู่ที่ลานพระบรมรูปทรงม้า หน้าพระที่นั่งอนันตสมาคม ควรเช็กก่อนไป'),
+    visitNote: b('In the open plaza in front of the Ananta Samakhom Throne Hall.', 'อยู่ที่ลานพระบรมรูปทรงม้า หน้าพระที่นั่งอนันตสมาคม'),
     sources: [SRC.poJobbkk10],
   },
   {
@@ -319,12 +319,13 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['luck', 'work'],
     why: b(
       'People here call him Pho Pu Thepharak. About ten years before Thairath wrote about him, he was so famous for luck and success that people gave thanks with outdoor film shows and likay (Thai folk theatre), and stalls lined both sides of the road. Thairath reports that some even won the first prize in the lottery.',
-      'คนแถวนี้เรียกท่านว่า “พ่อปู่เทพารักษ์” ราวสิบปีก่อนที่ไทยรัฐเขียนถึง ท่านดังเรื่องให้โชคลาภและความสำเร็จมาก ถึงขั้นมีคนแก้บนด้วยการเปิดวิกฉายหนังและจ้างลิเกมาเล่น ร้านค้ามาตั้งเต็มสองฝั่งถนน ไทยรัฐบอกว่ามีคนถูกรางวัลที่ 1 ด้วย',
+      'คนแถวนี้เรียกท่านว่า “พ่อปู่เทพารักษ์” ไทยรัฐเล่าว่าเมื่อราวสิบปีก่อน ท่านดังเรื่องให้โชคลาภและความสำเร็จมาก ถึงขั้นมีคนแก้บนด้วยการเปิดวิกฉายหนังและจ้างลิเกมาเล่น ร้านค้ามาตั้งเต็มสองฝั่งถนน ไทยรัฐบอกว่ามีคนถูกรางวัลที่ 1 ด้วย',
     ),
     howToPray: [LIGHT_INCENSE, ONE_WISH],
-    offerings: [FLOWERS, b('To give thanks when a wish comes true (แก้บน), Thairath mentions garlands and beer.', 'ถ้าสมหวัง ไทยรัฐเล่าว่าคนแก้บนด้วยพวงมาลัยและเบียร์')],
+    offerings: [FLOWERS],
+    thanks: [b('To give thanks when a wish comes true (แก้บน), Thairath mentions garlands and beer.', 'ถ้าสมหวัง ไทยรัฐเล่าว่าคนแก้บนด้วยพวงมาลัยและเบียร์')],
     etiquette: [POLITE, QUIET],
-    visitNote: b('From Khae Rai junction, turn towards Sanam Bin Nam before the Chao Phraya bridge; the shrine is opposite Ton Sak market, before the Ministry of Commerce. Check before you go.', 'จากแยกแคราย เลี้ยวไปทางสนามบินน้ำก่อนข้ามแม่น้ำเจ้าพระยา ศาลอยู่ตรงข้ามตลาดนัดต้นสัก ก่อนถึงกระทรวงพาณิชย์ ควรเช็กก่อนไป'),
+    visitNote: b('From Khae Rai junction, turn towards Sanam Bin Nam before the Chao Phraya bridge; the shrine is opposite Ton Sak market, before the Ministry of Commerce.', 'จากแยกแคราย เลี้ยวไปทางสนามบินน้ำก่อนข้ามแม่น้ำเจ้าพระยา ศาลอยู่ตรงข้ามตลาดนัดต้นสัก ก่อนถึงกระทรวงพาณิชย์'),
     sources: [SRC.poThairath2423600],
   },
   {
@@ -343,7 +344,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('In Mueang Pathum Thani, north of Bangkok. Check the hours before you go.', 'อยู่ อ.เมืองปทุมธานี ทางเหนือของกรุงเทพฯ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('In Mueang Pathum Thani, north of Bangkok.', 'อยู่ อ.เมืองปทุมธานี ทางเหนือของกรุงเทพฯ'),
     sources: [SRC.poOceanlife20sacred],
   },
   {
@@ -362,7 +363,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [LIGHT_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open 8.30–17.00. Check before you go.', 'เปิด 08.30–17.00 น. ควรเช็กก่อนไป'),
+    visitNote: b('Open 8:30–17:00.', 'เปิด 08:30–17:00 น.'),
     sources: [SRC.poTrueidtravNgZ9RZA6],
   },
   {
@@ -381,9 +382,9 @@ export const THAI_CENTRAL_PLACES: Place[] = [
       b('Walk up the path inside the dragon to the top of the tower.', 'เดินขึ้นทางในท้องมังกรไปจนถึงยอดอาคาร'),
       b('Leave your offerings, then walk three times around the Buddha, praying for your family.', 'วางของถวาย แล้วเดินรอบองค์พระ 3 รอบ อธิษฐานขอให้ครอบครัวปลอดภัย'),
     ],
-    offerings: [b('Offerings are left at the top, by the Buddha. Flowers, incense and candles are the usual choice in Thailand.', 'วางของถวายไว้ที่ยอด ข้างองค์พระ ส่วนใหญ่คนไทยถวายดอกไม้ ธูป และเทียน')],
+    offerings: [b('Offerings are left at the top, by the Buddha. Flowers, incense and candles are the usual choice in Thailand.', 'วางของถวายไว้ที่ยอด ข้างองค์พระ ส่วนใหญ่ถวายดอกไม้ธูปเทียน')],
     etiquette: [TEMPLE_DRESS, b('The climb is long: wear comfortable shoes and bring water.', 'ทางเดินขึ้นยาว ใส่รองเท้าที่เดินสบายและพกน้ำไปด้วย')],
-    visitNote: b('In Sam Phran, west of Bangkok. Check the hours before you go.', 'อยู่ อ.สามพราน ทางตะวันตกของกรุงเทพฯ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('In Sam Phran, west of Bangkok.', 'อยู่ อ.สามพราน ทางตะวันตกของกรุงเทพฯ'),
     sources: [SRC.poWorldstrid9stunnin],
   },
   {
@@ -402,7 +403,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [b('Flowers, garlands and boiled eggs.', 'ดอกไม้ พวงมาลัย และไข่ต้ม')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('On Malaiman Road in Suphan Buri town. Check the hours before you go.', 'อยู่ริมถนนมาลัยแมน ในตัวเมืองสุพรรณบุรี ควรเช็กเวลาก่อนไป'),
+    visitNote: b('On Malaiman Road in Suphan Buri town.', 'อยู่ริมถนนมาลัยแมน ในตัวเมืองสุพรรณบุรี'),
     sources: [SRC.poKapook251282, SRC.poJobbkk10],
   },
   {
@@ -412,16 +413,16 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     country: 'thailand',
     region: b('Amphawa, Samut Songkhram', 'อ.อัมพวา จ.สมุทรสงคราม'),
     address: '93 Moo 9, Bang Chang, Amphawa, Samut Songkhram',
-    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้าย และเป็นเทพแห่งทรัพย์ และสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
+    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้าย และเป็นเทพแห่งทรัพย์ และสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
     askFor: ['money', 'luck', 'protection'],
     why: b(
       'An old temple on Khlong Amphawa, built late in the Ayutthaya period. Many come to pay respect to the body of Luang Pho Nueang Kowit, a former abbot, which has not decayed, and to see the marble chapel. People believe Thao Wessuwan protects people from evil and, because he owns great treasure, brings wealth to those who pray to him.',
-      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
+      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open 6.00–23.45. Check before you go.', 'เปิด 06.00–23.45 น. ควรเช็กก่อนไป'),
+    visitNote: b('Open 6:00–23:45.', 'เปิด 06:00–23:45 น.'),
     sources: [SRC.poTrueidtravNgZ9RZA6],
   },
   {
@@ -440,7 +441,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('In Khlong Khoen, near Samut Songkhram town. Check the hours before you go.', 'อยู่ ต.คลองเขิน อ.เมืองสมุทรสงคราม ควรเช็กเวลาก่อนไป'),
+    visitNote: b('In Khlong Khoen, near Samut Songkhram town.', 'อยู่ ต.คลองเขิน อ.เมืองสมุทรสงคราม'),
     sources: [SRC.poThairath2423600, SRC.poTararomestHome],
   },
   {
@@ -449,16 +450,16 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Phra Nakhon Si Ayutthaya', 'จ.พระนครศรีอยุธยา'),
-    deity: b('Luang Pho Ruay, a famous monk whose body lies in a glass coffin', 'หลวงพ่อรวย เกจิอาจารย์ชื่อดัง สรีระสังขารอยู่ในโลงแก้ว'),
+    deity: b('Luang Pho Ruay, a famous monk whose body lies in a glass coffin', 'หลวงพ่อรวย เกจิอาจารย์ชื่อดัง สรีรสังขารบรรจุอยู่ในโลงแก้ว'),
     askFor: ['money', 'work'],
     why: b(
       'Luang Pho Ruay, a monk many people revere, lived at this temple. People come to pay respect to his body in its glass coffin and ask to become rich and successful (ruay means rich), and many take home amulets for luck in return for a donation. His body rests in the Phra Mahathat Chedi Mongkhon Sitthachan, a two-level chedi open to visitors.',
-      'วัดนี้เป็นที่จำพรรษาของหลวงพ่อรวย เกจิอาจารย์ที่คนเคารพมาก คนมากราบสรีระสังขารของท่านในโลงแก้ว ขอให้ร่ำรวยและประสบความสำเร็จ แล้วเช่าวัตถุมงคลไปเสริมดวง สังขารของท่านอยู่ในพระมหาธาตุเจดีย์มงคลสิทธาจารย์ เจดีย์ 2 ชั้นที่เปิดให้เข้าไปกราบได้',
+      'วัดนี้เป็นที่จำพรรษาของหลวงพ่อรวย เกจิอาจารย์ที่คนเคารพมาก คนมากราบสรีรสังขารของท่านที่บรรจุอยู่ในโลงแก้ว ขอให้ร่ำรวยและประสบความสำเร็จ แล้วเช่าวัตถุมงคลไปเสริมดวง ท่านประดิษฐานอยู่ในพระมหาธาตุเจดีย์มงคลสิทธาจารย์ เจดีย์ 2 ชั้นที่เปิดให้เข้าไปกราบได้',
     ),
-    howToPray: [THREE_INCENSE, b('Pay respect to Luang Pho Ruay’s body in the glass coffin, then ask for one thing.', 'กราบสรีระสังขารหลวงพ่อรวยในโลงแก้ว แล้วขอเรื่องเดียว')],
+    howToPray: [THREE_INCENSE, b('Pay respect to Luang Pho Ruay’s body in the glass coffin, then ask for one thing.', 'กราบสรีรสังขารหลวงพ่อรวยในโลงแก้ว แล้วขอเรื่องเดียว')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('In Ayutthaya province. Check the address and hours before you go.', 'อยู่ จ.พระนครศรีอยุธยา ควรเช็กที่ตั้งและเวลาก่อนไป'),
+    visitNote: b('In Ayutthaya province. The exact address is not known, so ask the temple or a local first.', 'อยู่ จ.พระนครศรีอยุธยา ยังไม่ทราบที่อยู่แน่ชัด ลองถามคนในพื้นที่ก่อน'),
     sources: [SRC.poTararomestHome],
   },
   {
@@ -472,12 +473,12 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['charm', 'work', 'luck'],
     why: b(
       'The temple is more than 100 years old and famous for its Naga Palace cave, said to be the largest naga cave in Thailand, with about a thousand naga figures and wax models of famous monks. People believe praying to the naga makes others kind to you (เมตตา) and brings success and luck. The temple also has Luang Pho Pa Lelai, Luang Pho Sivali and Luang Pho Phan Lan, which people come to pray to as well.',
-      'วัดเก่าแก่อายุกว่า 100 ปี ดังเรื่องวังรัตนมณีมหานครบาดาลนาคราช หรือถ้ำพญานาค ว่ากันว่าใหญ่ที่สุดในไทย มีรูปพญานาคนับพันองค์และหุ่นขี้ผึ้งพระเกจิชื่อดัง เชื่อกันว่าขอพรพญานาคแล้วจะได้รับความเมตตา ประสบความสำเร็จ และมีโชคลาภ ในวัดยังมีหลวงพ่อพระปางป่าเลไลยก์ หลวงพ่อสิวลี และหลวงพ่อพันล้านให้กราบไหว้ด้วย',
+      'วัดเก่าแก่อายุกว่า 100 ปี ดังเรื่องวังรัตนมณีมหานครบาดาลนาคราช หรือถ้ำพญานาค ว่ากันว่าใหญ่ที่สุดในไทย มีรูปพญานาคนับพันองค์และหุ่นขี้ผึ้งพระเกจิชื่อดัง เชื่อกันว่าขอพรพญานาคแล้วจะได้รับความเมตตา ประสบความสำเร็จ และมีโชคลาภ ในวัดยังมีหลวงพ่อพระปางป่าเลไลยก์ พระสิวลี และหลวงพ่อพันล้านให้กราบไหว้ด้วย',
     ),
     howToPray: [b('Walk into the Naga Palace cave and pray before the golden Buddha.', 'เดินเข้าถ้ำพญานาค แล้วกราบพระพุทธรูปองค์ใหญ่สีทอง'), LIGHT_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open 7.00–17.30. Check before you go.', 'เปิด 07.00–17.30 น. ควรเช็กก่อนไป'),
+    visitNote: b('Open 7:00–17:30.', 'เปิด 07:00–17:30 น.'),
     sources: [SRC.poTrueidtravNgZ9RZA6, SRC.poTararomestHome],
   },
   {
@@ -496,7 +497,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('In Nong Bua district, Nakhon Sawan. Check the hours before you go.', 'อยู่ อ.หนองบัว จ.นครสวรรค์ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('In Nong Bua district, Nakhon Sawan.', 'อยู่ อ.หนองบัว จ.นครสวรรค์'),
     sources: [SRC.poOceanlife20sacred],
   },
 ]

@@ -74,4 +74,10 @@ export interface TodayPageWords {
   artsDiffer: string
   /** "Each art through the day" when only one art is read. */
   theDayHourByHour: string
+  /** Today's and tomorrow's festivals and holy days (J39). */
+  festTitle: string
+  festToday: string
+  festTomorrow: string
+  festIn: (days: number) => string
+  festMore: (n: number) => string
 }

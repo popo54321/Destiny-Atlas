@@ -12,6 +12,23 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'More festivals and holy days, and places to pray across South Asia',
+      notes: [
+        'Festivals: Korean and Western ones are new, with more Hindu, Chinese and Thai days. Each has one easy thing to do if it is new to you. Today shows what is on today and tomorrow, and you can save the days to your calendar.',
+        'Places to pray: type what you want in your own words, or choose a god. India, Nepal, Sri Lanka and Bhutan are new. Popular places show opening hours, cost, how to get there and what not to do, and every place says what to do when your wish comes true.',
+      ],
+    },
+    th: {
+      title: 'เทศกาลและวันพระเพิ่มขึ้น และที่ขอพรถึงอินเดีย เนปาล ศรีลังกา',
+      notes: [
+        'เทศกาล: เพิ่มของเกาหลีและตะวันตก รวมทั้งวันสำคัญของฮินดู จีน และไทย ทุกวันบอกสิ่งที่ทำได้ง่ายๆ สำหรับคนที่ไม่เคยทำ หน้าวันนี้บอกว่าวันนี้กับพรุ่งนี้มีวันอะไร และบันทึกลงปฏิทินได้',
+        'ที่ขอพร: พิมพ์เรื่องที่อยากขอเป็นคำพูดของตัวเองได้เลย หรือเลือกตามองค์เทพ เพิ่มอินเดีย เนปาล ศรีลังกา และภูฏาน ที่ที่คนไปกันมากมีเวลาเปิด ค่าเข้า การเดินทาง และสิ่งที่ไม่ควรทำ ทุกที่บอกว่าสมหวังแล้วควรทำอะไร',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Your day on Home, love and work readings, a wedding day for two, and a name finder',
       notes: [
         'Home opens with your day on one card: how today is, the best hours, one thing to do and one to leave. When a day says avoid, you see what is still fine and when the next good day is.',

@@ -2,3 +2,9 @@
 .pray-chosen { padding: 0.5rem 0.8rem; border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; }
 .pray-wishes { display: flex; flex-wrap: wrap; gap: 0.3rem; }
 .pray-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+
+/* Hours, fee and the way there: the name of each fact over its text. */
+.pray-facts { display: grid; gap: 0.6rem; margin: 0 0 0.8rem; }
+.pray-facts dt { font-weight: 600; }
+.pray-facts dd { margin: 0; }
+.pray-map { display: inline-flex; align-items: center; min-height: 2.75rem; }

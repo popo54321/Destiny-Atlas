@@ -68,4 +68,9 @@ export const TH: TodayPageWords = {
   artsDiffer: 'แต่ละศาสตร์ที่เลือกไว้มองวันนี้ไม่เหมือนกัน',
   theDayHourByHour: 'ไล่ดูทีละช่วงทั้งวัน',
   eachArtSaysDay: 'แต่ละศาสตร์ว่าวันนั้นเป็นอย่างไร',
+  festTitle: 'เทศกาลและวันสำคัญ',
+  festToday: 'วันนี้',
+  festTomorrow: 'พรุ่งนี้',
+  festIn: (n) => `อีก ${n} วัน`,
+  festMore: (n) => `ดูอีก ${n} รายการในหน้าเทศกาลและของไหว้`,
 }

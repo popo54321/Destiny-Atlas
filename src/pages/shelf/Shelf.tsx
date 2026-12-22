@@ -152,14 +152,14 @@ export const ShelfNote = ({ children }: { children: ReactNode }) => (
 )
 
 /** A search that found nothing: says so, says what to try, and offers entries on a close subject or the common ones. */
-export function ShelfNotFound({ query, near, offers, onOpen, onReset }: { query: string; near: boolean; offers: { id: string; label: string }[]; onOpen: (id: string) => void; onReset: () => void }) {
+export function ShelfNotFound({ query, near, tip, offers, onOpen, onReset }: { query: string; near: boolean; /** What to try here, when the shared tip does not suit the list. */ tip?: string; offers: { id: string; label: string }[]; onOpen: (id: string) => void; onReset: () => void }) {
   const w = useWords(SHELF_WORDS)
   return (
     <section className="shelf-notfound card">
       <p role="status">
         <strong>{w.notFound(query.trim())}</strong>
       </p>
-      {!near && <p>{w.notFoundTip}</p>}
+      {!near && <p>{tip ?? w.notFoundTip}</p>}
       <h3>{near ? w.closest : w.common}</h3>
       <div className="shelf-offers">
         {offers.map((o) => (

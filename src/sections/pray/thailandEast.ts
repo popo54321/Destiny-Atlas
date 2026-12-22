@@ -5,7 +5,7 @@ import { b, SRC } from './sources.ts'
 
 const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร')
 const SHRINE_DRESS = b('Dress politely.', 'แต่งกายสุภาพ')
-const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบา ๆ และอย่ายืนบังคนที่กำลังไหว้')
+const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
 const ONE_WISH = b('Say your name, then ask for one thing, clearly.', 'บอกชื่อ นามสกุล แล้วขอเรื่องเดียวให้ชัด')
 const INCENSE = b('Light incense and a candle, and offer flowers.', 'จุดธูปเทียน และถวายดอกไม้')
 const BASIC_SET = b('Incense, candles and flowers.', 'ธูป เทียน และดอกไม้')
@@ -28,7 +28,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pray to Luang Pho Plot Ni and say what debt you want to be free of.', 'ไหว้หลวงพ่อปลดหนี้ แล้วบอกว่าอยากปลดหนี้เรื่องไหน'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Free to enter. Opening hours are not known. Check before you go.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด ควรเช็กก่อนไป'),
+    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
     sources: [SRC.poOceanlife20sacred],
   },
   {
@@ -47,7 +47,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pay respect at King Taksin’s statue and ask for help at work.', 'กราบสักการะพระบรมราชานุสาวรีย์สมเด็จพระเจ้าตากสิน แล้วขอพรเรื่องงาน'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('By the Bang Pakong River in Tambon Pak Nam, Bang Khla. Free to enter. Check the hours before you go.', 'อยู่ริมแม่น้ำบางปะกง ต.ปากน้ำ อ.บางคล้า เข้าฟรี ควรเช็กเวลาก่อนไป'),
+    visitNote: b('By the Bang Pakong River in Tambon Pak Nam, Bang Khla. Free to enter.', 'อยู่ริมแม่น้ำบางปะกง ต.ปากน้ำ อ.บางคล้า เข้าฟรี'),
     sources: [SRC.poJobbkk10],
   },
   {
@@ -57,7 +57,7 @@ export const THAI_EAST_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mueang Chonburi, Chonburi', 'อ.เมือง จ.ชลบุรี'),
     address: 'Bang Pla Soi, Mueang Chonburi, Chonburi',
-    deity: b('The city pillar, the guardian of the town, given the royal name Siri Maha Mongkhon Chonburi, and other gods in the shrine', 'เจ้าพ่อหลักเมือง นามพระราชทานว่า "สิริมหามงคลชลบุรี" และองค์เทพต่าง ๆ ในศาล'),
+    deity: b('The city pillar, the guardian of the town, given the royal name Siri Maha Mongkhon Chonburi, and other gods in the shrine', 'เจ้าพ่อหลักเมือง นามพระราชทานว่า "สิริมหามงคลชลบุรี" และองค์เทพต่างๆ ในศาล'),
     askFor: ['work'],
     why: b(
       'People come to ask for a steady job and a firm footing in life, as solid as the pillar itself. Anyone starting a new project comes to ask for things to go smoothly. The shrine is thought to date from late Ayutthaya times: a raised red-and-gold Thai wooden house facing the sea, with a big bodhi tree beside it and a well behind.',
@@ -68,9 +68,10 @@ export const THAI_EAST_PLACES: Place[] = [
       b('Say your goal plainly, for example a new job, a deal closed or a project passed.', 'บอกเป้าหมายให้ชัด เช่น อยากได้งานใหม่ ปิดดีลได้ หรือโปรเจกต์ผ่าน'),
       b('Promise only what you can really give back.', 'บนด้วยของที่ทำได้จริง'),
     ],
-    offerings: [BASIC_SET, THANKS],
+    offerings: [BASIC_SET],
+    thanks: [THANKS],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b('In Bang Pla Soi, near the Na Keng market for food afterwards. Free to enter. Check the hours before you go.', 'อยู่ ต.บางปลาสร้อย ใกล้ตลาดหน้าเก๋ง ไหว้เสร็จแวะหาของกินได้ เข้าฟรี ควรเช็กเวลาก่อนไป'),
+    visitNote: b('In Bang Pla Soi, near the Na Keng market for food afterwards. Free to enter.', 'อยู่ ต.บางปลาสร้อย ใกล้ตลาดหน้าเก๋ง ไหว้เสร็จแวะหาของกินได้ เข้าฟรี'),
     sources: [SRC.poKapook300557, SRC.poLemon875156363],
   },
   {
@@ -80,7 +81,7 @@ export const THAI_EAST_PLACES: Place[] = [
     country: 'thailand',
     region: b('Bang Lamung, Chonburi', 'อ.บางละมุง จ.ชลบุรี'),
     address: 'Tambon Huai Yai, Bang Lamung, Chonburi',
-    deity: b('Luang Pho Kan, a famous monk and former abbot whose body lies in a glass coffin and has not decayed', 'หลวงพ่อก้าน พระเกจิดังและอดีตเจ้าอาวาส สังขารไม่เน่าเปื่อย อยู่ในโลงแก้ว'),
+    deity: b('Luang Pho Kan, a famous monk and former abbot whose body lies in a glass coffin and has not decayed', 'หลวงพ่อก้าน พระเกจิดังและอดีตเจ้าอาวาส สรีรสังขารไม่เน่าเปื่อย บรรจุอยู่ในโลงแก้ว'),
     askFor: ['protection'],
     why: b(
       'People come to drive away bad luck. The temple holds a ceremony to ward off misfortune and lift your fortune (สะเดาะเคราะห์, บังสุกุลเป็น-ตาย), and gives out blessed water. The ceremony goes back to the time of Luang Pho Kan, who is still deeply respected in Chonburi.',
@@ -92,7 +93,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Guides differ on the hours: 8.00 to 15.30, or 6.00 to 18.00. Free to enter. Check before you go.', 'เวลาเปิดแต่ละแหล่งบอกไม่ตรงกัน คือ 08.00–15.30 น. หรือ 06.00–18.00 น. เข้าฟรี ควรเช็กก่อนไป'),
+    visitNote: b('Guides differ on the hours: 8:00 to 15:30, or 6:00 to 18:00. Free to enter.', 'เวลาเปิดแต่ละแหล่งบอกไม่ตรงกัน คือ 08:00–15:30 น. หรือ 06:00–18:00 น. เข้าฟรี'),
     sources: [SRC.poTrueidtravKYNbEMoz, SRC.poTripcomTemplesi],
   },
   {
@@ -111,7 +112,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pray to Nezha in the main hall.', 'ไหว้เทพนาจาในวิหาร'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b('Open about 8.00 to 17.00. Free to enter. Check before you go.', 'เปิดราว 08.00–17.00 น. เข้าฟรี ควรเช็กก่อนไป'),
+    visitNote: b('Open about 8:00 to 17:00. Free to enter.', 'เปิดราว 08:00–17:00 น. เข้าฟรี'),
     sources: [SRC.poTripcomTemplesi],
   },
   {
@@ -134,7 +135,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, b('It is a place for meditation, so keep quiet.', 'เป็นที่ปฏิบัติธรรม ควรเงียบ')],
-    visitNote: b('Open every day, 6.00 to 18.00. Free to enter. Check before you go.', 'เปิดทุกวัน 06.00–18.00 น. เข้าฟรี ควรเช็กก่อนไป'),
+    visitNote: b('Open every day, 6:00 to 18:00. Free to enter.', 'เปิดทุกวัน 06:00–18:00 น. เข้าฟรี'),
     sources: [SRC.poNayooSaaymuut, SRC.poTripcomTemplesi],
   },
   {
@@ -155,7 +156,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [b('A wishing ribbon costs 30 baht.', 'ค่าริบบิ้น 30 บาท'), BASIC_SET],
     etiquette: [TEMPLE_DRESS, b('The skywalk is a fair climb, so wear comfortable shoes.', 'สกายวอล์กต้องเดินพอสมควร ใส่รองเท้าที่เดินสบาย')],
-    visitNote: b('The skywalk costs 40 baht. Bring cash. Guides differ on the hours: 8.00 to 17.00, or 9.00 to 18.00. Check before you go.', 'ค่าขึ้นสกายวอล์ก 40 บาท เตรียมเงินสดไป เวลาเปิดแต่ละแหล่งบอกไม่ตรงกัน คือ 08.00–17.00 น. หรือ 09.00–18.00 น. ควรเช็กก่อนไป'),
+    visitNote: b('The skywalk costs 40 baht. Bring cash. Guides differ on the hours: 8:00 to 17:00, or 9:00 to 18:00.', 'ค่าขึ้นสกายวอล์ก 40 บาท เตรียมเงินสดไป เวลาเปิดแต่ละแหล่งบอกไม่ตรงกัน คือ 08:00–17:00 น. หรือ 09:00–18:00 น.'),
     sources: [SRC.poNayooSaaymuut, SRC.poLemon875156363],
   },
   {
@@ -177,7 +178,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Guides differ on the opening time: 6.00 or 8.00, until 18.00. Free to enter. Check before you go.', 'เวลาเปิดแต่ละแหล่งบอกไม่ตรงกัน คือ 06.00 หรือ 08.00 ถึง 18.00 น. เข้าฟรี ควรเช็กก่อนไป'),
+    visitNote: b('Guides differ on the opening time: 6:00 or 8:00, until 18:00. Free to enter.', 'เวลาเปิดแต่ละแหล่งบอกไม่ตรงกัน คือ 06:00 หรือ 08:00 ถึง 18:00 น. เข้าฟรี'),
     sources: [SRC.poTripcomTemplesi, SRC.poNayooSaaymuut],
   },
   {
@@ -196,7 +197,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pray to Ganesha and ask for one thing.', 'ไหว้พระพิฆเนศ แล้วขอเรื่องเดียว')],
     offerings: [b('Flowers, fruit and sweets.', 'ดอกไม้ ผลไม้ และขนมหวาน'), NO_MEAT],
     etiquette: [SHRINE_DRESS, b('The grounds are old and uneven, so watch your step.', 'พื้นที่เก่าและไม่เรียบ ระวังการเดิน')],
-    visitNote: b('Go in daylight. Free to enter. Opening hours are not known. Check before you go.', 'ควรไปตอนกลางวัน เข้าฟรี ยังไม่ทราบเวลาเปิดปิด ควรเช็กก่อนไป'),
+    visitNote: b('Go in daylight. Free to enter. Opening hours are not known.', 'ควรไปตอนกลางวัน เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
     sources: [SRC.poNayooSaaymuut],
   },
   {
@@ -215,7 +216,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pray to Luang Pho Phuttha Chai Mongkhon and ask to stay safe, on land and at sea.', 'กราบหลวงพ่อพุทธชัยมงคล ขอให้แคล้วคลาดปลอดภัยทั้งทางบกและทางทะเล'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('On South Pattaya Road. Open in the daytime; exact hours are not known. Check before you go.', 'อยู่ถนนพัทยาใต้ เปิดช่วงกลางวัน ยังไม่ทราบเวลาแน่นอน ควรเช็กก่อนไป'),
+    visitNote: b('On South Pattaya Road. Open in the daytime; exact hours are not known.', 'อยู่ถนนพัทยาใต้ เปิดช่วงกลางวัน ยังไม่ทราบเวลาแน่นอน'),
     sources: [SRC.poTrueidtravRplDl73X],
   },
   {
@@ -232,9 +233,10 @@ export const THAI_EAST_PLACES: Place[] = [
       'คนมากราบขอพรรูปหล่อจำลองหลวงพ่อพูน เชื่อกันว่าท่านเมตตาและศักดิ์สิทธิ์มาก นิยมขอให้แคล้วคลาดปลอดภัยและมีโชคลาภเงินทอง หลายคนบอกว่าได้โชคแบบไม่คาดฝัน จนกลับมาแก้บนกันเยอะ อุโบสถอายุกว่า 170 ปี ขึ้นทะเบียนเป็นโบราณสถาน มีจิตรกรรมฝาผนังเล่าเรื่องพุทธประวัติ',
     ),
     howToPray: [INCENSE, b('Pray at the statue of Luang Pho Phun.', 'กราบขอพรที่รูปหล่อหลวงพ่อพูน'), ONE_WISH],
-    offerings: [BASIC_SET, THANKS],
+    offerings: [BASIC_SET],
+    thanks: [THANKS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Near Bang Saen beach. Free to enter. Check the hours before you go.', 'ใกล้หาดบางแสน เข้าฟรี ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Near Bang Saen beach. Free to enter.', 'ใกล้หาดบางแสน เข้าฟรี'),
     sources: [SRC.poKapook300557],
   },
   {
@@ -244,7 +246,7 @@ export const THAI_EAST_PLACES: Place[] = [
     country: 'thailand',
     region: b('Samet, Mueang Chonburi, Chonburi', 'ต.เสม็ด อ.เมือง จ.ชลบุรี'),
     address: 'Tambon Samet, Mueang Chonburi, Chonburi',
-    deity: b('Luang Pho Pak Daeng, the main Buddha image in a chapel over 300 years old, and the undecayed body of Luang Pho Ploi, a former abbot', 'หลวงพ่อปากแดง พระประธานในโบสถ์มหาอุตม์อายุกว่า 300 ปี และสังขารหลวงพ่อพลอย อดีตเจ้าอาวาส'),
+    deity: b('Luang Pho Pak Daeng, the main Buddha image in a chapel over 300 years old, and the undecayed body of Luang Pho Ploi, a former abbot', 'หลวงพ่อปากแดง พระประธานในโบสถ์มหาอุตม์อายุกว่า 300 ปี และสรีรสังขารหลวงพ่อพลอย อดีตเจ้าอาวาส'),
     askFor: ['protection'],
     why: b(
       'People who feel stuck come for the “life-turning chapel” (โบสถ์พลิกชีวิต). There they say sorry for past wrongs (ขอขมากรรม), take back old oaths and lift curses, and chant a prayer for wealth. Locals believe King Taksin camped here while breaking through the Burmese lines.',
@@ -257,7 +259,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [b('Flowers, gold leaf, incense and candles.', 'ดอกไม้ ทองคำเปลว ธูป และเทียน')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Free to enter. Check the hours before you go.', 'เข้าฟรี ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Free to enter.', 'เข้าฟรี'),
     sources: [SRC.poKapook300557],
   },
   {
@@ -279,7 +281,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('The temple is over 130 years old, with a reclining Buddha hall from King Taksin’s time. It also offers horoscope readings by birth date. Check the hours and the date of the yearly ceremony before you go.', 'วัดอายุกว่า 130 ปี มีวิหารพระนอนสมัยพระเจ้าตากสิน และมีตรวจดวงชะตาตามวันเกิด ควรเช็กเวลาเปิดและวันจัดพิธีประจำปีก่อนไป'),
+    visitNote: b('The temple is over 130 years old, with a reclining Buddha hall from King Taksin’s time. It also offers horoscope readings by birth date. The date of the yearly ceremony changes, so ask the temple.', 'วัดอายุกว่า 130 ปี มีวิหารพระนอนสมัยพระเจ้าตากสิน และมีตรวจดวงชะตาตามวันเกิด วันจัดพิธีประจำปีเปลี่ยนได้ ถามทางวัดก่อน'),
     sources: [SRC.poKapook300557],
   },
   {
@@ -292,12 +294,12 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['love', 'work'],
     why: b(
       'A Japanese-style shrine in Si Racha. Thai visitors come here to ask for love and for help at work.',
-      'ศาลเจ้าแบบญี่ปุ่นในศรีราชา คนไทยนิยมมาขอพรเรื่องความรักและการงาน',
+      'ศาลเจ้าแบบญี่ปุ่นในศรีราชา คนนิยมมาขอพรเรื่องความรักและการงาน',
     ),
-    howToPray: [b('Bow in front of the shrine, make your wish quietly, then bow again.', 'โค้งคำนับหน้าศาล อธิษฐานเงียบ ๆ แล้วโค้งอีกครั้ง'), ONE_WISH],
+    howToPray: [b('Bow in front of the shrine, make your wish quietly, then bow again.', 'โค้งคำนับหน้าศาล อธิษฐานเงียบๆ แล้วโค้งอีกครั้ง'), ONE_WISH],
     offerings: [b('A small donation, if you wish.', 'ทำบุญตามกำลัง')],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b('Free to enter. Opening hours are not known. Check before you go.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด ควรเช็กก่อนไป'),
+    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
     sources: [SRC.poLemon875156363],
   },
   {
@@ -315,7 +317,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pray to Durga and name the obstacle you want cleared.', 'ไหว้พระแม่ทุรคา แล้วบอกอุปสรรคที่อยากให้หมดไป')],
     offerings: [b('Flowers, garlands, fruit and sweets.', 'ดอกไม้ พวงมาลัย ผลไม้ และขนมหวาน')],
     etiquette: [SHRINE_DRESS, NO_MEAT],
-    visitNote: b('Free to enter. Opening hours are not known. Check before you go.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด ควรเช็กก่อนไป'),
+    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
     sources: [SRC.poLemon875156363],
   },
   {
@@ -328,12 +330,12 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['money', 'work', 'luck', 'house'],
     why: b(
       'People say that here you ask for a job and get one, ask for money and get it, and that many have paid off their debts. Each sacred figure has its own wish: the Garuda for business and money, Luang Pu Sopha for luck and the lottery, and the red gem Buddha for protection. Kapook adds that people planning to buy or sell land come here too.',
-      'เล่ากันว่าที่นี่ของานได้งาน ขอเงินได้เงิน ปลดหนี้กันมาหลายรายแล้ว สิ่งศักดิ์สิทธิ์แต่ละองค์ขอคนละเรื่อง พญาครุฑเสริมธุรกิจและการเงิน หลวงปู่โสภาเด่นเรื่องโชคลาภและหวย พระแก้วมณีแดงช่วยคุ้มครอง Kapook บอกด้วยว่าใครกำลังจะซื้อขายที่ดินก็นิยมมาขอพรที่นี่',
+      'เล่ากันว่าที่นี่ของานได้งาน ขอเงินได้เงิน ปลดหนี้กันมาหลายรายแล้ว สิ่งศักดิ์สิทธิ์แต่ละองค์ขอคนละเรื่อง พญาครุฑเสริมธุรกิจและการเงิน หลวงปู่โสภาเด่นเรื่องโชคลาภและหวย พระแก้วมณีแดงช่วยคุ้มครอง คนที่กำลังจะซื้อหรือขายที่ดินก็มาขอพรที่นี่ด้วย',
     ),
     howToPray: [INCENSE, b('Go to the figure that matches your wish: the Garuda for business, Luang Pu Sopha for luck.', 'ไปไหว้องค์ที่ตรงกับเรื่องที่ขอ เช่น พญาครุฑเรื่องธุรกิจ หลวงปู่โสภาเรื่องโชคลาภ'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Free to enter. Check the hours before you go.', 'เข้าฟรี ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Free to enter.', 'เข้าฟรี'),
     sources: [SRC.poLemon875156363, SRC.poKapook300557],
   },
   {
@@ -346,7 +348,7 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['house', 'money'],
     why: b(
       'People bring the deeds of a house or land they want to sell. In 2023 Pattaya Mail reported thousands of owners and estate agents at a ceremony here, where the abbot sprinkled holy water on more than 3,000 deeds so the land would sell easily and at a good price. Some said they sold within a week.',
-      'คนนำโฉนดบ้านหรือที่ดินที่อยากขายมาให้หลวงพ่อเจิมและประพรมน้ำมนต์ ปี 2566 Pattaya Mail รายงานว่ามีเจ้าของที่ดินและนายหน้ามาร่วมพิธีหลายพันคน นำโฉนดมากว่า 3,000 ใบ ขอให้ขายได้ง่ายและได้ราคาดี บางคนบอกว่าขายได้ภายในสัปดาห์เดียว',
+      'คนนำโฉนดบ้านหรือที่ดินที่อยากขายมาให้หลวงพ่อเจิมและประพรมน้ำมนต์ ข่าวเมื่อปี 2566 รายงานว่ามีเจ้าของที่ดินและนายหน้ามาร่วมพิธีหลายพันคน นำโฉนดมากว่า 3,000 ใบ ขอให้ขายได้ง่ายและได้ราคาดี บางคนบอกว่าขายได้ภายในสัปดาห์เดียว',
     ),
     howToPray: [
       b('Bring the deed, or a copy or photo of it, with the owner’s name and phone number written on it.', 'นำโฉนด หรือสำเนาหรือรูปถ่ายโฉนด เขียนชื่อและเบอร์โทรของเจ้าของไว้'),
@@ -354,8 +356,8 @@ export const THAI_EAST_PLACES: Place[] = [
       b('Hold up your deed while the abbot sprinkles holy water.', 'ชูโฉนดขึ้นตอนหลวงพ่อประพรมน้ำมนต์'),
     ],
     offerings: [b('In 2023 each person paid at least 21 baht to join the ceremony.', 'ปี 2566 ผู้ร่วมพิธีทำบุญคนละอย่างน้อย 21 บาท')],
-    etiquette: [b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร'), b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบา ๆ และอย่ายืนบังคนที่กำลังไหว้')],
-    visitNote: b('The 2023 report says the ceremony was held regularly, with dates posted on the temple group’s Facebook page (ชมรมศิษย์เขาไม้แดง). Check whether it still runs, and when, before you go.', 'ข่าวปี 2566 บอกว่าวัดจัดพิธีนี้เป็นประจำ และแจ้งวันในเพจเฟซบุ๊กชมรมศิษย์เขาไม้แดง ควรเช็กก่อนไปว่ายังจัดอยู่หรือไม่ และจัดวันไหน'),
+    etiquette: [b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร'), b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')],
+    visitNote: b('The 2023 report says the ceremony was held regularly, with dates posted on the temple group’s Facebook page (ชมรมศิษย์เขาไม้แดง). Ask the temple whether it still runs, and when.', 'ข่าวปี 2566 บอกว่าวัดจัดพิธีนี้เป็นประจำ และแจ้งวันในเพจเฟซบุ๊กชมรมศิษย์เขาไม้แดง ถามทางวัดก่อนว่ายังจัดอยู่หรือไม่ และจัดวันไหน'),
     sources: [SRC.pattayaMailLand],
   },
 ]

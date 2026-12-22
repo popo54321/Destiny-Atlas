@@ -6,7 +6,7 @@
 // - Korean: the Korean lunar date and holidays (koreanMonth), in Korea's time;
 // - Japanese: the six-day luck cycle (六曜) and the old-calendar date, in Japan's time
 //   (dayInfo in Nine Star Ki's almanac.ts, the one source for every page);
-// - Hindu: the lunar day at sunrise in Bangkok (panchangMonth);
+// - Hindu: the lunar day at sunrise in Bangkok (panchangMonth), with Ekadashi on the Festivals section's day;
 // - Western: the Moon's phase, worked out with astronomy-engine in the device's time zone.
 import type { CultureId } from '../../arts/ids.ts'
 import { thaiMonth } from '../../arts/thai/thaiDays.ts'
@@ -21,6 +21,7 @@ import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
 import { tithiName } from '../../arts/vedic/vedic.ts'
 import { tithiNameTh } from '../../arts/vedic/texts.th.ts'
 import { A } from '../../astro/ephemeris.ts'
+import { festivalDates } from '../../sections/festivals/dates.ts'
 import { SOLAR_TERM_TH } from '../words.th.ts'
 import { daysInMonth, isoOf } from '../../core/time/index.ts'
 import { tr, type Lang } from '../../i18n/lang.ts'
@@ -183,11 +184,14 @@ function japanese(year: number, month: number, lang: Lang): TradDay[] {
 function indian(year: number, month: number, lang: Lang): TradDay[] {
   if (year < 1800 || year > 2200) return []
   const w = MONTH_GRID_WORDS[lang]
+  // Ekadashi is the day the Festivals section gives (New Delhi's), so the grid and that page agree.
+  const listed = festivalDates('ekadashi', year)
+  const ekadashi = new Set(listed.map((d) => isoOf(d.start)))
   return panchangMonth(year, month, BANGKOK).map((d) => {
     const t = d.tithis[0].index
     const waxing = t <= 15
     const n = waxing ? t : t - 15
-    const special = (['Ekadashi', 'Purnima', 'Amavasya'] as const).filter((s) => d.special.includes(s))
+    const special = (['Ekadashi', 'Purnima', 'Amavasya'] as const).filter((s) => (s === 'Ekadashi' && listed.length ? ekadashi.has(d.iso) : d.special.includes(s)))
     const notes: Said[] = special.map((s) => ({ text: w.inSpecial[s].note }))
     notes.push({ text: w.inWhere })
     return {

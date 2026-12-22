@@ -1,51 +1,81 @@
 // The Festivals page's list: the festivals of a year in date order, the next one
 // coming up, and the date labels. No React, so the tests can call it directly.
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
-import { festivalDate, type FestivalDate } from '../../sections/festivals/dates.ts'
-import type { Culture, Festival } from '../../sections/festivals/types.ts'
+import { festivalDates, type FestivalDate } from '../../sections/festivals/dates.ts'
+import type { Culture, Festival, Kind } from '../../sections/festivals/types.ts'
+import { daysBetween, kindOf, lastDay, mainDay } from '../../sections/festivals/upcoming.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
+
+export { daysBetween, lastDay }
 
 export interface Dated {
   f: Festival
+  /** The date the card shows: the first of the year, or the next one still to come. */
   date: FestivalDate
+  /** Every date in the year. */
+  all: FestivalDate[]
 }
-
-/** The festivals that have a day in `year`, of one tradition or all (null), in date order. */
-export function festivalsOf(list: readonly Festival[], year: number, culture: CultureFilter<Culture>): Dated[] {
-  return list
-    .filter((f) => inFilter(culture, f.culture))
-    .map((f) => ({ f, date: festivalDate(f.id, year) }))
-    .filter((x): x is Dated => x.date !== null)
-    .sort((a, b) => isoOf(a.date.start).localeCompare(isoOf(b.date.start)) || list.indexOf(a.f) - list.indexOf(b.f))
-}
-
-const dayNumber = (d: YMD) => Date.UTC(d.year, d.month - 1, d.day) / 86_400_000
-
-/** Days from `from` to `to` (negative if `to` is earlier). */
-export const daysBetween = (from: YMD, to: YMD) => dayNumber(to) - dayNumber(from)
-
-/** The last day of a festival. */
-export const lastDay = (d: FestivalDate): YMD => d.end ?? d.start
 
 /** True when the festival's last day is before `today`. */
 export const isOver = (d: FestivalDate, today: YMD) => daysBetween(today, lastDay(d)) < 0
 
+export interface Pick {
+  culture?: CultureFilter<Culture>
+  kind?: Kind | null
+}
+
+/**
+ * The festivals that have a day in `year`, of one tradition, one kind or all, in date order. With
+ * `today`, a day that comes several times a year stands at the next one still to come.
+ */
+export function festivalsOf(list: readonly Festival[], year: number, by: Pick = {}, today?: YMD): Dated[] {
+  return inOrder(list, by, (f) => festivalDates(f.id, year), today)
+}
+
+/**
+ * The same for the 12 months from today, so in December the list doesn't stop at New Year's Eve.
+ * One whose next day is a little over a year away (a lunar day, or one that was yesterday) still shows it.
+ */
+export function yearAhead(list: readonly Festival[], today: YMD, by: Pick = {}): Dated[] {
+  const end = { ...today, year: today.year + 1 }
+  const ahead = (f: Festival) => {
+    const from = (years: number[]) => years.flatMap((y) => festivalDates(f.id, y)).filter((d) => !isOver(d, today))
+    // Last year's only matter in January, for a festival that runs over New Year.
+    const all = from([...(today.month === 1 && kindOf(f) !== 'monthly' ? [today.year - 1] : []), today.year, today.year + 1])
+    const within = all.filter((d) => daysBetween(d.start, end) > 0)
+    return within.length ? within : (all.length ? all : from([today.year + 2])).slice(0, 1)
+  }
+  return inOrder(list, by, ahead, today)
+}
+
+function inOrder(list: readonly Festival[], { culture, kind }: Pick, dates: (f: Festival) => FestivalDate[], today?: YMD): Dated[] {
+  return list
+    .filter((f) => inFilter(culture ?? null, f.culture) && (!kind || kindOf(f) === kind))
+    .map((f) => ({ f, all: dates(f) }))
+    .filter((x) => x.all.length > 0)
+    .map(({ f, all }) => ({ f, all, date: (today && all.find((d) => !isOver(d, today))) ?? all[0] }))
+    .sort((a, b) => isoOf(a.date.start).localeCompare(isoOf(b.date.start)) || list.indexOf(a.f) - list.indexOf(b.f))
+}
+
 /**
  * The festival on now or coming up next, looking into next year if this year's are all over,
- * with how many days until it starts (0 while it is on).
+ * with how many days until the day that counts (0 while it is on). The monthly holy days are left
+ * out, as one of them is nearly always next.
  */
-export function nextFestival(list: readonly Festival[], today: YMD, culture: CultureFilter<Culture>): { f: Festival; days: number } | null {
-  for (const year of [today.year, today.year + 1]) {
-    const next = festivalsOf(list, year, culture).find((x) => !isOver(x.date, today))
-    if (next) return { f: next.f, days: Math.max(0, daysBetween(today, next.date.start)) }
-  }
-  return null
+export function nextFestival(list: readonly Festival[], today: YMD, culture: CultureFilter<Culture>): { f: Festival; date: FestivalDate; days: number } | null {
+  const yearly = list.filter((f) => kindOf(f) !== 'monthly' && inFilter(culture, f.culture))
+  const all = [today.year - 1, today.year, today.year + 1].flatMap((y) => yearly.flatMap((f) => festivalDates(f.id, y).map((date) => ({ f, date }))))
+  const days = (d: FestivalDate) => Math.max(0, daysBetween(today, mainDay(d)))
+  const next = all.filter((x) => !isOver(x.date, today)).sort((a, b) => daysBetween(b.date.start, a.date.start))[0]
+  return next ? { ...next, days: days(next.date) } : null
 }
 
 /** Words for a date label. */
 export interface DateWords {
   weekdays: readonly string[]
   months: readonly string[]
+  /** A year as the reader writes it: 2027, or 2570 in Thai. */
+  yearName: (year: number) => string
 }
 
 const weekday = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
@@ -53,10 +83,10 @@ const weekday = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUT
 /** "Sat 14 February" or "14–16 April", with the year when asked. Thai keeps the same order. */
 export function dateLabel(d: FestivalDate, w: DateWords, withYear = false): string {
   const one = (x: YMD) => `${w.weekdays[weekday(x)]} ${x.day} ${w.months[x.month - 1]}`
-  const y = (x: YMD) => (withYear ? ` ${x.year}` : '')
+  const y = (x: YMD) => (withYear ? ` ${w.yearName(x.year)}` : '')
   const end = d.end
   if (!end || isoOf(end) === isoOf(d.start)) return `${one(d.start)}${y(d.start)}`
-  if (end.year !== d.start.year) return `${one(d.start)} ${d.start.year} – ${one(end)} ${end.year}`
+  if (end.year !== d.start.year) return `${one(d.start)} ${w.yearName(d.start.year)} – ${one(end)} ${w.yearName(end.year)}`
   return `${one(d.start)} – ${one(end)}${y(end)}`
 }
 

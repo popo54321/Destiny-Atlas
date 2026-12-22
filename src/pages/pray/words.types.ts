@@ -7,6 +7,15 @@ export interface PrayWords {
   intro: string
   notice: string
   cowAlt: string
+  /** The search box: its label and an example inside it. */
+  search: string
+  searchHint: string
+  /** Under "nothing found": what to try. */
+  searchTip: string
+  /** Over results that fit only part of what was asked. */
+  near: string
+  /** The filter: which god or figure. */
+  deity: string
   /** The filter: whose tradition the place belongs to. */
   tradition: string
   country: string
@@ -27,6 +36,15 @@ export interface PrayWords {
   howToPray: string
   offerings: string
   etiquette: string
+  dont: string
+  thanks: string
+  /** Under the common way to give thanks, when the place has no custom of its own on record. */
+  thanksCommon: string
+  hours: string
+  fee: string
+  getThere: string
+  /** "Other places with Ganesha", on a button. */
+  morePlaces: (deity: string) => string
   alsoCalled: string
   /** Under "what people ask for": these are beliefs, nothing is promised. */
   beliefNote: string

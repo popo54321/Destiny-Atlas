@@ -1,7 +1,7 @@
 // The seven birth-year chedis (พระธาตุประจำปีเกิด) the list was missing, so all twelve are there
 // (ROADMAP J29), and three more temples people visit in a clash year (ปีชง, J28). Checked
 // against the pages named under each in December 2026. Opening hours are the ones KTC and
-// Wongnai give; the visit note asks people to check them.
+// Wongnai give.
 import type { Source } from '../content.types.ts'
 import type { Place } from './types.ts'
 import { b, SRC } from './sources.ts'
@@ -15,7 +15,7 @@ const QUIET = b('Keep your voice down and don’t stand in front of people who a
 const LIGHT = b('Light incense and a candle, and offer flowers.', 'จุดธูปเทียน แล้วถวายดอกไม้')
 const BIRTH_YEAR = b('Say Namo three times and the chedi’s prayer if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุถ้าสวดได้ แล้วอธิษฐาน')
 const BASIC_SET = b('Incense, candles and flowers.', 'ธูป เทียน และดอกไม้')
-const hours = (en: string, th: string) => b(`Open about ${en}. Check before you go.`, `เปิดราว ${th} น. เช็กเวลาอีกทีก่อนไป`)
+const hours = (en: string, th: string) => b(`Open about ${en}.`, `เปิดราว ${th} น.`)
 
 const CLASH_STEPS = [
   b('Ask the staff for the clash-year set, and write your name and birth date on the slip.', 'บอกเจ้าหน้าที่ว่ามาแก้ชง แล้วเขียนชื่อกับวันเดือนปีเกิดลงในใบที่ได้มา'),
@@ -42,7 +42,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('8.00 to 17.00', '08:00–17:00'),
+    visitNote: hours('8:00 to 17:00', '08:00–17:00'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุศรีจอมทองวรวิหาร')],
   },
   {
@@ -61,7 +61,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET, b('Satin cloth for the chedi, if you would like to give one.', 'ผ้าแพรถวายพระธาตุ ถ้าอยากถวาย')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6.30 to 19.00', '06:30–19:00'),
+    visitNote: hours('6:30 to 19:00', '06:30–19:00'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุช่อแฮ')],
   },
   {
@@ -80,7 +80,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('7.00 to 18.00', '07:00–18:00'),
+    visitNote: hours('7:00 to 18:00', '07:00–18:00'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุแช่แห้ง')],
   },
   {
@@ -99,7 +99,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [b('Pay respect to Phra Singh in the hall, then go to the chedi.', 'ไหว้พระสิงห์ในวิหารก่อน แล้วค่อยไปที่พระธาตุ'), LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6.00 to 17.00', '06:00–17:00'),
+    visitNote: hours('6:00 to 17:00', '06:00–17:00'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระสิงห์วรมหาวิหาร')],
   },
   {
@@ -118,7 +118,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6.00 to 18.00', '06:00–18:00'),
+    visitNote: hours('6:00 to 18:00', '06:00–18:00'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุหริภุญชัย')],
   },
   {
@@ -137,7 +137,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6.00 to 18.00', '06:00–18:00'),
+    visitNote: hours('6:00 to 18:00', '06:00–18:00'),
     sources: [SRC.wongnaiRelics, KTC, { title: 'Wat Ket Karam', by: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wat_Ket_Karam' }],
   },
   {
@@ -156,7 +156,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('8.00 to 18.00', '08:00–18:00'),
+    visitNote: hours('8:00 to 18:00', '08:00–18:00'),
     sources: [SRC.wongnaiRelics, KTC, wiki('พระธาตุดอยตุง')],
   },
   // Clash years
@@ -176,7 +176,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: CLASH_STEPS,
     offerings: [CLASH_SET],
     etiquette: [TEMPLE_DRESS, CROWDS],
-    visitNote: b('No train stops at the temple: take a taxi from MRT Khlong Bang Phai on the Purple Line. Check the hours before you go.', 'รถไฟฟ้าไม่ถึงวัด ลง MRT คลองบางไผ่ (สายสีม่วง) แล้วต่อแท็กซี่ เช็กเวลาเปิดก่อนไป'),
+    visitNote: b('No train stops at the temple: take a taxi from MRT Khlong Bang Phai on the Purple Line.', 'รถไฟฟ้าไม่ถึงวัด ลง MRT คลองบางไผ่ (สายสีม่วง) แล้วต่อแท็กซี่'),
     sources: [PPTV_CHONG, wiki('วัดบรมราชากาญจนาภิเษกอนุสรณ์')],
   },
   {
@@ -195,7 +195,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: CLASH_STEPS,
     offerings: [CLASH_SET],
     etiquette: [TEMPLE_DRESS, CROWDS],
-    visitNote: b('About five minutes on foot from MRT Sam Yot, exit 3. Check the hours before you go.', 'เดินจาก MRT สามยอด ทางออก 3 ราว 5 นาที เช็กเวลาเปิดก่อนไป'),
+    visitNote: b('About five minutes on foot from MRT Sam Yot, exit 3.', 'เดินจาก MRT สามยอด ทางออก 3 ราว 5 นาที'),
     sources: [PPTV_CHONG, wiki('วัดทิพยวารีวิหาร')],
   },
   {
@@ -214,7 +214,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     howToPray: CLASH_STEPS,
     offerings: [CLASH_SET],
     etiquette: [TEMPLE_DRESS, CROWDS],
-    visitNote: b('It is in Soi Sathu Pradit 19. Check the hours before you go.', 'อยู่ในซอยสาธุประดิษฐ์ 19 เช็กเวลาเปิดก่อนไป'),
+    visitNote: b('It is in Soi Sathu Pradit 19.', 'อยู่ในซอยสาธุประดิษฐ์ 19'),
     sources: [PPTV_CHONG, wiki('วัดโพธิ์แมนคุณาราม')],
   },
 ]

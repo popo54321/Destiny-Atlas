@@ -5,7 +5,11 @@ import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import FestivalsPage from './FestivalsPage.tsx'
-import { dateLabel, festivalsOf, nextFestival } from './list.ts'
+import { dateLabel, festivalsOf, nextFestival, yearAhead } from './list.ts'
+import { festivalEvents } from './calendarFile.ts'
+import { askFestival, clearFestivalAsk, peekFestivalAsk } from './handoff.ts'
+import { toIcs } from '../gooddays/ics.ts'
+import { festivalDates } from '../../sections/festivals/dates.ts'
 import { FESTIVAL_WORDS } from './words.ts'
 import { FESTIVALS } from '../../sections/festivals/data.ts'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
@@ -23,6 +27,7 @@ afterEach(() => {
   box?.remove()
   localStorage.clear()
   clearGoodDaysAsk()
+  clearFestivalAsk()
   went = []
 })
 async function show(lang: 'en' | 'th' = 'en') {
@@ -40,24 +45,64 @@ const click = (text: string) => {
 
 describe('festival list', () => {
   it('puts a year’s festivals in date order', () => {
-    const list = festivalsOf(FESTIVALS, 2026, null)
+    const list = festivalsOf(FESTIVALS, 2026)
     expect(list.length).toBe(FESTIVALS.length)
-    expect(list[0].f.id).toBe('shogatsu')
-    expect(list.at(-1)!.f.id).toBe('omisoka')
+    // 1 January 2026: New Year in Japan, and a monthly evening of Shiva.
+    expect(list.filter((x) => x.date.start.month === 1 && x.date.start.day === 1).map((x) => x.f.id)).toContain('shogatsu')
+    // New Year's Eve is Omisoka in Japan and the start of the Western New Year.
+    expect(list.slice(-2).map((x) => x.f.id)).toEqual(['omisoka', 'western-new-year'])
     const starts = list.map((x) => x.date.start.month * 100 + x.date.start.day)
     expect([...starts].sort((a, b) => a - b)).toEqual(starts)
-    expect(festivalsOf(FESTIVALS, 2026, 'thai').every((x) => x.f.culture === 'thai')).toBe(true)
+    expect(festivalsOf(FESTIVALS, 2026, { culture: 'thai' }).every((x) => x.f.culture === 'thai')).toBe(true)
   })
 
   it('finds the next festival, into next year after the last one', () => {
-    expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 20 }, 'thai')).toEqual({ f: FESTIVALS.find((f) => f.id === 'kathin'), days: 0 })
+    expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 20 }, 'thai')).toMatchObject({ f: { id: 'kathin' }, days: 0 })
     expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 25 }, 'thai')?.f.id).toBe('makha-bucha')
     expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 22 }, 'indian')?.days).toBeGreaterThan(30)
   })
 
+  it('counts to New Year’s Day, not to the shopping day, and still has a festival that began last year', () => {
+    expect(nextFestival(FESTIVALS, { year: 2027, month: 2, day: 2 }, 'chinese')).toMatchObject({ f: { id: 'chinese-new-year' }, days: 4 })
+    expect(nextFestival(FESTIVALS, { year: 2027, month: 1, day: 1 }, 'western')).toMatchObject({ f: { id: 'western-new-year' }, days: 0 })
+  })
+
+  it('shows every festival from today on, each at its next day', () => {
+    const today = { year: 2026, month: 12, day: 22 }
+    const list = yearAhead(FESTIVALS, today)
+    expect(list.length).toBe(FESTIVALS.length)
+    expect(list.every((x) => (x.date.end ?? x.date.start).year >= 2026)).toBe(true)
+    expect(list.find((x) => x.f.id === 'songkran')!.date.start.year).toBe(2027)
+    expect(yearAhead(FESTIVALS, today, { kind: 'monthly' }).map((x) => x.f.id).sort()).toEqual(['ekadashi', 'first-and-fifteenth', 'pradosh', 'sankashti', 'wan-phra'])
+  })
+
   it('writes dates in both languages', () => {
     expect(dateLabel({ start: { year: 2026, month: 4, day: 13 }, end: { year: 2026, month: 4, day: 15 } }, FESTIVAL_WORDS.en)).toBe('Mon 13 April – Wed 15 April')
-    expect(dateLabel({ start: { year: 2026, month: 11, day: 24 } }, FESTIVAL_WORDS.th, true)).toBe('อ. 24 พฤศจิกายน 2026')
+    expect(dateLabel({ start: { year: 2026, month: 11, day: 24 } }, FESTIVAL_WORDS.th, true)).toBe('อ. 24 พฤศจิกายน 2569')
+  })
+})
+
+describe('the calendar file', () => {
+  const f = (id: string) => FESTIVALS.find((x) => x.id === id)!
+  const file = (id: string, year: number, lang: 'en' | 'th') => festivalEvents([{ f: f(id), dates: festivalDates(id, year) }], lang)
+
+  it('writes a whole-day event for each named day, with what to do in the notes', () => {
+    const events = file('chinese-new-year', 2027, 'en')
+    expect(events.map((e) => e.date.day)).toEqual([4, 5, 6])
+    expect(new Set(events.map((e) => e.title)).size).toBe(3)
+    expect(events[0].description).toContain('What to offer')
+    const ics = toIcs(events, 'Festivals')
+    expect(ics).toContain('DTSTART;VALUE=DATE:20270206')
+    // No alarms: reminders are the app's own choice.
+    expect(ics).not.toContain('VALARM')
+  })
+
+  it('marks only the ends of a long festival, and every date of a monthly day', () => {
+    expect(file('vegetarian-festival', 2027, 'en').map((e) => e.title.replace(/^.*(starts|last day)$/, '$1'))).toEqual(['starts', 'last day'])
+    const phra = file('wan-phra', 2027, 'th')
+    expect(phra.length).toBe(festivalDates('wan-phra', 2027).length)
+    expect(new Set(phra.map((e) => e.uid)).size).toBe(phra.length)
+    expect(phra[0].title).toContain('วันพระ')
   })
 })
 
@@ -65,14 +110,15 @@ describe('festivals page', () => {
   it('lists the festivals, filters by tradition and opens one', async () => {
     await show()
     expect(box.textContent).toContain('Festivals and offerings')
-    expect(box.querySelectorAll('.shelf-card').length).toBe(FESTIVALS.length)
+    const open = () => [...box.querySelectorAll('.shelf-card')].filter((c) => !c.closest('.festival-past')).length
+    expect(open()).toBe(FESTIVALS.length)
     // The year and the culture sit behind Adjust (J20); the line beside it says what shows.
-    expect(box.querySelector('.shelf-adjust')!.textContent).toContain(`${FESTIVALS.length} festivals in`)
+    expect(box.querySelector('.shelf-adjust')!.textContent).toContain(`${FESTIVALS.length} festivals and holy days, counting from today`)
     expect(box.querySelector('.festival-year')).toBeNull()
     click('Adjust')
     click('Japanese')
     click('Done')
-    expect(box.querySelectorAll('.shelf-card').length).toBe(FESTIVALS.filter((f) => f.culture === 'japanese').length)
+    expect(open()).toBe(FESTIVALS.filter((f) => f.culture === 'japanese').length)
     expect(box.querySelector('.shelf-adjust')!.textContent).toContain('Japanese')
     click('Obon')
     expect(box.textContent).toContain('What to offer')
@@ -88,17 +134,35 @@ describe('festivals page', () => {
     expect(box.querySelector('.festival-year-now')!.textContent).toBe(String(now + 1))
     click('Done')
     click('Loy Krathong')
-    expect(box.textContent).toContain(`${now + 1}:`)
+    expect(box.textContent).toContain(`November ${now + 1}`)
   })
 
   it('opens Good days with the festival’s purpose and days', async () => {
     await show()
-    click('Diwali')
+    click('Diwali, ')
     click('Open Good days')
     expect(went).toEqual(['gooddays'])
     const ask = peekGoodDaysAsk()!
     expect(['cleaning', 'gold']).toContain(ask.purpose)
     expect(ask.from).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+  })
+
+  it('opens on the festival another page asked for, with an easy way in and a calendar button', async () => {
+    askFestival({ id: 'dano', year: 2027 })
+    await show()
+    expect(peekFestivalAsk()).toBeNull()
+    expect(box.textContent).toContain('9 June 2027')
+    expect(box.textContent).toContain('New to it? Start here')
+    expect([...box.querySelectorAll('button')].some((b) => b.textContent === 'Add to my calendar')).toBe(true)
+  })
+
+  it('narrows to the days that come every month', async () => {
+    await show()
+    click('Adjust')
+    click('Every month')
+    click('Done')
+    expect([...box.querySelectorAll('.shelf-card')].filter((c) => !c.closest('.festival-past')).length).toBe(5)
+    expect(box.querySelector('.festival-past')).toBeNull()
   })
 
   it('reads in Thai', async () => {

@@ -272,14 +272,14 @@ function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, lang, onO
   const verdict = pick(AGREE_WORDS, lang).verdict
   const day = Number(iso.slice(8))
   const starting = fests.filter((f) => f.starts)
-  const label = starting.length ? shortName(starting[0].festival, lang) : trad?.label
+  const label = starting.length ? shortName(starting[0], lang) : trad?.label
   const clash = !!plan?.links.some((l) => l.kind === 'clash')
   const said = [
     dayMonth(iso, lang),
     today ? dw.today : '',
     trad?.full.text ?? '',
     trad?.labelSaid ?? '',
-    ...fests.map((f) => f.festival.names[lang]),
+    ...fests.map((f) => (f.name ?? f.festival.names)[lang]),
     dot ? verdict[dot === 'bad' ? 'avoid' : dot] : '',
     clash ? dw.clashMark : '',
   ].filter(Boolean)
