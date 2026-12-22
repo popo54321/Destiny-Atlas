@@ -11,6 +11,7 @@
 .ns-cell.best { background: #e3f1df; }
 .ns-cell.good { background: #f1f7ec; }
 .ns-cell.bad { background: #f8e1dd; }
+.ns-cell.mild { background: #fbf3d9; }
 .ns-cal .day .ns-star { font-size: 0.75rem; }
 .ns-cal .day .ns-rokuyo { font-size: 0.7rem; color: #6b5d4f; }
 .ns-cal .day.rok-taian { background: #f3f8ef; }

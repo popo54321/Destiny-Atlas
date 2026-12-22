@@ -371,13 +371,13 @@
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-2027-01-09 wd6: Fair score 9.9 (agree 4, against 3)
-  together: mixed (was split) -0.13, 1/5 agree [chinese -1, japanese 1, korean -0.29, thaiIndian -0.86, western 0.48] firm: thai, flyingstars, bazi, bazi, ziwei, bazi, flyingstars
+2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
+  together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -1.11, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
-    travel: mixed (was split) -0.17, 1/5 agree [chinese -0.67, japanese 2, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
     study: mixed (was split) -0.25, 1/5 agree [chinese -1.67, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars, ziwei
     home: avoid -0.66, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -3.5
@@ -654,7 +654,7 @@
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
     love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
-    travel: veryGood 0.58, 3/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian 0, western 1] firm: thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     home: split -0.13, 2/5 agree [chinese 0.33, japanese -1, korean -1, thaiIndian 0, western 1] firm: thai
   [bazi] Fair -1.2 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
@@ -750,7 +750,7 @@
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
+    travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
   [bazi] Fair 0 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
@@ -1456,7 +1456,7 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-25 Fair 19.7
-2027-01-09 Fair 9.9
+2027-01-09 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-01 Fair 9.7
@@ -1833,13 +1833,13 @@
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-2027-01-09 wd6: Fair score 9.9 (agree 4, against 3)
-  together: mixed (was split) -0.13, 1/5 agree [chinese -1, japanese 1, korean -0.29, thaiIndian -0.86, western 0.48] firm: thai, flyingstars, bazi, bazi, ziwei, bazi, flyingstars
+2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
+  together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -1.11, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
-    travel: mixed (was split) -0.17, 1/5 agree [chinese -0.67, japanese 2, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
     study: mixed (was split) -0.25, 1/5 agree [chinese -1.67, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars, ziwei
     home: avoid -0.66, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -3.5 best 00:00–01:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (玉堂), Wood hour helps you)
@@ -2116,7 +2116,7 @@
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
     love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
-    travel: veryGood 0.58, 3/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian 0, western 1] firm: thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     home: split -0.13, 2/5 agree [chinese 0.33, japanese -1, korean -1, thaiIndian 0, western 1] firm: thai
   [bazi] Fair -1.2 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
@@ -2212,7 +2212,7 @@
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
+    travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
   [bazi] Fair 0 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德))
@@ -2918,7 +2918,7 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-25 Fair 19.7
-2027-01-09 Fair 9.9
+2027-01-09 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-01 Fair 9.7
@@ -3296,13 +3296,13 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-2027-01-09 wd6: Fair score 9.9 (agree 4, against 3)
-  together: mixed (was split) -0.13, 1/5 agree [chinese -1, japanese 1, korean -0.29, thaiIndian -0.86, western 0.48] firm: thai, flyingstars, bazi, bazi, ziwei, bazi, flyingstars
+2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
+  together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -1.11, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
-    travel: mixed (was split) -0.17, 1/5 agree [chinese -0.67, japanese 2, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
     study: mixed (was split) -0.25, 1/5 agree [chinese -1.67, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars, ziwei
     home: avoid -0.66, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -3.5
@@ -3579,7 +3579,7 @@
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
     love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
-    travel: veryGood 0.58, 3/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian 0, western 1] firm: thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     home: split -0.13, 2/5 agree [chinese 0.33, japanese -1, korean -1, thaiIndian 0, western 1] firm: thai
   [bazi] Fair -1.2 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
@@ -3675,7 +3675,7 @@
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
+    travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
   [bazi] Fair 0 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
@@ -4381,7 +4381,7 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-25 Fair 19.7
-2027-01-09 Fair 9.9
+2027-01-09 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-01 Fair 9.7
@@ -4758,13 +4758,13 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-2027-01-09 wd6: Fair score 9.9 (agree 4, against 3)
-  together: mixed (was split) -0.13, 1/5 agree [chinese -1, japanese 1, korean -0.29, thaiIndian -0.86, western 0.48] firm: thai, flyingstars, bazi, bazi, ziwei, bazi, flyingstars
+2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
+  together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -1.11, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
-    travel: mixed (was split) -0.17, 1/5 agree [chinese -0.67, japanese 2, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
     study: mixed (was split) -0.25, 1/5 agree [chinese -1.67, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars, ziwei
     home: avoid -0.66, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -3.5 best 00:00–01:00 (ยาม 壬子: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุน้ำช่วยคุณ) · 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุไม้ช่วยคุณ)
@@ -5041,7 +5041,7 @@
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
     love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
-    travel: veryGood 0.58, 3/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian 0, western 1] firm: thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     home: split -0.13, 2/5 agree [chinese 0.33, japanese -1, korean -1, thaiIndian 0, western 1] firm: thai
   [bazi] Fair -1.2 best 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
@@ -5137,7 +5137,7 @@
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
+    travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
   [bazi] Fair 0 best 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
@@ -5843,7 +5843,7 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-25 Fair 19.7
-2027-01-09 Fair 9.9
+2027-01-09 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-01 Fair 9.7

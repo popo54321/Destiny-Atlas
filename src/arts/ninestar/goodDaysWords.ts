@@ -35,7 +35,7 @@ export interface NineStarGdWords {
   moveDirections: (ps: Palace[]) => string
   yearMonthDirections: (ps: Palace[]) => string
   travelDirections: (ps: Palace[]) => string
-  /** Directions good on the day's board but bad on the month's or the year's: for a day trip only. */
+  /** Directions good on the day's board but with a bad mark on the month's or the year's: for a day trip only. */
   travelDayOnly: (ds: DayOnly[]) => string
   /** The 六曜's good hours in words; undefined for 仏滅, which has none. */
   rokuyoTime: Record<Rokuyo, string | undefined>
@@ -59,7 +59,7 @@ const dirs = (ps: Palace[]) => ps.map((p) => PALACE_EN[p]).join(', ')
 const CHOKU_EN: Record<Choku, string> = { 建: 'Build', 除: 'Clear out', 満: 'Full', 平: 'Level', 定: 'Settle', 執: 'Hold', 破: 'Break', 危: 'Danger', 成: 'Complete', 収: 'Take in', 開: 'Open', 閉: 'Shut' }
 const chokuTerm = (c: Choku) => `十二直 ${c} ${CHOKU_EN[c]}`
 const chokuText = (good: boolean, move: boolean) => (good ? `The old almanac calls this a good day to ${move ? 'move house' : 'build or repair'}.` : `The old almanac says not to ${move ? 'move house' : 'build or repair'} today.`)
-const dayOnly = (ds: DayOnly[]) => ds.map((d) => `${PALACE_EN[d.p]} (bad for you ${d.month && d.year ? 'this month and this year' : d.month ? 'this month' : 'this year'})`).join(', ')
+const dayOnly = (ds: DayOnly[]) => ds.map((d) => `${PALACE_EN[d.p]} (not good for you ${d.month && d.year ? 'this month and this year' : d.month ? 'this month' : 'this year'})`).join(', ')
 const DAY_ONLY = (ds: DayOnly[]) => `For a day trip only: ${dayOnly(ds)}. ${ds.length > 1 ? 'These directions are' : 'This direction is'} lucky today, but do not stay the night there.`
 
 export const NINESTAR_GD_EN: NineStarGdWords = {

@@ -126,13 +126,14 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
           {solar.map((p) => {
             const best = p.dirs.filter((d) => d.status === 'best').map((d) => w.palace[d.palace])
             const bad = p.dirs.filter((d) => d.status === 'bad').map((d) => w.palace[d.palace])
+            const mild = p.dirs.filter((d) => d.status === 'mild').map((d) => w.palace[d.palace])
             return (
               <div key={`${p.solarYear}-${p.solarMonth}`} className="ns-month">
                 <Board board={p.board} title={th ? `เดือน ${p.branch} ${STARS[p.center].ja} อยู่กลาง` : `${p.branch} month, ${STARS[p.center].ja} centre`} mine={me.chart.honmei} dirs={p.dirs} />
                 <p className="small">
                   {th
-                    ? `ดาวของคุณอยู่ช่อง${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text} ทิศดีที่สุด: ${best.length ? w.list(best) : 'ไม่มี'} ควรเลี่ยง: ${w.list(bad)}`
-                    : `Your star is in the ${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text}. Best directions: ${best.join(', ') || 'none'}. Avoid: ${bad.join(', ')}.`}
+                    ? `ดาวของคุณอยู่ช่อง${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text} ทิศดีที่สุด: ${best.length ? w.list(best) : 'ไม่มี'} ควรเลี่ยง: ${w.list(bad)}${mild.length ? ` ไม่ค่อยดี: ${w.list(mild)}` : ''}`
+                    : `Your star is in the ${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text}. Best directions: ${best.join(', ') || 'none'}. Avoid: ${bad.join(', ')}.${mild.length ? ` Not so good: ${mild.join(', ')}.` : ''}`}
                 </p>
               </div>
             )

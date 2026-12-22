@@ -22,6 +22,8 @@ export interface PlainNineStarView {
   you: string
   good: string
   avoid: string
+  /** The lighter bad marks: better to pick another, though teachers differ. */
+  mild: string
   noGood: string
   /** Why a direction is bad, keyed by the term at the start of the reason. */
   why: Record<string, string>
@@ -46,15 +48,16 @@ const EN: PlainNineStarView = {
   day: ['Your daily habits', 'birth-day star 日命星'],
   tilt: ['What drives you underneath', 'tilt palace 傾斜宮'],
   boards:
-    'Each square below is a direction, with south at the top as on Japanese charts. The number in a square is the star sitting in that direction. Your own number has a gold outline. On the boards for this year and this month, green squares are good directions for trips or a move, and red squares are directions to avoid.',
+    'Each square below is a direction, with south at the top as on Japanese charts. The number in a square is the star sitting in that direction. Your own number has a gold outline. On the boards for this year and this month, green squares are good directions for trips or a move, red squares are directions to avoid, and yellow squares are not so good: some teachers avoid them and some don’t.',
   birthYear: (y) => `The year you were born (${yearIn(y, 'en')})`,
   birthMonth: 'The month you were born',
   thisYear: (y) => `This year (from 4 February ${yearIn(y, 'en')})`,
   thisMonth: 'This month',
-  status: { best: 'best', good: 'good', bad: 'avoid', neutral: '' },
+  status: { best: 'best', good: 'good', bad: 'avoid', mild: 'not so good', neutral: '' },
   you: 'you',
   good: 'Good directions',
   avoid: 'Avoid',
+  mild: 'Not so good, pick another if you can (teachers differ)',
   noGood: 'none',
   why: {
     五黄殺: 'the worst direction',
@@ -63,6 +66,10 @@ const EN: PlainNineStarView = {
     本命的殺: 'plans go off target',
     歳破: 'clashes with the year',
     月破: 'clashes with the month',
+    日破: 'clashes with the day',
+    月命殺: 'your birth-month star is there',
+    月命的殺: 'opposite your birth-month star',
+    定位対冲: 'the star there is opposite its own home',
   },
   cycle: {
     title: ['Your nine-year round', '九星 nine-year cycle, 運気'],
@@ -84,15 +91,16 @@ const TH: PlainNineStarView = {
   day: ['นิสัยในชีวิตประจำวัน', 'ดาววันเกิด 日命星'],
   tilt: ['นิสัยข้างในที่คนไม่ค่อยเห็น', 'วังเอียง 傾斜宮'],
   boards:
-    'แต่ละช่องด้านล่างคือทิศ ทิศใต้อยู่ด้านบนเหมือนผังของญี่ปุ่น เลขในช่องคือดาวที่อยู่ทิศนั้น เลขของคุณมีกรอบสีทอง ในผังปีนี้และเดือนนี้ ช่องสีเขียวคือทิศที่ดีสำหรับเดินทางหรือย้ายบ้าน ช่องสีแดงคือทิศที่ควรเลี่ยง',
+    'แต่ละช่องด้านล่างคือทิศ ทิศใต้อยู่ด้านบนเหมือนผังของญี่ปุ่น เลขในช่องคือดาวที่อยู่ทิศนั้น เลขของคุณมีกรอบสีทอง ในผังปีนี้และเดือนนี้ ช่องสีเขียวคือทิศที่ดีสำหรับเดินทางหรือย้ายบ้าน ช่องสีแดงคือทิศที่ควรเลี่ยง ช่องสีเหลืองคือทิศที่ไม่ค่อยดี ครูบางคนเลี่ยง บางคนไม่ถือ',
   birthYear: (y) => `ปีที่คุณเกิด (${thaiYear(y)})`,
   birthMonth: 'เดือนที่คุณเกิด',
   thisYear: (y) => `ปีนี้ (ตั้งแต่ 4 กุมภาพันธ์ ${thaiYear(y)})`,
   thisMonth: 'เดือนนี้',
-  status: { best: 'ดีมาก', good: 'ดี', bad: 'เลี่ยง', neutral: '' },
+  status: { best: 'ดีมาก', good: 'ดี', bad: 'เลี่ยง', mild: 'ไม่ค่อยดี', neutral: '' },
   you: 'คุณ',
   good: 'ทิศที่ดี',
   avoid: 'ควรเลี่ยง',
+  mild: 'ไม่ค่อยดี ถ้าเลือกได้ไปทางอื่นดีกว่า (ครูแต่ละคนเห็นไม่ตรงกัน)',
   noGood: 'ไม่มี',
   why: {
     五黄殺: 'ทิศที่ต้องระวังที่สุด',
@@ -101,6 +109,10 @@ const TH: PlainNineStarView = {
     本命的殺: 'แผนอาจไม่เป็นไปตามคิด',
     歳破: 'ชงกับปี',
     月破: 'ชงกับเดือน',
+    日破: 'ชงกับวัน',
+    月命殺: 'ดาวเดือนเกิดของคุณอยู่ทิศนี้',
+    月命的殺: 'ตรงข้ามดาวเดือนเกิดของคุณ',
+    定位対冲: 'ดาวในทิศนี้อยู่ตรงข้ามบ้านของตัวเอง',
   },
   cycle: {
     title: ['รอบเก้าปีของคุณ', '九星 รอบเก้าปี 運気'],

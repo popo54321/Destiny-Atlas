@@ -35,7 +35,7 @@ export default function Board({ board, title, mine, dirs, plain, lang }: { board
               </div>
             )
           const word = s === mine ? pv.you : d ? pv.status[d.status] : ''
-          const why = d?.status === 'bad' ? plainWhy(d, pv).join(', ') : ''
+          const why = d?.status === 'bad' || d?.status === 'mild' ? plainWhy(d, pv).join(', ') : ''
           return (
             <div key={p} className={cls} title={`${p === 'C' ? '' : `${w.palace[p]}: `}${s} ${w.starEn[s]}${why ? ` (${why})` : ''}`}>
               <span className="ns-dir">{p === 'C' ? '' : w.palace[p]}</span>

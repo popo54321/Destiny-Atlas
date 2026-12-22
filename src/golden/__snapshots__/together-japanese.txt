@@ -19,7 +19,7 @@
         },
         {
           "label": "Good directions for moves and travel in 2026",
-          "value": "North-west, south-west and east"
+          "value": "North-west and south-west"
         }
       ],
       "headline": "You are principled, proud and hard-working, and this year is a quiet, low-energy time for you.",
@@ -62,7 +62,7 @@
         },
         {
           "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
-          "value": "ทิศตะวันตกเฉียงเหนือ ทิศตะวันตกเฉียงใต้ และทิศตะวันออก"
+          "value": "ทิศตะวันตกเฉียงเหนือและทิศตะวันตกเฉียงใต้"
         }
       ],
       "headline": "คุณเป็นคนมีหลักการ ภูมิใจในตัวเอง และทำงานหนัก ปีนี้เป็นช่วงเงียบและแรงน้อยของคุณ",
@@ -105,7 +105,7 @@
         },
         {
           "label": "Good directions for moves and travel in 2026",
-          "value": "West and south-east"
+          "value": "None this year; stay close to home for big moves"
         }
       ],
       "headline": "You are gentle, sociable and easy to like, and this year is a time of change for you.",
@@ -121,8 +121,8 @@
       "title": "Your element in Nine Star Ki and in Bazi"
     },
     {
-      "kind": "agree",
-      "text": "Nine Star Ki’s good directions for travel and moves this year include the west. Chinese feng shui counts this as good for you too, so a trip or a move that way has both arts on its side.",
+      "kind": "note",
+      "text": "Nine Star Ki’s good directions this year are not the same as your feng shui directions. Use Nine Star Ki’s for travel and moves this year, and the feng shui ones for the way you face and sleep, all your life.",
       "title": "Good directions in 2026"
     }
   ]
@@ -148,7 +148,7 @@
         },
         {
           "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
-          "value": "ทิศตะวันตกและทิศตะวันออกเฉียงใต้"
+          "value": "ปีนี้ไม่มี ถ้าจะย้ายบ้านให้ย้ายใกล้ๆ ไว้ก่อน"
         }
       ],
       "headline": "คุณเป็นคนอ่อนโยน เข้าสังคมเก่ง และคนชอบได้ง่าย ปีนี้เป็นช่วงเปลี่ยนแปลงของคุณ",
@@ -164,8 +164,8 @@
       "title": "ธาตุของคุณในเก้าดาวและในดวงจีน"
     },
     {
-      "kind": "agree",
-      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตก ฮวงจุ้ยจีนก็นับว่าเป็นทิศดีของคุณ เดินทางหรือย้ายไปทางนั้นจึงดีทั้งสองศาสตร์",
+      "kind": "note",
+      "text": "ทิศดีของเก้าดาวปีนี้ไม่ตรงกับทิศดีของคุณในฮวงจุ้ยจีน เดินทางและย้ายบ้านปีนี้ให้ใช้ทิศของเก้าดาว ส่วนทางที่หันหน้าและหันหัวเตียงให้ใช้ทิศของฮวงจุ้ย ซึ่งใช้ได้ตลอดชีวิต",
       "title": "ทิศดีของปีนี้"
     }
   ]
@@ -191,7 +191,7 @@
         },
         {
           "label": "Good directions for moves and travel in 2026",
-          "value": "West, north-east and east"
+          "value": "North-east and east"
         }
       ],
       "headline": "You are bright, passionate and artistic, and this year is a time of growth and connection for you.",
@@ -234,7 +234,7 @@
         },
         {
           "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
-          "value": "ทิศตะวันตก ทิศตะวันออกเฉียงเหนือ และทิศตะวันออก"
+          "value": "ทิศตะวันออกเฉียงเหนือและทิศตะวันออก"
         }
       ],
       "headline": "คุณเป็นคนสดใส มีไฟ และมีหัวศิลปะ ปีนี้เป็นช่วงเติบโตและได้รู้จักคนของคุณ",

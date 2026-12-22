@@ -10,7 +10,7 @@
 // こよみのページ (koyomi8.com/sub/rekicyuu.html), whose tables for 2025, 2026 and 2027 the tests match.
 import { STEMS, BRANCHES } from '../../core/ganzhi/index.ts'
 import { UTC9, dayNumber, sexagenaryDay } from '../../core/lunisolar/index.ts'
-import { dayStar, type Star } from '../../core/luoshu/index.ts'
+import { japaneseDayStar, type Star } from '../../core/luoshu/index.ts'
 import { daysInMonth, type YMD } from '../../core/time/index.ts'
 
 export const ROKUYO = ['大安', '赤口', '先勝', '友引', '先負', '仏滅'] as const
@@ -100,7 +100,7 @@ export function dayInfo(d: YMD): DayInfo {
   if (doyo(d.year).some((x) => n >= x.start && n < x.end && !x.off.includes(br))) spells.push('土用')
   return {
     date: d,
-    star: dayStar(d),
+    star: japaneseDayStar(d),
     rokuyo: ROKUYO[(lm + ld) % 6],
     ganzhi: gz,
     monthBranch: mb,

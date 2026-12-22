@@ -134,11 +134,13 @@ describe('Japanese', () => {
     expect(r.best).toMatch(/^any time, but around noon/)
   })
   it('names a direction for a day trip only when the month or the year is against it', () => {
-    // 29 April 2027 for a 1994-04-15 birth: west is 五黄殺, east 暗剣殺 and north-west 月破 that month.
+    // 29 April 2027 for a 1994-04-15 birth: west is 五黄殺 and north-west 月破 that month.
+    // East (暗剣殺 that month) is not lucky on the day board either: 七赤 sits opposite its home (定位対冲).
     const r = day('ninestar', '2027-04-29', 'travel')
     expect(r.reasons.find((x) => x.startsWith('Lucky directions'))).toBe('Lucky directions to travel towards today: south-east.')
     const w = r.warnings.find((x) => x.startsWith('For a day trip only'))!
-    for (const d of ['west', 'east', 'north-west']) expect(w).toContain(`${d} (bad for you this month`)
+    for (const d of ['west', 'north-west']) expect(w).toContain(`${d} (not good for you this month`)
+    expect(w).not.toMatch(/: east|, east/)
     expect(r.best).toContain('south-east')
     expect(r.best).not.toContain('west')
     expect(day('ninestar', '2027-04-29', 'emigrate').warnings.join()).not.toContain('day trip')
