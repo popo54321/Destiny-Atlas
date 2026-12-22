@@ -8,13 +8,13 @@ export interface LensWords {
   panelHelp: string
   everything: string
   everythingNote: string
-  /** Beside a mix such as Thai + Chinese. */
-  mixNote: string
+  /** A mix of three or more on the header button: the first name and how many more. */
+  andMore: (first: string, more: number) => string
   /** The heading over one family's cultures. */
   family: (name: string) => string
   /** The button that picks a whole family. */
   allOfFamily: (name: string) => string
-  /** The line under a culture with more than one art: pick just one of them. */
+  /** The line under the cultures with more than one art: tick single arts. */
   orOneArt: string
   combine: string
   combineHelp: string

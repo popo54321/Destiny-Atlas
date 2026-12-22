@@ -699,7 +699,7 @@ The section `names` (ชื่อมงคล เบอร์มงคล ทะ
 
 Po asked for a simpler phone app (ROADMAP "Redesign for phones and computers"). The header has a "What to see" button (`src/shared/lens/LensSwitch.tsx`), and every page shows only what it holds.
 
-- **The choice** (`src/shared/lens/lens.ts`, saved under `bazi.lens.v1`) is one of: `all`, a family (`family:east`), a culture (`culture:thai`) or one art (`art:bazi`). `lensArts` gives its arts. `useLens()` gives the arts, `has(art)` and `combined`.
+- **The choice** (`src/shared/lens/lens.ts`, saved under `bazi.lens.v1`) is one of: `all`, a family (`family:east`), a culture (`culture:thai`), one art (`art:bazi`) or, since J49, any mix of cultures and single arts in the order they were ticked (`mix:thai+western+art.bazi`; `art.` marks an art, because "western" is both). `toggled(lens, tap)` works out the choice after a tap in the panel, and `lensOf(arts)` gives a set of arts its simplest name, so a mix that adds up to a family or to everything is saved as that. `wholeCultures` gives the cultures chosen with all their arts. `lensArts` gives its arts. `useLens()` gives the arts, `has(art)` and `combined`.
 - **Combine the arts** is a switch in the same panel, off by default, shown only when the choice holds more than one art. The combined verdict ("4 of 6 traditions agree", the agree rows, the split notes, the tradition picker) shows only when it is on. With one art, that art's own answer shows. With several arts and the switch off, the page says each art answers on its own and offers to combine (`EachOnItsOwn`).
 - **First launch:** English readers are asked which tradition they follow (`LensWelcome`, above every page until answered). Thai readers start on Thai and are not asked.
 - **Numerology** belongs to Western. On the Readings page a Thai choice also shows it, as it reads the Thai way too (`CULTURE_EXTRA`). Everywhere else Thai is one art, so Thai readers get one answer on Today, Year ahead and Compatibility.
@@ -976,7 +976,7 @@ A 10-year export with every art and Good days used to run in the page, one step 
 - Stones: `src/sections/charms/traditions.ts`. A stone has a tradition only when its own entry or sources say so. There are no Japanese or Korean stones, so those choices show all.
 - Places: `src/sections/pray/traditions.ts`, from the kind of place and the country, plus seven named exceptions. Everything in Thailand is Thai except the Shinto shrine. A place that fits none of the six traditions shows only under "All". A new temple that holds another tradition's god needs a line in `ALSO`.
 
-**Thai + Chinese.** `MIXES` in `lens.ts`, saved as `mix:thai-chinese`. `lensFamily` is null for a mix; use `lensCultures`.
+**Mixes.** Any cultures and arts can be mixed since J49 ("What to see"). `lensFamily` is null when a mix crosses families; use `lensCultures`. The old saved value `mix:thai-chinese` is read as `mix:thai+chinese`. The header button shortens a mix of three or more to "Thai + 2 more" (`shortLensLabel`); everywhere else uses the full name. Settings keeps its place while the person ticks (`mainKey` in `App.tsx`).
 
 **Birth details not filled in.** `isUnfilled(person)` in `people.ts`: the form still equals `DEFAULT_FORM`. Such a person has no chart, so `usePerson()` is null and pages show their general or "enter birth details" state. Someone really born then presses "They are right as they are", saved as `confirmed` on the person.
 
