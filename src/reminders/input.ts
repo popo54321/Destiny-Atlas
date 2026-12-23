@@ -2,14 +2,14 @@
 // person is the one marked "me", or else the one chosen in the header.
 import { getTradition } from '../shared/tradition.ts'
 import type { ArtId } from '../arts/ids.ts'
-import { chosenArts, loadArt, pageChoice } from '../pages/gooddays/choices.ts'
+import { chosenArts, loadArt, pageChoice } from '../calendar/gooddays/choices.ts'
 import { getLensState, lensArts, lensCultures, lensView, shownOrigins, type LensState } from '../shared/lens/lens.ts'
 import { getLang } from '../i18n/lang.ts'
 import { activePerson, getPeople, type Person } from '../people/people.ts'
 import { personFor } from '../people/usePerson.ts'
 import type { PlanInput } from './plan.ts'
 import { getReminders } from './settings.ts'
-import { VOWS } from './vows.ts'
+import { vowDays } from './vows.ts'
 
 export function reminderPerson(s = getPeople()): Person {
   return s.people.find((p) => p.id === s.meId) ?? activePerson(s)
@@ -39,6 +39,6 @@ export function planInput(): PlanInput {
     cultures: settings.followed ? shownOrigins(lens) : lensCultures(lens),
     own: getTradition(),
     lang: getLang(),
-    vows: VOWS?.(p.id) ?? [],
+    vows: vowDays(p.id),
   }
 }

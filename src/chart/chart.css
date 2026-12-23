@@ -7,7 +7,6 @@
 .chart-form .place { flex: 1; min-width: min(260px, 100%); position: relative; }
 .chart-form .place label { margin-bottom: 0.3rem; }
 button.link { border: 0; background: none; padding: 0; text-align: start; color: var(--accent); text-decoration: underline; }
-.error { border-color: var(--fire); color: var(--fire); }
 
 .pillars { display: grid; gap: 0; border-top: 2px solid var(--accent); border-bottom: 2px solid var(--accent); }
 .pillars > div { padding: 0.45rem 0.4rem; border-bottom: 1px solid var(--border); text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
@@ -81,14 +80,41 @@ tr.this-year { background: color-mix(in srgb, var(--accent) 7%, transparent); }
 .explain p { margin: 0.35rem 0; }
 .plain-period { margin: 0.3rem 0 0.6rem; }
 .luck-years td { vertical-align: top; }
-details.tech { margin-top: 0.25rem; color: var(--muted); }
-details.tech summary { cursor: pointer; color: var(--accent); font-size: 0.85em; }
 .pillars .term { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 400; font-family: inherit; }
 .pillars .god b, .pillars .dm-tag b { font-weight: 600; }
 /* The art's own term after the plain words on the birth form (ROADMAP 8e). */
 .form-term { display: block; font-weight: 400; }
-.form-intro { margin: 0; }
 
 /* The line under the birth details that says each art's time is worked out for you. */
 .time-auto { display: grid; gap: 0.3rem; }
 .time-auto p, .time-auto ul { margin: 0.2rem 0; }
+
+/* Shared by the arts' chart cards: the picture beside its text, the table of planets, and good and bad words. */
+.western-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
+.western-side { flex: 1 1 14rem; }
+.western-side h2 { margin-top: 0; }
+.planet-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.95rem; }
+.planet-table th, .planet-table td { text-align: left; padding: 0.25rem 0.4rem; border-bottom: 1px solid var(--border); }
+.good-text { color: var(--wood); }
+.bad-text { color: var(--fire); }
+.now-hour { outline: 2px solid var(--accent); border-radius: 4px; }
+/* Plain words first, the term after in small grey type (Thai, Vedic and Western chart cards). */
+.plain-term { display: block; font-weight: 400; }
+.western-chart .table-wrap, .thai-chart .table-wrap { overflow-x: auto; }
+.planet-table th { font-size: 0.85rem; vertical-align: bottom; }
+.planet-table td { vertical-align: top; }
+details.tech { margin-top: 0.25rem; color: var(--muted); }
+details.tech summary { cursor: pointer; color: var(--accent); font-size: 0.85em; }
+[data-art='thai'] .reading-section h3 .native, [data-art='vedic'] .reading-section h3 .native, [data-art='western'] .reading-section h3 .native { margin-left: 0.4rem; }
+.thai-planets, .vd-table { font-size: 0.88rem; }
+.thai-planets th, .thai-planets td, .vd-table th, .vd-table td { padding: 0.25rem 0.25rem; }
+/* On a phone the chart tables turn into one small card per planet: the planet on top, the rest in two columns, each with its heading. */
+@media (max-width: 560px) {
+  .planet-table.stack thead { display: none; }
+  .planet-table.stack, .planet-table.stack tbody { display: block; }
+  .planet-table.stack tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.15rem 0.6rem; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+  .planet-table.stack td { border: 0; padding: 0; }
+  .planet-table.stack td:first-child { grid-column: 1 / -1; }
+  .planet-table.stack td.empty { display: none; }
+  .planet-table.stack td[data-label]::before { content: attr(data-label); display: block; font-size: 0.75rem; color: var(--muted); }
+}

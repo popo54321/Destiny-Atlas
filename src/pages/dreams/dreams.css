@@ -1,6 +1,5 @@
 /* Dream meanings: the lucky numbers, the folded notes and the care line. */
 .dream-filters { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
-.dreams-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .dream-numbers { margin-top: 0.6rem; padding: 0.5rem 0.7rem; border-radius: 10px; background: var(--moo-gold-soft); }
 .dream-numbers h4 { margin: 0 0 0.3rem; }
 .dream-numbers p { margin: 0.3rem 0 0; }

@@ -48,6 +48,11 @@ describe('a birth', () => {
     expect(birthMoonDay(born('1990-08-12', '19:30'))).toMatchObject({ day: 21, other: null, afterSunset: true })
     expect(birthMoonDay(born('1990-08-13', '02:00'))).toMatchObject({ day: 21, other: null, afterSunset: false })
   })
+  it('keeps to the birth place’s own date in Samoa, across the date line', () => {
+    const apia = { timeZone: 'Pacific/Apia', latitude: -13.83, longitude: -171.77 }
+    expect(birthMoonDay(born('2020-06-10', '12:00', apia))).toMatchObject({ day: moonDay(d('2020-06-10')), afterSunset: false })
+    expect(birthMoonDay(born('2020-06-10', '21:00', apia))).toMatchObject({ day: moonDay(d('2020-06-11')), afterSunset: true })
+  })
   it('names both numbers when the time is unknown', () => {
     expect(birthMoonDay(born('1990-08-12'))).toMatchObject({ day: 20, other: 21, otherIsLater: true })
   })

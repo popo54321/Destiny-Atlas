@@ -29,7 +29,7 @@
 .agree-rows { margin: 0.8rem 0; }
 .agree-rows h4 { margin: 0.2rem 0; }
 .agree-rows > ul { list-style: none; margin: 0.3rem 0; padding: 0; }
-.agree-row { border: 1px solid var(--line, #d9cfbf); border-left-width: 5px; border-radius: 0.4rem; margin: 0.3rem 0; background: var(--card); min-width: 0; }
+.agree-row { border: 1px solid #d9cfbf; border-left-width: 5px; border-radius: 0.4rem; margin: 0.3rem 0; background: var(--card); min-width: 0; }
 .agree-row.v-veryGood, .agree-row.v-good { border-left-color: var(--wood); }
 .agree-row.v-avoid { border-left-color: var(--fire); }
 .agree-row.v-mixed, .agree-row.v-none { border-left-color: color-mix(in srgb, var(--gold) 45%, var(--card)); }

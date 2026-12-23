@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { bestStretch, fold, goodStretches, icsText, toIcs, zonedTime } from './ics.ts'
+import { fold, icsText, toIcs, zonedTime } from '../../calendar/ics.ts'
+import { bestStretch, goodStretches } from './stretches.ts'
 import { dayEvents, todayEvents } from './calendarFile.ts'
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import type { ArtDay, TimeSlot } from '../../calendar/gooddays/types.ts'

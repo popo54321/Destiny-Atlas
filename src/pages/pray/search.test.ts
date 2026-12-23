@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { DEITY_IDS, PLACE_DEITIES, deitiesOf, type DeityId } from '../../sections/pray/deities.ts'
 import { PLACES } from '../../sections/pray/data.ts'
-import { MORE } from '../../sections/pray/more.ts'
 import { thanksOf } from '../../sections/pray/thanks.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { Place } from '../../sections/pray/types.ts'
@@ -70,10 +69,10 @@ describe('the search of Places to pray', () => {
   })
 })
 
-describe('the fuller entries', () => {
-  it('points only at places that exist, and gives every god at least one place', () => {
+describe('the places', () => {
+  it('gives gods only to places that exist, and every god at least one place', () => {
     const known = new Set(PLACES.map((p) => p.id))
-    expect([...Object.keys(MORE), ...Object.keys(PLACE_DEITIES)].filter((id) => !known.has(id))).toEqual([])
+    expect(Object.keys(PLACE_DEITIES).filter((id) => !known.has(id))).toEqual([])
     for (const id of DEITY_IDS) expect(PLACES.some((p) => deitiesOf(p.id).includes(id)), id).toBe(true)
   })
 

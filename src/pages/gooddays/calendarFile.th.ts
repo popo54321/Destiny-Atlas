@@ -6,8 +6,8 @@ import type { PairDay, Stretch } from '../../calendar/gooddays/pair.ts'
 import { splitTerm } from '../../calendar/gooddays/term.ts'
 import { type ArtDay, type Grade, type Place, type YMD } from '../../calendar/gooddays/types.ts'
 import { longDate } from '../../i18n/dates.ts'
-import { artName, gradeWord } from './choices.ts'
-import { hhmmWrap } from './ics.ts'
+import { artName, gradeWord } from '../../calendar/gooddays/choices.ts'
+import { hhmmWrap } from './stretches.ts'
 import { TH } from './words.th.ts'
 
 interface About {

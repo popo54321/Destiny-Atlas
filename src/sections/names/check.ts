@@ -6,13 +6,13 @@
 // down to one digit (oneDigit.ts holds their meanings). The numerology reading's "Check a
 // number" uses the same functions through src/shared/numbers, so both give the same answer.
 import * as S from 'suriyayatra'
-import { addDigits, birthPlanet, pairKey, pairsOf, phoneCheck, plateCheck, PLANET_LETTERS, toArabic } from '../../arts/numerology/thaiNumbers.ts'
+import { addDigits, pairKey, pairsOf, phoneCheck, plateCheck, PLANET_LETTERS, toArabic } from '../../arts/numerology/thaiNumbers.ts'
 import { THAI_PAIR, THAI_TOTAL, VERDICT_EN, type ThaiMeaning, type Verdict } from '../../arts/numerology/thaiTexts.ts'
 import { BANK, HOUSE } from './oneDigit.ts'
 import { THAI_PAIR_TH, THAI_TOTAL_TH, VERDICT_TH } from '../../arts/numerology/thaiTexts.th.ts'
 
 export type { ThaiMeaning, Verdict }
-export { birthPlanet, pairKey }
+export { pairKey }
 
 /** The 1–100 meanings, the pair and one-digit meanings and the grade words of Thai เลขศาสตร์, in each language. */
 export const MEANINGS = {
@@ -20,23 +20,20 @@ export const MEANINGS = {
   th: { total: THAI_TOTAL_TH, pair: THAI_PAIR_TH, verdict: VERDICT_TH, house: HOUSE.th, bank: BANK.th },
 }
 
-export type Place = S.TaksaPlace
+type Place = S.TaksaPlace
 export type DayPlanet = S.DayPlanet
 
 /** The birth days in the order of the week: Wednesday night (ราหู, 8) after Wednesday. */
 export const BIRTH_DAYS: readonly DayPlanet[] = [1, 2, 3, 4, 8, 5, 6, 7]
 
-/** The eight places, in ทักษา order. */
-export const PLACES: readonly Place[] = S.TAKSA_PLACES
-
 /** The three best places: power, luck and support. */
-export const BEST_PLACES: readonly Place[] = ['เดช', 'ศรี', 'มนตรี']
+const BEST_PLACES: readonly Place[] = ['เดช', 'ศรี', 'มนตรี']
 
 /** The planet in each place for a birth day. */
-export const placesFor = (birth: DayPlanet): Record<Place, DayPlanet> => S.taksa(birth)
+const placesFor = (birth: DayPlanet): Record<Place, DayPlanet> => S.taksa(birth)
 
 /** The digit of a place for a birth day: the Thai planet numbers are the digits 1 to 8. */
-export const digitOf = (birth: DayPlanet, place: Place): number => placesFor(birth)[place]
+const digitOf = (birth: DayPlanet, place: Place): number => placesFor(birth)[place]
 
 /** The bad-luck digit (เลขกาลกิณี) for a birth day: Sunday 6, Monday 1, Tuesday 2 and so on. */
 export const kalakiniDigit = (birth: DayPlanet): number => digitOf(birth, 'กาลกิณี')
@@ -96,7 +93,7 @@ const digitVerdict = (k: DigitCheck): Verdict => (k.where === 'last' ? 'bad' : k
 
 // ---------- A phone number ----------
 
-export interface PairRead {
+interface PairRead {
   pair: string
   v: Verdict
 }

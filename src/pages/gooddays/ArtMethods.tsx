@@ -1,7 +1,7 @@
 import type { ArtId } from '../../arts/types.ts'
 import { type Lang, pick } from '../../i18n/lang.ts'
 import { artMethod, artPlain } from './artWords.ts'
-import { artInGroup } from './choices.ts'
+import { artInGroup } from '../../calendar/gooddays/choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
 /** The plain words for the chosen arts, with each art's own terms under a Details toggle. */

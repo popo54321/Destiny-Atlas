@@ -21,7 +21,7 @@ import GoodDaysView from './GoodDaysView.tsx'
 import MatchPage from '../match/MatchPage.tsx'
 import { askGoodDays, clearGoodDaysAsk } from './handoff.ts'
 import { dayEvents, fileName, pairEvents } from './calendarFile.ts'
-import { toIcs } from './ics.ts'
+import { toIcs } from '../../calendar/ics.ts'
 
 const mem = new Map<string, string>()
 beforeAll(() => {

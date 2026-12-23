@@ -1,6 +1,7 @@
 /* The small arts on the Readings and Year ahead pages (J44, J45). */
 .small-art { display: grid; gap: 0.6rem; min-width: 0; }
 .small-art > * { margin: 0; min-width: 0; }
+.small-art > .pic-open { margin-top: 0.7rem; }
 .small-art h4 { margin: 0.4rem 0 0; }
 .small-head { font-family: var(--display); font-size: 1.4rem; font-weight: 500; color: var(--heading); }
 .small-art ul.seven-lines, .small-art ol.seven-lines { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }

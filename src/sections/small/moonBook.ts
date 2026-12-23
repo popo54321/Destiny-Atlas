@@ -5,9 +5,10 @@
 // way of counting put right for today's calendar. The sum follows H. Fukś (2026, arXiv 2601.00474). It
 // can be a day or two from the Moon in the sky and is usually behind the Thai and Chinese dates, so
 // no other page may use it.
-import { moonPhase, sunTimes } from '../../astro/ephemeris.ts'
+import { moonPhase } from '../../astro/ephemeris.ts'
 import { localToUtc } from '../../chart/engine/time.ts'
 import { addDays, HOUR_MS, type YMD } from '../../core/time/date.ts'
+import { sunset } from './sunset.ts'
 
 const BEFORE = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334]
 const mod = (a: number, n: number) => ((a % n) + n) % n
@@ -43,16 +44,6 @@ export interface MoonBirth {
   timeZone: string
   latitude?: number
   longitude?: number
-}
-
-/** The sunset of a date at the birth place. With no place, or no sunset within 18 hours of noon, 18:00 by the clock. */
-function sunset(b: MoonBirth, date: YMD): number {
-  if (b.latitude !== undefined && b.longitude !== undefined) {
-    const noon = Date.UTC(date.year, date.month - 1, date.day, 12) - (b.longitude / 15) * HOUR_MS
-    const set = sunTimes(new Date(noon), b.latitude, b.longitude).set?.getTime()
-    if (set !== undefined && set - noon <= 18 * HOUR_MS) return set
-  }
-  return localToUtc({ ...date, hour: 18, minute: 0 }, b.timeZone)
 }
 
 const NEAR_SUNSET = HOUR_MS / 4

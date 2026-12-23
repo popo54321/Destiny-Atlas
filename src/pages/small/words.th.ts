@@ -1,4 +1,5 @@
 // The Thai words of the small arts on the Readings page (ROADMAP J44). The English is in words.ts.
+import { LIFE_WORDS } from '../../sections/small/lifeGraphText.ts'
 import type { SmallWords } from './words.types.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 
@@ -24,15 +25,15 @@ export const TH: SmallWords = {
     sumsNote: 'เลขมากไม่ได้แปลว่าดีกว่า',
     late: { eight: 'แถว 8', nine: 'แถว 9' },
     share: 'แชร์เลข 9 แถวเป็นรูป',
-    pictureOver: 'ตำราไทย ดูจากวัน เดือน ปีเกิด',
+    pictureOver: LIFE_WORDS.th.pictureOver,
     shareGood: 'เรื่องที่ช่วยกัน: ',
     gridNote: 'ตัวเล็กๆ ข้างความหมายคือชื่อช่องตามตำรา คำว่ามรณะในที่นี้ใช้กับเรื่องที่จบลง ส่วนสองตำแหน่งท้ายของแถวปี แต่ละตำราเรียงไม่เหมือนกัน แต่หมายถึงคนที่คอยช่วยทั้งคู่',
     born: (weekday, month, animal) => `ตั้งเลขจาก${weekday} ${month} ปี${animal}`,
     weekdays: ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์'],
     month: (m, second) => `${m === 1 ? 'เดือนอ้าย' : m === 2 ? 'เดือนยี่' : `เดือน ${m}`} แบบไทย${second ? ' (เดือนแปดหลัง)' : ''}`,
     animals: ['ชวด', 'ฉลู', 'ขาล', 'เถาะ', 'มะโรง', 'มะเส็ง', 'มะเมีย', 'มะแม', 'วอก', 'ระกา', 'จอ', 'กุน'],
-    dayBefore: 'เกิดก่อนเวลาเริ่มวันแบบไทย เลยนับเป็นวันก่อนหน้า',
-    noTime: 'ยังไม่ได้ใส่เวลาเกิด แอปเลยใช้วันตามปฏิทิน ถ้าเกิดก่อน 06:00 น. ต้องนับเป็นวันก่อนหน้า',
+    dayBefore: LIFE_WORDS.th.dayBefore,
+    noTime: LIFE_WORDS.th.noTime,
     ending: 'ศาสตร์นี้เปลี่ยนปีนักษัตรที่วันขึ้น 1 ค่ำ เดือน 5 ราวเดือน มี.ค. หรือ เม.ย.',
   },
   maya: {

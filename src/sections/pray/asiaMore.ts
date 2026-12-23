@@ -1,14 +1,12 @@
 // More places to pray outside Thailand, from Vietnam to Korea. They come from Po's
 // Deep Research file and were checked against the pages listed in sources.ts.
 import type { Place } from './types.ts'
+import { FREE, ONE_WISH, QUIET, SHINTO_BOW, TEMPLE_DRESS_ABROAD } from './common.ts'
 import { b, SRC } from './sources.ts'
+import { MORE_SRC } from './sourcesMore.ts'
 
-const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes where people do.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าตรงที่คนอื่นถอด')
-const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
-const ONE_WISH = b('Say your name, then ask for one thing, clearly.', 'บอกชื่อ นามสกุล แล้วขอเรื่องเดียวให้ชัด')
 const INCENSE = b('Light incense, or simply put your hands together in front of the main image.', 'จุดธูป หรือพนมมือไหว้หน้าองค์ประธานก็ได้')
 const INCENSE_SET = b('Incense and flowers, if they are sold at the temple.', 'ธูปและดอกไม้ ถ้าวัดมีขาย')
-const SHINTO_BOW = b('At the main hall: drop a coin in the box, bow twice, clap twice, make your wish, then bow once more.', 'ที่หน้าศาลหลัก หยอดเหรียญลงกล่อง โค้ง 2 ครั้ง ตบมือ 2 ครั้ง อธิษฐาน แล้วโค้งอีก 1 ครั้ง')
 const COINS = b('A coin for the offering box.', 'เหรียญสำหรับหยอดตู้บริจาค')
 
 export const ASIA_MORE_PLACES: Place[] = [
@@ -27,7 +25,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [INCENSE, ONE_WISH],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('In central Hanoi.', 'อยู่กลางเมืองฮานอย'),
     sources: [SRC.poTrueidtravRmO090vO],
   },
@@ -46,7 +44,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [INCENSE, ONE_WISH],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('Guides suggest the morning, when it is cool and quiet.', 'มีคนแนะนำให้ไปช่วงเช้า อากาศเย็นและเงียบ'),
     sources: [SRC.poTrueidtravRmO090vO],
   },
@@ -64,7 +62,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [b('Take off your shoes and pray in front of Ganesha.', 'ถอดรองเท้า แล้วไหว้หน้าองค์พระพิฆเนศ'), ONE_WISH, b('If you like, throw down a coconut after making your wish.', 'ถ้าต้องการ อธิษฐานแล้วปามะพร้าวให้แตก')],
     offerings: [b('A coconut to throw down.', 'มะพร้าวสำหรับปา')],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('In Katong, in the east of Singapore.', 'อยู่ย่านคาตง ทางตะวันออกของสิงคโปร์'),
     sources: [SRC.poTrueidtravRmO090vO],
   },
@@ -102,7 +100,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [b('Wash your face and hands with the water from the pools in the courtyard, in front of the cave. Don’t drink it.', 'ใช้น้ำจากสระที่ลานหน้าถ้ำล้างหน้าล้างมือ เพื่อความเป็นสิริมงคล ไม่ควรดื่ม'), b('Or pray at the statue of Hariti, to the left of the cave.', 'หรือไหว้ขอพรที่รูปพระแม่หาริตี ทางซ้ายของถ้ำ'), ONE_WISH],
     offerings: [b('Flowers, if you like. No special offering is needed.', 'ดอกไม้ ถ้าต้องการ ไม่ต้องมีของไหว้พิเศษ')],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('On Bali.', 'อยู่บนเกาะบาหลี'),
     sources: [SRC.poWongnaiAsialoca, { title: 'Goa Gajah', by: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Goa_Gajah' }],
   },
@@ -121,7 +119,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [b('Walk through the halls in order and pray at each one.', 'เดินไหว้ทีละวิหารตามลำดับ'), ONE_WISH],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('In Shanghai.', 'อยู่ในเซี่ยงไฮ้'),
     sources: [SRC.poTrueidtravRmO090vO],
   },
@@ -147,7 +145,9 @@ export const ASIA_MORE_PLACES: Place[] = [
     offerings: [b('3 red incense sticks, a handful of small incense sticks, and silver and gold paper.', 'ธูปแดง 3 ดอก ธูปดอกเล็ก 1 กำมือ กระดาษเงิน และกระดาษทอง')],
     thanks: [b('When the wish comes true, people go back to say thanks (แก้บน).', 'เมื่อสมหวัง คนจะกลับมาขอบคุณท่าน (แก้บน)')],
     etiquette: [b('Dress politely and follow the temple’s order of prayer.', 'แต่งกายสุภาพ และไหว้ตามลำดับที่วัดกำหนด'), QUIET],
-    visitNote: b('Open 8:00 to 18:00. Take the MTR to Che Kung Temple station, leave by exit B, turn right and walk about 300 m.', 'เปิด 08:00–18:00 น. นั่ง MTR ลงสถานีเชกงเทมเปิล (Che Kung Temple) ออกทางออก B เลี้ยวขวา เดินอีกราว 300 เมตร'),
+    hours: b('Every day, about 8:00 to 18:00.', 'ทุกวัน ราว 08:00–18:00 น.'),
+    fee: FREE,
+    getThere: b('MTR Che Kung Temple, exit B. Turn right and walk about 300 metres.', 'ลงสถานี MTR เชกงเทมเปิล ทางออก B เลี้ยวขวา แล้วเดินราว 300 เมตร'),
     sources: [SRC.poWongnaiAsialoca, SRC.poMushroomtrMakemeri],
   },
   // Macau
@@ -165,8 +165,8 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [INCENSE, ONE_WISH, b('Rub a banknote on the big rock and keep it in your wallet.', 'เอาธนบัตรลูบหินก้อนใหญ่ แล้วเก็บไว้ในกระเป๋าสตางค์')],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open 8:00 to 18:00.', 'เปิด 08:00–18:00 น.'),
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
+    hours: b('8:00 to 18:00.', '08:00–18:00 น.'),
     sources: [SRC.poMushroomtrMakemeri, SRC.poDaysplustr9],
   },
   {
@@ -183,8 +183,8 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [INCENSE, ONE_WISH],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open 9:00 to 18:00.', 'เปิด 09:00–18:00 น.'),
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
+    hours: b('9:00 to 18:00.', '09:00–18:00 น.'),
     sources: [SRC.poMushroomtrMakemeri],
   },
   // Taiwan
@@ -202,7 +202,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [INCENSE, b('Say your name, and the name of the person you are praying for, then ask for them to get well.', 'บอกชื่อตัวเอง และชื่อคนที่ขอให้ แล้วขอให้หายป่วย')],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('On a low hill on the road round the south side of Sun Moon Lake, about 2.5 km from Xuanguang Temple.', 'อยู่บนเนินริมถนนรอบทะเลสาบสุริยันจันทราฝั่งใต้ ห่างจากวัดเสวียนกวงราว 2.5 กม.'),
     sources: [SRC.poInsurversePlacetra, { title: '玄奘寺 (南投縣)', by: 'Wikipedia', url: 'https://zh.wikipedia.org/wiki/玄奘寺_(南投縣)' }],
   },
@@ -243,9 +243,12 @@ export const ASIA_MORE_PLACES: Place[] = [
       b('Draw a fortune slip (omikuji) for an answer to your question.', 'เสี่ยงเซียมซี (โอมิกุจิ) ถามคำถามในใจ'),
     ],
     offerings: [COINS, b('People also take home a lucky charm (omamori) for study, work or health.', 'คนนิยมเช่าเครื่องรางโอมาโมริกลับไป เสริมเรื่องเรียน งาน หรือสุขภาพ')],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
+    hours: b('The main hall is open 6:00–17:00 (from 6:30 between October and March). The grounds are always open.', 'วิหารหลักเปิด 06:00–17:00 น. (เดือนตุลาคมถึงมีนาคมเปิด 06:30 น.) ส่วนบริเวณวัดเข้าได้ตลอด'),
+    fee: FREE,
+    getThere: b('A few minutes on foot from Asakusa Station.', 'เดินจากสถานีอาซากุสะไม่กี่นาที'),
     visitNote: b('About 5 minutes’ walk from Asakusa station on the Tokyo Metro Ginza Line. From Tokyo station, take the JR to Ueno and change to the Ginza Line.', 'เดินจากสถานีอาซากุสะ (โตเกียวเมโทร สายกินซะ) ไม่เกิน 5 นาที ถ้ามาจากสถานีโตเกียว นั่ง JR ไปสถานีอุเอโนะ แล้วต่อสายกินซะ'),
-    sources: [SRC.poTraveloka470834, SRC.poMushroomtrMakemeri],
+    sources: [SRC.poTraveloka470834, SRC.poMushroomtrMakemeri, MORE_SRC.guideSensoji],
   },
   // Korea
   {
@@ -263,7 +266,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [b('Walk round the halls one by one up to the great Maitreya statue.', 'เดินไหว้ทีละหลัง ไปจนถึงองค์พระศรีอริยเมตไตรย'), b('Put your hands together, bow, and ask for one thing.', 'พนมมือ ไหว้ แล้วขอเรื่องเดียว')],
     offerings: [INCENSE_SET],
-    etiquette: [TEMPLE_DRESS, QUIET],
+    etiquette: [TEMPLE_DRESS_ABROAD, QUIET],
     visitNote: b('In Gangnam, Seoul.', 'อยู่ย่านกังนัม โซล'),
     sources: [SRC.poTrueidtravRmO090vO],
   },

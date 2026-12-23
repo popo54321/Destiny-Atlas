@@ -35,7 +35,7 @@ export function startOfSpring(year: number, utcOffset = 7): YMD {
 }
 
 /** Songkran, 13 April, when the animal changes in northern Thailand. */
-export const songkranDay = (year: number): YMD => ({ year, month: 4, day: 13 })
+const songkranDay = (year: number): YMD => ({ year, month: 4, day: 13 })
 
 /** The animal year a day falls in, changing at Chinese New Year. */
 export const chineseYearOf = (d: YMD): number => (before(d, chineseNewYear(d.year)) ? d.year - 1 : d.year)
@@ -78,7 +78,7 @@ export function thaiClash(animal: Branch, year: Branch): ThaiClash | null {
 }
 
 /** 值, 沖, 刑, 害 and 破. */
-export const CHINESE_CLASHES = ['same', 'clash', 'punish', 'harm', 'break'] as const
+const CHINESE_CLASHES = ['same', 'clash', 'punish', 'harm', 'break'] as const
 export type ChineseClash = (typeof CHINESE_CLASHES)[number]
 
 export function chineseClash(animal: Branch, year: Branch): ChineseClash[] {

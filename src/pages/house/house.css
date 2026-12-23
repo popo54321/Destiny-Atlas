@@ -9,6 +9,5 @@
 /* Two ways on from the directions, the same size at every width. */
 .house-actions { margin-top: 0.8rem; }
 .house-actions .btn-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); max-width: 30rem; }
-.house-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .house-cards .btn { min-height: 2.75rem; }
 .house-number .link-btn { min-height: 2.75rem; font: inherit; }

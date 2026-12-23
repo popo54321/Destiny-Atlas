@@ -21,8 +21,6 @@
 .vd-maha-head { display: flex; gap: 0.6rem; align-items: baseline; width: 100%; padding: 0.35rem 0.6rem; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .vd-antars { margin: 0 0 0.4rem; padding-left: 1.6rem; }
 .vd-antars li.current { font-weight: 700; color: var(--accent); }
-.good-text { color: var(--wood); }
-.bad-text { color: var(--fire); }
 /* Calendar */
 .vd-cal .day .vd-tithi { font-size: 0.72rem; }
 .vd-cal .day.today { outline: 2px solid var(--gold); outline-offset: -2px; }

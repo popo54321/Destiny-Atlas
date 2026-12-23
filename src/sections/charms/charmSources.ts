@@ -28,7 +28,6 @@ export const CSRC = {
   postRahu: { title: 'พระราหู วัดศีรษะทอง กลับมาเหมือนเดิม', by: 'โพสต์ทูเดย์', url: 'https://www.posttoday.com/lifestyle/528545' },
   sanookRahu: { title: 'ราหู หลวงพ่อน้อย วัดศีรษะทอง', by: 'สนุก', url: 'https://www.sanook.com/men/1550/' },
   kumanThong: wiki('Kuman Thong', 'Kuman_Thong'),
-  wgbhFanta: { title: 'In Thailand, blood sacrifice is out. Strawberry Fanta is in.', by: 'GBH (Patrick Winn)', year: 2017, url: 'https://www.wgbh.org/news/2017-04-14/in-thailand-blood-sacrifice-is-out-strawberry-fanta-is-in' },
   paladKhik: wiki('Palad khik', 'Palad_khik'),
   // Chinese.
   shopeePixiu: { title: 'บูชาปี่เซียะ พร้อมวิธีบูชาปี่เซียะข้อมือ', by: 'Shopee Blog', url: 'https://shopee.co.th/blog/chanting-pixiu-attract-wealth-luck/amp/' },

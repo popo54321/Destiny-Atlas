@@ -74,7 +74,7 @@ export const LIFE_SOURCES: readonly Source[] = [
   { title: 'กราฟชีวิต', by: 'khonkaenlink', url: 'https://horo.khonkaenlink.info/krap_chiwit' },
 ]
 
-export interface LifeWords {
+interface LifeWords {
   title: string
   note: string
   intro: string

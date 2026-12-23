@@ -9,7 +9,7 @@ import { visitKinds } from '../../arts/flyingstars/home.ts'
 import { FLYINGSTARS_WORDS } from '../../arts/flyingstars/words.ts'
 import { PLAIN_FS_VIEW } from '../../arts/flyingstars/plainView.ts'
 
-export type { MansionStar, Palace }
+export type { MansionStar }
 
 export interface DirectionRow {
   star: MansionStar
@@ -38,7 +38,7 @@ export function personDirections(chart: ChartResult, lang: Lang): PersonDirectio
 }
 
 /** How Thai custom sees a direction: a favourite, accepted, or not mentioned. */
-export type ThaiView = 'favours' | 'accepts' | 'silent'
+type ThaiView = 'favours' | 'accepts' | 'silent'
 export interface Settled {
   star: MansionStar
   palace: Palace
@@ -72,7 +72,7 @@ export function agree(d: PersonDirections, use: 'bed' | 'door'): Agreement {
   return { picks: picks.slice(0, 2), west: d.good.find((g) => g.palace === 'W')?.star ?? null }
 }
 
-export interface DisturbedSide {
+interface DisturbedSide {
   palace: Palace
   dir: string
   /** What to do about it, in plain words. */

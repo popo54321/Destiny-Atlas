@@ -16,7 +16,7 @@ const TERMS = ['true solar time', 'เวลาสุริยะจริง', 
 /** Tags whose text is a form label, option or help line. */
 const FORM_TAGS = /^(label|legend|option|summary|b|p|div|span)$/
 /** Classes that mark a small grey note, where the arts' terms may sit. */
-const NOTE = /\b(muted|form-term|cjk)\b/
+const NOTE = /\b(muted|form-term|cn)\b/
 
 interface Bit {
   tag: string

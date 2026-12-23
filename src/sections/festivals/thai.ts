@@ -13,7 +13,7 @@ export const THAI_FESTIVALS: Festival[] = [
     id: 'songkran',
     names: { en: 'Songkran, the Thai New Year', th: 'สงกรานต์' },
     origins: ['thai'],
-    when: b('13 to 15 April every year. The 13th is the great Songkran day, the 14th the day in between and the 15th the start of the new era year.', '13–15 เมษายนทุกปี วันที่ 13 เป็นวันมหาสงกรานต์ 14 วันเนา และ 15 วันเถลิงศก'),
+    when: b('13 to 15 April every year. The 13th is named for the great Songkran day, the 14th for the day in between and the 15th for the new era. By the old calendar the Sun crosses a day later in most years now, so the new era year starts on 16 April.', '13–15 เมษายนทุกปี เรียกวันที่ 13 ว่าวันมหาสงกรานต์ 14 วันเนา และ 15 วันเถลิงศก แต่ถ้านับตามปฏิทินโหร สมัยนี้ดวงอาทิตย์ย้ายช้ากว่านั้น 1 วันเกือบทุกปี ปีจุลศักราชใหม่จึงเริ่มวันที่ 16 เมษายน'),
     whatFor: b(
       'The old Thai New Year, when the Sun moves into Aries. People go home to their families, make merit, and pour water on Buddha images and on the hands of their elders to ask for a blessing. The water fights in the streets grew out of this.',
       'ปีใหม่ไทยแบบเดิม ตรงกับตอนที่ดวงอาทิตย์ย้ายเข้าราศีเมษ คนกลับบ้านไปหาครอบครัว ทำบุญ สรงน้ำพระ และรดน้ำดำหัวผู้ใหญ่เพื่อขอพร การสาดน้ำกันตามถนนก็มาจากประเพณีนี้',

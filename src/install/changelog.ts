@@ -9,6 +9,25 @@ export interface ChangeEntry {
 }
 
 export const CHANGELOG: ChangeEntry[] = [
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'Korean days off, Songkran and the new moon',
+      notes: [
+        'When a Korean public holiday falls on a weekend, the working day given back for it is now marked in the Korean calendar and in Good days, for example 9 February 2027. Offices are closed that day.',
+        'The Songkran page explains why the new era year starts on 16 April while the holiday is 13 to 15 April.',
+        'In Samoa and Tonga, the evening to look for the new moon and the moon day of a birth no longer come out a day early.',
+      ],
+    },
+    th: {
+      title: 'วันหยุดเกาหลี สงกรานต์ และจันทร์เสี้ยวแรก',
+      notes: [
+        'วันหยุดเกาหลีที่ตรงกับเสาร์อาทิตย์จะมีวันหยุดชดเชย ตอนนี้ปฏิทินเกาหลีและหน้าหาฤกษ์บอกแล้ว เช่น 9 กุมภาพันธ์ 2570 วันนั้นหน่วยงานปิด',
+        'หน้าสงกรานต์อธิบายแล้วว่าทำไมปีจุลศักราชใหม่เริ่มวันที่ 16 เมษายน ทั้งที่วันหยุดคือ 13–15 เมษายน',
+        'คนที่อยู่หรือเกิดในซามัวและตองกา วันมองจันทร์เสี้ยวแรกและวันทางจันทรคติของวันเกิดไม่คลาดไปหนึ่งวันแล้ว',
+      ],
+    },
+  },
   { date: '2026-12-23', en: { title: 'Choose a tradition and its customs come with it', notes: ['Choose Thai under “What to see”, and Thai festivals, charms, signs and prayers are ticked for you and stay on. It works the same for every tradition with fortune telling in the app, even if you choose only one of its arts.', 'Peoples without fortune telling in the app, such as Turkish or Irish, are still yours to tick and untick. Nothing you ticked before is lost.', 'On the pages under More, your own traditions come first. Short readings does this too, with the rest of the world in one line at the end.'] }, th: { title: 'เลือกตำราไหน ความเชื่อของชาตินั้นมาด้วย', notes: ['เลือกไทยใน “ดูดวงแบบไหน” แล้ว เทศกาล เครื่องราง ลางบอกเหตุ และบทสวดของไทยจะเลือกให้เองและแสดงเสมอ ตำราอื่นที่มีในแอปก็เหมือนกัน ถึงจะเลือกแค่ศาสตร์เดียว', 'ชาติที่ยังไม่มีดวงในแอป เช่น ตุรกีหรือไอร์แลนด์ ยังเลือกและเอาออกเองได้ ที่เคยเลือกไว้ไม่หายไปไหน', 'หน้าต่างๆ ในเมนูเพิ่มเติมแสดงของตำราที่เลือกไว้ก่อน หน้าคำทำนายสั้นๆ ก็เหมือนกัน ส่วนของที่อื่นในโลกรวมอยู่บรรทัดเดียวท้ายหน้า'] } },
   {
     date: '2026-12-23',

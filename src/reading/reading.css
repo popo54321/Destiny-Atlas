@@ -12,8 +12,6 @@
 .reading-section.v-mixed { border-left: 4px solid #c9a227; }
 .reading-section.v-challenging { border-left: 4px solid #b23a2b; }
 .reading-note { text-align: center; }
-.system-picker { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
-.system-picker select { font-size: 1rem; padding: 0.35rem 0.5rem; }
 
 /* Plain English or full detail */
 .reading-head-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }

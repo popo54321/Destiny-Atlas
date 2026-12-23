@@ -2,6 +2,7 @@
 // - Pages (src/pages/) reach an art only through the registry files at the top of src/arts/
 //   (registry.ts, views.ts, personData.ts and the rest), never a file inside an art's own folder.
 // - Shared blocks (src/core/) stand on their own: nothing from src/pages/, src/arts/ or src/sections/.
+// - Nothing below the pages takes from them, but for src/sections/, whose lists name the page each entry opens.
 // Tests are left out: they may check an art's own files against the shared blocks.
 // Import loops are caught by oxlint's import/no-cycle rule (.oxlintrc.json).
 import { describe, expect, it } from 'vitest'
@@ -10,6 +11,8 @@ import { describe, expect, it } from 'vitest'
 const glob = (files: Record<string, string>) => Object.entries(files).filter(([f]) => !/\.test\.tsx?$/.test(f))
 const PAGES = glob(import.meta.glob<string>('./pages/**/*.{ts,tsx}', { query: '?raw', import: 'default', eager: true }))
 const CORE = glob(import.meta.glob<string>('./core/**/*.{ts,tsx}', { query: '?raw', import: 'default', eager: true }))
+
+const BELOW = glob(import.meta.glob<string>('./{astro,calendar,chart,export,lifeperiods,lucky,match,planner,reminders,systems}/**/*.{ts,tsx}', { query: '?raw', import: 'default', eager: true }))
 
 const IMPORT = /(?:\bfrom|\bimport|\bimport\s*\()\s*['"](\.{1,2}\/[^'"]+)['"]/g
 
@@ -46,5 +49,9 @@ describe('folder layout', () => {
 
   it('shared blocks import nothing from pages, arts or sections', () => {
     expect(breaks(CORE, (p) => ['pages', 'arts', 'sections'].includes(p[0]))).toEqual([])
+  })
+
+  it('what the pages are built on imports nothing from pages', () => {
+    expect(breaks(BELOW, (p) => p[0] === 'pages')).toEqual([])
   })
 })

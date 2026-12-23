@@ -51,7 +51,7 @@
 .lens-new .btn-row { margin: 0.6rem 0; }
 .lens-new p, .lens-new ul { margin: 0.4rem 0; }
 .lens-own { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: baseline; }
-@media (max-width: 700px) {
+@media (max-width: 699px) {
   .lens-pill { max-width: 9rem; }
   /* On a phone the panel rises from the bottom, where the thumb is. */
   .lens-panel { top: auto; bottom: 0; left: 0; transform: none; width: 100%; max-height: 85dvh; border-radius: 20px 20px 0 0; padding-bottom: 0; }

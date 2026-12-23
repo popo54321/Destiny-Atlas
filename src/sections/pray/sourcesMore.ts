@@ -1,4 +1,4 @@
-// The sources of the fuller entries (more.ts) and of the places added in December 2026
+// The sources read for the hours, fees and ways there, and of the places added in December 2026
 // (southAsia.ts, asiaNew.ts): each page was opened and read on 22 December 2026 (ROADMAP J43).
 import type { Source } from '../content.types.ts'
 

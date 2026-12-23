@@ -1,6 +1,6 @@
 // The same notices as a calendar file with alerts, for phones where Holy Moo can't remind anyone
 // itself: a web page can only do that through a server, and there is none.
-import { toIcs, type IcsEvent } from '../pages/gooddays/ics.ts'
+import { toIcs, type IcsEvent } from '../calendar/ics.ts'
 import { isoOf } from '../core/time/index.ts'
 import type { Notice } from './plan.ts'
 

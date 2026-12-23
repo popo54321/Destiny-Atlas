@@ -293,7 +293,7 @@ export const SMALL_ARTS: readonly SmallArt[] = [
 export const smallArtsOn = (question: SmallQuestion, list: readonly SmallArt[] = SMALL_ARTS): SmallArt[] => list.filter((a) => a.answers === question)
 
 /** How many small arts a page other than Short readings shows. */
-export const SMALL_MOST = 2
+const SMALL_MOST = 2
 
 /**
  * The small arts Readings or Year ahead shows for a question: those of the cultures on the page, or of

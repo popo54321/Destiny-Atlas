@@ -3,7 +3,7 @@ import { ART_NAMES } from '../../calendar/gooddays/types.ts'
 import type { FamilyId } from '../../systems/groups.ts'
 import { tr, type Lang, pick } from '../../i18n/lang.ts'
 import ArtMethods from './ArtMethods.tsx'
-import { GD_GROUPS, artInGroup, type Choice } from './choices.ts'
+import { GD_GROUPS, artInGroup, type Choice } from '../../calendar/gooddays/choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { Native } from '../../shared/Native.tsx'
 

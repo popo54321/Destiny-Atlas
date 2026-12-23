@@ -5,7 +5,6 @@
 .art-theme { color: var(--text); --board-line: color-mix(in srgb, var(--gold) 55%, #3a2c1a); }
 .art-theme:not(.card) { background: var(--bg); }
 .art-theme h2, .art-theme h3, .art-theme h4 { color: var(--heading, var(--accent)); font-family: var(--heading-font, var(--serif)); }
-/* Gold used as small text needs a darker shade to stay readable. */
 /* One gold for "mixed" in every art: some arts' own second colour is red, which here means hard. */
 .art-theme .verdict-tag.mixed { color: #76530f; }
 
@@ -15,10 +14,6 @@
 .group-head .native, .art-head .native, .together-art .native { font-weight: 400; margin-left: 0.3rem; }
 .group-head p { margin: 0.35rem 0; line-height: 1.55; }
 .group-head a { color: var(--accent); font-weight: 600; }
-
-.jump-bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; padding: 0.5rem 0.2rem; margin-bottom: 0.8rem; background: color-mix(in srgb, var(--bg) 94%, transparent); border-bottom: 1px solid var(--border); backdrop-filter: blur(4px); }
-.jump-chip { border-color: var(--accent); color: var(--accent); background: var(--card); }
-.jump-chip:hover { background: var(--accent); color: #fff; }
 
 .together { scroll-margin-top: 3.8rem; }
 .together h2 { margin-bottom: 0.2rem; }

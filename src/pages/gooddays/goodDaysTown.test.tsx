@@ -21,7 +21,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { BANGKOK } from '../../core/time/index.ts'
 import { timesPlace } from './timesPlace.ts'
 import { dayEvents } from './calendarFile.ts'
-import { toIcs } from './ics.ts'
+import { toIcs } from '../../calendar/ics.ts'
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
 
 const TOKYO = BUILT_IN_PLACES.find((p) => p.name === 'Tokyo')!

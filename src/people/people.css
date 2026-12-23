@@ -10,7 +10,6 @@
 .pillars-mini { display: flex; gap: 0.75rem; }
 .mini-pillar { display: grid; justify-items: center; font-size: 1.6rem; line-height: 1.2; }
 .mini-pillar .small { font-size: 0.7rem; text-transform: capitalize; }
-.read-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: space-between; }
 .system-pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 .systems-grid { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
 .system-card h3 { margin: 0; }

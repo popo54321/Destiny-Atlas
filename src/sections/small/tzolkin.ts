@@ -9,7 +9,7 @@ import type { ChartInput } from '../../chart/engine/chart.ts'
 import { sunTimes } from '../../astro/ephemeris.ts'
 
 /** The Julian day of 4 Ajaw, the first day of the present count. */
-export const GMT = 584283
+const GMT = 584283
 /** The Julian day of 1 January 1970, day 0 of `dayNumber`. */
 const JD_1970 = 2440588
 const mod = (n: number, m: number) => ((n % m) + m) % m

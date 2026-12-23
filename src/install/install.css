@@ -1,7 +1,6 @@
 .install { margin: 0.6rem 0; }
 .install-steps { margin: 0.4rem 0 0; padding-left: 1.3rem; text-align: left; }
 .install-note { margin: 0.6rem 0; }
-.app-footer .install { margin: 0 0 0.6rem; }
 .app-card { margin-top: 1.5rem; }
 /* On a computer: the version on the left, getting the app on the right. */
 .layout-computer .app-card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }

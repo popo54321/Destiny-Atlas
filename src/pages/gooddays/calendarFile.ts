@@ -5,7 +5,8 @@ import { ART_NAMES, type ArtDay, type Place, type TimeSlot, type YMD } from '../
 import { GRADE_WORD, type Grade } from '../../core/tone/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { notesTh, pairNotesTh, titleTh, todayNotesTh } from './calendarFile.th.ts'
-import { bestStretch, goodStretches, hhmmWrap, type IcsEvent } from './ics.ts'
+import { type IcsEvent } from '../../calendar/ics.ts'
+import { bestStretch, goodStretches, hhmmWrap } from './stretches.ts'
 
 export type EventShape = 'day' | 'best'
 

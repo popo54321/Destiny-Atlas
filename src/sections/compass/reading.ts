@@ -31,7 +31,7 @@ import { flyingStarsReading } from '../../arts/flyingstars/reading.ts'
 import { FLYINGSTARS_WORDS } from '../../arts/flyingstars/words.ts'
 import { PLAIN_FS_VIEW, cellKind } from '../../arts/flyingstars/plainView.ts'
 
-export type { FormationId, MansionStar, NatalChart, Palace, Sector, Star }
+export type { MansionStar, Palace, Star }
 
 /** One of the 24 mountains (二十四山), the 15° slices of a luopan, in the reader's words. */
 export interface MountainInfo {
@@ -82,7 +82,7 @@ export function periodFor(year: number | null, today: Date = new Date()): { peri
   return { period, from, to: from + 19 }
 }
 
-export interface FormationNote {
+interface FormationNote {
   id: FormationId
   /** The pattern's name in plain words: "The best layout". */
   name: string
@@ -92,7 +92,7 @@ export interface FormationNote {
   good: boolean | null
 }
 
-export interface PersonFit {
+interface PersonFit {
   /** The house is in the person's own group (East or West) in the Eight Mansions method. */
   fits: boolean
   houseGroup: 'East' | 'West'

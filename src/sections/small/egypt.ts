@@ -6,7 +6,7 @@ import { addDays, type YMD } from '../../core/time/date.ts'
 import type { Both, Source } from '../content.types.ts'
 
 /** G is good and S is bad, for the morning, midday and evening. */
-export type Marks = `${'G' | 'S'}${'G' | 'S'}${'G' | 'S'}`
+type Marks = `${'G' | 'S'}${'G' | 'S'}${'G' | 'S'}`
 
 /** Twelve months of thirty days, from the first of the flood season. A dash is a day the Cairo papyrus has lost. */
 const CAIRO = [

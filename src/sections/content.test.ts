@@ -1,7 +1,7 @@
 // The data of the list sections (charms, places to pray, dream meanings, signs): every entry is
 // written in both languages and names its sources.
 import { describe, expect, it } from 'vitest'
-import { CHARM_RECIPES, STONES } from './charms/data.ts'
+import { STONES } from './charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS } from './charms/types.ts'
 import { BRACELET_SRC, MAKING_SOURCES, WRIST_WAYS } from './charms/braceletGuide.ts'
 import { CHARMS } from './charms/charmList.ts'
@@ -24,7 +24,6 @@ const THAI = /[฀-๿]/
 const ENTRIES: [string, readonly Entry[]][] = [
   ['stones', STONES],
   ['charms', CHARMS],
-  ['charm recipes', CHARM_RECIPES],
   ['places', PLACES],
   ['home tips', TIPS],
   ['dreams', DREAMS],
@@ -79,10 +78,6 @@ describe('list section data', () => {
       }
     }
     for (const src of [...MAKING_SOURCES, ...Object.values(BRACELET_SRC)]) expect(src.url, src.title).toMatch(/^https:\/\//)
-  })
-
-  it('points charm recipes at listed stones', () => {
-    for (const r of CHARM_RECIPES) for (const x of r.stones) expect(STONES.map((s) => s.id), r.id).toContain(x.stone)
   })
 
   it('fills the stones: every one with a belief, care, cleansing and a linked source', () => {

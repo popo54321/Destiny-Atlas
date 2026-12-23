@@ -53,7 +53,7 @@ export function nineRows(g: SevenGrid): Row[] {
 }
 
 /** good: all three places help. mostly: one asks for care. care: two or more do. */
-export type SevenTone = 'good' | 'mostly' | 'care'
+type SevenTone = 'good' | 'mostly' | 'care'
 export interface SevenLine {
   number: number
   places: readonly [SevenPlace, SevenPlace, SevenPlace]
