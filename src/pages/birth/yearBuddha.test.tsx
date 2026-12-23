@@ -1,31 +1,19 @@
 // @vitest-environment happy-dom
 // The Buddha of the birth year by Japanese custom (守り本尊, ROADMAP J91) on Your birthday.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
-import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { addPerson, setActive } from '../../people/people.ts'
 import { YEAR_BUDDHAS, japaneseAnimals } from '../../sections/birth/yearBuddha.ts'
 import BirthdayPage from './BirthdayPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  setLang('en')
-})
+afterEach(() => setLang('en'))
 function show() {
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<BirthdayPage go={() => {}} tabs={[]} />))
+  draw(<BirthdayPage go={() => {}} tabs={[]} />)
   return box.querySelector('.year-buddha')?.textContent ?? null
 }
 const born = (date: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date, time: '12:00', timeUnknown: true }))
@@ -43,8 +31,7 @@ describe('the Buddha of the birth year', () => {
   })
   it('answers from the birth date, and only then', () => {
     expect(show()).toBeNull()
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     born('1990-06-01')
     const text = show()!
     expect(text).toContain('Seishi')
@@ -53,8 +40,7 @@ describe('the Buddha of the birth year', () => {
   it('says so when the year before has the same Buddha, or another', () => {
     born('1991-01-20') // Goat, or Horse
     expect(show()).toContain('the Horse, whose Buddha is Seishi')
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     born('1992-01-20') // Monkey, or Goat
     expect(show()).toContain('the Goat, with the same Buddha')
   })

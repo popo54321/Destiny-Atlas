@@ -3,21 +3,18 @@
 // today open there at the start; the arrow keys move from day to day (and into the next month);
 // Esc closes the day and gives the focus back to its cell. On a phone the arrow keys move the
 // focus and the panel still comes up over the page.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { PO, box, choose, draw, drawLoaded, reset, savePeople } from '../../testing/page.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import CalendarPage from './CalendarPage.tsx'
 import { stepDay } from './dayKeys.ts'
 import { openPanels } from '../../app/back.ts'
-
-// Po, as in src/golden/fixtures.ts (which this happy-dom test cannot load: it replaces localStorage).
-const FORM = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
 
 type HappyWindow = { happyDOM: { setViewport: (v: { width: number; height: number }) => void } }
 const resize = (width: number) => (window as unknown as HappyWindow).happyDOM.setViewport({ width, height: 900 })
@@ -42,33 +39,18 @@ describe('stepDay', () => {
   })
 })
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetPeopleCache()
-  _resetLensCache()
+  reset()
   resize(390)
 })
 
 function show(width: number, lang: 'en' | 'th' = 'en') {
   resize(width)
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form: FORM, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
-  _resetPeopleCache()
-  localStorage.setItem('bazi.lang.v1', lang)
+  savePeople(PO)
   // One art, so the day's reading is quick to draw.
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'art:thai', combine: false, chosen: true }))
+  choose('art:thai', lang)
   _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<CalendarPage />))
+  draw(<CalendarPage />)
 }
 const cell = (n: number) => box.querySelectorAll<HTMLButtonElement>('.mg-day')[n - 1]
 const side = () => box.querySelector('.mg-side .mg-beside-panel')
@@ -170,11 +152,9 @@ describe('the month on a phone', () => {
 
 it('in Thai, a person without a name is not called "Person 1"', async () => {
   localStorage.setItem('bazi.lang.v1', 'th')
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...FORM, name: '' }, updated: '2026-12-01T00:00:00.000Z', confirmed: true }], activeId: 'a', meId: 'a' }))
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...PO, name: '' }, updated: '2026-12-01T00:00:00.000Z', confirmed: true }], activeId: 'a', meId: 'a' }))
   _resetPeopleCache()
-  box = document.body.appendChild(document.createElement('div'))
-  root = createRoot(box)
-  await act(async () => root!.render(<CalendarPage />))
+  await drawLoaded(<CalendarPage />)
   expect(box.textContent).toContain('คนที่ 1')
   expect(box.textContent).not.toContain('Person 1')
 })

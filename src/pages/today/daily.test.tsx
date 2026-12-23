@@ -1,13 +1,13 @@
 // @vitest-environment happy-dom
 // The person's own day (ROADMAP J75): it differs between people and days, never says the opposite of
 // Today, and Home, Today and the week give one answer.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import { DAILY_AREAS } from '../../arts/daily.types.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
@@ -131,41 +131,23 @@ describe('words', () => {
   })
 })
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
+  reset()
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
 })
 const settle = async (done: () => boolean) => {
   for (let i = 0; i < 900 && !done(); i++) await act(() => new Promise((r) => setTimeout(r, 5)))
 }
 async function show(el: React.ReactElement, lang = 'en', lens = 'art:thai', form: object = {}) {
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p0', form: { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31', ...form }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'p0', meId: 'p0' }))
-  _resetLensCache()
-  _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  choose(lens, lang)
+  savePeople({ ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31', ...form })
+  draw(el)
   await settle(() => !!box.querySelector('.day-own'))
 }
 const tab = (i: number) => act(() => box.querySelectorAll<HTMLButtonElement>('.day-tabs button')[i].click())
 const rows = () => [...box.querySelectorAll('.day-own')][0].querySelector('.own-rows')!.textContent
 const close = () => {
-  act(() => root!.unmount())
-  root = null
-  box.remove()
+  clear()
 }
 
 describe('on the pages', () => {

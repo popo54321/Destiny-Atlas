@@ -1,16 +1,11 @@
 // @vitest-environment happy-dom
 // The hours on a Good days card are folded, the best time stays in sight, and paper shows them all (ROADMAP J47).
 import { act } from 'react'
-import { createRoot } from 'react-dom/client'
-import { afterEach, describe, expect, it } from 'vitest'
+import { box, draw } from '../../testing/page.tsx'
+import { describe, expect, it } from 'vitest'
 import type { ArtDay } from '../../calendar/gooddays/types.ts'
 import ArtBlock from './ArtBlock.tsx'
 
-;(globalThis as Record<string, unknown>).IS_REACT_ACT_ENVIRONMENT = true
-const box = document.createElement('div')
-document.body.append(box)
-const root = createRoot(box)
-afterEach(() => act(() => root.render(null)))
 
 const day: ArtDay = {
   art: 'bazi', score: 3, grade: 'Good', reasons: ['A lucky day.'], warnings: ['Watch out.'], best: '09:00–11:00: a lucky hour',
@@ -20,7 +15,7 @@ const day: ArtDay = {
     { from: 660, to: 1440, rating: 'fair', label: 'Rest' },
   ],
 }
-const show = (a: ArtDay) => act(() => root.render(<ArtBlock a={a} iso="2027-01-08" showName={false} waking={false} lang="en" />))
+const show = (a: ArtDay) => draw(<ArtBlock a={a} iso="2027-01-08" showName={false} waking={false} lang="en" />)
 
 describe('the hours on a Good days card', () => {
   it('are folded, with the best time, the reasons and the count in sight', () => {

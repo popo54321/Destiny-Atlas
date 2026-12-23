@@ -5,14 +5,8 @@ import { DEFAULT_FORM } from '../chart/formState.ts'
 import { _resetPeopleCache, addPerson, exportPeople, getPeople, importPeople, removePerson } from './people.ts'
 import { EMPTY_VOW, _resetVowsCache, addVow, daysLeft, getVows, inOrder, removeVow, setVowDone, updateVow, vowsDue, vowsOf, type Vow } from './vows.ts'
 
-const store: Record<string, string> = {}
 beforeEach(() => {
-  for (const k of Object.keys(store)) delete store[k]
-  ;(globalThis as { localStorage?: Storage }).localStorage = {
-    getItem: (k: string) => store[k] ?? null,
-    setItem: (k: string, v: string) => { store[k] = v },
-    removeItem: (k: string) => { delete store[k] },
-  } as Storage
+  localStorage.clear()
   _resetPeopleCache()
   _resetVowsCache()
 })
@@ -37,10 +31,10 @@ describe('the vows of a person', () => {
     expect(getVows()).toEqual([])
   })
   it('reads broken storage as nothing, and skips what isn’t a vow', () => {
-    store['bazi.vows.v1'] = '{oops'
+    localStorage.setItem('bazi.vows.v1', '{oops')
     expect(getVows()).toEqual([])
     _resetVowsCache()
-    store['bazi.vows.v1'] = JSON.stringify([null, { id: 'a' }, { id: 'a', personId: 'p', to: 5, due: '2027-13-99' }])
+    localStorage.setItem('bazi.vows.v1', JSON.stringify([null, { id: 'a' }, { id: 'a', personId: 'p', to: 5, due: '2027-13-99' }]))
     expect(getVows()).toMatchObject([{ id: 'a', to: '', due: '' }])
   })
 })
@@ -50,7 +44,7 @@ describe('the people file', () => {
     const me = getPeople().people[0].id
     addVow(me, { ...EMPTY_VOW, to: 'Rahu' })
     const file = exportPeople()
-    for (const k of Object.keys(store)) delete store[k]
+    localStorage.clear()
     _resetPeopleCache()
     _resetVowsCache()
     expect(getVows()).toEqual([])

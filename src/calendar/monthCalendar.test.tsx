@@ -2,7 +2,7 @@
 // The shared calendar parts: today is marked the same way in every art and both languages, a tap and a change of
 // month do what the arts count on, and the page is asked for a mark for each day of a month as it comes up.
 import { act, useState } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../testing/page.tsx'
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { ART_CALENDARS } from '../arts/calendars.ts'
 import type { ArtId } from '../arts/ids.ts'
@@ -15,18 +15,11 @@ import { addPerson, setActive } from '../people/people.ts'
 import { MonthControls, MonthGrid } from './MonthCalendar.tsx'
 import { useCalendarMonth } from './useCalendarMonth.ts'
 
-let box: HTMLElement
-let root: Root
 beforeAll(() => artsToWaitFor(Object.keys(LATE_ARTS) as ArtId[])!)
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-12-15T05:00:00Z') })
-  vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true)
-  box = document.body.appendChild(document.createElement('div'))
-  root = createRoot(box)
 })
 afterEach(() => {
-  act(() => root.unmount())
-  box.remove()
   setLang('en')
   vi.unstubAllGlobals()
   vi.useRealTimers()
@@ -38,7 +31,7 @@ describe('today in every art’s calendar', () => {
   it.each(Object.keys(ART_CALENDARS) as ArtId[])('%s', (art) => {
     setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1994-04-15', time: '10:00', timeUnknown: false }))
     const Calendar = ART_CALENDARS[art]!
-    act(() => root.render(<Calendar />))
+    draw(<Calendar />)
     for (const [lang, word] of [['en', 'Today'], ['th', 'วันนี้']] as const) {
       act(() => setLang(lang))
       const marked = box.querySelectorAll('.today')
@@ -67,7 +60,7 @@ describe('the shared parts', () => {
   it('asks for each day’s mark again when the month changes, and closes the tapped day', () => {
     const mark = vi.fn((iso: string) => (iso.endsWith('02') ? 'agree-split' : undefined))
     const onPick = vi.fn()
-    act(() => root.render(<Tiny mark={mark} onPick={onPick} />))
+    draw(<Tiny mark={mark} onPick={onPick} />)
     expect(days().map((b) => b.className)).toEqual(['day', 'day two agree-split', 'day'])
     // December 2026 starts on a Tuesday: seven names, two empty squares, the days.
     expect(box.querySelector('.grid')!.children).toHaveLength(7 + 2 + 3)

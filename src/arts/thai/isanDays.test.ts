@@ -1,11 +1,7 @@
 // Isan วันจม and วันฟู (ROADMAP J66): the table, the days the printed calendar for August 2022 marks, and
 // what the region setting does and doesn't change (docs/world-2026/arts/thaimore/, rules.md section 3,
 // calculation.md section 6, fit.md section 5).
-import { afterEach, describe, expect, it, vi } from 'vitest'
-vi.hoisted(() => {
-  const m = new Map<string, string>()
-  vi.stubGlobal('localStorage', { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k), clear: () => m.clear(), key: () => null, length: 0 })
-})
+import { afterEach, describe, expect, it } from 'vitest'
 import { run } from '../../calendar/gooddays/agree.ts'
 import { findDays, type DayResult } from '../../calendar/gooddays/finder.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'

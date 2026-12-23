@@ -3,17 +3,14 @@
 // that they answer in plain words in both languages.
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addPerson, setActive } from '../../people/people.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { setLens, type Lens } from '../../shared/lens/lens.ts'
 import ReadPage from '../readings/ReadPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
@@ -21,9 +18,6 @@ beforeEach(() => {
   setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1994-04-15', time: '09:31' }))
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   setLang('en')
   setLens('all')
@@ -31,10 +25,7 @@ afterEach(() => {
 function show(lens: Lens, lang: 'en' | 'th' = 'en') {
   setLang(lang)
   setLens(lens)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<ReadPage onEdit={() => {}} />))
+  draw(<ReadPage onEdit={() => {}} />)
 }
 /** Opens a fold and gives back its text. */
 async function open(cls: string): Promise<string> {
@@ -95,9 +86,7 @@ describe('the Maya day', () => {
       vi.setSystemTime(new Date(iso))
       show('all', lang)
       const text = await open('read-maya')
-      act(() => root?.unmount())
-      root = null
-      box.remove()
+      clear()
       return text
     }
     expect(await on('2027-01-11T05:00:00Z')).toContain('Your day comes round again on Tuesday 12 January 2027.')

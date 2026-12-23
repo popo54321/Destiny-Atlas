@@ -1,9 +1,9 @@
 // @vitest-environment happy-dom
 // The old European cards (ROADMAP J62): the answer first, both numbers near sunset, nothing about good,
 // quiet or unlucky days on a birth card, and today's cards for someone with no birth details.
-import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { act } from 'react'
+import { box, clear, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
@@ -11,35 +11,18 @@ import { SMALL_ARTS } from '../../sections/small/registry.ts'
 import { setFollowed } from '../../shared/lens/customs.ts'
 import ShortPage from './ShortPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-12-22T05:00:00Z') })
   localStorage.clear()
   _resetPeopleCache()
 })
-const close = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
 afterEach(() => {
-  close()
   vi.useRealTimers()
   setLang('en')
 })
-function draw(page: ReactElement) {
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(page))
-}
 /** One card of the page, opened. */
 async function card(id: string): Promise<HTMLElement> {
-  close()
+  clear()
   act(() => setFollowed(SMALL_ARTS.map((a) => a.origin))) // so that it stands in the page, not in the closed line
   draw(<ShortPage go={() => {}} list={SMALL_ARTS.filter((a) => a.id === id)} />)
   const fold = box.querySelector<HTMLDetailsElement>('.short-part > details')!

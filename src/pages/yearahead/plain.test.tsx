@@ -1,7 +1,7 @@
 // Po's plain-words rule (ROADMAP 8e): every month row and date leads with everyday
 // words, and the art's own terms appear only in the small grey note or under
 // "How each art reads the year".
-import { beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
@@ -21,20 +21,6 @@ const people = [
   { date: { year: 1961, month: 11, day: 2 }, time: { hour: 22, minute: 5 }, gender: 'female' as const },
   { date: { year: 1985, month: 6, day: 21 }, time: { hour: 18, minute: 45 }, gender: 'female' as const },
 ]
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 describe('Year ahead in plain words', () => {
   for (const lang of ['th', 'en'] as const)
@@ -58,7 +44,7 @@ describe('Year ahead in plain words', () => {
     })
 
   it('shows the arts’ own script only in grey notes and the details', () => {
-    mem.set(
+    localStorage.setItem(
       'bazi.people.v1',
       JSON.stringify({
         people: [{ id: 'p1', form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 }],

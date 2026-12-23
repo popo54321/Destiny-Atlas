@@ -30,7 +30,7 @@ vi.mock('./views.ts', async (load) => {
 })
 import { act } from 'react'
 import type { ArtId } from './ids.ts'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, clear, draw, reset } from '../testing/page.tsx'
 import { DEFAULT_FORM } from '../chart/formState.ts'
 import { _resetPeopleCache } from '../people/people.ts'
 import { EVERYTHING, _resetLensCache, lensArts, lensCultures, lensOf, toggled } from '../shared/lens/lens.ts'
@@ -56,33 +56,19 @@ import ExportPage from '../pages/export/ExportPage.tsx'
 
 vi.mock('../shared/useInSteps.ts', () => import('../shared/atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
   SYSTEMS.push({ ...SYSTEMS.find((s) => s.id === 'ninestar')!, id: 'pretend' as 'ninestar', name: 'Pretend art' })
   ;(SYSTEMS_TH as Record<string, unknown>).pretend = { ...SYSTEMS_TH.ninestar, name: 'ศาสตร์สมมติ' }
 })
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
-})
+afterEach(reset)
 function show(el: React.ReactElement, lens: string, lang = 'en') {
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: true, chosen: true }))
+  choose(lens, lang, true)
   const people = [['Ann', '1994-04-15'], ['Bob', '1987-11-03']].map(([name, date], i) => ({ id: `p${i}`, form: { ...DEFAULT_FORM, name, date, time: '09:31' }, updated: '2026-12-01T00:00:00.000Z' }))
   localStorage.setItem('bazi.people.v1', JSON.stringify({ people, activeId: 'p0', meId: 'p0' }))
   _resetLensCache()
   _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
   return box.textContent!
 }
 
@@ -97,8 +83,7 @@ describe('an art that has only a reading, chosen alone', () => {
   ]
   it.each(PAGES)('%s says so', (_, page, en, th) => {
     expect(show(page, 'art:pretend')).toContain(en)
-    act(() => root?.unmount())
-    box.remove()
+    clear()
     expect(show(page, 'art:pretend', 'th')).toContain(th)
     expect(box.querySelectorAll('.no-slot')).toHaveLength(1)
   })
@@ -141,16 +126,14 @@ describe('someone who chose Everything before the tenth art came', () => {
       show(page, lens)
       box.querySelectorAll('.read-systems').forEach((x) => x.remove())
       expect(box.innerHTML).not.toMatch(/pretend/i)
-      act(() => root?.unmount())
-      box.remove()
+      clear()
     }
   })
   it('finds it in no list of a tradition’s arts either, unless they chose it', () => {
     show(<TraditionPicker lang="en" />, 'all')
     expect(box.textContent).toContain('Nine Star Ki')
     expect(box.textContent!.match(/Nine Star Ki/g)).toHaveLength(1)
-    act(() => root?.unmount())
-    box.remove()
+    clear()
     show(<TraditionPicker lang="en" />, 'world')
     expect(box.textContent!.match(/Nine Star Ki|Pretend/g)!.length).toBeGreaterThan(1)
   })

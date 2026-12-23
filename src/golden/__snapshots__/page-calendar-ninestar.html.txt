@@ -1,796 +1,796 @@
 
 ==================== en ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+<div class="plan-view-switch" role="group">⟦eFccYqh⟧
+<button class="person-chip" aria-pressed="false">For you, in plain words</button>⟦5_uU4pG⟧
+<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+<div class="cal-groups">⟦U68aNld⟧
+<span class="small muted">Calendar of:</span>⟦cOT4m9M⟧
+<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>⟦g23HNiQ⟧
 </button>
-<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>⟦kuUnKjg⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>⟦yyXPQp8⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>⟦aYyGgwI⟧
 </button>
-<button class="person-chip active" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+<button class="person-chip active" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>⟦97xjSBi⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif" data-art="ninestar">
-<div class="calendar ns-cal">
-<h2>Japanese calendar<!-- --> 暦 · 九星 <!-- -->and<!-- --> 六曜</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+<div class="art-theme cal-theme" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif" data-art="ninestar">⟦Uyf_Dqi⟧
+<div class="calendar ns-cal">⟦hc29XuQ⟧
+<h2>Japanese calendar<!-- --> 暦 · 九星 <!-- -->and<!-- --> 六曜</h2>⟦XqCkbAR⟧
+<div class="month-step">⟦PrhUWyF⟧
+<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>⟦vjQgZs8⟧
+<button type="button" class="btn secondary">Next month<!-- --> ›</button>⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+<option value="1">January</option>⟦Ogx0IJ3⟧
+<option value="2">February</option>⟦OFICmDh⟧
+<option value="3">March</option>⟦gK3AO4d⟧
+<option value="4">April</option>⟦DPpWMAl⟧
+<option value="5">May</option>⟦MTHco8R⟧
+<option value="6">June</option>⟦4COS1IT⟧
+<option value="7">July</option>⟦-ffFbS0⟧
+<option value="8">August</option>⟦aufLLVL⟧
+<option value="9">September</option>⟦GCfHiLJ⟧
+<option value="10">October</option>⟦b8t31M9⟧
+<option value="11">November</option>⟦_N_scwx⟧
+<option value="12" selected="">December</option>⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Po<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a red edge days whose star presses on yours.</p>
-<details class="fold jp-lucky">
-<summary class="fold-summary">
-<span class="fold-title">Next lucky days in Japan</span>
-<span class="fold-note">for a wallet, a lottery ticket or a new shop</span>
+<p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Po<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a red edge days whose star presses on yours.</p>⟦e5jYMpW⟧
+<details class="fold jp-lucky">⟦7pkY6L0⟧
+<summary class="fold-summary">⟦Hs-_0rx⟧
+<span class="fold-title">Next lucky days in Japan</span>⟦88XmgXm⟧
+<span class="fold-note">for a wallet, a lottery ticket or a new shop</span>⟦EcQPGcu⟧
 </summary>
 </details>
 <div class="grid">
-<div class="wd">Sun</div>
-<div class="wd">Mon</div>
-<div class="wd">Tue</div>
-<div class="wd">Wed</div>
-<div class="wd">Thu</div>
-<div class="wd">Fri</div>
-<div class="wd">Sat</div>
+<div class="wd">Sun</div>⟦WlTlGH3⟧
+<div class="wd">Mon</div>⟦JDJR9jp⟧
+<div class="wd">Tue</div>⟦n2R6-C_⟧
+<div class="wd">Wed</div>⟦AZzirwC⟧
+<div class="wd">Thu</div>⟦YO97rZY⟧
+<div class="wd">Fri</div>⟦OT89unL⟧
+<div class="wd">Sat</div>⟦JgIYkpc⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day feel-good">
-<span class="date">1</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->友引</span>
+<button class="day feel-good">⟦nm2Lwxs⟧
+<span class="date">1</span>⟦Ue0o7oq⟧
+<span class="plain-word " title="友引">Good for parties</span>⟦WyCpcNZ⟧
+<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>⟦W1STVJU⟧
+<span class="cal-term" title="六白金星 (Six White Metal)">⟦T4SAM6w⟧
+<span style="color:#7d7f86">六白</span> <!-- -->友引</span>⟦TjjGg48⟧
 </button>
-<button class="day feel-good">
-<span class="date">2</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->先負</span>
+⟦nm2Lwxs⟧
+<span class="date">2</span>⟦wH1iW4a⟧
+<span class="plain-word " title="先負">Best after noon</span>⟦MK9O8mZ⟧
+⟦W1STVJU⟧
+<span class="cal-term" title="五黄土星 (Five Yellow Earth)">⟦SDjNgzf⟧
+<span style="color:#c49a1c">五黄</span> <!-- -->先負</span>⟦ZT1hKC6⟧
 </button>
-<button class="day rok-butsumetsu feel-neutral">
-<span class="date">3</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="ns-mark bad" title="No building 三隣亡">No build</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->仏滅</span>
+<button class="day rok-butsumetsu feel-neutral">⟦uXM5W5c⟧
+<span class="date">3</span>⟦gBDODW2⟧
+<span class="plain-word bad" title="仏滅">Least lucky</span>⟦KNmvvxL⟧
+<span class="ns-mark bad" title="No building 三隣亡">No build</span>⟦uBVDUKn⟧
+<span class="cal-term" title="四緑木星 (Four Green Wood)">⟦_GeJrLn⟧
+<span style="color:#2f7a4f">四緑</span> <!-- -->仏滅</span>⟦PaaqU33⟧
 </button>
-<button class="day rok-taian feel-neutral">
-<span class="date">4</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
+<button class="day rok-taian feel-neutral">⟦iNJ7gsn⟧
+<span class="date">4</span>⟦p8vgt1R⟧
+<span class="plain-word good" title="大安">Lucky all day</span>⟦_K4k6pn⟧
+<span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>⟦miwHbEC⟧
+<span class="cal-term" title="三碧木星 (Three Jade Wood)">⟦s-wZDbv⟧
+<span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>⟦X-e-jHI⟧
 </button>
-<button class="day feel-good">
-<span class="date">5</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->赤口</span>
+⟦nm2Lwxs⟧
+<span class="date">5</span>⟦MnfUjLK⟧
+<span class="plain-word bad" title="赤口">Only noon is good</span>⟦TFroc3S⟧
+<span class="cal-term" title="二黒土星 (Two Black Earth)">⟦IsCQoVm⟧
+<span style="color:#3a332c">二黒</span> <!-- -->赤口</span>⟦QiV9_zv⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">6</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="ns-mark good" title="Money returns 寅の日">Travel</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->先勝</span>
+<button class="day feel-neutral">⟦fEqU6Za⟧
+<span class="date">6</span>⟦yBObPyl⟧
+<span class="plain-word " title="先勝">Act early</span>⟦A4kVvXx⟧
+<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>⟦XyrwGbs⟧
+<span class="ns-mark good" title="Money returns 寅の日">Travel</span>⟦2HlbLvZ⟧
+<span class="cal-term" title="一白水星 (One White Water)">⟦cc8GUW2⟧
+<span style="color:#8a9bb0">一白</span> <!-- -->先勝</span>⟦8sFICBL⟧
 </button>
-<button class="day feel-bad">
-<span class="date">7</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="cal-term" title="九紫火星 (Nine Purple Fire)">
-<span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
+<button class="day feel-bad">⟦_4tOSI8⟧
+<span class="date">7</span>⟦JfMnkMI⟧
+⟦WyCpcNZ⟧
+<span class="cal-term" title="九紫火星 (Nine Purple Fire)">⟦Gzc8ih3⟧
+<span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>⟦eyZl1_M⟧
 </button>
-<button class="day feel-good">
-<span class="date">8</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="八白土星 (Eight White Earth)">
-<span style="color:#a06a1c">八白</span> <!-- -->先負</span>
+⟦nm2Lwxs⟧
+<span class="date">8</span>⟦WefOvwy⟧
+⟦MK9O8mZ⟧
+<span class="cal-term" title="八白土星 (Eight White Earth)">⟦2w0Wima⟧
+<span style="color:#a06a1c">八白</span> <!-- -->先負</span>⟦G7eQqHG⟧
 </button>
-<button class="day rok-taian feel-good">
-<span class="date">9</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Money, arts 巳の日">Arts</span>
-<span class="cal-term" title="七赤金星 (Seven Red Metal)">
-<span style="color:#c0352b">七赤</span> <!-- -->大安</span>
+<button class="day rok-taian feel-good">⟦o-RPEOG⟧
+<span class="date">9</span>⟦RfacSIE⟧
+⟦_K4k6pn⟧
+<span class="ns-mark good" title="Money, arts 巳の日">Arts</span>⟦8WOTMe1⟧
+<span class="cal-term" title="七赤金星 (Seven Red Metal)">⟦Z2RymCA⟧
+<span style="color:#c0352b">七赤</span> <!-- -->大安</span>⟦aVdzLbC⟧
 </button>
-<button class="day feel-good">
-<span class="date">10</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->赤口</span>
+⟦nm2Lwxs⟧
+<span class="date">10</span>⟦ZvmaRy0⟧
+⟦TFroc3S⟧
+⟦T4SAM6w⟧
+<span style="color:#7d7f86">六白</span> <!-- -->赤口</span>⟦XeufJ88⟧
 </button>
-<button class="day feel-good">
-<span class="date">11</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+<span class="date">11</span>⟦ntz9OVz⟧
+⟦A4kVvXx⟧
+⟦SDjNgzf⟧
+<span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>⟦UA9SdWq⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">12</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->友引</span>
+⟦fEqU6Za⟧
+<span class="date">12</span>⟦BUUFIOt⟧
+⟦WyCpcNZ⟧
+⟦_GeJrLn⟧
+<span style="color:#2f7a4f">四緑</span> <!-- -->友引</span>⟦_tYE6SC⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">13</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->先負</span>
+⟦fEqU6Za⟧
+<span class="date">13</span>⟦Yp82Pqh⟧
+⟦MK9O8mZ⟧
+⟦XyrwGbs⟧
+⟦s-wZDbv⟧
+<span style="color:#2c7a7b">三碧</span> <!-- -->先負</span>⟦BC2N4dw⟧
 </button>
-<button class="day rok-butsumetsu feel-good">
-<span class="date">14</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
+<button class="day rok-butsumetsu feel-good">⟦5S3eMJc⟧
+<span class="date">14</span>⟦Ev38Ipn⟧
+⟦KNmvvxL⟧
+⟦IsCQoVm⟧
+<span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>⟦dDwZaAx⟧
 </button>
-<button class="day rok-taian feel-neutral today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->大安</span>
+<button class="day rok-taian feel-neutral today" aria-current="date">⟦MZh_NOn⟧
+<span class="date">15</span>⟦8BP3s_p⟧
+⟦_K4k6pn⟧
+⟦W1STVJU⟧
+⟦cc8GUW2⟧
+<span style="color:#8a9bb0">一白</span> <!-- -->大安</span>⟦e2x78wK⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">16</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="ns-mark good" title="Best day 天赦日">Best day</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="ns-mark good" title="New round, wealth 甲子の日">Wealth</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->赤口</span>
+⟦fEqU6Za⟧
+<span class="date">16</span>⟦vtS7phB⟧
+⟦TFroc3S⟧
+<span class="ns-mark good" title="Best day 天赦日">Best day</span>⟦XFW_lM-⟧
+⟦W1STVJU⟧
+<span class="ns-mark good" title="New round, wealth 甲子の日">Wealth</span>⟦eZpdRNj⟧
+⟦cc8GUW2⟧
+<span style="color:#8a9bb0">一白</span> <!-- -->赤口</span>⟦y3tn8WP⟧
 </button>
-<button class="day feel-good">
-<span class="date">17</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+<span class="date">17</span>⟦XGmHeaI⟧
+⟦A4kVvXx⟧
+⟦IsCQoVm⟧
+<span style="color:#3a332c">二黒</span> <!-- -->先勝</span>⟦SRuQnUc⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">18</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="ns-mark bad" title="No building 三隣亡">No build</span>
-<span class="ns-mark good" title="Money returns 寅の日">Travel</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->友引</span>
+⟦fEqU6Za⟧
+<span class="date">18</span>⟦1HsJ9Pr⟧
+⟦WyCpcNZ⟧
+⟦uBVDUKn⟧
+⟦2HlbLvZ⟧
+⟦s-wZDbv⟧
+<span style="color:#2c7a7b">三碧</span> <!-- -->友引</span>⟦Du-3ArL⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">19</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->先負</span>
+⟦fEqU6Za⟧
+<span class="date">19</span>⟦dUmyZas⟧
+⟦MK9O8mZ⟧
+⟦_GeJrLn⟧
+<span style="color:#2f7a4f">四緑</span> <!-- -->先負</span>⟦r6yhHbc⟧
 </button>
-<button class="day rok-butsumetsu feel-good">
-<span class="date">20</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->仏滅</span>
+⟦5S3eMJc⟧
+<span class="date">20</span>⟦7xQgULe⟧
+⟦KNmvvxL⟧
+⟦SDjNgzf⟧
+<span style="color:#c49a1c">五黄</span> <!-- -->仏滅</span>⟦GRIASxi⟧
 </button>
-<button class="day rok-taian feel-good">
-<span class="date">21</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="ns-mark good" title="Big money luck 己巳の日">Money</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->大安</span>
+⟦o-RPEOG⟧
+<span class="date">21</span>⟦pIT6P-p⟧
+⟦_K4k6pn⟧
+⟦XyrwGbs⟧
+<span class="ns-mark good" title="Big money luck 己巳の日">Money</span>⟦cTVjtR2⟧
+⟦T4SAM6w⟧
+<span style="color:#7d7f86">六白</span> <!-- -->大安</span>⟦mid4X6o⟧
 </button>
-<button class="day feel-good">
-<span class="date">22</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="cal-term" title="七赤金星 (Seven Red Metal)">
-<span style="color:#c0352b">七赤</span> <!-- -->赤口</span>
+⟦nm2Lwxs⟧
+<span class="date">22</span>⟦8IDKsp5⟧
+⟦TFroc3S⟧
+⟦Z2RymCA⟧
+<span style="color:#c0352b">七赤</span> <!-- -->赤口</span>⟦2Jp2b_c⟧
 </button>
-<button class="day feel-good">
-<span class="date">23</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="cal-term" title="八白土星 (Eight White Earth)">
-<span style="color:#a06a1c">八白</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+<span class="date">23</span>⟦3GqHIp6⟧
+⟦A4kVvXx⟧
+⟦2w0Wima⟧
+<span style="color:#a06a1c">八白</span> <!-- -->先勝</span>⟦qronwZ3⟧
 </button>
-<button class="day feel-bad">
-<span class="date">24</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="cal-term" title="九紫火星 (Nine Purple Fire)">
-<span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
+⟦_4tOSI8⟧
+<span class="date">24</span>⟦TjkxyQW⟧
+⟦WyCpcNZ⟧
+⟦Gzc8ih3⟧
+⟦eyZl1_M⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">25</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->先負</span>
+⟦fEqU6Za⟧
+<span class="date">25</span>⟦p7AtVQ9⟧
+⟦MK9O8mZ⟧
+⟦cc8GUW2⟧
+<span style="color:#8a9bb0">一白</span> <!-- -->先負</span>⟦RdMzVmF⟧
 </button>
-<button class="day rok-butsumetsu feel-good">
-<span class="date">26</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
+⟦5S3eMJc⟧
+<span class="date">26</span>⟦4O4Y15I⟧
+⟦KNmvvxL⟧
+⟦IsCQoVm⟧
+⟦dDwZaAx⟧
 </button>
-<button class="day rok-taian feel-neutral">
-<span class="date">27</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
+⟦iNJ7gsn⟧
+<span class="date">27</span>⟦jB8UDa-⟧
+⟦_K4k6pn⟧
+⟦W1STVJU⟧
+⟦s-wZDbv⟧
+⟦X-e-jHI⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">28</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->赤口</span>
+⟦fEqU6Za⟧
+<span class="date">28</span>⟦aBrWCXT⟧
+⟦TFroc3S⟧
+⟦W1STVJU⟧
+⟦_GeJrLn⟧
+<span style="color:#2f7a4f">四緑</span> <!-- -->赤口</span>⟦_juQcfI⟧
 </button>
-<button class="day feel-good">
-<span class="date">29</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+<span class="date">29</span>⟦VUS7qZe⟧
+⟦A4kVvXx⟧
+⟦XyrwGbs⟧
+⟦SDjNgzf⟧
+⟦UA9SdWq⟧
 </button>
-<button class="day feel-good">
-<span class="date">30</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="ns-mark bad" title="No building 三隣亡">No build</span>
-<span class="ns-mark good" title="Money returns 寅の日">Travel</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->友引</span>
+⟦nm2Lwxs⟧
+<span class="date">30</span>⟦cUMHujW⟧
+⟦WyCpcNZ⟧
+⟦uBVDUKn⟧
+⟦2HlbLvZ⟧
+⟦T4SAM6w⟧
+⟦TjjGg48⟧
 </button>
-<button class="day feel-good">
-<span class="date">31</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="七赤金星 (Seven Red Metal)">
-<span style="color:#c0352b">七赤</span> <!-- -->先負</span>
+⟦nm2Lwxs⟧
+<span class="date">31</span>⟦PojVWjE⟧
+⟦MK9O8mZ⟧
+⟦Z2RymCA⟧
+<span style="color:#c0352b">七赤</span> <!-- -->先負</span>⟦7vRXhxM⟧
 </button>
 </div>
-<p class="small muted cal-today">
+<p class="small muted cal-today">⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <section>
-<h3>Your directions this month</h3>
+<h3>Your directions this month</h3>⟦1_W-g-e⟧
 <div class="ns-month">
-<figure class="ns-board">
-<figcaption>亥 month, 八白土星 centre</figcaption>
-<div class="ns-grid" data-ask-cols="3">
-<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">
-<span class="ns-dir">south-east</span>
-<b style="color:#c0352b">七赤</b>
-<span class="ns-num">7</span>
+<figure class="ns-board">⟦1DgVyJS⟧
+<figcaption>亥 month, 八白土星 centre</figcaption>⟦cFsf8So⟧
+<div class="ns-grid" data-ask-cols="3">⟦rEo_EFq⟧
+<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">⟦24LO5KR⟧
+<span class="ns-dir">south-east</span>⟦VWubSVz⟧
+<b style="color:#c0352b">七赤</b>⟦dwsSwFe⟧
+<span class="ns-num">7</span>⟦pSP0Pe5⟧
 </div>
-<div class="ns-cell mild" title="月命殺 (your month star)">
-<span class="ns-dir">south</span>
-<b style="color:#2c7a7b">三碧</b>
-<span class="ns-num">3</span>
+<div class="ns-cell mild" title="月命殺 (your month star)">⟦4Lco6ni⟧
+<span class="ns-dir">south</span>⟦R0o0JIX⟧
+<b style="color:#2c7a7b">三碧</b>⟦4DiSxbv⟧
+<span class="ns-num">3</span>⟦Cd8BmmL⟧
 </div>
-<div class="ns-cell bad" title="五黄殺 (Five Yellow: the heaviest bad direction)">
-<span class="ns-dir">south-west</span>
-<b style="color:#c49a1c">五黄</b>
-<span class="ns-num">5</span>
+<div class="ns-cell bad" title="五黄殺 (Five Yellow: the heaviest bad direction)">⟦eXGnZzf⟧
+<span class="ns-dir">south-west</span>⟦oMCQc_-⟧
+<b style="color:#c49a1c">五黄</b>⟦mbDKTmu⟧
+<span class="ns-num">5</span>⟦iIa7seM⟧
 </div>
-<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">
-<span class="ns-dir">east</span>
-<b style="color:#7d7f86">六白</b>
-<span class="ns-num">6</span>
+<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">⟦3ue9S-D⟧
+<span class="ns-dir">east</span>⟦70tK0Hd⟧
+<b style="color:#7d7f86">六白</b>⟦7Yslhxk⟧
+<span class="ns-num">6</span>⟦L-oUr58⟧
 </div>
 <div class="ns-cell">
 <span class="ns-dir">
 </span>
-<b style="color:#a06a1c">八白</b>
-<span class="ns-num">8</span>
+<b style="color:#a06a1c">八白</b>⟦Y3mKJlf⟧
+<span class="ns-num">8</span>⟦TyyzmCS⟧
 </div>
-<div class="ns-cell bad" title="本命的殺 (opposite your star: plans go off target)">
-<span class="ns-dir">west</span>
-<b style="color:#8a9bb0">一白</b>
-<span class="ns-num">1</span>
+<div class="ns-cell bad" title="本命的殺 (opposite your star: plans go off target)">⟦Mrc66cN⟧
+<span class="ns-dir">west</span>⟦UeAe44z⟧
+<b style="color:#8a9bb0">一白</b>⟦7Kx__iq⟧
+<span class="ns-num">1</span>⟦1mL_YhF⟧
 </div>
-<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside); 定位対冲 (a star opposite its home)">
-<span class="ns-dir">north-east</span>
-<b style="color:#3a332c">二黒</b>
-<span class="ns-num">2</span>
+<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside); 定位対冲 (a star opposite its home)">⟦uTdzwUE⟧
+<span class="ns-dir">north-east</span>⟦Cxo9U6I⟧
+<b style="color:#3a332c">二黒</b>⟦E9Gu_xM⟧
+<span class="ns-num">2</span>⟦kbpX6_A⟧
 </div>
-<div class="ns-cell mild" title="月命的殺 (opposite your month star)">
-<span class="ns-dir">north</span>
-<b style="color:#2f7a4f">四緑</b>
-<span class="ns-num">4</span>
+<div class="ns-cell mild" title="月命的殺 (opposite your month star)">⟦UjLtaFg⟧
+<span class="ns-dir">north</span>⟦39fAFLu⟧
+<b style="color:#2f7a4f">四緑</b>⟦edr-q4c⟧
+<span class="ns-num">4</span>⟦uRUnp1K⟧
 </div>
-<div class="ns-cell neutral" title="">
-<span class="ns-dir">north-west</span>
-<b style="color:#6b3fa0">九紫</b>
-<span class="ns-num">9</span>
+<div class="ns-cell neutral" title="">⟦ZeKbpVI⟧
+<span class="ns-dir">north-west</span>⟦gpWe30h⟧
+<b style="color:#6b3fa0">九紫</b>⟦5l_cSlD⟧
+<span class="ns-num">9</span>⟦k1BUr7U⟧
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east. Not so good: south, north.</p>
+<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east. Not so good: south, north.</p>⟦H6l08m8⟧
 </div>
 <div class="ns-month">
-<figure class="ns-board">
-<figcaption>子 month, 七赤金星 centre</figcaption>
-<div class="ns-grid" data-ask-cols="3">
-<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself); 定位対冲 (a star opposite its home)">
-<span class="ns-dir">south-east</span>
-<b style="color:#7d7f86">六白</b>
-<span class="ns-num">6</span>
+⟦1DgVyJS⟧
+<figcaption>子 month, 七赤金星 centre</figcaption>⟦BksLLXg⟧
+⟦rEo_EFq⟧
+<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself); 定位対冲 (a star opposite its home)">⟦-18VymO⟧
+⟦VWubSVz⟧
+⟦7Yslhxk⟧
+⟦L-oUr58⟧
 </div>
-<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal); 月命的殺 (opposite your month star)">
-<span class="ns-dir">south</span>
-<b style="color:#3a332c">二黒</b>
-<span class="ns-num">2</span>
+<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal); 月命的殺 (opposite your month star)">⟦1igHIp4⟧
+⟦R0o0JIX⟧
+⟦E9Gu_xM⟧
+⟦kbpX6_A⟧
 </div>
-<div class="ns-cell neutral" title="">
-<span class="ns-dir">south-west</span>
-<b style="color:#2f7a4f">四緑</b>
-<span class="ns-num">4</span>
+⟦ZeKbpVI⟧
+⟦oMCQc_-⟧
+⟦edr-q4c⟧
+⟦uRUnp1K⟧
 </div>
-<div class="ns-cell bad" title="五黄殺 (Five Yellow: the heaviest bad direction)">
-<span class="ns-dir">east</span>
-<b style="color:#c49a1c">五黄</b>
-<span class="ns-num">5</span>
+⟦eXGnZzf⟧
+⟦70tK0Hd⟧
+⟦mbDKTmu⟧
+⟦iIa7seM⟧
 </div>
 <div class="ns-cell">
 <span class="ns-dir">
 </span>
-<b style="color:#c0352b">七赤</b>
-<span class="ns-num">7</span>
+⟦dwsSwFe⟧
+⟦pSP0Pe5⟧
 </div>
-<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside)">
-<span class="ns-dir">west</span>
-<b style="color:#6b3fa0">九紫</b>
-<span class="ns-num">9</span>
+<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside)">⟦tHdR8vp⟧
+⟦UeAe44z⟧
+⟦5l_cSlD⟧
+⟦k1BUr7U⟧
 </div>
-<div class="ns-cell best" title="">
-<span class="ns-dir">north-east</span>
-<b style="color:#8a9bb0">一白</b>
-<span class="ns-num">1</span>
+<div class="ns-cell best" title="">⟦hRE40Xf⟧
+⟦Cxo9U6I⟧
+⟦7Kx__iq⟧
+⟦1mL_YhF⟧
 </div>
-<div class="ns-cell mild" title="月命殺 (your month star)">
-<span class="ns-dir">north</span>
-<b style="color:#2c7a7b">三碧</b>
-<span class="ns-num">3</span>
+⟦4Lco6ni⟧
+⟦39fAFLu⟧
+⟦4DiSxbv⟧
+⟦Cd8BmmL⟧
 </div>
-<div class="ns-cell bad" title="本命的殺 (opposite your star: plans go off target)">
-<span class="ns-dir">north-west</span>
-<b style="color:#a06a1c">八白</b>
-<span class="ns-num">8</span>
+⟦Mrc66cN⟧
+⟦gpWe30h⟧
+⟦Y3mKJlf⟧
+⟦TyyzmCS⟧
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east. Not so good: north.</p>
+<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east. Not so good: north.</p>⟦YeKy23M⟧
 </div>
 </section>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>⟦1ea_OAO⟧
 
 ==================== th ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+⟦eFccYqh⟧
+⟦5_uU4pG⟧
+⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+⟦U68aNld⟧
+⟦cOT4m9M⟧
+⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+⟦g23HNiQ⟧
 </button>
-<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+⟦kuUnKjg⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+⟦yyXPQp8⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+⟦aYyGgwI⟧
 </button>
-<button class="person-chip active" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+⟦97xjSBi⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif" data-art="ninestar">
-<div class="calendar ns-cal">
-<h2>Japanese calendar<!-- --> 暦 · 九星 <!-- -->and<!-- --> 六曜</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+⟦Uyf_Dqi⟧
+⟦hc29XuQ⟧
+⟦XqCkbAR⟧
+⟦PrhUWyF⟧
+⟦vjQgZs8⟧
+⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+⟦Ogx0IJ3⟧
+⟦OFICmDh⟧
+⟦gK3AO4d⟧
+⟦DPpWMAl⟧
+⟦MTHco8R⟧
+⟦4COS1IT⟧
+⟦-ffFbS0⟧
+⟦aufLLVL⟧
+⟦GCfHiLJ⟧
+⟦b8t31M9⟧
+⟦_N_scwx⟧
+⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Po<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a red edge days whose star presses on yours.</p>
-<details class="fold jp-lucky">
-<summary class="fold-summary">
-<span class="fold-title">Next lucky days in Japan</span>
-<span class="fold-note">for a wallet, a lottery ticket or a new shop</span>
+⟦e5jYMpW⟧
+⟦7pkY6L0⟧
+⟦Hs-_0rx⟧
+⟦88XmgXm⟧
+⟦EcQPGcu⟧
 </summary>
 </details>
 <div class="grid">
-<div class="wd">Sun</div>
-<div class="wd">Mon</div>
-<div class="wd">Tue</div>
-<div class="wd">Wed</div>
-<div class="wd">Thu</div>
-<div class="wd">Fri</div>
-<div class="wd">Sat</div>
+⟦WlTlGH3⟧
+⟦JDJR9jp⟧
+⟦n2R6-C_⟧
+⟦AZzirwC⟧
+⟦YO97rZY⟧
+⟦OT89unL⟧
+⟦JgIYkpc⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day feel-good">
-<span class="date">1</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->友引</span>
+⟦nm2Lwxs⟧
+⟦Ue0o7oq⟧
+⟦WyCpcNZ⟧
+⟦W1STVJU⟧
+⟦T4SAM6w⟧
+⟦TjjGg48⟧
 </button>
-<button class="day feel-good">
-<span class="date">2</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->先負</span>
+⟦nm2Lwxs⟧
+⟦wH1iW4a⟧
+⟦MK9O8mZ⟧
+⟦W1STVJU⟧
+⟦SDjNgzf⟧
+⟦ZT1hKC6⟧
 </button>
-<button class="day rok-butsumetsu feel-neutral">
-<span class="date">3</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="ns-mark bad" title="No building 三隣亡">No build</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->仏滅</span>
+⟦uXM5W5c⟧
+⟦gBDODW2⟧
+⟦KNmvvxL⟧
+⟦uBVDUKn⟧
+⟦_GeJrLn⟧
+⟦PaaqU33⟧
 </button>
-<button class="day rok-taian feel-neutral">
-<span class="date">4</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
+⟦iNJ7gsn⟧
+⟦p8vgt1R⟧
+⟦_K4k6pn⟧
+⟦miwHbEC⟧
+⟦s-wZDbv⟧
+⟦X-e-jHI⟧
 </button>
-<button class="day feel-good">
-<span class="date">5</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->赤口</span>
+⟦nm2Lwxs⟧
+⟦MnfUjLK⟧
+⟦TFroc3S⟧
+⟦IsCQoVm⟧
+⟦QiV9_zv⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">6</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="ns-mark good" title="Money returns 寅の日">Travel</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->先勝</span>
+⟦fEqU6Za⟧
+⟦yBObPyl⟧
+⟦A4kVvXx⟧
+⟦XyrwGbs⟧
+⟦2HlbLvZ⟧
+⟦cc8GUW2⟧
+⟦8sFICBL⟧
 </button>
-<button class="day feel-bad">
-<span class="date">7</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="cal-term" title="九紫火星 (Nine Purple Fire)">
-<span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
+⟦_4tOSI8⟧
+⟦JfMnkMI⟧
+⟦WyCpcNZ⟧
+⟦Gzc8ih3⟧
+⟦eyZl1_M⟧
 </button>
-<button class="day feel-good">
-<span class="date">8</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="八白土星 (Eight White Earth)">
-<span style="color:#a06a1c">八白</span> <!-- -->先負</span>
+⟦nm2Lwxs⟧
+⟦WefOvwy⟧
+⟦MK9O8mZ⟧
+⟦2w0Wima⟧
+⟦G7eQqHG⟧
 </button>
-<button class="day rok-taian feel-good">
-<span class="date">9</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Money, arts 巳の日">Arts</span>
-<span class="cal-term" title="七赤金星 (Seven Red Metal)">
-<span style="color:#c0352b">七赤</span> <!-- -->大安</span>
+⟦o-RPEOG⟧
+⟦RfacSIE⟧
+⟦_K4k6pn⟧
+⟦8WOTMe1⟧
+⟦Z2RymCA⟧
+⟦aVdzLbC⟧
 </button>
-<button class="day feel-good">
-<span class="date">10</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->赤口</span>
+⟦nm2Lwxs⟧
+⟦ZvmaRy0⟧
+⟦TFroc3S⟧
+⟦T4SAM6w⟧
+⟦XeufJ88⟧
 </button>
-<button class="day feel-good">
-<span class="date">11</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+⟦ntz9OVz⟧
+⟦A4kVvXx⟧
+⟦SDjNgzf⟧
+⟦UA9SdWq⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">12</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->友引</span>
+⟦fEqU6Za⟧
+⟦BUUFIOt⟧
+⟦WyCpcNZ⟧
+⟦_GeJrLn⟧
+⟦_tYE6SC⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">13</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->先負</span>
+⟦fEqU6Za⟧
+⟦Yp82Pqh⟧
+⟦MK9O8mZ⟧
+⟦XyrwGbs⟧
+⟦s-wZDbv⟧
+⟦BC2N4dw⟧
 </button>
-<button class="day rok-butsumetsu feel-good">
-<span class="date">14</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
+⟦5S3eMJc⟧
+⟦Ev38Ipn⟧
+⟦KNmvvxL⟧
+⟦IsCQoVm⟧
+⟦dDwZaAx⟧
 </button>
-<button class="day rok-taian feel-neutral today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->大安</span>
+⟦MZh_NOn⟧
+⟦8BP3s_p⟧
+⟦_K4k6pn⟧
+⟦W1STVJU⟧
+⟦cc8GUW2⟧
+⟦e2x78wK⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">16</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="ns-mark good" title="Best day 天赦日">Best day</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="ns-mark good" title="New round, wealth 甲子の日">Wealth</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->赤口</span>
+⟦fEqU6Za⟧
+⟦vtS7phB⟧
+⟦TFroc3S⟧
+⟦XFW_lM-⟧
+⟦W1STVJU⟧
+⟦eZpdRNj⟧
+⟦cc8GUW2⟧
+⟦y3tn8WP⟧
 </button>
-<button class="day feel-good">
-<span class="date">17</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+⟦XGmHeaI⟧
+⟦A4kVvXx⟧
+⟦IsCQoVm⟧
+⟦SRuQnUc⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">18</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="ns-mark bad" title="No building 三隣亡">No build</span>
-<span class="ns-mark good" title="Money returns 寅の日">Travel</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->友引</span>
+⟦fEqU6Za⟧
+⟦1HsJ9Pr⟧
+⟦WyCpcNZ⟧
+⟦uBVDUKn⟧
+⟦2HlbLvZ⟧
+⟦s-wZDbv⟧
+⟦Du-3ArL⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">19</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->先負</span>
+⟦fEqU6Za⟧
+⟦dUmyZas⟧
+⟦MK9O8mZ⟧
+⟦_GeJrLn⟧
+⟦r6yhHbc⟧
 </button>
-<button class="day rok-butsumetsu feel-good">
-<span class="date">20</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->仏滅</span>
+⟦5S3eMJc⟧
+⟦7xQgULe⟧
+⟦KNmvvxL⟧
+⟦SDjNgzf⟧
+⟦GRIASxi⟧
 </button>
-<button class="day rok-taian feel-good">
-<span class="date">21</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="ns-mark good" title="Big money luck 己巳の日">Money</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->大安</span>
+⟦o-RPEOG⟧
+⟦pIT6P-p⟧
+⟦_K4k6pn⟧
+⟦XyrwGbs⟧
+⟦cTVjtR2⟧
+⟦T4SAM6w⟧
+⟦mid4X6o⟧
 </button>
-<button class="day feel-good">
-<span class="date">22</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="cal-term" title="七赤金星 (Seven Red Metal)">
-<span style="color:#c0352b">七赤</span> <!-- -->赤口</span>
+⟦nm2Lwxs⟧
+⟦8IDKsp5⟧
+⟦TFroc3S⟧
+⟦Z2RymCA⟧
+⟦2Jp2b_c⟧
 </button>
-<button class="day feel-good">
-<span class="date">23</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="cal-term" title="八白土星 (Eight White Earth)">
-<span style="color:#a06a1c">八白</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+⟦3GqHIp6⟧
+⟦A4kVvXx⟧
+⟦2w0Wima⟧
+⟦qronwZ3⟧
 </button>
-<button class="day feel-bad">
-<span class="date">24</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="cal-term" title="九紫火星 (Nine Purple Fire)">
-<span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
+⟦_4tOSI8⟧
+⟦TjkxyQW⟧
+⟦WyCpcNZ⟧
+⟦Gzc8ih3⟧
+⟦eyZl1_M⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">25</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="一白水星 (One White Water)">
-<span style="color:#8a9bb0">一白</span> <!-- -->先負</span>
+⟦fEqU6Za⟧
+⟦p7AtVQ9⟧
+⟦MK9O8mZ⟧
+⟦cc8GUW2⟧
+⟦RdMzVmF⟧
 </button>
-<button class="day rok-butsumetsu feel-good">
-<span class="date">26</span>
-<span class="plain-word bad" title="仏滅">Least lucky</span>
-<span class="cal-term" title="二黒土星 (Two Black Earth)">
-<span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
+⟦5S3eMJc⟧
+⟦4O4Y15I⟧
+⟦KNmvvxL⟧
+⟦IsCQoVm⟧
+⟦dDwZaAx⟧
 </button>
-<button class="day rok-taian feel-neutral">
-<span class="date">27</span>
-<span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="三碧木星 (Three Jade Wood)">
-<span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
+⟦iNJ7gsn⟧
+⟦jB8UDa-⟧
+⟦_K4k6pn⟧
+⟦W1STVJU⟧
+⟦s-wZDbv⟧
+⟦X-e-jHI⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">28</span>
-<span class="plain-word bad" title="赤口">Only noon is good</span>
-<span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
-<span class="cal-term" title="四緑木星 (Four Green Wood)">
-<span style="color:#2f7a4f">四緑</span> <!-- -->赤口</span>
+⟦fEqU6Za⟧
+⟦aBrWCXT⟧
+⟦TFroc3S⟧
+⟦W1STVJU⟧
+⟦_GeJrLn⟧
+⟦_juQcfI⟧
 </button>
-<button class="day feel-good">
-<span class="date">29</span>
-<span class="plain-word " title="先勝">Act early</span>
-<span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
-<span class="cal-term" title="五黄土星 (Five Yellow Earth)">
-<span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
+⟦nm2Lwxs⟧
+⟦VUS7qZe⟧
+⟦A4kVvXx⟧
+⟦XyrwGbs⟧
+⟦SDjNgzf⟧
+⟦UA9SdWq⟧
 </button>
-<button class="day feel-good">
-<span class="date">30</span>
-<span class="plain-word " title="友引">Good for parties</span>
-<span class="ns-mark bad" title="No building 三隣亡">No build</span>
-<span class="ns-mark good" title="Money returns 寅の日">Travel</span>
-<span class="cal-term" title="六白金星 (Six White Metal)">
-<span style="color:#7d7f86">六白</span> <!-- -->友引</span>
+⟦nm2Lwxs⟧
+⟦cUMHujW⟧
+⟦WyCpcNZ⟧
+⟦uBVDUKn⟧
+⟦2HlbLvZ⟧
+⟦T4SAM6w⟧
+⟦TjjGg48⟧
 </button>
-<button class="day feel-good">
-<span class="date">31</span>
-<span class="plain-word " title="先負">Best after noon</span>
-<span class="cal-term" title="七赤金星 (Seven Red Metal)">
-<span style="color:#c0352b">七赤</span> <!-- -->先負</span>
+⟦nm2Lwxs⟧
+⟦PojVWjE⟧
+⟦MK9O8mZ⟧
+⟦Z2RymCA⟧
+⟦7vRXhxM⟧
 </button>
 </div>
-<p class="small muted cal-today">
+⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <section>
-<h3>Your directions this month</h3>
+⟦1_W-g-e⟧
 <div class="ns-month">
-<figure class="ns-board">
-<figcaption>亥 month, 八白土星 centre</figcaption>
-<div class="ns-grid" data-ask-cols="3">
-<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">
-<span class="ns-dir">ตะวันออกเฉียงใต้</span>
-<b style="color:#c0352b">七赤</b>
-<span class="ns-num">7</span>
+⟦1DgVyJS⟧
+⟦cFsf8So⟧
+⟦rEo_EFq⟧
+⟦24LO5KR⟧
+<span class="ns-dir">ตะวันออกเฉียงใต้</span>⟦Cus3WNd⟧
+⟦dwsSwFe⟧
+⟦pSP0Pe5⟧
 </div>
-<div class="ns-cell mild" title="月命殺 (your month star)">
-<span class="ns-dir">ใต้</span>
-<b style="color:#2c7a7b">三碧</b>
-<span class="ns-num">3</span>
+⟦4Lco6ni⟧
+<span class="ns-dir">ใต้</span>⟦bDOm3e3⟧
+⟦4DiSxbv⟧
+⟦Cd8BmmL⟧
 </div>
-<div class="ns-cell bad" title="五黄殺 (Five Yellow: the heaviest bad direction)">
-<span class="ns-dir">ตะวันตกเฉียงใต้</span>
-<b style="color:#c49a1c">五黄</b>
-<span class="ns-num">5</span>
+⟦eXGnZzf⟧
+<span class="ns-dir">ตะวันตกเฉียงใต้</span>⟦_0N0ePk⟧
+⟦mbDKTmu⟧
+⟦iIa7seM⟧
 </div>
-<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">
-<span class="ns-dir">ตะวันออก</span>
-<b style="color:#7d7f86">六白</b>
-<span class="ns-num">6</span>
+⟦3ue9S-D⟧
+<span class="ns-dir">ตะวันออก</span>⟦xxL95wD⟧
+⟦7Yslhxk⟧
+⟦L-oUr58⟧
 </div>
 <div class="ns-cell">
 <span class="ns-dir">
 </span>
-<b style="color:#a06a1c">八白</b>
-<span class="ns-num">8</span>
+⟦Y3mKJlf⟧
+⟦TyyzmCS⟧
 </div>
-<div class="ns-cell bad" title="本命的殺 (opposite your star: plans go off target)">
-<span class="ns-dir">ตะวันตก</span>
-<b style="color:#8a9bb0">一白</b>
-<span class="ns-num">1</span>
+⟦Mrc66cN⟧
+<span class="ns-dir">ตะวันตก</span>⟦7iZ0biH⟧
+⟦7Kx__iq⟧
+⟦1mL_YhF⟧
 </div>
-<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside); 定位対冲 (a star opposite its home)">
-<span class="ns-dir">ตะวันออกเฉียงเหนือ</span>
-<b style="color:#3a332c">二黒</b>
-<span class="ns-num">2</span>
+⟦uTdzwUE⟧
+<span class="ns-dir">ตะวันออกเฉียงเหนือ</span>⟦pFVRBmT⟧
+⟦E9Gu_xM⟧
+⟦kbpX6_A⟧
 </div>
-<div class="ns-cell mild" title="月命的殺 (opposite your month star)">
-<span class="ns-dir">เหนือ</span>
-<b style="color:#2f7a4f">四緑</b>
-<span class="ns-num">4</span>
+⟦UjLtaFg⟧
+<span class="ns-dir">เหนือ</span>⟦Jf4yM-d⟧
+⟦edr-q4c⟧
+⟦uRUnp1K⟧
 </div>
-<div class="ns-cell neutral" title="">
-<span class="ns-dir">ตะวันตกเฉียงเหนือ</span>
-<b style="color:#6b3fa0">九紫</b>
-<span class="ns-num">9</span>
+⟦ZeKbpVI⟧
+<span class="ns-dir">ตะวันตกเฉียงเหนือ</span>⟦N9eQoyc⟧
+⟦5l_cSlD⟧
+⟦k1BUr7U⟧
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east. Not so good: south, north.</p>
+⟦H6l08m8⟧
 </div>
 <div class="ns-month">
-<figure class="ns-board">
-<figcaption>子 month, 七赤金星 centre</figcaption>
-<div class="ns-grid" data-ask-cols="3">
-<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself); 定位対冲 (a star opposite its home)">
-<span class="ns-dir">ตะวันออกเฉียงใต้</span>
-<b style="color:#7d7f86">六白</b>
-<span class="ns-num">6</span>
+⟦1DgVyJS⟧
+⟦BksLLXg⟧
+⟦rEo_EFq⟧
+⟦-18VymO⟧
+⟦Cus3WNd⟧
+⟦7Yslhxk⟧
+⟦L-oUr58⟧
 </div>
-<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal); 月命的殺 (opposite your month star)">
-<span class="ns-dir">ใต้</span>
-<b style="color:#3a332c">二黒</b>
-<span class="ns-num">2</span>
+⟦1igHIp4⟧
+⟦bDOm3e3⟧
+⟦E9Gu_xM⟧
+⟦kbpX6_A⟧
 </div>
-<div class="ns-cell neutral" title="">
-<span class="ns-dir">ตะวันตกเฉียงใต้</span>
-<b style="color:#2f7a4f">四緑</b>
-<span class="ns-num">4</span>
+⟦ZeKbpVI⟧
+⟦_0N0ePk⟧
+⟦edr-q4c⟧
+⟦uRUnp1K⟧
 </div>
-<div class="ns-cell bad" title="五黄殺 (Five Yellow: the heaviest bad direction)">
-<span class="ns-dir">ตะวันออก</span>
-<b style="color:#c49a1c">五黄</b>
-<span class="ns-num">5</span>
+⟦eXGnZzf⟧
+⟦xxL95wD⟧
+⟦mbDKTmu⟧
+⟦iIa7seM⟧
 </div>
 <div class="ns-cell">
 <span class="ns-dir">
 </span>
-<b style="color:#c0352b">七赤</b>
-<span class="ns-num">7</span>
+⟦dwsSwFe⟧
+⟦pSP0Pe5⟧
 </div>
-<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside)">
-<span class="ns-dir">ตะวันตก</span>
-<b style="color:#6b3fa0">九紫</b>
-<span class="ns-num">9</span>
+⟦tHdR8vp⟧
+⟦7iZ0biH⟧
+⟦5l_cSlD⟧
+⟦k1BUr7U⟧
 </div>
-<div class="ns-cell best" title="">
-<span class="ns-dir">ตะวันออกเฉียงเหนือ</span>
-<b style="color:#8a9bb0">一白</b>
-<span class="ns-num">1</span>
+⟦hRE40Xf⟧
+⟦pFVRBmT⟧
+⟦7Kx__iq⟧
+⟦1mL_YhF⟧
 </div>
-<div class="ns-cell mild" title="月命殺 (your month star)">
-<span class="ns-dir">เหนือ</span>
-<b style="color:#2c7a7b">三碧</b>
-<span class="ns-num">3</span>
+⟦4Lco6ni⟧
+⟦Jf4yM-d⟧
+⟦4DiSxbv⟧
+⟦Cd8BmmL⟧
 </div>
-<div class="ns-cell bad" title="本命的殺 (opposite your star: plans go off target)">
-<span class="ns-dir">ตะวันตกเฉียงเหนือ</span>
-<b style="color:#a06a1c">八白</b>
-<span class="ns-num">8</span>
+⟦Mrc66cN⟧
+⟦N9eQoyc⟧
+⟦Y3mKJlf⟧
+⟦TyyzmCS⟧
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east. Not so good: north.</p>
+⟦YeKy23M⟧
 </div>
 </section>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+⟦1ea_OAO⟧

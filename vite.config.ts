@@ -108,5 +108,6 @@ export default defineConfig({
   css: { postcss: { plugins: [phoneFixRules()] } },
   // Several Thai and golden tests read hundreds of charts. On the 4-core CI runner they take
   // about 5 s, right at Vitest's default limit, so they failed by chance. 30 s gives room.
-  test: { testTimeout: 30_000, setupFiles: ['./src/testSetup.ts'] },
+  // The clock's zone is world time on every machine; tests about other zones set their own.
+  test: { testTimeout: 30_000, setupFiles: ['./src/testSetup.ts'], env: { TZ: 'UTC' } },
 })

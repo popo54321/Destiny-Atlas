@@ -10,7 +10,6 @@ import SavedNotes from './SavedNotes.tsx'
 let box: HTMLElement
 let root: Root
 beforeEach(() => {
-  vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true)
   localStorage.clear()
   _resetPeopleCache()
   dropUnread()

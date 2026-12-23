@@ -1,6 +1,6 @@
 // The calendar export: Po over 15–21 December 2026 with every art, the date ranges,
 // the size estimate, and the Export page rendered to HTML.
-import { beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -10,20 +10,6 @@ import ExportResult from './ExportResult.tsx'
 import { PREVIEW_MAX, previewBlocks } from './options.ts'
 import { EXPORT_ARTS, buildExport, checkRequest, estimateChars, exportTasks, type ExportRequest } from '../../export/calendar/document.ts'
 import { presetRange, spanDays } from '../../export/calendar/range.ts'
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const po = computeChart({
   date: { year: 1994, month: 4, day: 15 },
@@ -186,7 +172,7 @@ describe('Export page renders', () => {
     expect(html).toContain('--accent:')
   })
   it('shows the problem when no art is ticked', () => {
-    mem.set('bazi.calendarExport.v1', JSON.stringify({ arts: [], preset: 'custom', from: '2026-12-15', to: '2026-12-21' }))
+    localStorage.setItem('bazi.calendarExport.v1', JSON.stringify({ arts: [], preset: 'custom', from: '2026-12-15', to: '2026-12-21' }))
     const html = renderToString(<ExportPage />)
     expect(html).toContain('Tick at least one art.')
     expect(html).toContain('<option value="15" selected="">15</option>')

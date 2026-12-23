@@ -1,5 +1,5 @@
 // Good days for two people on the page (ROADMAP J38): opened from Compatibility, offered for a wedding, and the calendar file.
-import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T05:00:00Z'))
@@ -23,23 +23,10 @@ import { askGoodDays, clearGoodDaysAsk } from './handoff.ts'
 import { dayEvents, fileName, pairEvents } from './calendarFile.ts'
 import { toIcs } from '../../calendar/ics.ts'
 
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 const place = { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
 const who = (id: string, name: string, date: string, gender: string) => ({ id, form: { name, date, time: '09:00', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 })
 const save = (n: number) => {
-  mem.set('bazi.people.v1', JSON.stringify({ people: [who('p1', 'Ann', '1991-03-04', 'female'), who('p2', 'Ben', '1990-09-12', 'male')].slice(0, n), activeId: 'p1', meId: 'p1' }))
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [who('p1', 'Ann', '1991-03-04', 'female'), who('p2', 'Ben', '1990-09-12', 'male')].slice(0, n), activeId: 'p1', meId: 'p1' }))
   _resetPeopleCache()
 }
 const text = (html: string) => html.replace(/<[^>]*>/g, '').replace(/&quot;/g, '"')

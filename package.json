@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "contrast": "node scripts/contrast.ts",
+    "offline": "npm run build && node scripts/offline.ts",
     "calendar": "node scripts/calendar.ts",
     "android": "npm run build && npx cap sync android"
   },
@@ -39,6 +40,7 @@
     "happy-dom": "^21.0.4",
     "oxlint": "^1.97.0",
     "playwright": "1.63.0",
+    "postcss": "^8.5.35",
     "typescript": "~7.0.2",
     "vite": "^8.4.3",
     "vitest": "^5.1.2"

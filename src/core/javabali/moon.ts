@@ -4,7 +4,7 @@
 //
 // The count was checked against every Nyepi from 2010 to 2027 and is moved now and then by Bali's Hindu
 // council, so it gives nothing outside those years. MOON_TO may move on once a new Nyepi date is checked;
-// cycle.test.ts fails from January 2029 to say so.
+// ROADMAP "To look up again" says when.
 import { dayNumber } from '../lunisolar/index.ts'
 import type { YMD } from '../time/date.ts'
 

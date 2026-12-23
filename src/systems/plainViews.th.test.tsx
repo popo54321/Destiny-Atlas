@@ -1,6 +1,6 @@
 // Thai version of plainViews.test.tsx. Server rendering reads the language from
 // the server snapshot (always English), so Thai is forced here.
-import { beforeAll, describe, expect, it, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../chart/engine/chart.ts'
 import ThaiView from '../arts/thai/ThaiView.tsx'
@@ -16,19 +16,7 @@ vi.mock('../i18n/lang.ts', async (orig) => {
   return { ...real, useLang: () => ['th', real.setLang] as const }
 })
 
-const mem = new Map<string, string>([['bazi.lang.v1', 'th']])
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
+localStorage.setItem('bazi.lang.v1', 'th')
 
 const po = computeChart({ gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 })
 

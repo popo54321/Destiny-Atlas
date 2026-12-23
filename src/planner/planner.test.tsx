@@ -1,13 +1,13 @@
 // @vitest-environment happy-dom
 // Your year in plain words (ROADMAP J15): the month grid's facts for Po, the element guide, and the
 // three places it shows (Calendar, Readings, Year ahead's "Print my year"), in English and Thai.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { PO, box, choose, draw, savePeople, reset } from '../testing/page.tsx'
 import { computeChart } from '../chart/engine/chart.ts'
 import { gdPerson } from '../calendar/gooddays/person.ts'
 import { _resetPeopleCache } from '../people/people.ts'
@@ -25,16 +25,7 @@ import YearAheadPage from '../pages/yearahead/YearAheadPage.tsx'
 
 vi.mock('../shared/useInSteps.ts', () => import('../shared/atOnce.ts'))
 
-// Po, as in src/golden/fixtures.ts (which this happy-dom test cannot load: it replaces localStorage).
-const FORM = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
 const po = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Po')
-function savePeople() {
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form: FORM, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
-  _resetPeopleCache()
-  // Everything, combined: the view these tests were written for (ROADMAP J16).
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
-  _resetLensCache()
-}
 
 describe('month plan', () => {
   const days = monthPlan(2026, 12, po, 7)
@@ -91,25 +82,15 @@ describe('element guide', () => {
   })
 })
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetPeopleCache()
-})
+afterEach(reset)
 function show(el: React.ReactNode, lang: 'en' | 'th', people = true) {
-  if (people) savePeople()
   localStorage.setItem('bazi.lang.v1', lang)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  if (people) {
+    savePeople(PO)
+    // Everything, combined: the view these tests were written for (ROADMAP J16).
+    choose('all', lang, true)
+  }
+  draw(el)
 }
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent?.trim() === text)!
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
@@ -156,7 +137,7 @@ describe('Calendar: For you, in plain words', () => {
   })
 
   it('asks for birth details when the person has no usable birth date', () => {
-    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'x', form: { ...FORM, date: '' }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'x', meId: 'x' }))
+    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'x', form: { ...PO, date: '' }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'x', meId: 'x' }))
     _resetPeopleCache()
     show(<CalendarPage />, 'en', false)
     expect(box.textContent).toContain('needs your birth details first')

@@ -2,8 +2,8 @@
 // The Short readings page (ROADMAP J98): all the small arts whatever is chosen, what a newcomer sees,
 // an art that needs no birth details, and a card that can't be fetched.
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { act } from 'react'
+import { box, clear, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
@@ -16,11 +16,8 @@ import ShortPage from './ShortPage.tsx'
 
 vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 const go = vi.fn()
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
@@ -31,20 +28,11 @@ beforeEach(() => {
   go.mockClear()
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   setLang('en')
   setLens('all')
 })
 const nid = (more = {}) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1994-04-15', time: '09:31', ...more }))
-function draw(page: ReactElement) {
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(page))
-}
 const show = (list?: readonly SmallArt[]) => draw(<ShortPage go={go} list={list} />)
 const folds = () => [...box.querySelectorAll<HTMLDetailsElement>('.short-part > details')]
 /** Follows every people with a small art, so that all of them stand in the page. */
@@ -143,9 +131,7 @@ describe('the way there', () => {
     for (const page of ['read', 'year']) {
       draw(page === 'read' ? <ReadPage onEdit={() => {}} /> : <YearAheadPage />)
       expect(box.querySelector('a[href="#short"]')?.textContent).toBe('See all short readings')
-      act(() => root!.unmount())
-      box.remove()
+      clear()
     }
-    root = null
   })
 })

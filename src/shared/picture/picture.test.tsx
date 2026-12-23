@@ -2,7 +2,7 @@
 // Pictures to share (ROADMAP J40): lines that break where they may, no names or birthdays unless
 // they are turned on, and the right way to hand the picture over.
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, drawLoaded } from '../../testing/page.tsx'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { withPeople, type ShareCard } from './card.ts'
 import { SharePicture } from './SharePicture.tsx'
@@ -57,64 +57,56 @@ describe('names and birthdays', () => {
 })
 
 describe('the panel', () => {
-  let root: Root
-  let host: HTMLElement
   beforeEach(() => {
-    ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
     drawn.cards = []
-    host = document.body.appendChild(document.createElement('div'))
-    root = createRoot(host)
     URL.createObjectURL = () => 'blob:x'
     URL.revokeObjectURL = () => {}
   })
-  afterEach(async () => {
-    await act(async () => root.unmount())
-    host.remove()
+  afterEach(() => {
     vi.unstubAllGlobals()
   })
-  const button = (t: string) => [...host.querySelectorAll('button')].find((b) => b.textContent!.includes(t))
+  const button = (t: string) => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(t))
   const open = async () => {
-    await act(async () => root.render(<SharePicture name="holy-moo-match" card={() => CARD} people={PEOPLE} />))
+    await drawLoaded(<SharePicture name="holy-moo-match" card={() => CARD} people={PEOPLE} />)
     await act(async () => button(w.open)!.click())
     await vi.waitFor(async () => {
       await act(async () => {})
-      expect(host.querySelector('.pic-box img')).toBeTruthy()
+      expect(box.querySelector('.pic-box img')).toBeTruthy()
     })
   }
   it('draws the picture with no names, and both switches off, each time it opens', async () => {
     await open()
-    expect([...host.querySelectorAll('input')].map((i) => i.checked)).toEqual([false, false])
+    expect([...box.querySelectorAll('input')].map((i) => i.checked)).toEqual([false, false])
     expect(JSON.stringify(drawn.cards)).not.toMatch(/Aom|Ben|1988/)
-    await act(async () => host.querySelector('input')!.click())
+    await act(async () => box.querySelector('input')!.click())
     await vi.waitFor(() => expect(JSON.stringify(drawn.cards.at(-1))).toContain('Aom'))
-    await act(async () => (host.querySelector('.sheet-done') as HTMLElement).click())
+    await act(async () => (box.querySelector('.sheet-done') as HTMLElement).click())
     await act(async () => button(w.open)!.click())
-    expect([...host.querySelectorAll('input')].map((i) => i.checked)).toEqual([false, false])
+    expect([...box.querySelectorAll('input')].map((i) => i.checked)).toEqual([false, false])
   })
   it('takes a picture with a name away at once when the name is unticked, so it can’t be saved', async () => {
     await open()
-    const name = () => host.querySelector('input')!
+    const name = () => box.querySelector('input')!
     await act(async () => name().click())
-    await vi.waitFor(() => expect(host.querySelector('.pic-box img')).toBeTruthy())
+    await vi.waitFor(() => expect(box.querySelector('.pic-box img')).toBeTruthy())
     // Straight after the tap, before the new picture is drawn.
     act(() => name().click())
-    expect(host.querySelector('.pic-box')).toBeNull()
+    expect(box.querySelector('.pic-box')).toBeNull()
     await vi.waitFor(async () => {
       await act(async () => {})
-      expect(host.querySelector('.pic-box img')).toBeTruthy()
+      expect(box.querySelector('.pic-box img')).toBeTruthy()
     })
     expect(JSON.stringify(drawn.cards.at(-1))).not.toContain('Aom')
   })
   it('offers a share sheet where the browser has one for pictures, and a download everywhere', async () => {
     await open()
     expect(button(w.save)).toBeTruthy()
-    expect(host.querySelector('.pic-buttons')!.children).toHaveLength(1)
-    await act(async () => root.unmount())
-    root = createRoot(host)
+    expect(box.querySelector('.pic-buttons')!.children).toHaveLength(1)
+    clear()
     const share = vi.fn<(d: { files: File[] }) => Promise<void>>(async () => {})
     Object.assign(navigator, { share, canShare: () => true })
     await open()
-    await act(async () => (host.querySelector('.pic-buttons button') as HTMLElement).click())
+    await act(async () => (box.querySelector('.pic-buttons button') as HTMLElement).click())
     expect(share.mock.calls[0][0].files[0].name).toBe('holy-moo-match.png')
     Object.assign(navigator, { share: undefined, canShare: undefined })
   })

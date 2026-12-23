@@ -4,7 +4,6 @@
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
-  ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'UTC'
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
@@ -14,6 +13,7 @@ import MatchPage from '../pages/match/MatchPage.tsx'
 import type { MatchPerson, Purpose } from '../match/types.ts'
 import { yearAhead } from '../yearahead/yearAhead.ts'
 import YearAheadPage from '../pages/yearahead/YearAheadPage.tsx'
+import { fold } from './fold.ts'
 import { LANGS, PEOPLE, TODAY, gdOf, head, htmlLines, inLang, savePeople, stableLite } from './fixtures.ts'
 
 const matchPerson = (i: number): MatchPerson => ({ ...gdOf(PEOPLE[i]), names: { birth: PEOPLE[i].birthName } })
@@ -31,7 +31,7 @@ describe('golden: year ahead', () => {
     savePeople()
     const out: string[] = []
     for (const lang of LANGS) out.push(head(lang), htmlLines(inLang(lang, () => renderToString(<YearAheadPage />))))
-    await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/page-yearahead.html.txt')
+    await expect(fold(out.join('\n'))).toMatchFileSnapshot('__snapshots__/page-yearahead.html.txt')
   }, 60_000)
 })
 
@@ -59,6 +59,6 @@ describe('golden: compatibility', () => {
     savePeople()
     const out: string[] = []
     for (const lang of LANGS) out.push(head(lang), htmlLines(inLang(lang, () => renderToString(<MatchPage />))))
-    await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/page-match.html.txt')
+    await expect(fold(out.join('\n'))).toMatchFileSnapshot('__snapshots__/page-match.html.txt')
   }, 60_000)
 })

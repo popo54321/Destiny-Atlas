@@ -1,11 +1,7 @@
 // Northern Thai days (ROADMAP J57): days printed in the Lanna calendars of Chiang Mai University (CMU) and
 // Rajamangala University of Technology Lanna (RL), and what the region setting does and doesn't change
 // (docs/world-2026/arts/lanna/calculation.md section 7, sources.md sections 3 to 5, fit.md section 7).
-import { afterEach, describe, expect, it, vi } from 'vitest'
-vi.hoisted(() => {
-  const m = new Map<string, string>()
-  vi.stubGlobal('localStorage', { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k), clear: () => m.clear(), key: () => null, length: 0 })
-})
+import { afterEach, describe, expect, it } from 'vitest'
 import { run } from '../../calendar/gooddays/agree.ts'
 import { findDays, type DayResult } from '../../calendar/gooddays/finder.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'

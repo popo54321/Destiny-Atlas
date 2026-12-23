@@ -1,4 +1,4 @@
-import { beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
@@ -8,20 +8,6 @@ import { branchRelation } from '../../match/branches.ts'
 import { compare, matchText, overallTone } from '../../match/match.ts'
 import { ashtakoota, vashyaOf, vedicMatch } from '../../arts/vedic/match.ts'
 import type { ArtMatch } from '../../match/types.ts'
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const base = { timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 const po = gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, gender: 'male' }), 'Po')
@@ -177,13 +163,13 @@ describe('Compatibility page', () => {
   const form = (name: string, date: string, time: string, gender: string) => ({ name, date, time, timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
 
   it('asks for a second person when only one is saved', () => {
-    mem.set('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('Po', '1994-04-15', '09:31', 'male'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
+    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('Po', '1994-04-15', '09:31', 'male'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
     _resetPeopleCache()
     expect(renderToString(<MatchPage />)).toContain('needs two people')
   })
 
   it('compares the two saved people', () => {
-    mem.set(
+    localStorage.setItem(
       'bazi.people.v1',
       JSON.stringify({
         people: [

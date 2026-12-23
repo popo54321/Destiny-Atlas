@@ -2,7 +2,7 @@
 // Choosing a tradition also chooses its customs, and they can't be taken off (J124).
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset } from '../../testing/page.tsx'
 import { ART_BASE, ORDER } from '../../arts/base.ts'
 import type { ArtId } from '../../arts/ids.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
@@ -27,39 +27,16 @@ import { sortWorld } from './useWorld.ts'
 
 const T = (t: string) => ({ en: t, th: t })
 const page = { go: () => {}, tabs: [] }
-let root: Root | null = null
-let box: HTMLDivElement
-const clear = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 afterEach(() => {
-  clear()
-  localStorage.clear()
-  _resetLensCache()
-  _resetFollowed()
+  reset()
   for (const w of [CHARMS_WORLD, DREAMS_WORLD, HOUSE_WORLD, PRAY_WORLD]) w._set()
 })
-function choose(lens: Lens, followed: OriginId[] = [], lang = 'en') {
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  localStorage.setItem('bazi.customs.v1', JSON.stringify(followed))
-  _resetLensCache()
-  _resetFollowed()
-  _resetPeopleCache()
-}
 function show(el: ReactElement, lens: Lens, followed: OriginId[] = []) {
-  if (root) clear()
-  choose(lens, followed)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  choose(lens, 'en', false, followed)
+  draw(el)
 }
 const locked = (lens: Lens) => (Object.keys(ORIGINS) as OriginId[]).filter((o) => broughtBy(o, lens))
 
@@ -208,7 +185,7 @@ describe('the shared rules', () => {
     expect(isMine('irish', 'culture:western')).toBe(false)
   })
   it('names the choice without a people it already brings', () => {
-    choose('culture:javabali', ['balinese', 'turkish'])
+    choose('culture:javabali', 'en', false, ['balinese', 'turkish'])
     expect(mineLabel('en')).toBe('Java and Bali + Turkish')
   })
   it('starts every page on a filter that holds each chosen tradition the page has', () => {
@@ -226,7 +203,7 @@ describe('the shared rules', () => {
     const ids = (l: X[]) => l.map((y) => y.id).join('')
     choose('mix:japanese+burmese')
     expect([ids(sorted().shown), ids(sorted().rest)]).toEqual(['bca', 'de'])
-    choose('world', ['turkish'])
+    choose('world', 'en', false, ['turkish'])
     expect([ids(sorted().shown), ids(sorted().rest)]).toEqual(['dabc', 'e'])
   })
 })

@@ -1,25 +1,18 @@
 // @vitest-environment happy-dom
 // The date boxes: a year typed in either count gives the same day, and nothing half typed gets out.
 import { act, useState } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, redraw } from '../../testing/page.tsx'
 import { afterEach, beforeEach, expect, test } from 'vitest'
 import { KEYS, remove } from '../store/index.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { setYears } from '../../i18n/years.ts'
 import DateField from './DateField.tsx'
 
-let box: HTMLDivElement
-let root: Root
 let said: string[]
 beforeEach(() => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-  box = document.body.appendChild(document.createElement('div'))
-  root = createRoot(box)
   said = []
 })
 afterEach(() => {
-  act(() => root.unmount())
-  box.remove()
   remove(KEYS.years)
   setLang('en')
 })
@@ -33,7 +26,7 @@ function Host({ start }: { start: string }) {
     </>
   )
 }
-const show = (start: string) => act(() => root.render(<Host start={start} />))
+const show = (start: string) => redraw(<Host start={start} />)
 const year = () => box.querySelector('input')!
 const type = (text: string) =>
   act(() => {
@@ -89,7 +82,7 @@ function Birth({ start }: { start: string }) {
   const [asked, setAsked] = useState(false)
   return <DateField label="Birth date" value={v} onChange={(x) => { said.push(x); setV(x) }} onOldYear={asked ? undefined : (x) => { said.push(x); setV(x); setAsked(true) }} />
 }
-const birth = (start: string) => act(() => root.render(<Birth start={start} />))
+const birth = (start: string) => redraw(<Birth start={start} />)
 const answers = () => [...box.querySelectorAll<HTMLButtonElement>('.old-year button')]
 
 test('asks about an old Thai year, and changes nothing until it is answered', () => {
@@ -157,7 +150,7 @@ test('Thai digits count as figures', () => {
 })
 
 test('a year before the first one, or a day still to come, says so', () => {
-  const on = (min?: string, past?: boolean) => act(() => root.render(<DateField label="x" value="" min={min} past={past} onChange={(x) => said.push(x)} />))
+  const on = (min?: string, past?: boolean) => redraw(<DateField label="x" value="" min={min} past={past} onChange={(x) => said.push(x)} />)
   on('1900-01-01', true)
   type('1885')
   expect(note()).toBe('The app goes back to AD 1900.')
@@ -181,7 +174,7 @@ test('a form is not sent with half a date', () => {
       </form>
     )
   }
-  act(() => root.render(<Form />))
+  redraw(<Form />)
   const send = () => act(() => box.querySelector('button')!.click())
   send()
   expect(sent).toEqual(['']) // left empty is fine

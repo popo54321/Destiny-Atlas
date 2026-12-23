@@ -1,5 +1,5 @@
 import { ARTS } from '../../arts/registry.ts'
-import { beforeAll, describe, expect, it, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import '../../arts/everyArt.ts'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
@@ -20,20 +20,6 @@ vi.mock('../../i18n/lang.ts', async (orig) => {
 
 // The text for an AI chat is copied, not drawn; here it is drawn, to read it.
 vi.mock('../../systems/CopyText.tsx', () => ({ default: ({ text }: { text: string }) => <pre>{text}</pre> }))
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const base = { timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 /** Varied people: dates across 60 years, some without a birth time, both genders, some with a saved birth name. */
@@ -101,7 +87,7 @@ describe('Compatibility in Thai', () => {
   })
 
   it('shows the page in Thai', () => {
-    mem.set(
+    localStorage.setItem(
       'bazi.people.v1',
       JSON.stringify({
         people: [
@@ -112,7 +98,7 @@ describe('Compatibility in Thai', () => {
         meId: 'p1',
       }),
     )
-    mem.set('bazi.lang.v1', 'th')
+    localStorage.setItem('bazi.lang.v1', 'th')
     _resetPeopleCache()
     const html = renderToString(<MatchPage />)
     expect(html).toContain('ดวงคู่')
@@ -125,7 +111,7 @@ describe('Compatibility in Thai', () => {
     expect(html).not.toContain('Adjust')
   })
   it('calls people with no name คนที่ 1 and คนที่ 2 on the page, and Person 1 and Person 2 only in the English text (J110)', () => {
-    mem.set('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('', '1994-04-15', '09:31', 'male'), updated: 1 }, { id: 'p2', form: form('', '1996-08-20', '14:00', 'female'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
+    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('', '1994-04-15', '09:31', 'male'), updated: 1 }, { id: 'p2', form: form('', '1996-08-20', '14:00', 'female'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
     _resetPeopleCache()
     const html = renderToString(<MatchPage />)
     const copied = html.slice(html.indexOf('<pre>'), html.indexOf('</pre>'))

@@ -2,7 +2,7 @@
 // The month's good days (ROADMAP J80): short, always with a time, and the same as Good days says.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import { setLang, type Lang } from '../../i18n/lang.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -13,35 +13,21 @@ import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
 import MonthDaysPage from './MonthDaysPage.tsx'
 import { MONTH_PURPOSES, kalaDates, monthList } from './monthList.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
 let went = ''
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-05-01T03:00:00Z') })
 })
-const close = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
 afterEach(() => {
-  close()
   vi.setSystemTime(new Date('2027-05-01T03:00:00Z'))
   act(() => setThaiRegion(null))
   clearGoodDaysAsk()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
+  reset()
 })
-function draw(el: React.ReactElement, lang: Lang = 'en') {
+function show(el: React.ReactElement, lang: Lang = 'en') {
   setLang(lang)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
 }
-const page = (lang?: Lang) => draw(<MonthDaysPage go={(t) => (went = t)} />, lang)
+const page = (lang?: Lang) => show(<MonthDaysPage go={(t) => (went = t)} />, lang)
 const tap = (text: string) => act(() => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!.click())
 /** What each day of a list on screen says, by its date. */
 const said = () => new Map([...box.querySelectorAll('.gd-best .gd-best-list > li')].map((li) => [li.querySelector('b')!.textContent!, { grade: li.querySelector('.grade')!.textContent, time: li.querySelector('.gd-best-time')!.textContent }]))
@@ -99,20 +85,19 @@ describe('the page', () => {
       tap(lang === 'th' ? 'หาวันที่เหมาะกับฉัน' : 'Find days that suit me')
       expect(went).toBe('gooddays')
       expect(peekGoodDaysAsk()).toMatchObject({ purpose: 'car', from: '2027-05-01', days: 31, art: 'thai' })
-      close()
-      draw(<GoodDaysView />, lang)
+      clear()
+      show(<GoodDaysView />, lang)
       const there = said()
       expect(there.size).toBe(3)
       for (const [day, v] of there) expect(list.get(day)).toEqual(v)
-      close()
+      clear()
     }
   })
   it('does not change with the person’s birth date', () => {
     page()
     const before = said()
-    close()
-    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31' }, updated: '' }], activeId: 'a', meId: 'a' }))
-    _resetPeopleCache()
+    clear()
+    savePeople({ ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31' })
     page()
     expect(said()).toEqual(before)
   })

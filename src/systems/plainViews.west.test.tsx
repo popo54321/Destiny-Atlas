@@ -1,27 +1,13 @@
 // The Thai, Vedic and Western chart cards on Readings lead with everyday words:
 // no table cell shows an art term without plain words beside it, and the
 // reading's part titles are the everyday ones, with the art's title as a note.
-import { beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart, type ChartInput } from '../chart/engine/chart.ts'
 import ThaiView from '../arts/thai/ThaiView.tsx'
 import VedicView from '../arts/vedic/VedicView.tsx'
 import WesternView from '../arts/western/WesternView.tsx'
 import { TERMS_EN, jargonCells } from './plainViews.check.ts'
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const base = { gender: 'male' as const, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 const PEOPLE: Record<string, ChartInput> = {

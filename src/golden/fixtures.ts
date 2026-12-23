@@ -2,10 +2,9 @@
 // The golden files under __snapshots__ freeze what the app says today, so the
 // rebuild can move code without changing a word. If a change to the words is
 // meant, run `npx vitest run src/golden -u` and check the diff in the pull request.
+// The biggest files are folded (fold.ts).
 //
-// Each test file starts with the same vi.hoisted block (clock fixed at
-// 2026-12-15 05:00 UTC, time zone UTC), then imports this file, which puts an
-// in-memory localStorage in place before any app code reads it.
+// Each test file starts with the same vi.hoisted block (clock fixed at 2026-12-15 05:00 UTC).
 import { computeChart, type ChartInput, type ChartResult } from '../chart/engine/chart.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
 import type { FormState } from '../chart/formState.ts'
@@ -15,18 +14,6 @@ import type { Reading } from '../reading/types.ts'
 import type { RowResult } from '../core/agree/index.ts'
 
 export const TODAY = new Date('2026-12-15T05:00:00Z')
-
-const mem = new Map<string, string>()
-globalThis.localStorage = {
-  getItem: (k: string) => mem.get(k) ?? null,
-  setItem: (k: string, v: string) => void mem.set(k, String(v)),
-  removeItem: (k: string) => void mem.delete(k),
-  clear: () => mem.clear(),
-  key: (i: number) => [...mem.keys()][i] ?? null,
-  get length() {
-    return mem.size
-  },
-} as Storage
 
 export const LANGS: Lang[] = ['en', 'th']
 

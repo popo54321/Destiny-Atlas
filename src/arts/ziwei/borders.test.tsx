@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // Two charts for a birth on a border (J85, docs/world-2026/core/ziwei-fengshui.md, rule 9).
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, redraw } from '../../testing/page.tsx'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { bornAt, hourBorder } from '../../chart/engine/border.ts'
@@ -115,24 +115,17 @@ describe('a choice', () => {
 })
 
 describe('on the page', () => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-  let box: HTMLDivElement
-  let root: Root
   beforeEach(() => {
     localStorage.clear()
     _resetPeopleCache()
     setLang('en')
-    box = document.body.appendChild(document.createElement('div'))
-    root = createRoot(box)
   })
   afterEach(() => {
-    act(() => root.unmount())
-    box.remove()
     setLang('en')
   })
-  const draw = () => {
+  const show = () => {
     const p = activePerson()
-    act(() => root.render(<Borders base={chartFor(p.form).chart!} personId={p.id} today={TODAY} />))
+    redraw(<Borders base={chartFor(p.form).chart!} personId={p.id} today={TODAY} />)
   }
   const open = () =>
     act(() => {
@@ -144,26 +137,26 @@ describe('on the page', () => {
 
   it('draws nothing for a birth away from a border', () => {
     addPerson(clock('1994-04-15', '10:00'))
-    draw()
+    show()
     expect(box.innerHTML).toBe('')
   })
   it('stays folded, compares the two, saves the choice, and takes it back', () => {
     addPerson(clock('1994-04-15', '09:05'))
-    draw()
+    show()
     expect(box.querySelector('details')!.open).toBe(false)
     expect(box.textContent).toContain('close to a change of hour')
     open()
     expect(box.textContent).toContain('5 minutes after a change')
     expect(box.textContent).toContain('before or after 09:00 by the clock')
     act(() => button('Use 07:00 to 09:00').click())
-    draw()
+    show()
     expect(activePerson().form.borderPick).toMatchObject({ hour: '辰' })
     expect(ziweiChart(chartFor(activePerson().form).chart!)!.input.hourBranch).toBe('辰')
     expect(box.textContent).toContain('You chose: 07:00 to 09:00')
     // The choice goes into the saved file and comes back.
     const file = exportPeople()
     act(() => button('own count').click())
-    draw()
+    show()
     expect(activePerson().form.borderPick).toBeUndefined()
     removePerson(activePerson().id)
     importPeople(file)
@@ -172,7 +165,7 @@ describe('on the page', () => {
   it('speaks Thai with no Chinese signs', () => {
     addPerson(clock('2009-06-28', '09:05'))
     act(() => setLang('th'))
-    draw()
+    show()
     act(() => {
       for (const d of box.querySelectorAll('details')) {
         d.open = true

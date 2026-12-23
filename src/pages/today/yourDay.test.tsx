@@ -1,14 +1,14 @@
 // @vitest-environment happy-dom
 // Home's "Your day" card (ROADMAP J30): it answers in everyday words, agrees with Today and Good
 // days, shows only the chosen arts, and on a day to be careful says what to do about it.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import '../../arts/everyArt.ts'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import { ORDER } from '../../arts/registry.ts'
 import { findDays } from '../../calendar/gooddays/finder.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
@@ -43,30 +43,12 @@ const all = <T,>(g: Generator<unknown, T>): T => {
   }
 }
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
-})
+afterEach(reset)
 async function show(lens: Lens, combine = false, lang = 'en', today = '2026-12-22', clock = '03:00') {
   vi.setSystemTime(new Date(`${today}T${clock}:00Z`))
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine, chosen: true }))
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p0', form: FORM, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'p0', meId: 'p0' }))
-  _resetLensCache()
-  _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<YourDay />))
+  choose(lens, lang, combine)
+  savePeople(FORM)
+  draw(<YourDay />)
   const first = box.textContent!
   const wait = async (done: () => boolean) => {
     for (let i = 0; i < 600 && !done(); i++) await act(() => new Promise((r) => setTimeout(r, 5)))
@@ -198,8 +180,7 @@ describe('the card', () => {
     await show('art:thai', false, 'en', plain, '02:20')
     expect(box.textContent).toContain('No hour stands out today.')
     expect(box.textContent).toMatch(/Next good hours: .+, \d\d:\d\d–\d\d:\d\d\./)
-    act(() => root!.unmount())
-    root = null
+    clear()
     const had = days(60).find((iso) => dayHours(ask('art:thai', iso), null, 0).had)!
     await show('art:thai', false, 'th', had, '16:59')
     expect(box.textContent).toMatch(/ช่วงดีของวันนี้ผ่านไปแล้วช่วงดีถัดไปคือ.+ \d\d:\d\d–\d\d:\d\d น\./)
@@ -224,8 +205,7 @@ describe('the card', () => {
     await show('art:thai')
     expect(rows()).toHaveLength(1)
     expect(rows()[0].querySelector('a')!.getAttribute('href')).toBe('#today')
-    act(() => root!.unmount())
-    root = null
+    clear()
     await show('culture:chinese')
     expect(rows()).toHaveLength(0)
   })

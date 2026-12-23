@@ -6,7 +6,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-22T05:00:00Z'))
 })
 import { act, type ReactNode } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, drawLoaded } from '../../testing/page.tsx'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addPerson, setActive } from '../../people/people.ts'
@@ -18,20 +18,14 @@ import YearAheadPage from './YearAheadPage.tsx'
 
 vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 let noTime = ''
 let withTime = ''
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
   noTime = addPerson({ ...DEFAULT_FORM, name: 'No time', date: '1994-04-15', time: '12:00', timeUnknown: true, place })
   withTime = addPerson({ ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place })
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   setLang('en')
   setLens('all')
 })
@@ -39,10 +33,7 @@ async function show(id: string, lens: Lens, node: ReactNode, lang: 'en' | 'th' =
   setActive(id)
   setLang(lang)
   setLens(lens)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  await act(async () => root!.render(node))
+  await drawLoaded(node)
 }
 const card = () => box.querySelector<HTMLDetailsElement>('details.ya-art-years')
 const text = () => card()!.textContent!
@@ -53,7 +44,7 @@ describe('the card on Year ahead', () => {
     expect(card()!.open).toBe(false)
     expect(card()!.querySelector('summary')!.textContent).toBe('What this birthday year is aboutWestern: travel and study')
     expect(text()).toContain('Neither replaces the other')
-    act(() => root!.unmount())
+    clear()
     await show(withTime, 'culture:western', <YearAheadPage />)
     expect(card()!.open).toBe(true)
     expect(text()).toContain('Until 14 Apr 2027')
@@ -98,7 +89,7 @@ describe('health by subject', () => {
     const own = box.querySelector('[data-art="western"]')!
     expect(own.textContent).toContain('Your energy often comes from')
     expect(box.textContent).not.toMatch(/Western astrology has nothing/)
-    act(() => root!.unmount())
+    clear()
     await health('art:western')
     expect(box.querySelectorAll('.subject-art')).toHaveLength(1)
     expect(box.querySelector('.subject-answer')!.textContent).not.toMatch(/another subject/i)

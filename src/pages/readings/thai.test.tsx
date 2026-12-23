@@ -1,4 +1,4 @@
-import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterAll, describe, expect, it, vi } from 'vitest'
 import '../../arts/everyArt.ts'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
@@ -16,20 +16,7 @@ vi.mock('../../i18n/lang.ts', async (orig) => {
   return { ...real, useLang: () => ['th', real.setLang] as const }
 })
 
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
-afterAll(() => mem.clear())
+afterAll(() => localStorage.clear())
 
 const po = computeChart({
   date: { year: 1994, month: 4, day: 15 },
@@ -96,7 +83,7 @@ describe('shared pages in Thai', () => {
   })
 
   it('shows the All systems page, the culture pages and the home page in Thai', () => {
-    mem.set('bazi.lang.v1', 'th')
+    localStorage.setItem('bazi.lang.v1', 'th')
     const all = renderToString(<SystemsPage onPick={() => {}} onPickGroup={() => {}} />)
     for (const g of GROUPS) expect(all).toContain(groupText(g, 'th').name)
     for (const t of ['ที่มา', 'ดูอย่างไร', 'ข้อจำกัด']) expect(all).toContain(t)
@@ -112,6 +99,6 @@ describe('shared pages in Thai', () => {
     for (const t of ['สวัสดีจ้า', 'ดวงวันนี้', 'อยากดูเรื่องไหนดี', 'โปรดใช้วิจารณญาณ']) expect(home).toContain(t)
     for (const g of lensCultures('all')) expect(home).toContain(`ดูดวงแบบ${groupText(groupInfo(g), 'th').name}`)
     for (const t of [' readings', 'Hello']) expect(home).not.toContain(t)
-    mem.delete('bazi.lang.v1')
+    localStorage.removeItem('bazi.lang.v1')
   })
 })

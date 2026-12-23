@@ -4,7 +4,6 @@
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
-  ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'UTC'
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
@@ -21,6 +20,7 @@ import { BANGKOK, panchangMonth, type Place } from '../arts/vedic/panchang.ts'
 import { retroPeriods, westernMonth } from '../arts/western/westernDays.ts'
 import { ziweiChart } from '../arts/ziwei/chart.ts'
 import { dayReasonText, flowMonth } from '../arts/ziwei/flow.ts'
+import { fold } from './fold.ts'
 import { LANGS, PEOPLE, chartOf, gdOf, head, htmlLines, inLang, savePeople, stable } from './fixtures.ts'
 
 const MONTHS = [
@@ -106,7 +106,7 @@ describe('golden: calendar pages', () => {
       for (const lang of LANGS) out.push(head(lang), htmlLines(inLang(lang, () => renderToString(<CalendarPage />))))
       localStorage.removeItem('bazi.calendarArt')
       localStorage.removeItem('bazi.calendarView.v1')
-      await expect(out.join('\n')).toMatchFileSnapshot(`__snapshots__/page-calendar-${art}.html.txt`)
+      await expect(fold(out.join('\n'))).toMatchFileSnapshot(`__snapshots__/page-calendar-${art}.html.txt`)
     })
   }
 })

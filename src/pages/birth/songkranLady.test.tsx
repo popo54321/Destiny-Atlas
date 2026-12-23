@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // The Songkran lady on Your birthday and on the Songkran page, and in the calendar file (ROADMAP J66).
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { act } from 'react'
+import { box, draw, reset } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addPerson, setActive, _resetPeopleCache } from '../../people/people.ts'
 import { setLang } from '../../i18n/lang.ts'
@@ -13,12 +13,9 @@ import BirthdayPage from './BirthdayPage.tsx'
 import { LadyOfYear } from './SongkranLady.tsx'
 import { LADY_WORDS } from './ladyWords.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
 const go = vi.fn()
 const born = (date: string, time?: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date, time: time ?? '12:00', timeUnknown: !time }))
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
@@ -26,26 +23,13 @@ beforeEach(() => {
   setLang('en')
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   act(() => setLang('en'))
-  localStorage.clear()
-  _resetPeopleCache()
+  reset()
 })
-function show(el: ReactElement) {
-  act(() => root?.unmount())
-  box?.remove()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
-  return box
-}
 const part = (title: string) => [...box.querySelectorAll('.shelf-part')].find((x) => x.querySelector('h3')!.textContent === title)!
 const mine = () => part(LADY_WORDS.en.yours).textContent!
-const birthday = () => show(<BirthdayPage go={go} tabs={[]} />)
+const birthday = () => draw(<BirthdayPage go={go} tabs={[]} />)
 
 describe('Your birthday', () => {
   it('gives the lady of the year, after saying that it isn’t the weekday of birth', () => {
@@ -101,7 +85,7 @@ describe('Your birthday', () => {
 })
 
 describe('the Songkran page', () => {
-  const of = (year: number) => show(<LadyOfYear year={year} go={go} />).textContent!
+  const of = (year: number) => draw(<LadyOfYear year={year} go={go} />).textContent!
   it('gives 2026 from the notice and 2027 worked out', () => {
     expect(of(2026)).toMatch(/The Songkran lady of 2026.*Raksot Thewi.*She stands on a boar, with a lotus in her hair\..*Tuesday 14 April 2026, at 10:34 in Thailand.*the turn of Tuesday’s lady.*palace’s Songkran notice/s)
     expect(of(2027)).toMatch(/Montha Thewi.*She sits on a donkey.*Wednesday 14 April 2027, at about 16:55.*Calculated\. We haven’t seen the palace’s notice/s)

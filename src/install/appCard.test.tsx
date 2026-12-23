@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // "App and updates" in the Android app when a new APK is needed, and the update history, which loads when opened.
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeEach, expect, it, vi } from 'vitest'
+import { box, drawLoaded } from '../testing/page.tsx'
+import { beforeEach, expect, it, vi } from 'vitest'
 import AppCard from './AppCard.tsx'
 import { INSTALL_WORDS } from './words.ts'
 import { setLang } from '../i18n/lang.ts'
@@ -12,17 +12,8 @@ vi.mock('./native.ts', async (load) => ({ ...(await load<typeof import('./native
 vi.mock('./androidUpdate.ts', () => ({ nativeUpdateState: () => ({ state: 'needsApk', progress: null }), onNativeUpdate: () => () => {}, takeUpdatedNote: () => false }))
 vi.mock('../people/people.ts', async (load) => ({ ...(await load<typeof import('../people/people.ts')>()), downloadPeople: saved }))
 
-let root: Root
-let box: HTMLElement
 beforeEach(async () => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-  box = document.body.appendChild(document.createElement('div'))
-  root = createRoot(box)
-  await act(async () => root.render(<AppCard kind="android" />))
-})
-afterEach(async () => {
-  await act(async () => root.unmount())
-  box.remove()
+  await drawLoaded(<AppCard kind="android" />)
 })
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!
 

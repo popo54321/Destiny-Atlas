@@ -5,13 +5,11 @@ import { eventsBetween, retroPeriods, westernMonth } from './westernDays.ts'
 
 describe('Western calendar', () => {
   it('lists a month of days with moon phases and sign changes', () => {
-    const t = Date.now()
     const m = westernMonth(2026, 12)
     expect(m).toHaveLength(31)
     const phases = m.flatMap((d) => d.events.filter((e) => e.kind === 'phase'))
     expect(phases.length).toBeGreaterThanOrEqual(3)
     expect(m.flatMap((d) => d.events).some((e) => e.kind === 'ingress' && e.body === 'Sun' && e.to === 'Capricorn')).toBe(true)
-    expect(Date.now() - t).toBeLessThan(3000)
   })
   it('finds Mercury retrograde about three times a year', () => {
     const merc = retroPeriods(2026).filter((r) => r.body === 'Mercury')

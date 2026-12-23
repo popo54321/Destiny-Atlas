@@ -17,18 +17,7 @@ vi.mock('../i18n/lang.ts', async (orig) => {
   return { ...real, useLang: () => [state.lang, real.setLang] as const }
 })
 
-const mem = new Map<string, string>()
 beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
   saveHomes(activePerson(getPeople()).id, [{ id: 'h', name: 'Home', facing: 182, period: 9, year: 2024 }])
 })
 

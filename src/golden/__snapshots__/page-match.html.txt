@@ -1,2272 +1,2272 @@
 
 ==================== en ====================
 
-<div class="calendar match-page">
-<h2>Compatibility<!-- --> <span class="muted">合婚</span>
+<div class="calendar match-page">⟦7g5URwQ⟧
+<h2>Compatibility<!-- --> <span class="muted">合婚</span>⟦n-Ho6Pe⟧
 </h2>
-<p class="small muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>
-<div class="adjust-row mt-adjust">
-<span class="small adjust-summary">
-<b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
+<p class="small muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>⟦z-5zgSu⟧
+<div class="adjust-row mt-adjust">⟦8KGezDq⟧
+<span class="small adjust-summary">⟦jWuyTNC⟧
+<b>Po and London 1987</b> · <!-- -->Partner or marriage</span>⟦0ToBSBN⟧
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
-<div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">
-<div class="card mt-summary mt-good">
-<h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
+<div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">⟦3s5zKSV⟧
+<div class="card mt-summary mt-good">⟦Gu8R5t8⟧
+<h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>⟦miQ8JAU⟧
 </h3>
-<p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>
-<div class="mt-bars" aria-label="Score in each art">
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Bazi</span>
+<p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>⟦YImP_OM⟧
+<div class="mt-bars" aria-label="Score in each art">⟦9K_7nyR⟧
+<div class="mt-bar-row" data-ask-as="line">⟦uBaV8Py⟧
+<span class="small">Bazi</span>⟦0TT_V3I⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:62%">
+<span class="mt-fill good" style="width:62%">⟦QjIBWpU⟧
 </span>
 </span>
-<span class="small mt-num">62</span>
+<span class="small mt-num">62</span>⟦86yVaHR⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Zi Wei</span>
+⟦uBaV8Py⟧
+<span class="small">Zi Wei</span>⟦XcJePkx⟧
 <span class="mt-bar">
-<span class="mt-fill mixed" style="width:57%">
+<span class="mt-fill mixed" style="width:57%">⟦9yuZZBR⟧
 </span>
 </span>
-<span class="small mt-num">57</span>
+<span class="small mt-num">57</span>⟦gHOHTgw⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Feng shui</span>
+⟦uBaV8Py⟧
+<span class="small">Feng shui</span>⟦NJxLAmi⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:74%">
+<span class="mt-fill good" style="width:74%">⟦x6tkMdr⟧
 </span>
 </span>
-<span class="small mt-num">74</span>
+<span class="small mt-num">74</span>⟦RsFAUdQ⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Nine Star Ki</span>
+⟦uBaV8Py⟧
+<span class="small">Nine Star Ki</span>⟦CJfvPBu⟧
 <span class="mt-bar">
-<span class="mt-fill mixed" style="width:47%">
+<span class="mt-fill mixed" style="width:47%">⟦kcIpq_-⟧
 </span>
 </span>
-<span class="small mt-num">47</span>
+<span class="small mt-num">47</span>⟦Gb1B0sl⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Korean</span>
+⟦uBaV8Py⟧
+<span class="small">Korean</span>⟦NGNoSEe⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:64%">
+<span class="mt-fill good" style="width:64%">⟦vFpkpmL⟧
 </span>
 </span>
-<span class="small mt-num">64</span>
+<span class="small mt-num">64</span>⟦903oeM-⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Thai</span>
+⟦uBaV8Py⟧
+<span class="small">Thai</span>⟦T36sAyj⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:83%">
+<span class="mt-fill good" style="width:83%">⟦de1mPX3⟧
 </span>
 </span>
-<span class="small mt-num">83</span>
+<span class="small mt-num">83</span>⟦xkFwt0x⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Indian</span>
+⟦uBaV8Py⟧
+<span class="small">Indian</span>⟦kHQkvMh⟧
 <span class="mt-bar">
-<span class="mt-fill mixed" style="width:53%">
+<span class="mt-fill mixed" style="width:53%">⟦AYowBC_⟧
 </span>
 </span>
-<span class="small mt-num">53</span>
+<span class="small mt-num">53</span>⟦WgMSLa9⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Western</span>
+⟦uBaV8Py⟧
+<span class="small">Western</span>⟦Ugg4j-p⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:70%">
+<span class="mt-fill good" style="width:70%">⟦dGx_Q9N⟧
 </span>
 </span>
-<span class="small mt-num">70</span>
+<span class="small mt-num">70</span>⟦-bgqINR⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Numerology</span>
+⟦uBaV8Py⟧
+<span class="small">Numerology</span>⟦4twenmD⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:69%">
+<span class="mt-fill good" style="width:69%">⟦cr0U6yW⟧
 </span>
 </span>
-<span class="small mt-num">69</span>
+<span class="small mt-num">69</span>⟦l6DUpit⟧
 </div>
 </div>
-<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less needs care.</p>
-<p class="small mt-first">
-<b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less needs care.</p>⟦rKM018n⟧
+<p class="small mt-first">⟦p6CJLt2⟧
+<b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>⟦bNIQ_u9⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
+<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>⟦Uko3zN-⟧
 </p>
-<div class="ask-ai ask-whole">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about all of this: Compatibility">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI about all of this</button>
+<div class="ask-ai ask-whole">⟦mb_dWng⟧
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about all of this: Compatibility">⟦jpOpDt1⟧
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about all of this</button>⟦L4tGMNm⟧
 </div>
 </div>
 <p class="pic-open">
-<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>⟦nTN9TGC⟧
 </p>
-<div class="btn-row mt-days" data-no-ask="true">
-<a class="btn secondary" href="#gooddays">Find a wedding day for both of you</a>
-<a class="btn secondary" href="#gooddays">Find a day to move in together</a>
+<div class="btn-row mt-days" data-no-ask="true">⟦oXuWZnt⟧
+<a class="btn secondary" href="#gooddays">Find a wedding day for both of you</a>⟦t-2EZLu⟧
+<a class="btn secondary" href="#gooddays">Find a day to move in together</a>⟦WRIOlcB⟧
 </div>
-<details class="fold fold-main mt-why">
-<summary class="btn fold-main-btn" data-no-ask="true">
-<span class="fold-title">Why?</span>
-<span class="fold-note">What works, what to watch, and each art</span>
+<details class="fold fold-main mt-why">⟦bmLiVYy⟧
+<summary class="btn fold-main-btn" data-no-ask="true">⟦Z3Wx-9X⟧
+<span class="fold-title">Why?</span>⟦eQEdIDl⟧
+<span class="fold-note">What works, what to watch, and each art</span>⟦p_C7M-k⟧
 </summary>
 <div class="fold-body">
-<div class="card mt-why-card">
-<section class="agree-rows" aria-label="Where they agree, where they differ">
-<h4>Where they agree, where they differ</h4>
-<p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
+<div class="card mt-why-card">⟦-8QNVqe⟧
+<section class="agree-rows" aria-label="Where they agree, where they differ">⟦Md8oKdF⟧
+<h4>Where they agree, where they differ</h4>⟦p_iovYW⟧
+<p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>⟦bVCBQUK⟧
 <ul>
-<li class="agree-row v-veryGood">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Overall</span>
-<span class="agree-badge veryGood">Very good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+<li class="agree-row v-veryGood">⟦iZZvvyE⟧
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">⟦hWMPV0s⟧
+<span class="agree-row-label">Overall</span>⟦G8Maj9r⟧
+<span class="agree-badge veryGood">Very good</span>⟦iwebWV6⟧
+<span class="agree-marks small">⟦7oZVdr-⟧
+<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>⟦fm8vD8B⟧
+<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>⟦jDHYWrp⟧
+<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>⟦jcvzQaY⟧
+<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>⟦zh2pgnD⟧
+<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>⟦lb3ecec⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Talking</span>
-<span class="agree-badge veryGood">Very good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
+⟦iZZvvyE⟧
+⟦hWMPV0s⟧
+<span class="agree-row-label">Talking</span>⟦U6xUgY0⟧
+⟦iwebWV6⟧
+⟦7oZVdr-⟧
+<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>⟦H3IIevh⟧
+⟦jDHYWrp⟧
+⟦jcvzQaY⟧
+⟦zh2pgnD⟧
+<span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>⟦vjxGEce⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Money</span>
-<span class="agree-badge good">Good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+<li class="agree-row v-good">⟦JoW8RoA⟧
+⟦hWMPV0s⟧
+<span class="agree-row-label">Money</span>⟦xw_g9xh⟧
+<span class="agree-badge good">Good</span>⟦uYjy6HP⟧
+⟦7oZVdr-⟧
+⟦H3IIevh⟧
+⟦jDHYWrp⟧
+<span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>⟦YjO8k-9⟧
+⟦zh2pgnD⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Family</span>
-<span class="agree-badge good">Good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly no">Thai and Indian<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+⟦JoW8RoA⟧
+⟦hWMPV0s⟧
+<span class="agree-row-label">Family</span>⟦V1tdjov⟧
+⟦uYjy6HP⟧
+⟦7oZVdr-⟧
+⟦fm8vD8B⟧
+⟦jDHYWrp⟧
+<span class="agree-mark" title="Korean: yes">Korean<!-- --> <!-- -->👍</span>⟦UkKJPxp⟧
+<span class="agree-mark" title="Thai and Indian: strongly no">Thai and Indian<!-- --> <!-- -->👎</span>⟦E-SQ-4U⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Passion</span>
-<span class="agree-badge veryGood">Very good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+⟦iZZvvyE⟧
+⟦hWMPV0s⟧
+<span class="agree-row-label">Passion</span>⟦Of-pQCN⟧
+⟦iwebWV6⟧
+⟦7oZVdr-⟧
+⟦H3IIevh⟧
+⟦jDHYWrp⟧
+⟦jcvzQaY⟧
+⟦zh2pgnD⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
 </ul>
 </section>
-<p class="mt-sub">What works</p>
+<p class="mt-sub">What works</p>⟦BMCQWvz⟧
 <ul class="small">
 <li>
-<b>Feng shui<!-- -->:</b> <!-- -->Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.</li>
+<b>Feng shui<!-- -->:</b> <!-- -->Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.</li>⟦B91H0oF⟧
 <li>
-<b>Thai<!-- -->:</b> <!-- -->Your birth days make a friendly pair: you help each other.</li>
+<b>Thai<!-- -->:</b> <!-- -->Your birth days make a friendly pair: you help each other.</li>⟦50wKQT7⟧
 <li>
-<b>Bazi<!-- -->:</b> <!-- -->You are naturally drawn to each other: your core elements fit together.</li>
+<b>Bazi<!-- -->:</b> <!-- -->You are naturally drawn to each other: your core elements fit together.</li>⟦fmkrZ7E⟧
 </ul>
-<p class="mt-sub">What to watch</p>
-<ul class="small mt-watch">
+<p class="mt-sub">What to watch</p>⟦O58anZx⟧
+<ul class="small mt-watch">⟦7c6Dktc⟧
 <li>
-<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>⟦Ir5xyf0⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
+⟦Uko3zN-⟧
 </li>
 <li>
-<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Indian<!-- -->)</span>
+<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Indian<!-- -->)</span>⟦5kcipPw⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.</span>
+<b>What to do:</b> <!-- -->The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.</span>⟦affZRMF⟧
 </li>
 <li>
-<b>A source of worry</b> <span class="muted">(<!-- -->Zi Wei<!-- -->)</span>
+<b>A source of worry</b> <span class="muted">(<!-- -->Zi Wei<!-- -->)</span>⟦2LX6syz⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.</span>
+<b>What to do:</b> <!-- -->This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.</span>⟦gRkP5kK⟧
 </li>
 <li>
-<b>Health and children</b> <span class="muted">(<!-- -->Indian<!-- -->)</span>
+<b>Health and children</b> <span class="muted">(<!-- -->Indian<!-- -->)</span>⟦Ep7MJZ8⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.</span>
+<b>What to do:</b> <!-- -->This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.</span>⟦R8VtQZ7⟧
 </li>
 </ul>
-<p class="mt-sub">Who does what</p>
+<p class="mt-sub">Who does what</p>⟦5aELuWO⟧
 <ul class="small">
 <li>
-<b>London 1987</b> <!-- -->handles money and practical matters<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>
+<b>London 1987</b> <!-- -->handles money and practical matters<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>⟦Da3FQ2r⟧
 </li>
-<li>Both of you want to lead, so agree who leads in which area.</li>
+<li>Both of you want to lead, so agree who leads in which area.</li>⟦--t55Ap⟧
 </ul>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Bazi<!-- --> <span class="muted">合婚</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->62 of 100</span>
+<div class="card mt-art mt-good" data-ask="true">⟦IHe8Wqk⟧
+<h3>Bazi<!-- --> <span class="muted">合婚</span> <span class="mt-tone good">Good</span>⟦Q1f_UUp⟧
+<span class="mt-score small muted"> <!-- -->62 of 100</span>⟦ZWp-JJi⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at how your birth elements fit together and what each of you brings the other.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at how your birth elements fit together and what each of you brings the other.</span>⟦nWnbsEH⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+<h4 class="mt-sub">What goes well</h4>⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">You are naturally drawn to each other: your core elements fit together.<span class="muted mt-term">day masters 辛 + 丙: 天干五合, making Water</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>⟦exeUKfc⟧
+<span class="small">You are naturally drawn to each other: your core elements fit together.<span class="muted mt-term">day masters 辛 + 丙: 天干五合, making Water</span>⟦N3cOLhj⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">year branches 戌 + 卯: 六合</span>
+⟦exeUKfc⟧
+<span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">year branches 戌 + 卯: 六合</span>⟦rDcJORA⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>
+⟦exeUKfc⟧
+<span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>⟦fG81X1Z⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>
+⟦exeUKfc⟧
+<span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>⟦uT4Q04M⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>
+<p class="small mt-tip">⟦hh25LXn⟧
+<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>⟦hb5U-v3⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+<h4 class="mt-sub">Where you may rub</h4>⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Feeling crowded or drained</p>
+<p class="small mt-rub-title">Feeling crowded or drained</p>⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>⟦6sBQzNQ⟧
+<span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>⟦orNYVkk⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>
+⟦6sBQzNQ⟧
+<span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>⟦GqgmEUE⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+⟦hh25LXn⟧
+<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>⟦BCH92Ex⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">The next twelve years for the two of you</h4>
-<p class="small">Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.</p>
+<h4 class="mt-sub">The next twelve years for the two of you</h4>⟦qmSKPPG⟧
+<p class="small">Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.</p>⟦7e1Xb7h⟧
 <div class="mt-now">
-<b class="small">Good for both</b>
-<p class="small">2035: a good year to marry, buy a home or start something together.</p>
-<p class="small">You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too.</p>
+<b class="small">Good for both</b>⟦vEoOJzD⟧
+<p class="small">2035: a good year to marry, buy a home or start something together.</p>⟦3PQBA3I⟧
+<p class="small">You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too.</p>⟦rpNEIl4⟧
 </div>
 <div class="mt-now">
-<b class="small">Love comes up for both</b>
-<p class="small">2031 and 2034: make time for a trip or a big step together.</p>
+<b class="small">Love comes up for both</b>⟦0Z-own3⟧
+<p class="small">2031 and 2034: make time for a trip or a big step together.</p>⟦V0DjBOQ⟧
 </div>
 <div class="mt-now">
-<b class="small">Go easy together</b>
-<p class="small">2029 asks care of you both. Leave big loans until 2031, which is lighter.</p>
+<b class="small">Go easy together</b>⟦ePweSy4⟧
+<p class="small">2029 asks care of you both. Leave big loans until 2031, which is lighter.</p>⟦dfYPFlZ⟧
 </div>
 <div class="mt-now">
-<b class="small">If you are choosing a wedding date</b>
-<p class="small">London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031).</p>
-<p class="small">These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you.</p>
-<p class="small">The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.</p>
+<b class="small">If you are choosing a wedding date</b>⟦jIVLa7v⟧
+<p class="small">London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031).</p>⟦nKezx6U⟧
+<p class="small">These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you.</p>⟦PDfBA57⟧
+<p class="small">The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.</p>⟦YzNr_9Q⟧
 </div>
-<details class="small mt-tech">
-<summary>See all twelve years</summary>
-<table class="table mt-years-two">
+<details class="small mt-tech">⟦jyZcwHE⟧
+<summary>See all twelve years</summary>⟦pPXtFS1⟧
+<table class="table mt-years-two">⟦Tqe5fnn⟧
 <thead>
 <tr>
-<th scope="col">Year</th>
+<th scope="col">Year</th>⟦BrgnXlE⟧
 <th scope="col">Po</th>
-<th scope="col">London 1987</th>
+<th scope="col">London 1987</th>⟦IlefADg⟧
 </tr>
 </thead>
 <tbody>
 <tr>
-<th scope="row">2027</th>
+<th scope="row">2027</th>⟦R1i6b17⟧
 <td>
-<span class="mt-tone hard">needs care</span>
+<span class="mt-tone hard">needs care</span>⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2028</th>
-<td>
-<span class="mt-tone hard">needs care</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+<span class="mt-tone mixed">mixed</span>⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2029</th>
+<th scope="row">2028</th>⟦9L7743n⟧
 <td>
-<span class="mt-tone hard">needs care</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone hard">needs care</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2030</th>
-<td>
-<span class="mt-tone hard">needs care</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2031</th>
+<th scope="row">2029</th>⟦mcYNWRD⟧
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2032</th>
-<td>
-<span class="mt-tone good">good</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦kBFVsYr⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2033</th>
+<th scope="row">2030</th>⟦mCP42Vt⟧
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2034</th>
-<td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-<td>
-<span class="mt-tone good">good</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2035</th>
+<th scope="row">2031</th>⟦1FM3CbH⟧
 <td>
-<span class="mt-tone good">good</span>
+⟦BxFh4Eo⟧
 </td>
 <td>
-<span class="mt-tone good">good</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2036</th>
-<td>
-<span class="mt-tone hard">needs care</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2037</th>
+<th scope="row">2032</th>⟦bm5wy2c⟧
 <td>
-<span class="mt-tone mixed">mixed</span>
+<span class="mt-tone good">good</span>⟦mBe35pT⟧
 </td>
 <td>
-<span class="mt-tone good">good</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2038</th>
+<th scope="row">2033</th>⟦e5RrLch⟧
 <td>
-<span class="mt-tone hard">needs care</span>
+⟦BxFh4Eo⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
+</td>
+</tr>
+<tr>
+<th scope="row">2034</th>⟦St6Zjq_⟧
+<td>
+⟦BxFh4Eo⟧
+</td>
+<td>
+⟦mBe35pT⟧
+</td>
+</tr>
+<tr>
+<th scope="row">2035</th>⟦s4S2vX6⟧
+<td>
+⟦mBe35pT⟧
+</td>
+<td>
+⟦mBe35pT⟧
+</td>
+</tr>
+<tr>
+<th scope="row">2036</th>⟦v5_cYIe⟧
+<td>
+⟦kBFVsYr⟧
+</td>
+<td>
+⟦BxFh4Eo⟧
+</td>
+</tr>
+<tr>
+<th scope="row">2037</th>⟦zPaO6wL⟧
+<td>
+⟦BxFh4Eo⟧
+</td>
+<td>
+⟦mBe35pT⟧
+</td>
+</tr>
+<tr>
+<th scope="row">2038</th>⟦lGYgaFi⟧
+<td>
+⟦kBFVsYr⟧
+</td>
+<td>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 </tbody>
 </table>
 </details>
-<p class="small muted">A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.<!-- --> (<!-- -->流年 · 大運<!-- -->)</p>
+<p class="small muted">A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.<!-- --> (<!-- -->流年 · 大運<!-- -->)</p>⟦wSj_hs1⟧
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+<h4 class="mt-sub">Good to know</h4>⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>⟦Qz7NQmQ⟧
+<span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>⟦9463xOw⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">You may have noticed each other quickly.<span class="muted mt-term">One’s birth day or year is the other’s Peach Blossom (桃花).</span>
+⟦Qz7NQmQ⟧
+<span class="small">You may have noticed each other quickly.<span class="muted mt-term">One’s birth day or year is the other’s Peach Blossom (桃花).</span>⟦nsPvOAu⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Bazi readers</summary>
-<p>Compared: day masters, the useful elements each brings the other, and the day and year branches.</p>
+<details class="small muted mt-tech">⟦VBvD6r_⟧
+<summary>Details for Bazi readers</summary>⟦0z4uzLr⟧
+<p>Compared: day masters, the useful elements each brings the other, and the day and year branches.</p>⟦Yy6oO6L⟧
 <ul>
-<li>The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.</li>
-<li>To Po, London 1987&#x27;s day master is Direct Officer 正官: London 1987 brings order to Po&#x27;s life.</li>
-<li>To London 1987, Po&#x27;s day master is Direct Wealth 正财: London 1987 feels responsible for Po.</li>
-<li>London 1987&#x27;s chart is rich in Earth 土, which Po&#x27;s chart already has too much of: Po can feel crowded or drained.</li>
-<li>Po&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>
-<li>Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.</li>
-<li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>
-<li>Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.</li>
+<li>The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.</li>⟦XKcUiZf⟧
+<li>To Po, London 1987&#x27;s day master is Direct Officer 正官: London 1987 brings order to Po&#x27;s life.</li>⟦xvr-v8G⟧
+<li>To London 1987, Po&#x27;s day master is Direct Wealth 正财: London 1987 feels responsible for Po.</li>⟦GT-3tCe⟧
+<li>London 1987&#x27;s chart is rich in Earth 土, which Po&#x27;s chart already has too much of: Po can feel crowded or drained.</li>⟦nChLFnp⟧
+<li>Po&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>⟦ZVGl_Yo⟧
+<li>Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.</li>⟦-yYsbsJ⟧
+<li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>⟦44A8HEy⟧
+<li>Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.</li>⟦OYVuZmQ⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Bazi">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Bazi">⟦HRtmhrh⟧
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-mixed" data-ask="true">
-<h3>Zi Wei<!-- --> <span class="muted">合盤</span> <span class="mt-tone mixed">Mixed</span>
-<span class="mt-score small muted"> <!-- -->57 of 100</span>
+<div class="card mt-art mt-mixed" data-ask="true">⟦4wU-0r8⟧
+<h3>Zi Wei<!-- --> <span class="muted">合盤</span> <span class="mt-tone mixed">Mixed</span>⟦wsrQkqf⟧
+<span class="mt-score small muted"> <!-- -->57 of 100</span>⟦idANJse⟧
 </h3>
 <p class="mt-headline">
-<b>Some ease, some effort<!-- -->.</b> <span class="small muted mt-looks">Looks at which parts of each other’s lives you touch, for better or worse.</span>
+<b>Some ease, some effort<!-- -->.</b> <span class="small muted mt-looks">Looks at which parts of each other’s lives you touch, for better or worse.</span>⟦6AtsbB2⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
+⟦exeUKfc⟧
+<span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>⟦CwLrcJl⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>
+⟦exeUKfc⟧
+<span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>⟦dc4zEVp⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
+⟦exeUKfc⟧
+<span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>⟦mvKSWM_⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">A source of worry</p>
+<p class="small mt-rub-title">A source of worry</p>⟦82VYUw1⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>
+⟦6sBQzNQ⟧
+<span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>⟦ZVYLtbL⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>
+⟦6sBQzNQ⟧
+<span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>⟦QjHD2np⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.">see the advice above under “A source of worry”.</span>
+⟦hh25LXn⟧
+<b>What to do:</b> <span data-ask-say="This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.">see the advice above under “A source of worry”.</span>⟦WU21Gtg⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">The ten years each of you is in</h4>
+<h4 class="mt-sub">The ten years each of you is in</h4>⟦_hyplKt⟧
 <div class="mt-two">
 <p class="small">
-<b data-ask-say="Po:">Po</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>
+<b data-ask-say="Po:">Po</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>⟦Tb0BsFl⟧
 <p class="small">
-<b data-ask-say="London 1987:">London 1987</b> <!-- -->2020 to 2029, mostly about home and property. These years look fairly easy.</p>
+<b data-ask-say="London 1987:">London 1987</b> <!-- -->2020 to 2029, mostly about home and property. These years look fairly easy.</p>⟦CSS1sdX⟧
 </div>
-<p class="small mt-tip">These are good years for plans you share. Agree who does what before you start.</p>
-<p class="small muted">This part is not counted in the score.</p>
-<details class="small mt-tech">
-<summary>How another school reads the two of you</summary>
+<p class="small mt-tip">These are good years for plans you share. Agree who does what before you start.</p>⟦7IEIZ8p⟧
+<p class="small muted">This part is not counted in the score.</p>⟦gR3sMqQ⟧
+⟦jyZcwHE⟧
+<summary>How another school reads the two of you</summary>⟦sehjc5d⟧
 <ul>
-<li>London 1987 tends to look after Po and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>
+<li>London 1987 tends to look after Po and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>⟦C88E3rE⟧
 </li>
-<li>London 1987 tends to admire Po and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>
+<li>London 1987 tends to admire Po and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>⟦WFa5qzq⟧
 </li>
-<li>London 1987 tends to hold on to Po tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>
+<li>London 1987 tends to hold on to Po tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>⟦6MsDIRg⟧
 </li>
-<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask.</li>
+<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask.</li>⟦Z7ubPoA⟧
 </ul>
-<p class="muted">Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.</p>
+<p class="muted">Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.</p>⟦FcfqfBm⟧
 </details>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Zi Wei readers</summary>
-<p>Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.</p>
+⟦VBvD6r_⟧
+<summary>Details for Zi Wei readers</summary>⟦TqZCa90⟧
+<p>Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.</p>⟦k1TortW⟧
 <ul>
-<li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po&#x27;s 交友 palace (friends).</li>
-<li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Po&#x27;s 子女 palace (children).</li>
-<li>London 1987&#x27;s birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po&#x27;s 疾厄 palace (health).</li>
-<li>Po&#x27;s birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987&#x27;s 子女 palace (children). Po brings London 1987 luck where it counts.</li>
-<li>Po&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>
+<li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po&#x27;s 交友 palace (friends).</li>⟦m_d_zRj⟧
+<li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Po&#x27;s 子女 palace (children).</li>⟦Sliiv7n⟧
+<li>London 1987&#x27;s birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po&#x27;s 疾厄 palace (health).</li>⟦5ZGhZ1z⟧
+<li>Po&#x27;s birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987&#x27;s 子女 palace (children). Po brings London 1987 luck where it counts.</li>⟦0TI9ZJ2⟧
+<li>Po&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>⟦17Rpr9_⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">⟦GFcl_97⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Feng shui<!-- --> <span class="muted">八宅</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->74 of 100</span>
+⟦IHe8Wqk⟧
+<h3>Feng shui<!-- --> <span class="muted">八宅</span> <span class="mt-tone good">Good</span>⟦LHoNjj5⟧
+<span class="mt-score small muted"> <!-- -->74 of 100</span>⟦ZJZnohS⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your personal feng shui numbers and the directions that suit you both.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your personal feng shui numbers and the directions that suit you both.</span>⟦KBnDBm4⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.<span class="muted mt-term">Gua 6 + 2: 延年 Long Life, 八宅</span>
+⟦exeUKfc⟧
+<span class="small">Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.<span class="muted mt-term">Gua 6 + 2: 延年 Long Life, 八宅</span>⟦EZaW3ev⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">The same directions suit you both, so a shared home or desk is easy to set up.<span class="muted mt-term">both West group, 西四命</span>
+⟦exeUKfc⟧
+<span class="small">The same directions suit you both, so a shared home or desk is easy to set up.<span class="muted mt-term">both West group, 西四命</span>⟦FmeCgt5⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
-<p class="small">This art finds no friction to watch for.</p>
+⟦-Ix3pMv⟧
+<p class="small">This art finds no friction to watch for.</p>⟦u3xgfvy⟧
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</span>
+⟦Qz7NQmQ⟧
+<span class="small">Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</span>⟦MgEmcnl⟧
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Feng shui readers</summary>
-<p>Compared: the two Ming Gua numbers in the Eight Mansions.</p>
+⟦VBvD6r_⟧
+<summary>Details for Feng shui readers</summary>⟦kOUVkOz⟧
+<p>Compared: the two Ming Gua numbers in the Eight Mansions.</p>⟦Wfiyt98⟧
 <ul>
-<li>Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.</li>
-<li>Both are in the West group, so the same directions suit you both.</li>
-<li>Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</li>
+<li>Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.</li>⟦pWcxdYT⟧
+<li>Both are in the West group, so the same directions suit you both.</li>⟦B26vnBl⟧
+<li>Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</li>⟦JBzun-Y⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">⟦otT_zaj⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-mixed" data-ask="true">
-<h3>Nine Star Ki<!-- --> <span class="muted">相性</span> <span class="mt-tone mixed">Mixed</span>
-<span class="mt-score small muted"> <!-- -->47 of 100</span>
+⟦4wU-0r8⟧
+<h3>Nine Star Ki<!-- --> <span class="muted">相性</span> <span class="mt-tone mixed">Mixed</span>⟦YUiL0e4⟧
+<span class="mt-score small muted"> <!-- -->47 of 100</span>⟦_MwUHgg⟧
 </h3>
 <p class="mt-headline">
-<b>Some ease, some effort<!-- -->.</b> <span class="small muted mt-looks">Looks at whether the elements of your birth stars feed or hold back each other.</span>
+<b>Some ease, some effort<!-- -->.</b> <span class="small muted mt-looks">Looks at whether the elements of your birth stars feed or hold back each other.</span>⟦QTBvsbB⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>
+⟦exeUKfc⟧
+<span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>⟦EM9mcWV⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->You are in tune in general, so make big decisions together rather than one after the other.</p>
+⟦hh25LXn⟧
+<b>Make the most of it:</b> <!-- -->You are in tune in general, so make big decisions together rather than one after the other.</p>⟦KUbVtTZ⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Pressure and control</p>
+<p class="small mt-rub-title">Pressure and control</p>⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>
+⟦6sBQzNQ⟧
+<span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>⟦WwI0n56⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+⟦hh25LXn⟧
+<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>⟦RhpMeKj⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">The two of you this year</h4>
-<p class="small">Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.</p>
+<h4 class="mt-sub">The two of you this year</h4>⟦4kKh9mB⟧
+<p class="small">Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.</p>⟦dRLj1P9⟧
 <div class="mt-now">
-<b class="small">Until 3 Feb 2027</b>
-<p class="small">For Po it is a quiet, low-energy time. For London 1987 it is a time of change.</p>
-<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
-<p class="small">For Po: get promises in writing and keep a spare date.</p>
-<p class="small">No direction is good for you both on a long trip. For a short one, the month counts instead.</p>
+<b class="small">Until 3 Feb 2027</b>⟦jv__pGZ⟧
+<p class="small">For Po it is a quiet, low-energy time. For London 1987 it is a time of change.</p>⟦mtlfdtn⟧
+<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>⟦krIENHt⟧
+<p class="small">For Po: get promises in writing and keep a spare date.</p>⟦iHpZoWe⟧
+<p class="small">No direction is good for you both on a long trip. For a short one, the month counts instead.</p>⟦qB9B_5w⟧
 </div>
 <div class="mt-now">
-<b class="small">From 4 Feb 2027</b>
-<p class="small">For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>
-<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
-<p class="small">For London 1987: get promises in writing.</p>
-<p class="small">Good directions for you both on a long trip: north-west.</p>
-<p class="small">For moving home, pick a month that agrees too.</p>
+<b class="small">From 4 Feb 2027</b>⟦FwaeSE9⟧
+<p class="small">For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>⟦J5OASPg⟧
+⟦krIENHt⟧
+<p class="small">For London 1987: get promises in writing.</p>⟦kIJSlLQ⟧
+<p class="small">Good directions for you both on a long trip: north-west.</p>⟦syog32b⟧
+<p class="small">For moving home, pick a month that agrees too.</p>⟦fu0NO9_⟧
 </div>
-<p class="small muted">Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.<!-- --> (<!-- -->年盤 · 吉方位<!-- -->)</p>
+<p class="small muted">Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.<!-- --> (<!-- -->年盤 · 吉方位<!-- -->)</p>⟦vAhW4oS⟧
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Nine Star Ki readers</summary>
-<p>Compared: the elements of the two main stars and the two month stars.</p>
+⟦VBvD6r_⟧
+<summary>Details for Nine Star Ki readers</summary>⟦VfjNL1H⟧
+<p>Compared: the elements of the two main stars and the two month stars.</p>⟦e9m8Axq⟧
 <ul>
-<li>Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po&#x27;s element controls London 1987&#x27;s, so Po can dominate without meaning to.</li>
-<li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po&#x27;s element feeds London 1987&#x27;s.</li>
+<li>Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po&#x27;s element controls London 1987&#x27;s, so Po can dominate without meaning to.</li>⟦Y5shrcG⟧
+<li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po&#x27;s element feeds London 1987&#x27;s.</li>⟦Wl_m-B6⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Nine Star Ki">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Nine Star Ki">⟦pbp7E3n⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Korean<!-- --> <span class="muted">궁합</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->64 of 100</span>
+⟦IHe8Wqk⟧
+<h3>Korean<!-- --> <span class="muted">궁합</span> <span class="mt-tone good">Good</span>⟦vXNfqyo⟧
+<span class="mt-score small muted"> <!-- -->64 of 100</span>⟦OG2snaA⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, what each of you brings the other, and what you are to each other.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, what each of you brings the other, and what you are to each other.</span>⟦zL9G_hK⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Deep down you are naturally close: your core elements fit together.<span class="muted mt-term">속궁합 (inner match): day stems 신(辛) + 병(丙), 천간합 (天干合)</span>
+⟦exeUKfc⟧
+<span class="small">Deep down you are naturally close: your core elements fit together.<span class="muted mt-term">속궁합 (inner match): day stems 신(辛) + 병(丙), 천간합 (天干合)</span>⟦4IQYQbt⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">겉궁합 (outer match): 술(戌) 개띠 + 묘(卯) 토끼띠, 육합(六合)</span>
+⟦exeUKfc⟧
+<span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">겉궁합 (outer match): 술(戌) 개띠 + 묘(卯) 토끼띠, 육합(六合)</span>⟦2kutD6E⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Feeling crowded or drained</p>
+⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>
+⟦6sBQzNQ⟧
+<span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>⟦X52vXg1⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>
+⟦6sBQzNQ⟧
+<span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>⟦rWP2ER4⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+⟦hh25LXn⟧
+⟦BCH92Ex⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">With other people around you, your birth years carry the same element, Fire: you are alike here.<span class="muted mt-term">겉궁합 (outer match), 납음 of the year pillars</span>
+⟦Qz7NQmQ⟧
+<span class="small">With other people around you, your birth years carry the same element, Fire: you are alike here.<span class="muted mt-term">겉궁합 (outer match), 납음 of the year pillars</span>⟦Zrq4YP5⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">When it is just the two of you, your birth days carry the same element, Earth: you are alike here.<span class="muted mt-term">속궁합 (inner match), 납음 of the day pillars</span>
+⟦Qz7NQmQ⟧
+<span class="small">When it is just the two of you, your birth days carry the same element, Earth: you are alike here.<span class="muted mt-term">속궁합 (inner match), 납음 of the day pillars</span>⟦ZF_4_ni⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>
+⟦Qz7NQmQ⟧
+<span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>⟦UyH5uK8⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>
+⟦Qz7NQmQ⟧
+<span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>⟦ljUiXd6⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Korean readers</summary>
-<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).</p>
+⟦VBvD6r_⟧
+<summary>Details for Korean readers</summary>⟦8xnUeou⟧
+<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).</p>⟦9p6mAwd⟧
 <ul>
-<li>겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).</li>
-<li>속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.</li>
-<li>London 1987&#x27;s chart is strongest in 토(土), Po&#x27;s 구신 (feeds what works against).</li>
-<li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>
-<li>납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.</li>
-<li>납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.</li>
-<li>London 1987&#x27;s day stem is Po&#x27;s 정관(正官).</li>
-<li>Po&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>
+<li>겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).</li>⟦PBu_9kN⟧
+<li>속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.</li>⟦-y_ENwS⟧
+<li>London 1987&#x27;s chart is strongest in 토(土), Po&#x27;s 구신 (feeds what works against).</li>⟦Ct2w8xQ⟧
+<li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>⟦YtPR3De⟧
+<li>납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.</li>⟦ozEkACh⟧
+<li>납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.</li>⟦ffYyPBS⟧
+<li>London 1987&#x27;s day stem is Po&#x27;s 정관(正官).</li>⟦xI1IDnD⟧
+<li>Po&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>⟦ObS_NYv⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">⟦MwyCd-y⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->83 of 100</span>
+⟦IHe8Wqk⟧
+<h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>⟦55jLQYn⟧
+<span class="mt-score small muted"> <!-- -->83 of 100</span>⟦v_-tGX7⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the weekdays you were born on and how you come across.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the weekdays you were born on and how you come across.</span>⟦WHCoxA2⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your birth days make a friendly pair: you help each other.<span class="muted mt-term">คู่มิตร: Friday ศุกร์, Tuesday อังคาร</span>
+⟦exeUKfc⟧
+<span class="small">Your birth days make a friendly pair: you help each other.<span class="muted mt-term">คู่มิตร: Friday ศุกร์, Tuesday อังคาร</span>⟦MdYIaqP⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>
+⟦exeUKfc⟧
+<span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>⟦WTXkFuD⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>
+⟦exeUKfc⟧
+<span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>⟦iXcEvY2⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>
+⟦exeUKfc⟧
+<span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>⟦IIVA-ap⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>
+⟦hh25LXn⟧
+⟦hb5U-v3⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
-<p class="small">This art finds no friction to watch for.</p>
+⟦-Ix3pMv⟧
+⟦u3xgfvy⟧
 </section>
 <section>
 <h4 class="mt-sub">Your birth years</h4>
-<p class="mt-years-pair">
+<p class="mt-years-pair">⟦_cXe-Hi⟧
 <b>Dog and Rabbit</b>
 </p>
-<p class="small">The old books say this pair start well. When there’s a problem, talk about where to begin.</p>
+<p class="small">The old books say this pair start well. When there’s a problem, talk about where to begin.</p>⟦rMZrc2A⟧
 <p class="small">Chinese and Thai books read birth years in different ways. Enjoy both as something to talk about.</p>
 <p class="small">This is an old belief. Nobody should put off or call off a wedding over it.</p>
-<details class="small muted mt-tech">
+⟦VBvD6r_⟧
 <summary>About this</summary>
 <p>Old Thai books sort the birth years into three groups: devas, humans and giants (yaksha). These are names for the years and say nothing about anyone’s character. The practice is called สมพงศ์ปีเกิด. It has no part in the score.</p>
 </details>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Thai readers</summary>
-<p>Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.</p>
+⟦VBvD6r_⟧
+<summary>Details for Thai readers</summary>⟦PQKUttv⟧
+<p>Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.</p>⟦JpXouFT⟧
 <ul>
-<li>Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.</li>
-<li>In Po&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>
-<li>In London 1987&#x27;s ทักษา, Po&#x27;s birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.</li>
-<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>
+<li>Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.</li>⟦4cdvcGW⟧
+<li>In Po&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>⟦qIAMvgx⟧
+<li>In London 1987&#x27;s ทักษา, Po&#x27;s birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.</li>⟦4ULXIW3⟧
+<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>⟦k_Qxjld⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">⟦CnIlty0⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-mixed" data-ask="true">
-<h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
-<span class="mt-score small muted"> <!-- -->53 of 100</span>
+⟦4wU-0r8⟧
+<h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>⟦Ui1YMtl⟧
+<span class="mt-score small muted"> <!-- -->53 of 100</span>⟦JuPtUSX⟧
 </h3>
 <p class="mt-headline">
-<b>Some ease, some effort<!-- -->.</b>
-<span class="small muted"> <!-- -->19 of 36 gunas: mixed.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>
+<b>Some ease, some effort<!-- -->.</b>⟦bPcNgGh⟧
+<span class="small muted"> <!-- -->19 of 36 gunas: mixed.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>⟦hJnHa90⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Physical and instinctive match: good (3 of 4).<span class="muted mt-term">Yoni 3/4: Serpent + Elephant</span>
-</span>
-</li>
-<li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Temperament: good (6 of 6).<span class="muted mt-term">Gana 6/6: Manushya + Deva</span>
+⟦exeUKfc⟧
+<span class="small">Physical and instinctive match: good (3 of 4).<span class="muted mt-term">Yoni 3/4: Serpent + Elephant</span>⟦WaUppOU⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Family life and money together: good (7 of 7).<span class="muted mt-term">Bhakoot 7/7: Moon signs 3/11 apart</span>
+⟦exeUKfc⟧
+<span class="small">Temperament: good (6 of 6).<span class="muted mt-term">Gana 6/6: Manushya + Deva</span>⟦AbIrJwt⟧
+</span>
+</li>
+<li class="good">
+⟦exeUKfc⟧
+<span class="small">Family life and money together: good (7 of 7).<span class="muted mt-term">Bhakoot 7/7: Moon signs 3/11 apart</span>⟦_B1LSTR⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>
+⟦hh25LXn⟧
+⟦hb5U-v3⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Health and children</p>
+<p class="small mt-rub-title">Health and children</p>⟦kIFEceu⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.<span class="muted mt-term">Nadi dosha</span>
+⟦6sBQzNQ⟧
+<span class="small">Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.<span class="muted mt-term">Nadi dosha</span>⟦xXkeJDt⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
+⟦6sBQzNQ⟧
+<span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>⟦ssp3bNM⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.">see the advice above under “Health and children”.</span>
+⟦hh25LXn⟧
+<b>What to do:</b> <span data-ask-say="This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.">see the advice above under “Health and children”.</span>⟦NmXUx88⟧
 </p>
 </div>
 <div class="mt-rub">
-<p class="small mt-rub-title">Pressure and control</p>
+⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
+⟦6sBQzNQ⟧
+<span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>⟦WR1c9i4⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+⟦hh25LXn⟧
+⟦RhpMeKj⟧
 </p>
 </div>
 <div class="mt-rub">
-<p class="small mt-rub-title">How you talk to each other</p>
+<p class="small mt-rub-title">How you talk to each other</p>⟦GHErzfa⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
+⟦6sBQzNQ⟧
+<span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>⟦DgpODI7⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.">Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</span>
+⟦hh25LXn⟧
+<b>What to do:</b> <span data-ask-say="Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.">Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</span>⟦4G-4AcT⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
+⟦Qz7NQmQ⟧
+<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>⟦sf-_Hxn⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
+⟦Qz7NQmQ⟧
+<span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>⟦sZhCKWe⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
+⟦Qz7NQmQ⟧
+<span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>⟦m3qjLmH⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.<span class="muted mt-term">Mangal dosha</span>
+⟦Qz7NQmQ⟧
+<span class="small">Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.<span class="muted mt-term">Mangal dosha</span>⟦2Xz-9Yx⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Indian readers</summary>
-<p>Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.</p>
+⟦VBvD6r_⟧
+<summary>Details for Indian readers</summary>⟦u-158Bx⟧
+<p>Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.</p>⟦qkkaB1d⟧
 <ul>
-<li>Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>
-<li>Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.</li>
-<li>Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.</li>
-<li>Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.</li>
-<li>Yoni 3 of 4: Serpent and Elephant: physical and instinctive match.</li>
-<li>Graha Maitri 0.5 of 5: Venus and Jupiter, the Moon-sign lords: how your minds get on.</li>
-<li>Gana 6 of 6: Manushya (human) and Deva (divine): temperament.</li>
-<li>Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.</li>
-<li>Nadi 0 of 8: Antya and Antya: health and children.</li>
-<li>Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.</li>
-<li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>
+<li>Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>⟦1T_iKP6⟧
+<li>Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.</li>⟦puxyTgQ⟧
+<li>Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.</li>⟦I740ftK⟧
+<li>Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.</li>⟦4vXT2rf⟧
+<li>Yoni 3 of 4: Serpent and Elephant: physical and instinctive match.</li>⟦6IC5Bl5⟧
+<li>Graha Maitri 0.5 of 5: Venus and Jupiter, the Moon-sign lords: how your minds get on.</li>⟦iZXGVGK⟧
+<li>Gana 6 of 6: Manushya (human) and Deva (divine): temperament.</li>⟦MWn_ARQ⟧
+<li>Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.</li>⟦rCkKAkq⟧
+<li>Nadi 0 of 8: Antya and Antya: health and children.</li>⟦YC1740y⟧
+<li>Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.</li>⟦8tyMwmD⟧
+<li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>⟦wSUGs79⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">⟦IvWPNgZ⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Western<!-- --> <span class="muted">☉ ☽</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->70 of 100</span>
+⟦IHe8Wqk⟧
+<h3>Western<!-- --> <span class="muted">☉ ☽</span> <span class="mt-tone good">Good</span>⟦jOKQ3iF⟧
+<span class="mt-score small muted"> <!-- -->70 of 100</span>⟦T0rVd4_⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at how the planets in your two charts meet: core self, feelings, love, drive and outward manner.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at how the planets in your two charts meet: core self, feelings, love, drive and outward manner.</span>⟦Nf4wj7U⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>⟦Dv1T1D_⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>⟦rPev2Vl⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>⟦Alb1-61⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>⟦dY_exac⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>⟦JK3sC4_⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>⟦lVghAHo⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>⟦nfcPaV-⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>
+⟦exeUKfc⟧
+<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>⟦hFRvS5_⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your emotional needs suit each other.<span class="muted mt-term">Moon signs: Air and Fire</span>
+⟦exeUKfc⟧
+<span class="small">Your emotional needs suit each other.<span class="muted mt-term">Moon signs: Air and Fire</span>⟦uRbe8_O⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">9 smaller links between your charts, mostly tense.<span class="muted mt-term">minor aspects</span>
+⟦6sBQzNQ⟧
+<span class="small">9 smaller links between your charts, mostly tense.<span class="muted mt-term">minor aspects</span>⟦SUFWg3b⟧
 </span>
 </li>
 </ul>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>
+⟦Qz7NQmQ⟧
+<span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>⟦GHz_v29⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>
+⟦Qz7NQmQ⟧
+<span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>⟦xrvvecp⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Western readers</summary>
-<p>Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.</p>
+⟦VBvD6r_⟧
+<summary>Details for Western readers</summary>⟦SNKAqFd⟧
+<p>Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.</p>⟦TfFe4Zc⟧
 <ul>
-<li>Po&#x27;s Mars flows with London 1987&#x27;s Venus (trine, 0.3° from exact).</li>
-<li>Po&#x27;s rising sign helps London 1987&#x27;s Moon (sextile, 0.5° from exact).</li>
-<li>Po&#x27;s Sun meets London 1987&#x27;s Moon (conjunction, 6.2° from exact).</li>
-<li>Po&#x27;s Moon helps London 1987&#x27;s rising sign (sextile, 1.9° from exact).</li>
-<li>Po&#x27;s Saturn flows with London 1987&#x27;s Sun (trine, 2.2° from exact).</li>
-<li>Po&#x27;s Sun flows with London 1987&#x27;s Saturn (trine, 6.1° from exact).</li>
-<li>Po&#x27;s Jupiter meets London 1987&#x27;s Sun (conjunction, 0.7° from exact).</li>
-<li>Po&#x27;s Sun meets London 1987&#x27;s Jupiter (conjunction, 2.4° from exact).</li>
-<li>9 lighter contacts, mostly tense on balance.</li>
-<li>Moons in Air and Fire signs, elements that feed each other.</li>
-<li>Po&#x27;s Sun falls in London 1987&#x27;s house 10.</li>
-<li>London 1987&#x27;s Sun falls in Po&#x27;s house 5.</li>
+<li>Po&#x27;s Mars flows with London 1987&#x27;s Venus (trine, 0.3° from exact).</li>⟦XQOq8qy⟧
+<li>Po&#x27;s rising sign helps London 1987&#x27;s Moon (sextile, 0.5° from exact).</li>⟦tgSBRLt⟧
+<li>Po&#x27;s Sun meets London 1987&#x27;s Moon (conjunction, 6.2° from exact).</li>⟦OB1TjrK⟧
+<li>Po&#x27;s Moon helps London 1987&#x27;s rising sign (sextile, 1.9° from exact).</li>⟦wJlyKjG⟧
+<li>Po&#x27;s Saturn flows with London 1987&#x27;s Sun (trine, 2.2° from exact).</li>⟦cBVCW2A⟧
+<li>Po&#x27;s Sun flows with London 1987&#x27;s Saturn (trine, 6.1° from exact).</li>⟦0bbDFjL⟧
+<li>Po&#x27;s Jupiter meets London 1987&#x27;s Sun (conjunction, 0.7° from exact).</li>⟦cANoEU_⟧
+<li>Po&#x27;s Sun meets London 1987&#x27;s Jupiter (conjunction, 2.4° from exact).</li>⟦NFv8kmi⟧
+<li>9 lighter contacts, mostly tense on balance.</li>⟦lF46R_5⟧
+<li>Moons in Air and Fire signs, elements that feed each other.</li>⟦ugedIhW⟧
+<li>Po&#x27;s Sun falls in London 1987&#x27;s house 10.</li>⟦y2_uxVc⟧
+<li>London 1987&#x27;s Sun falls in Po&#x27;s house 5.</li>⟦urg-ccC⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">⟦30HDPef⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Numerology<!-- --> <span class="muted">1–9</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->69 of 100</span>
+⟦IHe8Wqk⟧
+<h3>Numerology<!-- --> <span class="muted">1–9</span> <span class="mt-tone good">Good</span>⟦MYuj5Zt⟧
+<span class="mt-score small muted"> <!-- -->69 of 100</span>⟦6yjg3Dq⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the numbers from your birth dates and names, and the phase each of you is in this year.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the numbers from your birth dates and names, and the phase each of you is in this year.</span>⟦k9t9JQn⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your paths in life: a natural fit.<span class="muted mt-term">Life Path 15/6 + 21/3, 3-6-9 family</span>
+⟦exeUKfc⟧
+<span class="small">Your paths in life: a natural fit.<span class="muted mt-term">Life Path 15/6 + 21/3, 3-6-9 family</span>⟦AsHsA0c⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your birthdays: a natural fit.<span class="muted mt-term">Birthday number 15/6 + 3, 3-6-9 family</span>
+⟦exeUKfc⟧
+<span class="small">Your birthdays: a natural fit.<span class="muted mt-term">Birthday number 15/6 + 3, 3-6-9 family</span>⟦yNsniLm⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->You are in tune in general, so make big decisions together rather than one after the other.</p>
+⟦hh25LXn⟧
+⟦KUbVtTZ⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
-<p class="small">This art finds no friction to watch for.</p>
+⟦-Ix3pMv⟧
+⟦u3xgfvy⟧
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>
+⟦Qz7NQmQ⟧
+<span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>⟦PbD6rCZ⟧
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>
+⟦Qz7NQmQ⟧
+<span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>⟦aM9fU5N⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Numerology readers</summary>
-<p>Compared: Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years.</p>
+⟦VBvD6r_⟧
+<summary>Details for Numerology readers</summary>⟦8H1VZO-⟧
+<p>Compared: Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years.</p>⟦DNybanj⟧
 <ul>
-<li>Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.</li>
-<li>Birthday number: Po 15/6, London 1987 3. The same number family (3-6-9): a natural fit.</li>
-<li>To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</li>
-<li>In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>
+<li>Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.</li>⟦h_KAH0J⟧
+<li>Birthday number: Po 15/6, London 1987 3. The same number family (3-6-9): a natural fit.</li>⟦yNcKY-z⟧
+<li>To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</li>⟦qC0iPzf⟧
+<li>In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>⟦Ax8GW1R⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">⟦4DIzo93⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card copy-for-claude" data-no-ask="true">
-<button class="btn" aria-live="polite">Copy the comparison</button>
+<div class="card copy-for-claude" data-no-ask="true">⟦gk723QK⟧
+<button class="btn" aria-live="polite">Copy the comparison</button>⟦H-70nEB⟧
 <div class="small muted copy-hint">Paste it into any AI chat to ask follow-up questions.</div>
 </div>
 </div>
 </details>
 </div>
-<details class="small muted mt-how">
-<summary>How the scores work</summary>
+<details class="small muted mt-how">⟦S_lN_51⟧
+<summary>How the scores work</summary>⟦W6J3sYx⟧
 <ul>
-<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says it needs care, and anything between is mixed.</li>
-<li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>
-<li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
+<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says it needs care, and anything between is mixed.</li>⟦V_YoBLW⟧
+<li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>⟦4uvqtPy⟧
+<li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>⟦QshFUzb⟧
 </li>
-<li>The overall answer is an average, with one voice for each tradition: three Chinese arts together count as much as one Korean art, and the tradition you follow most counts twice. Traditions that say neither good nor bad are left out. So the answer can be good though fewer than half of the arts say so.</li>
-<li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>
-<li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>
+<li>The overall answer is an average, with one voice for each tradition: three Chinese arts together count as much as one Korean art, and the tradition you follow most counts twice. Traditions that say neither good nor bad are left out. So the answer can be good though fewer than half of the arts say so.</li>⟦lMQMgzm⟧
+<li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>⟦cP5HTbt⟧
+<li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>⟦9U_l-ac⟧
 </ul>
 </details>
 </div>
 
 ==================== th ====================
 
-<div class="calendar match-page">
-<h2>Compatibility<!-- --> <span class="muted">合婚</span>
+⟦7g5URwQ⟧
+⟦n-Ho6Pe⟧
 </h2>
-<p class="small muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>
-<div class="adjust-row mt-adjust">
-<span class="small adjust-summary">
-<b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
+⟦z-5zgSu⟧
+⟦8KGezDq⟧
+⟦jWuyTNC⟧
+⟦0ToBSBN⟧
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
-<div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">
-<div class="card mt-summary mt-good">
-<h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
+⟦3s5zKSV⟧
+⟦Gu8R5t8⟧
+⟦miQ8JAU⟧
 </h3>
-<p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>
-<div class="mt-bars" aria-label="Score in each art">
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Bazi</span>
+⟦YImP_OM⟧
+⟦9K_7nyR⟧
+⟦uBaV8Py⟧
+⟦0TT_V3I⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:62%">
+⟦QjIBWpU⟧
 </span>
 </span>
-<span class="small mt-num">62</span>
+⟦86yVaHR⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Zi Wei</span>
+⟦uBaV8Py⟧
+⟦XcJePkx⟧
 <span class="mt-bar">
-<span class="mt-fill mixed" style="width:57%">
+⟦9yuZZBR⟧
 </span>
 </span>
-<span class="small mt-num">57</span>
+⟦gHOHTgw⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Feng shui</span>
+⟦uBaV8Py⟧
+⟦NJxLAmi⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:74%">
+⟦x6tkMdr⟧
 </span>
 </span>
-<span class="small mt-num">74</span>
+⟦RsFAUdQ⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Nine Star Ki</span>
+⟦uBaV8Py⟧
+⟦CJfvPBu⟧
 <span class="mt-bar">
-<span class="mt-fill mixed" style="width:47%">
+⟦kcIpq_-⟧
 </span>
 </span>
-<span class="small mt-num">47</span>
+⟦Gb1B0sl⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Korean</span>
+⟦uBaV8Py⟧
+⟦NGNoSEe⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:64%">
+⟦vFpkpmL⟧
 </span>
 </span>
-<span class="small mt-num">64</span>
+⟦903oeM-⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Thai</span>
+⟦uBaV8Py⟧
+⟦T36sAyj⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:83%">
+⟦de1mPX3⟧
 </span>
 </span>
-<span class="small mt-num">83</span>
+⟦xkFwt0x⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Indian</span>
+⟦uBaV8Py⟧
+⟦kHQkvMh⟧
 <span class="mt-bar">
-<span class="mt-fill mixed" style="width:53%">
+⟦AYowBC_⟧
 </span>
 </span>
-<span class="small mt-num">53</span>
+⟦WgMSLa9⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Western</span>
+⟦uBaV8Py⟧
+⟦Ugg4j-p⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:70%">
+⟦dGx_Q9N⟧
 </span>
 </span>
-<span class="small mt-num">70</span>
+⟦-bgqINR⟧
 </div>
-<div class="mt-bar-row" data-ask-as="line">
-<span class="small">Numerology</span>
+⟦uBaV8Py⟧
+⟦4twenmD⟧
 <span class="mt-bar">
-<span class="mt-fill good" style="width:69%">
+⟦cr0U6yW⟧
 </span>
 </span>
-<span class="small mt-num">69</span>
+⟦l6DUpit⟧
 </div>
 </div>
-<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less needs care.</p>
-<p class="small mt-first">
-<b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+⟦rKM018n⟧
+⟦p6CJLt2⟧
+⟦bNIQ_u9⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
+⟦Uko3zN-⟧
 </p>
-<div class="ask-ai ask-whole">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about all of this: Compatibility">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI about all of this</button>
+⟦mb_dWng⟧
+⟦jpOpDt1⟧
+⟦L4tGMNm⟧
 </div>
 </div>
 <p class="pic-open">
-<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+⟦nTN9TGC⟧
 </p>
-<div class="btn-row mt-days" data-no-ask="true">
-<a class="btn secondary" href="#gooddays">Find a wedding day for both of you</a>
-<a class="btn secondary" href="#gooddays">Find a day to move in together</a>
+⟦oXuWZnt⟧
+⟦t-2EZLu⟧
+⟦WRIOlcB⟧
 </div>
-<details class="fold fold-main mt-why">
-<summary class="btn fold-main-btn" data-no-ask="true">
-<span class="fold-title">Why?</span>
-<span class="fold-note">What works, what to watch, and each art</span>
+⟦bmLiVYy⟧
+⟦Z3Wx-9X⟧
+⟦eQEdIDl⟧
+⟦p_C7M-k⟧
 </summary>
 <div class="fold-body">
-<div class="card mt-why-card">
-<section class="agree-rows" aria-label="Where they agree, where they differ">
-<h4>Where they agree, where they differ</h4>
-<p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
+⟦-8QNVqe⟧
+⟦Md8oKdF⟧
+⟦p_iovYW⟧
+⟦bVCBQUK⟧
 <ul>
-<li class="agree-row v-veryGood">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Overall</span>
-<span class="agree-badge veryGood">Very good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+⟦iZZvvyE⟧
+⟦hWMPV0s⟧
+⟦G8Maj9r⟧
+⟦iwebWV6⟧
+⟦7oZVdr-⟧
+⟦fm8vD8B⟧
+⟦jDHYWrp⟧
+⟦jcvzQaY⟧
+⟦zh2pgnD⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Talking</span>
-<span class="agree-badge veryGood">Very good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
+⟦iZZvvyE⟧
+⟦hWMPV0s⟧
+⟦U6xUgY0⟧
+⟦iwebWV6⟧
+⟦7oZVdr-⟧
+⟦H3IIevh⟧
+⟦jDHYWrp⟧
+⟦jcvzQaY⟧
+⟦zh2pgnD⟧
+⟦vjxGEce⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Money</span>
-<span class="agree-badge good">Good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+⟦JoW8RoA⟧
+⟦hWMPV0s⟧
+⟦xw_g9xh⟧
+⟦uYjy6HP⟧
+⟦7oZVdr-⟧
+⟦H3IIevh⟧
+⟦jDHYWrp⟧
+⟦YjO8k-9⟧
+⟦zh2pgnD⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-good">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Family</span>
-<span class="agree-badge good">Good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: strongly yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly no">Thai and Indian<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+⟦JoW8RoA⟧
+⟦hWMPV0s⟧
+⟦V1tdjov⟧
+⟦uYjy6HP⟧
+⟦7oZVdr-⟧
+⟦fm8vD8B⟧
+⟦jDHYWrp⟧
+⟦UkKJPxp⟧
+⟦E-SQ-4U⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
-<li class="agree-row v-veryGood">
-<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
-<span class="agree-row-label">Passion</span>
-<span class="agree-badge veryGood">Very good</span>
-<span class="agree-marks small">
-<span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Japanese: no">Japanese<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Thai and Indian: strongly yes">Thai and Indian<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
+⟦iZZvvyE⟧
+⟦hWMPV0s⟧
+⟦Of-pQCN⟧
+⟦iwebWV6⟧
+⟦7oZVdr-⟧
+⟦H3IIevh⟧
+⟦jDHYWrp⟧
+⟦jcvzQaY⟧
+⟦zh2pgnD⟧
+⟦lb3ecec⟧
 </span>
 </button>
 </li>
 </ul>
 </section>
-<p class="mt-sub">What works</p>
+⟦BMCQWvz⟧
 <ul class="small">
 <li>
-<b>Feng shui<!-- -->:</b> <!-- -->Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.</li>
+⟦B91H0oF⟧
 <li>
-<b>Thai<!-- -->:</b> <!-- -->Your birth days make a friendly pair: you help each other.</li>
+⟦50wKQT7⟧
 <li>
-<b>Bazi<!-- -->:</b> <!-- -->You are naturally drawn to each other: your core elements fit together.</li>
+⟦fmkrZ7E⟧
 </ul>
-<p class="mt-sub">What to watch</p>
-<ul class="small mt-watch">
+⟦O58anZx⟧
+⟦7c6Dktc⟧
 <li>
-<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+⟦Ir5xyf0⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
+⟦Uko3zN-⟧
 </li>
 <li>
-<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Indian<!-- -->)</span>
+⟦5kcipPw⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.</span>
+⟦affZRMF⟧
 </li>
 <li>
-<b>A source of worry</b> <span class="muted">(<!-- -->Zi Wei<!-- -->)</span>
+⟦2LX6syz⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.</span>
+⟦gRkP5kK⟧
 </li>
 <li>
-<b>Health and children</b> <span class="muted">(<!-- -->Indian<!-- -->)</span>
+⟦Ep7MJZ8⟧
 <span class="mt-tip">
-<b>What to do:</b> <!-- -->This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.</span>
+⟦R8VtQZ7⟧
 </li>
 </ul>
-<p class="mt-sub">Who does what</p>
+⟦5aELuWO⟧
 <ul class="small">
 <li>
-<b>London 1987</b> <!-- -->handles money and practical matters<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>
+⟦Da3FQ2r⟧
 </li>
-<li>Both of you want to lead, so agree who leads in which area.</li>
+⟦--t55Ap⟧
 </ul>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Bazi<!-- --> <span class="muted">合婚</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->62 of 100</span>
+⟦IHe8Wqk⟧
+⟦Q1f_UUp⟧
+⟦ZWp-JJi⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at how your birth elements fit together and what each of you brings the other.</span>
+⟦nWnbsEH⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">You are naturally drawn to each other: your core elements fit together.<span class="muted mt-term">day masters 辛 + 丙: 天干五合, making Water</span>
+⟦exeUKfc⟧
+⟦N3cOLhj⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">year branches 戌 + 卯: 六合</span>
+⟦exeUKfc⟧
+⟦rDcJORA⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>
+⟦exeUKfc⟧
+⟦fG81X1Z⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>
+⟦exeUKfc⟧
+⟦uT4Q04M⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>
+⟦hh25LXn⟧
+⟦hb5U-v3⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Feeling crowded or drained</p>
+⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>
+⟦6sBQzNQ⟧
+⟦orNYVkk⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>
+⟦6sBQzNQ⟧
+⟦GqgmEUE⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+⟦hh25LXn⟧
+⟦BCH92Ex⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">The next twelve years for the two of you</h4>
-<p class="small">Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.</p>
+⟦qmSKPPG⟧
+⟦7e1Xb7h⟧
 <div class="mt-now">
-<b class="small">Good for both</b>
-<p class="small">2035: a good year to marry, buy a home or start something together.</p>
-<p class="small">You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too.</p>
+⟦vEoOJzD⟧
+⟦3PQBA3I⟧
+⟦rpNEIl4⟧
 </div>
 <div class="mt-now">
-<b class="small">Love comes up for both</b>
-<p class="small">2031 and 2034: make time for a trip or a big step together.</p>
+⟦0Z-own3⟧
+⟦V0DjBOQ⟧
 </div>
 <div class="mt-now">
-<b class="small">Go easy together</b>
-<p class="small">2029 asks care of you both. Leave big loans until 2031, which is lighter.</p>
+⟦ePweSy4⟧
+⟦dfYPFlZ⟧
 </div>
 <div class="mt-now">
-<b class="small">If you are choosing a wedding date</b>
-<p class="small">London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031).</p>
-<p class="small">These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you.</p>
-<p class="small">The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.</p>
+⟦jIVLa7v⟧
+⟦nKezx6U⟧
+⟦PDfBA57⟧
+⟦YzNr_9Q⟧
 </div>
-<details class="small mt-tech">
-<summary>See all twelve years</summary>
-<table class="table mt-years-two">
+⟦jyZcwHE⟧
+⟦pPXtFS1⟧
+⟦Tqe5fnn⟧
 <thead>
 <tr>
-<th scope="col">Year</th>
+⟦BrgnXlE⟧
 <th scope="col">Po</th>
-<th scope="col">London 1987</th>
+⟦IlefADg⟧
 </tr>
 </thead>
 <tbody>
 <tr>
-<th scope="row">2027</th>
+⟦R1i6b17⟧
 <td>
-<span class="mt-tone hard">needs care</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2028</th>
-<td>
-<span class="mt-tone hard">needs care</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2029</th>
+⟦9L7743n⟧
 <td>
-<span class="mt-tone hard">needs care</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone hard">needs care</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2030</th>
-<td>
-<span class="mt-tone hard">needs care</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2031</th>
+⟦mcYNWRD⟧
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2032</th>
-<td>
-<span class="mt-tone good">good</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦kBFVsYr⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2033</th>
+⟦mCP42Vt⟧
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦kBFVsYr⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2034</th>
-<td>
-<span class="mt-tone mixed">mixed</span>
-</td>
-<td>
-<span class="mt-tone good">good</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2035</th>
+⟦1FM3CbH⟧
 <td>
-<span class="mt-tone good">good</span>
+⟦BxFh4Eo⟧
 </td>
 <td>
-<span class="mt-tone good">good</span>
-</td>
-</tr>
-<tr>
-<th scope="row">2036</th>
-<td>
-<span class="mt-tone hard">needs care</span>
-</td>
-<td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2037</th>
+⟦bm5wy2c⟧
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦mBe35pT⟧
 </td>
 <td>
-<span class="mt-tone good">good</span>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 <tr>
-<th scope="row">2038</th>
+⟦e5RrLch⟧
 <td>
-<span class="mt-tone hard">needs care</span>
+⟦BxFh4Eo⟧
 </td>
 <td>
-<span class="mt-tone mixed">mixed</span>
+⟦BxFh4Eo⟧
+</td>
+</tr>
+<tr>
+⟦St6Zjq_⟧
+<td>
+⟦BxFh4Eo⟧
+</td>
+<td>
+⟦mBe35pT⟧
+</td>
+</tr>
+<tr>
+⟦s4S2vX6⟧
+<td>
+⟦mBe35pT⟧
+</td>
+<td>
+⟦mBe35pT⟧
+</td>
+</tr>
+<tr>
+⟦v5_cYIe⟧
+<td>
+⟦kBFVsYr⟧
+</td>
+<td>
+⟦BxFh4Eo⟧
+</td>
+</tr>
+<tr>
+⟦zPaO6wL⟧
+<td>
+⟦BxFh4Eo⟧
+</td>
+<td>
+⟦mBe35pT⟧
+</td>
+</tr>
+<tr>
+⟦lGYgaFi⟧
+<td>
+⟦kBFVsYr⟧
+</td>
+<td>
+⟦BxFh4Eo⟧
 </td>
 </tr>
 </tbody>
 </table>
 </details>
-<p class="small muted">A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.<!-- --> (<!-- -->流年 · 大運<!-- -->)</p>
+⟦wSj_hs1⟧
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>
+⟦Qz7NQmQ⟧
+⟦9463xOw⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">You may have noticed each other quickly.<span class="muted mt-term">One’s birth day or year is the other’s Peach Blossom (桃花).</span>
+⟦Qz7NQmQ⟧
+⟦nsPvOAu⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Bazi readers</summary>
-<p>Compared: day masters, the useful elements each brings the other, and the day and year branches.</p>
+⟦VBvD6r_⟧
+⟦0z4uzLr⟧
+⟦Yy6oO6L⟧
 <ul>
-<li>The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.</li>
-<li>To Po, London 1987&#x27;s day master is Direct Officer 正官: London 1987 brings order to Po&#x27;s life.</li>
-<li>To London 1987, Po&#x27;s day master is Direct Wealth 正财: London 1987 feels responsible for Po.</li>
-<li>London 1987&#x27;s chart is rich in Earth 土, which Po&#x27;s chart already has too much of: Po can feel crowded or drained.</li>
-<li>Po&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>
-<li>Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.</li>
-<li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>
-<li>Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.</li>
+⟦XKcUiZf⟧
+⟦xvr-v8G⟧
+⟦GT-3tCe⟧
+⟦nChLFnp⟧
+⟦ZVGl_Yo⟧
+⟦-yYsbsJ⟧
+⟦44A8HEy⟧
+⟦OYVuZmQ⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Bazi">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦HRtmhrh⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-mixed" data-ask="true">
-<h3>Zi Wei<!-- --> <span class="muted">合盤</span> <span class="mt-tone mixed">Mixed</span>
-<span class="mt-score small muted"> <!-- -->57 of 100</span>
+⟦4wU-0r8⟧
+⟦wsrQkqf⟧
+⟦idANJse⟧
 </h3>
 <p class="mt-headline">
-<b>Some ease, some effort<!-- -->.</b> <span class="small muted mt-looks">Looks at which parts of each other’s lives you touch, for better or worse.</span>
+⟦6AtsbB2⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
+⟦exeUKfc⟧
+⟦CwLrcJl⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>
+⟦exeUKfc⟧
+⟦dc4zEVp⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
+⟦exeUKfc⟧
+⟦mvKSWM_⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">A source of worry</p>
+⟦82VYUw1⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>
+⟦6sBQzNQ⟧
+⟦ZVYLtbL⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>
+⟦6sBQzNQ⟧
+⟦QjHD2np⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.">see the advice above under “A source of worry”.</span>
+⟦hh25LXn⟧
+⟦WU21Gtg⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">The ten years each of you is in</h4>
+⟦_hyplKt⟧
 <div class="mt-two">
 <p class="small">
-<b data-ask-say="Po:">Po</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>
+⟦Tb0BsFl⟧
 <p class="small">
-<b data-ask-say="London 1987:">London 1987</b> <!-- -->2020 to 2029, mostly about home and property. These years look fairly easy.</p>
+⟦CSS1sdX⟧
 </div>
-<p class="small mt-tip">These are good years for plans you share. Agree who does what before you start.</p>
-<p class="small muted">This part is not counted in the score.</p>
-<details class="small mt-tech">
-<summary>How another school reads the two of you</summary>
+⟦7IEIZ8p⟧
+⟦gR3sMqQ⟧
+⟦jyZcwHE⟧
+⟦sehjc5d⟧
 <ul>
-<li>London 1987 tends to look after Po and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>
+⟦C88E3rE⟧
 </li>
-<li>London 1987 tends to admire Po and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>
+⟦WFa5qzq⟧
 </li>
-<li>London 1987 tends to hold on to Po tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>
+⟦6MsDIRg⟧
 </li>
-<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask.</li>
+⟦Z7ubPoA⟧
 </ul>
-<p class="muted">Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.</p>
+⟦FcfqfBm⟧
 </details>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Zi Wei readers</summary>
-<p>Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.</p>
+⟦VBvD6r_⟧
+⟦TqZCa90⟧
+⟦k1TortW⟧
 <ul>
-<li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po&#x27;s 交友 palace (friends).</li>
-<li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Po&#x27;s 子女 palace (children).</li>
-<li>London 1987&#x27;s birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po&#x27;s 疾厄 palace (health).</li>
-<li>Po&#x27;s birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987&#x27;s 子女 palace (children). Po brings London 1987 luck where it counts.</li>
-<li>Po&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>
+⟦m_d_zRj⟧
+⟦Sliiv7n⟧
+⟦5ZGhZ1z⟧
+⟦0TI9ZJ2⟧
+⟦17Rpr9_⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦GFcl_97⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Feng shui<!-- --> <span class="muted">八宅</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->74 of 100</span>
+⟦IHe8Wqk⟧
+⟦LHoNjj5⟧
+⟦ZJZnohS⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your personal feng shui numbers and the directions that suit you both.</span>
+⟦KBnDBm4⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.<span class="muted mt-term">Gua 6 + 2: 延年 Long Life, 八宅</span>
+⟦exeUKfc⟧
+⟦EZaW3ev⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">The same directions suit you both, so a shared home or desk is easy to set up.<span class="muted mt-term">both West group, 西四命</span>
+⟦exeUKfc⟧
+⟦FmeCgt5⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
-<p class="small">This art finds no friction to watch for.</p>
+⟦-Ix3pMv⟧
+⟦u3xgfvy⟧
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</span>
+⟦Qz7NQmQ⟧
+⟦MgEmcnl⟧
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Feng shui readers</summary>
-<p>Compared: the two Ming Gua numbers in the Eight Mansions.</p>
+⟦VBvD6r_⟧
+⟦kOUVkOz⟧
+⟦Wfiyt98⟧
 <ul>
-<li>Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.</li>
-<li>Both are in the West group, so the same directions suit you both.</li>
-<li>Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</li>
+⟦pWcxdYT⟧
+⟦B26vnBl⟧
+⟦JBzun-Y⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦otT_zaj⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-mixed" data-ask="true">
-<h3>Nine Star Ki<!-- --> <span class="muted">相性</span> <span class="mt-tone mixed">Mixed</span>
-<span class="mt-score small muted"> <!-- -->47 of 100</span>
+⟦4wU-0r8⟧
+⟦YUiL0e4⟧
+⟦_MwUHgg⟧
 </h3>
 <p class="mt-headline">
-<b>Some ease, some effort<!-- -->.</b> <span class="small muted mt-looks">Looks at whether the elements of your birth stars feed or hold back each other.</span>
+⟦QTBvsbB⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>
+⟦exeUKfc⟧
+⟦EM9mcWV⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->You are in tune in general, so make big decisions together rather than one after the other.</p>
+⟦hh25LXn⟧
+⟦KUbVtTZ⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Pressure and control</p>
+⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>
+⟦6sBQzNQ⟧
+⟦WwI0n56⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+⟦hh25LXn⟧
+⟦RhpMeKj⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">The two of you this year</h4>
-<p class="small">Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.</p>
+⟦4kKh9mB⟧
+⟦dRLj1P9⟧
 <div class="mt-now">
-<b class="small">Until 3 Feb 2027</b>
-<p class="small">For Po it is a quiet, low-energy time. For London 1987 it is a time of change.</p>
-<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
-<p class="small">For Po: get promises in writing and keep a spare date.</p>
-<p class="small">No direction is good for you both on a long trip. For a short one, the month counts instead.</p>
+⟦jv__pGZ⟧
+⟦mtlfdtn⟧
+⟦krIENHt⟧
+⟦iHpZoWe⟧
+⟦qB9B_5w⟧
 </div>
 <div class="mt-now">
-<b class="small">From 4 Feb 2027</b>
-<p class="small">For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>
-<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
-<p class="small">For London 1987: get promises in writing.</p>
-<p class="small">Good directions for you both on a long trip: north-west.</p>
-<p class="small">For moving home, pick a month that agrees too.</p>
+⟦FwaeSE9⟧
+⟦J5OASPg⟧
+⟦krIENHt⟧
+⟦kIJSlLQ⟧
+⟦syog32b⟧
+⟦fu0NO9_⟧
 </div>
-<p class="small muted">Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.<!-- --> (<!-- -->年盤 · 吉方位<!-- -->)</p>
+⟦vAhW4oS⟧
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Nine Star Ki readers</summary>
-<p>Compared: the elements of the two main stars and the two month stars.</p>
+⟦VBvD6r_⟧
+⟦VfjNL1H⟧
+⟦e9m8Axq⟧
 <ul>
-<li>Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po&#x27;s element controls London 1987&#x27;s, so Po can dominate without meaning to.</li>
-<li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po&#x27;s element feeds London 1987&#x27;s.</li>
+⟦Y5shrcG⟧
+⟦Wl_m-B6⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Nine Star Ki">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦pbp7E3n⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Korean<!-- --> <span class="muted">궁합</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->64 of 100</span>
+⟦IHe8Wqk⟧
+⟦vXNfqyo⟧
+⟦OG2snaA⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, what each of you brings the other, and what you are to each other.</span>
+⟦zL9G_hK⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Deep down you are naturally close: your core elements fit together.<span class="muted mt-term">속궁합 (inner match): day stems 신(辛) + 병(丙), 천간합 (天干合)</span>
+⟦exeUKfc⟧
+⟦4IQYQbt⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">겉궁합 (outer match): 술(戌) 개띠 + 묘(卯) 토끼띠, 육합(六合)</span>
+⟦exeUKfc⟧
+⟦2kutD6E⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Feeling crowded or drained</p>
+⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>
+⟦6sBQzNQ⟧
+⟦X52vXg1⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>
+⟦6sBQzNQ⟧
+⟦rWP2ER4⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+⟦hh25LXn⟧
+⟦BCH92Ex⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">With other people around you, your birth years carry the same element, Fire: you are alike here.<span class="muted mt-term">겉궁합 (outer match), 납음 of the year pillars</span>
+⟦Qz7NQmQ⟧
+⟦Zrq4YP5⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">When it is just the two of you, your birth days carry the same element, Earth: you are alike here.<span class="muted mt-term">속궁합 (inner match), 납음 of the day pillars</span>
+⟦Qz7NQmQ⟧
+⟦ZF_4_ni⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>
+⟦Qz7NQmQ⟧
+⟦UyH5uK8⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>
+⟦Qz7NQmQ⟧
+⟦ljUiXd6⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Korean readers</summary>
-<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).</p>
+⟦VBvD6r_⟧
+⟦8xnUeou⟧
+⟦9p6mAwd⟧
 <ul>
-<li>겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).</li>
-<li>속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.</li>
-<li>London 1987&#x27;s chart is strongest in 토(土), Po&#x27;s 구신 (feeds what works against).</li>
-<li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>
-<li>납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.</li>
-<li>납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.</li>
-<li>London 1987&#x27;s day stem is Po&#x27;s 정관(正官).</li>
-<li>Po&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>
+⟦PBu_9kN⟧
+⟦-y_ENwS⟧
+⟦Ct2w8xQ⟧
+⟦YtPR3De⟧
+⟦ozEkACh⟧
+⟦ffYyPBS⟧
+⟦xI1IDnD⟧
+⟦ObS_NYv⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦MwyCd-y⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->83 of 100</span>
+⟦IHe8Wqk⟧
+⟦55jLQYn⟧
+⟦v_-tGX7⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the weekdays you were born on and how you come across.</span>
+⟦WHCoxA2⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your birth days make a friendly pair: you help each other.<span class="muted mt-term">คู่มิตร: Friday ศุกร์, Tuesday อังคาร</span>
+⟦exeUKfc⟧
+⟦MdYIaqP⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>
+⟦exeUKfc⟧
+⟦WTXkFuD⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>
+⟦exeUKfc⟧
+⟦iXcEvY2⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>
+⟦exeUKfc⟧
+⟦IIVA-ap⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>
+⟦hh25LXn⟧
+⟦hb5U-v3⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
-<p class="small">This art finds no friction to watch for.</p>
+⟦-Ix3pMv⟧
+⟦u3xgfvy⟧
 </section>
 <section>
 <h4 class="mt-sub">ปีเกิดของทั้งคู่</h4>
-<p class="mt-years-pair">
+⟦_cXe-Hi⟧
 <b>Dog and Rabbit</b>
 </p>
-<p class="small">The old books say this pair start well. When there’s a problem, talk about where to begin.</p>
+⟦rMZrc2A⟧
 <p class="small">ตำราจีนกับตำราไทยดูปีเกิดคนละแบบ อ่านไว้เป็นเรื่องคุยกันสนุกๆ ได้ทั้งคู่</p>
 <p class="small">เป็นความเชื่อเก่า ไม่ต้องเลื่อนหรือยกเลิกงานแต่งเพราะเรื่องนี้</p>
-<details class="small muted mt-tech">
+⟦VBvD6r_⟧
 <summary>ที่มา</summary>
 <p>ตำราไทยเก่าแบ่งปีเกิดเป็น 3 กลุ่ม คือ เทวดา มนุษย์ และยักษ์ เป็นชื่อกลุ่มปี ไม่ได้บอกว่าใครนิสัยแบบไหน เรียกว่าสมพงศ์ปีเกิด เรื่องนี้ไม่คิดเป็นคะแนน</p>
 </details>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Thai readers</summary>
-<p>Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.</p>
+⟦VBvD6r_⟧
+⟦PQKUttv⟧
+⟦JpXouFT⟧
 <ul>
-<li>Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.</li>
-<li>In Po&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>
-<li>In London 1987&#x27;s ทักษา, Po&#x27;s birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.</li>
-<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>
+⟦4cdvcGW⟧
+⟦qIAMvgx⟧
+⟦4ULXIW3⟧
+⟦k_Qxjld⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦CnIlty0⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-mixed" data-ask="true">
-<h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
-<span class="mt-score small muted"> <!-- -->53 of 100</span>
+⟦4wU-0r8⟧
+⟦Ui1YMtl⟧
+⟦JuPtUSX⟧
 </h3>
 <p class="mt-headline">
-<b>Some ease, some effort<!-- -->.</b>
-<span class="small muted"> <!-- -->19 of 36 gunas: mixed.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>
+⟦bPcNgGh⟧
+⟦hJnHa90⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Physical and instinctive match: good (3 of 4).<span class="muted mt-term">Yoni 3/4: Serpent + Elephant</span>
-</span>
-</li>
-<li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Temperament: good (6 of 6).<span class="muted mt-term">Gana 6/6: Manushya + Deva</span>
+⟦exeUKfc⟧
+⟦WaUppOU⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Family life and money together: good (7 of 7).<span class="muted mt-term">Bhakoot 7/7: Moon signs 3/11 apart</span>
+⟦exeUKfc⟧
+⟦AbIrJwt⟧
+</span>
+</li>
+<li class="good">
+⟦exeUKfc⟧
+⟦_B1LSTR⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->The attraction is strong, so keep making time for just the two of you when life gets busy.</p>
+⟦hh25LXn⟧
+⟦hb5U-v3⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
-<p class="small mt-rub-title">Health and children</p>
+⟦kIFEceu⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.<span class="muted mt-term">Nadi dosha</span>
+⟦6sBQzNQ⟧
+⟦xXkeJDt⟧
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
+⟦6sBQzNQ⟧
+⟦ssp3bNM⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.">see the advice above under “Health and children”.</span>
+⟦hh25LXn⟧
+⟦NmXUx88⟧
 </p>
 </div>
 <div class="mt-rub">
-<p class="small mt-rub-title">Pressure and control</p>
+⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
+⟦6sBQzNQ⟧
+⟦WR1c9i4⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+⟦hh25LXn⟧
+⟦RhpMeKj⟧
 </p>
 </div>
 <div class="mt-rub">
-<p class="small mt-rub-title">How you talk to each other</p>
+⟦GHErzfa⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
+⟦6sBQzNQ⟧
+⟦DgpODI7⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>What to do:</b> <span data-ask-say="Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.">Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</span>
+⟦hh25LXn⟧
+⟦4G-4AcT⟧
 </p>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
+⟦Qz7NQmQ⟧
+⟦sf-_Hxn⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
+⟦Qz7NQmQ⟧
+⟦sZhCKWe⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
+⟦Qz7NQmQ⟧
+⟦m3qjLmH⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.<span class="muted mt-term">Mangal dosha</span>
+⟦Qz7NQmQ⟧
+⟦2Xz-9Yx⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Indian readers</summary>
-<p>Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.</p>
+⟦VBvD6r_⟧
+⟦u-158Bx⟧
+⟦qkkaB1d⟧
 <ul>
-<li>Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>
-<li>Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.</li>
-<li>Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.</li>
-<li>Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.</li>
-<li>Yoni 3 of 4: Serpent and Elephant: physical and instinctive match.</li>
-<li>Graha Maitri 0.5 of 5: Venus and Jupiter, the Moon-sign lords: how your minds get on.</li>
-<li>Gana 6 of 6: Manushya (human) and Deva (divine): temperament.</li>
-<li>Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.</li>
-<li>Nadi 0 of 8: Antya and Antya: health and children.</li>
-<li>Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.</li>
-<li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>
+⟦1T_iKP6⟧
+⟦puxyTgQ⟧
+⟦I740ftK⟧
+⟦4vXT2rf⟧
+⟦6IC5Bl5⟧
+⟦iZXGVGK⟧
+⟦MWn_ARQ⟧
+⟦rCkKAkq⟧
+⟦YC1740y⟧
+⟦8tyMwmD⟧
+⟦wSUGs79⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦IvWPNgZ⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Western<!-- --> <span class="muted">☉ ☽</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->70 of 100</span>
+⟦IHe8Wqk⟧
+⟦jOKQ3iF⟧
+⟦T0rVd4_⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at how the planets in your two charts meet: core self, feelings, love, drive and outward manner.</span>
+⟦Nf4wj7U⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>
+⟦exeUKfc⟧
+⟦Dv1T1D_⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>
+⟦exeUKfc⟧
+⟦rPev2Vl⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>
+⟦exeUKfc⟧
+⟦Alb1-61⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>
+⟦exeUKfc⟧
+⟦dY_exac⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>
+⟦exeUKfc⟧
+⟦JK3sC4_⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>
+⟦exeUKfc⟧
+⟦lVghAHo⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>
+⟦exeUKfc⟧
+⟦nfcPaV-⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>
+⟦exeUKfc⟧
+⟦hFRvS5_⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your emotional needs suit each other.<span class="muted mt-term">Moon signs: Air and Fire</span>
+⟦exeUKfc⟧
+⟦uRbe8_O⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.</p>
+⟦hh25LXn⟧
+⟦dTn9tsc⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
+⟦-Ix3pMv⟧
 <div class="mt-rub">
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
-<span class="small">9 smaller links between your charts, mostly tense.<span class="muted mt-term">minor aspects</span>
+⟦6sBQzNQ⟧
+⟦SUFWg3b⟧
 </span>
 </li>
 </ul>
 </div>
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>
+⟦Qz7NQmQ⟧
+⟦GHz_v29⟧
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>
+⟦Qz7NQmQ⟧
+⟦xrvvecp⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Western readers</summary>
-<p>Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.</p>
+⟦VBvD6r_⟧
+⟦SNKAqFd⟧
+⟦TfFe4Zc⟧
 <ul>
-<li>Po&#x27;s Mars flows with London 1987&#x27;s Venus (trine, 0.3° from exact).</li>
-<li>Po&#x27;s rising sign helps London 1987&#x27;s Moon (sextile, 0.5° from exact).</li>
-<li>Po&#x27;s Sun meets London 1987&#x27;s Moon (conjunction, 6.2° from exact).</li>
-<li>Po&#x27;s Moon helps London 1987&#x27;s rising sign (sextile, 1.9° from exact).</li>
-<li>Po&#x27;s Saturn flows with London 1987&#x27;s Sun (trine, 2.2° from exact).</li>
-<li>Po&#x27;s Sun flows with London 1987&#x27;s Saturn (trine, 6.1° from exact).</li>
-<li>Po&#x27;s Jupiter meets London 1987&#x27;s Sun (conjunction, 0.7° from exact).</li>
-<li>Po&#x27;s Sun meets London 1987&#x27;s Jupiter (conjunction, 2.4° from exact).</li>
-<li>9 lighter contacts, mostly tense on balance.</li>
-<li>Moons in Air and Fire signs, elements that feed each other.</li>
-<li>Po&#x27;s Sun falls in London 1987&#x27;s house 10.</li>
-<li>London 1987&#x27;s Sun falls in Po&#x27;s house 5.</li>
+⟦XQOq8qy⟧
+⟦tgSBRLt⟧
+⟦OB1TjrK⟧
+⟦wJlyKjG⟧
+⟦cBVCW2A⟧
+⟦0bbDFjL⟧
+⟦cANoEU_⟧
+⟦NFv8kmi⟧
+⟦lF46R_5⟧
+⟦ugedIhW⟧
+⟦y2_uxVc⟧
+⟦urg-ccC⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦30HDPef⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card mt-art mt-good" data-ask="true">
-<h3>Numerology<!-- --> <span class="muted">1–9</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->69 of 100</span>
+⟦IHe8Wqk⟧
+⟦MYuj5Zt⟧
+⟦6yjg3Dq⟧
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the numbers from your birth dates and names, and the phase each of you is in this year.</span>
+⟦k9t9JQn⟧
 </p>
 <section>
-<h4 class="mt-sub">What goes well</h4>
+⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your paths in life: a natural fit.<span class="muted mt-term">Life Path 15/6 + 21/3, 3-6-9 family</span>
+⟦exeUKfc⟧
+⟦AsHsA0c⟧
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
-<span class="small">Your birthdays: a natural fit.<span class="muted mt-term">Birthday number 15/6 + 3, 3-6-9 family</span>
+⟦exeUKfc⟧
+⟦yNsniLm⟧
 </span>
 </li>
 </ul>
-<p class="small mt-tip">
-<b>Make the most of it:</b> <!-- -->You are in tune in general, so make big decisions together rather than one after the other.</p>
+⟦hh25LXn⟧
+⟦KUbVtTZ⟧
 </section>
 <section>
-<h4 class="mt-sub">Where you may rub</h4>
-<p class="small">This art finds no friction to watch for.</p>
+⟦-Ix3pMv⟧
+⟦u3xgfvy⟧
 </section>
 <section>
-<h4 class="mt-sub">Good to know</h4>
+⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>
+⟦Qz7NQmQ⟧
+⟦PbD6rCZ⟧
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
-<span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>
+⟦Qz7NQmQ⟧
+⟦aM9fU5N⟧
 </span>
 </li>
 </ul>
 </section>
-<details class="small muted mt-tech">
-<summary>Details for Numerology readers</summary>
-<p>Compared: Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years.</p>
+⟦VBvD6r_⟧
+⟦8H1VZO-⟧
+⟦DNybanj⟧
 <ul>
-<li>Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.</li>
-<li>Birthday number: Po 15/6, London 1987 3. The same number family (3-6-9): a natural fit.</li>
-<li>To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</li>
-<li>In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>
+⟦h_KAH0J⟧
+⟦yNcKY-z⟧
+⟦qC0iPzf⟧
+⟦Ax8GW1R⟧
 </ul>
 </details>
 <div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+⟦4DIzo93⟧
+⟦D-UaFb9⟧
 </div>
 </div>
-<div class="card copy-for-claude" data-no-ask="true">
-<button class="btn" aria-live="polite">Copy the comparison</button>
+⟦gk723QK⟧
+⟦H-70nEB⟧
 <div class="small muted copy-hint">วางในแชต AI ไหนก็ได้ เพื่อถามต่อ</div>
 </div>
 </div>
 </details>
 </div>
-<details class="small muted mt-how">
-<summary>How the scores work</summary>
+⟦S_lN_51⟧
+⟦W6J3sYx⟧
 <ul>
-<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says it needs care, and anything between is mixed.</li>
-<li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>
-<li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
+⟦V_YoBLW⟧
+⟦4uvqtPy⟧
+⟦QshFUzb⟧
 </li>
-<li>The overall answer is an average, with one voice for each tradition: three Chinese arts together count as much as one Korean art, and the tradition you follow most counts twice. Traditions that say neither good nor bad are left out. So the answer can be good though fewer than half of the arts say so.</li>
-<li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>
-<li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>
+⟦lMQMgzm⟧
+⟦cP5HTbt⟧
+⟦9U_l-ac⟧
 </ul>
 </details>
 </div>

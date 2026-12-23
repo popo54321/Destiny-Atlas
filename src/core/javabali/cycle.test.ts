@@ -1,4 +1,5 @@
 // The Javanese and Balinese day count against dates others have printed (docs/world-2026/arts/javabali/calculation.md 8, sources.md 10).
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { addDays, isoOf, type YMD } from '../time/date.ts'
 import { cycleDay, marketOf, nextReturn, pairOf, valueOf, weekOf, weekdayOf } from './cycle.ts'
@@ -86,7 +87,8 @@ describe('the Balinese moon day', () => {
     expect([MOON_FROM, MOON_TO].map((x) => !!baliMoon(x))).toEqual([true, true])
     expect([addDays(MOON_FROM, -1), addDays(MOON_TO, 1)].map(baliMoon)).toEqual([null, null])
   })
-  it('is due for another look before it runs out: check the new Nyepi date, then move MOON_TO on', () => {
-    expect(new Date().getFullYear()).toBeLessThan(MOON_TO.year - 1)
+  // It used to fail from January 2029 as a reminder, but a date must not stop an update from going out.
+  it('is on the roadmap for another look before it runs out', () => {
+    expect(readFileSync('ROADMAP.md', 'utf8')).toContain(`January ${MOON_TO.year - 1}:** the Balinese moon day`)
   })
 })

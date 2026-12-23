@@ -70,7 +70,6 @@ async function app() {
 let root: Root | null = null
 let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {

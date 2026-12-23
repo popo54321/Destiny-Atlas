@@ -1,586 +1,586 @@
 
 ==================== en ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+<div class="plan-view-switch" role="group">⟦eFccYqh⟧
+<button class="person-chip" aria-pressed="false">For you, in plain words</button>⟦5_uU4pG⟧
+<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+<div class="cal-groups">⟦U68aNld⟧
+<span class="small muted">Calendar of:</span>⟦cOT4m9M⟧
+<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>⟦g23HNiQ⟧
 </button>
-<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>⟦kuUnKjg⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>⟦yyXPQp8⟧
 </button>
-<button class="person-chip active" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+<button class="person-chip active" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>⟦iOX4x34⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>⟦Q89KrCt⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif" data-art="saju">
-<div class="calendar saju-cal">
-<h2>Korean calendar 만세력 · 음력, 일진 and 손 없는 날</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+<div class="art-theme cal-theme" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif" data-art="saju">⟦1bF6qVH⟧
+<div class="calendar saju-cal">⟦a54X50O⟧
+<h2>Korean calendar 만세력 · 음력, 일진 and 손 없는 날</h2>⟦TumsKVl⟧
+<div class="month-step">⟦PrhUWyF⟧
+<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>⟦vjQgZs8⟧
+<button type="button" class="btn secondary">Next month<!-- --> ›</button>⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+<option value="1">January</option>⟦Ogx0IJ3⟧
+<option value="2">February</option>⟦OFICmDh⟧
+<option value="3">March</option>⟦gK3AO4d⟧
+<option value="4">April</option>⟦DPpWMAl⟧
+<option value="5">May</option>⟦MTHco8R⟧
+<option value="6">June</option>⟦4COS1IT⟧
+<option value="7">July</option>⟦-ffFbS0⟧
+<option value="8">August</option>⟦aufLLVL⟧
+<option value="9">September</option>⟦GCfHiLJ⟧
+<option value="10">October</option>⟦b8t31M9⟧
+<option value="11">November</option>⟦_N_scwx⟧
+<option value="12" selected="">December</option>⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">Lunar dates (음력) and solar terms (절기) follow Korean Standard Time, as the Korea Astronomy and Space Science Institute publishes them, so a few dates differ by a day from Chinese calendars. Each day shows its 일진 (日辰, day pillar) and its 12직 (十二直), the twelve day officers used to pick days.<!-- --> <!-- -->Days whose branch clashes (충) with Po&#x27;s day branch 미 (未) are marked 충; open a day to see how it meets that chart.</p>
+<p class="small muted">Lunar dates (음력) and solar terms (절기) follow Korean Standard Time, as the Korea Astronomy and Space Science Institute publishes them, so a few dates differ by a day from Chinese calendars. Each day shows its 일진 (日辰, day pillar) and its 12직 (十二直), the twelve day officers used to pick days.<!-- --> <!-- -->Days whose branch clashes (충) with Po&#x27;s day branch 미 (未) are marked 충; open a day to see how it meets that chart.</p>⟦-a_pgrv⟧
 <div class="legend">
 <span>
-<span class="sw" style="box-shadow:inset 0 -4px 0 var(--wood)">
-</span> <!-- -->a good day to get things done<!-- --> <span class="cal-term">(제 정 집 위 성 개)</span>
+<span class="sw" style="box-shadow:inset 0 -4px 0 var(--wood)">⟦c_4OgSn⟧
+</span> <!-- -->a good day to get things done<!-- --> <span class="cal-term">(제 정 집 위 성 개)</span>⟦7LInE6M⟧
 </span>
 <span>
-<span class="sw" style="box-shadow:inset 0 -4px 0 var(--fire)">
-</span> <!-- -->a day for little but clearing out or closing<!-- --> <span class="cal-term">(파 폐)</span>
+<span class="sw" style="box-shadow:inset 0 -4px 0 var(--fire)">⟦92lVMcO⟧
+</span> <!-- -->a day for little but clearing out or closing<!-- --> <span class="cal-term">(파 폐)</span>⟦BlMaRL0⟧
 </span>
 <span>
-<span class="tag son">Moving day</span> <!-- -->the day Koreans choose for moving house<!-- --> <span class="cal-term">(손 없는 날)</span>
+<span class="tag son">Moving day</span> <!-- -->the day Koreans choose for moving house<!-- --> <span class="cal-term">(손 없는 날)</span>⟦YCkEZLo⟧
 </span>
 <span>
-<span class="tag term">Season marker</span> <!-- -->change of season<!-- --> <span class="cal-term">(절기)</span>
+<span class="tag term">Season marker</span> <!-- -->change of season<!-- --> <span class="cal-term">(절기)</span>⟦CbUybte⟧
 </span>
 <span>
-<span class="tag hol">Holiday</span> <!-- -->holiday</span>
+<span class="tag hol">Holiday</span> <!-- -->holiday</span>⟦tzUFKE-⟧
 <span>
-<span class="tag clash">Clashes you</span> <!-- -->clashes with your chart<!-- --> <span class="cal-term">(충)</span>
+<span class="tag clash">Clashes you</span> <!-- -->clashes with your chart<!-- --> <span class="cal-term">(충)</span>⟦pq5JZ8G⟧
 </span>
 <span>
-<span class="tag age-good">Lively</span> <span class="tag age-good">Mending</span> <span class="tag age-good">Blessing</span> <!-- -->your lucky days by age<!-- --> <span class="cal-term">(생기복덕)</span>
+<span class="tag age-good">Lively</span> <span class="tag age-good">Mending</span> <span class="tag age-good">Blessing</span> <!-- -->your lucky days by age<!-- --> <span class="cal-term">(생기복덕)</span>⟦hUvQk1e⟧
 </span>
 <span>
-<span class="tag age-care">Friction</span> <span class="tag age-care">Rest</span> <!-- -->your quieter days by age</span>
+<span class="tag age-care">Friction</span> <span class="tag age-care">Rest</span> <!-- -->your quieter days by age</span>⟦7gs6Qef⟧
 </div>
 <div class="grid">
-<div class="wd">Sun<!-- --> <!-- -->일</div>
-<div class="wd">Mon<!-- --> <!-- -->월</div>
-<div class="wd">Tue<!-- --> <!-- -->화</div>
-<div class="wd">Wed<!-- --> <!-- -->수</div>
-<div class="wd">Thu<!-- --> <!-- -->목</div>
-<div class="wd">Fri<!-- --> <!-- -->금</div>
-<div class="wd">Sat<!-- --> <!-- -->토</div>
+<div class="wd">Sun<!-- --> <!-- -->일</div>⟦JxqQE47⟧
+<div class="wd">Mon<!-- --> <!-- -->월</div>⟦uBHFKQj⟧
+<div class="wd">Tue<!-- --> <!-- -->화</div>⟦nIWJdkb⟧
+<div class="wd">Wed<!-- --> <!-- -->수</div>⟦XFkC7av⟧
+<div class="wd">Thu<!-- --> <!-- -->목</div>⟦rb6o2PX⟧
+<div class="wd">Fri<!-- --> <!-- -->금</div>⟦085f2bN⟧
+<div class="wd">Sat<!-- --> <!-- -->토</div>⟦IAsbJzz⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day off-good">
-<span class="date">1</span>
-<span class="plain-word good" title="12직 개 開">Open, begin</span>
-<span class="tag age-good" title="생기복덕 복덕">Blessing</span>
-<span class="cal-term" title="음력 10.23 · 일진 기유일">음 <!-- -->10.23<!-- --> <!-- -->己<!-- -->酉</span>
+<button class="day off-good">⟦xSV1oXc⟧
+<span class="date">1</span>⟦Ue0o7oq⟧
+<span class="plain-word good" title="12직 개 開">Open, begin</span>⟦k-3TB96⟧
+<span class="tag age-good" title="생기복덕 복덕">Blessing</span>⟦9xqkUcn⟧
+<span class="cal-term" title="음력 10.23 · 일진 기유일">음 <!-- -->10.23<!-- --> <!-- -->己<!-- -->酉</span>⟦wzTxwvj⟧
 </button>
-<button class="day off-bad">
-<span class="date">2</span>
-<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
-<span class="cal-term" title="음력 10.24 · 일진 경술일">음 <!-- -->10.24<!-- --> <!-- -->庚<!-- -->戌</span>
-</button>
-<button class="day">
-<span class="date">3</span>
-<span class="plain-word " title="12직 건 建">Plan, meet</span>
-<span class="cal-term" title="음력 10.25 · 일진 신해일">음 <!-- -->10.25<!-- --> <!-- -->辛<!-- -->亥</span>
-</button>
-<button class="day off-good">
-<span class="date">4</span>
-<span class="plain-word good" title="12직 제 除">Clear out</span>
-<span class="tag age-care" title="생기복덕 절명">Rest</span>
-<span class="cal-term" title="음력 10.26 · 일진 임자일">음 <!-- -->10.26<!-- --> <!-- -->壬<!-- -->子</span>
+<button class="day off-bad">⟦fukpuWb⟧
+<span class="date">2</span>⟦wH1iW4a⟧
+<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>⟦l0901Yl⟧
+<span class="cal-term" title="음력 10.24 · 일진 경술일">음 <!-- -->10.24<!-- --> <!-- -->庚<!-- -->戌</span>⟦4ADC529⟧
 </button>
 <button class="day">
-<span class="date">5</span>
-<span class="plain-word " title="12직 만 滿">Stock up</span>
-<span class="tag clash" title="충">Clashes you</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 10.27 · 일진 계축일">음 <!-- -->10.27<!-- --> <!-- -->癸<!-- -->丑</span>
+<span class="date">3</span>⟦gBDODW2⟧
+<span class="plain-word " title="12직 건 建">Plan, meet</span>⟦ieHtnKY⟧
+<span class="cal-term" title="음력 10.25 · 일진 신해일">음 <!-- -->10.25<!-- --> <!-- -->辛<!-- -->亥</span>⟦q-oAcOG⟧
 </button>
-<button class="day sun">
-<span class="date">6</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 10.28 · 일진 갑인일">음 <!-- -->10.28<!-- --> <!-- -->甲<!-- -->寅</span>
+⟦xSV1oXc⟧
+<span class="date">4</span>⟦p8vgt1R⟧
+<span class="plain-word good" title="12직 제 除">Clear out</span>⟦gRcOTSL⟧
+<span class="tag age-care" title="생기복덕 절명">Rest</span>⟦MWJSVRc⟧
+<span class="cal-term" title="음력 10.26 · 일진 임자일">음 <!-- -->10.26<!-- --> <!-- -->壬<!-- -->子</span>⟦oQtkRWE⟧
 </button>
 <button class="day">
-<span class="date">7</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag term" title="대설">Major Snow</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-care" title="생기복덕 화해">Friction</span>
-<span class="cal-term" title="음력 10.29 · 일진 을묘일">음 <!-- -->10.29<!-- --> <!-- -->乙<!-- -->卯</span>
+<span class="date">5</span>⟦MnfUjLK⟧
+<span class="plain-word " title="12직 만 滿">Stock up</span>⟦ZAii8BP⟧
+<span class="tag clash" title="충">Clashes you</span>⟦NqDTlUd⟧
+<span class="tag age-good" title="생기복덕 생기">Lively</span>⟦AnId5uw⟧
+<span class="cal-term" title="음력 10.27 · 일진 계축일">음 <!-- -->10.27<!-- --> <!-- -->癸<!-- -->丑</span>⟦-iaLpvy⟧
 </button>
-<button class="day off-good">
-<span class="date">8</span>
-<span class="plain-word good" title="12직 정 定">Sign, settle</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 10.30 · 일진 병진일">음 <!-- -->10.30<!-- --> <!-- -->丙<!-- -->辰</span>
-</button>
-<button class="day off-good">
-<span class="date">9</span>
-<span class="plain-word good" title="12직 집 執">Build, plant</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 11.1 · 일진 정사일">음 <!-- -->11.1<!-- --> <!-- -->丁<!-- -->巳</span>
-</button>
-<button class="day off-bad">
-<span class="date">10</span>
-<span class="plain-word bad" title="12직 파 破">No new starts</span>
-<span class="cal-term" title="음력 11.2 · 일진 무오일">음 <!-- -->11.2<!-- --> <!-- -->戊<!-- -->午</span>
-</button>
-<button class="day off-good">
-<span class="date">11</span>
-<span class="plain-word good" title="12직 위 危">Go carefully</span>
-<span class="cal-term" title="음력 11.3 · 일진 기미일">음 <!-- -->11.3<!-- --> <!-- -->己<!-- -->未</span>
-</button>
-<button class="day off-good">
-<span class="date">12</span>
-<span class="plain-word good" title="12직 성 成">Good to start</span>
-<span class="cal-term" title="음력 11.4 · 일진 경신일">음 <!-- -->11.4<!-- --> <!-- -->庚<!-- -->申</span>
-</button>
-<button class="day sun">
-<span class="date">13</span>
-<span class="plain-word " title="12직 수 收">Collect, buy</span>
-<span class="tag age-good" title="생기복덕 복덕">Blessing</span>
-<span class="cal-term" title="음력 11.5 · 일진 신유일">음 <!-- -->11.5<!-- --> <!-- -->辛<!-- -->酉</span>
-</button>
-<button class="day off-good">
-<span class="date">14</span>
-<span class="plain-word good" title="12직 개 開">Open, begin</span>
-<span class="cal-term" title="음력 11.6 · 일진 임술일">음 <!-- -->11.6<!-- --> <!-- -->壬<!-- -->戌</span>
-</button>
-<button class="day off-bad today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
-<span class="cal-term" title="음력 11.7 · 일진 계해일">음 <!-- -->11.7<!-- --> <!-- -->癸<!-- -->亥</span>
+<button class="day sun">⟦Zl45faF⟧
+<span class="date">6</span>⟦yBObPyl⟧
+<span class="plain-word " title="12직 평 平">Small jobs</span>⟦oHpmCV7⟧
+⟦AnId5uw⟧
+<span class="cal-term" title="음력 10.28 · 일진 갑인일">음 <!-- -->10.28<!-- --> <!-- -->甲<!-- -->寅</span>⟦xBbx3GK⟧
 </button>
 <button class="day">
-<span class="date">16</span>
-<span class="plain-word " title="12직 건 建">Plan, meet</span>
-<span class="tag age-care" title="생기복덕 절명">Rest</span>
-<span class="cal-term" title="음력 11.8 · 일진 갑자일">음 <!-- -->11.8<!-- --> <!-- -->甲<!-- -->子</span>
+<span class="date">7</span>⟦JfMnkMI⟧
+⟦oHpmCV7⟧
+<span class="tag term" title="대설">Major Snow</span>⟦nn9pPkC⟧
+<span class="tag son" title="손 없는 날">Moving day</span>⟦vuCF94e⟧
+<span class="tag age-care" title="생기복덕 화해">Friction</span>⟦f_GEIys⟧
+<span class="cal-term" title="음력 10.29 · 일진 을묘일">음 <!-- -->10.29<!-- --> <!-- -->乙<!-- -->卯</span>⟦M1pvJWl⟧
 </button>
-<button class="day off-good">
-<span class="date">17</span>
-<span class="plain-word good" title="12직 제 除">Clear out</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag clash" title="충">Clashes you</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.9 · 일진 을축일">음 <!-- -->11.9<!-- --> <!-- -->乙<!-- -->丑</span>
+⟦xSV1oXc⟧
+<span class="date">8</span>⟦WefOvwy⟧
+<span class="plain-word good" title="12직 정 定">Sign, settle</span>⟦N_v_Gk7⟧
+⟦vuCF94e⟧
+<span class="tag age-good" title="생기복덕 천의">Mending</span>⟦jocz-DB⟧
+<span class="cal-term" title="음력 10.30 · 일진 병진일">음 <!-- -->10.30<!-- --> <!-- -->丙<!-- -->辰</span>⟦5VqwDV8⟧
 </button>
-<button class="day">
-<span class="date">18</span>
-<span class="plain-word " title="12직 만 滿">Stock up</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.10 · 일진 병인일">음 <!-- -->11.10<!-- --> <!-- -->丙<!-- -->寅</span>
+⟦xSV1oXc⟧
+<span class="date">9</span>⟦RfacSIE⟧
+<span class="plain-word good" title="12직 집 執">Build, plant</span>⟦TW0cWPB⟧
+⟦jocz-DB⟧
+<span class="cal-term" title="음력 11.1 · 일진 정사일">음 <!-- -->11.1<!-- --> <!-- -->丁<!-- -->巳</span>⟦lArwP7u⟧
 </button>
-<button class="day">
-<span class="date">19</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag age-care" title="생기복덕 화해">Friction</span>
-<span class="cal-term" title="음력 11.11 · 일진 정묘일">음 <!-- -->11.11<!-- --> <!-- -->丁<!-- -->卯</span>
+⟦fukpuWb⟧
+<span class="date">10</span>⟦ZvmaRy0⟧
+<span class="plain-word bad" title="12직 파 破">No new starts</span>⟦Ux-4OXk⟧
+<span class="cal-term" title="음력 11.2 · 일진 무오일">음 <!-- -->11.2<!-- --> <!-- -->戊<!-- -->午</span>⟦k-2R6Ej⟧
 </button>
-<button class="day off-good sun">
-<span class="date">20</span>
-<span class="plain-word good" title="12직 정 定">Sign, settle</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 11.12 · 일진 무진일">음 <!-- -->11.12<!-- --> <!-- -->戊<!-- -->辰</span>
+⟦xSV1oXc⟧
+<span class="date">11</span>⟦ntz9OVz⟧
+<span class="plain-word good" title="12직 위 危">Go carefully</span>⟦4FlW-uC⟧
+<span class="cal-term" title="음력 11.3 · 일진 기미일">음 <!-- -->11.3<!-- --> <!-- -->己<!-- -->未</span>⟦62FWokS⟧
 </button>
-<button class="day off-good">
-<span class="date">21</span>
-<span class="plain-word good" title="12직 집 執">Build, plant</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 11.13 · 일진 기사일">음 <!-- -->11.13<!-- --> <!-- -->己<!-- -->巳</span>
+⟦xSV1oXc⟧
+<span class="date">12</span>⟦BUUFIOt⟧
+<span class="plain-word good" title="12직 성 成">Good to start</span>⟦XwsRR6o⟧
+<span class="cal-term" title="음력 11.4 · 일진 경신일">음 <!-- -->11.4<!-- --> <!-- -->庚<!-- -->申</span>⟦70O_zdC⟧
 </button>
-<button class="day off-bad">
-<span class="date">22</span>
-<span class="plain-word bad" title="12직 파 破">No new starts</span>
-<span class="tag term" title="동지">Winter Solstice</span>
-<span class="cal-term" title="음력 11.14 · 일진 경오일">음 <!-- -->11.14<!-- --> <!-- -->庚<!-- -->午</span>
+⟦Zl45faF⟧
+<span class="date">13</span>⟦Yp82Pqh⟧
+<span class="plain-word " title="12직 수 收">Collect, buy</span>⟦aYwWC0t⟧
+⟦9xqkUcn⟧
+<span class="cal-term" title="음력 11.5 · 일진 신유일">음 <!-- -->11.5<!-- --> <!-- -->辛<!-- -->酉</span>⟦Ltw0plX⟧
 </button>
-<button class="day off-good">
-<span class="date">23</span>
-<span class="plain-word good" title="12직 위 危">Go carefully</span>
-<span class="cal-term" title="음력 11.15 · 일진 신미일">음 <!-- -->11.15<!-- --> <!-- -->辛<!-- -->未</span>
+⟦xSV1oXc⟧
+<span class="date">14</span>⟦Ev38Ipn⟧
+⟦k-3TB96⟧
+<span class="cal-term" title="음력 11.6 · 일진 임술일">음 <!-- -->11.6<!-- --> <!-- -->壬<!-- -->戌</span>⟦Lcsa0U0⟧
 </button>
-<button class="day off-good">
-<span class="date">24</span>
-<span class="plain-word good" title="12직 성 成">Good to start</span>
-<span class="cal-term" title="음력 11.16 · 일진 임신일">음 <!-- -->11.16<!-- --> <!-- -->壬<!-- -->申</span>
-</button>
-<button class="day holiday">
-<span class="date">25</span>
-<span class="plain-word " title="12직 수 收">Collect, buy</span>
-<span class="tag hol" title="공휴일">Winter holiday</span>
-<span class="tag age-good" title="생기복덕 복덕">Blessing</span>
-<span class="cal-term" title="음력 11.17 · 일진 계유일">음 <!-- -->11.17<!-- --> <!-- -->癸<!-- -->酉</span>
-</button>
-<button class="day off-good">
-<span class="date">26</span>
-<span class="plain-word good" title="12직 개 開">Open, begin</span>
-<span class="cal-term" title="음력 11.18 · 일진 갑술일">음 <!-- -->11.18<!-- --> <!-- -->甲<!-- -->戌</span>
-</button>
-<button class="day off-bad sun">
-<span class="date">27</span>
-<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="cal-term" title="음력 11.19 · 일진 을해일">음 <!-- -->11.19<!-- --> <!-- -->乙<!-- -->亥</span>
+<button class="day off-bad today" aria-current="date">⟦PLpZRAj⟧
+<span class="date">15</span>⟦8BP3s_p⟧
+⟦l0901Yl⟧
+<span class="cal-term" title="음력 11.7 · 일진 계해일">음 <!-- -->11.7<!-- --> <!-- -->癸<!-- -->亥</span>⟦WrBzKvh⟧
 </button>
 <button class="day">
-<span class="date">28</span>
-<span class="plain-word " title="12직 건 建">Plan, meet</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-care" title="생기복덕 절명">Rest</span>
-<span class="cal-term" title="음력 11.20 · 일진 병자일">음 <!-- -->11.20<!-- --> <!-- -->丙<!-- -->子</span>
+<span class="date">16</span>⟦vtS7phB⟧
+⟦ieHtnKY⟧
+⟦MWJSVRc⟧
+<span class="cal-term" title="음력 11.8 · 일진 갑자일">음 <!-- -->11.8<!-- --> <!-- -->甲<!-- -->子</span>⟦ZJEfX9x⟧
 </button>
-<button class="day off-good">
-<span class="date">29</span>
-<span class="plain-word good" title="12직 제 除">Clear out</span>
-<span class="tag clash" title="충">Clashes you</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.21 · 일진 정축일">음 <!-- -->11.21<!-- --> <!-- -->丁<!-- -->丑</span>
-</button>
-<button class="day">
-<span class="date">30</span>
-<span class="plain-word " title="12직 만 滿">Stock up</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.22 · 일진 무인일">음 <!-- -->11.22<!-- --> <!-- -->戊<!-- -->寅</span>
+⟦xSV1oXc⟧
+<span class="date">17</span>⟦XGmHeaI⟧
+⟦gRcOTSL⟧
+⟦vuCF94e⟧
+⟦NqDTlUd⟧
+⟦AnId5uw⟧
+<span class="cal-term" title="음력 11.9 · 일진 을축일">음 <!-- -->11.9<!-- --> <!-- -->乙<!-- -->丑</span>⟦doMDPC3⟧
 </button>
 <button class="day">
-<span class="date">31</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag age-care" title="생기복덕 화해">Friction</span>
-<span class="cal-term" title="음력 11.23 · 일진 기묘일">음 <!-- -->11.23<!-- --> <!-- -->己<!-- -->卯</span>
+<span class="date">18</span>⟦1HsJ9Pr⟧
+⟦ZAii8BP⟧
+⟦vuCF94e⟧
+⟦AnId5uw⟧
+<span class="cal-term" title="음력 11.10 · 일진 병인일">음 <!-- -->11.10<!-- --> <!-- -->丙<!-- -->寅</span>⟦Ww-WBym⟧
+</button>
+<button class="day">
+<span class="date">19</span>⟦dUmyZas⟧
+⟦oHpmCV7⟧
+⟦f_GEIys⟧
+<span class="cal-term" title="음력 11.11 · 일진 정묘일">음 <!-- -->11.11<!-- --> <!-- -->丁<!-- -->卯</span>⟦IGhKPnZ⟧
+</button>
+<button class="day off-good sun">⟦BF_8Oel⟧
+<span class="date">20</span>⟦7xQgULe⟧
+⟦N_v_Gk7⟧
+⟦jocz-DB⟧
+<span class="cal-term" title="음력 11.12 · 일진 무진일">음 <!-- -->11.12<!-- --> <!-- -->戊<!-- -->辰</span>⟦v0m_ycM⟧
+</button>
+⟦xSV1oXc⟧
+<span class="date">21</span>⟦pIT6P-p⟧
+⟦TW0cWPB⟧
+⟦jocz-DB⟧
+<span class="cal-term" title="음력 11.13 · 일진 기사일">음 <!-- -->11.13<!-- --> <!-- -->己<!-- -->巳</span>⟦LJx2T6d⟧
+</button>
+⟦fukpuWb⟧
+<span class="date">22</span>⟦8IDKsp5⟧
+⟦Ux-4OXk⟧
+<span class="tag term" title="동지">Winter Solstice</span>⟦w08vp_R⟧
+<span class="cal-term" title="음력 11.14 · 일진 경오일">음 <!-- -->11.14<!-- --> <!-- -->庚<!-- -->午</span>⟦IsbJSba⟧
+</button>
+⟦xSV1oXc⟧
+<span class="date">23</span>⟦3GqHIp6⟧
+⟦4FlW-uC⟧
+<span class="cal-term" title="음력 11.15 · 일진 신미일">음 <!-- -->11.15<!-- --> <!-- -->辛<!-- -->未</span>⟦ABeZxLn⟧
+</button>
+⟦xSV1oXc⟧
+<span class="date">24</span>⟦TjkxyQW⟧
+⟦XwsRR6o⟧
+<span class="cal-term" title="음력 11.16 · 일진 임신일">음 <!-- -->11.16<!-- --> <!-- -->壬<!-- -->申</span>⟦pWZjZgA⟧
+</button>
+<button class="day holiday">⟦raVQqun⟧
+<span class="date">25</span>⟦p7AtVQ9⟧
+⟦aYwWC0t⟧
+<span class="tag hol" title="공휴일">Winter holiday</span>⟦8rJPgDh⟧
+⟦9xqkUcn⟧
+<span class="cal-term" title="음력 11.17 · 일진 계유일">음 <!-- -->11.17<!-- --> <!-- -->癸<!-- -->酉</span>⟦4vYF4Jv⟧
+</button>
+⟦xSV1oXc⟧
+<span class="date">26</span>⟦4O4Y15I⟧
+⟦k-3TB96⟧
+<span class="cal-term" title="음력 11.18 · 일진 갑술일">음 <!-- -->11.18<!-- --> <!-- -->甲<!-- -->戌</span>⟦PrLczPH⟧
+</button>
+<button class="day off-bad sun">⟦AmeniJp⟧
+<span class="date">27</span>⟦jB8UDa-⟧
+⟦l0901Yl⟧
+⟦vuCF94e⟧
+<span class="cal-term" title="음력 11.19 · 일진 을해일">음 <!-- -->11.19<!-- --> <!-- -->乙<!-- -->亥</span>⟦Q-vzR75⟧
+</button>
+<button class="day">
+<span class="date">28</span>⟦aBrWCXT⟧
+⟦ieHtnKY⟧
+⟦vuCF94e⟧
+⟦MWJSVRc⟧
+<span class="cal-term" title="음력 11.20 · 일진 병자일">음 <!-- -->11.20<!-- --> <!-- -->丙<!-- -->子</span>⟦waLMzjc⟧
+</button>
+⟦xSV1oXc⟧
+<span class="date">29</span>⟦VUS7qZe⟧
+⟦gRcOTSL⟧
+⟦NqDTlUd⟧
+⟦AnId5uw⟧
+<span class="cal-term" title="음력 11.21 · 일진 정축일">음 <!-- -->11.21<!-- --> <!-- -->丁<!-- -->丑</span>⟦Q3jOCzk⟧
+</button>
+<button class="day">
+<span class="date">30</span>⟦cUMHujW⟧
+⟦ZAii8BP⟧
+⟦AnId5uw⟧
+<span class="cal-term" title="음력 11.22 · 일진 무인일">음 <!-- -->11.22<!-- --> <!-- -->戊<!-- -->寅</span>⟦0A6tgLp⟧
+</button>
+<button class="day">
+<span class="date">31</span>⟦PojVWjE⟧
+⟦oHpmCV7⟧
+⟦f_GEIys⟧
+<span class="cal-term" title="음력 11.23 · 일진 기묘일">음 <!-- -->11.23<!-- --> <!-- -->己<!-- -->卯</span>⟦xMBImNl⟧
 </button>
 </div>
-<p class="small muted cal-today">
+<p class="small muted cal-today">⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <section class="small">
-<h3>How to read this calendar</h3>
+<h3>How to read this calendar</h3>⟦tbi3uRI⟧
 <p>
-<b>손 없는 날</b> (days without 손): Korean folk belief says a wandering spirit called 손 moves round the four directions and rests only on lunar days ending in 9 or 0 (the 9th, 10th, 19th, 20th, 29th and 30th). These days are still the most popular for moving house and opening a shop, and removal firms charge more on them.</p>
+<b>손 없는 날</b> (days without 손): Korean folk belief says a wandering spirit called 손 moves round the four directions and rests only on lunar days ending in 9 or 0 (the 9th, 10th, 19th, 20th, 29th and 30th). These days are still the most popular for moving house and opening a shop, and removal firms charge more on them.</p>⟦M4FlZy7⟧
 <p>
-<b>12직</b> (twelve officers) repeat in a fixed order from 건 (建), which falls on the day whose branch matches the month branch; the month changes at each 절 (the solar terms 입춘, 경칩, 청명 and so on), when one officer repeats. The old rhyme says 建滿平收 are middling, 除危定執 are good, 成開 can be used for anything, and 閉破 should be avoided.</p>
+<b>12직</b> (twelve officers) repeat in a fixed order from 건 (建), which falls on the day whose branch matches the month branch; the month changes at each 절 (the solar terms 입춘, 경칩, 청명 and so on), when one officer repeats. The old rhyme says 建滿平收 are middling, 除危定執 are good, 成開 can be used for anything, and 閉破 should be avoided.</p>⟦DDPgJ07⟧
 </section>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>⟦1ea_OAO⟧
 
 ==================== th ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+⟦eFccYqh⟧
+⟦5_uU4pG⟧
+⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+⟦U68aNld⟧
+⟦cOT4m9M⟧
+⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+⟦g23HNiQ⟧
 </button>
-<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+⟦kuUnKjg⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+⟦yyXPQp8⟧
 </button>
-<button class="person-chip active" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+⟦iOX4x34⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+⟦Q89KrCt⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif" data-art="saju">
-<div class="calendar saju-cal">
-<h2>Korean calendar 만세력 · 음력, 일진 and 손 없는 날</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+⟦1bF6qVH⟧
+⟦a54X50O⟧
+⟦TumsKVl⟧
+⟦PrhUWyF⟧
+⟦vjQgZs8⟧
+⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+⟦Ogx0IJ3⟧
+⟦OFICmDh⟧
+⟦gK3AO4d⟧
+⟦DPpWMAl⟧
+⟦MTHco8R⟧
+⟦4COS1IT⟧
+⟦-ffFbS0⟧
+⟦aufLLVL⟧
+⟦GCfHiLJ⟧
+⟦b8t31M9⟧
+⟦_N_scwx⟧
+⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">Lunar dates (음력) and solar terms (절기) follow Korean Standard Time, as the Korea Astronomy and Space Science Institute publishes them, so a few dates differ by a day from Chinese calendars. Each day shows its 일진 (日辰, day pillar) and its 12직 (十二直), the twelve day officers used to pick days.<!-- --> <!-- -->Days whose branch clashes (충) with Po&#x27;s day branch 미 (未) are marked 충; open a day to see how it meets that chart.</p>
+⟦-a_pgrv⟧
 <div class="legend">
 <span>
-<span class="sw" style="box-shadow:inset 0 -4px 0 var(--wood)">
-</span> <!-- -->a good day to get things done<!-- --> <span class="cal-term">(제 정 집 위 성 개)</span>
+⟦c_4OgSn⟧
+⟦7LInE6M⟧
 </span>
 <span>
-<span class="sw" style="box-shadow:inset 0 -4px 0 var(--fire)">
-</span> <!-- -->a day for little but clearing out or closing<!-- --> <span class="cal-term">(파 폐)</span>
+⟦92lVMcO⟧
+⟦BlMaRL0⟧
 </span>
 <span>
-<span class="tag son">Moving day</span> <!-- -->the day Koreans choose for moving house<!-- --> <span class="cal-term">(손 없는 날)</span>
+⟦YCkEZLo⟧
 </span>
 <span>
-<span class="tag term">Season marker</span> <!-- -->change of season<!-- --> <span class="cal-term">(절기)</span>
+⟦CbUybte⟧
 </span>
 <span>
-<span class="tag hol">Holiday</span> <!-- -->holiday</span>
+⟦tzUFKE-⟧
 <span>
-<span class="tag clash">Clashes you</span> <!-- -->clashes with your chart<!-- --> <span class="cal-term">(충)</span>
+⟦pq5JZ8G⟧
 </span>
 <span>
-<span class="tag age-good">Lively</span> <span class="tag age-good">Mending</span> <span class="tag age-good">Blessing</span> <!-- -->your lucky days by age<!-- --> <span class="cal-term">(생기복덕)</span>
+⟦hUvQk1e⟧
 </span>
 <span>
-<span class="tag age-care">Friction</span> <span class="tag age-care">Rest</span> <!-- -->your quieter days by age</span>
+⟦7gs6Qef⟧
 </div>
 <div class="grid">
-<div class="wd">Sun<!-- --> <!-- -->일</div>
-<div class="wd">Mon<!-- --> <!-- -->월</div>
-<div class="wd">Tue<!-- --> <!-- -->화</div>
-<div class="wd">Wed<!-- --> <!-- -->수</div>
-<div class="wd">Thu<!-- --> <!-- -->목</div>
-<div class="wd">Fri<!-- --> <!-- -->금</div>
-<div class="wd">Sat<!-- --> <!-- -->토</div>
+⟦JxqQE47⟧
+⟦uBHFKQj⟧
+⟦nIWJdkb⟧
+⟦XFkC7av⟧
+⟦rb6o2PX⟧
+⟦085f2bN⟧
+⟦IAsbJzz⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day off-good">
-<span class="date">1</span>
-<span class="plain-word good" title="12직 개 開">Open, begin</span>
-<span class="tag age-good" title="생기복덕 복덕">Blessing</span>
-<span class="cal-term" title="음력 10.23 · 일진 기유일">음 <!-- -->10.23<!-- --> <!-- -->己<!-- -->酉</span>
+⟦xSV1oXc⟧
+⟦Ue0o7oq⟧
+⟦k-3TB96⟧
+⟦9xqkUcn⟧
+⟦wzTxwvj⟧
 </button>
-<button class="day off-bad">
-<span class="date">2</span>
-<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
-<span class="cal-term" title="음력 10.24 · 일진 경술일">음 <!-- -->10.24<!-- --> <!-- -->庚<!-- -->戌</span>
-</button>
-<button class="day">
-<span class="date">3</span>
-<span class="plain-word " title="12직 건 建">Plan, meet</span>
-<span class="cal-term" title="음력 10.25 · 일진 신해일">음 <!-- -->10.25<!-- --> <!-- -->辛<!-- -->亥</span>
-</button>
-<button class="day off-good">
-<span class="date">4</span>
-<span class="plain-word good" title="12직 제 除">Clear out</span>
-<span class="tag age-care" title="생기복덕 절명">Rest</span>
-<span class="cal-term" title="음력 10.26 · 일진 임자일">음 <!-- -->10.26<!-- --> <!-- -->壬<!-- -->子</span>
+⟦fukpuWb⟧
+⟦wH1iW4a⟧
+⟦l0901Yl⟧
+⟦4ADC529⟧
 </button>
 <button class="day">
-<span class="date">5</span>
-<span class="plain-word " title="12직 만 滿">Stock up</span>
-<span class="tag clash" title="충">Clashes you</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 10.27 · 일진 계축일">음 <!-- -->10.27<!-- --> <!-- -->癸<!-- -->丑</span>
+⟦gBDODW2⟧
+⟦ieHtnKY⟧
+⟦q-oAcOG⟧
 </button>
-<button class="day sun">
-<span class="date">6</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 10.28 · 일진 갑인일">음 <!-- -->10.28<!-- --> <!-- -->甲<!-- -->寅</span>
+⟦xSV1oXc⟧
+⟦p8vgt1R⟧
+⟦gRcOTSL⟧
+⟦MWJSVRc⟧
+⟦oQtkRWE⟧
 </button>
 <button class="day">
-<span class="date">7</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag term" title="대설">Major Snow</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-care" title="생기복덕 화해">Friction</span>
-<span class="cal-term" title="음력 10.29 · 일진 을묘일">음 <!-- -->10.29<!-- --> <!-- -->乙<!-- -->卯</span>
+⟦MnfUjLK⟧
+⟦ZAii8BP⟧
+⟦NqDTlUd⟧
+⟦AnId5uw⟧
+⟦-iaLpvy⟧
 </button>
-<button class="day off-good">
-<span class="date">8</span>
-<span class="plain-word good" title="12직 정 定">Sign, settle</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 10.30 · 일진 병진일">음 <!-- -->10.30<!-- --> <!-- -->丙<!-- -->辰</span>
-</button>
-<button class="day off-good">
-<span class="date">9</span>
-<span class="plain-word good" title="12직 집 執">Build, plant</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 11.1 · 일진 정사일">음 <!-- -->11.1<!-- --> <!-- -->丁<!-- -->巳</span>
-</button>
-<button class="day off-bad">
-<span class="date">10</span>
-<span class="plain-word bad" title="12직 파 破">No new starts</span>
-<span class="cal-term" title="음력 11.2 · 일진 무오일">음 <!-- -->11.2<!-- --> <!-- -->戊<!-- -->午</span>
-</button>
-<button class="day off-good">
-<span class="date">11</span>
-<span class="plain-word good" title="12직 위 危">Go carefully</span>
-<span class="cal-term" title="음력 11.3 · 일진 기미일">음 <!-- -->11.3<!-- --> <!-- -->己<!-- -->未</span>
-</button>
-<button class="day off-good">
-<span class="date">12</span>
-<span class="plain-word good" title="12직 성 成">Good to start</span>
-<span class="cal-term" title="음력 11.4 · 일진 경신일">음 <!-- -->11.4<!-- --> <!-- -->庚<!-- -->申</span>
-</button>
-<button class="day sun">
-<span class="date">13</span>
-<span class="plain-word " title="12직 수 收">Collect, buy</span>
-<span class="tag age-good" title="생기복덕 복덕">Blessing</span>
-<span class="cal-term" title="음력 11.5 · 일진 신유일">음 <!-- -->11.5<!-- --> <!-- -->辛<!-- -->酉</span>
-</button>
-<button class="day off-good">
-<span class="date">14</span>
-<span class="plain-word good" title="12직 개 開">Open, begin</span>
-<span class="cal-term" title="음력 11.6 · 일진 임술일">음 <!-- -->11.6<!-- --> <!-- -->壬<!-- -->戌</span>
-</button>
-<button class="day off-bad today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
-<span class="cal-term" title="음력 11.7 · 일진 계해일">음 <!-- -->11.7<!-- --> <!-- -->癸<!-- -->亥</span>
+⟦Zl45faF⟧
+⟦yBObPyl⟧
+⟦oHpmCV7⟧
+⟦AnId5uw⟧
+⟦xBbx3GK⟧
 </button>
 <button class="day">
-<span class="date">16</span>
-<span class="plain-word " title="12직 건 建">Plan, meet</span>
-<span class="tag age-care" title="생기복덕 절명">Rest</span>
-<span class="cal-term" title="음력 11.8 · 일진 갑자일">음 <!-- -->11.8<!-- --> <!-- -->甲<!-- -->子</span>
+⟦JfMnkMI⟧
+⟦oHpmCV7⟧
+⟦nn9pPkC⟧
+⟦vuCF94e⟧
+⟦f_GEIys⟧
+⟦M1pvJWl⟧
 </button>
-<button class="day off-good">
-<span class="date">17</span>
-<span class="plain-word good" title="12직 제 除">Clear out</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag clash" title="충">Clashes you</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.9 · 일진 을축일">음 <!-- -->11.9<!-- --> <!-- -->乙<!-- -->丑</span>
+⟦xSV1oXc⟧
+⟦WefOvwy⟧
+⟦N_v_Gk7⟧
+⟦vuCF94e⟧
+⟦jocz-DB⟧
+⟦5VqwDV8⟧
 </button>
-<button class="day">
-<span class="date">18</span>
-<span class="plain-word " title="12직 만 滿">Stock up</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.10 · 일진 병인일">음 <!-- -->11.10<!-- --> <!-- -->丙<!-- -->寅</span>
+⟦xSV1oXc⟧
+⟦RfacSIE⟧
+⟦TW0cWPB⟧
+⟦jocz-DB⟧
+⟦lArwP7u⟧
 </button>
-<button class="day">
-<span class="date">19</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag age-care" title="생기복덕 화해">Friction</span>
-<span class="cal-term" title="음력 11.11 · 일진 정묘일">음 <!-- -->11.11<!-- --> <!-- -->丁<!-- -->卯</span>
+⟦fukpuWb⟧
+⟦ZvmaRy0⟧
+⟦Ux-4OXk⟧
+⟦k-2R6Ej⟧
 </button>
-<button class="day off-good sun">
-<span class="date">20</span>
-<span class="plain-word good" title="12직 정 定">Sign, settle</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 11.12 · 일진 무진일">음 <!-- -->11.12<!-- --> <!-- -->戊<!-- -->辰</span>
+⟦xSV1oXc⟧
+⟦ntz9OVz⟧
+⟦4FlW-uC⟧
+⟦62FWokS⟧
 </button>
-<button class="day off-good">
-<span class="date">21</span>
-<span class="plain-word good" title="12직 집 執">Build, plant</span>
-<span class="tag age-good" title="생기복덕 천의">Mending</span>
-<span class="cal-term" title="음력 11.13 · 일진 기사일">음 <!-- -->11.13<!-- --> <!-- -->己<!-- -->巳</span>
+⟦xSV1oXc⟧
+⟦BUUFIOt⟧
+⟦XwsRR6o⟧
+⟦70O_zdC⟧
 </button>
-<button class="day off-bad">
-<span class="date">22</span>
-<span class="plain-word bad" title="12직 파 破">No new starts</span>
-<span class="tag term" title="동지">Winter Solstice</span>
-<span class="cal-term" title="음력 11.14 · 일진 경오일">음 <!-- -->11.14<!-- --> <!-- -->庚<!-- -->午</span>
+⟦Zl45faF⟧
+⟦Yp82Pqh⟧
+⟦aYwWC0t⟧
+⟦9xqkUcn⟧
+⟦Ltw0plX⟧
 </button>
-<button class="day off-good">
-<span class="date">23</span>
-<span class="plain-word good" title="12직 위 危">Go carefully</span>
-<span class="cal-term" title="음력 11.15 · 일진 신미일">음 <!-- -->11.15<!-- --> <!-- -->辛<!-- -->未</span>
+⟦xSV1oXc⟧
+⟦Ev38Ipn⟧
+⟦k-3TB96⟧
+⟦Lcsa0U0⟧
 </button>
-<button class="day off-good">
-<span class="date">24</span>
-<span class="plain-word good" title="12직 성 成">Good to start</span>
-<span class="cal-term" title="음력 11.16 · 일진 임신일">음 <!-- -->11.16<!-- --> <!-- -->壬<!-- -->申</span>
-</button>
-<button class="day holiday">
-<span class="date">25</span>
-<span class="plain-word " title="12직 수 收">Collect, buy</span>
-<span class="tag hol" title="공휴일">Winter holiday</span>
-<span class="tag age-good" title="생기복덕 복덕">Blessing</span>
-<span class="cal-term" title="음력 11.17 · 일진 계유일">음 <!-- -->11.17<!-- --> <!-- -->癸<!-- -->酉</span>
-</button>
-<button class="day off-good">
-<span class="date">26</span>
-<span class="plain-word good" title="12직 개 開">Open, begin</span>
-<span class="cal-term" title="음력 11.18 · 일진 갑술일">음 <!-- -->11.18<!-- --> <!-- -->甲<!-- -->戌</span>
-</button>
-<button class="day off-bad sun">
-<span class="date">27</span>
-<span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="cal-term" title="음력 11.19 · 일진 을해일">음 <!-- -->11.19<!-- --> <!-- -->乙<!-- -->亥</span>
+⟦PLpZRAj⟧
+⟦8BP3s_p⟧
+⟦l0901Yl⟧
+⟦WrBzKvh⟧
 </button>
 <button class="day">
-<span class="date">28</span>
-<span class="plain-word " title="12직 건 建">Plan, meet</span>
-<span class="tag son" title="손 없는 날">Moving day</span>
-<span class="tag age-care" title="생기복덕 절명">Rest</span>
-<span class="cal-term" title="음력 11.20 · 일진 병자일">음 <!-- -->11.20<!-- --> <!-- -->丙<!-- -->子</span>
+⟦vtS7phB⟧
+⟦ieHtnKY⟧
+⟦MWJSVRc⟧
+⟦ZJEfX9x⟧
 </button>
-<button class="day off-good">
-<span class="date">29</span>
-<span class="plain-word good" title="12직 제 除">Clear out</span>
-<span class="tag clash" title="충">Clashes you</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.21 · 일진 정축일">음 <!-- -->11.21<!-- --> <!-- -->丁<!-- -->丑</span>
-</button>
-<button class="day">
-<span class="date">30</span>
-<span class="plain-word " title="12직 만 滿">Stock up</span>
-<span class="tag age-good" title="생기복덕 생기">Lively</span>
-<span class="cal-term" title="음력 11.22 · 일진 무인일">음 <!-- -->11.22<!-- --> <!-- -->戊<!-- -->寅</span>
+⟦xSV1oXc⟧
+⟦XGmHeaI⟧
+⟦gRcOTSL⟧
+⟦vuCF94e⟧
+⟦NqDTlUd⟧
+⟦AnId5uw⟧
+⟦doMDPC3⟧
 </button>
 <button class="day">
-<span class="date">31</span>
-<span class="plain-word " title="12직 평 平">Small jobs</span>
-<span class="tag age-care" title="생기복덕 화해">Friction</span>
-<span class="cal-term" title="음력 11.23 · 일진 기묘일">음 <!-- -->11.23<!-- --> <!-- -->己<!-- -->卯</span>
+⟦1HsJ9Pr⟧
+⟦ZAii8BP⟧
+⟦vuCF94e⟧
+⟦AnId5uw⟧
+⟦Ww-WBym⟧
+</button>
+<button class="day">
+⟦dUmyZas⟧
+⟦oHpmCV7⟧
+⟦f_GEIys⟧
+⟦IGhKPnZ⟧
+</button>
+⟦BF_8Oel⟧
+⟦7xQgULe⟧
+⟦N_v_Gk7⟧
+⟦jocz-DB⟧
+⟦v0m_ycM⟧
+</button>
+⟦xSV1oXc⟧
+⟦pIT6P-p⟧
+⟦TW0cWPB⟧
+⟦jocz-DB⟧
+⟦LJx2T6d⟧
+</button>
+⟦fukpuWb⟧
+⟦8IDKsp5⟧
+⟦Ux-4OXk⟧
+⟦w08vp_R⟧
+⟦IsbJSba⟧
+</button>
+⟦xSV1oXc⟧
+⟦3GqHIp6⟧
+⟦4FlW-uC⟧
+⟦ABeZxLn⟧
+</button>
+⟦xSV1oXc⟧
+⟦TjkxyQW⟧
+⟦XwsRR6o⟧
+⟦pWZjZgA⟧
+</button>
+⟦raVQqun⟧
+⟦p7AtVQ9⟧
+⟦aYwWC0t⟧
+⟦8rJPgDh⟧
+⟦9xqkUcn⟧
+⟦4vYF4Jv⟧
+</button>
+⟦xSV1oXc⟧
+⟦4O4Y15I⟧
+⟦k-3TB96⟧
+⟦PrLczPH⟧
+</button>
+⟦AmeniJp⟧
+⟦jB8UDa-⟧
+⟦l0901Yl⟧
+⟦vuCF94e⟧
+⟦Q-vzR75⟧
+</button>
+<button class="day">
+⟦aBrWCXT⟧
+⟦ieHtnKY⟧
+⟦vuCF94e⟧
+⟦MWJSVRc⟧
+⟦waLMzjc⟧
+</button>
+⟦xSV1oXc⟧
+⟦VUS7qZe⟧
+⟦gRcOTSL⟧
+⟦NqDTlUd⟧
+⟦AnId5uw⟧
+⟦Q3jOCzk⟧
+</button>
+<button class="day">
+⟦cUMHujW⟧
+⟦ZAii8BP⟧
+⟦AnId5uw⟧
+⟦0A6tgLp⟧
+</button>
+<button class="day">
+⟦PojVWjE⟧
+⟦oHpmCV7⟧
+⟦f_GEIys⟧
+⟦xMBImNl⟧
 </button>
 </div>
-<p class="small muted cal-today">
+⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <section class="small">
-<h3>How to read this calendar</h3>
+⟦tbi3uRI⟧
 <p>
-<b>손 없는 날</b> (days without 손): Korean folk belief says a wandering spirit called 손 moves round the four directions and rests only on lunar days ending in 9 or 0 (the 9th, 10th, 19th, 20th, 29th and 30th). These days are still the most popular for moving house and opening a shop, and removal firms charge more on them.</p>
+⟦M4FlZy7⟧
 <p>
-<b>12직</b> (twelve officers) repeat in a fixed order from 건 (建), which falls on the day whose branch matches the month branch; the month changes at each 절 (the solar terms 입춘, 경칩, 청명 and so on), when one officer repeats. The old rhyme says 建滿平收 are middling, 除危定執 are good, 成開 can be used for anything, and 閉破 should be avoided.</p>
+⟦DDPgJ07⟧
 </section>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+⟦1ea_OAO⟧

@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // The chants page, the vows page, the vows card on Today and the links between them (ROADMAP J35).
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { act } from 'react'
+import { box, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, activePerson, addPerson, setActive } from '../../people/people.ts'
@@ -22,11 +22,8 @@ import VowsPage from './VowsPage.tsx'
 import { clearChantAsk, clearVowAsk, openChant } from './handoff.ts'
 import { VOW_WORDS } from './words.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
 const go = vi.fn()
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
@@ -41,29 +38,18 @@ beforeEach(() => {
   setLang('en')
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   vi.restoreAllMocks()
   setLang('en')
 })
-function show(el: ReactElement) {
-  act(() => root?.unmount())
-  box?.remove()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
-}
 const tap = (label: string) => {
   const b = [...box.querySelectorAll('button')].find((x) => x.textContent!.trim() === label)
   expect(b, label).toBeTruthy()
   act(() => b!.click())
 }
 const card = (text: string) => act(() => [...box.querySelectorAll<HTMLButtonElement>('.shelf-card')].find((b) => b.textContent!.includes(text))!.click())
-const chantsPage = () => show(<ChantsPage go={go} tabs={[]} />)
-const vowsPage = () => show(<VowsPage go={go} tabs={[]} />)
+const chantsPage = () => draw(<ChantsPage go={go} tabs={[]} />)
+const vowsPage = () => draw(<VowsPage go={go} tabs={[]} />)
 
 describe('the chants page', () => {
   it('lists every chant, and links the birthday prayer and the promises', () => {
@@ -109,7 +95,7 @@ describe('the chants page', () => {
     expect(size()).toBe('2.3rem')
     expect(localStorage.getItem('bazi.chantSize.v1')).toBe('largest')
     setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1990-02-02' }))
-    show(<BirthdayPage go={go} tabs={[]} />)
+    draw(<BirthdayPage go={go} tabs={[]} />)
     expect(size()).toBe('2.3rem')
     tap('The whole Itipiso chant')
     expect(go).toHaveBeenLastCalledWith('chants')
@@ -163,7 +149,7 @@ describe('prayers and promises of other peoples (J106)', () => {
 describe('Places to pray', () => {
   it('links the chants said there, and begins a promise made there', () => {
     askPlace('wat-chulamani')
-    show(<PrayPage go={go} />)
+    draw(<PrayPage go={go} />)
     const link = box.querySelector<HTMLButtonElement>('.chant-link')!
     expect(link.textContent).toContain('Thao Wessuwan')
     act(() => link.click())
@@ -258,7 +244,7 @@ describe('the vows page', () => {
 describe('the promises on Today', () => {
   it('is empty until a day is near, then says it calmly', () => {
     const me = activePerson().id
-    show(<VowsDue go={go} />)
+    draw(<VowsDue go={go} />)
     expect(box.innerHTML).toBe('')
     act(() => void addVow(me, { ...EMPTY_VOW, to: 'Brahma', due: '2027-03-01' }))
     expect(box.innerHTML).toBe('')

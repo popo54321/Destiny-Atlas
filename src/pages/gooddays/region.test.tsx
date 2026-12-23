@@ -3,7 +3,7 @@
 // there reaches a page that is already open. No choice is offered that would do nothing.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import SettingsPage from '../../app/SettingsPage.tsx'
 import ThaiCalendar from '../../arts/thai/ThaiCalendar.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -16,31 +16,18 @@ import TodayArt from '../today/TodayArt.tsx'
 import { askGoodDays } from './handoff.ts'
 import GoodDaysView from './GoodDaysView.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-01-01T03:00:00Z') })
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   act(() => setThaiRegion(null))
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
+  reset()
 })
 function show(el: ReactElement, lens = 'art:thai') {
   setLang('en')
   localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31' }, updated: '' }], activeId: 'a', meId: 'a' }))
-  _resetLensCache()
-  _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  savePeople({ ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31' })
+  draw(el)
 }
 const goodDays = (purpose: string, lens?: string) => {
   askGoodDays({ purpose, from: '2027-01-01', days: 60 })
@@ -79,7 +66,7 @@ describe('the fold on Good days', () => {
   it('shows only for a purpose Isan has a word on, with Thai read', () => {
     goodDays('contract')
     expect(fold()).toBeUndefined()
-    act(() => root!.unmount())
+    clear()
     goodDays('wedding', 'art:bazi')
     expect(fold()).toBeUndefined()
   })
@@ -132,7 +119,7 @@ describe('the north (J57)', () => {
       every.dispatchEvent(new Event('toggle'))
     })
     expect(box.querySelector('.good-list')!.textContent).toContain('northern calendars')
-    act(() => root!.unmount())
+    clear()
     const day: ArtDay = { art: 'thai', score: 0, grade: 'Fair', reasons: ['Why'], warnings: [], notes: [{ kind: 'cremation', text: 'Told elsewhere' }] }
     show(<TodayArt a={day} aim={{ en: 'x', th: 'x' }} waking today />)
     expect(box.textContent).toContain('Why')
@@ -157,7 +144,7 @@ describe('the card in Settings', () => {
     expect(localStorage.getItem('bazi.thaiRegion.v1')).toBe('isan')
     tap('Don’t count')
     expect(localStorage.getItem('bazi.thaiRegion.v1')).toBeNull()
-    act(() => root!.unmount())
+    clear()
     show(<SettingsPage />, 'art:bazi')
     expect(box.textContent).not.toContain('Regional Thai customs')
   })

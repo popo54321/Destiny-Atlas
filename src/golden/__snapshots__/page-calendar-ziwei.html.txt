@@ -1,482 +1,482 @@
 
 ==================== en ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+<div class="plan-view-switch" role="group">⟦eFccYqh⟧
+<button class="person-chip" aria-pressed="false">For you, in plain words</button>⟦5_uU4pG⟧
+<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+<div class="cal-groups">⟦U68aNld⟧
+<span class="small muted">Calendar of:</span>⟦cOT4m9M⟧
+<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>⟦g23HNiQ⟧
 </button>
-<button class="person-chip active" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+<button class="person-chip active" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>⟦pEPs-V7⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>⟦yyXPQp8⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>⟦aYyGgwI⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>⟦Q89KrCt⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif" data-art="ziwei">
-<div class="calendar zw-cal">
+<div class="art-theme cal-theme" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif" data-art="ziwei">⟦nE4mRJC⟧
+<div class="calendar zw-cal">⟦9uh7KV-⟧
 <h2>Zi Wei calendar 紫微 · 流月 and 流日</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+<div class="month-step">⟦PrhUWyF⟧
+<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>⟦vjQgZs8⟧
+<button type="button" class="btn secondary">Next month<!-- --> ›</button>⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+<option value="1">January</option>⟦Ogx0IJ3⟧
+<option value="2">February</option>⟦OFICmDh⟧
+<option value="3">March</option>⟦gK3AO4d⟧
+<option value="4">April</option>⟦DPpWMAl⟧
+<option value="5">May</option>⟦MTHco8R⟧
+<option value="6">June</option>⟦4COS1IT⟧
+<option value="7">July</option>⟦-ffFbS0⟧
+<option value="8">August</option>⟦aufLLVL⟧
+<option value="9">September</option>⟦GCfHiLJ⟧
+<option value="10">October</option>⟦b8t31M9⟧
+<option value="11">November</option>⟦_N_scwx⟧
+<option value="12" selected="">December</option>⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">For Po. Each day falls in one palace of the chart (流日), counted from the month&#x27;s palace (流月). The day&#x27;s heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day&#x27;s palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day&#x27;s palace. This is a simple guide built on the classical method.</p>
+<p class="small muted">For Po. Each day falls in one palace of the chart (流日), counted from the month&#x27;s palace (流月). The day&#x27;s heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day&#x27;s palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day&#x27;s palace. This is a simple guide built on the classical method.</p>⟦q4VTmku⟧
 <div class="grid">
-<div class="wd">Sun</div>
-<div class="wd">Mon</div>
-<div class="wd">Tue</div>
-<div class="wd">Wed</div>
-<div class="wd">Thu</div>
-<div class="wd">Fri</div>
-<div class="wd">Sat</div>
+<div class="wd">Sun</div>⟦WlTlGH3⟧
+<div class="wd">Mon</div>⟦JDJR9jp⟧
+<div class="wd">Tue</div>⟦n2R6-C_⟧
+<div class="wd">Wed</div>⟦AZzirwC⟧
+<div class="wd">Thu</div>⟦YO97rZY⟧
+<div class="wd">Fri</div>⟦OT89unL⟧
+<div class="wd">Sat</div>⟦JgIYkpc⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day feel-neutral">
-<span class="date">1</span>
-<span class="zw-day-palace plain-word" title="交友">Friends</span>
-<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->己<!-- -->酉</span>
+<button class="day feel-neutral">⟦fEqU6Za⟧
+<span class="date">1</span>⟦Ue0o7oq⟧
+<span class="zw-day-palace plain-word" title="交友">Friends</span>⟦EjKERDK⟧
+<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->己<!-- -->酉</span>⟦W-hh1jm⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">2</span>
-<span class="zw-day-palace plain-word" title="遷移">Travel</span>
-<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->庚<!-- -->戌</span>
+⟦fEqU6Za⟧
+<span class="date">2</span>⟦wH1iW4a⟧
+<span class="zw-day-palace plain-word" title="遷移">Travel</span>⟦Lcvm5WO⟧
+<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->庚<!-- -->戌</span>⟦zak1IWY⟧
 </button>
-<button class="day feel-good">
-<span class="date">3</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="疾厄">Health</span>
-<span class="zw-day-gz cal-term">疾厄<!-- --> <!-- -->辛<!-- -->亥</span>
+<button class="day feel-good">⟦nm2Lwxs⟧
+<span class="date">3</span>⟦gBDODW2⟧
+<span class="plain-word good">Good day</span>⟦0X6VJ-b⟧
+<span class="zw-day-palace plain-word" title="疾厄">Health</span>⟦SoZY__U⟧
+<span class="zw-day-gz cal-term">疾厄<!-- --> <!-- -->辛<!-- -->亥</span>⟦FTLql9a⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">4</span>
-<span class="zw-day-palace plain-word" title="財帛">Wealth</span>
-<span class="zw-day-gz cal-term">財帛<!-- --> <!-- -->壬<!-- -->子</span>
+⟦fEqU6Za⟧
+<span class="date">4</span>⟦p8vgt1R⟧
+<span class="zw-day-palace plain-word" title="財帛">Wealth</span>⟦osxi2Yt⟧
+<span class="zw-day-gz cal-term">財帛<!-- --> <!-- -->壬<!-- -->子</span>⟦dxzFtOD⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">5</span>
-<span class="zw-day-palace plain-word" title="子女">Children</span>
-<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->癸<!-- -->丑</span>
+⟦fEqU6Za⟧
+<span class="date">5</span>⟦MnfUjLK⟧
+<span class="zw-day-palace plain-word" title="子女">Children</span>⟦gsCaVad⟧
+<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->癸<!-- -->丑</span>⟦Z6hsgmC⟧
 </button>
-<button class="day feel-good">
-<span class="date">6</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>
-<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->甲<!-- -->寅</span>
+⟦nm2Lwxs⟧
+<span class="date">6</span>⟦yBObPyl⟧
+⟦0X6VJ-b⟧
+<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>⟦Y9uNOYB⟧
+<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->甲<!-- -->寅</span>⟦DpbzD48⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">7</span>
-<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
-<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->乙<!-- -->卯</span>
+⟦fEqU6Za⟧
+<span class="date">7</span>⟦JfMnkMI⟧
+<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>⟦hgjmmqU⟧
+<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->乙<!-- -->卯</span>⟦D6GZGAD⟧
 </button>
-<button class="day feel-bad">
-<span class="date">8</span>
-<span class="plain-word bad">Needs care</span>
-<span class="zw-day-palace plain-word" title="命宮">Life</span>
-<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->丙<!-- -->辰</span>
+<button class="day feel-bad">⟦_4tOSI8⟧
+<span class="date">8</span>⟦WefOvwy⟧
+<span class="plain-word bad">Needs care</span>⟦JDkCpkQ⟧
+<span class="zw-day-palace plain-word" title="命宮">Life</span>⟦vyZQRj0⟧
+<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->丙<!-- -->辰</span>⟦tYWUyGx⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">9</span>
-<span class="zw-day-palace plain-word" title="財帛">Wealth</span>
-<span class="zw-day-gz cal-term" title="new lunar month">財帛<!-- --> <!-- -->丁<!-- -->巳<span class="zw-newmonth"> 初一</span>
+⟦fEqU6Za⟧
+<span class="date">9</span>⟦RfacSIE⟧
+⟦osxi2Yt⟧
+<span class="zw-day-gz cal-term" title="new lunar month">財帛<!-- --> <!-- -->丁<!-- -->巳<span class="zw-newmonth"> 初一</span>⟦BP5wrO3⟧
 </span>
 </button>
-<button class="day feel-neutral">
-<span class="date">10</span>
-<span class="zw-day-palace plain-word" title="子女">Children</span>
-<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->戊<!-- -->午</span>
+⟦fEqU6Za⟧
+<span class="date">10</span>⟦ZvmaRy0⟧
+⟦gsCaVad⟧
+<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->戊<!-- -->午</span>⟦PUYOztf⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">11</span>
-<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>
-<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->己<!-- -->未</span>
+⟦fEqU6Za⟧
+<span class="date">11</span>⟦ntz9OVz⟧
+⟦Y9uNOYB⟧
+<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->己<!-- -->未</span>⟦4vQ_itQ⟧
 </button>
-<button class="day feel-good">
-<span class="date">12</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
-<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->庚<!-- -->申</span>
+⟦nm2Lwxs⟧
+<span class="date">12</span>⟦BUUFIOt⟧
+⟦0X6VJ-b⟧
+⟦hgjmmqU⟧
+<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->庚<!-- -->申</span>⟦t6rPfsb⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">13</span>
-<span class="zw-day-palace plain-word" title="命宮">Life</span>
-<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->辛<!-- -->酉</span>
+⟦fEqU6Za⟧
+<span class="date">13</span>⟦Yp82Pqh⟧
+⟦vyZQRj0⟧
+<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->辛<!-- -->酉</span>⟦GzP4zBW⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">14</span>
-<span class="zw-day-palace plain-word" title="父母">Parents</span>
-<span class="zw-day-gz cal-term">父母<!-- --> <!-- -->壬<!-- -->戌</span>
+⟦fEqU6Za⟧
+<span class="date">14</span>⟦Ev38Ipn⟧
+<span class="zw-day-palace plain-word" title="父母">Parents</span>⟦YlMp5-D⟧
+<span class="zw-day-gz cal-term">父母<!-- --> <!-- -->壬<!-- -->戌</span>⟦ylZvrht⟧
 </button>
-<button class="day feel-good today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="福德">Wellbeing</span>
-<span class="zw-day-gz cal-term">福德<!-- --> <!-- -->癸<!-- -->亥</span>
+<button class="day feel-good today" aria-current="date">⟦mpd3One⟧
+<span class="date">15</span>⟦8BP3s_p⟧
+⟦0X6VJ-b⟧
+<span class="zw-day-palace plain-word" title="福德">Wellbeing</span>⟦EiIBIYN⟧
+<span class="zw-day-gz cal-term">福德<!-- --> <!-- -->癸<!-- -->亥</span>⟦4xjUmz1⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">16</span>
-<span class="zw-day-palace plain-word" title="田宅">Property</span>
-<span class="zw-day-gz cal-term">田宅<!-- --> <!-- -->甲<!-- -->子</span>
+⟦fEqU6Za⟧
+<span class="date">16</span>⟦vtS7phB⟧
+<span class="zw-day-palace plain-word" title="田宅">Property</span>⟦o5Uf9NF⟧
+<span class="zw-day-gz cal-term">田宅<!-- --> <!-- -->甲<!-- -->子</span>⟦Snf8YTs⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">17</span>
-<span class="zw-day-palace plain-word" title="官祿">Career</span>
-<span class="zw-day-gz cal-term">官祿<!-- --> <!-- -->乙<!-- -->丑</span>
+⟦fEqU6Za⟧
+<span class="date">17</span>⟦XGmHeaI⟧
+<span class="zw-day-palace plain-word" title="官祿">Career</span>⟦9TtFrOg⟧
+<span class="zw-day-gz cal-term">官祿<!-- --> <!-- -->乙<!-- -->丑</span>⟦5bqbIfx⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">18</span>
-<span class="zw-day-palace plain-word" title="交友">Friends</span>
-<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->丙<!-- -->寅</span>
+⟦fEqU6Za⟧
+<span class="date">18</span>⟦1HsJ9Pr⟧
+⟦EjKERDK⟧
+<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->丙<!-- -->寅</span>⟦3pKPAwb⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">19</span>
-<span class="zw-day-palace plain-word" title="遷移">Travel</span>
-<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->丁<!-- -->卯</span>
+⟦fEqU6Za⟧
+<span class="date">19</span>⟦dUmyZas⟧
+⟦Lcvm5WO⟧
+<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->丁<!-- -->卯</span>⟦9nVjJCv⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">20</span>
-<span class="zw-day-palace plain-word" title="疾厄">Health</span>
-<span class="zw-day-gz cal-term">疾厄<!-- --> <!-- -->戊<!-- -->辰</span>
+⟦fEqU6Za⟧
+<span class="date">20</span>⟦7xQgULe⟧
+⟦SoZY__U⟧
+<span class="zw-day-gz cal-term">疾厄<!-- --> <!-- -->戊<!-- -->辰</span>⟦C4OVvNd⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">21</span>
-<span class="zw-day-palace plain-word" title="財帛">Wealth</span>
-<span class="zw-day-gz cal-term">財帛<!-- --> <!-- -->己<!-- -->巳</span>
+⟦fEqU6Za⟧
+<span class="date">21</span>⟦pIT6P-p⟧
+⟦osxi2Yt⟧
+<span class="zw-day-gz cal-term">財帛<!-- --> <!-- -->己<!-- -->巳</span>⟦K5PMlms⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">22</span>
-<span class="zw-day-palace plain-word" title="子女">Children</span>
-<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->庚<!-- -->午</span>
+⟦fEqU6Za⟧
+<span class="date">22</span>⟦8IDKsp5⟧
+⟦gsCaVad⟧
+<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->庚<!-- -->午</span>⟦RfKcX1w⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">23</span>
-<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>
-<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->辛<!-- -->未</span>
+⟦fEqU6Za⟧
+<span class="date">23</span>⟦3GqHIp6⟧
+⟦Y9uNOYB⟧
+<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->辛<!-- -->未</span>⟦VQN5hGH⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">24</span>
-<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
-<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->壬<!-- -->申</span>
+⟦fEqU6Za⟧
+<span class="date">24</span>⟦TjkxyQW⟧
+⟦hgjmmqU⟧
+<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->壬<!-- -->申</span>⟦ZIOIGVb⟧
 </button>
-<button class="day feel-bad">
-<span class="date">25</span>
-<span class="plain-word bad">Needs care</span>
-<span class="zw-day-palace plain-word" title="命宮">Life</span>
-<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->癸<!-- -->酉</span>
+⟦_4tOSI8⟧
+<span class="date">25</span>⟦p7AtVQ9⟧
+⟦JDkCpkQ⟧
+⟦vyZQRj0⟧
+<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->癸<!-- -->酉</span>⟦W1mtXID⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">26</span>
-<span class="zw-day-palace plain-word" title="父母">Parents</span>
-<span class="zw-day-gz cal-term">父母<!-- --> <!-- -->甲<!-- -->戌</span>
+⟦fEqU6Za⟧
+<span class="date">26</span>⟦4O4Y15I⟧
+⟦YlMp5-D⟧
+<span class="zw-day-gz cal-term">父母<!-- --> <!-- -->甲<!-- -->戌</span>⟦GDfUQko⟧
 </button>
-<button class="day feel-good">
-<span class="date">27</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="福德">Wellbeing</span>
-<span class="zw-day-gz cal-term">福德<!-- --> <!-- -->乙<!-- -->亥</span>
+⟦nm2Lwxs⟧
+<span class="date">27</span>⟦jB8UDa-⟧
+⟦0X6VJ-b⟧
+⟦EiIBIYN⟧
+<span class="zw-day-gz cal-term">福德<!-- --> <!-- -->乙<!-- -->亥</span>⟦d6-QblP⟧
 </button>
-<button class="day feel-good">
-<span class="date">28</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="田宅">Property</span>
-<span class="zw-day-gz cal-term">田宅<!-- --> <!-- -->丙<!-- -->子</span>
+⟦nm2Lwxs⟧
+<span class="date">28</span>⟦aBrWCXT⟧
+⟦0X6VJ-b⟧
+⟦o5Uf9NF⟧
+<span class="zw-day-gz cal-term">田宅<!-- --> <!-- -->丙<!-- -->子</span>⟦EE1DHdv⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">29</span>
-<span class="zw-day-palace plain-word" title="官祿">Career</span>
-<span class="zw-day-gz cal-term">官祿<!-- --> <!-- -->丁<!-- -->丑</span>
+⟦fEqU6Za⟧
+<span class="date">29</span>⟦VUS7qZe⟧
+⟦9TtFrOg⟧
+<span class="zw-day-gz cal-term">官祿<!-- --> <!-- -->丁<!-- -->丑</span>⟦57GUHIO⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">30</span>
-<span class="zw-day-palace plain-word" title="交友">Friends</span>
-<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->戊<!-- -->寅</span>
+⟦fEqU6Za⟧
+<span class="date">30</span>⟦cUMHujW⟧
+⟦EjKERDK⟧
+<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->戊<!-- -->寅</span>⟦bu3gjbN⟧
 </button>
-<button class="day feel-good">
-<span class="date">31</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="遷移">Travel</span>
-<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->己<!-- -->卯</span>
+⟦nm2Lwxs⟧
+<span class="date">31</span>⟦PojVWjE⟧
+⟦0X6VJ-b⟧
+⟦Lcvm5WO⟧
+<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->己<!-- -->卯</span>⟦xXLxDPQ⟧
 </button>
 </div>
-<p class="small muted cal-today">
+<p class="small muted cal-today">⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <p class="small">
 <span class="zw-key good">good day</span> <span class="zw-key bad">take care</span> ·<!-- --> <!-- -->The word in each square is the part of your life the day touches (its palace in your chart). 初一 marks the first day of a lunar month, when the month palace moves on.</p>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>⟦1ea_OAO⟧
 
 ==================== th ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+⟦eFccYqh⟧
+⟦5_uU4pG⟧
+⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+⟦U68aNld⟧
+⟦cOT4m9M⟧
+⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+⟦g23HNiQ⟧
 </button>
-<button class="person-chip active" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+⟦pEPs-V7⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+⟦yyXPQp8⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+⟦aYyGgwI⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+⟦Q89KrCt⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif" data-art="ziwei">
-<div class="calendar zw-cal">
+⟦nE4mRJC⟧
+⟦9uh7KV-⟧
 <h2>ปฏิทินจื่อเวย 紫微 · 流月 และ 流日</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+⟦PrhUWyF⟧
+⟦vjQgZs8⟧
+⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+⟦Ogx0IJ3⟧
+⟦OFICmDh⟧
+⟦gK3AO4d⟧
+⟦DPpWMAl⟧
+⟦MTHco8R⟧
+⟦4COS1IT⟧
+⟦-ffFbS0⟧
+⟦aufLLVL⟧
+⟦GCfHiLJ⟧
+⟦b8t31M9⟧
+⟦_N_scwx⟧
+⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">For Po. Each day falls in one palace of the chart (流日), counted from the month&#x27;s palace (流月). The day&#x27;s heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day&#x27;s palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day&#x27;s palace. This is a simple guide built on the classical method.</p>
+⟦q4VTmku⟧
 <div class="grid">
-<div class="wd">Sun</div>
-<div class="wd">Mon</div>
-<div class="wd">Tue</div>
-<div class="wd">Wed</div>
-<div class="wd">Thu</div>
-<div class="wd">Fri</div>
-<div class="wd">Sat</div>
+⟦WlTlGH3⟧
+⟦JDJR9jp⟧
+⟦n2R6-C_⟧
+⟦AZzirwC⟧
+⟦YO97rZY⟧
+⟦OT89unL⟧
+⟦JgIYkpc⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day feel-neutral">
-<span class="date">1</span>
-<span class="zw-day-palace plain-word" title="交友">Friends</span>
-<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->己<!-- -->酉</span>
+⟦fEqU6Za⟧
+⟦Ue0o7oq⟧
+⟦EjKERDK⟧
+⟦W-hh1jm⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">2</span>
-<span class="zw-day-palace plain-word" title="遷移">Travel</span>
-<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->庚<!-- -->戌</span>
+⟦fEqU6Za⟧
+⟦wH1iW4a⟧
+⟦Lcvm5WO⟧
+⟦zak1IWY⟧
 </button>
-<button class="day feel-good">
-<span class="date">3</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="疾厄">Health</span>
-<span class="zw-day-gz cal-term">疾厄<!-- --> <!-- -->辛<!-- -->亥</span>
+⟦nm2Lwxs⟧
+⟦gBDODW2⟧
+⟦0X6VJ-b⟧
+⟦SoZY__U⟧
+⟦FTLql9a⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">4</span>
-<span class="zw-day-palace plain-word" title="財帛">Wealth</span>
-<span class="zw-day-gz cal-term">財帛<!-- --> <!-- -->壬<!-- -->子</span>
+⟦fEqU6Za⟧
+⟦p8vgt1R⟧
+⟦osxi2Yt⟧
+⟦dxzFtOD⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">5</span>
-<span class="zw-day-palace plain-word" title="子女">Children</span>
-<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->癸<!-- -->丑</span>
+⟦fEqU6Za⟧
+⟦MnfUjLK⟧
+⟦gsCaVad⟧
+⟦Z6hsgmC⟧
 </button>
-<button class="day feel-good">
-<span class="date">6</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>
-<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->甲<!-- -->寅</span>
+⟦nm2Lwxs⟧
+⟦yBObPyl⟧
+⟦0X6VJ-b⟧
+⟦Y9uNOYB⟧
+⟦DpbzD48⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">7</span>
-<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
-<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->乙<!-- -->卯</span>
+⟦fEqU6Za⟧
+⟦JfMnkMI⟧
+⟦hgjmmqU⟧
+⟦D6GZGAD⟧
 </button>
-<button class="day feel-bad">
-<span class="date">8</span>
-<span class="plain-word bad">Needs care</span>
-<span class="zw-day-palace plain-word" title="命宮">Life</span>
-<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->丙<!-- -->辰</span>
+⟦_4tOSI8⟧
+⟦WefOvwy⟧
+⟦JDkCpkQ⟧
+⟦vyZQRj0⟧
+⟦tYWUyGx⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">9</span>
-<span class="zw-day-palace plain-word" title="財帛">Wealth</span>
-<span class="zw-day-gz cal-term" title="new lunar month">財帛<!-- --> <!-- -->丁<!-- -->巳<span class="zw-newmonth"> 初一</span>
+⟦fEqU6Za⟧
+⟦RfacSIE⟧
+⟦osxi2Yt⟧
+⟦BP5wrO3⟧
 </span>
 </button>
-<button class="day feel-neutral">
-<span class="date">10</span>
-<span class="zw-day-palace plain-word" title="子女">Children</span>
-<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->戊<!-- -->午</span>
+⟦fEqU6Za⟧
+⟦ZvmaRy0⟧
+⟦gsCaVad⟧
+⟦PUYOztf⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">11</span>
-<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>
-<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->己<!-- -->未</span>
+⟦fEqU6Za⟧
+⟦ntz9OVz⟧
+⟦Y9uNOYB⟧
+⟦4vQ_itQ⟧
 </button>
-<button class="day feel-good">
-<span class="date">12</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
-<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->庚<!-- -->申</span>
+⟦nm2Lwxs⟧
+⟦BUUFIOt⟧
+⟦0X6VJ-b⟧
+⟦hgjmmqU⟧
+⟦t6rPfsb⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">13</span>
-<span class="zw-day-palace plain-word" title="命宮">Life</span>
-<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->辛<!-- -->酉</span>
+⟦fEqU6Za⟧
+⟦Yp82Pqh⟧
+⟦vyZQRj0⟧
+⟦GzP4zBW⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">14</span>
-<span class="zw-day-palace plain-word" title="父母">Parents</span>
-<span class="zw-day-gz cal-term">父母<!-- --> <!-- -->壬<!-- -->戌</span>
+⟦fEqU6Za⟧
+⟦Ev38Ipn⟧
+⟦YlMp5-D⟧
+⟦ylZvrht⟧
 </button>
-<button class="day feel-good today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="福德">Wellbeing</span>
-<span class="zw-day-gz cal-term">福德<!-- --> <!-- -->癸<!-- -->亥</span>
+⟦mpd3One⟧
+⟦8BP3s_p⟧
+⟦0X6VJ-b⟧
+⟦EiIBIYN⟧
+⟦4xjUmz1⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">16</span>
-<span class="zw-day-palace plain-word" title="田宅">Property</span>
-<span class="zw-day-gz cal-term">田宅<!-- --> <!-- -->甲<!-- -->子</span>
+⟦fEqU6Za⟧
+⟦vtS7phB⟧
+⟦o5Uf9NF⟧
+⟦Snf8YTs⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">17</span>
-<span class="zw-day-palace plain-word" title="官祿">Career</span>
-<span class="zw-day-gz cal-term">官祿<!-- --> <!-- -->乙<!-- -->丑</span>
+⟦fEqU6Za⟧
+⟦XGmHeaI⟧
+⟦9TtFrOg⟧
+⟦5bqbIfx⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">18</span>
-<span class="zw-day-palace plain-word" title="交友">Friends</span>
-<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->丙<!-- -->寅</span>
+⟦fEqU6Za⟧
+⟦1HsJ9Pr⟧
+⟦EjKERDK⟧
+⟦3pKPAwb⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">19</span>
-<span class="zw-day-palace plain-word" title="遷移">Travel</span>
-<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->丁<!-- -->卯</span>
+⟦fEqU6Za⟧
+⟦dUmyZas⟧
+⟦Lcvm5WO⟧
+⟦9nVjJCv⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">20</span>
-<span class="zw-day-palace plain-word" title="疾厄">Health</span>
-<span class="zw-day-gz cal-term">疾厄<!-- --> <!-- -->戊<!-- -->辰</span>
+⟦fEqU6Za⟧
+⟦7xQgULe⟧
+⟦SoZY__U⟧
+⟦C4OVvNd⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">21</span>
-<span class="zw-day-palace plain-word" title="財帛">Wealth</span>
-<span class="zw-day-gz cal-term">財帛<!-- --> <!-- -->己<!-- -->巳</span>
+⟦fEqU6Za⟧
+⟦pIT6P-p⟧
+⟦osxi2Yt⟧
+⟦K5PMlms⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">22</span>
-<span class="zw-day-palace plain-word" title="子女">Children</span>
-<span class="zw-day-gz cal-term">子女<!-- --> <!-- -->庚<!-- -->午</span>
+⟦fEqU6Za⟧
+⟦8IDKsp5⟧
+⟦gsCaVad⟧
+⟦RfKcX1w⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">23</span>
-<span class="zw-day-palace plain-word" title="夫妻">Spouse</span>
-<span class="zw-day-gz cal-term">夫妻<!-- --> <!-- -->辛<!-- -->未</span>
+⟦fEqU6Za⟧
+⟦3GqHIp6⟧
+⟦Y9uNOYB⟧
+⟦VQN5hGH⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">24</span>
-<span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
-<span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->壬<!-- -->申</span>
+⟦fEqU6Za⟧
+⟦TjkxyQW⟧
+⟦hgjmmqU⟧
+⟦ZIOIGVb⟧
 </button>
-<button class="day feel-bad">
-<span class="date">25</span>
-<span class="plain-word bad">Needs care</span>
-<span class="zw-day-palace plain-word" title="命宮">Life</span>
-<span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->癸<!-- -->酉</span>
+⟦_4tOSI8⟧
+⟦p7AtVQ9⟧
+⟦JDkCpkQ⟧
+⟦vyZQRj0⟧
+⟦W1mtXID⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">26</span>
-<span class="zw-day-palace plain-word" title="父母">Parents</span>
-<span class="zw-day-gz cal-term">父母<!-- --> <!-- -->甲<!-- -->戌</span>
+⟦fEqU6Za⟧
+⟦4O4Y15I⟧
+⟦YlMp5-D⟧
+⟦GDfUQko⟧
 </button>
-<button class="day feel-good">
-<span class="date">27</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="福德">Wellbeing</span>
-<span class="zw-day-gz cal-term">福德<!-- --> <!-- -->乙<!-- -->亥</span>
+⟦nm2Lwxs⟧
+⟦jB8UDa-⟧
+⟦0X6VJ-b⟧
+⟦EiIBIYN⟧
+⟦d6-QblP⟧
 </button>
-<button class="day feel-good">
-<span class="date">28</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="田宅">Property</span>
-<span class="zw-day-gz cal-term">田宅<!-- --> <!-- -->丙<!-- -->子</span>
+⟦nm2Lwxs⟧
+⟦aBrWCXT⟧
+⟦0X6VJ-b⟧
+⟦o5Uf9NF⟧
+⟦EE1DHdv⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">29</span>
-<span class="zw-day-palace plain-word" title="官祿">Career</span>
-<span class="zw-day-gz cal-term">官祿<!-- --> <!-- -->丁<!-- -->丑</span>
+⟦fEqU6Za⟧
+⟦VUS7qZe⟧
+⟦9TtFrOg⟧
+⟦57GUHIO⟧
 </button>
-<button class="day feel-neutral">
-<span class="date">30</span>
-<span class="zw-day-palace plain-word" title="交友">Friends</span>
-<span class="zw-day-gz cal-term">交友<!-- --> <!-- -->戊<!-- -->寅</span>
+⟦fEqU6Za⟧
+⟦cUMHujW⟧
+⟦EjKERDK⟧
+⟦bu3gjbN⟧
 </button>
-<button class="day feel-good">
-<span class="date">31</span>
-<span class="plain-word good">Good day</span>
-<span class="zw-day-palace plain-word" title="遷移">Travel</span>
-<span class="zw-day-gz cal-term">遷移<!-- --> <!-- -->己<!-- -->卯</span>
+⟦nm2Lwxs⟧
+⟦PojVWjE⟧
+⟦0X6VJ-b⟧
+⟦Lcvm5WO⟧
+⟦xXLxDPQ⟧
 </button>
 </div>
-<p class="small muted cal-today">
+⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <p class="small">
 <span class="zw-key good">วันดี</span> <span class="zw-key bad">ต้องระวัง</span> ·<!-- --> <!-- -->คำในแต่ละช่องคือเรื่องสำคัญของวันนั้น (ตำหนักที่วันนั้นตกในดวงของคุณ) 初一 คือวันแรกของเดือนจันทรคติ ซึ่งเป็นวันที่เปลี่ยนตำหนักของเดือน</p>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+⟦1ea_OAO⟧

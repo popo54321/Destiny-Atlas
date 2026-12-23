@@ -68,8 +68,7 @@ const input = (on: ReminderKind[], more: Partial<PlanInput> = {}, time = '07:00'
 const titles = (p: PlanInput, days = 40) => planNotices(p, FROM, days).map((n) => `${n.title} | ${n.body}`)
 
 beforeEach(() => {
-  const m = new Map<string, string>()
-  vi.stubGlobal('localStorage', { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k), clear: () => m.clear(), key: (i: number) => [...m.keys()][i] ?? null, get length() { return m.size } })
+  localStorage.clear()
   _resetReminders()
 })
 afterEach(() => {

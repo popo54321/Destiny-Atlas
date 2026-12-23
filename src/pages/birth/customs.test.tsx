@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // Other peoples' birthdays and ages on the two birth pages (ROADMAP J105).
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { act } from 'react'
+import { box, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { addPerson, setActive, _resetPeopleCache } from '../../people/people.ts'
@@ -15,12 +15,9 @@ import { peekPlaceAsk } from '../pray/handoff.ts'
 import BirthdayPage from './BirthdayPage.tsx'
 import ChongPage from './ChongPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 const go = vi.fn()
 const born = (date: string, time?: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date, time: time ?? '12:00', timeUnknown: !time }))
 beforeAll(async () => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
   await BIRTH_WORLD.load()
 })
@@ -34,24 +31,13 @@ beforeEach(() => {
   go.mockClear()
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   setLang('en')
   setLens('all')
 })
-function show(el: ReactElement) {
-  act(() => root?.unmount())
-  box?.remove()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
-}
-const birthday = () => show(<BirthdayPage go={go} tabs={[]} />)
+const birthday = () => draw(<BirthdayPage go={go} tabs={[]} />)
 const ages = () => {
-  show(<ChongPage go={go} tabs={[]} />)
+  draw(<ChongPage go={go} tabs={[]} />)
   const b = [...box.querySelectorAll('button')].find((x) => /^(Unlucky ages|เบญจเพส)$/.test(x.textContent!))
   act(() => b!.click())
 }
@@ -131,7 +117,7 @@ describe('Your birthday', () => {
 describe('the ages page', () => {
   it('keeps the happy ages at the bottom of both halves', () => {
     born('1990-08-15', '10:00')
-    show(<ChongPage go={go} tabs={[]} />)
+    draw(<ChongPage go={go} tabs={[]} />)
     expect(box.querySelectorAll('.happy-ages')).toHaveLength(1)
     ages()
     expect(box.querySelectorAll('.happy-ages')).toHaveLength(1)

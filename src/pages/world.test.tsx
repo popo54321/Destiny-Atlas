@@ -1,9 +1,14 @@
 // @vitest-environment happy-dom
 // The rest of the world in the look-things-up topics, and following a people's customs (J100), with pretend
 // entries, so the rules hold whatever the world files have in them.
-import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+vi.hoisted(() => {
+  // The pretend fair must lie within the 12 months the Festivals page shows.
+  vi.useFakeTimers({ toFake: ['Date'] })
+  vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
+})
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset } from '../testing/page.tsx'
 import { monthFestivals } from '../calendar/month/festivals.ts'
 import type { FromWorker } from '../export/worker/protocol.ts'
 import { createRunner } from '../export/worker/runner.ts'
@@ -42,16 +47,6 @@ const T = (s: string) => ({ en: s, th: `ทดสอบ ${s}` })
 const FAIR = { year: 2027, month: 3, day: 10 }
 const festival = (id: string, name: string, origins: OriginId[]): Festival & Required<Pick<Festival, 'firstTime' | 'dates'>> => ({ ...FESTIVALS[0], id, names: T(name), origins, firstTime: T(`Try ${name}`), dates: (y) => (y === 2027 ? [{ start: FAIR }] : []) })
 
-let root: Root | null = null
-let box: HTMLDivElement
-const clear = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 const fill = () => {
   CHARMS_WORLD._set({ charms: [{ ...CHARMS[0], id: 'pretend-charm', names: T('Pretend charm'), origins: ['turkish'] }, { ...CHARMS[0], id: 'pretend-lace', names: T('Pretend lace'), origins: ['irish'] }], stones: [{ ...STONES[0], id: 'pretend-stone', names: T('Pretend stone'), origins: ['igbo'] }] })
   FESTIVALS_WORLD._set({ festivals: [festival('pretend-fair', 'Pretend fair', ['turkish', 'kurdish']), festival('pretend-dew', 'Pretend dew', ['lithuanian'])] })
@@ -66,28 +61,13 @@ const fill = () => {
 }
 beforeEach(fill)
 afterEach(() => {
-  clear()
-  localStorage.clear()
-  _resetLensCache()
-  _resetFollowed()
+  reset()
   for (const w of [CHARMS_WORLD, DREAMS_WORLD, FESTIVALS_WORLD, HOUSE_WORLD, PRAY_WORLD, SIGNS_WORLD]) w._set()
 })
 
-function choose(lens: string, followed: OriginId[] = []) {
-  localStorage.setItem('bazi.lang.v1', 'en')
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  localStorage.setItem('bazi.customs.v1', JSON.stringify(followed))
-  _resetLensCache()
-  _resetFollowed()
-  _resetPeopleCache()
-}
 function show(el: ReactElement, lens: string, followed: OriginId[] = []): void {
-  if (root) clear()
-  choose(lens, followed)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  choose(lens, 'en', false, followed)
+  draw(el)
 }
 const page = { go: () => {}, tabs: [] }
 const fold = () => box.querySelector<HTMLDetailsElement>('.world-fold')
@@ -263,7 +243,7 @@ describe('following a people for its customs only', () => {
     expect(cards().length).toBe(PLACES.length + 1)
   })
   it('works for one of the first six without its arts', () => {
-    choose('culture:thai', ['japanese'])
+    choose('culture:thai', 'en', false, ['japanese'])
     expect(shownOrigins()).toEqual(['thai', 'japanese'])
     expect(startFilter(['thai', 'chinese', 'japanese'] as const)).toBe('mine')
     expect(mineLabel('en')).toBe('Thai + Japanese')
@@ -285,7 +265,7 @@ describe('following a people for its customs only', () => {
 
 describe('a festival of a new people on Today, Home, the Calendar and in reminders', () => {
   const told = (lens: string, followed: OriginId[] = []) => {
-    choose(lens, followed)
+    choose(lens, 'en', false, followed)
     setReminders({ followed: true })
     const input = { ...planInput(), settings: { on: ['festival' as const], time: '07:00', purpose: 'any' } }
     return {
@@ -309,7 +289,7 @@ describe('a festival of a new people on Today, Home, the Calendar and in reminde
     expect(holyDaysOn(FAIR, ['kurdish']).map((x) => x.f.id)).toEqual(['pretend-fair'])
   })
   it('is not in the reminders until the reader asks for it there (J107)', () => {
-    choose('culture:thai', ['turkish', 'japanese'])
+    choose('culture:thai', 'en', false, ['turkish', 'japanese'])
     setReminders({ followed: false })
     expect(planInput().cultures).toEqual(['thai'])
     setReminders({ followed: true })
@@ -317,13 +297,13 @@ describe('a festival of a new people on Today, Home, the Calendar and in reminde
     expect(shownOrigins()).toContain('turkish')
   })
   it('is there when the reminders are planned in the page', async () => {
-    choose('culture:thai', ['turkish'])
+    choose('culture:thai', 'en', false, ['turkish'])
     setReminders({ followed: true })
     const input = { ...planInput(), settings: { on: ['festival' as const], time: '07:00', purpose: 'any' } }
     expect((await makeNotices(input, FAIR, 1, { makeWorker: null })).map((n) => n.title).join()).toContain('Pretend fair')
   })
   it('is there when a worker plans them', async () => {
-    choose('culture:thai', ['turkish'])
+    choose('culture:thai', 'en', false, ['turkish'])
     setReminders({ followed: true })
     const input = { ...planInput(), settings: { on: ['festival' as const], time: '07:00', purpose: 'any' } }
     const got = await new Promise<FromWorker>((done) => createRunner(done, () => {})({ type: 'notices', input, from: FAIR, days: 1, storage: [] }))
@@ -331,9 +311,8 @@ describe('a festival of a new people on Today, Home, the Calendar and in reminde
   })
   it('still stands in the list to look up for someone who follows the West', () => {
     show(<FestivalsPage {...page} />, 'culture:western')
-    // Its next day is in the 12 months from today only while 10 March 2027 is ahead.
     const list = cards().join()
-    if (new Date() < new Date('2027-03-10')) expect(list).toContain('Pretend dew')
+    expect(list).toContain('Pretend dew')
     expect(list).not.toContain('Pretend fair')
   })
 })

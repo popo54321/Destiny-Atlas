@@ -8,7 +8,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { PO, box, choose, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import { homes } from '../../arts/flyingstars/homes.ts'
 import CompassPage from './CompassPage.tsx'
 import { COMPASS_WORLD } from '../../sections/compass/handle.ts'
@@ -17,34 +17,19 @@ import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import type { CompassWindow } from '../../sections/compass/sensor.ts'
 
-const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
-const form = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
+  reset()
   homes.forget()
-  _resetLensCache()
 })
 
 function show(el: ReactElement, lang: 'en' | 'th' = 'en', lens = 'culture:chinese') {
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
-  _resetPeopleCache()
-  _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  choose(lens, lang)
+  savePeople(PO)
+  draw(el)
 }
 const button = (text: string) => {
   const b = [...box.querySelectorAll('button')].find((x) => x.textContent?.trim() === text) ?? [...box.querySelectorAll('button')].find((x) => x.textContent?.includes(text))
@@ -138,7 +123,7 @@ describe('the feng shui compass page', () => {
     click('Save to my homes')
     expect(text()).toContain('Saved as “Home (compass)”')
     const homes = JSON.parse(localStorage.getItem('bazi.flyingstars.homes.v1')!)
-    expect(homes.po).toEqual([expect.objectContaining({ name: 'Home (compass)', facing: 180, period: 9 })])
+    expect(homes.p0).toEqual([expect.objectContaining({ name: 'Home (compass)', facing: 180, period: 9 })])
     expect(button('Open my house chart')).toBeTruthy()
   })
 
@@ -165,8 +150,7 @@ describe('the feng shui compass page', () => {
   it('says when the choice of what to see leaves out feng shui', () => {
     show(<CompassPage go={() => {}} tabs={[]} />, 'en', 'culture:thai')
     expect(text()).toContain('outside what you chose to see (Thai)')
-    act(() => root?.unmount())
-    root = null
+    clear()
     show(<CompassPage go={() => {}} tabs={[]} />, 'en', 'culture:chinese')
     expect(text()).not.toContain('outside what you chose to see')
   })
@@ -199,14 +183,13 @@ describe('the feng shui compass page', () => {
     click('Use this direction')
     expect(text()).toContain('Your condo faces south')
     click('Save to my homes')
-    expect(JSON.parse(localStorage.getItem('bazi.flyingstars.homes.v1')!).po[0].kind).toBe('condo')
+    expect(JSON.parse(localStorage.getItem('bazi.flyingstars.homes.v1')!).p0[0].kind).toBe('condo')
   })
 
   it('shows Vastu and Japanese tips on Lucky home only when chosen (J42)', () => {
     show(<HousePage tabs={[]} go={() => {}} />, 'en', 'culture:chinese')
     expect(text()).not.toMatch(/Vastu|Japanese home lore/)
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     show(<HousePage tabs={[]} go={() => {}} />, 'en', 'culture:indian')
     expect(text()).toContain('A kitchen in the south-east')
     expect(text()).not.toContain('Japanese home lore')

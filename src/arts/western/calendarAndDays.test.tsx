@@ -1,6 +1,6 @@
 // The Western calendar's years and planetary hours, and Good days without a birth time.
 import { WESTERN_CAL } from './plainCalendar.ts'
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { findDays } from '../../calendar/gooddays/finder.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
@@ -14,12 +14,7 @@ import { WesternDayDetail } from './WesternCalendar.tsx'
 import { westernFromChart } from './western.ts'
 import { westernMonth } from './westernDays.ts'
 
-const store = new Map<string, string>()
-beforeEach(() => void vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k) }))
-afterEach(() => {
-  store.clear()
-  vi.unstubAllGlobals()
-})
+afterEach(() => localStorage.clear())
 const text = (html: string) => html.replace(/<!-- -->/g, '').replace(/<[^>]+>/g, '')
 const NEW_YORK: Place = { name: 'New York', latitude: 40.71, longitude: -74.01, timeZone: 'America/New_York' }
 const born = (time: { hour: number; minute: number } | null) => computeChart({ date: { year: 1990, month: 5, day: 10 }, time, ...NEW_YORK, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' })
@@ -28,7 +23,7 @@ const at = (place: Place | null) => text(renderToString(<WesternDayDetail d={day
 
 describe('the year setting', () => {
   it('holds in the day headings and the retrogrades of the Western and Indian calendars', () => {
-    store.set('bazi.years.v1', 'be')
+    localStorage.setItem('bazi.years.v1', 'be')
     expect(at(null)).toContain('10 December 2569')
     expect(WESTERN_CAL.en.retrogradesIn(2026)).toBe('Retrograde periods in 2569')
     expect(text(renderToString(<VedicDetail d={panchangMonth(2026, 12, BANGKOK)[9]} place={BANGKOK} me={null} lang="en" />))).toContain('10 December 2569')

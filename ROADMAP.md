@@ -53,6 +53,12 @@ Po, the same day: "this is also work with Korean, Japan, or whatever that we hav
 
 **Never checked:** nobody has opened the app on a real phone since these changes. That goes for the reminders, the pictures to share, the wallpaper, installing the Android update, the compass, and how the new Thai fits. The list to go through is at the end of `docs/last-check.md`.
 
+**To look up again** (tables that end; nothing breaks when they do, the app only says less):
+
+- **Each November:** Myanmar's holiday list, for `CONFIRMED_TO` (2027 now) and `leapWaso` in `src/core/burmese/calendar.ts`.
+- **Each December:** the announced days of the year after next in `src/sections/festivals/`: Nyepi, Khmer New Year and the Sinhala and Tamil New Year (all to 2027 now), Pchum Ben (to 2029).
+- **January 2029:** the Balinese moon day. It is checked to March 2030. Look up the new Nyepi date, then move `MOON_TO` on in `src/core/javabali/moon.ts`.
+
 **To test and publish:** see "How to run and work" in `HANDOVER.md`. In short: branch from `main`, `npm ci`, `npm test`, `npm run lint`, `npm run build`, open a pull request, wait for the `build` check, squash-merge. The merge publishes the app.
 
 ## How to pick this up in a new chat
@@ -188,7 +194,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J117 | What breaks when the app is attacked or misused | `flows`, `attack-*` in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Done (#218) |
 | J118 | Accessibility | `accessibility` in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Taken, 23 December 2026 |
 | J119 | The dates of 2027 | `dates-2027` in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Done (#222) |
-| J120 | Build, tests and documents, HANDOVER.md by topic | `build-tests-docs` in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Taken, 23 December 2026 |
+| J120 | Build, tests and documents, HANDOVER.md by topic | `build-tests-docs` in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Taken, 23 December 2026 (build and tests in #226, documents to follow) |
 | J121 | The big page components in clear parts | `pages` part 3 in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Taken, 23 December 2026 |
 | J122 | Updates, offline use and privacy: no blank page after a cut-off update, pages that open offline, names never left in a picture | `attack-runtime` in [docs/audit-2026-12-23](docs/audit-2026-12-23/) | Nothing changes for the person using the app, but for real bugs | Done (#224) |
 | J123 | The app opens only after one person's birth date is in | Po, 23 December 2026, below | The whole app waits behind one welcome screen until there is a person | Taken, 23 December 2026 |
@@ -501,7 +507,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 23 December 2026: J115 done (#223). All thirteen arts' calendars are put together from the same three parts (the month and tapped day, the month buttons and boxes, the grid), and today is marked the same way in every one, with a ring and the word "Today" under the month. Before, eight of them had no visible mark. 369 fewer lines of app code.
 - 23 December 2026, J122 (#224): **23 December 2026, J122, updates, offline and privacy:** the whole app works with no internet after one visit, a cut-off update never leaves a white page, a small change makes people download 2 files instead of 200, the fonts come from the app and not from Google, Year ahead, the Calendar and Festivals no longer freeze a slow phone, and Android no longer copies the app's data to Google's cloud (2.2.0, to be installed by hand once).
 - 23 December 2026, J114 (#225): **23 December 2026, J114, the pages tidied:** what did nothing is gone (page looks per art, planned sections, empty lists, unused words and options), and what stood in several copies is shared: the Adjust row, the art filter, the chips, the bar of hours, search results, dates and weekday names. Every panel over a page now closes, takes the focus and keeps Tab inside in the same way.
-- Left after what is listed here: 4 jobs, in the order of the board.
+- 23 December 2026, J120 (#226): : J120, first part. The tests pass on any day and on any computer (one would have stopped every update from 10 March 2027), page tests share one set-up, the largest saved outputs are 41% smaller with the same content, an APK is built only when there is one to publish, and `npm run offline` checks before a release that everything works with no internet. The documents follow in a second part.
+- Left after what is listed here: 3 jobs, in the order of the board.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.

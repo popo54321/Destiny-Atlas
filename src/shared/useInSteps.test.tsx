@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // Pages that work something long out in steps: the page draws at once and the same result follows.
 import { act } from 'react'
-import { createRoot } from 'react-dom/client'
+import { box, drawLoaded } from '../testing/page.tsx'
 import { expect, it, vi } from 'vitest'
 import '../arts/everyArt.ts'
 import { computeChart } from '../chart/engine/chart.ts'
@@ -11,16 +11,12 @@ import FestivalsPage from '../pages/festivals/FestivalsPage.tsx'
 import { yearAhead, yearAheadInSteps } from '../yearahead/yearAhead.ts'
 
 it('Festivals draws first, with the list a moment later', async () => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-  const box = document.body.appendChild(document.createElement('div'))
-  const root = createRoot(box)
-  await act(async () => root.render(<FestivalsPage go={() => {}} tabs={[]} />))
+  await drawLoaded(<FestivalsPage go={() => {}} tabs={[]} />)
   await vi.waitFor(async () => {
     await act(async () => {})
     expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(20)
   }, 20_000)
   expect(box.querySelector('.moo-loading')).toBeNull()
-  await act(async () => root.unmount())
 })
 
 it('Year ahead stops often, and gives the same year as all at once', () => {

@@ -2,8 +2,8 @@
 // What a page says agrees with itself and with the choice of what to see (ROADMAP J110): each case here
 // was seen wrong in the audit of 23 December 2026 (docs/audit-2026-12-23/).
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { box, clear, draw, redraw, reset } from '../testing/page.tsx'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-23T01:12:00Z'))
@@ -37,19 +37,7 @@ import { javabaliDay } from '../arts/javabali/goodDays.ts'
 import { purposeById } from '../calendar/purposes.ts'
 import { BANGKOK } from '../core/time/index.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
-})
+afterEach(reset)
 
 const FORM = { ...DEFAULT_FORM, name: '', date: '1994-04-15', time: '09:31' }
 const OTHER = { ...DEFAULT_FORM, name: '', date: '1996-08-02', time: '20:15', gender: 'female' as const }
@@ -65,10 +53,7 @@ function show(el: ReactElement, lang: Lang, { lens = 'world', combine = true, pe
   if (people.length) localStorage.setItem('bazi.people.v1', JSON.stringify({ people: people.map((form, i) => ({ id: `p${i}`, form, updated: '', confirmed })), activeId: 'p0', meId: 'p0' }))
   _resetLensCache()
   _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
 }
 const wait = async (ok: () => boolean) => {
   for (let k = 0; k < 600 && !ok(); k++) await act(() => new Promise((r) => setTimeout(r, 50)))
@@ -168,7 +153,7 @@ describe('buttons that do what they say', () => {
   it('Home shows a button for each tradition in the choice, and no row for one', () => {
     show(<HomePage sections={charts} more={[]} onGo={noop} />, 'en', { lens: 'mix:thai+japanese' })
     expect(cultures()).toEqual(['Thai', 'Japanese'])
-    act(() => root!.unmount())
+    clear()
     show(<HomePage sections={charts} more={[]} onGo={noop} />, 'en', { lens: 'culture:thai' })
     expect(box.querySelector('.moo-cultures')).toBeNull()
   })
@@ -179,11 +164,11 @@ describe('buttons that do what they say', () => {
     act(() => openHouseChart(go))
     expect(go).toHaveBeenCalledWith('read')
     expect(getLensState().lens).toBe('mix:thai+art.flyingstars')
-    act(() => root!.render(<ReadPage onEdit={noop} />))
+    redraw(<ReadPage onEdit={noop} />)
     expect(box.querySelector('#art-flyingstars .art-toggle')!.getAttribute('aria-expanded')).toBe('true')
     expect(box.querySelector('#art-thai .art-toggle')!.getAttribute('aria-expanded')).toBe('false')
     // Only once: the next visit opens as usual.
-    act(() => root!.render(<ReadPage key="again" onEdit={noop} />))
+    redraw(<ReadPage key="again" onEdit={noop} />)
     expect(box.querySelector('#art-flyingstars .art-toggle')!.getAttribute('aria-expanded')).toBe('false')
   })
 
@@ -261,7 +246,7 @@ it('the computer’s sidebar brings the marked page into view', () => {
     return Promise.resolve() as unknown as void
   }
   show(<SideBar tab="read" tabs={TABS} go={noop} />, 'en')
-  act(() => root!.render(<SideBar tab="settings" tabs={TABS} go={noop} />))
+  redraw(<SideBar tab="settings" tabs={TABS} go={noop} />)
   expect(seen.at(-1)).toContain('Settings')
 })
 

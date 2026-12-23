@@ -117,7 +117,6 @@ describe('damage by chance', () => {
   })
 
   it('to any key: the app still opens on Birth details and Home', async () => {
-    vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true)
     const noise = vi.spyOn(console, 'error').mockImplementation(() => {})
     for (let seed = 1; seed <= 24; seed++) {
       const roll = dice(seed)

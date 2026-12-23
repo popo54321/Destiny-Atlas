@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // "Where I live now" (ROADMAP J93): one town for Today, the Indian calendar and Good days.
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { box, draw } from '../../testing/page.tsx'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { placeOfSaved } from '../../pages/today/dayAnswer.ts'
 import type { Saved } from '../../pages/today/dayParts.ts'
 import { timesPlace } from '../../pages/gooddays/timesPlace.ts'
@@ -12,21 +12,12 @@ import { PlaceChoice } from './PlaceChoice.tsx'
 import { homePlace, parseHome, savedHome, setHome, switchHome } from './homeTown.ts'
 import { BUILT_IN_PLACES as TOWNS, placeNameIn, townName } from '../../chart/engine/places.ts'
 
-const g = globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }
-g.IS_REACT_ACT_ENVIRONMENT = true
 const UBON = { name: 'Ubon Ratchathani', country: 'Thailand', latitude: 15.24, longitude: 104.85, timeZone: 'Asia/Bangkok' }
 const LONDON = TOWNS.find((p) => p.name === 'London')!
 const saved: Saved = { purpose: 'any', place: 'bangkok', waking: false, hidden: [] }
 
-let root: Root | undefined
-let box: HTMLDivElement
 beforeEach(() => {
   localStorage.clear()
-  box = document.body.appendChild(document.createElement('div'))
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  box.remove()
 })
 
 describe('the saved town', () => {
@@ -64,8 +55,7 @@ describe('the box on the page', () => {
     })
   it('picks a built-in town with no internet, and goes back to Bangkok', () => {
     let own = 'bangkok'
-    root = createRoot(box)
-    act(() => root!.render(<PlaceChoice label="x" value={own} onChange={(v) => (own = v)} options={[{ value: 'bangkok', text: 'Bangkok' }]} />))
+    draw(<PlaceChoice label="x" value={own} onChange={(v) => (own = v)} options={[{ value: 'bangkok', text: 'Bangkok' }]} />)
     const select = () => box.querySelector('select')!
     pick(select(), 'pick')
     pick(box.querySelectorAll('.home-town select')[0], String(TOWNS.indexOf(LONDON)))

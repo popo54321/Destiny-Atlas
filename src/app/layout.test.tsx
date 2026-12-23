@@ -4,7 +4,7 @@
 // and each page inside main.page-<tab> > .page-body (src/app/wide.css relies on these).
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw } from '../testing/page.tsx'
 import App from '../App.tsx'
 import { COMPUTER_MIN, TABLET_MIN, currentLayout, layoutFor } from './layout.ts'
 import { MORE_ORDER } from './places.ts'
@@ -43,16 +43,10 @@ describe('which layout a width gets', () => {
 })
 
 describe('the shell on a computer', () => {
-  let root: Root | null = null
-  let box: HTMLDivElement
   beforeAll(() => {
-    ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
     window.scrollTo = () => {}
   })
   afterEach(() => {
-    act(() => root?.unmount())
-    root = null
-    box?.remove()
     localStorage.clear()
     resize(390)
   })
@@ -60,10 +54,7 @@ describe('the shell on a computer', () => {
     resize(width)
     localStorage.setItem('bazi.lang.v1', lang)
     history.replaceState(null, '', hash ? `#${hash}` : '#')
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root!.render(<App />))
+    draw(<App />)
   }
   const places = () => [...box.querySelectorAll<HTMLButtonElement>('.side-places > li > .side-place')]
   const items = () => [...box.querySelectorAll<HTMLButtonElement>('.side-more .side-item')]
@@ -128,8 +119,7 @@ describe('the shell on a computer', () => {
     expect(box.querySelector('.side-bar')).toBeNull()
     expect(box.querySelector('nav.bottom-bar')).not.toBeNull()
     expect(box.querySelector('.app')?.className).toBe('app')
-    act(() => root?.unmount())
-    box.remove()
+    clear()
     show('today', 820)
     expect(box.querySelector('.side-bar')).toBeNull()
     expect(box.querySelector('nav.bottom-bar')).not.toBeNull()
