@@ -392,4 +392,4 @@ This text can replace the Thai-only lines under "If you are late or forgot" for 
 1. **The Bahá'í prayer (C-11).** Their site asks for permission before any commercial use. If Holy Moo ever sells anything or carries adverts, leave this one out, or allow somebody to write to them. *My advice:* include it while the app is free, with our own translation.
 2. **Muslim and Sikh prayers.** There is a gap here that only a person can close. Do you know a Muslim or a Sikh who would read one line? Until then the app has the sentence in "Left out" for Muslims and nothing for Sikhs.
 3. **Scotty Morrison's karakia.** It would give the Pacific its first prayer, but it needs a letter to him. Without your yes, nobody writes.
-4. **"My vows" to "My promises and thanks"** in English only. Yes or no?
+4. **"My vows" to "My promises and thanks"** in English only. Yes (23 December 2026, #214).

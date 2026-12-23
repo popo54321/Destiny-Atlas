@@ -6,8 +6,8 @@ import type { SectionModule } from '../types.ts'
 
 export const chants: SectionModule = {
   id: 'chants',
-  name: { en: 'Chants and vows', th: 'บทสวดมนต์และการบน' },
-  note: { en: 'Prayers to read aloud, with what they mean, and a private list of the vows you have made', th: 'บทสวดตัวใหญ่ อ่านตามได้ มีความหมายทุกบท และที่จดว่าบนอะไรไว้' },
+  name: { en: 'Chants and promises', th: 'บทสวดมนต์และการบน' },
+  note: { en: 'Prayers to read aloud, with what they mean, and a private list of the promises you have made', th: 'บทสวดตัวใหญ่ อ่านตามได้ มีความหมายทุกบท และที่จดว่าบนอะไรไว้' },
   arts: [],
   look: ATLAS_LOOK,
   tabs: [
@@ -20,7 +20,7 @@ export const chants: SectionModule = {
     },
     {
       id: 'vows',
-      label: { en: 'My vows', th: 'บนไว้ แก้บน' },
+      label: { en: 'My promises and thanks', th: 'บนไว้ แก้บน' },
       icon: '📝',
       note: { en: 'What you asked for, what you promised, and when to give thanks', th: 'จดไว้ว่าบนอะไร ที่ไหน และจะแก้บนเมื่อไร' },
       Page: lazyPage(() => import('../../pages/chants/VowsPage.tsx')),

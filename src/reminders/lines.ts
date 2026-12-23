@@ -28,8 +28,8 @@ const low = (s: string) => s.charAt(0).toLowerCase() + s.slice(1)
 export const REMINDER_LINES: { en: Lines; th: Lines } = {
   en: {
     or: ' or ',
-    vowHead: 'A vow to keep',
-    vow: (on) => (on ? `The day you set to give thanks for a vow is ${on}.` : 'This is the day you set to give thanks for a vow.'),
+    vowHead: 'A promise to keep',
+    vow: (on) => (on ? `The day you set to give thanks for a promise is ${on}.` : 'This is the day you set to give thanks for a promise.'),
     festival: (name, on, long, plain) => (on ? `${name} ${long ? 'starts' : 'is'} on ${on}.${plain ? '' : ' There is still time to get things ready.'}` : `${name} ${long ? 'starts' : 'is'} on this day.`),
     birthYearHead: (who) => `${who ? `${who}’s` : 'Your'} birthday is coming`,
     birthYear: (on, who) => (who ? `${who}’s birthday is ${on}. A new year starts for ${who} then. See what it is about.` : `Your birthday is ${on}. A new year of your own starts then. See what it is about.`),

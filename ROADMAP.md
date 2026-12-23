@@ -15,13 +15,16 @@ Po moved the work from Claude Duet to Claude Code. This part is the one place to
 **The board is empty.** New work starts from what Po asks. These were left open while building, and each needs Po's word or someone else's eyes:
 
 - Six optional ideas in `docs/world-2026/arts/yearlord/fit.md`, part 8.
-- Maya lines on Home, Today, the Calendar and Good days. The Maya day count is a short reading only.
-- Mapuche bird signs, left out for now.
 - The Balinese days for each task, left out for now by Po's decision. `docs/world-2026/arts/javabali/rules.md`, part 8, has the tables.
-- Whether "My vows" should have a Thai name.
-- A setting that shows the whole Thai chart the ลาหิรี way. Today it is a fold in the reading.
 - Year ahead repeats its lines about slow planets from month to month.
 - The points and cut-offs in several arts are the app's own, and no practitioner has checked them. Nor has any reader from the Burmese, Tibetan, Javanese, Balinese and smaller peoples checked their texts, or the Thai spelling of some names.
+
+**Settled on 23 December 2026.** Po left four questions to Claude ("make it as you see fit"):
+
+- "My vows" is "My promises and thanks" in English. The Thai name was already บนไว้ แก้บน.
+- No Maya lines on Home, Today, the Calendar or Good days. The Maya day count stays a short reading, so Home stays simple.
+- No Mapuche bird signs. The elders whose schoolbooks hold them don't agree on all of them, neither book gives permission for an app, and no Mapuche reader has seen them. If one offers to help, `docs/world-2026/gaps/americas-arctic.md`, part 4, has the material.
+- No setting for the whole Thai chart the ลาหิรี way. The fold that shows it is enough, and a setting could change someone's reading without them knowing why.
 
 **Po's decisions on 22 December 2026, in Po's words:**
 
@@ -448,7 +451,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 23 December 2026 (#211): the lucky colours on Home open in full. Po: "Thai people love สีมงคล so you should have it in full or have button bring them there." A button under the two main colours opens the whole table in the same card, with the picture to share, and each colour now lines up with what it is for.
 - 22 December 2026, J59 (#212): Burmese Mahabote is the eleventh art and brings the seventh culture. One of seven birth houses from the weekday and the Burmese year, your house this year, a Burmese calendar with good and slow days, and what old rhymes say of two birth days. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else. J60 can start.
 - 22 December 2026, J60 (#212): Tibetan elements is the twelfth art and brings the eighth culture, Tibetan. It says how five parts of life stand this Tibetan year (drive, rest, work, luck, peace of mind), with your weekdays, good directions, a Tibetan calendar, Good days, four things for two people to talk about, Export and an article. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else. The eight Mongolian seats are a new card in Short readings. J61 can be joined.
-- 22 December 2026, J61 (#213): 23 December 2026, J61 (#NNN): the day counts of Java and Bali are the thirteenth art and bring the ninth culture. Your birth day on each island and what an old list from each says of it, a calendar with a tab for each island, days for opening a business, your own Balinese count for each day, and a Javanese couple sum with no score. The Balinese days for each task are left out for now, as Po decided. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else.
+- 22 December 2026, J61 (#213): the day counts of Java and Bali are the thirteenth art and bring the ninth culture. Your birth day on each island and what an old list from each says of it, a calendar with a tab for each island, days for opening a business, your own Balinese count for each day, and a Javanese couple sum with no score. The Balinese days for each task are left out for now, as Po decided. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else.
+- 23 December 2026 (#214): "My vows" is now "My promises and thanks" in English, and the page, its reminder and the chants beside it say "promise". Po's four open questions are settled ("Start here").
 - Left after what is listed here: 0 jobs, in the order of the board.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.

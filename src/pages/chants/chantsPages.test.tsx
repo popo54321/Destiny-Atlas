@@ -66,12 +66,12 @@ const chantsPage = () => show(<ChantsPage go={go} tabs={[]} />)
 const vowsPage = () => show(<VowsPage go={go} tabs={[]} />)
 
 describe('the chants page', () => {
-  it('lists every chant, and links the birthday prayer and the vows', () => {
+  it('lists every chant, and links the birthday prayer and the promises', () => {
     chantsPage()
     expect(box.querySelectorAll('.shelf-card')).toHaveLength(CHANTS.length + 1)
     card('The prayer of your birth day')
     expect(go).toHaveBeenLastCalledWith('birthday')
-    tap('My vows')
+    tap('My promises and thanks')
     expect(go).toHaveBeenLastCalledWith('vows')
     for (const a of box.querySelectorAll<HTMLAnchorElement>('a.chant-link')) expect(a.target).toBe('_blank')
   })
@@ -115,7 +115,7 @@ describe('the chants page', () => {
   })
 })
 
-describe('prayers and vows of other peoples (J106)', () => {
+describe('prayers and promises of other peoples (J106)', () => {
   const loaded = () => act(async () => void (await CHANTS_WORLD.load()))
   const follow = (ids: string[], lens: string) => {
     localStorage.setItem('bazi.customs.v1', JSON.stringify(ids))
@@ -158,14 +158,14 @@ describe('prayers and vows of other peoples (J106)', () => {
 })
 
 describe('Places to pray', () => {
-  it('links the chants said there, and begins a vow made there', () => {
+  it('links the chants said there, and begins a promise made there', () => {
     askPlace('wat-chulamani')
     show(<PrayPage go={go} />)
     const link = box.querySelector<HTMLButtonElement>('.chant-link')!
     expect(link.textContent).toContain('Thao Wessuwan')
     act(() => link.click())
     expect(go).toHaveBeenLastCalledWith('chants')
-    tap('Write down a vow made here')
+    tap('Write down a promise made here')
     expect(go).toHaveBeenLastCalledWith('vows')
     vowsPage()
     expect(box.querySelectorAll<HTMLInputElement>('.vow-form input')[1].value).toContain('Chulamani')
@@ -191,8 +191,8 @@ describe('the vows page', () => {
   const submit = () => act(() => box.querySelector('form')!.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })))
   it('writes one down, asks for a day to give thanks, marks it kept and undoes that', () => {
     vowsPage()
-    expect(box.textContent).toContain('No vows written down yet.')
-    tap('+ Write down a vow')
+    expect(box.textContent).toContain('No promises written down yet.')
+    tap('+ Write down a promise')
     submit()
     expect(box.querySelector('[role=alert]')).not.toBeNull()
     fill(0, 'Ganesha')
@@ -211,11 +211,11 @@ describe('the vows page', () => {
     tap('Not done after all')
     expect(getVows()[0].done).toBeNull()
   })
-  it('shows only the chosen person’s vows, and deletes after asking', () => {
+  it('shows only the chosen person’s promises, and deletes after asking', () => {
     addVow(activePerson().id, { ...EMPTY_VOW, to: 'Brahma' })
     setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid' }))
     vowsPage()
-    expect(box.textContent).toContain('Vows made by Nid')
+    expect(box.textContent).toContain('Promises made by Nid')
     expect(box.querySelector('.vow-card')).toBeNull()
     addVow(activePerson().id, { ...EMPTY_VOW, to: 'Rahu' })
     vowsPage()
@@ -228,7 +228,7 @@ describe('the vows page', () => {
     expect(getVows().map((v) => v.to)).toEqual(['Brahma'])
     vi.unstubAllGlobals()
   })
-  it('never threatens anyone about a late vow', () => {
+  it('never threatens anyone about a late promise', () => {
     for (const w of [VOW_WORDS.en, VOW_WORDS.th]) {
       const all = Object.values(w).flatMap((x) => (typeof x === 'function' ? (x as (...a: unknown[]) => string)('2026-12-01', 3) : x)).join(' ')
       expect(all).not.toMatch(/bad luck|punish|curse|must|ซวย|โชคร้าย|อาถรรพ์|ลงโทษ|เคราะห์|ภัย|ต้องรีบ/)
@@ -236,7 +236,7 @@ describe('the vows page', () => {
   })
 })
 
-describe('the vows on Today', () => {
+describe('the promises on Today', () => {
   it('is empty until a day is near, then says it calmly', () => {
     const me = activePerson().id
     show(<VowsDue go={go} />)
@@ -246,7 +246,7 @@ describe('the vows on Today', () => {
     act(() => void addVow(me, { ...EMPTY_VOW, to: 'Rahu', promised: '8 black foods', due: '2026-12-20' }))
     expect(box.textContent).toContain('Rahu · 8 black foods')
     expect(box.textContent).toContain('You can still go, whenever you are ready.')
-    tap('My vows')
+    tap('My promises and thanks')
     expect(go).toHaveBeenLastCalledWith('vows')
   })
 })
