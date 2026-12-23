@@ -5,6 +5,8 @@ import { ANDROID_PACKAGE, ANDROID_RELEASES_PAGE, ANDROID_APK_URL, LIVE_WEB_APP, 
 import capText from '../../capacitor.config.ts?raw'
 import gradleText from '../../android/app/build.gradle?raw'
 import stringsText from '../../android/app/src/main/res/values/strings.xml?raw'
+import androidManifest from '../../android/app/src/main/AndroidManifest.xml?raw'
+import extractionRules from '../../android/app/src/main/res/xml/data_extraction_rules.xml?raw'
 import webManifestText from '../../public/manifest.webmanifest?raw'
 
 const android = 'Mozilla/5.0 (Linux; Android 15) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36'
@@ -56,5 +58,17 @@ describe('Download for Android', () => {
     expect(capText).toContain(`backgroundColor: '${web.background_color}'`)
     expect(gradleText).toContain('versionCode appVersionCode')
     expect(gradleText).toContain("keyAlias 'destiny-atlas'")
+  })
+
+  it('never lets Android copy the app’s data to Google’s cloud', () => {
+    // Android 11 and older, and the cloud on every version.
+    expect(androidManifest.match(/android:allowBackup="\w+"/g)).toEqual(['android:allowBackup="false"'])
+    expect(androidManifest).not.toMatch(/fullBackupContent|backupAgent/)
+    // Android 12 and newer: every place an app keeps data is left out, and nothing is put back in.
+    expect(androidManifest).toContain('android:dataExtractionRules="@xml/data_extraction_rules"')
+    const cloud = extractionRules.match(/<cloud-backup>([\s\S]*)<\/cloud-backup>/)![1]
+    expect(cloud).not.toContain('<include')
+    const places = ['root', 'file', 'database', 'sharedpref', 'external']
+    for (const p of [...places, ...places.filter((x) => x !== 'external').map((x) => `device_${x}`)]) expect(cloud).toContain(`<exclude domain="${p}" path="." />`)
   })
 })

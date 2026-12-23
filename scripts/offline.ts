@@ -1,7 +1,7 @@
 /// <reference lib="dom" />
 // The whole app must work with no internet after one visit (Po, 23 December 2026). This opens the built
 // app once in Chromium, waits until everything is stored, takes the server and the connection away, and
-// then opens every page in both languages, and every art's reading, calendar, Good days and Today.
+// then opens the welcome screen and every page in both languages, and every art's reading, calendar, Good days and Today.
 // A page that shows an error or next to nothing, and anything asked of another site, fails.
 //
 //   npm run offline     builds the app first; about two minutes. Run it by hand before a release.
@@ -77,6 +77,13 @@ async function main() {
       opened++
     }
     for (const lang of ['th', 'en']) {
+      // With nobody saved there is only the welcome screen (J123).
+      const save = (people: string) => page.evaluate((p) => localStorage.setItem('bazi.people.v1', p), people)
+      await save('{"people":[]}')
+      await start(lang, {})
+      await page.waitForSelector('.welcome form', { timeout: 15_000 }).catch(() => problems.push(`${lang} welcome screen: not there`))
+      opened++
+      await save(PEOPLE)
       await start(lang, { lens: 'world', combine: true })
       for (const tab of pages) await look(tab, `${lang} ${tab}`)
       for (const art of arts) {

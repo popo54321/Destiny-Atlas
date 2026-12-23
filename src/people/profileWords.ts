@@ -1,4 +1,5 @@
 // The English words of the person's profile page. The Thai is in profileWords.th.ts.
+import { PRIVACY_NOTE } from './privacyNote.ts'
 import type { ProfileWords } from './profileWords.types.ts'
 import { TH } from './profileWords.th.ts'
 
@@ -23,7 +24,7 @@ const EN: ProfileWords = {
   removeFromThisBrowser: (label, vows) => `Remove ${label} from this browser? Everything saved for them goes too: their dream diary, names, numbers and homes${vows ? `, and ${vows === 1 ? 'the promise' : `the ${vows} promises`} in My promises and thanks` : ''}.`,
   remove: (label) => `Remove ${label}`,
   needsDate: 'Put in the birth date below, and the readings appear.',
-  storageNote: 'Everything stays in this browser; nothing is sent anywhere. Saving a file is the only backup and the only way to another phone. It holds everyone here, with their birth details, names, numbers, homes, dream diary and promises, and your choices in the app, so keep it somewhere private.',
+  storageNote: `${PRIVACY_NOTE.en} Saving a file is the only backup and the only way to another phone. It holds everyone here, with their birth details, names, numbers, homes, dream diary and promises, and your choices in the app, so keep it somewhere private.`,
   lockedNote: (label) => `${label} is locked, so these birth details cannot be changed or removed by accident. To edit them, tap Unlock at the bottom of this page.`,
   yourChineseBirthChart: 'Your Chinese birth chart in short: one column each for the year, month, day and hour you were born, with its element and animal underneath. Open the reading to see what they mean for you.',
   thisIsYouMarked: 'This is you, marked “me” in the list at the top of the page.',

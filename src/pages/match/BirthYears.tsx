@@ -1,5 +1,5 @@
 // A couple by their two birth years, from the old Thai books (ROADMAP J66): one line and one small
-// thing to do, in the Thai art's card, and for two animals picked by hand when nobody is saved. All 21
+// thing to do, in the Thai art's card, and for two animals picked by hand when only one person is saved. All 21
 // pairs look the same: no colour, mark or score.
 import { useState } from 'react'
 import { animalPair, type BirthYears as Years } from '../../arts/thaiRules.ts'

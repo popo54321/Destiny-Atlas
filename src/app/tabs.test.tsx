@@ -9,6 +9,8 @@ import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { box, clear, draw } from '../testing/page.tsx'
 import App from '../App.tsx'
+import { NEW_FORM } from '../chart/formState.ts'
+import { _resetPeopleCache, startWith } from '../people/people.ts'
 import { HOME, SHELL_TABS, TABS, buildTabs, tabOf } from './tabs.tsx'
 import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
 import { ORDER } from '../arts/base.ts'
@@ -107,6 +109,8 @@ describe('the shell', () => {
   })
   function show(hash: string, lang: 'en' | 'th' = 'en') {
     localStorage.setItem('bazi.lang.v1', lang)
+    _resetPeopleCache()
+    startWith({ ...NEW_FORM, date: '1994-04-15' })
     history.replaceState(null, '', hash ? `#${hash}` : '#')
     draw(<App />)
   }

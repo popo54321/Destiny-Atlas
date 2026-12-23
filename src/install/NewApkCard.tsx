@@ -1,4 +1,4 @@
-// At the top of Home, in the Android app only: this version can't update itself any further, so the new app
+// At the top of Home and of the welcome screen, in the Android app only: this version can't update itself any further, so the new app
 // has to be installed by hand, once. "Later" hides it for three days, never for good.
 import { useState } from 'react'
 import { KEYS, readJson, writeJson } from '../core/store/index.ts'

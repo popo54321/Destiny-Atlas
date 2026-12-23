@@ -86,6 +86,9 @@ export function isUnfilled({ form, confirmed }: Pick<Person, 'form' | 'confirmed
   return !form.date || form.date > latestIso() || (!confirmed && isExample(form))
 }
 
+/** Nobody here has a birth date yet: the whole app is the welcome screen (J123). */
+export const noOneYet = (s: PeopleState): boolean => s.people.every(isUnfilled)
+
 /** Nobody has put in so much as a name or a date. */
 export const isUntouched = (p: Person): boolean => !p.form.name.trim() && !formShown(p).date
 
@@ -140,20 +143,31 @@ function stillAssumed(was: Person['dateOnly'], sexGiven: boolean, placeGiven: bo
   return sex && place ? true : sex ? 'sex' : place ? 'place' : undefined
 }
 
-/**
- * Someone new who gave only their birth date (ROADMAP J76). They take the place of a person nobody
- * has filled in, with whatever else was typed for them; anyone real, or locked, is left as they are.
- */
-export function startWithDate(date: string, thaiYearChecked = false): void {
+/** What the welcome screen's form opens with: whatever was already typed for the person shown. */
+export function startForm(): FormState {
   const p = activePerson()
-  const updated = now()
-  const fill = (x: Pick<Person, 'form' | 'confirmed'>) => {
-    const base = isUnfilled(x) ? formShown(x) : NEW_FORM
-    const dateOnly = stillAssumed(true, base.gender !== NEW_FORM.gender, base.place?.name !== NEW_FORM.place?.name)
-    return { form: { ...base, date, ...(thaiYearChecked ? { thaiYearChecked } : {}) }, updated, dateOnly }
+  return isUnfilled(p) && !p.locked ? formShown(p) : NEW_FORM
+}
+
+/** The sex or place in a form is somebody's own: just given, or no longer what an empty form holds. */
+export const isGiven = (what: Given, form: FormState, given: readonly Given[]): boolean =>
+  given.includes(what) || (what === 'sex' ? form.gender !== NEW_FORM.gender : form.place?.name !== NEW_FORM.place?.name)
+
+/**
+ * The first person, from the welcome screen (J123): a birth date, with whatever else they gave. They
+ * take the place of the person nobody has filled in, so what is saved under that one stays theirs;
+ * anyone real, or locked, is left as they are.
+ */
+export function startWith(form: FormState, given: readonly Given[] = []): void {
+  const p = activePerson()
+  const fill = {
+    form: { ...form, timeUnknown: form.timeUnknown || !form.time },
+    updated: now(),
+    dateOnly: stillAssumed(true, isGiven('sex', form, given), isGiven('place', form, given)),
+    ...(isExample(form) ? { confirmed: true } : {}),
   }
-  if (isUnfilled(p) && !p.locked) edit(p.id, (x) => ({ ...x, ...fill(x) }))
-  else append({ id: newId(), ...fill({ form: NEW_FORM }) })
+  if (isUnfilled(p) && !p.locked) edit(p.id, (x) => ({ ...x, ...fill }))
+  else append({ id: newId(), ...fill })
 }
 
 const append = (p: Person) => store.change((s) => ({ ...s, people: [...s.people, p], activeId: p.id }))

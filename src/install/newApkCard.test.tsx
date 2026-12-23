@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// The card at the top of Home when a new APK is needed: a 2.1.0 app meets a site that asks for 2.2.0.
+// The card at the top of Home and of the welcome screen when a new APK is needed: a 2.1.0 app meets a site that asks for 2.2.0.
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
@@ -18,12 +18,13 @@ vi.mock('@capacitor/core', async (load) => ({ ...(await load<object>()), WebView
 let root: Root | null = null
 let box: HTMLElement
 /** Opens the app afresh, with the card drawn and the check for a new version done. */
-async function open() {
+async function open(welcome = false) {
   await act(async () => root?.unmount())
   vi.resetModules()
   const { default: NewApkCard } = await import('./NewApkCard.tsx')
+  const { default: WelcomePage } = await import('../pages/welcome/WelcomePage.tsx')
   root = createRoot(box)
-  await act(async () => root!.render(<NewApkCard />))
+  await act(async () => root!.render(welcome ? <WelcomePage answer={null} onAnswer={() => {}} /> : <NewApkCard />))
   if (phone.native) {
     const m = await import('./androidUpdate.ts')
     await act(async () => {
@@ -63,6 +64,12 @@ describe('a new Android app to install by hand', () => {
     setLang('th')
     await open()
     expect(box.textContent).toContain(INSTALL_WORDS.th.newApkText)
+  })
+
+  it('is told first on the welcome screen too, with nobody saved (J123)', async () => {
+    await open(true)
+    expect(box.querySelector('.welcome')!.firstElementChild!.textContent).toContain(w.newApkTitle)
+    expect(box.querySelector('form')).not.toBeNull()
   })
 
   it('is told at every start, also when the last check was a moment ago', async () => {

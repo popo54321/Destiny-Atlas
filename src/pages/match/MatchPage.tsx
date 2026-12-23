@@ -6,7 +6,7 @@ import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { useMemo, useState } from 'react'
 import '../../calendar/calendar.css'
 import './match.css'
-import { isUnfilled, personLabel, type Person } from '../../people/people.ts'
+import { personLabel, type Person } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
 import { personFor, usePersonChart, type PersonView } from '../../people/usePerson.ts'
 import { useNameEntry } from '../../arts/personData.ts'
@@ -148,7 +148,7 @@ export default function MatchPage() {
       </p>
       {people.length < 2 || !pa || !pb ? (
         <>
-          <NeedsDetails text={!pa || isUnfilled(pa) ? ui.addTwoPeople : ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
+          <NeedsDetails text={ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
           {lens.has('thai') && <BirthYearsPicker lang={lang} />}
         </>
       ) : noneHas(lens.arts, 'match') ? (

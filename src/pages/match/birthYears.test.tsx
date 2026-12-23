@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 // A couple by their two birth years on Compatibility (ROADMAP J66): for a couple only, without a mark
-// or a score, and for two animals picked by hand when nobody is saved.
+// or a score, and for two animals picked by hand while there aren't two people yet.
 import { afterEach, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { box, choose, clear, draw, reset } from '../../testing/page.tsx'
@@ -39,7 +39,7 @@ describe('the two birth years', () => {
     show({ lens: 'art:bazi' })
     expect(box.textContent).not.toContain(w.en.title)
   })
-  it('can be picked by hand with nobody saved', () => {
+  it('can be picked by hand while there aren’t two people yet', () => {
     show({ people: [], lang: 'th' })
     const card = box.querySelector('.mt-years')!
     expect(card.textContent).toContain('รู้แค่ปีเกิดก็ดูได้')

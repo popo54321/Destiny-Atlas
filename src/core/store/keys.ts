@@ -80,7 +80,7 @@ export const KEYS = {
   homeTown: 'bazi.homeTown.v1',
   /** Which art fills Home's "Your day" card when several are chosen and not combined. Added 22 December 2026 (J30). */
   homeArt: 'bazi.homeArt.v1',
-  /** The weekday of birth picked on Home by someone with no birth date saved, for the day's colours: 1 Sunday to 7 Saturday, 8 Wednesday night. Added 22 December 2026 (J76). */
+  /** The weekday of birth picked on Home until the welcome screen came (J123). Nothing reads or writes it now; it stays listed so the name is never used for something else. */
   birthWeekday: 'bazi.birthWeekday.v1',
   /**
    * Fortune telling's last art and its cast histories. Fortune telling was taken

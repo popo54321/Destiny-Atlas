@@ -3,10 +3,10 @@
 import { act } from 'react'
 import { box, redraw } from '../../testing/page.tsx'
 import { beforeEach, describe, expect, it } from 'vitest'
-import { DEFAULT_FORM, guessedTime, type FormState } from '../../chart/formState.ts'
+import { DEFAULT_FORM, NEW_FORM, guessedTime, type FormState } from '../../chart/formState.ts'
 import { chartFor } from '../../people/personChart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
-import { activePerson, addPerson, _resetPeopleCache, setLocked, settleGuess, startWithDate } from '../../people/people.ts'
+import { activePerson, addPerson, _resetPeopleCache, setLocked, settleGuess, startWith } from '../../people/people.ts'
 import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { setLang } from '../../i18n/lang.ts'
 import { baziPerson } from './lucky.ts'
@@ -95,7 +95,7 @@ describe('on the page', () => {
     })
 
   it('keeps an hour as a guess, says so, and takes it back', () => {
-    startWithDate('1990-05-15')
+    startWith({ ...NEW_FORM, date: '1990-05-15' })
     show()
     expect(box.textContent).toContain('Not sure of your birth time?')
     openHours()

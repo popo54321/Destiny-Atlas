@@ -1,4 +1,4 @@
-import { BirthDate, BirthPlace, BirthSex, BirthTime, type Given } from './BirthFields.tsx'
+import { BirthDate, BirthName, BirthPlace, BirthSex, BirthTime, type Given } from './BirthFields.tsx'
 import type { FormState } from './formState.ts'
 import { useWords } from '../core/text/index.ts'
 import { FORM_WORDS as W } from './formWords.ts'
@@ -24,10 +24,7 @@ export default function ChartForm({ value: f, onChange, count, locked = false }:
     <form className={`card chart-form${locked ? ' locked' : ''}`} onSubmit={(e) => e.preventDefault()}>
       <fieldset className="lock-fieldset" disabled={locked}>
       <div className="row">
-        <label>
-          {w.name} <span className="muted small">{w.optional}</span>
-          <input value={f.name} onChange={(e) => onChange({ ...f, name: e.target.value })} placeholder={w.nameExample} />
-        </label>
+        <BirthName value={f} onChange={onChange} />
         <BirthDate value={f} onChange={(d) => onChange({ ...f, ...d })} keep locked={locked} />
         <BirthTime value={f} onChange={onChange} />
         <BirthSex value={f} onChange={onChange} />

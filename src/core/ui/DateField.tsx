@@ -45,6 +45,8 @@ interface Props {
   past?: boolean
   /** For a date that is saved as it is typed: only a whole one is given to `onChange`, so the last whole one stays until then. */
   keep?: boolean
+  /** The form isn't sent without a date. */
+  required?: boolean
   /**
    * For a birth date: asks whether a พ.ศ. year with a month from January to March before 2484 is
    * copied from an old certificate, and gets the date the answer makes. Leave it out once answered.
@@ -52,7 +54,7 @@ interface Props {
   onOldYear?: (iso: string) => void
 }
 
-export default function DateField({ label, value, onChange, min = '1800-01-01', max: latest = '2200-12-31', disabled, past, keep, onOldYear }: Props) {
+export default function DateField({ label, value, onChange, min = '1800-01-01', max: latest = '2200-12-31', disabled, past, keep, required, onOldYear }: Props) {
   const id = useId()
   const [lang] = useLang()
   const [years] = useYears()
@@ -88,6 +90,12 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
     }
   }
   const year = typedYear(parts.y)
+  // The language can change while the date is typed, and พ.ศ. or ค.ศ. with it: the year follows.
+  const [count, setCount] = useState(years)
+  if (years !== count) {
+    setCount(years)
+    if (year) setParts({ ...parts, y: String(yearIn(year, lang)) })
+  }
   const iso = isoOf(parts)
   const whole = parts.d && parts.m && year
   const short = parts.y.length > 0 && parts.y.length < 4
@@ -103,7 +111,7 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
             : w.range
           : whole && !iso
             ? w.noDay
-            : (parts.d || parts.m || parts.y || value) && !whole
+            : (parts.d || parts.m || parts.y || value || required) && !whole
               ? w.rest
               : null
   // While the year is being typed the note is a quiet hint, and a date just begun gets no note until
@@ -120,13 +128,15 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
   // On 29 February only one of the two years has such a day.
   const oldIso = oldYear ? allowed(isoOf({ ...parts, y: String(oldYear) })) : ''
   const other = years === 'be' ? 'ad' : 'be'
+  const noteId = `${id}-note`
+  const told = shown && !hint ? { 'aria-invalid': true, 'aria-describedby': noteId } : {}
   return (
     <div className="date-field" role="group" aria-labelledby={id}>
       <span id={id} className="date-label">
         {label}
       </span>
       <span className="date-boxes">
-        <select aria-label={w.day} value={parts.d} disabled={disabled} onChange={(e) => change({ d: e.target.value })}>
+        <select {...told} aria-label={w.day} value={parts.d} disabled={disabled} onChange={(e) => change({ d: e.target.value })}>
           <option value="">{w.day}</option>
           {Array.from({ length: 31 }, (_, i) => (
             <option key={i} value={pad2(i + 1)}>
@@ -134,7 +144,7 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
             </option>
           ))}
         </select>
-        <select aria-label={w.month} value={parts.m} disabled={disabled} onChange={(e) => change({ m: e.target.value })}>
+        <select {...told} aria-label={w.month} value={parts.m} disabled={disabled} onChange={(e) => change({ m: e.target.value })}>
           <option value="">{w.month}</option>
           {(lang === 'th' ? MONTHS_TH : MONTHS_EN).map((name, i) => (
             <option key={name} value={pad2(i + 1)}>
@@ -145,6 +155,7 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
         <span className="date-year">
           <span aria-hidden="true">{eraName(years, lang)}</span>
           <input
+            {...told}
             ref={box}
             type="text"
             inputMode="numeric"
@@ -169,13 +180,15 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
             onInvalid={(e) => {
               e.preventDefault()
               setAsked(true)
-              e.currentTarget.focus()
+              // To the first box still empty; with none, the year is what is wrong.
+              const empty = [...e.currentTarget.closest('.date-boxes')!.querySelectorAll<HTMLElement & { value: string }>('select, input')].find((x) => !x.value)
+              ;(empty ?? e.currentTarget).focus()
             }}
           />
         </span>
       </span>
       {shown ? (
-        <span className={`small ${hint ? 'muted' : 'date-wrong'}`} role={hint ? undefined : 'alert'}>
+        <span id={noteId} className={`small ${hint ? 'muted' : 'date-wrong'}`} role={hint ? undefined : 'alert'}>
           {shown}
           {allowed(value) && ` ${w.still(shortDate(value, lang))}`}
         </span>

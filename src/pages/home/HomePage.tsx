@@ -2,7 +2,7 @@
 // then the sections (from the sections registry): the charts across the whole width, a card to tap
 // for each section with one page, a wider card for each with more, a
 // smaller tile for each planned section, and the shell's other tabs.
-import { Suspense, lazy, useRef, useState } from 'react'
+import { Suspense, lazy, useState } from 'react'
 import InstallButton from '../../install/InstallButton.tsx'
 import AppCard, { APP_CARD_ID } from '../../install/AppCard.tsx'
 import NewApkCard from '../../install/NewApkCard.tsx'
@@ -19,7 +19,6 @@ import NewArtCard from '../../shared/lens/NewArtCard.tsx'
 import { Cow } from '../../mascot/Cow.tsx'
 import DateOnlyNote, { DateOnlyLine } from '../../people/DateOnlyNote.tsx'
 import type { DayView } from '../today/DayTabs.tsx'
-import QuickStart from './QuickStart.tsx'
 import { SectionPicture } from './pictures.tsx'
 import './home.css'
 import { HOME_PAGE_WORDS as W } from './words.ts'
@@ -73,11 +72,9 @@ function Links({ links, onGo }: { links: HomeLink[]; onGo: (tab: string) => void
 export default function HomePage({ sections, more, onGo }: Props) {
   const [lang] = useLang()
   const w = pick(W, lang)
-  const { people, person, index, unfilled, view } = usePersonChart()
-  const hasPerson = !unfilled
+  const { people, person, index, view } = usePersonChart()
   const cultures = lensCultures(useLens().lens)
   const [day, setDay] = useState<DayView>('today')
-  const head = useRef<HTMLHeadingElement>(null)
   // Never over the reading for everyone, which is what shows when the details give no chart.
   const name = view ? person.form.name.trim() : ''
   // A section with one page is one card to tap: a link inside it would only repeat its name.
@@ -88,12 +85,6 @@ export default function HomePage({ sections, more, onGo }: Props) {
     askReading({ culture: g })
     onGo('read')
   }
-
-  const yourDay = (
-    <Suspense fallback={<p className="moo-luck yd-wait">…</p>}>
-      <YourDay onView={setDay} />
-    </Suspense>
-  )
 
   const tile = (s: HomeSection) => (
     <section key={s.id} className={`moo-tile moo-tile-${s.id} card`}>
@@ -131,46 +122,33 @@ export default function HomePage({ sections, more, onGo }: Props) {
           <Cow size={150} title={w.cowHello} className="moo-hero-cow" />
           <div>
             <p className="moo-hello">{w.hello(name)}</p>
-            <h2 ref={head} tabIndex={-1}>
+            <h2>
               {w.luck[day](name || (view && people.people.length > 1 ? personLabel(person, index, lang) : ''))}
             </h2>
           </div>
         </div>
         <div className="moo-hero-text">
-          {/* Once the date is in, the reader is taken back to the heading, as the answer stands where the form was. */}
-          {hasPerson ? (
-            <>
-              <DateOnlyLine />
-              {!view && (
-                <p className="small muted">
-                  {w.generalReading} <a href="#people">{w.enterBirthDetails}</a>
-                </p>
-              )}
-              {yourDay}
-            </>
-          ) : (
-            <QuickStart onDone={() => head.current?.focus()}>
-              <p className="small muted">{w.generalReading}</p>
-              {yourDay}
-            </QuickStart>
+          <DateOnlyLine />
+          {!view && (
+            <p className="small muted">
+              {w.generalReading} <a href="#people">{w.enterBirthDetails}</a>
+            </p>
           )}
+          <Suspense fallback={<p className="moo-luck yd-wait">…</p>}>
+            <YourDay onView={setDay} />
+          </Suspense>
           <DateOnlyNote />
           <div className="btn-row moo-hero-actions">
             <button className="btn" onClick={() => onGo('today')}>
               {w.seeToday}
             </button>
-            {!hasPerson && (
-              <button className="btn secondary" onClick={() => onGo('people')}>
-                {w.enterBirthDetails}
-              </button>
-            )}
           </div>
         </div>
       </section>
       <Suspense fallback={null}>
         <SeasonCard onGo={onGo} />
       </Suspense>
-      <NewArtCard hasPerson={hasPerson} />
+      <NewArtCard />
       <p className="moo-fun small">{w.entertainmentOnly}</p>
       <InstallButton />
       <a className="get-app-link small" href={`#${APP_CARD_ID}`} onClick={(e) => (e.preventDefault(), goTo(APP_CARD_ID))}>

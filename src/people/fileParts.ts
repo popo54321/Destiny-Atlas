@@ -40,7 +40,7 @@ export const IN_FILE: Record<keyof typeof KEYS, 'person' | 'choice' | (string & 
   fortuneArt: 'fortune telling was taken out; nothing can show it',
   plumHistory: 'fortune telling was taken out; nothing can show it',
   liuyaoHistory: 'fortune telling was taken out; nothing can show it',
-  birthWeekday: 'only for someone with no birth date yet',
+  birthWeekday: 'no longer used',
   helpChange: 'a note already read',
   vedicVsThai: 'a note already closed',
   newApkLater: 'about the app on this phone',
