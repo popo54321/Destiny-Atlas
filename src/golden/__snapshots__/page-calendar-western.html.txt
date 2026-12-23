@@ -59,174 +59,177 @@
 </div>
 <div>
 </div>
-<button class="day  ">
+<button class="day">
 <span class="date">1</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="term jie" title="◑ Last Quarter">◑ Last Quarter</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">2</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">3</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">4</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="term " title="♀ Venus enters ♏ Scorpio">♀ Venus enters ♏</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">5</span>
 <span class="plain-word" title="A day for research, private talks and getting to the bottom of things.">Dig deep</span>
 <span class="cal-term" title="Scorpio">☽ <!-- -->♏<!-- --> <!-- -->Sco</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">6</span>
 <span class="plain-word" title="A day for research, private talks and getting to the bottom of things.">Dig deep</span>
 <span class="term " title="☿ Mercury enters ♐ Sagittarius">☿ Mercury enters ♐</span>
 <span class="cal-term" title="Scorpio">☽ <!-- -->♏<!-- --> <!-- -->Sco</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">7</span>
 <span class="plain-word" title="A day for research, private talks and getting to the bottom of things.">Dig deep</span>
 <span class="cal-term" title="Scorpio">☽ <!-- -->♏<!-- --> <!-- -->Sco</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">8</span>
 <span class="plain-word" title="A day for travel, study, big plans and saying what you think.">Explore</span>
 <span class="cal-term" title="Sagittarius">☽ <!-- -->♐<!-- --> <!-- -->Sag</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">9</span>
 <span class="plain-word" title="A day for travel, study, big plans and saying what you think.">Explore</span>
 <span class="term jie" title="● New Moon">● New Moon</span>
 <span class="cal-term" title="Sagittarius">☽ <!-- -->♐<!-- --> <!-- -->Sag</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">10</span>
 <span class="plain-word" title="A day for serious work, plans and dealing with people in charge.">Hard work</span>
 <span class="term " title="♄ Saturn turns direct">♄ Saturn moves forward</span>
 <span class="cal-term" title="Capricorn">☽ <!-- -->♑<!-- --> <!-- -->Cap</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">11</span>
 <span class="plain-word" title="A day for serious work, plans and dealing with people in charge.">Hard work</span>
 <span class="cal-term" title="Capricorn">☽ <!-- -->♑<!-- --> <!-- -->Cap</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">12</span>
 <span class="plain-word" title="A day for serious work, plans and dealing with people in charge.">Hard work</span>
 <span class="term " title="♆ Neptune turns direct">♆ Neptune moves forward</span>
 <span class="cal-term" title="Capricorn">☽ <!-- -->♑<!-- --> <!-- -->Cap</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">13</span>
 <span class="plain-word" title="A day for friends, groups, new ideas and trying something different.">Friends, ideas</span>
 <span class="term " title="♃ Jupiter turns retrograde">♃ Jupiter goes backwards</span>
 <span class="cal-term" title="Aquarius">☽ <!-- -->♒<!-- --> <!-- -->Aqu</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">14</span>
 <span class="plain-word" title="A day for friends, groups, new ideas and trying something different.">Friends, ideas</span>
 <span class="cal-term" title="Aquarius">☽ <!-- -->♒<!-- --> <!-- -->Aqu</span>
 </button>
-<button class="day  ">
+<button class="day today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word" title="A day for rest, art, music, kindness and quiet time alone.">Rest, dream</span>
 <span class="cal-term" title="Pisces">☽ <!-- -->♓<!-- --> <!-- -->Pis</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">16</span>
 <span class="plain-word" title="A day for rest, art, music, kindness and quiet time alone.">Rest, dream</span>
 <span class="cal-term" title="Pisces">☽ <!-- -->♓<!-- --> <!-- -->Pis</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">17</span>
 <span class="plain-word" title="A day for rest, art, music, kindness and quiet time alone.">Rest, dream</span>
 <span class="term jie" title="◐ First Quarter">◐ First Quarter</span>
 <span class="cal-term" title="Pisces">☽ <!-- -->♓<!-- --> <!-- -->Pis</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">18</span>
 <span class="plain-word" title="A day for quick starts, sport and bold moves; tempers run short.">Act fast</span>
 <span class="cal-term" title="Aries">☽ <!-- -->♈<!-- --> <!-- -->Ari</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">19</span>
 <span class="plain-word" title="A day for quick starts, sport and bold moves; tempers run short.">Act fast</span>
 <span class="cal-term" title="Aries">☽ <!-- -->♈<!-- --> <!-- -->Ari</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">20</span>
 <span class="plain-word" title="A day for good food, money matters and anything that needs patience.">Slow and comfy</span>
 <span class="cal-term" title="Taurus">☽ <!-- -->♉<!-- --> <!-- -->Tau</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">21</span>
 <span class="plain-word" title="A day for good food, money matters and anything that needs patience.">Slow and comfy</span>
 <span class="term " title="☉ Sun enters ♑ Capricorn">☉ Sun enters ♑</span>
 <span class="cal-term" title="Taurus">☽ <!-- -->♉<!-- --> <!-- -->Tau</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">22</span>
 <span class="plain-word" title="A day for messages, meetings, short trips and learning something new.">Talk, learn</span>
 <span class="cal-term" title="Gemini">☽ <!-- -->♊<!-- --> <!-- -->Gem</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">23</span>
 <span class="plain-word" title="A day for messages, meetings, short trips and learning something new.">Talk, learn</span>
 <span class="cal-term" title="Gemini">☽ <!-- -->♊<!-- --> <!-- -->Gem</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">24</span>
 <span class="plain-word" title="A day for home, family and looking after people; feelings run high.">Home, family</span>
 <span class="term jie" title="○ Full Moon">○ Full Moon</span>
 <span class="cal-term" title="Cancer">☽ <!-- -->♋<!-- --> <!-- -->Can</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">25</span>
 <span class="plain-word" title="A day for home, family and looking after people; feelings run high.">Home, family</span>
 <span class="term " title="☿ Mercury enters ♑ Capricorn">☿ Mercury enters ♑</span>
 <span class="cal-term" title="Cancer">☽ <!-- -->♋<!-- --> <!-- -->Can</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">26</span>
 <span class="plain-word" title="A day for showing your work, parties, dates and creative play.">Shine, play</span>
 <span class="cal-term" title="Leo">☽ <!-- -->♌<!-- --> <!-- -->Leo</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">27</span>
 <span class="plain-word" title="A day for showing your work, parties, dates and creative play.">Shine, play</span>
 <span class="cal-term" title="Leo">☽ <!-- -->♌<!-- --> <!-- -->Leo</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">28</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">29</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">30</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="term jie" title="◑ Last Quarter">◑ Last Quarter</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">31</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section>
 <h3>Retrograde periods in 2026</h3>
 <p class="small muted">When a planet seems to move backwards, its matters slow down and come back for review. Mercury retrograde is the best known: double-check messages, travel and contracts.</p>
@@ -270,9 +273,9 @@
 <button type="button" class="btn secondary">Next month<!-- --> ›</button>
 </div>
 <div class="controls">
-<label>ปี<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
 </label>
-<label>เดือน<select>
+<label>Month<select>
 <option value="1">January</option>
 <option value="2">February</option>
 <option value="3">March</option>
@@ -301,174 +304,177 @@
 </div>
 <div>
 </div>
-<button class="day  ">
+<button class="day">
 <span class="date">1</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="term jie" title="◑ Last Quarter">◑ Last Quarter</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">2</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">3</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">4</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="term " title="♀ Venus enters ♏ Scorpio">♀ Venus enters ♏</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">5</span>
 <span class="plain-word" title="A day for research, private talks and getting to the bottom of things.">Dig deep</span>
 <span class="cal-term" title="Scorpio">☽ <!-- -->♏<!-- --> <!-- -->Sco</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">6</span>
 <span class="plain-word" title="A day for research, private talks and getting to the bottom of things.">Dig deep</span>
 <span class="term " title="☿ Mercury enters ♐ Sagittarius">☿ Mercury enters ♐</span>
 <span class="cal-term" title="Scorpio">☽ <!-- -->♏<!-- --> <!-- -->Sco</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">7</span>
 <span class="plain-word" title="A day for research, private talks and getting to the bottom of things.">Dig deep</span>
 <span class="cal-term" title="Scorpio">☽ <!-- -->♏<!-- --> <!-- -->Sco</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">8</span>
 <span class="plain-word" title="A day for travel, study, big plans and saying what you think.">Explore</span>
 <span class="cal-term" title="Sagittarius">☽ <!-- -->♐<!-- --> <!-- -->Sag</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">9</span>
 <span class="plain-word" title="A day for travel, study, big plans and saying what you think.">Explore</span>
 <span class="term jie" title="● New Moon">● New Moon</span>
 <span class="cal-term" title="Sagittarius">☽ <!-- -->♐<!-- --> <!-- -->Sag</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">10</span>
 <span class="plain-word" title="A day for serious work, plans and dealing with people in charge.">Hard work</span>
 <span class="term " title="♄ Saturn turns direct">♄ Saturn moves forward</span>
 <span class="cal-term" title="Capricorn">☽ <!-- -->♑<!-- --> <!-- -->Cap</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">11</span>
 <span class="plain-word" title="A day for serious work, plans and dealing with people in charge.">Hard work</span>
 <span class="cal-term" title="Capricorn">☽ <!-- -->♑<!-- --> <!-- -->Cap</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">12</span>
 <span class="plain-word" title="A day for serious work, plans and dealing with people in charge.">Hard work</span>
 <span class="term " title="♆ Neptune turns direct">♆ Neptune moves forward</span>
 <span class="cal-term" title="Capricorn">☽ <!-- -->♑<!-- --> <!-- -->Cap</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">13</span>
 <span class="plain-word" title="A day for friends, groups, new ideas and trying something different.">Friends, ideas</span>
 <span class="term " title="♃ Jupiter turns retrograde">♃ Jupiter goes backwards</span>
 <span class="cal-term" title="Aquarius">☽ <!-- -->♒<!-- --> <!-- -->Aqu</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">14</span>
 <span class="plain-word" title="A day for friends, groups, new ideas and trying something different.">Friends, ideas</span>
 <span class="cal-term" title="Aquarius">☽ <!-- -->♒<!-- --> <!-- -->Aqu</span>
 </button>
-<button class="day  ">
+<button class="day today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word" title="A day for rest, art, music, kindness and quiet time alone.">Rest, dream</span>
 <span class="cal-term" title="Pisces">☽ <!-- -->♓<!-- --> <!-- -->Pis</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">16</span>
 <span class="plain-word" title="A day for rest, art, music, kindness and quiet time alone.">Rest, dream</span>
 <span class="cal-term" title="Pisces">☽ <!-- -->♓<!-- --> <!-- -->Pis</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">17</span>
 <span class="plain-word" title="A day for rest, art, music, kindness and quiet time alone.">Rest, dream</span>
 <span class="term jie" title="◐ First Quarter">◐ First Quarter</span>
 <span class="cal-term" title="Pisces">☽ <!-- -->♓<!-- --> <!-- -->Pis</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">18</span>
 <span class="plain-word" title="A day for quick starts, sport and bold moves; tempers run short.">Act fast</span>
 <span class="cal-term" title="Aries">☽ <!-- -->♈<!-- --> <!-- -->Ari</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">19</span>
 <span class="plain-word" title="A day for quick starts, sport and bold moves; tempers run short.">Act fast</span>
 <span class="cal-term" title="Aries">☽ <!-- -->♈<!-- --> <!-- -->Ari</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">20</span>
 <span class="plain-word" title="A day for good food, money matters and anything that needs patience.">Slow and comfy</span>
 <span class="cal-term" title="Taurus">☽ <!-- -->♉<!-- --> <!-- -->Tau</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">21</span>
 <span class="plain-word" title="A day for good food, money matters and anything that needs patience.">Slow and comfy</span>
 <span class="term " title="☉ Sun enters ♑ Capricorn">☉ Sun enters ♑</span>
 <span class="cal-term" title="Taurus">☽ <!-- -->♉<!-- --> <!-- -->Tau</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">22</span>
 <span class="plain-word" title="A day for messages, meetings, short trips and learning something new.">Talk, learn</span>
 <span class="cal-term" title="Gemini">☽ <!-- -->♊<!-- --> <!-- -->Gem</span>
 </button>
-<button class="day v-favourable ">
+<button class="day v-favourable">
 <span class="date">23</span>
 <span class="plain-word" title="A day for messages, meetings, short trips and learning something new.">Talk, learn</span>
 <span class="cal-term" title="Gemini">☽ <!-- -->♊<!-- --> <!-- -->Gem</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">24</span>
 <span class="plain-word" title="A day for home, family and looking after people; feelings run high.">Home, family</span>
 <span class="term jie" title="○ Full Moon">○ Full Moon</span>
 <span class="cal-term" title="Cancer">☽ <!-- -->♋<!-- --> <!-- -->Can</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">25</span>
 <span class="plain-word" title="A day for home, family and looking after people; feelings run high.">Home, family</span>
 <span class="term " title="☿ Mercury enters ♑ Capricorn">☿ Mercury enters ♑</span>
 <span class="cal-term" title="Cancer">☽ <!-- -->♋<!-- --> <!-- -->Can</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">26</span>
 <span class="plain-word" title="A day for showing your work, parties, dates and creative play.">Shine, play</span>
 <span class="cal-term" title="Leo">☽ <!-- -->♌<!-- --> <!-- -->Leo</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">27</span>
 <span class="plain-word" title="A day for showing your work, parties, dates and creative play.">Shine, play</span>
 <span class="cal-term" title="Leo">☽ <!-- -->♌<!-- --> <!-- -->Leo</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">28</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">29</span>
 <span class="plain-word" title="A day for sorting, cleaning, health checks and careful detailed work.">Tidy, fix</span>
 <span class="cal-term" title="Virgo">☽ <!-- -->♍<!-- --> <!-- -->Vir</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">30</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="term jie" title="◑ Last Quarter">◑ Last Quarter</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
-<button class="day  ">
+<button class="day">
 <span class="date">31</span>
 <span class="plain-word" title="A day for meetings, making peace, partnerships and beauty.">People, deals</span>
 <span class="cal-term" title="Libra">☽ <!-- -->♎<!-- --> <!-- -->Lib</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section>
 <h3>ช่วงดาวเดินถอยหลังในปี 2569</h3>
 <p class="small muted">เมื่อดาวดูเหมือนเดินถอยหลัง เรื่องที่เกี่ยวกับดาวนั้นมักช้าหรือต้องทำซ้ำ ที่รู้จักกันมากที่สุดคือดาวพุธเดินถอยหลัง ช่วงนั้นให้ตรวจข้อความ การเดินทาง และสัญญาให้ดีอีกรอบ</p>

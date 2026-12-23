@@ -9,6 +9,7 @@ export interface ChangeEntry {
 }
 
 export const CHANGELOG: ChangeEntry[] = [
+  { date: '2026-12-23', en: { title: 'Today is easy to find in every calendar', notes: ['Every art’s calendar now marks today the same way, with a ring round the day and the word “Today” under the month. The Bazi, Thai, Western, Japanese, Burmese, Tibetan and Java and Bali calendars had no mark you could see before.'] }, th: { title: 'หาวันนี้เจอง่ายในทุกปฏิทิน', notes: ['ปฏิทินของทุกศาสตร์บอกวันนี้แบบเดียวกันแล้ว มีกรอบล้อมวันที่ และมีคำว่า “วันนี้” กำกับไว้ใต้ตาราง ก่อนหน้านี้ปฏิทินดวงจีนปาจื้อ ไทย ตะวันตก ญี่ปุ่น พม่า ทิเบต และชวากับบาหลียังไม่มีเครื่องหมายให้เห็น'] } },
   {
     date: '2026-12-23',
     en: {

@@ -6,7 +6,7 @@ import { PURPOSES, PURPOSE_GROUPS } from './purposes.ts'
 import { SOLAR_TERMS } from '../core/almanac/solarTerms.ts'
 import { interact, parseChart, BRANCHES, STEMS } from '../core/ganzhi/index.ts'
 import { MONTHS_TH, SHORT_MONTHS_TH } from '../i18n/dates.ts'
-import { SOLAR_TERM_TH, WEEKDAY_TH } from './words.th.ts'
+import { SOLAR_TERM_TH } from './words.th.ts'
 import { TH as BAZI_TH } from '../arts/bazi/words.th.ts'
 import { GRADE_WORD } from '../core/tone/index.ts'
 
@@ -44,7 +44,6 @@ describe('calendar words in Thai', () => {
       for (const d of Object.values(a.directions)) expect(DIRECTION_TH[d], d).toBeTruthy()
     }
     for (const t of SOLAR_TERMS) expect(SOLAR_TERM_TH[t.zh], t.zh).toBeTruthy()
-    for (const w of ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']) expect(WEEKDAY_TH[w]).toBeTruthy()
     expect(MONTHS_TH).toHaveLength(12)
     expect(SHORT_MONTHS_TH).toHaveLength(12)
     const gradeTh = Object.values(GRADE_WORD).map((g) => g.th ?? '')

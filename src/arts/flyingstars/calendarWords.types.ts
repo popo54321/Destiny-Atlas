@@ -3,8 +3,6 @@
 
 export interface FlyingstarsCalendarWords {
   flyingStarCalendar: string
-  year: string
-  month: string
   yearRange: string
   avoid: string
   whereTheBadStars: string

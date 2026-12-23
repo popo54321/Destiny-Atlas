@@ -13,8 +13,6 @@ export interface WesternCalendarWords {
   backwards: string
   forwards: string
   westernAstrologyCalendar: string
-  year: string
-  month: string
   yearRange: string
   timesHelp: string
   retrogradesIn: (year: number) => string
@@ -50,8 +48,6 @@ const EN: WesternCalendarWords = {
   backwards: 'goes backwards',
   forwards: 'moves forward',
   westernAstrologyCalendar: 'Western astrology calendar',
-  year: 'Year',
-  month: 'Month',
   get yearRange() {
     return `This calendar covers ${yearIn(1700, 'en')} to ${yearIn(2200, 'en')}.`
   },
@@ -88,8 +84,6 @@ const TH: WesternCalendarWords = {
   backwards: 'เดินถอยหลัง',
   forwards: 'เดินหน้า',
   westernAstrologyCalendar: 'ปฏิทินโหราศาสตร์ตะวันตก',
-  year: 'ปี',
-  month: 'เดือน',
   get yearRange() {
     return `ปฏิทินนี้ดูได้ตั้งแต่ปี ${eraYear(1700, 'th')} ถึง ${thaiYear(2200)}`
   },

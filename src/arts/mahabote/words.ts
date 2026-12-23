@@ -212,8 +212,6 @@ const EN: MahaboteWords = {
   calendar: {
     title: 'Burmese calendar',
     help: 'Burmese calendars mark some weekdays of each month as good for starting something, and some as days to go slowly. They are the same for everyone. Tap a day for its Burmese date.',
-    year: 'Year',
-    month: 'Month',
     range: 'This calendar covers 1900 to 2100.',
     date: 'Burmese date',
     full: 'Full moon',

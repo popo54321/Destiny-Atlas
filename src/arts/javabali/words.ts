@@ -273,8 +273,6 @@ const EN: JavaBaliWords = {
   },
   calendar: {
     title: 'Java and Bali calendar',
-    year: 'Year',
-    month: 'Month',
     range: 'This calendar covers 1800 to 2199.',
     top: {
       java: 'Each day has a market day beside its weekday. “Open” marks the days a village count favours for opening a business. In Java the day changes at sunset, so a square shows the daylight part.',

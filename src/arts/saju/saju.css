@@ -23,8 +23,6 @@
 .saju-years tr.v-favourable td:first-child { border-left: 4px solid var(--wood); }
 .saju-years tr.v-challenging td:first-child { border-left: 4px solid var(--fire); }
 /* Calendar */
-.saju-cal .day.today { outline: 2px solid var(--gold); outline-offset: -2px; }
-.saju-cal .day.selected { outline: 2px solid var(--accent); }
 .saju-cal .day.holiday .date { color: var(--fire); }
 .saju-cal .day.sun .date { color: var(--fire); }
 .saju-cal .tag { display: inline-block; font-size: 0.66rem; padding: 0 0.25rem; border-radius: 3px; margin: 1px 0; }

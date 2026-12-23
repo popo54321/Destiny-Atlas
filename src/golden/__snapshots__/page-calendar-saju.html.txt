@@ -78,9 +78,6 @@
 </span>
 <span>
 <span class="tag age-care">Friction</span> <span class="tag age-care">Rest</span> <!-- -->your quieter days by age</span>
-<span>
-<span class="sw" style="outline:2px solid var(--gold)">
-</span> <!-- -->today</span>
 </div>
 <div class="grid">
 <div class="wd">Sun<!-- --> <!-- -->일</div>
@@ -105,7 +102,7 @@
 <span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
 <span class="cal-term" title="음력 10.24 · 일진 경술일">음 <!-- -->10.24<!-- --> <!-- -->庚<!-- -->戌</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">3</span>
 <span class="plain-word " title="12직 건 建">Plan, meet</span>
 <span class="cal-term" title="음력 10.25 · 일진 신해일">음 <!-- -->10.25<!-- --> <!-- -->辛<!-- -->亥</span>
@@ -116,20 +113,20 @@
 <span class="tag age-care" title="생기복덕 절명">Rest</span>
 <span class="cal-term" title="음력 10.26 · 일진 임자일">음 <!-- -->10.26<!-- --> <!-- -->壬<!-- -->子</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">5</span>
 <span class="plain-word " title="12직 만 滿">Stock up</span>
 <span class="tag clash" title="충">Clashes you</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 10.27 · 일진 계축일">음 <!-- -->10.27<!-- --> <!-- -->癸<!-- -->丑</span>
 </button>
-<button class="day  sun">
+<button class="day sun">
 <span class="date">6</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 10.28 · 일진 갑인일">음 <!-- -->10.28<!-- --> <!-- -->甲<!-- -->寅</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">7</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag term" title="대설">Major Snow</span>
@@ -165,7 +162,7 @@
 <span class="plain-word good" title="12직 성 成">Good to start</span>
 <span class="cal-term" title="음력 11.4 · 일진 경신일">음 <!-- -->11.4<!-- --> <!-- -->庚<!-- -->申</span>
 </button>
-<button class="day  sun">
+<button class="day sun">
 <span class="date">13</span>
 <span class="plain-word " title="12직 수 收">Collect, buy</span>
 <span class="tag age-good" title="생기복덕 복덕">Blessing</span>
@@ -176,12 +173,12 @@
 <span class="plain-word good" title="12직 개 開">Open, begin</span>
 <span class="cal-term" title="음력 11.6 · 일진 임술일">음 <!-- -->11.6<!-- --> <!-- -->壬<!-- -->戌</span>
 </button>
-<button class="day off-bad today">
+<button class="day off-bad today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
 <span class="cal-term" title="음력 11.7 · 일진 계해일">음 <!-- -->11.7<!-- --> <!-- -->癸<!-- -->亥</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">16</span>
 <span class="plain-word " title="12직 건 建">Plan, meet</span>
 <span class="tag age-care" title="생기복덕 절명">Rest</span>
@@ -195,14 +192,14 @@
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.9 · 일진 을축일">음 <!-- -->11.9<!-- --> <!-- -->乙<!-- -->丑</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">18</span>
 <span class="plain-word " title="12직 만 滿">Stock up</span>
 <span class="tag son" title="손 없는 날">Moving day</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.10 · 일진 병인일">음 <!-- -->11.10<!-- --> <!-- -->丙<!-- -->寅</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">19</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag age-care" title="생기복덕 화해">Friction</span>
@@ -236,7 +233,7 @@
 <span class="plain-word good" title="12직 성 成">Good to start</span>
 <span class="cal-term" title="음력 11.16 · 일진 임신일">음 <!-- -->11.16<!-- --> <!-- -->壬<!-- -->申</span>
 </button>
-<button class="day  holiday">
+<button class="day holiday">
 <span class="date">25</span>
 <span class="plain-word " title="12직 수 收">Collect, buy</span>
 <span class="tag hol" title="공휴일">Winter holiday</span>
@@ -254,7 +251,7 @@
 <span class="tag son" title="손 없는 날">Moving day</span>
 <span class="cal-term" title="음력 11.19 · 일진 을해일">음 <!-- -->11.19<!-- --> <!-- -->乙<!-- -->亥</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">28</span>
 <span class="plain-word " title="12직 건 建">Plan, meet</span>
 <span class="tag son" title="손 없는 날">Moving day</span>
@@ -268,19 +265,22 @@
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.21 · 일진 정축일">음 <!-- -->11.21<!-- --> <!-- -->丁<!-- -->丑</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">30</span>
 <span class="plain-word " title="12직 만 滿">Stock up</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.22 · 일진 무인일">음 <!-- -->11.22<!-- --> <!-- -->戊<!-- -->寅</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">31</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag age-care" title="생기복덕 화해">Friction</span>
 <span class="cal-term" title="음력 11.23 · 일진 기묘일">음 <!-- -->11.23<!-- --> <!-- -->己<!-- -->卯</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section class="small">
 <h3>How to read this calendar</h3>
 <p>
@@ -371,9 +371,6 @@
 </span>
 <span>
 <span class="tag age-care">Friction</span> <span class="tag age-care">Rest</span> <!-- -->your quieter days by age</span>
-<span>
-<span class="sw" style="outline:2px solid var(--gold)">
-</span> <!-- -->today</span>
 </div>
 <div class="grid">
 <div class="wd">Sun<!-- --> <!-- -->일</div>
@@ -398,7 +395,7 @@
 <span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
 <span class="cal-term" title="음력 10.24 · 일진 경술일">음 <!-- -->10.24<!-- --> <!-- -->庚<!-- -->戌</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">3</span>
 <span class="plain-word " title="12직 건 建">Plan, meet</span>
 <span class="cal-term" title="음력 10.25 · 일진 신해일">음 <!-- -->10.25<!-- --> <!-- -->辛<!-- -->亥</span>
@@ -409,20 +406,20 @@
 <span class="tag age-care" title="생기복덕 절명">Rest</span>
 <span class="cal-term" title="음력 10.26 · 일진 임자일">음 <!-- -->10.26<!-- --> <!-- -->壬<!-- -->子</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">5</span>
 <span class="plain-word " title="12직 만 滿">Stock up</span>
 <span class="tag clash" title="충">Clashes you</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 10.27 · 일진 계축일">음 <!-- -->10.27<!-- --> <!-- -->癸<!-- -->丑</span>
 </button>
-<button class="day  sun">
+<button class="day sun">
 <span class="date">6</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 10.28 · 일진 갑인일">음 <!-- -->10.28<!-- --> <!-- -->甲<!-- -->寅</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">7</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag term" title="대설">Major Snow</span>
@@ -458,7 +455,7 @@
 <span class="plain-word good" title="12직 성 成">Good to start</span>
 <span class="cal-term" title="음력 11.4 · 일진 경신일">음 <!-- -->11.4<!-- --> <!-- -->庚<!-- -->申</span>
 </button>
-<button class="day  sun">
+<button class="day sun">
 <span class="date">13</span>
 <span class="plain-word " title="12직 수 收">Collect, buy</span>
 <span class="tag age-good" title="생기복덕 복덕">Blessing</span>
@@ -469,12 +466,12 @@
 <span class="plain-word good" title="12직 개 開">Open, begin</span>
 <span class="cal-term" title="음력 11.6 · 일진 임술일">음 <!-- -->11.6<!-- --> <!-- -->壬<!-- -->戌</span>
 </button>
-<button class="day off-bad today">
+<button class="day off-bad today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word bad" title="12직 폐 閉">Rest, save</span>
 <span class="cal-term" title="음력 11.7 · 일진 계해일">음 <!-- -->11.7<!-- --> <!-- -->癸<!-- -->亥</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">16</span>
 <span class="plain-word " title="12직 건 建">Plan, meet</span>
 <span class="tag age-care" title="생기복덕 절명">Rest</span>
@@ -488,14 +485,14 @@
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.9 · 일진 을축일">음 <!-- -->11.9<!-- --> <!-- -->乙<!-- -->丑</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">18</span>
 <span class="plain-word " title="12직 만 滿">Stock up</span>
 <span class="tag son" title="손 없는 날">Moving day</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.10 · 일진 병인일">음 <!-- -->11.10<!-- --> <!-- -->丙<!-- -->寅</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">19</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag age-care" title="생기복덕 화해">Friction</span>
@@ -529,7 +526,7 @@
 <span class="plain-word good" title="12직 성 成">Good to start</span>
 <span class="cal-term" title="음력 11.16 · 일진 임신일">음 <!-- -->11.16<!-- --> <!-- -->壬<!-- -->申</span>
 </button>
-<button class="day  holiday">
+<button class="day holiday">
 <span class="date">25</span>
 <span class="plain-word " title="12직 수 收">Collect, buy</span>
 <span class="tag hol" title="공휴일">Winter holiday</span>
@@ -547,7 +544,7 @@
 <span class="tag son" title="손 없는 날">Moving day</span>
 <span class="cal-term" title="음력 11.19 · 일진 을해일">음 <!-- -->11.19<!-- --> <!-- -->乙<!-- -->亥</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">28</span>
 <span class="plain-word " title="12직 건 建">Plan, meet</span>
 <span class="tag son" title="손 없는 날">Moving day</span>
@@ -561,19 +558,22 @@
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.21 · 일진 정축일">음 <!-- -->11.21<!-- --> <!-- -->丁<!-- -->丑</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">30</span>
 <span class="plain-word " title="12직 만 滿">Stock up</span>
 <span class="tag age-good" title="생기복덕 생기">Lively</span>
 <span class="cal-term" title="음력 11.22 · 일진 무인일">음 <!-- -->11.22<!-- --> <!-- -->戊<!-- -->寅</span>
 </button>
-<button class="day ">
+<button class="day">
 <span class="date">31</span>
 <span class="plain-word " title="12직 평 平">Small jobs</span>
 <span class="tag age-care" title="생기복덕 화해">Friction</span>
 <span class="cal-term" title="음력 11.23 · 일진 기묘일">음 <!-- -->11.23<!-- --> <!-- -->己<!-- -->卯</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section class="small">
 <h3>How to read this calendar</h3>
 <p>

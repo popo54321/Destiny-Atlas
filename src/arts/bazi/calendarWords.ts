@@ -14,8 +14,6 @@ const EN: BaziCalendarWords = {
   defaultsRestored: 'Back to the defaults.',
   copiedAsMarkdownPaste: (x) => `Copied ${x} as Markdown. Paste it into Claude.`,
   baziCalendar: 'Bazi calendar 萬年曆',
-  year: 'Year',
-  month: 'Month',
   timeZoneUtcHours: 'Time zone (UTC±hours)',
   chartToCompareYear: 'Chart to compare (year month day hour)',
   useMyChart: 'Use my chart',

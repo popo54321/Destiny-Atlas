@@ -71,7 +71,6 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
 .fs-leg { display: inline-block; font-size: 0.62rem; padding: 0 0.25rem; border-radius: 3px; }
 .fs-leg.good { background: #dcefd6; color: #24572c; }
 .fs-leg.bad { background: #f1d6d0; color: #7a2419; }
-.fs-cal .day.fs-today { border: 2px solid var(--accent); }
 .fs-cal .day.fs-clash { background-image: linear-gradient(225deg, var(--fire) 0 9px, transparent 9px); }
 .fs-cal .day.fs-po { background-color: #f9f1ef; }
 .fs-period { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin-bottom: 1rem; }

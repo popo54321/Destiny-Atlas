@@ -52,7 +52,6 @@ export interface TibetanWords {
   dir: Record<Dir, string>
   use: Record<DirUse, { name: string; text: string }>
   weekday: readonly string[]
-  weekdayShort: readonly string[]
   days: {
     pair: Record<Pair, { cell: string; text: string; mark: string }>
     dayElement: Record<DayEl, string>
@@ -80,7 +79,7 @@ export interface TibetanWords {
   }
   match: { headline: string; tie: string; solo: string; row: Record<Exclude<Force, 'spirit'>, string>; case: Record<'feeds' | 'differs' | 'easy' | 'same', string>; more: string; terms: (a: string, b: string) => string }
   yearCard: { heading: string; intro: (sign: string) => string; title: (sign: string) => string; turns: string; turnsText: (sign: string) => string; notes: string[] }
-  calendar: { title: string; help: string; forYou: (name: string) => string; year: string; month: string; range: string; date: string; firstOf: (month: number) => string; you: string; suits: string; art: string }
+  calendar: { title: string; help: string; forYou: (name: string) => string; range: string; date: string; firstOf: (month: number) => string; you: string; suits: string; art: string }
   together: { best: string; gently: string; weekday: string; year: string; small: string }
   subject: { until: (date: string) => string; money: Record<Result, string>; sameForce: string }
 }

@@ -82,8 +82,6 @@ export interface MahaboteWords {
   calendar: {
     title: string
     help: string
-    year: string
-    month: string
     range: string
     date: string
     full: string

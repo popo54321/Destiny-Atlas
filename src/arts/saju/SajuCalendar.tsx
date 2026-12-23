@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
-import { KEYS, useMonthState } from '../../core/store/index.ts'
-import NumberInput from '../../shared/NumberInput.tsx'
+import { useMemo } from 'react'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
+import { useCalendarMonth } from '../../calendar/useCalendarMonth.ts'
+import { KEYS } from '../../core/store/index.ts'
+import { monthYear } from '../../i18n/dates.ts'
 import { lifeStage, naYinOf } from '../../chart/engine/chart.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { tenGod, clashes, type Branch, type Stem } from '../../core/ganzhi/index.ts'
@@ -10,24 +11,17 @@ import { koreanMonth, type KoreanDay } from './almanac.ts'
 import { ageDayText } from './goodDaysWords.ts'
 import { ageDayText as ageDayTextTh } from './goodDaysWords.th.ts'
 import { BRANCH_KO, BRANCH_TTI, STAGE_KO, STEM_KO, TEN_GOD_KO, gzKo } from './korean.ts'
-import { yearIn } from '../../i18n/dates.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { HOLIDAY_TH, OFFICER_TH, TERM_TH } from './almanac.th.ts'
 import { SAJU_WORDS } from './words.ts'
-import { EXTRA_HOLIDAY_TH, SAJU_CAL } from './plainCalendar.ts'
 import { CN_DAY, officerWord } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
 import { BAZI_WORDS } from '../bazi/words.ts'
-import '../../calendar/calendar.css'
 import './saju.css'
 import type { CalendarDayHook } from '../types.ts'
 import { isoOf, type YMD } from '../../core/time/index.ts'
-import { SAJU_CALENDAR_WORDS as W } from './calendarWords.ts'
+import { EXTRA_HOLIDAY_TH, SAJU_CALENDAR_WORDS as W } from './calendarWords.ts'
 
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const MONTHS_TH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-const WEEK_TH = ['อา', 'จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส']
 const WEEK_KO = ['일', '월', '화', '수', '목', '금', '토']
 const MIN = 1900
 const MAX = 2100
@@ -56,50 +50,26 @@ function useMe(): Me | null {
 /** The day by the person's age (생기복덕), when it is a lucky or a quiet one. */
 function ageOf(d: KoreanDay, me: Me | null, lang: Lang) {
   const kind = me?.birth && ageDay(me.birth, me.sex, d.lunar.year, d.ilJin.branch)
-  const word = kind && SAJU_CAL[lang].age[kind]
+  const word = kind && W[lang].age[kind]
   return word ? { kind, word, good: AGE_DAY_POINTS[kind] > 0, text: (lang === 'th' ? ageDayTextTh : ageDayText)(kind) } : null
 }
 const lunarText = (d: KoreanDay) => `${d.lunar.leap ? '윤' : ''}${d.lunar.month}.${d.lunar.day}`
 
 export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
-  const [ym, setYm] = useMonthState(KEYS.sajuCalendar)
-  const [selected, setSelected] = useState<number>()
-  const [today] = useState(() => {
-    const n = new Date()
-    return { year: n.getFullYear(), month: n.getMonth() + 1, day: n.getDate() }
-  })
+  const { ym, setMonth, selected, select } = useCalendarMonth(KEYS.sajuCalendar)
   const me = useMe()
   const [lang] = useLang()
   const ui = pick(W, lang)
-  const pc = SAJU_CAL[lang]
-  const months = lang === 'th' ? MONTHS_TH : MONTHS
+  const pc = W[lang]
   const whose = me && (me.name === 'you' ? ui.your : pick(W, lang).s(me.name))
-  const set = (p: Partial<typeof ym>) => {
-    setYm(p)
-    setSelected(undefined)
-  }
   const ok = Number.isInteger(ym.year) && ym.year >= MIN && ym.year <= MAX
   const days = useMemo(() => (ok ? koreanMonth(ym.year, ym.month) : []), [ym, ok])
-  const sel = selected ? days[selected - 1] : undefined
-  const isToday = (d: KoreanDay) => d.date.year === today.year && d.date.month === today.month && d.date.day === today.day
+  const sel = days.find((d) => isoOf(d.date) === selected)
 
   return (
     <div className="calendar saju-cal">
       <h2>{ui.calendarTitle}</h2>
-      <MonthStep year={ym.year} month={ym.month} onChange={set} />
-      <div className="controls">
-        <label>
-          {ui.year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {ui.month}
-          <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
-            {months.map((m, k) => (
-              <option key={m} value={k + 1}>{m}</option>
-            ))}
-          </select>
-        </label>
-      </div>
+      <MonthControls {...ym} onChange={setMonth} />
       {!ok && <p className="error">{pick(W, lang).yearRange(MIN, MAX)}</p>}
       <p className="small muted">
         {ui.lunarDatesAndSolar}
@@ -119,35 +89,37 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
         {me && <span><span className="tag clash">{pc.clash}</span> {pc.legendClash} <span className="cal-term">(충)</span></span>}
         {me?.sex && <span><span className="tag age-good">{pc.age.생기}</span> <span className="tag age-good">{pc.age.천의}</span> <span className="tag age-good">{pc.age.복덕}</span> {pc.legendAgeGood} <span className="cal-term">(생기복덕)</span></span>}
         {me?.sex && <span><span className="tag age-care">{pc.age.화해}</span> <span className="tag age-care">{pc.age.절명}</span> {pc.legendAgeCare}</span>}
-        <span><span className="sw" style={{ outline: '2px solid var(--gold)' }} /> {ui.today}</span>
       </div>
-      <div className="grid">
-        {WEEK.map((w, k) => (
-          <div key={w} className="wd">{lang === 'th' ? WEEK_TH[k] : w} {WEEK_KO[k]}</div>
-        ))}
-        {Array.from({ length: days[0]?.weekday ?? 0 }, (_, k) => <div key={`x${k}`} />)}
-        {days.map((d) => {
-          const tone = d.officer.tone === 'good' ? 'off-good' : d.officer.tone === 'bad' ? 'off-bad' : ''
+      <MonthGrid
+        days={days}
+        iso={(d) => isoOf(d.date)}
+        selected={selected}
+        onSelect={select}
+        hook={hook}
+        weekday={(name, i) => (
+          <>
+            {name.replace('.', '')} {WEEK_KO[i]}
+          </>
+        )}
+        cell={(d) => {
+          const tone = d.officer.tone
           const age = ageOf(d, me, lang)
-          const pub = d.holidays.some((h) => h.publicHoliday)
-          return (
-            <button
-              key={d.date.day}
-              className={`day ${tone}${isToday(d) ? ' today' : ''}${selected === d.date.day ? ' selected' : ''}${pub ? ' holiday' : ''}${d.weekday === 0 ? ' sun' : ''}${hook?.mark?.(isoOf(d.date)) ? ` ${hook.mark(isoOf(d.date))}` : ''}`}
-              onClick={() => { setSelected(d.date.day); hook?.onPick(isoOf(d.date)) }}
-            >
-              <span className="date">{d.date.day}</span>
-              <span className={`plain-word ${d.officer.tone === 'plain' ? '' : d.officer.tone}`} title={`12직 ${d.officer.ko} ${d.officer.hanja}`}>{officerWord(d.officer.hanja, lang)}</span>
-              {d.terms.map((x) => <span key={x.ko} className="tag term" title={x.ko}>{lang === 'th' ? TERM_TH[x.ko] : x.en}</span>)}
-              {d.holidays.filter((h) => !d.terms.some((x) => x.ko === h.ko)).slice(0, 1).map((h) => <span key={h.ko} className="tag hol" title={h.ko}>{lang === 'th' ? (HOLIDAY_TH[h.ko] ?? EXTRA_HOLIDAY_TH[h.ko] ?? h.en) : h.en}</span>)}
-              {d.sonEomneun && <span className="tag son" title="손 없는 날">{pc.move}</span>}
-              {me && clashes(d.ilJin.branch, me.dayBranch) && <span className="tag clash" title="충">{pc.clash}</span>}
-              {age && <span className={`tag age-${age.good ? 'good' : 'care'}`} title={`생기복덕 ${age.kind}`}>{age.word}</span>}
-              <span className="cal-term" title={`음력 ${lunarText(d)} · 일진 ${STEM_KO[d.ilJin.stem]}${BRANCH_KO[d.ilJin.branch]}일`}>음 {lunarText(d)} {d.ilJin.stem}{d.ilJin.branch}</span>
-            </button>
-          )
-        })}
-      </div>
+          return {
+            classes: [tone !== 'plain' && `off-${tone}`, d.holidays.some((h) => h.publicHoliday) && 'holiday', d.weekday === 0 && 'sun'],
+            children: (
+              <>
+                <span className={`plain-word ${tone === 'plain' ? '' : tone}`} title={`12직 ${d.officer.ko} ${d.officer.hanja}`}>{officerWord(d.officer.hanja, lang)}</span>
+                {d.terms.map((x) => <span key={x.ko} className="tag term" title={x.ko}>{lang === 'th' ? TERM_TH[x.ko] : x.en}</span>)}
+                {d.holidays.filter((h) => !d.terms.some((x) => x.ko === h.ko)).slice(0, 1).map((h) => <span key={h.ko} className="tag hol" title={h.ko}>{lang === 'th' ? (HOLIDAY_TH[h.ko] ?? EXTRA_HOLIDAY_TH[h.ko] ?? h.en) : h.en}</span>)}
+                {d.sonEomneun && <span className="tag son" title="손 없는 날">{pc.move}</span>}
+                {me && clashes(d.ilJin.branch, me.dayBranch) && <span className="tag clash" title="충">{pc.clash}</span>}
+                {age && <span className={`tag age-${age.good ? 'good' : 'care'}`} title={`생기복덕 ${age.kind}`}>{age.word}</span>}
+                <span className="cal-term" title={`음력 ${lunarText(d)} · 일진 ${STEM_KO[d.ilJin.stem]}${BRANCH_KO[d.ilJin.branch]}일`}>음 {lunarText(d)} {d.ilJin.stem}{d.ilJin.branch}</span>
+              </>
+            ),
+          }
+        }}
+      />
       {sel && <DayDetail d={sel} me={me} lang={lang} />}
       {sel && hook?.panel(isoOf(sel.date))}
       <section className="small">
@@ -180,12 +152,11 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
 export function DayDetail({ d, me, lang }: { d: KoreanDay; me: Me | null; lang: Lang }) {
   const o = d.officer
   const th = lang === 'th'
-  const pc = SAJU_CAL[lang]
+  const pc = W[lang]
   const cn = CN_DAY[lang]
   const god = me ? tenGod(me.dayStem, d.ilJin.stem) : null
   const stage = me ? STAGE_KO[lifeStage(me.dayStem, d.ilJin.branch)] : null
   const ot = OFFICER_TH[o.ko]
-  const months = th ? MONTHS_TH : MONTHS
   const forWho = me ? (me.name === 'you' ? (th ? 'คุณ' : 'you') : me.name) : ''
   const dayClash = me ? clashes(d.ilJin.branch, me.dayBranch) : false
   const age = ageOf(d, me, lang)
@@ -193,7 +164,7 @@ export function DayDetail({ d, me, lang }: { d: KoreanDay; me: Me | null; lang: 
   return (
     <section className="detail">
       <h3>
-        {d.date.day} {months[d.date.month - 1]} {yearIn(d.date.year, lang)} <span className="cal-term">{d.date.year}년 {d.date.month}월 {d.date.day}일 ({WEEK_KO[d.weekday]})</span>
+        {d.date.day} {monthYear(d.date.year, d.date.month, lang)} <span className="cal-term">{d.date.year}년 {d.date.month}월 {d.date.day}일 ({WEEK_KO[d.weekday]})</span>
       </h3>
       <p className={o.tone === 'good' ? 'good-text' : o.tone === 'bad' ? 'bad-text' : ''}>
         <b>{officerWord(o.hanja, lang)}.</b> {th ? cn.officerLine(ot.goodFor, ot.avoid) : cn.officerLine(o.goodFor, o.avoid)}

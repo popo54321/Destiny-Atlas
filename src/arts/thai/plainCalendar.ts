@@ -26,8 +26,6 @@ export interface ThaiCalendarWords {
   /** What to call a person with no name. */
   noName: string
   thaiCalendar: string
-  year: string
-  month: string
   theThaiCalendarHere: string
   lunarDatesHolyDays: string
   aTraditionalWeddingDay: string
@@ -71,8 +69,6 @@ const EN: ThaiCalendarWords = {
   watchHelp: 'What each kind of watch suits is in Good days and Today.',
   noName: 'you',
   thaiCalendar: 'Thai calendar ปฏิทินโหราศาสตร์ไทย',
-  year: 'Year',
-  month: 'Month',
   get theThaiCalendarHere() {
     return `The Thai calendar here covers ${yearIn(1890, 'en')} to ${yearIn(2235, 'en')}.`
   },
@@ -115,8 +111,6 @@ const TH: ThaiCalendarWords = {
   watchHelp: 'ดูว่ายามไหนเหมาะกับอะไรได้ที่หน้าหาฤกษ์และหน้าวันนี้',
   noName: 'คุณ',
   thaiCalendar: 'ปฏิทินโหราศาสตร์ไทย',
-  year: 'ปี',
-  month: 'เดือน',
   get theThaiCalendarHere() {
     return `ปฏิทินนี้ดูได้ตั้งแต่ปี ${eraYear(1890, 'th')} ถึง ${thaiYear(2235)}`
   },

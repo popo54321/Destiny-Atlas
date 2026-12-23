@@ -236,7 +236,6 @@ export const TH: FlyingStarsWords = {
     'ไม่ต้องซื้ออะไร ย้ายเตียง โต๊ะทำงาน หรือเครื่องใช้ที่เสียงดัง มักได้ผลกว่าของชิ้นไหนๆ',
   ],
   animal: ANIMAL,
-  monthName: [...MONTHS_TH],
   solarStart: (i) => `${SOLAR_MONTH_START[i][0]} ${SHORT_MONTHS_TH[SOLAR_MONTH_START[i][1] - 1]}`,
   group: G,
   date: (d, m, y) => `${d} ${MONTHS_TH[m - 1]} ${thaiYear(y)}`,

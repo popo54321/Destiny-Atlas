@@ -43,7 +43,6 @@
 .zw-newmonth { color: color-mix(in srgb, var(--gold) 70%, #000); }
 .zw-cal .day.feel-good { border-left: 4px solid var(--wood); }
 .zw-cal .day.feel-bad { border-left: 4px solid var(--fire); }
-.zw-cal .day.today { background: #fff3cf; border-color: var(--gold); }
 .zw-key { display: inline-block; padding: 0 0.4rem; border-left: 4px solid; }
 .zw-key.good { border-color: var(--wood); }
 .zw-key.bad { border-color: var(--fire); }

@@ -11,8 +11,6 @@ export interface NumerologyCalendarWords {
   personal: string
   you: string
   numerologyCalendar: string
-  year: string
-  month: string
   isAUniversalYear: (year: number, cycleLabel: string | number, x: string | number, cycleLabel2: string | number) => string
   forLifePathPersonal: (name: string | number, label: string | number) => string
   personalMonth: (x: string | number) => string
@@ -37,8 +35,6 @@ const EN: NumerologyCalendarWords = {
   personal: 'Your day number',
   you: 'you',
   numerologyCalendar: 'Numerology calendar',
-  year: 'Year',
-  month: 'Month',
   isAUniversalYear: (year, cycleLabel, x, cycleLabel2) => `${yearIn(year, 'en')} is a Universal Year ${cycleLabel} and ${x} a Universal Month ${cycleLabel2}: the mood everyone shares.`,
   forLifePathPersonal: (name, label) => `For ${name} (Life Path ${label}): Personal Year`,
   personalMonth: (x) => `, ${x}; Personal Month `,
@@ -63,8 +59,6 @@ const TH: NumerologyCalendarWords = {
   personal: 'เลขวันของคุณ',
   you: 'คุณ',
   numerologyCalendar: 'ปฏิทินเลขศาสตร์',
-  year: 'ปี',
-  month: 'เดือน',
   isAUniversalYear: (year, cycleLabel, x, cycleLabel2) => `ปี ${thaiYear(year)} เป็นเลขปีสากล ${cycleLabel} และเดือน${x}เป็นเลขเดือนสากล ${cycleLabel2} มีผลกับทุกคนเหมือนกัน`,
   forLifePathPersonal: (name, label) => `สำหรับ ${name} (เลขเส้นทางชีวิต ${label}) เลขปีส่วนตัว`,
   personalMonth: (x) => ` ${x} เลขเดือนส่วนตัว `,

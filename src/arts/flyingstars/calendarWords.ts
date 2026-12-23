@@ -5,8 +5,6 @@ import { yearIn } from '../../i18n/years.ts'
 
 const EN: FlyingstarsCalendarWords = {
   flyingStarCalendar: 'Flying Star calendar',
-  year: 'Year',
-  month: 'Month',
   get yearRange() {
     return `This calendar covers ${yearIn(1901, 'en')} to ${yearIn(2099, 'en')}.`
   },

@@ -2340,3 +2340,18 @@ Old HANDOVER lines now wrong: J98 "filter by region is worth adding"; J100 "With
 **Sunset at a place.** `sections/small/sunset.ts` is used by the first new moon and the moon book, and counts the date line through `meanSolarOffsetMinutes`.
 
 `HANDOVER.md` is already changed for the lines these make wrong (49, 68, 442, 1052, 1270, 1287).
+
+## J115 (added 23 December 2026)
+
+**An art's calendar** is built from small parts in `src/calendar/`; it writes only its title, help, squares and day detail.
+- `useCalendarMonth(key)` (`useCalendarMonth.ts`): the month shown (saved), and the tapped day as an ISO date. Another month closes the day.
+- `MonthControls` (`MonthCalendar.tsx`): previous and next month, the Year box, the Month list. `min` and `max` are the Year box's limits (1800 to 2200; Java and Bali end at 2199, Bazi has the almanac's). An art's own boxes go in as children: Bazi's time zone, chart and reset, the Indian calendar's place.
+- `MonthGrid`: weekdays, empty squares, a button for each day. The art's `cell(day)` returns `{ classes, title, children }`. `weekday` is for an art that adds to a column's head (the Korean weekday, the Tibetan stars). The grid adds `today`, `selected` and the page's mark.
+- **Today** is marked only in `MonthGrid`: class `today`, `aria-current="date"`, a ring in the art's second colour, and the key "Today" / "วันนี้" under the month. The rules are in `calendar.css`. This was the Korean and Indian way, so their own legend lines for today are gone. In numerology the day of the person's own number already has a gold ring, so there today's ring goes round the outside.
+- **Split corners.** `MonthGrid` asks `hook.mark(iso)` for every day each time it is drawn. Don't wrap it in `memo` and don't cache the cells: that call is how `useDayHeads` in `CalendarPage` hears of a new month. J122's version keeps the same contract, and this job did not touch `CalendarPage`, so the two should join without a conflict there.
+- **Not everyone uses the hook:** Thai and Western keep the tapped day when the month turns back to it, and Bazi's settings hold more than a month. They keep their own state and use the other two parts.
+- **Words.** Year, Month and Today are in `MonthCalendar.tsx`, once. Zi Wei, Saju and Nine Star Ki have one calendar word file each, `calendarWords.ts`, both languages in it. Nine Star Ki's `plainCalendar.ts` keeps the tables the month grid reads too. `EXTRA_HOLIDAY_TH` (Saju) moved to `calendarWords.ts`.
+
+Old HANDOVER lines now wrong: any that name `src/arts/saju/plainCalendar.ts` or `src/arts/ziwei/plainCalendar.ts`. The line on the Calendar tab's "Each art's calendar" view ("A new art's calendar should do the same") can now say: pass `hook={hook}` to `MonthGrid`, and draw `hook.panel(iso)` under the day detail.
+
+Edits outside the arts and `src/calendar/`: none but the nine golden files.
