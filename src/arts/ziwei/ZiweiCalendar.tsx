@@ -1,8 +1,8 @@
-import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
-import { yearIn } from '../../i18n/dates.ts'
-import { KEYS, useMonthState } from '../../core/store/index.ts'
-import NumberInput from '../../shared/NumberInput.tsx'
+import { useMemo } from 'react'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
+import { useCalendarMonth } from '../../calendar/useCalendarMonth.ts'
+import { MONTHS_EN, MONTHS_TH, monthYear } from '../../i18n/dates.ts'
+import { KEYS } from '../../core/store/index.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import Board from './Board.tsx'
 import { ziweiChart, type ZiweiChart } from './chart.ts'
@@ -10,19 +10,11 @@ import { flowMonth, periodFor, type FlowDay } from './flow.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { ZIWEI_WORDS } from './words.ts'
-import { ZW_CAL } from './plainCalendar.ts'
 import Tech from '../../calendar/Tech.tsx'
-import '../../calendar/calendar.css'
 import './ziwei.css'
 import type { CalendarDayHook } from '../types.ts'
 import { isoOf } from '../../core/time/index.ts'
 import { ZIWEI_CALENDAR_WORDS as W } from './calendarWords.ts'
-
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-const MONTHS_TH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-const WEEK_TH = ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.']
-const monthsOf = (lang: Lang) => (lang === 'th' ? MONTHS_TH : MONTHS)
 
 /** The person this calendar is for: the one marked as "me", or else the active person. */
 function useWho() {
@@ -35,43 +27,20 @@ function useWho() {
 }
 
 export default function ZiweiCalendar({ day: hook }: { day?: CalendarDayHook }) {
-  const [ym, setYm] = useMonthState(KEYS.ziweiCalendar)
-  const [selected, setSelected] = useState<number>()
-  const [todayKey] = useState(() => {
-    const t = new Date()
-    return `${t.getFullYear()}-${t.getMonth() + 1}-${t.getDate()}`
-  })
+  const { ym, setMonth, selected, select } = useCalendarMonth(KEYS.ziweiCalendar)
   const who = useWho()
   const [lang] = useLang()
   const w = pick(ZIWEI_WORDS, lang)
-  const zc = ZW_CAL[lang]
-  const set = (p: Partial<typeof ym>) => {
-    setYm(p)
-    setSelected(undefined)
-  }
+  const words = W[lang]
   const ok = ym.year >= 1901 && ym.year <= 2099
   const c = who?.chart ?? null
   const days = useMemo(() => (ok && c ? flowMonth(c, ym.year, ym.month) : []), [ym, ok, c])
-  const first = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
-  const sel = selected ? days[selected - 1] : undefined
+  const sel = days.find((d) => isoOf(d.date) === selected)
 
   return (
     <div className="calendar zw-cal">
       <h2>{pick(W).calendarTitle}</h2>
-      <MonthStep year={ym.year} month={ym.month} onChange={set} />
-      <div className="controls">
-        <label>
-          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {pick(W).month}
-          <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
-            {monthsOf(lang).map((m, k) => (
-              <option key={m} value={k + 1}>{m}</option>
-            ))}
-          </select>
-        </label>
-      </div>
+      <MonthControls {...ym} onChange={setMonth} />
       {!ok && <p className="error">{pick(W).yearRange}</p>}
       {!c && (
         <p className="error">
@@ -85,29 +54,31 @@ export default function ZiweiCalendar({ day: hook }: { day?: CalendarDayHook }) 
             : `For ${who.name}${who.isMe ? '' : ' (the person on the reading page; mark someone as "me" to fix the calendar to them)'}. Each day falls in one palace of the chart (流日), counted from the month's palace (流月). The day's heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day's palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day's palace. This is a simple guide built on the classical method.`}
         </p>
       )}
-      <div className="grid">
-        {(lang === 'th' ? WEEK_TH : WEEK).map((w) => (
-          <div key={w} className="wd">{w}</div>
-        ))}
-        {Array.from({ length: first }, (_, k) => <div key={`x${k}`} />)}
-        {c &&
-          days.map((d) => {
-            const isToday = `${d.date.year}-${d.date.month}-${d.date.day}` === todayKey
-            const monthStart = d.lunar.day === 1
-            return (
-              <button key={d.date.day} className={`day feel-${d.feel === 'good' ? 'good' : d.feel === 'caution' ? 'bad' : 'neutral'}${isToday ? ' today' : ''}${selected === d.date.day ? ' selected' : ''}${hook?.mark?.(isoOf(d.date)) ? ` ${hook.mark(isoOf(d.date))}` : ''}`} onClick={() => { setSelected(d.date.day); hook?.onPick(isoOf(d.date)) }}>
-                <span className="date">{d.date.day}</span>
-                {d.feel !== 'neutral' && <span className={`plain-word ${d.feel === 'good' ? 'good' : 'bad'}`}>{d.feel === 'good' ? zc.feel.good : zc.feel.caution}</span>}
-                <span className="zw-day-palace plain-word" title={c.palaces[d.dayPos].name}>{w.palace[c.palaces[d.dayPos].name].en}</span>
-                <span className="zw-day-gz cal-term" title={monthStart ? zc.newMonth : undefined}>
-                  {c.palaces[d.dayPos].name} {d.dayStem}
+      <MonthGrid
+        days={days}
+        iso={(d) => isoOf(d.date)}
+        selected={selected}
+        onSelect={select}
+        hook={hook}
+        cell={(d) => {
+          const palace = c!.palaces[d.dayPos].name
+          const monthStart = d.lunar.day === 1
+          return {
+            classes: [`feel-${d.feel === 'caution' ? 'bad' : d.feel}`],
+            children: (
+              <>
+                {d.feel !== 'neutral' && <span className={`plain-word ${d.feel === 'good' ? 'good' : 'bad'}`}>{words.feel[d.feel]}</span>}
+                <span className="zw-day-palace plain-word" title={palace}>{w.palace[palace].en}</span>
+                <span className="zw-day-gz cal-term" title={monthStart ? words.newMonth : undefined}>
+                  {palace} {d.dayStem}
                   {d.dayBranch}
                   {monthStart && <span className="zw-newmonth"> 初一</span>}
                 </span>
-              </button>
-            )
-          })}
-      </div>
+              </>
+            ),
+          }
+        }}
+      />
       {c && (
         <p className="small">
           <span className="zw-key good">{pick(W).goodDay}</span> <span className="zw-key bad">{pick(W).takeCare}</span> ·{' '}
@@ -123,26 +94,25 @@ export default function ZiweiCalendar({ day: hook }: { day?: CalendarDayHook }) 
 export function DayDetail({ d, c, lang }: { d: FlowDay; c: ZiweiChart; lang: Lang }) {
   const per = periodFor(c, d.lunar.year)
   const w = pick(ZIWEI_WORDS, lang)
-  const zc = ZW_CAL[lang]
-  const months = monthsOf(lang)
+  const words = W[lang]
   const dayPalace = c.palaces[d.dayPos].name
   const th = lang === 'th'
-  const feel = d.feel === 'good' ? zc.feel.good : d.feel === 'caution' ? zc.feel.caution : zc.feel.neutral
+  const feel = words.feel[d.feel]
   const name = th
     ? (pos: number) => `${c.palaces[pos].name} ตำหนัก${w.palace[c.palaces[pos].name].en} (${c.palaces[pos].branch})`
     : (pos: number) => `${c.palaces[pos].name} ${w.palace[c.palaces[pos].name].en} palace (${c.palaces[pos].branch})`
   return (
     <section className="detail">
       <h3>
-        {d.date.day} {months[d.date.month - 1]} {yearIn(d.date.year, lang)}
+        {d.date.day} {monthYear(d.date.year, d.date.month, lang)}
       </h3>
       <p className={d.feel === 'good' ? 'good-text' : d.feel === 'caution' ? 'bad-text' : ''}>
-        <b>{th ? feel : `${feel}.`}</b> {zc.focus(w.palace[dayPalace].theme)}
+        <b>{th ? feel : `${feel}.`}</b> {words.focus(w.palace[dayPalace].theme)}
       </p>
       <p className="small">
-        {zc.why} {d.why.length ? (th ? thaiList(d.why.map(w.dayReason)) : `${d.why.map(w.dayReason).join('; ')}.`) : th ? 'ไม่มีทั้งลาภและอุปสรรคที่ตำหนักของวัน' : 'neither gain nor obstacle touches the day\'s palace.'}
+        {words.why} {d.why.length ? (th ? thaiList(d.why.map(w.dayReason)) : `${d.why.map(w.dayReason).join('; ')}.`) : th ? 'ไม่มีทั้งลาภและอุปสรรคที่ตำหนักของวัน' : 'neither gain nor obstacle touches the day\'s palace.'}
       </p>
-      <Tech art={zc.art}>
+      <Tech art={words.art}>
         {th ? (
           <>
             <p>
@@ -180,7 +150,7 @@ export function DayDetail({ d, c, lang }: { d: FlowDay; c: ZiweiChart; lang: Lan
             </p>
           </>
         )}
-        <DayBoard d={d} c={c} decade={per.decade?.pos} title={`${d.date.day} ${months[d.date.month - 1]}`} />
+        <DayBoard d={d} c={c} decade={per.decade?.pos} title={`${d.date.day} ${(th ? MONTHS_TH : MONTHS_EN)[d.date.month - 1]}`} />
       </Tech>
     </section>
   )

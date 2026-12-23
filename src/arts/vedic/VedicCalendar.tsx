@@ -1,8 +1,7 @@
 import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
-import { todayIso } from '../../core/time/index.ts'
-import { KEYS, read, useMonthState, write } from '../../core/store/index.ts'
-import NumberInput from '../../shared/NumberInput.tsx'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
+import { useCalendarMonth } from '../../calendar/useCalendarMonth.ts'
+import { KEYS, read, write } from '../../core/store/index.ts'
 import { personLabel } from '../../people/people.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { BANGKOK, LUNAR_MONTHS, panchangMonth, personalMark, personalParts, type PanchangDay } from './panchang.ts'
@@ -10,7 +9,6 @@ import { vedicFromChart } from './reading.ts'
 import { LUNAR_MONTH_TH, SPECIAL_NAME_TH, tithiNameTh } from './texts.th.ts'
 import { NAKSHATRA_TH } from 'suriyayatra'
 import { useLang, getLang, pick } from '../../i18n/lang.ts'
-import { yearIn, MONTHS_EN, MONTHS_TH, SHORT_DAYS_EN } from '../../i18n/dates.ts'
 import { DayDetail } from './DayDetail.tsx'
 import { VD_CAL } from './plainCalendar.ts'
 import { MonthSpecials } from './SpecialDays.tsx'
@@ -22,11 +20,8 @@ import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
 import { placeNameIn } from '../../chart/engine/places.ts'
 import { CAL_WORDS } from '../../calendar/plainDay.ts'
 import { NAKSHATRAS, tithiName } from './vedic.ts'
-import '../../calendar/calendar.css'
 import './vedic.css'
 import type { CalendarDayHook } from '../types.ts'
-
-const WEEK_TH = ['อา', 'จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส']
 
 function useMe() {
   const who = usePerson()
@@ -40,22 +35,15 @@ function useMe() {
 }
 
 export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) {
-  const [ym, setYm] = useMonthState(KEYS.vedicCalendar)
+  const { ym, setMonth, selected, select } = useCalendarMonth(KEYS.vedicCalendar)
   const [usePersonPlace, setUsePersonPlace] = useState(() => read(KEYS.vedicCalendarPlace) !== 'bangkok')
-  const [selected, setSelected] = useState<string>()
   const me = useMe()
-  const set = (p: Partial<typeof ym>) => {
-    setYm(p)
-    setSelected(undefined)
-  }
   const home = useHomeTown()
   const place = home?.on ? home : usePersonPlace && me?.place ? me.place : BANGKOK
   const ok = ym.year >= 1800 && ym.year <= 2200 && Math.abs(place.latitude) < 64
   const days = useMemo(() => (ok ? panchangMonth(ym.year, ym.month, place) : []), [ym, ok, place])
   const grades = useMemo(() => monthGrades(days, place), [days, place])
-  const [today] = useState(() => todayIso())
   const sel = days.find((d) => d.iso === selected)
-  const first = days[0]?.weekday ?? 0
   const [lang] = useLang()
   const th = lang === 'th'
   const vc = VD_CAL[lang]
@@ -64,19 +52,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
   return (
     <div className="calendar vd-cal">
       <h2>{pick(VD_CAL).hinduCalendarPanchang}</h2>
-      <MonthStep year={ym.year} month={ym.month} onChange={set} />
-      <div className="controls">
-        <label>
-          {pick(VD_CAL).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {pick(VD_CAL).month}
-          <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
-            {MONTHS_EN.map((m, k) => (
-              <option key={m} value={k + 1}>{th ? MONTHS_TH[k] : m}</option>
-            ))}
-          </select>
-        </label>
+      <MonthControls {...ym} onChange={setMonth}>
         <PlaceChoice
           label={pick(VD_CAL).place}
           value={usePersonPlace && me?.place ? 'person' : 'bangkok'}
@@ -89,7 +65,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
             { value: 'bangkok', text: pick(VD_CAL).bangkok },
           ]}
         />
-      </div>
+      </MonthControls>
       {!ok && <p className="error">{pick(VD_CAL).yearRange}</p>}
       <p className="small muted">
         {th
@@ -97,7 +73,6 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
           : `Times are for ${place.name} (${place.timeZone}). Each Indian day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar month${months.length > 1 ? 's' : ''} (amanta, new moon to new moon): ${months.join(', ')}.`}
       </p>
       <div className="vd-legend">
-        <span><i className="vd-key today" /> {pick(VD_CAL).today}</span>
         <span><i className="vd-key gen-good" /> {pick(VD_CAL).generallyGoodForNew}</span>
         <span><i className="vd-key gen-bad" /> {pick(VD_CAL).avoidNewStartsEmpty}</span>
         {me && (
@@ -109,34 +84,34 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
         <span><b className="vd-mark holy">{pick(VD_CAL).ekadashi}</b> {pick(VD_CAL).fastingDayAndOther}</span>
         <span><b className="vd-mark gold">{SPECIAL_DAYS[lang].cell}</b> {SPECIAL_DAYS[lang].legend}</span>
       </div>
-      <div className="grid">
-        {(th ? WEEK_TH : SHORT_DAYS_EN).map((w) => (
-          <div key={w} className="wd">{w}</div>
-        ))}
-        {Array.from({ length: first }, (_, k) => <div key={`x${k}`} />)}
-        {days.map((d) => {
+      <MonthGrid
+        days={days}
+        iso={(d) => d.iso}
+        selected={selected}
+        onSelect={select}
+        hook={hook}
+        weekday={(name) => name.replace('.', '')}
+        cell={(d) => {
           const pd = me ? personalMark(personalParts(me.nak, me.moonSign, d), d) : null
           const t = d.tithis[0].index
           const general = generalOf(grades.get(d.iso))
-          return (
-            <button
-              key={d.iso}
-              className={`day ${d.iso === today ? 'today' : ''} ${d.iso === selected ? 'selected' : ''} feel-${pd?.feel ?? 'neutral'} ${general === 'good' ? 'v-favourable' : general === 'avoid' ? 'v-challenging' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`}
-              onClick={() => { setSelected(d.iso); hook?.onPick(d.iso) }}
-            >
-              <span className="date">{d.date.day}</span>
-              {general !== 'neutral' && <span className={`plain-word ${general === 'good' ? 'good' : 'bad'}`}>{general === 'good' ? vc.cell.good : vc.cell.avoid}</span>}
-              {pd && pd.feel !== 'neutral' && !pd.eighth && <span className={`plain-word ${pd.feel}`}>{pd.feel === 'good' ? CAL_WORDS[lang].cellYou.good : CAL_WORDS[lang].cellYou.bad}</span>}
-              {d.special.map((s) => (
-                <span key={s} className="vd-mark holy">{th ? SPECIAL_NAME_TH[s] : s}</span>
-              ))}
-              {goldDay(d) && <span className="vd-mark gold">{SPECIAL_DAYS[lang].cell}</span>}
-              {pd?.eighth && <span className="vd-mark bad" title={pick(VD_CAL).moon8thChandrashtama}>{vc.cell.moon8}</span>}
-              <span className="vd-tithi" title={th ? `${tithiNameTh(t)} · ${NAKSHATRA_TH[d.nakshatras[0].index]}` : `${tithiName(t)} · ${NAKSHATRAS[d.nakshatras[0].index]}`}>{vc.lunarShort(t <= 15, ((t - 1) % 15) + 1)}</span>
-            </button>
-          )
-        })}
-      </div>
+          return {
+            classes: [`feel-${pd?.feel ?? 'neutral'}`, general === 'good' ? 'v-favourable' : general === 'avoid' && 'v-challenging'],
+            children: (
+              <>
+                {general !== 'neutral' && <span className={`plain-word ${general === 'good' ? 'good' : 'bad'}`}>{vc.cell[general]}</span>}
+                {pd && pd.feel !== 'neutral' && !pd.eighth && <span className={`plain-word ${pd.feel}`}>{CAL_WORDS[lang].cellYou[pd.feel]}</span>}
+                {d.special.map((s) => (
+                  <span key={s} className="vd-mark holy">{th ? SPECIAL_NAME_TH[s] : s}</span>
+                ))}
+                {goldDay(d) && <span className="vd-mark gold">{SPECIAL_DAYS[lang].cell}</span>}
+                {pd?.eighth && <span className="vd-mark bad" title={pick(VD_CAL).moon8thChandrashtama}>{vc.cell.moon8}</span>}
+                <span className="vd-tithi" title={th ? `${tithiNameTh(t)} · ${NAKSHATRA_TH[d.nakshatras[0].index]}` : `${tithiName(t)} · ${NAKSHATRAS[d.nakshatras[0].index]}`}>{vc.lunarShort(t <= 15, ((t - 1) % 15) + 1)}</span>
+              </>
+            ),
+          }
+        }}
+      />
       {sel && <DayDetail d={sel} place={place} me={me} grade={grades.get(sel.iso)} lang={lang} />}
       {sel && hook?.panel(sel.iso)}
       {ok && <MonthSpecials days={days} tz={place.timeZone} lang={lang} />}

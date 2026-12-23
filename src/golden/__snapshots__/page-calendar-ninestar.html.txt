@@ -71,41 +71,41 @@
 </div>
 <div>
 </div>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">1</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">2</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-neutral ">
+<button class="day rok-butsumetsu feel-neutral">
 <span class="date">3</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="ns-mark bad" title="No building 三隣亡">No build</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-neutral ">
+<button class="day rok-taian feel-neutral">
 <span class="date">4</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">5</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">6</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
@@ -113,64 +113,64 @@
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-bad ">
+<button class="day feel-bad">
 <span class="date">7</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="cal-term" title="九紫火星 (Nine Purple Fire)">
 <span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">8</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="八白土星 (Eight White Earth)">
 <span style="color:#a06a1c">八白</span> <!-- -->先負</span>
 </button>
-<button class="day rok-taian feel-good ">
+<button class="day rok-taian feel-good">
 <span class="date">9</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="Money, arts 巳の日">Arts</span>
 <span class="cal-term" title="七赤金星 (Seven Red Metal)">
 <span style="color:#c0352b">七赤</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">10</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">11</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">12</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">13</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-good ">
+<button class="day rok-butsumetsu feel-good">
 <span class="date">14</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-neutral ">
+<button class="day rok-taian feel-neutral today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">16</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="ns-mark good" title="Best day 天赦日">Best day</span>
@@ -179,13 +179,13 @@
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">17</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">18</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="ns-mark bad" title="No building 三隣亡">No build</span>
@@ -193,19 +193,19 @@
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">19</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-good ">
+<button class="day rok-butsumetsu feel-good">
 <span class="date">20</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-good ">
+<button class="day rok-taian feel-good">
 <span class="date">21</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
@@ -213,58 +213,58 @@
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">22</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="cal-term" title="七赤金星 (Seven Red Metal)">
 <span style="color:#c0352b">七赤</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">23</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="cal-term" title="八白土星 (Eight White Earth)">
 <span style="color:#a06a1c">八白</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-bad ">
+<button class="day feel-bad">
 <span class="date">24</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="cal-term" title="九紫火星 (Nine Purple Fire)">
 <span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">25</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-good ">
+<button class="day rok-butsumetsu feel-good">
 <span class="date">26</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-neutral ">
+<button class="day rok-taian feel-neutral">
 <span class="date">27</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">28</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">29</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">30</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="ns-mark bad" title="No building 三隣亡">No build</span>
@@ -272,13 +272,16 @@
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">31</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="七赤金星 (Seven Red Metal)">
 <span style="color:#c0352b">七赤</span> <!-- -->先負</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section>
 <h3>Your directions this month</h3>
 <div class="ns-month">
@@ -466,41 +469,41 @@
 </div>
 <div>
 </div>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">1</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">2</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-neutral ">
+<button class="day rok-butsumetsu feel-neutral">
 <span class="date">3</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="ns-mark bad" title="No building 三隣亡">No build</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-neutral ">
+<button class="day rok-taian feel-neutral">
 <span class="date">4</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">5</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">6</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
@@ -508,64 +511,64 @@
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-bad ">
+<button class="day feel-bad">
 <span class="date">7</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="cal-term" title="九紫火星 (Nine Purple Fire)">
 <span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">8</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="八白土星 (Eight White Earth)">
 <span style="color:#a06a1c">八白</span> <!-- -->先負</span>
 </button>
-<button class="day rok-taian feel-good ">
+<button class="day rok-taian feel-good">
 <span class="date">9</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="Money, arts 巳の日">Arts</span>
 <span class="cal-term" title="七赤金星 (Seven Red Metal)">
 <span style="color:#c0352b">七赤</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">10</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">11</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">12</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">13</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-good ">
+<button class="day rok-butsumetsu feel-good">
 <span class="date">14</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-neutral ">
+<button class="day rok-taian feel-neutral today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">16</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="ns-mark good" title="Best day 天赦日">Best day</span>
@@ -574,13 +577,13 @@
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">17</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">18</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="ns-mark bad" title="No building 三隣亡">No build</span>
@@ -588,19 +591,19 @@
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">19</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-good ">
+<button class="day rok-butsumetsu feel-good">
 <span class="date">20</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-good ">
+<button class="day rok-taian feel-good">
 <span class="date">21</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
@@ -608,58 +611,58 @@
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">22</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="cal-term" title="七赤金星 (Seven Red Metal)">
 <span style="color:#c0352b">七赤</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">23</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="cal-term" title="八白土星 (Eight White Earth)">
 <span style="color:#a06a1c">八白</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-bad ">
+<button class="day feel-bad">
 <span class="date">24</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="cal-term" title="九紫火星 (Nine Purple Fire)">
 <span style="color:#6b3fa0">九紫</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">25</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="一白水星 (One White Water)">
 <span style="color:#8a9bb0">一白</span> <!-- -->先負</span>
 </button>
-<button class="day rok-butsumetsu feel-good ">
+<button class="day rok-butsumetsu feel-good">
 <span class="date">26</span>
 <span class="plain-word bad" title="仏滅">Least lucky</span>
 <span class="cal-term" title="二黒土星 (Two Black Earth)">
 <span style="color:#3a332c">二黒</span> <!-- -->仏滅</span>
 </button>
-<button class="day rok-taian feel-neutral ">
+<button class="day rok-taian feel-neutral">
 <span class="date">27</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
 </button>
-<button class="day  feel-neutral ">
+<button class="day feel-neutral">
 <span class="date">28</span>
 <span class="plain-word bad" title="赤口">Only noon is good</span>
 <span class="ns-mark good" title="Things grow 一粒万倍日">Grow</span>
 <span class="cal-term" title="四緑木星 (Four Green Wood)">
 <span style="color:#2f7a4f">四緑</span> <!-- -->赤口</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">29</span>
 <span class="plain-word " title="先勝">Act early</span>
 <span class="ns-mark bad" title="Plans fail 不成就日">No start</span>
 <span class="cal-term" title="五黄土星 (Five Yellow Earth)">
 <span style="color:#c49a1c">五黄</span> <!-- -->先勝</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">30</span>
 <span class="plain-word " title="友引">Good for parties</span>
 <span class="ns-mark bad" title="No building 三隣亡">No build</span>
@@ -667,13 +670,16 @@
 <span class="cal-term" title="六白金星 (Six White Metal)">
 <span style="color:#7d7f86">六白</span> <!-- -->友引</span>
 </button>
-<button class="day  feel-good ">
+<button class="day feel-good">
 <span class="date">31</span>
 <span class="plain-word " title="先負">Best after noon</span>
 <span class="cal-term" title="七赤金星 (Seven Red Metal)">
 <span style="color:#c0352b">七赤</span> <!-- -->先負</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section>
 <h3>Your directions this month</h3>
 <div class="ns-month">

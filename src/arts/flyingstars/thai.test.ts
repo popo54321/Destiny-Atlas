@@ -26,7 +26,6 @@ describe('Flying Stars in Thai', () => {
       }
     }
     expect(TH.animal).toHaveLength(12)
-    expect(TH.monthName).toHaveLength(12)
     expect(TH.plainNotes).toHaveLength(EN.plainNotes.length)
   })
 

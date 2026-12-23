@@ -69,7 +69,6 @@ export interface FlyingStarsWords {
   plainNotes: string[]
   /** The twelve animals, from the Rat. */
   animal: string[]
-  monthName: string[]
   /** Start of solar month i (0 = the 寅 month), short: "4 Feb". */
   solarStart: (i: number) => string
   group: Record<Group, string>

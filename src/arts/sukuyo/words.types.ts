@@ -66,8 +66,6 @@ export interface SukuyoWords {
     help: string
     helpFor: (name: string) => string
     noPerson: string
-    year: string
-    month: string
     range: string
     station: string
     goodFor: string

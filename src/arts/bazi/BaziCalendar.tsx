@@ -1,8 +1,7 @@
 import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
-import { MONTHS_TH, SHORT_MONTHS_TH, yearIn } from '../../i18n/dates.ts'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
+import { MONTHS_EN, MONTHS_TH, SHORT_MONTHS_EN, SHORT_MONTHS_TH } from '../../i18n/dates.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
-import '../../calendar/calendar.css'
 import {
   MAX_YEAR,
   MIN_YEAR,
@@ -26,7 +25,7 @@ import type { Personal } from './rateDay.ts'
 import { DayDetail } from './DayPage.tsx'
 import { tr, useLang, type Lang, pick } from '../../i18n/lang.ts'
 import { TH as BAZI_TH } from './words.th.ts'
-import { SOLAR_TERM_TH, WEEKDAY_TH } from '../../calendar/words.th.ts'
+import { SOLAR_TERM_TH } from '../../calendar/words.th.ts'
 import { copyText, download } from '../../core/text/index.ts'
 import { KEYS, readJson, savedMonth, writeJson } from '../../core/store/index.ts'
 import { CAL_WORDS, officerTone, officerWord } from '../../calendar/plainDay.ts'
@@ -35,9 +34,6 @@ import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
 import type { CalendarDayHook } from '../types.ts'
 import { BAZI_CALENDAR_WORDS as W } from './calendarWords.ts'
 import { BAZI_VIEW_WORDS } from './viewWords.ts'
-
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 
 function loadSettings(): Settings {
   const d = defaultSettings()
@@ -63,7 +59,8 @@ function parseChartText(text: string, lang: Lang): { chart?: NatalChart; error?:
 
 const el = (s: Stem) => `el-${stemElement(s).toLowerCase()}`
 
-function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: CalendarDay; chart?: NatalChart; personal?: Personal; selected: boolean; onSelect: () => void; lang: Lang; mark?: string }) {
+/** A day's square: the almanac's word, the person's own, and the pillar and lunar date as a small note. */
+function dayCell(d: CalendarDay, lang: Lang, chart?: NatalChart, personal?: Personal) {
   const i = chart ? interact(d.day, chart) : undefined
   const v: Verdict | undefined = personal ? personDay(d.day, personal).verdict : undefined
   const tension = i?.relations.some((r) => r.tone === 'tension')
@@ -73,26 +70,29 @@ function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: Ca
   // Month.day in numbers (11.23), as on the month grid; the Chinese is in the tooltip and the day's details.
   const lunar = `${d.lunar.leap ? `${pick(W, lang).leapShort} ` : ''}${chineseMonth(d.lunar.month)}.${chineseDay(d.lunar.day)}`
   const lunarZh = `${d.lunar.leap ? '闰' : ''}${d.lunar.month}月${d.lunar.day}`
-  return (
-    <button className={`day ${selected ? 'selected' : ''} ${v ? `v-${v}` : ''}${mark ? ` ${mark}` : ''}`} onClick={onSelect} title={v ? pick(W, lang).forYou(v, BAZI_TH.verdict[v]) : undefined}>
-      <span className="date">{Number(d.date.slice(8))}</span>
-      <span className={`plain-word ${tone ?? ''}`} title={`建除 ${d.officer}`}>{officerWord(d.officer, lang)}</span>
-      {v && v !== 'mixed' && <span className={`plain-word ${v === 'favourable' ? 'good' : 'bad'}`}>{v === 'favourable' ? you.good : you.bad}</span>}
-      {d.terms.map((t) => (
-        <span key={t.zh} className={`term ${t.kind}`} title={t.zh}>{lang === 'th' ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en}</span>
-      ))}
-      {i && (
-        <span className="marks">
-          <span className="plain-word" title={`十神 ${i.stemTenGod}`}>{PLAIN_LUCK[lang].godShort[i.stemTenGod]}</span>
-          {harmony && <span className="dot harmony" title={pick(W, lang).harmony} />}
-          {tension && <span className="dot tension" title={pick(W, lang).tension} />}
+  return {
+    classes: [v && `v-${v}`],
+    title: v ? pick(W, lang).forYou(v, BAZI_TH.verdict[v]) : undefined,
+    children: (
+      <>
+        <span className={`plain-word ${tone ?? ''}`} title={`建除 ${d.officer}`}>{officerWord(d.officer, lang)}</span>
+        {v && v !== 'mixed' && <span className={`plain-word ${v === 'favourable' ? 'good' : 'bad'}`}>{v === 'favourable' ? you.good : you.bad}</span>}
+        {d.terms.map((t) => (
+          <span key={t.zh} className={`term ${t.kind}`} title={t.zh}>{lang === 'th' ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en}</span>
+        ))}
+        {i && (
+          <span className="marks">
+            <span className="plain-word" title={`十神 ${i.stemTenGod}`}>{PLAIN_LUCK[lang].godShort[i.stemTenGod]}</span>
+            {harmony && <span className="dot harmony" title={pick(W, lang).harmony} />}
+            {tension && <span className="dot tension" title={pick(W, lang).tension} />}
+          </span>
+        )}
+        <span className="cal-term" title={pick(W, lang).lunarDayDayPillar(lunarZh, pillarText(d.day))}>
+          {lunar} <span className={el(d.day.stem)}>{pillarText(d.day)}</span>
         </span>
-      )}
-      <span className="cal-term" title={pick(W, lang).lunarDayDayPillar(lunarZh, pillarText(d.day))}>
-        {lunar} <span className={el(d.day.stem)}>{pillarText(d.day)}</span>
-      </span>
-    </button>
-  )
+      </>
+    ),
+  }
 }
 
 export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
@@ -103,7 +103,6 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
   const [resetNote, setResetNote] = useState('')
   const [lang] = useLang()
   const th = lang === 'th'
-  const monthName = (k: number) => (th ? MONTHS_TH[k] : MONTHS[k])
   const update = (patch: Partial<Settings>) => {
     const next = { ...s, ...patch }
     setS(next)
@@ -138,7 +137,6 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
   const yearOk = Number.isInteger(s.year) && s.year >= MIN_YEAR && s.year <= MAX_YEAR
   const days = useMemo(() => (yearOk ? getCalendar(s.year, { utcOffset: s.utcOffset, month: s.month }) : []), [s.year, s.month, s.utcOffset, yearOk])
   const terms = useMemo(() => (yearOk ? getSolarTerms(s.year, s.utcOffset) : []), [s.year, s.utcOffset, yearOk])
-  const lead = days.length ? WEEK.indexOf(days[0].weekday) : 0
   const sel = days.find((d) => d.date === selected)
 
   const exportInput = (whole: boolean) => {
@@ -153,26 +151,14 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
       return setNote(pick(BAZI_VIEW_WORDS, lang).copyFailed)
     }
     setNote(
-      pick(W, lang).copiedAsMarkdownPaste(whole ? 'the whole year' : MONTHS[s.month - 1], whole ? 'ทั้งปี' : `เดือน${MONTHS_TH[s.month - 1]}`),
+      pick(W, lang).copiedAsMarkdownPaste(whole ? 'the whole year' : MONTHS_EN[s.month - 1], whole ? 'ทั้งปี' : `เดือน${MONTHS_TH[s.month - 1]}`),
     )
   }
 
   return (
     <div className="calendar">
       <h2>{pick(W, lang).baziCalendar}</h2>
-      <MonthStep year={s.year} month={s.month} onChange={(ym) => update(ym)} />
-      <div className="controls">
-        <label>
-          {pick(W, lang).year} <NumberInput value={yearIn(s.year, lang)} min={yearIn(MIN_YEAR, lang)} max={yearIn(MAX_YEAR, lang)} size={6} onValue={(y) => update({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {pick(W, lang).month}
-          <select value={s.month} onChange={(e) => update({ month: Number(e.target.value) })}>
-            {MONTHS.map((m, k) => (
-              <option key={m} value={k + 1}>{monthName(k)}</option>
-            ))}
-          </select>
-        </label>
+      <MonthControls year={s.year} month={s.month} onChange={update} min={MIN_YEAR} max={MAX_YEAR}>
         <label>
           {pick(W, lang).timeZoneUtcHours} <NumberInput value={s.utcOffset} min={-12} max={14} step={0.5} size={5} onValue={(utcOffset) => update({ utcOffset })} />
         </label>
@@ -189,7 +175,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
         >
           {pick(W, lang).resetToDefaults}
         </button>
-      </div>
+      </MonthControls>
       <p id="cal-reset-help" className="small muted cal-reset-help">
         {tr(
           {
@@ -224,15 +210,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
         </p>
       )}
 
-      <div className="grid">
-        {WEEK.map((w) => (
-          <div key={w} className="wd">{th ? WEEKDAY_TH[w] : w}</div>
-        ))}
-        {Array.from({ length: lead }, (_, k) => <div key={`x${k}`} />)}
-        {days.map((d) => (
-          <DayCell key={d.date} d={d} chart={chart} personal={personal} selected={d.date === selected} onSelect={() => { setSelected(d.date); hook?.onPick(d.date); }} lang={lang} mark={hook?.mark?.(d.date)} />
-        ))}
-      </div>
+      <MonthGrid days={days} iso={(d) => d.date} selected={selected} onSelect={setSelected} hook={hook} cell={(d) => dayCell(d, lang, chart, personal)} />
       {sel && <DayDetail d={sel} chart={chart} personal={personal} lang={lang} utcOffset={s.utcOffset} />}
       {sel && hook?.panel(sel.date)}
 
@@ -252,7 +230,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
                 <td>{t.zh}</td>
                 <td>{th ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en}</td>
                 <td>{t.kind === 'jie' ? pick(W, lang).startsMonth(t.monthBranch) : ''}</td>
-                <td>{`${String(t.at.day).padStart(2, '0')} ${th ? SHORT_MONTHS_TH[t.at.month - 1] : MONTHS[t.at.month - 1].slice(0, 3)} ${String(t.at.hour).padStart(2, '0')}:${String(t.at.minute).padStart(2, '0')}`}</td>
+                <td>{`${String(t.at.day).padStart(2, '0')} ${th ? SHORT_MONTHS_TH[t.at.month - 1] : SHORT_MONTHS_EN[t.at.month - 1]} ${String(t.at.hour).padStart(2, '0')}:${String(t.at.minute).padStart(2, '0')}`}</td>
               </tr>
             ))}
           </tbody>

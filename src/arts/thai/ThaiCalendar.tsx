@@ -1,8 +1,7 @@
 import { SIGN_TH } from '../../core/text/index.ts'
 import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
-import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { DAYS_TH, MONTHS_EN, MONTHS_TH, SHORT_DAYS_EN, SHORT_DAYS_TH, monthYear } from '../../i18n/dates.ts'
@@ -19,7 +18,6 @@ import { THAI_CAL } from './plainCalendar.ts'
 import { CAL_WORDS } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
 import { THAI_WATCH_USE } from '../../calendar/gooddays/hourUse.ts'
-import '../../calendar/calendar.css'
 import './thai.css'
 import type { CalendarDayHook } from '../types.ts'
 
@@ -58,17 +56,15 @@ function shortLunar(d: ThaiDay) {
 
 export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
   const [region] = useThaiRegion()
-  const [ym, setYm] = useMonthState(KEYS.thaiCalendar)
+  const [ym, setMonth] = useMonthState(KEYS.thaiCalendar)
+  // The tapped day stays open when the month turns back to it, so this isn't useCalendarMonth.
   const [selected, setSelected] = useState<string>()
   const me = useMe()
   const [lang] = useLang()
   const th = lang === 'th'
   const w = pick(THAI_WORDS, lang)
   const pc = THAI_CAL[lang]
-  const { MONTHS, WEEK, day, date } = names(lang)
-  const set = (p: Partial<typeof ym>) => {
-    setYm(p)
-  }
+  const { MONTHS, day, date } = names(lang)
   const ok = ym.year >= 1890 && ym.year <= 2235
   const days = useMemo(() => (ok ? thaiMonth(ym.year, ym.month) : []), [ym, ok])
   const sel = days.find((d) => d.iso === selected)
@@ -88,20 +84,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
   return (
     <div className="calendar">
       <h2>{pick(THAI_CAL).thaiCalendar}</h2>
-      <MonthStep year={ym.year} month={ym.month} onChange={set} />
-      <div className="controls">
-        <label>
-          {pick(THAI_CAL).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {pick(THAI_CAL).month}
-          <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
-            {MONTHS.map((m, k) => (
-              <option key={m} value={k + 1}>{m}</option>
-            ))}
-          </select>
-        </label>
-      </div>
+      <MonthControls {...ym} onChange={setMonth} />
       {!ok && <p className="error">{pick(THAI_CAL).theThaiCalendarHere}</p>}
       {kalayok.map(({ days: k, when }) => (
         <p key={when} className="small">
@@ -120,35 +103,38 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
             : `For ${me.name} (${w.weekday[me.planet].day}-born): a green edge marks your Fortune, Power and Support weekdays in ทักษา, a red edge your Misfortune weekday.`}
         </p>
       )}
-      <div className="grid">
-        {WEEK.map((w) => (
-          <div key={w} className="wd">{w}</div>
-        ))}
-        {Array.from({ length: days[0]?.weekday ?? 0 }, (_, k) => <div key={`x${k}`} />)}
-        {days.map((d) => {
+      <MonthGrid
+        days={days}
+        iso={(d) => d.iso}
+        selected={selected}
+        onSelect={setSelected}
+        hook={hook}
+        cell={(d) => {
           const sc = dayScore(d)
           const own = me ? taksaFeel(me.planet, d.planet).feel : 'neutral'
           // A day the whole calendar calls bad carries no green mark of its own.
           const feel = own === 'good' && (sc <= -2 || d.rules.bans.length) ? 'neutral' : own
           const nightCare = me && d.weekday === 3 && rahuNight(me.planet).place === 'กาลกิณี'
           const cellWord = d.rules.bans.length ? { tone: 'bad', text: pc.cell.noCeremony } : sc >= 1 ? { tone: 'good', text: pc.cell.good } : sc <= -2 ? { tone: 'bad', text: pc.cell.bad } : null
-          return (
-            <button key={d.iso} className={`day thai-day feel-${feel} ${sc >= 2 ? 'v-favourable' : sc <= -2 ? 'v-challenging' : ''} ${d.iso === selected ? 'selected' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`} onClick={() => { setSelected(d.iso); hook?.onPick(d.iso) }}>
-              <span className="date">{d.date.day}</span>
-              {cellWord && <span className={`plain-word ${cellWord.tone}`}>{cellWord.text}</span>}
-              {feel !== 'neutral' && <span className={`plain-word ${feel}`}>{feel === 'good' ? CAL_WORDS[lang].cellYou.good : CAL_WORDS[lang].cellYou.bad}</span>}
-              {nightCare && <span className="plain-word bad">{pc.cell.night}</span>}
-              {d.lunar.holyDay && <span className="term jie" title="วันพระ">{pc.cell.holy}</span>}
-              {region === 'isan' && isanDay(d.date) === 'chom' && <span className="cal-term">{pick(THAI_CAL).isanCell}</span>}
-              {region === 'chiangmai' && northernDay(d.date).free && <span className="cal-term">{pick(THAI_CAL).northCell}</span>}
-              {d.rules.kala.map((k) => (
-                <span key={k} className="cal-term" title={w.kala[k].text}>{th ? S.KALA_TH[k] : w.kala[k].en}</span>
-              ))}
-              <span className="lunar thai" title={th ? d.lunar.label : lunarEn(d.lunar)}>{th ? shortLunar(d) : pc.lunarShort(d.lunar.phase === 'waxing' ? 'waxing' : 'waning', d.lunar.day)}</span>
-            </button>
-          )
-        })}
-      </div>
+          return {
+            classes: ['thai-day', `feel-${feel}`, sc >= 2 ? 'v-favourable' : sc <= -2 && 'v-challenging'],
+            children: (
+              <>
+                {cellWord && <span className={`plain-word ${cellWord.tone}`}>{cellWord.text}</span>}
+                {feel !== 'neutral' && <span className={`plain-word ${feel}`}>{CAL_WORDS[lang].cellYou[feel]}</span>}
+                {nightCare && <span className="plain-word bad">{pc.cell.night}</span>}
+                {d.lunar.holyDay && <span className="term jie" title="วันพระ">{pc.cell.holy}</span>}
+                {region === 'isan' && isanDay(d.date) === 'chom' && <span className="cal-term">{pick(THAI_CAL).isanCell}</span>}
+                {region === 'chiangmai' && northernDay(d.date).free && <span className="cal-term">{pick(THAI_CAL).northCell}</span>}
+                {d.rules.kala.map((k) => (
+                  <span key={k} className="cal-term" title={w.kala[k].text}>{th ? S.KALA_TH[k] : w.kala[k].en}</span>
+                ))}
+                <span className="lunar thai" title={th ? d.lunar.label : lunarEn(d.lunar)}>{th ? shortLunar(d) : pc.lunarShort(d.lunar.phase === 'waxing' ? 'waxing' : 'waning', d.lunar.day)}</span>
+              </>
+            ),
+          }
+        }}
+      />
       {sel && <ThaiDayDetail d={sel} mePlanet={me?.planet} lang={lang} />}
       {sel && hook?.panel(sel.iso)}
       <section>

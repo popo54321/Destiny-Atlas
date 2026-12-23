@@ -128,7 +128,7 @@ const EN: SukuyoWords = {
     help: 'Each day has one of 27 moon stations, counted from the old Japanese calendar.',
     helpFor: (name) => `The word on each day is what it is for ${name}.`,
     noPerson: 'Add your birth date to see what each day is for you.',
-    year: 'Year', month: 'Month', range: 'Pick a year from 1901 to 2099.',
+    range: 'Pick a year from 1901 to 2099.',
     station: 'Station of the day',
     goodFor: 'Good for', notFor: 'Leave for another day', forYou: 'For you:',
     spell: 'Keep plans simple',

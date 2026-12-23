@@ -23,8 +23,6 @@
 .vd-antars li.current { font-weight: 700; color: var(--accent); }
 /* Calendar */
 .vd-cal .day .vd-tithi { font-size: 0.72rem; }
-.vd-cal .day.today { outline: 2px solid var(--gold); outline-offset: -2px; }
-.vd-cal .day.today.selected { outline-color: var(--accent); }
 .vd-cal .day.feel-good { border-left: 4px solid var(--wood); }
 .vd-cal .day.feel-bad { border-left: 4px solid var(--fire); }
 .vd-mark { display: inline-block; font-size: 0.65rem; padding: 0 0.25rem; border-radius: 3px; margin: 1px; }
@@ -38,7 +36,6 @@
 .vd-key.bad { border-left: 4px solid var(--fire); }
 .vd-key.gen-good { box-shadow: inset 0 -3px 0 var(--wood); }
 .vd-key.gen-bad { box-shadow: inset 0 -3px 0 var(--fire); }
-.vd-key.today { outline: 2px solid var(--gold); }
 /* The hours of the day (DayHours.tsx) */
 .vd-hours { margin: 0.6rem 0; }
 .vd-hours-say { margin: 0 0 0.4rem; }

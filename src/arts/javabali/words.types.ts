@@ -79,8 +79,6 @@ export interface JavaBaliWords {
   }
   calendar: {
     title: string
-    year: string
-    month: string
     range: string
     top: Record<Island, string>
     opening: { good: string; best: string; another: string; label: string; cell: string }

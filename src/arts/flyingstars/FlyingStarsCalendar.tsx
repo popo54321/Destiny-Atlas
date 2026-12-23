@@ -1,8 +1,7 @@
-import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
-import { yearIn } from '../../i18n/dates.ts'
-import { KEYS, useMonthState } from '../../core/store/index.ts'
-import NumberInput from '../../shared/NumberInput.tsx'
+import { useMemo } from 'react'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
+import { useCalendarMonth } from '../../calendar/useCalendarMonth.ts'
+import { KEYS } from '../../core/store/index.ts'
 import { activityWord } from '../../core/almanac/almanac.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { STARS, board, solarYearMonth } from '../../core/luoshu/index.ts'
@@ -18,14 +17,12 @@ import { FLYINGSTARS_WORDS, type FlyingStarsWords } from './words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { officerTone, officerWord } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
-import '../../calendar/calendar.css'
 import './flyingstars.css'
 import type { CalendarDayHook } from '../types.ts'
 import { isoOf } from '../../core/time/index.ts'
 import { FLYINGSTARS_CALENDAR_WORDS as W } from './calendarWords.ts'
 import { BRANCHES, yearPillar } from '../../core/ganzhi/index.ts'
 
-const WEEK: Record<Lang, string[]> = { en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], th: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'] }
 const ACTS: Activity[] = ['move', 'renovate', 'start']
 
 function useMe() {
@@ -54,17 +51,11 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
   const th = lang === 'th'
   const P = w.palace
   const where = (p: Palace) => (p === 'C' ? (th ? 'กลางบ้าน' : 'the centre') : th ? `ทิศ${P[p]}` : `the ${P[p]}`)
-  const [ym, setYm] = useMonthState(KEYS.flyingstarsCalendar)
-  const [selected, setSelected] = useState<number>()
-  const [today] = useState(() => new Date())
+  const { ym, setMonth, selected, select } = useCalendarMonth(KEYS.flyingstarsCalendar)
   const me = useMe()
-  const set = (p: Partial<typeof ym>) => {
-    setYm(p)
-    setSelected(undefined)
-  }
   const ok = ym.year >= 1901 && ym.year <= 2099
   const days = useMemo(() => (ok ? fsMonth(ym.year, ym.month, lang) : []), [ym, ok, lang])
-  const sel = selected ? days[selected - 1] : undefined
+  const sel = days.find((d) => isoOf(d.date) === selected)
   const periods = useMemo(() => {
     if (!ok) return []
     const a = solarYearMonth(Date.UTC(ym.year, ym.month - 1, 1, 6))
@@ -73,25 +64,11 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
     if (b.month !== a.month) ps.push({ y: yearOverlay(b.year), m: monthOverlay(b.year, b.month) })
     return ps
   }, [ym, ok])
-  const isToday = (d: FsDay) => d.date.year === today.getFullYear() && d.date.month === today.getMonth() + 1 && d.date.day === today.getDate()
 
   return (
     <div className="calendar fs-cal">
       <h2>{pick(W, lang).flyingStarCalendar} 玄空擇日 · 通勝</h2>
-      <MonthStep year={ym.year} month={ym.month} onChange={set} />
-      <div className="controls">
-        <label>
-          {pick(W, lang).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {pick(W, lang).month}
-          <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
-            {w.monthName.map((m, k) => (
-              <option key={m} value={k + 1}>{m}</option>
-            ))}
-          </select>
-        </label>
-      </div>
+      <MonthControls {...ym} onChange={setMonth} />
       {!ok && <p className="error">{pick(W, lang).yearRange}</p>}
       {th ? (
         <p className="small muted">
@@ -100,20 +77,20 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
         </p>
       ) : (
         <p className="small muted">
-          Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span className="fs-leg good">Move</span> moving house, <span className="fs-leg good">Build</span> renovation or breaking ground, <span className="fs-leg good">Start</span> opening a business or starting work. <span className="fs-leg bad">{pick(W, lang).avoid}</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid. Today has a dark border.
+          Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span className="fs-leg good">Move</span> moving house, <span className="fs-leg good">Build</span> renovation or breaking ground, <span className="fs-leg good">Start</span> opening a business or starting work. <span className="fs-leg bad">{pick(W, lang).avoid}</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.
           {me && <> A red corner marks days that clash {me.name ? `${me.name}'s` : 'your'} birth animal ({BRANCH_ANIMAL[BRANCHES.indexOf(me.yearBranch)]}): avoid big steps on those.</>}
         </p>
       )}
-      <div className="grid">
-        {WEEK[lang].map((d) => (
-          <div key={d} className="wd">{d}</div>
-        ))}
-        {Array.from({ length: days[0]?.weekday ?? 0 }, (_, k) => <div key={`x${k}`} />)}
-        {days.map((d) => {
-          const clash = me ? clashesPerson(d, me.yearBranch) : false
-          return (
-            <button key={d.date.day} className={`day fs-day${isToday(d) ? ' fs-today' : ''}${clash ? ' fs-clash' : ''}${selected === d.date.day ? ' selected' : ''}${d.officer === '破' ? ' fs-po' : ''}${hook?.mark?.(isoOf(d.date)) ? ` ${hook.mark(isoOf(d.date))}` : ''}`} onClick={() => { setSelected(d.date.day); hook?.onPick(isoOf(d.date)) }}>
-              <span className="date">{d.date.day}</span>
+      <MonthGrid
+        days={days}
+        iso={(d) => isoOf(d.date)}
+        selected={selected}
+        onSelect={select}
+        hook={hook}
+        cell={(d) => ({
+          classes: ['fs-day', me && clashesPerson(d, me.yearBranch) && 'fs-clash', d.officer === '破' && 'fs-po'],
+          children: (
+            <>
               <span className={`plain-word ${officerTone(d.officer) ?? ''}`} title={w.officer[d.officer]?.text}>{officerWord(d.officer, lang)}</span>
               <span className="fs-acts">
                 {avoidDay(d) ? (
@@ -127,10 +104,10 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
               <span className="cal-term" title={`${STAR_FS[d.star].zh} · 建除 ${w.officer[d.officer]?.zh ?? d.officer} · ${d.ganzhi}`}>
                 <span style={{ color: STARS[d.star].hex }}>{d.star}</span> {STAR_FS[d.star].zh.slice(0, 2)} {w.officer[d.officer]?.zh ?? d.officer}
               </span>
-            </button>
-          )
+            </>
+          ),
         })}
-      </div>
+      />
       {sel && <DayDetail d={sel} clash={me ? clashesPerson(sel, me.yearBranch) : false} w={w} lang={lang} />}
       {sel && hook?.panel(isoOf(sel.date))}
       {periods.length > 0 && (

@@ -14,8 +14,6 @@ export const TH: BaziCalendarWords = {
   defaultsRestored: 'กลับเป็นค่าเริ่มต้นแล้ว',
   copiedAsMarkdownPaste: (_x, x2) => `คัดลอก${x2}แล้ว เอาไปวางใน AI ได้เลย`,
   baziCalendar: 'ปฏิทินดวงจีน 萬年曆',
-  year: 'ปี',
-  month: 'เดือน',
   timeZoneUtcHours: 'เขตเวลา (UTC ± ชั่วโมง)',
   chartToCompareYear: 'ดวงที่ใช้เทียบ (ปี เดือน วัน ยาม)',
   useMyChart: 'ใช้ดวงของฉัน',

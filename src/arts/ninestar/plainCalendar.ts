@@ -1,7 +1,7 @@
 // Plain words for the Japanese calendar's day cells and day detail (ROADMAP 8e):
 // the six-day luck cycle (六曜) and the special days as a short everyday word, so a
 // cell reads without knowing the kanji. The kanji stay as small grey notes.
-import type { Lang, Tr } from '../../i18n/lang.ts'
+import type { Tr } from '../../i18n/lang.ts'
 import type { Choku, Mark, Rokuyo, Spell } from './almanac.ts'
 
 /** 六曜 as two or three words for a day cell. */
@@ -112,42 +112,3 @@ export const CHOKU_TH: Record<Choku, { en: string; text: string }> = {
   開: { en: 'เปิด', text: 'ดีกับงานแต่ง ขุดบ่อ และแต่งบ้าน แต่ไม่ดีกับงานศพ' },
   閉: { en: 'ปิด', text: 'ดีกับเก็บเงินและทำหลุมศพ แต่ไม่ดีกับเดินทางและแต่งบ้าน' },
 }
-export interface NineStarCalendarWords {
-  art: string
-  you: { good: string; bad: string; neutral: string }
-  dayStar: string
-  sixDay: string
-  building: string
-  leap: string
-  more: (n: number) => string
-}
-
-const EN: NineStarCalendarWords = {
-  art: 'Japanese calendar',
-  you: {
-    good: 'the day’s star supports yours, so things go smoothly for you.',
-    bad: 'the day’s star presses on yours: expect some friction and go gently.',
-    neutral: 'the day’s star neither helps nor hinders you much.',
-  },
-  dayStar: 'Day star',
-  sixDay: 'Six-day luck cycle',
-  building: 'In the old almanac',
-  leap: 'leap ',
-  more: (n) => `+${n} more`,
-}
-
-const TH: NineStarCalendarWords = {
-  art: 'ปฏิทินญี่ปุ่น',
-  you: {
-    good: 'ดาวประจำวันหนุนดาวของคุณ วันนี้ทำอะไรก็ราบรื่น',
-    bad: 'ดาวประจำวันกดดาวของคุณ อาจมีเรื่องขัดใจ ทำอะไรให้ใจเย็น',
-    neutral: 'ดาวประจำวันไม่ค่อยช่วยและไม่ค่อยขวางคุณ',
-  },
-  dayStar: 'ดาวประจำวัน',
-  sixDay: 'รอบโชคหกวัน',
-  building: 'ปฏิทินโบราณว่า',
-  leap: 'เดือนซ้ำ ',
-  more: (n) => `อีก ${n}`,
-}
-
-export const NS_CAL: Record<Lang, NineStarCalendarWords> = { en: EN, th: TH }

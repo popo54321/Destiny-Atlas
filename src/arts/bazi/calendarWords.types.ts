@@ -15,8 +15,6 @@ export interface BaziCalendarWords {
   defaultsRestored: string
   copiedAsMarkdownPaste: (x: string | number, x2: string | number) => string
   baziCalendar: string
-  year: string
-  month: string
   timeZoneUtcHours: string
   chartToCompareYear: string
   useMyChart: string

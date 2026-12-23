@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react'
-import MonthStep from '../../calendar/MonthStep.tsx'
+import { MonthControls, MonthGrid } from '../../calendar/MonthCalendar.tsx'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
-import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { POINT_GLYPH, SIGN_GLYPH, phaseAt, placePoint, BODIES, type Point } from '../../astro/ephemeris.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
@@ -14,7 +13,6 @@ import { retroPeriods, westernMonth, type WDay, type WEvent } from './westernDay
 import { WESTERN_WORDS, type Key } from './words.ts'
 import { WESTERN_CAL } from './plainCalendar.ts'
 import Tech from '../../calendar/Tech.tsx'
-import '../../calendar/calendar.css'
 import '../../chart/chart.css'
 import type { CalendarDayHook } from '../types.ts'
 
@@ -45,15 +43,13 @@ function eventText(e: WEvent, lang: Lang): string {
 }
 
 export default function WesternCalendar({ day: hook }: { day?: CalendarDayHook }) {
-  const [ym, setYm] = useMonthState(KEYS.westernCalendar)
+  const [ym, setMonth] = useMonthState(KEYS.westernCalendar)
+  // The tapped day stays open when the month turns back to it, so this isn't useCalendarMonth.
   const [selected, setSelected] = useState<string>()
   const me = useMe()
   const [lang] = useLang()
   const w = pick(WESTERN_WORDS, lang)
   const pc = WESTERN_CAL[lang]
-  const set = (p: Partial<typeof ym>) => {
-    setYm(p)
-  }
   const ok = ym.year >= 1700 && ym.year <= 2200
   const days = useMemo(() => (ok ? westernMonth(ym.year, ym.month) : []), [ym, ok])
   const retro = useMemo(() => (ok ? retroPeriods(ym.year) : []), [ym.year, ok])
@@ -64,20 +60,7 @@ export default function WesternCalendar({ day: hook }: { day?: CalendarDayHook }
   return (
     <div className="calendar">
       <h2>{pick(WESTERN_CAL).westernAstrologyCalendar}</h2>
-      <MonthStep year={ym.year} month={ym.month} onChange={set} />
-      <div className="controls">
-        <label>
-          {pick(WESTERN_CAL).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
-        </label>
-        <label>
-          {pick(WESTERN_CAL).month}
-          <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
-            {w.months.map((m, k) => (
-              <option key={m} value={k + 1}>{m}</option>
-            ))}
-          </select>
-        </label>
-      </div>
+      <MonthControls {...ym} onChange={setMonth} />
       {!ok && <p className="error">{pick(WESTERN_CAL).yearRange}</p>}
       <p className="small muted">
         {pick(WESTERN_CAL).timesHelp}
@@ -90,16 +73,16 @@ export default function WesternCalendar({ day: hook }: { day?: CalendarDayHook }
           </>
         )}
       </p>
-      <div className="grid">
-        {w.weekdays.map((d) => (
-          <div key={d} className="wd">{d}</div>
-        ))}
-        {Array.from({ length: days[0]?.date.getDay() ?? 0 }, (_, k) => <div key={`x${k}`} />)}
-        {days.map((d) => {
-          const mine = me && (d.moonSign === sunSign || d.moonSign === ascSign)
-          return (
-            <button key={d.iso} className={`day ${mine ? 'v-favourable' : ''} ${d.iso === selected ? 'selected' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`} onClick={() => { setSelected(d.iso); hook?.onPick(d.iso) }}>
-              <span className="date">{d.date.getDate()}</span>
+      <MonthGrid
+        days={days}
+        iso={(d) => d.iso}
+        selected={selected}
+        onSelect={setSelected}
+        hook={hook}
+        cell={(d) => ({
+          classes: [me && (d.moonSign === sunSign || d.moonSign === ascSign) && 'v-favourable'],
+          children: (
+            <>
               <span className="plain-word" title={pc.moodLine(pc.mood[d.moonSign].text)}>{pc.mood[d.moonSign].short}</span>
               {d.events
                 .filter((e) => e.kind !== 'ingress' || e.body !== 'Moon')
@@ -109,10 +92,10 @@ export default function WesternCalendar({ day: hook }: { day?: CalendarDayHook }
                   </span>
                 ))}
               <span className="cal-term" title={w.sign[d.moonSign]}>☽ {SIGN_GLYPH[d.moonSign]} {lang === 'th' ? w.sign[d.moonSign].replace('ราศี', '') : d.moonSign.slice(0, 3)}</span>
-            </button>
-          )
+            </>
+          ),
         })}
-      </div>
+      />
       {sel && <WesternDayDetail d={sel} me={me} lang={lang} />}
       {sel && hook?.panel(sel.iso)}
       <section>

@@ -52,7 +52,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid. Today has a dark border.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>
+<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>
 <div class="grid">
 <div class="wd">Sun</div>
 <div class="wd">Mon</div>
@@ -191,7 +191,7 @@
 <span class="cal-term" title="二黑巨門 · 建除 開 · 壬戌">
 <span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>
 </button>
-<button class="day fs-day fs-today">
+<button class="day fs-day today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
 <span class="fs-acts">
@@ -345,6 +345,9 @@
 <span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->平</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section>
 <h3>Where the bad stars sit this month</h3>
 <p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
@@ -756,7 +759,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid. Today has a dark border.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>
+<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>
 <div class="grid">
 <div class="wd">Sun</div>
 <div class="wd">Mon</div>
@@ -895,7 +898,7 @@
 <span class="cal-term" title="二黑巨門 · 建除 開 · 壬戌">
 <span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>
 </button>
-<button class="day fs-day fs-today">
+<button class="day fs-day today" aria-current="date">
 <span class="date">15</span>
 <span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
 <span class="fs-acts">
@@ -1049,6 +1052,9 @@
 <span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->平</span>
 </button>
 </div>
+<p class="small muted cal-today">
+<i>
+</i> <!-- -->Today</p>
 <section>
 <h3>Where the bad stars sit this month</h3>
 <p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>

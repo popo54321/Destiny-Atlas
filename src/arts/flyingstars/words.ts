@@ -60,7 +60,6 @@ export const EN: FlyingStarsWords = {
   pastFormation: (f, from, to) => `From ${from} to ${to} ${PLAIN_FORMATION_THEN[f] ?? 'this layout had its best years'}. Those years are over, so go by the room notes below, which are read for today.`,
   plainNotes: PLAIN_NOTES,
   animal: ANIMAL,
-  monthName: [...MONTHS_EN],
   solarStart,
   group: { East: 'East', West: 'West' },
   date: (d, m, y) => `${d} ${MONTHS_EN[m - 1]} ${y}`,

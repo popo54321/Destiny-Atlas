@@ -5,8 +5,6 @@ import { eraYear } from '../../i18n/years.ts'
 
 export const TH: FlyingstarsCalendarWords = {
   flyingStarCalendar: 'ปฏิทินดาวเหิน',
-  year: 'ปี',
-  month: 'เดือน',
   get yearRange() {
     return `ปฏิทินนี้ดูได้ตั้งแต่ปี ${eraYear(1901, 'th')} ถึง ${thaiYear(2099)}`
   },

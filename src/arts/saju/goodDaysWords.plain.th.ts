@@ -4,7 +4,7 @@
 import { withTerm } from '../../calendar/gooddays/term.ts'
 import { HOLIDAY_TH, OFFICER_TH } from './almanac.th.ts'
 import type { SajuGdWords } from './goodDaysWords.ts'
-import { EXTRA_HOLIDAY_TH } from './plainCalendar.ts'
+import { EXTRA_HOLIDAY_TH } from './calendarWords.ts'
 import { ANIMAL_LIST, SAJU_GD_TH, SON_DIR, ageDayText, ko } from './goodDaysWords.th.ts'
 import { hhmm } from '../../core/time/index.ts'
 

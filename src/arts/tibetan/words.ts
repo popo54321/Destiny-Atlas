@@ -3,7 +3,7 @@
 // ours. Three rules hold for every line here. Vitality is never "life" or anything that could run out, the
 // body is only energy and rest, and nothing foretells death, illness or a feeling. The harsh Tibetan names
 // (the light weekday, the quiet pair, the four other directions) are never shown or translated.
-import { DAYS_EN, SHORT_DAYS_EN } from '../../i18n/dates.ts'
+import { DAYS_EN } from '../../i18n/dates.ts'
 import { andList } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
 import { SEAT_NAMES } from '../../shared/seat/countWords.ts'
@@ -160,7 +160,6 @@ const EN: TibetanWords = {
     travel: { name: 'Travel', text: 'good for setting out' },
   },
   weekday: DAYS_EN,
-  weekdayShort: SHORT_DAYS_EN,
   days: {
     pair: {
       build: { cell: 'Build', text: 'Today is very good for building and settling in.', mark: 'Very good for building and settling in' },
@@ -231,8 +230,6 @@ const EN: TibetanWords = {
     title: 'Tibetan calendar',
     help: 'Each day has its Tibetan date and a word for what it suits. A day with no word is less favoured, and about half of all days have none or say “Quiet”. The marks are the same for everyone. A date can stand twice or be left out: that is normal here.',
     forYou: (n) => `For ${n}, the weekdays along the top are marked: ★ best, ☆ good, · for routine things.`,
-    year: 'Year',
-    month: 'Month',
     range: 'The Tibetan dates here cover 1900 to 2049.',
     date: 'Tibetan date',
     firstOf: (m) => `Month ${m}`,
