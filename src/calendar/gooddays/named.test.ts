@@ -1,5 +1,6 @@
 // Reasons for one of two people name the person (ROADMAP J38).
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
+import { LATE_IDS, loadArts } from '../../arts/load.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { BANGKOK } from '../../core/time/index.ts'
 import { PURPOSES } from '../purposes.ts'
@@ -13,6 +14,8 @@ const born = (year: number, month: number, day: number, gender: 'male' | 'female
   gdPerson(computeChart({ timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, useTrueSolarTime: false, ziHourRule: 'next-day', date: { year, month, day }, time: { hour: 9, minute: 0 }, gender }), 'x')
 
 const lines = (a: ArtDay, lang: 'en' | 'th') => [...a.reasons, ...a.warnings, a.best ?? '', a.slotsNote ?? '', ...(a.slots ?? []).flatMap((s) => [s.label, s.note ?? '', s.use?.[lang] ?? ''])]
+
+beforeAll(async () => await loadArts(LATE_IDS))
 
 describe('naming the person', () => {
   it('says the name once, then "their" and "them"', () => {

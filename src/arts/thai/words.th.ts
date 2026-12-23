@@ -1,23 +1,24 @@
 // Thai words for the Thai astrology reading. Same shape as EN in words.ts.
 // Written the way a Thai โหร writes: Thai planet, sign and house names
 // (ดาวศุกร์, ราศีพฤษภ, ภพกดุมภะ), years in พ.ศ., and plain mode in everyday Thai.
-// Planet names and colours match src/lucky/lucky.ts.
 import { SIGN_TH } from '../../core/text/index.ts'
 import type { AspectKind, DignityKey, Direction, KalaKey, PairKind, ReukGroup, TaksaPlace } from 'suriyayatra'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import type { Body, DayPlanet, YMD } from './thai.ts'
 import { DAY_PLANET_BODY, DAY_PLANET_TH, S, THAI_DIGIT } from './thai.ts'
+import { SHORT_MONTHS_TH } from '../../i18n/dates.ts'
+import { THAI_COLOUR } from './lucky.ts'
 import type { ThaiWords, WeekdayWords } from './words.types.ts'
 
 const list = thaiList
-const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
 /** A date in the Thai way, with the year in พ.ศ.: "15 เม.ย. 2537". */
-const date = (d: YMD) => `${d.day} ${MONTH_SHORT[d.month - 1]} ${thaiYear(d.year)}`
+const date = (d: YMD) => `${d.day} ${SHORT_MONTHS_TH[d.month - 1]} ${thaiYear(d.year)}`
 
 const body = (b: Body) => `ดาว${S.BODY_TH[b]}`
 const bodyName = (b: Body) => `ดาว${S.BODY_TH[b]} (${THAI_DIGIT[S.BODY_NUMBER[b]]})`
 const dayPlanet = (p: DayPlanet) => `ดาว${DAY_PLANET_TH[p]}`
 const dayPlanetName = (p: DayPlanet) => `ดาว${DAY_PLANET_TH[p]} (${THAI_DIGIT[p]})`
+const colour = (p: DayPlanet) => THAI_COLOUR[p].name.th
 const sign = (s: number) => `ราศี${SIGN_TH[s]}`
 const houseName = (h: number) => `ภพ${S.HOUSE_TH[h - 1]} (ภพที่ ${h})`
 
@@ -118,16 +119,16 @@ const DIGNITY: Record<DignityKey, { en: string; text: string }> = {
   nich: { en: 'นิจ', text: 'ดาวเป็นนิจ อยู่ในราศีที่กำลังต่ำสุด เรื่องที่ดาวดูแลมักเจออุปสรรค แต่ตำราว่าถ้าขยันและคบคนดีจะดีขึ้นได้' },
 }
 
-/** Weekdays. Colours follow THAI_COLOUR in src/arts/thai/lucky.ts. Strengths and cautions are split by "; ". */
+/** Weekdays. Strengths and cautions are split by "; ". */
 const WEEKDAY: Record<DayPlanet, WeekdayWords> = {
-  1: { day: 'วันอาทิตย์', colour: 'แดง', profile: 'ว่ากันว่าคนเกิดวันอาทิตย์ถือศักดิ์ศรี สง่า เป็นตัวของตัวเอง เป็นผู้นำโดยธรรมชาติ และรักษาคำพูด', strengths: 'การเป็นผู้นำ; ความใจกว้าง; ความนับถือตัวเอง', cautions: 'ความถือตัว; ความใจร้อน; การไม่ยอมขอให้ใครช่วย' },
-  2: { day: 'วันจันทร์', colour: 'เหลือง', profile: 'ว่ากันว่าคนเกิดวันจันทร์อ่อนโยน มีเสน่ห์ อ่อนไหว ความจำดี และมีหัวทางศิลปะ', strengths: 'ความใจดี; เสน่ห์; จินตนาการ', cautions: 'อารมณ์แปรปรวน; ความขี้กังวล; ความลังเล' },
-  3: { day: 'วันอังคาร', colour: 'ชมพู', profile: 'ว่ากันว่าคนเกิดวันอังคารกล้า ขยัน พูดตรง และพร้อมปกป้องคนอื่นเสมอ', strengths: 'ความกล้า; ความขยัน; ความรักพวกพ้อง', cautions: 'ความวู่วาม; การทะเลาะ; ความใจร้อน' },
-  4: { day: 'วันพุธ (กลางวัน)', colour: 'เขียว', profile: 'ว่ากันว่าคนเกิดวันพุธกลางวันฉลาด ช่างพูด เข้าสังคมเก่ง เรียนรู้เร็ว และมีหัวการค้า', strengths: 'ไหวพริบ; การพูดเก่ง; การปรับตัวเก่ง', cautions: 'ความอยู่ไม่สุข; การนินทา; การทำหลายอย่างจนไม่เก่งสักอย่าง' },
-  8: { day: 'วันพุธกลางคืน', colour: 'เทา', profile: 'คนเกิดวันพุธกลางคืนอยู่ใต้ดาวราหู ใจกล้า อยากก้าวหน้า ไม่ทำตามใคร หลอกยาก และชอบเรื่องแปลกใหม่', strengths: 'ความใจกล้า; ความฉลาด; ความเป็นตัวของตัวเอง', cautions: 'การชอบเก็บเป็นความลับ; การทำอะไรเกินพอดี; การเสี่ยงเกินตัว' },
-  5: { day: 'วันพฤหัสบดี', colour: 'ส้ม', profile: 'ว่ากันว่าคนเกิดวันพฤหัสบดีมีปัญญา ใจเย็น ยึดหลักการ และเป็นที่นับถือเหมือนครู', strengths: 'ปัญญา; ความซื่อตรง; ความอดทน', cautions: 'ความหัวแข็ง; การชอบสั่งสอน; การเก็บตัวมากไป' },
-  6: { day: 'วันศุกร์', colour: 'ฟ้า', profile: 'ว่ากันว่าคนเกิดวันศุกร์มีเสน่ห์ รักศิลปะ ใจดี รสนิยมดี และรักความสนุก', strengths: 'เสน่ห์; รสนิยม; ความอบอุ่น', cautions: 'ความขี้เกียจ; การใช้เงินเกินตัว; การตามใจคนรักเกินไป' },
-  7: { day: 'วันเสาร์', colour: 'ม่วง', profile: 'ว่ากันว่าคนเกิดวันเสาร์อดทน จริงจัง เข้มแข็ง และสร้างตัวด้วยตัวเอง', strengths: 'ความอดทน; ความรับผิดชอบ; วินัย', cautions: 'การมองโลกในแง่ร้าย; การไม่ไว้ใจคน; ความดื้อ' },
+  1: { day: 'วันอาทิตย์', profile: 'ว่ากันว่าคนเกิดวันอาทิตย์ถือศักดิ์ศรี สง่า เป็นตัวของตัวเอง เป็นผู้นำโดยธรรมชาติ และรักษาคำพูด', strengths: 'การเป็นผู้นำ; ความใจกว้าง; ความนับถือตัวเอง', cautions: 'ความถือตัว; ความใจร้อน; การไม่ยอมขอให้ใครช่วย' },
+  2: { day: 'วันจันทร์', profile: 'ว่ากันว่าคนเกิดวันจันทร์อ่อนโยน มีเสน่ห์ อ่อนไหว ความจำดี และมีหัวทางศิลปะ', strengths: 'ความใจดี; เสน่ห์; จินตนาการ', cautions: 'อารมณ์แปรปรวน; ความขี้กังวล; ความลังเล' },
+  3: { day: 'วันอังคาร', profile: 'ว่ากันว่าคนเกิดวันอังคารกล้า ขยัน พูดตรง และพร้อมปกป้องคนอื่นเสมอ', strengths: 'ความกล้า; ความขยัน; ความรักพวกพ้อง', cautions: 'ความวู่วาม; การทะเลาะ; ความใจร้อน' },
+  4: { day: 'วันพุธ (กลางวัน)', profile: 'ว่ากันว่าคนเกิดวันพุธกลางวันฉลาด ช่างพูด เข้าสังคมเก่ง เรียนรู้เร็ว และมีหัวการค้า', strengths: 'ไหวพริบ; การพูดเก่ง; การปรับตัวเก่ง', cautions: 'ความอยู่ไม่สุข; การนินทา; การทำหลายอย่างจนไม่เก่งสักอย่าง' },
+  8: { day: 'วันพุธกลางคืน', profile: 'คนเกิดวันพุธกลางคืนอยู่ใต้ดาวราหู ใจกล้า อยากก้าวหน้า ไม่ทำตามใคร หลอกยาก และชอบเรื่องแปลกใหม่', strengths: 'ความใจกล้า; ความฉลาด; ความเป็นตัวของตัวเอง', cautions: 'การชอบเก็บเป็นความลับ; การทำอะไรเกินพอดี; การเสี่ยงเกินตัว' },
+  5: { day: 'วันพฤหัสบดี', profile: 'ว่ากันว่าคนเกิดวันพฤหัสบดีมีปัญญา ใจเย็น ยึดหลักการ และเป็นที่นับถือเหมือนครู', strengths: 'ปัญญา; ความซื่อตรง; ความอดทน', cautions: 'ความหัวแข็ง; การชอบสั่งสอน; การเก็บตัวมากไป' },
+  6: { day: 'วันศุกร์', profile: 'ว่ากันว่าคนเกิดวันศุกร์มีเสน่ห์ รักศิลปะ ใจดี รสนิยมดี และรักความสนุก', strengths: 'เสน่ห์; รสนิยม; ความอบอุ่น', cautions: 'ความขี้เกียจ; การใช้เงินเกินตัว; การตามใจคนรักเกินไป' },
+  7: { day: 'วันเสาร์', profile: 'ว่ากันว่าคนเกิดวันเสาร์อดทน จริงจัง เข้มแข็ง และสร้างตัวด้วยตัวเอง', strengths: 'ความอดทน; ความรับผิดชอบ; วินัย', cautions: 'การมองโลกในแง่ร้าย; การไม่ไว้ใจคน; ความดื้อ' },
 }
 
 /** Each ทักษา place: a short gloss (en) and what it covers. */
@@ -140,17 +141,6 @@ const TAKSA: Record<TaksaPlace, { en: string; text: string }> = {
   อุตสาหะ: { en: 'ความเพียร', text: 'การงาน ความขยัน และความมานะ' },
   มนตรี: { en: 'คนคอยช่วย', text: 'ผู้ใหญ่ ที่ปรึกษา และคนที่คอยปกป้อง' },
   กาลกิณี: { en: 'ไม่ถูกโฉลก (กาลกิณี)', text: 'อุปสรรคและเรื่องที่ต้องระวัง ตำราให้เลี่ยงอักษรนี้ในชื่อ และเลี่ยงสีนี้กับเสื้อผ้า' },
-}
-
-const LETTERS: Record<DayPlanet, string> = {
-  1: 'สระทุกตัวและ อ',
-  2: 'ก ข ฃ ค ฅ ฆ ง',
-  3: 'จ ฉ ช ซ ฌ ญ',
-  4: 'ฎ ฏ ฐ ฑ ฒ ณ',
-  5: 'บ ป ผ ฝ พ ฟ ภ ม',
-  6: 'ศ ษ ส ห ฬ ฮ',
-  7: 'ด ต ถ ท ธ น',
-  8: 'ย ร ล ว',
 }
 
 const REUK: Record<ReukGroup, string> = {
@@ -294,36 +284,19 @@ const withPlanets = (ps: { key: Body; dignities: DignityKey[] }[]) => list(ps.ma
 
 export const TH: ThaiWords = {
   list,
-  semi: list,
   date,
-  ordinal: (n) => `ที่ ${n}`,
   body,
-  bodyName,
-  dayPlanet,
   dayPlanetName,
   sign,
-  signFull: sign,
-  houseName,
   houseLower: topic,
-  lunar: (c) => `วัน${c.lunar.label}`,
 
   planetText: PLANET_TEXT,
   signText: SIGN_TEXT,
-  lagnaLower: (s) => SIGN_TEXT[s].lagna,
-  houseText: HOUSE_TEXT,
   dignity: DIGNITY,
-  dignityList,
   weekday: WEEKDAY,
-  semiList,
   weekdayShort: (p) => (p === 4 ? 'วันพุธ' : WEEKDAY[p].day),
   taksa: TAKSA,
-  letters: LETTERS,
   reuk: REUK,
-  maha: MAHA,
-  aspect: ASPECT,
-  pair: PAIR,
-  direction: DIRECTION,
-  directionPlain: DIRECTION_PLAIN,
   kala: KALA,
 
   plainBody: PLAIN_BODY,
@@ -331,7 +304,6 @@ export const TH: ThaiWords = {
   plainArea: PLAIN_AREA,
   plainDay: PLAIN_DAY,
   plainMaha: PLAIN_MAHA_TH,
-  plainReuk: PLAIN_REUK,
 
   start: 'หกโมงเช้า',
 
@@ -442,11 +414,11 @@ export const TH: ThaiWords = {
     plainTitle: 'สีมงคลของคุณ',
     p1: (p) => `ทักษานับดาวประจำวันทั้งแปดดวงเวียนไป เริ่มจากดาวประจำวันเกิดของคุณคือ${dayPlanetName(p)} คนนิยมใช้ทักษาเลือกสีและหาวันดี`,
     colours: (o) =>
-      `สีที่ถูกโฉลกคือสี${WEEKDAY[o.sri].colour} (ศรี) สี${WEEKDAY[o.det].colour} (เดช) และสี${WEEKDAY[o.montri].colour} (มนตรี) ส่วนสี${WEEKDAY[o.bad].colour}เป็นสีกาลกิณีของคุณ ตำราให้เลี่ยง`,
+      `สีที่ถูกโฉลกคือสี${colour(o.sri)} (ศรี) สี${colour(o.det)} (เดช) และสี${colour(o.montri)} (มนตรี) ส่วนสี${colour(o.bad)}เป็นสีกาลกิณีของคุณ ตำราให้เลี่ยง`,
     bullet: (k, p) => `${k} (${TAKSA[k].en}): ${dayPlanetName(p)} ${TAKSA[k].text}`,
     plain1: (p) => `สีและวันที่เป็นมงคลของคุณ เริ่มนับจากวันเกิด คือ${PLAIN_DAY[p].name}`,
     plain2: (o) =>
-      `สีที่ถูกโฉลกกับคุณคือสี${WEEKDAY[o.sri].colour} สี${WEEKDAY[o.det].colour} และสี${WEEKDAY[o.montri].colour} ส่วนสี${WEEKDAY[o.bad].colour}เป็นสีกาลกิณีของคุณ วันสำคัญควรเลี่ยง`,
+      `สีที่ถูกโฉลกกับคุณคือสี${colour(o.sri)} สี${colour(o.det)} และสี${colour(o.montri)} ส่วนสี${colour(o.bad)}เป็นสีกาลกิณีของคุณ วันสำคัญควรเลี่ยง`,
   },
   periods: {
     title: 'มหาทักษา',
@@ -477,12 +449,12 @@ export const TH: ThaiWords = {
     dirs: (d) =>
       `ทิศตามภพในดวง การเงิน (ภพที่ 2) ทิศ${DIRECTION[d(2)]} การงาน (ภพที่ 10) ทิศ${DIRECTION[d(10)]} ลาภผล (ภพที่ 11) ทิศ${DIRECTION[d(11)]} บ้าน (ภพที่ 4) ทิศ${DIRECTION[d(4)]} คนนิยมใช้ทิศเหล่านี้วางโต๊ะทำงาน ประตู หรือหน้าร้าน`,
     colour: (o) =>
-      `สีประจำวันเกิดของคุณคือสี${WEEKDAY[o.birth].colour} ดาวศรีของคุณคือ${dayPlanet(o.sri)} จึงควรทำเรื่องเงินและโชคลาภใน${WEEKDAY[o.sri].day} ส่วนดาวเดชคือ${dayPlanet(o.det)} ประจำ${WEEKDAY[o.det].day} เหมาะกับการเจรจา`,
+      `สีประจำวันเกิดของคุณคือสี${colour(o.birth)} ดาวศรีของคุณคือ${dayPlanet(o.sri)} จึงควรทำเรื่องเงินและโชคลาภใน${WEEKDAY[o.sri].day} ส่วนดาวเดชคือ${dayPlanet(o.det)} ประจำ${WEEKDAY[o.det].day} เหมาะกับการเจรจา`,
     lagnaLord: (l) => `เสริมเจ้าเรือนลัคนา (${dayPlanet(l)}) ด้วยการฝึกข้อดีของดาวนี้ คือ${PLANET_TEXT[DAY_PLANET_BODY[l]].gift}`,
     plainDirs: (m, c) =>
       `เชื่อกันว่า${m === c ? `หันหน้าไปทางทิศ${DIRECTION_PLAIN[m]}ช่วยทั้งเรื่องเงินและการงาน` : `หันหน้าไปทางทิศ${DIRECTION_PLAIN[m]}ช่วยเรื่องเงิน และหันไปทางทิศ${DIRECTION_PLAIN[c]}ช่วยเรื่องการงาน`} ลองใช้ตอนจัดโต๊ะหรือเลือกที่นั่ง`,
     plainColour: (o) =>
-      `สีประจำวันเกิดของคุณคือสี${WEEKDAY[o.birth].colour} ${PLAIN_DAY[o.sri].name}เหมาะกับเรื่องเงินและการขอให้คนช่วย ส่วน${PLAIN_DAY[o.det].name}เหมาะกับการเจรจา`,
+      `สีประจำวันเกิดของคุณคือสี${colour(o.birth)} ${PLAIN_DAY[o.sri].name}เหมาะกับเรื่องเงินและการขอให้คนช่วย ส่วน${PLAIN_DAY[o.det].name}เหมาะกับการเจรจา`,
     plainLagnaLord: (l) => `สิ่งที่ควรฝึกให้มากขึ้นคือ${PLAIN_BODY[DAY_PLANET_BODY[l]].gift}`,
   },
   headline: (o) => `คนเกิด${WEEKDAY[o.birth].day}${o.lagna != null ? ` ลัคนา${sign(o.lagna)}` : ''} ตอนนี้อยู่ในมหาทักษาของ${dayPlanet(o.period)}`,

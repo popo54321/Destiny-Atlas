@@ -2246,3 +2246,67 @@ HANDOVER lines that are now wrong:
 - "Export 匯出 for Claude": the English tab is "Ask AI", and the buttons say "Copy for AI".
 - J15/README: "nine arts" is thirteen (README is corrected).
 - J68/J100: Birth details' "How does each art count it?" has all thirteen arts; "Customs only" says "Special ages", not "Clash year".
+
+## J125 (added 23 December 2026)
+
+**What people type in (`src/core/store/saved.ts`, `createSaved(key, clean)`).** People, promises, diary, names (`arts/numerology/names.ts`), numbers (`people/numberLists.ts`, moved from `pages/names/lists.ts`) and homes (`arts/flyingstars/homes.ts`, split from `home.ts`) each go through it. `change(fn)` reads the key again first, so another window's change is never written over and a deletion stays deleted; `fn` may run twice, so make ids and times outside it. It returns false when the browser kept nothing. Such changes are made again on top of what another window saves. `fresh()` reads the key again (homes use it, as the export worker is handed the storage late). A `storage` event redraws the other windows. Each window keeps the person it shows; "me" is shared. Settings (what to see, language, years and so on) stay on `createStore` and are not followed between windows on purpose: a change of them redraws the page and would lose a half-typed form.
+
+**One check on a person (`src/people/cleanPerson.ts`, `cleanPerson` and `cleanForm`).** Storage, people files and the oldest chart form all pass through it (`normaliseForm` is gone). Name: one line, 200 characters at most. Date: a real one from 1800 to 2200, else empty. Time: a real one, else empty. A place that can't be used becomes "no place", keeping its time zone. A time that was never given stays empty. Someone with neither a name nor a date is left out. J117's `dateOnly` is `true`, `'place'` or `'sex'`, anything else is dropped; the old `timeGuess.dateOnly` is read here and written no more; a damaged place that nobody gave goes back to Bangkok and is still said to be assumed. A new field on a person or form must be checked here; unknown fields are kept.
+
+**`bazi.unread.v1` (new key).** A list of `{ key, text, at }`: the old text of anything that couldn't be read whole, copied before it is saved over. With no room for the copy, nothing is written over the damaged text. `src/app/SavedNotes.tsx`, above every page, says so and offers "Save the copy to a file" and "Delete the copy". The same file shows the full or blocked storage line on Home, Birth details and Promises. Removing a person does not touch these copies.
+
+**Opening a people file (`importPeople`).** Always joins; the 'replace' way, used only by tests, is gone. The later `updated` wins, a locked person stays, someone here with no birth date gives way to the same person with one. It returns `{ loaded, stayed, left, mended, kept, choices }` for the message. Where nobody is filled in yet (`isUnfilled` for all), the file's people, active person, "me" and choices take over, and a form nobody touched (`isUntouched`) goes unless something is saved under it.
+
+**What the people file holds (`src/people/fileParts.ts`, `IN_FILE`).** With Android's cloud backup off, the file is the only way to a new phone. Every key in `keys.ts` says there whether it goes in: `'person'`, `'choice'` or the reason it stays. The type and `fileParts.test.ts` ask it of a new key. The kind and version are unchanged; new parts are `names`, `numbers`, `homes` (each by person id) and `choices` (storage key to its saved text). The live version of 23 December opens such a file and ignores them (tried).
+
+| Key | In the file | Why |
+|---|---|---|
+| people, vows, dreamDiary | yes, by person | saved diary entries only; a half-written one stays on the device, as before |
+| numerologyNames, numberLists, flyingstarsHomes | yes, by person (new) | their own writing and measuring; homes with rooms, shared beds and what stands outside |
+| lang, years, lens, newArts, customs, tradition, thaiRegion, homeTown, reminders | yes, as choices (new) | how someone set up the app |
+| chantSize, readingMode, homeArt, vedicStyle, westernHouses | yes, as choices (new) | letter size, plain or detailed, Home's art, chart style, house system |
+| myChart | no | worked out again from the person |
+| unread | no | damaged text, with a save button of its own |
+| oldChartForm, oldFlyingStarsGender, shared | no | old, already moved or unused |
+| fortuneArt, plumHistory, liuyaoHistory | no | fortune telling was taken out; nothing can show them |
+| birthWeekday | no | only for someone with no birth date |
+| helpChange, vedicVsThai | no | notes already read or closed |
+| learn, system, group, groupOpen, calendarArt, calendarView, goodDaysArt | no | the page last open |
+| today, yearAhead, match, calendarExport, vedicCalendarPlace | no | a page's own filters |
+| calendarSettings and the twelve other calendars | no | the month last open (and a typed chart in the Bazi calendar) |
+
+Names, a person's numbers and each home now carry `updated`; the later copy wins, one without it is the oldest, and between two without it the one here stays. Choices are taken only where nobody is filled in, so a friend's file changes no settings. `createStore(get, key, forget)` lets a choice's store read its key again (`retake`); a new choice needs its key passed there. If reminders come along on Android, the message says to turn one off and on, as Android has to be asked again.
+
+**Remove** also clears names, numbers, homes, that person's place in others' shared beds, and the oldest chart form (`bazi.chartForm.v1`).
+
+**For J122:** `lazyPage.ts` guards sessionStorage; when it is blocked the page never reloads itself, as it couldn't tell a second time from a first. F3 is untouched.
+
+**For J123:** `importPeople` already does what a new phone needs, choices included. A language or what-to-see that comes along draws the page anew; `ProfilePage` keeps its message through that (`justOpened`), and the welcome screen will need the same. SavedNotes belongs above the welcome screen too.
+
+**Joining:** `clean` is merged in here, with J113, J117, J110 and J111. In another branch, any `importPeople(x, 'replace')`, `normaliseForm` or `pages/names/lists.ts` has to go.
+
+**HANDOVER lines now wrong:** 36 (`normaliseForm`), the diary and vows parts on loading a file (they are right on "newer wins", and people now follow the same rule); every line that says the file holds only people, diary and promises.
+
+## J112 (added 23 December 2026)
+
+**An error an art hides fails the tests.** `safe` and `safeOr` (`core/text/safe.ts`) still give the page a stand-in value, but they tell whoever listens (`hearHiddenErrors`), and `testSetup.ts` listens in every test. `run` in `calendar/gooddays/agree.ts` uses `safeOr` too. An art with nothing to say must return null, not throw. A test that reads all the arts must load the late ones first (`beforeAll(() => loadArts(LATE_IDS))`): three tests of the Good days words claimed every art and had skipped the late ones.
+
+**The Thai chart.** `thaiOf(chart, today)` in `arts/thai/thai.ts` is the way in: worked out once a day, null for a birth before 1889 (`THAI_FROM`), when the library's lunar calendar isn't there yet. Pages then show `THAI_VIEW[lang].outside`. `thaiChart` throws for those and is for tests. Before the birth itself (a baby born this month) the chart stands as on the birthday. `thaiChartOf` is gone. `momentMs`, `thaiDateOf`: a library moment as a time, and a time as a Thai date.
+
+**Year ahead.** Thai's months come from the registry like every other art's; `yearAhead.month` is also given the window (`from`, `to`), and Thai keeps the window it worked out. The library refuses a search of more than 400 days, so `upcomingTransits` takes days, 400 at most. `YaWords` has `lang`.
+
+**A place's day and clock** (`calendar/gooddays/sun.ts`): `sunDay` (with `seen`: false where the Sun didn't rise or set), `dayClock` (minutes of the day to moments and back, right on clock-change days: never add minutes to midnight), `planetHours` (the 24 planetary hours, for the Indian and Western arts).
+
+**Western calendar:** planetary hours are for the town where the person lives now, else the birth place, else Bangkok, on that place's own clock.
+
+**วันเถลิงศก** is worked out for each year (`eraStart` in `thaiDays.ts`): 15, 16 or 17 April.
+
+**One place for:** `ordinal` in `core/text`; `houseFrom(from, sign)` and `phaseAt(angle)` in `astro/ephemeris.ts`; `bisect` in `astro/bisect.ts`; `fmtTime` in `core/time`; the Thai weekday colours in `thai/lucky.ts` (`THAI_COLOUR`). `vedicFromChart` keeps its chart, so no caller needs a store of its own.
+
+**Words.** In Thai, Indian, Western and numerology, `viewWords*` is now in `plainView.ts` and `calendarWords*` in `plainCalendar.ts`, both languages in one file. The Indian day panel is one component (`vedic/DayDetail.tsx`) with its words in `dayPanelWords.ts`.
+
+**Old HANDOVER lines now wrong:** 326 (Thai's months aren't "always neutral" triggers; see `yearAhead.ts`), 1404 (`personalDay` is gone), and J26's note that the natal Moon without a birth time is left "to J25": Good days no longer scores it.
+
+**Edits outside the job's folders:** `core/text` (safe, ordinal; case.ts and list.ts are J111's, letter for letter), `core/time/zone.ts`, `astro/`, `testSetup.ts`, `calendar/gooddays/{sun,agree,person}.ts` and three tests there, `yearahead/`, `match/advice.ts`, `systems/{context,together}.ts`, `arts/{types,planetMoves}.ts`, `sections/birth/chong.ts`, `sections/small/{yearWeekdays,sevenNumbers,lifeGraph}.ts`, `pages/moves`, `pages/small/{SevenNumbers,LifeGraph}.tsx`, `pages/calendar/plainCalendar.test.tsx`.
+
+`clean` (with J110, J111, J113 and J117) is merged in.

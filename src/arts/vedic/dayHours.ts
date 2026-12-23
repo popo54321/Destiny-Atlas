@@ -4,8 +4,8 @@ import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { purposeById } from '../../calendar/purposes.ts'
 import type { DayCtx, Grade, SlotRating, TimeSlot } from '../../calendar/gooddays/types.ts'
 import { addTerm, termOf, textOf } from '../../calendar/gooddays/term.ts'
-import { sunDay } from '../../calendar/gooddays/sun.ts'
-import { addDays, isoOf, type Place } from '../../core/time/index.ts'
+import { dayClock } from '../../calendar/gooddays/sun.ts'
+import { addDays, isoOf, type Place, weekdayOf } from '../../core/time/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { judge, keepDays } from './goodDays.ts'
 import { moonReaches, type PanchangDay } from './panchang.ts'
@@ -17,7 +17,7 @@ export interface MoonPerson {
   moonSign: number
 }
 
-export interface HourPart {
+interface HourPart {
   from: number
   to: number
   rating: SlotRating
@@ -30,7 +30,7 @@ const MIN = 60_000
 const ctxFor = (d: PanchangDay['date'], place: Place, me: MoonPerson | null, lang: Lang): DayCtx => ({
   date: d,
   iso: isoOf(d),
-  weekday: new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay(),
+  weekday: weekdayOf(d),
   purpose: purposeById('any')!,
   // The Indian rules read nothing else of the person.
   person: me ? ({ vedic: me } as GdPerson) : null,
@@ -46,6 +46,9 @@ export function monthGrades(days: PanchangDay[], place: Place): Map<string, Grad
   return new Map(days.map((d) => [d.iso, judge(ctxFor(d.date, place, null, 'en')).day.grade]))
 }
 
+/** The day for anyone's new start, as Good days grades it. */
+export const generalOf = (g?: Grade) => (g === 'Good' || g === 'Excellent' ? 'good' : g === 'Avoid' ? 'avoid' : 'neutral')
+
 export interface DayHours {
   parts: HourPart[]
   /** The best time to start something that matters; null when there is none. */
@@ -59,10 +62,10 @@ export function dayHours(d: PanchangDay, place: Place, me: MoonPerson | null, la
   const any = me ? judge(ctxFor(d.date, place, null, lang)) : mine
   const next = addDays(d.date, 1)
   const parts: HourPart[] = []
-  const add = (slots: TimeSlot[], midnight: number, [a, b]: Range) => {
+  const add = (slots: TimeSlot[], clock: ReturnType<typeof dayClock>, [a, b]: Range) => {
     for (const s of slots) {
-      const from = Math.max(a, midnight + s.from * MIN)
-      const to = Math.min(b, midnight + s.to * MIN)
+      const from = Math.max(a, clock.at(s.from))
+      const to = Math.min(b, clock.at(s.to))
       if (to - from < 5 * MIN) continue // too short to use: the stretch after it takes it in
       const label = s.label.replace(NIGHT[lang], '')
       const last = parts[parts.length - 1]
@@ -73,9 +76,9 @@ export function dayHours(d: PanchangDay, place: Place, me: MoonPerson | null, la
       } else parts.push({ from: last?.to ?? from, to, rating: s.rating, label, note: s.note })
     }
   }
-  const midnight = sunDay(next, place).midnight
-  add(mine.day.slots ?? [], sunDay(d.date, place).midnight, [d.sunrise, midnight])
-  add(judge(ctxFor(next, place, me, lang)).day.slots ?? [], midnight, [midnight, d.nextSunrise])
+  const [today, tomorrow] = [dayClock(d.date, place), dayClock(next, place)]
+  add(mine.day.slots ?? [], today, [d.sunrise, today.next])
+  add(judge(ctxFor(next, place, me, lang)).day.slots ?? [], tomorrow, [today.next, d.nextSunrise])
   const open = (x: ReturnType<typeof judge>) => (x.day.grade === 'Avoid' ? null : x.window)
   const start = open(any) && open(mine)
   return { parts, start, othersOnly: !!open(any) && !start }
@@ -83,18 +86,6 @@ export function dayHours(d: PanchangDay, place: Place, me: MoonPerson | null, la
 
 /** The words a night choghadiya's label carries on Good days (", night", ", Monday's night"); the strip shows whose night it is by itself. */
 const NIGHT: Record<Lang, RegExp> = { en: /, (?:\w+'s )?night(?=\u2063|$)/, th: / กลางคืน(?:ของวัน[ก-๙]+)?(?=\u2063|$)/ }
-
-/** The weekday lords in the order the hours follow (hora), and the lord each weekday begins with. */
-export const HORA_ORDER = ['Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter', 'Mars'] as const
-const HORA_FIRST = [0, 3, 6, 2, 5, 1, 4]
-/** The 24 planetary hours: twelve equal parts of the daylight, then twelve of the night. */
-export function horas(d: PanchangDay): { from: number; to: number; lord: (typeof HORA_ORDER)[number] }[] {
-  return Array.from({ length: 24 }, (_, i) => {
-    const [a, b] = i < 12 ? [d.sunrise, d.sunset] : [d.sunset, d.nextSunrise]
-    const len = (b - a) / 12
-    return { from: a + (i % 12) * len, to: a + ((i % 12) + 1) * len, lord: HORA_ORDER[(HORA_FIRST[d.weekday] + i) % 7] }
-  })
-}
 
 /** The quiet time before sunrise (Brahma Muhurta): 96 to 48 minutes before. */
 export const beforeDawn = (d: PanchangDay): Range => [d.sunrise - 96 * MIN, d.sunrise - 48 * MIN]

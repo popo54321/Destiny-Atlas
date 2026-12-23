@@ -1,5 +1,6 @@
 // Thai words for Western astrology's Good days scorer. Same shape as WESTERN_GD_EN in goodDaysWords.ts.
 // Signs and aspects use the Thai names (ราศีเมษ, กุม, ตรีโกณ…).
+import { SHORT_MONTHS_TH } from '../../i18n/dates.ts'
 import type { Body, Sign } from '../../astro/ephemeris.ts'
 import { DAY_TH as DAY } from '../../calendar/gooddays/weekdays.ts'
 import type { WesternGdWords } from './goodDaysWords.ts'
@@ -25,7 +26,6 @@ export const GLOSS: Record<string, string> = {
   Saturn: 'ความล่าช้า ภาระ และการปิดฉาก',
 }
 const ECLIPSE_KIND: Record<string, string> = { total: 'เต็มดวง', partial: 'บางส่วน', annular: 'วงแหวน', penumbral: 'เงามัว', hybrid: 'ผสม' }
-const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
 
 /** ส่วนของร่างกายที่แต่ละราศีดูแล (Zodiac Man) */
 const BODY_PART: Record<Sign, string> = {
@@ -70,7 +70,7 @@ export const WESTERN_GD_TH: WesternGdWords = {
     const day = parts.find((x) => x.type === 'day')?.value
     const month = Number(parts.find((x) => x.type === 'month')?.value)
     const kind = ECLIPSE_KIND[o.kind]
-    return `${o.solar ? 'สุริยุปราคา' : 'จันทรุปราคา'}${kind ? kind : ''} เวลา ${o.time} วันที่ ${day} ${MONTH_SHORT[month - 1]}`
+    return `${o.solar ? 'สุริยุปราคา' : 'จันทรุปราคา'}${kind ? kind : ''} เวลา ${o.time} วันที่ ${day} ${SHORT_MONTHS_TH[month - 1]}`
   },
   eclipseDay: (name) => `วันคราส: ${name} ตำราเลี่ยงการเริ่มเรื่องใหม่ทุกอย่างในวันคราส`,
   eclipseNear: (name) => `ไม่เกินสามวันจาก${name} เลี่ยงการเริ่มเรื่องใหม่`,

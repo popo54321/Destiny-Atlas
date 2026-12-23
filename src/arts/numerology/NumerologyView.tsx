@@ -20,7 +20,6 @@ import EssenceTable from './EssenceTable.tsx'
 import ChaldeanCard from './ChaldeanCard.tsx'
 import ThaiCard from './ThaiCard.tsx'
 import './numerology.css'
-import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
 import { AskPart } from '../../shared/askai/AskPart.tsx'
 
 export default function NumerologyView({ chart: base, name, personId }: { chart: ChartResult; name?: string; personId?: string }) {
@@ -42,7 +41,7 @@ export default function NumerologyView({ chart: base, name, personId }: { chart:
     <>
       <NamesCard entry={entry} birthField={birthField} save={save} usingStored={usingStored} f={f} pv={pv} />
 
-      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ReadingView reading={reading} title={pick(PLAIN_NU_VIEW).profileReading} chartBelow />
       <ChartPart system="numerology">
         <section className="card nu-chart">
           <AskPart title={pv.coreTitle}>
@@ -64,7 +63,7 @@ export default function NumerologyView({ chart: base, name, personId }: { chart:
             <p className="small muted">{pv.coreNote}</p>
           </AskPart>
           {f && (
-            <AskPart title={pick(W).yourNameInNumbers}>
+            <AskPart title={pick(PLAIN_NU_VIEW).yourNameInNumbers}>
               <NameNumbers c={c} f={f} w={w} pv={pv} />
             </AskPart>
           )}

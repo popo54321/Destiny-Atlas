@@ -74,7 +74,7 @@ export function tibetanReading(me: Tibetan, today = new Date(), lang: Lang = 'en
 }
 
 /** One note, for a birth another count would put in another year. */
-export function otherCount(me: Tibetan, lang: Lang): string {
+function otherCount(me: Tibetan, lang: Lang): string {
   const w = pick(TIBETAN_WORDS, lang).reading.others
   const sign = signOf(me.year, lang)
   const by = (why: Tibetan['others'][number]['why']) => me.others.find((o) => o.why === why)

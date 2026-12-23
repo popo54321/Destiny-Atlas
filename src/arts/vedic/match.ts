@@ -2,7 +2,7 @@
 // Mangal dosha check.
 import { vedicFromChart } from './reading.ts'
 import { kujaDosha } from './yogas.ts'
-import { SIGN_LORD, type Graha, type VedicChart } from './vedic.ts'
+import { SIGN_LORD, houseFrom, type Graha, type VedicChart } from './vedic.ts'
 import { TARAS, taraOf } from './panchang.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { vedicMatchNames } from './matchNames.ts'
@@ -138,7 +138,7 @@ export function ashtakoota(boy: MoonFacts, girl: MoonFacts, lang: Lang = 'en'): 
   const gb = GANA_OF(boy.nak)
   const gg = GANA_OF(girl.nak)
   ks.push({ name: 'Gana', max: 6, got: GANA_TABLE[gg][gb], text: w.gana(gb, gg), detail: d.gana(gb, gg) })
-  const n = ((boy.sign - girl.sign + 12) % 12) + 1
+  const n = houseFrom(girl.sign, boy.sign)
   const bhakoot = [2, 12, 5, 9, 6, 8].includes(n) ? 0 : 7
   ks.push({ name: 'Bhakoot', max: 7, got: bhakoot, text: w.bhakoot(n), detail: d.bhakoot(n) })
   const nb = NADI_OF(boy.nak)
@@ -179,7 +179,7 @@ const KOOTA_TOPIC: Record<string, Topic> = { Varna: 'pressure', Vashya: 'pressur
 const KOOTA_ABOUT: Record<string, MatchTopic[]> = { Varna: ['family'], Vashya: ['passion'], Tara: ['family'], Yoni: ['passion'], 'Graha Maitri': ['talking'], Gana: ['talking'], Bhakoot: ['money', 'family'], Nadi: ['family'] }
 
 /** The topics from the kootas read: each koota's share of its points, half as 0, full as +2, none as −2, averaged per topic; a dosha takes one off its topic. */
-export function kootaTopics(kootas: Koota[], dosha: { nadi?: boolean; bhakoot?: boolean; mangal?: boolean } = {}): Partial<Record<MatchTopic, number>> {
+function kootaTopics(kootas: Koota[], dosha: { nadi?: boolean; bhakoot?: boolean; mangal?: boolean } = {}): Partial<Record<MatchTopic, number>> {
   const sum: Partial<Record<MatchTopic, number[]>> = {}
   for (const x of kootas) for (const t of KOOTA_ABOUT[x.name] ?? []) (sum[t] ??= []).push(((x.got / x.max) - 0.5) * 4)
   const out: Partial<Record<MatchTopic, number>> = {}

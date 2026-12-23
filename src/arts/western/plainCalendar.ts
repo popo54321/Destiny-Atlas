@@ -1,6 +1,8 @@
 // Plain words for the Western calendar's day cells and day detail (ROADMAP 8e):
 // the mood the Moon's sign gives a day, as a short word for the cell and a line
 // for the detail. The sign names and degrees stay as small notes or under "Details".
+import { thaiYear } from '../../i18n/thai.ts'
+import { yearIn, eraYear } from '../../i18n/years.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import type { Sign } from '../../astro/ephemeris.ts'
 
@@ -10,6 +12,22 @@ export interface WesternCalendarWords {
   moodLine: (text: string) => string
   backwards: string
   forwards: string
+  westernAstrologyCalendar: string
+  year: string
+  month: string
+  yearRange: string
+  timesHelp: string
+  retrogradesIn: (year: number) => string
+  whenAPlanetSeems: string
+  to: string
+  moonIn: string
+  atNoon: string
+  text: string
+  noExactSlowPlanet: string
+  planetaryHours: string
+  /** In "Worked out for …". */
+  birthPlace: string
+  planetsAtNoon: string
 }
 
 const EN: WesternCalendarWords = {
@@ -31,6 +49,23 @@ const EN: WesternCalendarWords = {
   moodLine: (t) => `A day for ${t}.`,
   backwards: 'goes backwards',
   forwards: 'moves forward',
+  westernAstrologyCalendar: 'Western astrology calendar',
+  year: 'Year',
+  month: 'Month',
+  get yearRange() {
+    return `This calendar covers ${yearIn(1700, 'en')} to ${yearIn(2200, 'en')}.`
+  },
+  timesHelp: "Times are in this device's time zone. Each day shows the Moon's sign at noon, moon phases, planets changing sign and planets turning backwards (retrograde) or forwards.",
+  retrogradesIn: (year) => `Retrograde periods in ${yearIn(year, 'en')}`,
+  whenAPlanetSeems: 'When a planet seems to move backwards, its matters slow down and come back for review. Mercury retrograde is the best known: double-check messages, travel and contracts.',
+  to: 'to',
+  moonIn: 'Moon in',
+  atNoon: 'at noon',
+  text: '',
+  noExactSlowPlanet: 'No exact slow-planet aspects to your chart on this day.',
+  planetaryHours: 'Planetary hours',
+  birthPlace: 'your birth place',
+  planetsAtNoon: 'Planets at noon',
 }
 
 const TH: WesternCalendarWords = {
@@ -52,6 +87,23 @@ const TH: WesternCalendarWords = {
   moodLine: (t) => `วันนี้เหมาะกับ${t}`,
   backwards: 'เดินถอยหลัง',
   forwards: 'เดินหน้า',
+  westernAstrologyCalendar: 'ปฏิทินโหราศาสตร์ตะวันตก',
+  year: 'ปี',
+  month: 'เดือน',
+  get yearRange() {
+    return `ปฏิทินนี้ดูได้ตั้งแต่ปี ${eraYear(1700, 'th')} ถึง ${thaiYear(2200)}`
+  },
+  timesHelp: 'เวลาทั้งหมดเป็นเวลาตามเขตเวลาของเครื่องนี้ แต่ละวันบอกราศีของดาวจันทร์ตอนเที่ยง ข้างขึ้นข้างแรม ดาวที่ย้ายราศี และดาวที่เริ่มเดินถอยหลังหรือกลับมาเดินหน้า',
+  retrogradesIn: (year) => `ช่วงดาวเดินถอยหลังในปี ${thaiYear(year)}`,
+  whenAPlanetSeems: 'เมื่อดาวดูเหมือนเดินถอยหลัง เรื่องที่เกี่ยวกับดาวนั้นมักช้าหรือต้องทำซ้ำ ที่รู้จักกันมากที่สุดคือดาวพุธเดินถอยหลัง ช่วงนั้นให้ตรวจข้อความ การเดินทาง และสัญญาให้ดีอีกรอบ',
+  to: 'ถึง',
+  moonIn: 'ดาวจันทร์อยู่',
+  atNoon: 'ตอนเที่ยง',
+  text: 'สว่าง ',
+  noExactSlowPlanet: 'วันนี้ไม่มีเรื่องใหญ่เป็นพิเศษในดวงคุณ (ดาวเคลื่อนช้าไม่ได้ทำมุมกับดวง)',
+  planetaryHours: 'ชั่วโมงดาว',
+  birthPlace: 'สถานที่เกิดของคุณ',
+  planetsAtNoon: 'ตำแหน่งดาวตอนเที่ยง',
 }
 
 export const WESTERN_CAL: Record<Lang, WesternCalendarWords> = { en: EN, th: TH }

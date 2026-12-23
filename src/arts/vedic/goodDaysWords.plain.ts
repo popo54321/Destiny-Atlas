@@ -1,20 +1,20 @@
 // Plain English for Hindu astrology on the Good days screen (ROADMAP 8e). Same shape as VEDIC_GD_EN:
 // each reason leads with everyday words, and the art's own term follows after the TERM mark
 // (src/calendar/gooddays/term.ts). Entries left as VEDIC_GD_EN were plain already.
+import { ordinal } from '../../core/text/index.ts'
 import { DAY_NAME } from '../../calendar/gooddays/weekdays.ts'
 import { addTerm, cap, pt, termOf, textOf, withTerm } from '../../calendar/gooddays/term.ts'
 import { LUNAR_MONTHS, TARAS } from './panchang.ts'
 import { NAKSHATRAS, YOGAS, karanaName, tithiName } from './vedic.ts'
 import { VEDIC_GD_EN, type NakClass, type VedicGdWords } from './goodDaysWords.ts'
 
-const ord = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'}`
 const NAK_PLAIN: Record<NakClass, string> = { fixed: 'steady', movable: 'moving', fierce: 'fierce', mixed: 'mixed', swift: 'quick', soft: 'gentle', sharp: 'sharp' }
 
 export const VEDIC_GD_PLAIN_EN: VedicGdWords = {
   ...VEDIC_GD_EN,
   tithi: (shukla, t) => {
     const n = ((t - 1) % 15) + 1
-    const text = t === 15 ? 'the full-moon day' : t === 30 ? 'the new-moon day' : `the ${ord(n)} day of the ${shukla ? 'waxing' : 'waning'} moon`
+    const text = t === 15 ? 'the full-moon day' : t === 30 ? 'the new-moon day' : `the ${ordinal(n)} day of the ${shukla ? 'waxing' : 'waning'} moon`
     return withTerm(text, `${shukla ? 'Shukla' : 'Krishna'} ${tithiName(t)}`)
   },
   amavasyaRite: withTerm('New moon: the day for rites to the ancestors.', 'Amavasya'),
@@ -51,8 +51,8 @@ export const VEDIC_GD_PLAIN_EN: VedicGdWords = {
   noOpen: withTerm('At no time today is the Moon right for this for a full hour.', 'nakshatra, tithi, yoga and karana'),
   nightOnly: (time, next) => withTerm(`Good only from ${time}${next ? ' the next morning' : ''}, so most people would pick another day.`, 'muhurta'),
   noHour: withTerm('The Moon is right for this today, but none of its hours is a good one.', 'muhurta'),
-  cbGood: (house) => withTerm('The Moon is strong for you today.', `Chandra Bala: ${ord(house)} from your Moon`),
-  cbBad: (house) => withTerm('The Moon is weak for you today.', `Chandra Bala: ${ord(house)} from your Moon`),
+  cbGood: (house) => withTerm('The Moon is strong for you today.', `Chandra Bala: ${ordinal(house)} from your Moon`),
+  cbBad: (house) => withTerm('The Moon is weak for you today.', `Chandra Bala: ${ordinal(house)} from your Moon`),
   kharmas: (dhanu) => withTerm(`A month when weddings and house-warmings are not held (the Sun is in ${dhanu ? 'Sagittarius' : 'Pisces'}).`, 'Kharmas'),
   chaturmas: (m) => withTerm('The four months when the gods sleep: weddings and house-warmings wait.', `Chaturmas (${LUNAR_MONTHS[m]})`),
   adhika: (m) => withTerm('An extra month in the Indian calendar: avoided for ceremonies.', `Adhika ${LUNAR_MONTHS[m]}`),

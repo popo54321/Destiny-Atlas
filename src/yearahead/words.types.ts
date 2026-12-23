@@ -11,6 +11,7 @@ import type { ZiweiYaWords } from '../arts/ziwei/yearAheadWords.ts'
 import type { FlyingStarsYaWords } from '../arts/flyingstars/yearAheadWords.ts'
 import type { SajuYaWords } from '../arts/saju/yearAheadWords.ts'
 import type { ArtId } from '../arts/ids.ts'
+import type { Lang } from '../i18n/langChoice.ts'
 import type { BaziYaWords } from '../arts/bazi/yearAheadWords.ts'
 
 /**
@@ -20,6 +21,7 @@ import type { BaziYaWords } from '../arts/bazi/yearAheadWords.ts'
 type SunBack = { on: YMD; time: string; sameDay: boolean } | null
 
 export interface YaWords {
+  lang: Lang
   /** Month names, January first. */
   months: readonly string[]
   /** "15 Mar 2026". */

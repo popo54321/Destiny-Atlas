@@ -30,7 +30,7 @@ describe('people store', () => {
     const file = exportPeople()
     removePerson(id)
     expect(getPeople().people).toHaveLength(1)
-    expect(importPeople(file)).toBe(2)
+    expect(importPeople(file).loaded).toBe(2)
     const s = getPeople()
     expect(s.people.map((p) => p.form.name)).toContain('Qiqi')
     expect(s.meId).toBe(first)
@@ -64,7 +64,7 @@ describe('gender migration', () => {
       activeId: 'x',
       meId: 'x',
     })
-    expect(importPeople(file, 'replace')).toBe(1)
+    expect(importPeople(file).loaded).toBe(1)
     const p = getPeople().people[0]
     expect(p.form.gender).toBe('male')
     expect(p.form.place).toEqual(DEFAULT_FORM.place)
@@ -81,7 +81,7 @@ describe('gender migration', () => {
       plumHistory: [{ at: '2026-12-01T10:00:00Z', q: 'New job?' }],
       liuyaoHistory: [{ values: [7, 8, 9, 7, 6, 8] }],
     })
-    expect(importPeople(file, 'replace')).toBe(1)
+    expect(importPeople(file).loaded).toBe(1)
     const s = getPeople()
     expect(s.people.map((p) => p.form.name)).toEqual(['With casts'])
     expect(Object.keys(s).sort()).toEqual(['activeId', 'meId', 'people'])

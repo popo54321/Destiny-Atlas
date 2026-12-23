@@ -1,18 +1,9 @@
-import { A, SIGNS, placePoint, pointLon, sunTimes, type Body, type Point, type Sign } from '../../astro/ephemeris.ts'
+import { todayIso } from '../../core/time/index.ts'
+import { bisect } from '../../astro/bisect.ts'
+import { A, SIGNS, placePoint, pointLon, type Body, type Point, type Sign, norm } from '../../astro/ephemeris.ts'
 
 const HOUR = 3600_000
-const signIdx = (lon: number) => Math.floor((((lon % 360) + 360) % 360) / 30)
-
-/** Finds the moment in [a, b] where f changes value, to within a minute. */
-export function bisect<T>(a: number, b: number, f: (t: number) => T): number {
-  const fa = f(a)
-  while (b - a > 60_000) {
-    const m = (a + b) / 2
-    if (f(m) === fa) a = m
-    else b = m
-  }
-  return b
-}
+const signIdx = (lon: number) => Math.floor(norm(lon) / 30)
 
 export type WEvent =
   | { kind: 'ingress'; at: Date; body: Point; to: Sign }
@@ -96,7 +87,7 @@ export function westernMonth(year: number, month: number): WDay[] {
     const noon = new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12)
     days.push({
       date: d,
-      iso: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`,
+      iso: todayIso(d),
       moonSign: SIGNS[signIdx(pointLon('Moon', noon))],
       phase: A.MoonPhase(noon),
       events: ev.filter((x) => x.at >= d && x.at < next),
@@ -127,43 +118,6 @@ export function retroPeriods(year: number): { body: Body; from: Date; to: Date }
   return out.sort((a, b) => a.from.getTime() - b.from.getTime())
 }
 
-const CHALDEAN: Body[] = ['Saturn', 'Jupiter', 'Mars', 'Sun', 'Venus', 'Mercury', 'Moon']
-const DAY_RULER: Body[] = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn']
-
-export interface PlanetHour {
-  index: number
-  night: boolean
-  from: Date
-  to: Date
-  ruler: Body
-}
-
-/** Planetary hours: the day from sunrise to sunset and the night to the next sunrise, each split into 12. */
-export function planetaryHours(day: Date, latitude: number, longitude: number): PlanetHour[] | null {
-  const midnight = new Date(day.getFullYear(), day.getMonth(), day.getDate())
-  const t1 = sunTimes(midnight, latitude, longitude)
-  if (!t1.rise) return null
-  const t2 = sunTimes(t1.rise, latitude, longitude)
-  const t3 = sunTimes(new Date(t1.rise.getTime() + 20 * HOUR), latitude, longitude)
-  const rise = t1.rise
-  const set = t2.set
-  const nextRise = t3.rise
-  if (!set || !nextRise) return null
-  let k = CHALDEAN.indexOf(DAY_RULER[midnight.getDay()])
-  const out: PlanetHour[] = []
-  for (const [night, a, b] of [
-    [false, rise, set],
-    [true, set, nextRise],
-  ] as const) {
-    const len = (b.getTime() - a.getTime()) / 12
-    for (let i = 0; i < 12; i++) {
-      out.push({ index: i + 1, night, from: new Date(a.getTime() + i * len), to: new Date(a.getTime() + (i + 1) * len), ruler: CHALDEAN[k % 7] })
-      k++
-    }
-  }
-  return out
-}
-
 export const HOUR_USE: Record<string, string> = {
   Sun: 'meeting people in charge, asking for recognition',
   Moon: 'home, family, the public and anything to do with feelings',
@@ -173,4 +127,3 @@ export const HOUR_USE: Record<string, string> = {
   Jupiter: 'money, law, teachers, growth and big requests',
   Saturn: 'property, planning, discipline and finishing old tasks',
 }
-

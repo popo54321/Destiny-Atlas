@@ -5,7 +5,7 @@ import { useMemo, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
 import { longDate, shortDate } from '../../i18n/dates.ts'
 import { useLang } from '../../i18n/lang.ts'
-import { MOVERS, lahiriMoves, movesBetween, signNow, thaiChartOf, type Move, type Mover } from '../../arts/planetMoves.ts'
+import { MOVERS, lahiriMoves, movesBetween, signNow, thaiOf, thaiOutside, type Move, type Mover } from '../../arts/planetMoves.ts'
 import { todayYmd } from '../../core/time/index.ts'
 import { isoOf } from '../../core/time/date.ts'
 import { MOVE_SOURCES } from '../../sections/birth/sources.ts'
@@ -59,7 +59,7 @@ export default function MovesPage({ go }: TabProps) {
   const lead = all.find((m) => isoOf(m.date) >= isoOf(today))!
   const leadDays = daysBetween(today, lead.date)
 
-  const own = person ? thaiChartOf(person.views.chart) : null
+  const own = person ? thaiOf(person.views.chart) : null
   const rising = picked ?? own?.lagna?.sign ?? null
   const mine = picked === null && !!own?.lagna
   const chart = mine ? own : null
@@ -138,8 +138,8 @@ export default function MovesPage({ go }: TabProps) {
       {!own?.lagna && (
         <section className="card moves-ask">
           <h3>{w.noTimeTitle}</h3>
-          <p>{!person ? w.nobody : own!.timeKnown ? w.noPlace : w.noTime}</p>
-          {!own?.timeKnown && (
+          <p>{!person ? w.nobody : !own ? thaiOutside(lang) : own.timeKnown ? w.noPlace : w.noTime}</p>
+          {(!person || (own && !own.timeKnown)) && (
             <button type="button" className="btn" onClick={() => go('people')}>
               {person ? w.addTime : w.addBirth}
             </button>

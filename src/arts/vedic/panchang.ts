@@ -3,8 +3,8 @@
 // months, special days, and the personal Tara Bala and Chandra Bala.
 import { localToUtc } from '../../chart/engine/time.ts'
 import { A } from '../../astro/ephemeris.ts'
-import { BAD_YOGAS, nakshatraOf, panchangIndices, sunMoon } from './vedic.ts'
-import { daysInMonth, pad2, type Place } from '../../core/time/index.ts'
+import { BAD_YOGAS, houseFrom, nakshatraOf, panchangIndices, sunMoon } from './vedic.ts'
+import { daysInMonth, isoOf, type Place, weekdayOf } from '../../core/time/index.ts'
 
 export { BANGKOK, type Place } from '../../core/time/index.ts'
 
@@ -14,7 +14,7 @@ export interface Limb {
   ends: number | null
 }
 
-type Special = 'Ekadashi' | 'Purnima' | 'Amavasya' | 'Sankranti' | 'Pradosha'
+export type Special = 'Ekadashi' | 'Purnima' | 'Amavasya' | 'Sankranti' | 'Pradosha'
 
 export interface PanchangDay {
   iso: string
@@ -48,6 +48,9 @@ const HOUR = 3600000
 const DAY = 86400000
 const RAHU = [8, 2, 7, 5, 6, 4, 3]
 const YAMA = [5, 4, 3, 2, 1, 7, 6]
+/** The empty lunar days, and the half-days called Vishti (Bhadra). */
+export const RIKTA = [4, 9, 14, 19, 24, 29]
+export const isVishti = (karana: number) => karana > 0 && karana < 57 && karana % 7 === 0
 const GULIKA = [7, 6, 5, 4, 3, 2, 1]
 
 /** Moments when a stepwise index changes between two times, refined to under a minute. */
@@ -146,18 +149,18 @@ export function panchangMonth(year: number, month: number, place: Place, first =
   const nDays = daysInMonth(year, month)
   const midnight = (d: number) => localToUtc({ year, month, day: d, hour: 0, minute: 0 }, place.timeZone)
   const end = Math.min(last, nDays)
-  // Sunrises by day of the month, from the day before the first one wanted.
+  // Sunrises by day of the month, from the day before the first one wanted (0, the last of the month before) to the day after the last.
   const rises: number[] = []
-  for (let d = Math.max(1, first - 1); d <= end + 1; d++) rises[d - 1] = sunEvent(obs, 1, midnight(d))
+  for (let d = first - 1; d <= end + 1; d++) rises[d] = sunEvent(obs, 1, midnight(d))
   const tithiAt = (t: number) => panchangIndices(t).tithi
   const tAtRise = rises.map(tithiAt)
   const days: PanchangDay[] = []
   let monthCache: { from: number; to: number; m: ReturnType<typeof amantaMonth> } | null = null
   for (let d = first; d <= end; d++) {
-    const sunrise = rises[d - 1]
-    const next = rises[d]
+    const sunrise = rises[d]
+    const next = rises[d + 1]
     const sunset = sunEvent(obs, -1, sunrise)
-    const wd = new Date(Date.UTC(year, month - 1, d)).getUTCDay()
+    const wd = weekdayOf({ year, month, day: d })
     const p = panchangIndices(sunrise)
     const tithis = limbs((t) => panchangIndices(t).tithi, sunrise, next)
     const nakshatras = limbs((t) => nakshatraOf(sunMoon(t).moon).index, sunrise, next)
@@ -169,8 +172,8 @@ export function panchangMonth(year: number, month: number, place: Place, first =
     // Special tithis belong to the day whose sunrise they hold, or, when skipped (kshaya), to the day they run in.
     const special: Special[] = []
     const ran = new Set(tithis.map((x) => x.index))
-    const held = (k: number) => tAtRise[d - 1] === k && (d === 1 || tAtRise[d - 2] !== k)
-    const skipped = (k: number) => ran.has(k) && tAtRise[d - 1] !== k && tAtRise[d] !== k
+    const held = (k: number) => tAtRise[d] === k && tAtRise[d - 1] !== k
+    const skipped = (k: number) => ran.has(k) && tAtRise[d] !== k && tAtRise[d + 1] !== k
     const has = (k: number) => held(k) || skipped(k)
     if (has(11) || has(26)) special.push('Ekadashi')
     if (has(15)) special.push('Purnima')
@@ -188,14 +191,14 @@ export function panchangMonth(year: number, month: number, place: Place, first =
 
     const cautions: string[] = []
     const t = p.tithi
-    if ([4, 9, 14, 19, 24, 29].includes(t)) cautions.push('Rikta (empty) tithi')
+    if (RIKTA.includes(t)) cautions.push('Rikta (empty) tithi')
     if (t === 30) cautions.push('Amavasya, the new moon')
     if (BAD_YOGAS.has(p.yoga)) cautions.push('inauspicious yoga')
-    if (karanas[0].index % 7 === 0 && karanas[0].index > 0 && karanas[0].index < 57) cautions.push('Vishti (Bhadra) karana')
+    if (isVishti(karanas[0].index)) cautions.push('Vishti (Bhadra) karana')
     const good = [2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 18, 20, 22, 25, 26, 27].includes(t) && !BAD_YOGAS.has(p.yoga) && !cautions.length
 
     days.push({
-      iso: `${year}-${pad2(month)}-${pad2(d)}`,
+      iso: isoOf({ year, month, day: d }),
       date: { year, month, day: d },
       weekday: wd,
       sunrise,
@@ -256,7 +259,7 @@ export function taraOf(birthNak: number, dayNak: number): number {
 
 /** Chandra Bala: the day's Moon sign counted from the natal Moon sign. */
 export function chandraBala(natalMoonSign: number, daySign: number): { house: number; good: boolean | null; label: string } {
-  const house = ((daySign - natalMoonSign + 12) % 12) + 1
+  const house = houseFrom(natalMoonSign, daySign)
   if ([1, 3, 6, 7, 10, 11].includes(house)) return { house, good: true, label: 'strong Moon' }
   if (house === 8) return { house, good: false, label: 'Chandrashtama (Moon in the 8th): the most sensitive days of the month' }
   if ([4, 12].includes(house)) return { house, good: false, label: 'weak Moon' }
@@ -266,13 +269,6 @@ export function chandraBala(natalMoonSign: number, daySign: number): { house: nu
 const feelOf = (tara: number, cb: ReturnType<typeof chandraBala>): 'good' | 'bad' | 'neutral' => {
   const good = TARAS[tara].good
   return good === false || cb.house === 8 ? 'bad' : good && cb.good ? 'good' : 'neutral'
-}
-
-/** The person's day as it stands at sunrise only. Nothing on a page uses it any more: personalParts follows the day, and Good days reads the hour. */
-export function personalDay(birthNak: number, natalMoonSign: number, d: PanchangDay) {
-  const tara = taraOf(birthNak, d.nakshatras[0].index)
-  const cb = chandraBala(natalMoonSign, d.moonSign)
-  return { tara, cb, feel: feelOf(tara, cb) }
 }
 
 /** A stretch of the day in which the Moon stands the same way to a person. */

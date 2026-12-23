@@ -1,13 +1,15 @@
 // Every word of the Western astrology reading, kept apart from the rules in
 // reading.ts. English is here; Thai is in words.th.ts with the same shape.
 // The reading code picks one set with pick(WESTERN_WORDS, lang).
-import { POINT_GLYPH, SIGN_GLYPH, fmtDeg, type Sign } from '../../astro/ephemeris.ts'
+import { MONTHS_EN, SHORT_DAYS_EN } from '../../i18n/dates.ts'
+import { POINT_GLYPH, SIGNS, SIGN_GLYPH, fmtDeg, type PhaseName, type Sign } from '../../astro/ephemeris.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { PLAIN_ELEMENT, PLAIN_FORCE, PLAIN_LINK, PLAIN_MODE, PLAIN_MOON_NEED, PLAIN_PHASE, PLAIN_POINT, PLAIN_TRANSIT_VERB } from './plainTexts.ts'
 import { ASPECT_TEXT, DIGNITY_TEXT, ELEMENT_TEXT, HOUSE_TEXT, MODALITY_TEXT, POINT_TEXT, SIGN_TEXT } from './texts.ts'
 import { HOUR_USE, QUARTER } from './westernDays.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, ordinal, cap } from '../../core/text/index.ts'
+import type { SlowPoint } from './western.ts'
 import type { Key, WesternWords } from './words.types.ts'
 
 export type { Key, AspectFacts, WesternWords } from './words.types.ts'
@@ -15,9 +17,6 @@ export type { Key, AspectFacts, WesternWords } from './words.types.ts'
 const kwOf = (x: string) => x.replace(/, ([^,]+)$/, ' and $1')
 const kw = (s: Sign) => kwOf(SIGN_TEXT[s].keywords)
 const art = (x: string) => (/^[aeiou]/i.test(x) ? 'an ' : 'a ') + x
-const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
-const capFirst = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
-const SIGNS_EN = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'] as const
 const POINT_NAMES: Key[] = ['Sun', 'Moon', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto', 'Node', 'Lilith', 'Ascendant', 'Midheaven']
 const name = (k: string) => (k === 'Node' ? 'North Node' : k === 'Lilith' ? 'Black Moon Lilith' : k)
 const your = (k: string) => `your ${PLAIN_POINT[k as Key]}`
@@ -28,7 +27,7 @@ const TRANSIT_VERB: Record<string, string> = {
   Trine: 'eases and supports',
   Sextile: 'opens chances for',
 }
-const PHASE_TEXT: Record<string, string> = {
+const PHASE_TEXT: Record<PhaseName, string> = {
   'New Moon': 'New Moon people are instinctive starters, acting on vision before evidence.',
   'Waxing Crescent': 'Crescent Moon people push past the old to establish something new.',
   'First Quarter': 'First Quarter people are builders who do well with challenges and decisions.',
@@ -38,12 +37,10 @@ const PHASE_TEXT: Record<string, string> = {
   'Last Quarter': 'Last Quarter people question old systems and rethink their beliefs.',
   'Waning Crescent': 'Balsamic Moon people finish cycles and prepare the ground for what comes next.',
 }
-const PHASES = Object.keys(PHASE_TEXT)
 const pct = (rows: [string, number][]) => rows.map(([k, v]) => `${k} ${v}%`).join(', ')
 
 export const EN: WesternWords = {
-  list,
-  sign: Object.fromEntries(SIGNS_EN.map((s) => [s, s])) as Record<Sign, string>,
+  sign: Object.fromEntries(SIGNS.map((s) => [s, s])) as Record<Sign, string>,
   point: Object.fromEntries(POINT_NAMES.map((k) => [k, name(k)])) as Record<Key, string>,
   label: Object.fromEntries(POINT_NAMES.map((k) => [k, k === 'Node' ? 'North Node' : k])) as Record<Key, string>,
   deg: fmtDeg,
@@ -53,20 +50,10 @@ export const EN: WesternWords = {
   aspectText: ASPECT_TEXT,
   aspectName: { Conjunction: 'Conjunction', Opposition: 'Opposition', Trine: 'Trine', Square: 'Square', Sextile: 'Sextile', Quincunx: 'Quincunx' },
   element: { Fire: 'Fire', Earth: 'Earth', Air: 'Air', Water: 'Water' },
-  modality: { Cardinal: 'Cardinal', Fixed: 'Fixed', Mutable: 'Mutable' },
-  elementText: ELEMENT_TEXT,
-  modalityText: MODALITY_TEXT,
-  dignityText: DIGNITY_TEXT,
   dignityName: { domicile: 'domicile', exaltation: 'exaltation', detriment: 'detriment', fall: 'fall' },
-  phaseName: Object.fromEntries(PHASES.map((p) => [p, p])),
-  phaseText: PHASE_TEXT,
+  phaseName: Object.fromEntries(Object.keys(PHASE_TEXT).map((p) => [p, p])) as Record<PhaseName, string>,
   plainPoint: PLAIN_POINT,
-  plainMoonNeed: PLAIN_MOON_NEED,
-  plainElement: PLAIN_ELEMENT,
   plainMode: PLAIN_MODE,
-  plainPhase: PLAIN_PHASE,
-  plainLink: PLAIN_LINK,
-  plainForce: PLAIN_FORCE,
 
   headline: (o) => `${list([`Sun in ${o.sun}`, `Moon in ${o.moon.join(' or ')}`, ...(o.asc ? [`${o.asc} rising`] : [])])}. Strongest element: ${o.element}.`,
   plainHeadline: (o) =>
@@ -82,7 +69,7 @@ export const EN: WesternWords = {
         : `Moon in ${s}. Emotionally you are ${kw(s)}.${d ? ` The Moon is ${DIGNITY_TEXT[d]}.` : ''} You feel safe through ${SIGN_TEXT[s].gift}, and under stress you may slip into ${SIGN_TEXT[s].shadow}.${!timeKnown ? ` The Moon was in ${s} all that day, so its sign holds without a birth time. Its exact degree does not, so its links to the other planets are left out.` : ''}`,
     asc: (asc, ruler) => `${asc.sign} rising (${fmtDeg(asc)}). People first meet you as ${kw(asc.sign)}. Your chart ruler is ${ruler}, so its placement colours your whole life path.`,
     noAsc: 'Rising sign: add an exact birth time and place to see your ascendant and houses.',
-    phase: (n, ill) => `The Moon was a ${n} (${ill}% lit) when you were born. ${PHASE_TEXT[n] ?? ''}`,
+    phase: (n, ill) => `The Moon was a ${n} (${ill}% lit) when you were born. ${PHASE_TEXT[n]}`,
     plainTitle: 'Who you are at heart',
     plainSun: (s) => `Your star sign is ${s}. ${SIGN_TEXT[s].profile} Watch out for ${SIGN_TEXT[s].shadow}.`,
     plainMoon: ([s, other], timeKnown) =>
@@ -90,7 +77,7 @@ export const EN: WesternWords = {
         ? `On the inside it is one of two things: either ${PLAIN_MOON_NEED[s]}, or ${PLAIN_MOON_NEED[other]}. Your birth time would settle which.`
         : `On the inside, ${PLAIN_MOON_NEED[s]}. Under stress you may slip into ${SIGN_TEXT[s].shadow}.${!timeKnown ? ' This part holds even without a birth time.' : ''}`,
     plainAsc: (asc, phase) =>
-      `${asc ? `People meeting you for the first time see someone ${kw(asc)}.` : 'Add your exact birth time and place to see how you come across to others.'} ${PLAIN_PHASE[phase] ?? ''}`.trim(),
+      `${asc ? `People meeting you for the first time see someone ${kw(asc)}.` : 'Add your exact birth time and place to see how you come across to others.'} ${PLAIN_PHASE[phase]}`,
   },
   planets: {
     title: 'The planets in your chart',
@@ -180,7 +167,7 @@ export const EN: WesternWords = {
       `${name(a.a)} ${a.glyph} your ${name(a.b)} (${a.name.toLowerCase()}, ${a.applying ? 'building' : 'fading'}): ${name(a.a)}, ${POINT_TEXT[a.a as Key].role}, ${TRANSIT_VERB[a.name]} ${POINT_TEXT[a.b as Key].role}.`,
     noTransit: 'No slow planet is in an exact aspect to your chart right now, so this is a steady period.',
     plainProg: (s) => `Right now your inner focus is on being ${kw(s)}. This mood shifts every two to three years.`,
-    plainTransit: (a) => `${PLAIN_FORCE[a.a] ?? capFirst(PLAIN_POINT[a.a as Key])} ${PLAIN_TRANSIT_VERB[a.name]} ${your(a.b)}, ${a.applying ? 'and you may notice it more as the weeks go by' : 'but it is already easing off'}.`,
+    plainTransit: (a) => `${PLAIN_FORCE[a.a as SlowPoint] ?? cap(PLAIN_POINT[a.a as Key])} ${PLAIN_TRANSIT_VERB[a.name]} ${your(a.b)}, ${a.applying ? 'and you may notice it more as the weeks go by' : 'but it is already easing off'}.`,
     plainNoTransit: 'No big outside pressures are at work right now, so this is a steady time to build.',
     plainAges: (ages, past) => {
       const at = (xs: number[]) => `age${xs.length > 1 ? 's' : ''} ${list(xs.map(String))}`
@@ -192,8 +179,8 @@ export const EN: WesternWords = {
     saturnPasses: 'Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.',
   },
 
-  months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-  weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  months: MONTHS_EN,
+  weekdays: SHORT_DAYS_EN,
   quarter: QUARTER.map((q) => ({ name: q.name, text: q.text })),
   hourLine: Object.fromEntries(Object.entries(HOUR_USE).map(([k, v]) => [k, `${k} hours suit ${v}.`])),
   hourUse: HOUR_USE,

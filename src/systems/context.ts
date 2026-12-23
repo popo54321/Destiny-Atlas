@@ -13,7 +13,7 @@ import { nineStarChart, solarYearMonth } from '../arts/ninestar/ninestar.ts'
 import type { NameEntry } from '../arts/numerology/names.ts'
 import { numerologyChart } from '../arts/numerology/reading.ts'
 import { sajuChart } from '../arts/saju/chart.ts'
-import { thaiChart } from '../arts/thai/thai.ts'
+import { thaiOf } from '../arts/thai/thai.ts'
 import { vedicExtras, vedicFromChart } from '../arts/vedic/reading.ts'
 import { westernFromChart } from '../arts/western/western.ts'
 import { lunarOf, ziweiChart } from '../arts/ziwei/chart.ts'
@@ -90,7 +90,7 @@ export class Context {
   homes = () => this.once('homes', () => (this.opts.personId ? loadHomes(this.opts.personId) : []))
   nineStar = () => this.once('ns', () => nineStarChart(this.base))
   saju = () => this.once('saju', () => sajuChart(this.base))
-  thai = () => this.once('thai', () => thaiChart(this.base, this.today))
+  thai = () => this.once('thai', () => thaiOf(this.base, this.today))
   vedic = () => this.once('vedic', () => vedicFromChart(this.base))
   vedicEx = () => this.once('vedicEx', () => vedicExtras(this.vedic(), this.today))
   western = () =>

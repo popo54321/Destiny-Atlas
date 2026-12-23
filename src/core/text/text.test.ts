@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { andList, dashList, safe, safeOr, tFor } from '.'
+import { hearHiddenErrors } from './safe.ts'
 
 describe('andList', () => {
   it('joins with commas and a final "and"', () => {
@@ -27,10 +28,13 @@ describe('safe and safeOr', () => {
     expect(safe(() => 1)).toBe(1)
     expect(safeOr(() => 1, null)).toBe(1)
   })
-  it('gives undefined, null or the fallback when the call throws', () => {
+  it('gives undefined, null or the fallback when the call throws, and tells who listens', () => {
+    const heard: unknown[] = []
+    hearHiddenErrors((e) => heard.push(e))
     expect(safe(boom)).toBeUndefined()
     expect(safeOr(boom, null)).toBeNull()
     expect(safeOr(boom, [])).toEqual([])
+    expect(heard).toHaveLength(3)
   })
 })
 

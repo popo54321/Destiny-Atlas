@@ -1,16 +1,19 @@
 import { S, type DayPlanet, type YMD } from './thai.ts'
-import { daysInMonth } from '../../core/time/index.ts'
+import { daysInMonth, hhmm, isoOf } from '../../core/time/index.ts'
 
 /** Minutes between the Thai astrological clock (UTC+06:42) and Thai time (UTC+07:00). */
 export const THAI_CLOCK_SHIFT = 18
 export const thaiTime = (minute: number) => {
   const m = Math.round(minute + THAI_CLOCK_SHIFT)
   const mm = ((m % 1440) + 1440) % 1440
-  return `${String(Math.floor(mm / 60)).padStart(2, '0')}:${String(mm % 60).padStart(2, '0')}`
+  return hhmm(mm)
 }
 
 /** Day planet of a calendar date: 1 Sunday to 7 Saturday. */
 export const dayPlanetOf = (d: YMD): DayPlanet => (S.weekday(d) + 1) as DayPlanet
+
+/** วันเถลิงศก, the day in April on which a จ.ศ. year begins and its กาลโยค weekdays change. */
+export const eraStart = (cs: number): YMD => S.fromJdn(S.eraYear(cs).thaloengSokJdn)
 
 export interface ThaiDay {
   date: YMD
@@ -28,7 +31,7 @@ export function thaiMonth(year: number, month: number): ThaiDay[] {
     const date = { year, month, day }
     out.push({
       date,
-      iso: `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`,
+      iso: isoOf(date),
       weekday: S.weekday(date),
       planet: dayPlanetOf(date),
       lunar: S.toThaiLunar(date),
@@ -58,19 +61,19 @@ export function yamAttakan(date: YMD): Yam[] {
     const start = cycle.indexOf(p === 8 ? 4 : p)
     for (let i = 0; i < 8; i++) {
       const fromMin = (night ? 18 * 60 : 6 * 60) + i * 90
-      const hhmm = (m: number) => `${String(Math.floor((m % 1440) / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`
-      out.push({ index: i + 1, night, from: hhmm(fromMin), to: hhmm(fromMin + 90), planet: cycle[(start + (i % 7)) % 7] })
+      out.push({ index: i + 1, night, from: hhmm(fromMin % 1440), to: hhmm((fromMin + 90) % 1440), planet: cycle[(start + (i % 7)) % 7] })
     }
   }
   return out
 }
 
 export type DayFeel = 'good' | 'bad' | 'neutral'
+/** ศรี, เดช and มนตรี help, กาลกิณี harms, the other four do neither. */
+export const placeFeel = (place: S.TaksaPlace): DayFeel => (place === 'ศรี' || place === 'เดช' || place === 'มนตรี' ? 'good' : place === 'กาลกิณี' ? 'bad' : 'neutral')
 /** How a weekday planet sits in a person's ทักษา. */
 export function taksaFeel(birthPlanet: DayPlanet, planet: DayPlanet): { place: S.TaksaPlace; feel: DayFeel } {
   const place = S.taksaPlace(birthPlanet, planet)
-  const feel: DayFeel = place === 'ศรี' || place === 'เดช' || place === 'มนตรี' ? 'good' : place === 'กาลกิณี' ? 'bad' : 'neutral'
-  return { place, feel }
+  return { place, feel: placeFeel(place) }
 }
 
 /** กาลโยค on one weekday from both sides: the good is not counted, for the bad side is taken first. */

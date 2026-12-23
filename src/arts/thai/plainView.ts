@@ -3,11 +3,15 @@
 // src/arts/bazi/plainChart.ts. The reading text itself lives in words.ts.
 import type { DignityKey, ReukGroup, TaksaPlace } from 'suriyayatra'
 import type { Lang } from '../../i18n/lang.ts'
+import { eraYear, yearIn } from '../../i18n/years.ts'
+import { THAI_FROM } from './thai.ts'
 
 /** A label in everyday words and the art's own term for it ('' when there is none). */
 type Labelled = [string, string]
 
 export interface ThaiViewWords {
+  /** For a birth before the years the art covers (THAI_FROM). */
+  outside: string
   title: Labelled
   born: string
   moonDate: string
@@ -47,9 +51,14 @@ export interface ThaiViewWords {
     term: (th: string, en: string) => string
     bar: string
   }
+  thaiBirthChartDrawing: string
+  yourReading: string
 }
 
 const EN: ThaiViewWords = {
+  get outside() {
+    return `This Thai art covers births from ${yearIn(THAI_FROM, 'en')} on.`
+  },
   title: ['Your Thai birth chart', 'ดวงชะตา'],
   born: 'Born on a',
   moonDate: 'Thai moon date',
@@ -122,9 +131,14 @@ const EN: ThaiViewWords = {
     term: (th, en) => `ดาวเสวย: ${th} (${en})`,
     bar: 'The eight chapters, with your age when each one starts',
   },
+  thaiBirthChartDrawing: 'Thai birth chart drawing',
+  yourReading: 'Your reading',
 }
 
 const TH: ThaiViewWords = {
+  get outside() {
+    return `ศาสตร์ไทยนี้ดูได้เฉพาะคนที่เกิดตั้งแต่ปี ${eraYear(THAI_FROM, 'th')} เป็นต้นไป`
+  },
   title: ['ดวงชะตาของคุณ', 'โหราศาสตร์ไทย'],
   born: 'เกิด',
   moonDate: '',
@@ -197,6 +211,8 @@ const TH: ThaiViewWords = {
     term: (th) => `ดาวเสวย: ${th}`,
     bar: 'แปดช่วงของชีวิต ตัวเลขคืออายุตอนเริ่มแต่ละช่วง',
   },
+  thaiBirthChartDrawing: 'ภาพดวงชะตา',
+  yourReading: 'คำทำนายดวงกำเนิด',
 }
 
 export const THAI_VIEW: Record<Lang, ThaiViewWords> = { en: EN, th: TH }

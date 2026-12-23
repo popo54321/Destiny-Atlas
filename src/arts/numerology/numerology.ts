@@ -145,7 +145,7 @@ export interface NameNumbers {
   capstone: Letter
   firstVowel: Letter | null
   /** Every Y in the name and how it was counted. */
-  ys: { part: string; index: number; vowel: boolean }[]
+  ys: { part: string; vowel: boolean }[]
 }
 
 const sumParts = (xs: number[]) => reduce(xs.reduce((a, b) => a + b, 0))
@@ -171,7 +171,7 @@ export function nameNumbers(name: string, y: YRule = 'auto'): NameNumbers | null
       counts[v]++
       all += v
       const vowel = isVowelAt(part, i, y)
-      if (c === 'Y') ys.push({ part, index: i, vowel })
+      if (c === 'Y') ys.push({ part, vowel })
       if (vowel) {
         vowels += v
         vowelIdx.push(i)

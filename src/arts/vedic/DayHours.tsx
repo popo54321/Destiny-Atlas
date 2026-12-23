@@ -3,7 +3,8 @@
 import { SLOT_WORD } from '../../core/tone/index.ts'
 import { splitTerm } from '../../calendar/gooddays/term.ts'
 import type { Lang } from '../../i18n/lang.ts'
-import { beforeDawn, horas, varjyam, type DayHours as Hours } from './dayHours.ts'
+import { planetHours } from '../../calendar/gooddays/sun.ts'
+import { beforeDawn, varjyam, type DayHours as Hours } from './dayHours.ts'
 import { durMuhurta } from './goodDays.ts'
 import { first, span, type Clock } from './clock.ts'
 import { DAY_HOURS } from './dayHoursWords.ts'
@@ -61,7 +62,7 @@ export function HourDetails({ d, t, lang }: { d: PanchangDay; t: Clock; lang: La
   const list = (xs: [number, number][]) => xs.map((x) => span(t, x, w.next)).join(lang === 'th' ? ' และ ' : ' and ')
   const dawn = beforeDawn(d)
   const bad = varjyam(d)
-  const hs = horas(d)
+  const hs = planetHours(d, d.weekday)
   return (
     <ul>
         <li><b>{w.dawn}</b> {span(t, dawn, w.next)}</li>
@@ -70,7 +71,7 @@ export function HourDetails({ d, t, lang }: { d: PanchangDay; t: Clock; lang: La
         <li>
           <b>{w.hora}</b> {w.horaNote}{' '}
           {hs.map((h, i) => (
-            <span key={h.from} className="vd-hora">{t(h.from)} {w.planets[h.lord]}{i < 23 ? (lang === 'th' ? ' ' : ', ') : ''}</span>
+            <span key={h.from} className="vd-hora">{t(h.from)} {w.planets[h.ruler]}{i < 23 ? (lang === 'th' ? ' ' : ', ') : ''}</span>
           ))}
         </li>
     </ul>

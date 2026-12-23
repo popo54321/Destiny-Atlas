@@ -24,7 +24,7 @@ function get(): Answers {
   }
   return cache
 }
-const store = createStore(get)
+const store = createStore(get, KEYS.newArts, () => { cache = null })
 
 export function answerNewArts(arts: readonly ArtId[], answer: NewArtAnswer): void {
   if (arts.every((a) => get()[a] === answer)) return

@@ -35,9 +35,3 @@ export function pointsByHouse(c: VedicChart): number[] | null {
 export type Weight = 'heavy' | 'even' | 'light'
 /** 0 to 3 points heavy, 4 even, 5 to 8 light. Present-day practice (dekhopanchang.com/en/learn/gochar); no old text we opened gives a cut. */
 export const weightOf = (points: number): Weight => (points <= 3 ? 'heavy' : points === 4 ? 'even' : 'light')
-
-/** How a planet's stay in a sign weighs for this person; null when the points can't be worked out. */
-export function weightIn(c: VedicChart, planet: 'Jupiter' | 'Saturn', sign: number): Weight | null {
-  const points = pointsOf(c, planet)
-  return points ? weightOf(points[sign]) : null
-}

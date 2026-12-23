@@ -3,20 +3,18 @@
 // Saturn stand counted from the birth Moon, with Sade Sati and Saturn's other testing stretches and
 // Jupiter's moves as dates of their own (ROADMAP J36). yearAhead.ts reads these through the
 // registry (ARTS.vedic.yearAhead).
-import type { ChartResult } from '../../chart/engine/chart.ts'
+import { bisect } from '../../astro/bisect.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
-import { safeOr } from '../../core/text/index.ts'
 import type { Tone } from '../../core/tone/index.ts'
 import { ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
 import type { JupiterSay } from './yearAheadWords.ts'
 import { strength as grahaStrength, vedicFromChart } from './reading.ts'
-import { currentDasha, siderealLon, type Graha, type VedicChart } from './vedic.ts'
+import { currentDasha, houseFrom, siderealLon, type Graha, type VedicChart } from './vedic.ts'
 import { pointsOf, weightOf, type Weight } from './ashtakavarga.ts'
 import { saturnPhases } from './yogas.ts'
 import type { SaturnPhase } from './yogas.types.ts'
-import { bisect } from '../western/westernDays.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
 
 /**
@@ -39,7 +37,7 @@ const KARAKA: Record<Graha, DayTopic[]> = {
 const LEVEL = { strong: 1, mixed: 0, weak: -1 } as const
 
 /** The month's topics: the sub-period lord's topics count ±2 by its strength, the dasha lord's ±1; other topics have no view. */
-export function vedicMonthTopics(maha: Graha, ms: keyof typeof LEVEL, antar: Graha, as: keyof typeof LEVEL): Partial<Record<DayTopic, number>> {
+function vedicMonthTopics(maha: Graha, ms: keyof typeof LEVEL, antar: Graha, as: keyof typeof LEVEL): Partial<Record<DayTopic, number>> {
   const out: Partial<Record<DayTopic, number>> = {}
   for (const t of KARAKA[antar]) out[t] = 2 * LEVEL[as]
   for (const t of KARAKA[maha]) out[t] = Math.max(-2, Math.min(2, (out[t] ?? 0) + LEVEL[ms]))
@@ -55,7 +53,7 @@ const GOCHAR = {
 } as const
 const signAt = (g: 'Jupiter' | 'Saturn', t: number) => Math.floor(siderealLon(g, t) / 30)
 const rahuAt = (t: number) => Math.floor(siderealLon('Rahu', t) / 30)
-const fromMoon = (c: VedicChart, sign: number) => ((sign - c.grahas[1].sign + 12) % 12) + 1
+const fromMoon = (c: VedicChart, sign: number) => houseFrom(c.grahas[1].sign, sign)
 
 const pointStore = new WeakMap<VedicChart, Record<'Jupiter' | 'Saturn', number[] | null>>()
 /** A planet's points (Ashtakavarga) in a sign counted from the Moon, worked out once per chart. */
@@ -147,7 +145,8 @@ function gocharEvents(c: VedicChart, from: number, to: number, w: YaWords): YaEv
   return out
 }
 
-const STRENGTH_TONE = { strong: 'good', mixed: 'mixed', weak: 'hard' } as const
+/** A period's mark, by the strength of its planet. */
+export const STRENGTH_TONE = { strong: 'good', mixed: 'mixed', weak: 'hard' } as const
 
 function vedicMonth(c: VedicChart, t: number, w: YaWords): ArtMonth | null {
   const d = currentDasha(c, t)
@@ -180,21 +179,13 @@ function vedicEvents(c: VedicChart, from: number, to: number, w: YaWords): YaEve
   return out
 }
 
-/** The person's Vedic chart, worked out once per chart for all the months (null if it cannot be). */
-const charts = new WeakMap<ChartResult, VedicChart | null>()
-function chartOf(p: GdPerson): VedicChart | null {
-  if (!charts.has(p.chart)) charts.set(p.chart, safeOr(() => vedicFromChart(p.chart), null))
-  return charts.get(p.chart)!
-}
-
 /** The month's word: the dasha and sub-period running at mid-month. */
 export function yearMonth(p: GdPerson, { mid }: { mid: number }, w: YaWords): ArtMonth | null {
-  const c = chartOf(p)
-  return c ? vedicMonth(c, mid, w) : null
+  return vedicMonth(vedicFromChart(p.chart), mid, w)
 }
 
 /** The dates in the window when a dasha or a sub-period begins. */
 export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): YaEvent[] {
-  const c = chartOf(p)
-  return c ? [...vedicEvents(c, from, to, w), ...gocharEvents(c, from, to, w)] : []
+  const c = vedicFromChart(p.chart)
+  return [...vedicEvents(c, from, to, w), ...gocharEvents(c, from, to, w)]
 }

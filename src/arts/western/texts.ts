@@ -1,4 +1,5 @@
 import type { Point, Sign } from '../../astro/ephemeris.ts'
+import type { AspectName, Dignity, ElementW, Modality } from './western.ts'
 
 export const SIGN_TEXT: Record<Sign, { keywords: string; profile: string; gift: string; shadow: string }> = {
   Aries: { keywords: 'bold, direct, pioneering', profile: 'You meet life head on. You like to start things, act fast and lead by doing, and you are at your best with a challenge in front of you.', gift: 'courage, energy and honesty', shadow: 'impatience, temper and dropping things once the thrill fades' },
@@ -15,21 +16,21 @@ export const SIGN_TEXT: Record<Sign, { keywords: string; profile: string; gift: 
   Pisces: { keywords: 'imaginative, compassionate, spiritual', profile: 'You feel everything. You are drawn to art, music, healing and the unseen, and your empathy has few limits.', gift: 'compassion, imagination and intuition', shadow: 'escapism, vagueness and losing yourself in others' },
 }
 
-export const POINT_TEXT: Record<Point | 'Ascendant' | 'Midheaven', { role: string; asks: string }> = {
-  Sun: { role: 'your core self and purpose', asks: 'what makes you feel alive and who you are becoming' },
-  Moon: { role: 'your emotions and needs', asks: 'what makes you feel safe and how you react' },
-  Mercury: { role: 'your mind and communication', asks: 'how you think, learn and speak' },
-  Venus: { role: 'love, beauty and values', asks: 'what you find beautiful, how you love and what you value' },
-  Mars: { role: 'drive, desire and anger', asks: 'how you go after what you want and how you fight' },
-  Jupiter: { role: 'growth, luck and belief', asks: 'where life opens up and where you find meaning' },
-  Saturn: { role: 'discipline, limits and maturity', asks: 'where you must work hard and where you earn mastery' },
-  Uranus: { role: 'freedom and sudden change', asks: 'where you rebel and innovate' },
-  Neptune: { role: 'dreams, ideals and spirituality', asks: 'where you dissolve boundaries, for inspiration or confusion' },
-  Pluto: { role: 'power and transformation', asks: 'where you face crisis and rebirth' },
-  Node: { role: 'your life direction (North Node)', asks: 'the growth your life is pulling you toward' },
-  Lilith: { role: 'your raw, untamed side (Black Moon Lilith)', asks: 'what you refuse to give up to please others' },
-  Ascendant: { role: 'your outer manner and first impression', asks: 'how you meet the world and how others first see you' },
-  Midheaven: { role: 'your public path and calling', asks: 'what you are known for and the career you grow into' },
+export const POINT_TEXT: Record<Point | 'Ascendant' | 'Midheaven', { role: string }> = {
+  Sun: { role: 'your core self and purpose' },
+  Moon: { role: 'your emotions and needs' },
+  Mercury: { role: 'your mind and communication' },
+  Venus: { role: 'love, beauty and values' },
+  Mars: { role: 'drive, desire and anger' },
+  Jupiter: { role: 'growth, luck and belief' },
+  Saturn: { role: 'discipline, limits and maturity' },
+  Uranus: { role: 'freedom and sudden change' },
+  Neptune: { role: 'dreams, ideals and spirituality' },
+  Pluto: { role: 'power and transformation' },
+  Node: { role: 'your life direction (North Node)' },
+  Lilith: { role: 'your raw, untamed side (Black Moon Lilith)' },
+  Ascendant: { role: 'your outer manner and first impression' },
+  Midheaven: { role: 'your public path and calling' },
 }
 
 export const HOUSE_TEXT = [
@@ -47,7 +48,7 @@ export const HOUSE_TEXT = [
   'solitude, the unconscious, endings and hidden help',
 ]
 
-export const ASPECT_TEXT: Record<string, string> = {
+export const ASPECT_TEXT: Record<AspectName, string> = {
   Conjunction: 'are fused: they act together as one strong force',
   Opposition: 'pull in opposite directions; balance comes through awareness and relationships',
   Trine: 'flow together easily, a natural talent that can be taken for granted',
@@ -56,20 +57,20 @@ export const ASPECT_TEXT: Record<string, string> = {
   Quincunx: 'do not understand each other and need constant small adjustments',
 }
 
-export const ELEMENT_TEXT: Record<string, { high: string; low: string }> = {
+export const ELEMENT_TEXT: Record<ElementW, { high: string; low: string }> = {
   Fire: { high: 'Lots of Fire: enthusiasm, courage and the urge to act and inspire.', low: 'Little Fire: you may need to build confidence and spontaneity on purpose, or let others supply the spark.' },
   Earth: { high: 'Lots of Earth: practical, grounded and focused on real results.', low: 'Little Earth: routines, budgets and the body need deliberate attention.' },
   Air: { high: 'Lots of Air: ideas, conversation and connecting people.', low: 'Little Air: step back to see the bigger picture and put feelings into words.' },
   Water: { high: 'Lots of Water: deep feeling, intuition and empathy.', low: 'Little Water: emotions may be hard to read; make time to feel rather than fix.' },
 }
 
-export const MODALITY_TEXT: Record<string, string> = {
+export const MODALITY_TEXT: Record<Modality, string> = {
   Cardinal: 'Mostly Cardinal: you start things and take the initiative.',
   Fixed: 'Mostly Fixed: you persevere, finish and hold your ground.',
   Mutable: 'Mostly Mutable: you adapt, learn and change course easily.',
 }
 
-export const DIGNITY_TEXT: Record<string, string> = {
+export const DIGNITY_TEXT: Record<Dignity, string> = {
   domicile: 'at home in this sign, so it works strongly and naturally',
   exaltation: 'exalted here, at its most admired and effective',
   detriment: 'in detriment here, so it works in an unusual way and needs conscious handling',

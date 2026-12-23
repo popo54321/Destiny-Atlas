@@ -3,16 +3,13 @@
 import * as S from 'suriyayatra'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { Tr } from '../../i18n/lang.ts'
+import { cap } from '../../core/text/index.ts'
 import type { YMD } from '../../core/time/index.ts'
+import { DAY_PLANET_EN, DAY_PLANET_TH, type DayPlanet } from './thai.ts'
 import { sw, type ArtLuck, type LuckRow, type Swatch, type TableRow } from '../../lucky/lucky.ts'
 
-/** The first letter in capitals, to start a sentence. */
-const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
-
-export type ThaiPlanet = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
-
 /** The colour of each weekday planet, as Thai almanacs give it. */
-export const THAI_COLOUR: Record<ThaiPlanet, Swatch> = {
+export const THAI_COLOUR: Record<DayPlanet, Swatch> = {
   1: sw('#c8312b', 'red', 'แดง'),
   2: sw('#e8c547', 'yellow', 'เหลือง'),
   3: sw('#e07fa8', 'pink', 'ชมพู'),
@@ -26,7 +23,7 @@ export const THAI_COLOUR: Record<ThaiPlanet, Swatch> = {
  * The other colours each planet has, as hora.in.th/color and KTC's table print them (ROADMAP J79). On a day
  * when black belongs to a colour to avoid, the other planet that has black goes without it.
  */
-const SHADES: Partial<Record<ThaiPlanet, Tr[]>> = {
+const SHADES: Partial<Record<DayPlanet, Tr[]>> = {
   2: [{ en: 'cream', th: 'ครีม' }, { en: 'white', th: 'ขาว' }],
   3: [{ en: 'old rose', th: 'โอรส' }],
   5: [{ en: 'gold', th: 'ทอง' }],
@@ -35,20 +32,16 @@ const SHADES: Partial<Record<ThaiPlanet, Tr[]>> = {
   8: [{ en: 'brown', th: 'น้ำตาล' }, { en: 'black', th: 'ดำ' }],
 }
 /** A planet's colour with its shades. `bad`: the planets whose colours are to be avoided. */
-function swatch(p: ThaiPlanet, bad: readonly ThaiPlanet[]): Swatch {
+function swatch(p: DayPlanet, bad: readonly DayPlanet[]): Swatch {
   const out = bad.includes(p) ? [] : bad.flatMap((b) => (SHADES[b] ?? []).map((x) => x.en))
   const left = (SHADES[p] ?? []).filter((x) => !out.includes(x.en))
   return left.length ? { ...THAI_COLOUR[p], shades: { en: left.map((x) => x.en).join(', '), th: left.map((x) => x.th).join(' ') } } : THAI_COLOUR[p]
 }
-const THAI_PLANET: Record<ThaiPlanet, Tr> = {
-  1: { en: 'Sun', th: 'อาทิตย์' }, 2: { en: 'Moon', th: 'จันทร์' }, 3: { en: 'Mars', th: 'อังคาร' }, 4: { en: 'Mercury', th: 'พุธ' },
-  5: { en: 'Jupiter', th: 'พฤหัสบดี' }, 6: { en: 'Venus', th: 'ศุกร์' }, 7: { en: 'Saturn', th: 'เสาร์' }, 8: { en: 'Rahu', th: 'ราหู' },
-}
 
 /** A planet's name inside a sentence: "the Sun", "Mars". */
-const nameIn = (p: ThaiPlanet) => (p <= 2 ? `the ${THAI_PLANET[p].en}` : THAI_PLANET[p].en)
+const nameIn = (p: DayPlanet) => (p <= 2 ? `the ${DAY_PLANET_EN[p]}` : DAY_PLANET_EN[p])
 /** The birth day behind a planet, in everyday words (Rahu stands for Wednesday night). */
-const BORN: Record<ThaiPlanet, Tr> = {
+const BORN: Record<DayPlanet, Tr> = {
   1: { en: 'a Sunday', th: 'วันอาทิตย์' }, 2: { en: 'a Monday', th: 'วันจันทร์' }, 3: { en: 'a Tuesday', th: 'วันอังคาร' }, 4: { en: 'a Wednesday', th: 'วันพุธ' },
   5: { en: 'a Thursday', th: 'วันพฤหัสบดี' }, 6: { en: 'a Friday', th: 'วันศุกร์' }, 7: { en: 'a Saturday', th: 'วันเสาร์' }, 8: { en: 'a Wednesday night', th: 'คืนวันพุธ' },
 }
@@ -77,11 +70,10 @@ const SHORT: Record<S.TaksaPlace, Tr> = {
   กาลกิณี: { en: 'Avoid', th: 'สีที่ควรเลี่ยง' },
 }
 
-type Taksa = Record<S.TaksaPlace, ThaiPlanet>
 /** The day's colours, with the person's own beside them when there is one. */
-function dayTable(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): NonNullable<ArtLuck['table']> {
-  const day = S.taksa(dayPlanet) as Taksa
-  const mine = birthPlanet && (S.taksa(birthPlanet) as Taksa)
+function dayTable(dayPlanet: DayPlanet, birthPlanet?: DayPlanet): NonNullable<ArtLuck['table']> {
+  const day = S.taksa(dayPlanet)
+  const mine = birthPlanet && S.taksa(birthPlanet)
   const [dayBad, myBad] = [day['กาลกิณี'], mine?.['กาลกิณี']]
   const rows = THAI_PLACES.map(({ place }): TableRow => {
     const avoid = place === 'กาลกิณี'
@@ -106,8 +98,8 @@ const TABLE_NOTE: Tr = {
 }
 
 /** `mine`: counted from the person's birth day, not from the day's own planet. */
-function thaiRows(from: ThaiPlanet, mine: boolean): LuckRow[] {
-  const t = S.taksa(from) as Record<S.TaksaPlace, ThaiPlanet>
+function thaiRows(from: DayPlanet, mine: boolean): LuckRow[] {
+  const t = S.taksa(from)
   return THAI_PLACES.map(({ place, occasion }) => {
     const p = t[place]
     return {
@@ -118,18 +110,18 @@ function thaiRows(from: ThaiPlanet, mine: boolean): LuckRow[] {
       why:
         place === 'กาลกิณี'
           ? mine
-            ? { en: `the colour of ${nameIn(p)}, which is unlucky for people born on your day`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งไม่ถูกโฉลกกับคนเกิดวันเดียวกับคุณ` }
-            : { en: `the colour of ${nameIn(p)}, the unlucky planet today`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งไม่ถูกโฉลกกับวันนี้` }
+            ? { en: `the colour of ${nameIn(p)}, which is unlucky for people born on your day`, th: `สีของดาว${DAY_PLANET_TH[p]} ซึ่งไม่ถูกโฉลกกับคนเกิดวันเดียวกับคุณ` }
+            : { en: `the colour of ${nameIn(p)}, the unlucky planet today`, th: `สีของดาว${DAY_PLANET_TH[p]} ซึ่งไม่ถูกโฉลกกับวันนี้` }
           : mine
-            ? { en: `the colour of ${nameIn(p)}, your planet for this`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งดูแลเรื่องนี้ให้คุณ` }
-            : { en: `the colour of ${nameIn(p)}, the planet for this today`, th: `สีของดาว${THAI_PLANET[p].th} ซึ่งดูแลเรื่องนี้วันนี้` },
+            ? { en: `the colour of ${nameIn(p)}, your planet for this`, th: `สีของดาว${DAY_PLANET_TH[p]} ซึ่งดูแลเรื่องนี้ให้คุณ` }
+            : { en: `the colour of ${nameIn(p)}, the planet for this today`, th: `สีของดาว${DAY_PLANET_TH[p]} ซึ่งดูแลเรื่องนี้วันนี้` },
       avoid: place === 'กาลกิณี',
     }
   })
 }
 
 /** Lucky colours for a person from their birth weekday (Wednesday night is Rahu, 8). */
-export function thaiPersonLuck(birthPlanet: ThaiPlanet): ArtLuck {
+export function thaiPersonLuck(birthPlanet: DayPlanet): ArtLuck {
   return {
     art: 'thai',
     title: { en: 'Thai lucky colours', th: 'สีมงคลแบบไทย' },
@@ -147,10 +139,10 @@ export function thaiPersonLuck(birthPlanet: ThaiPlanet): ArtLuck {
 }
 
 /** Today’s colours for everyone, counted from the day’s planet, plus the person’s own colour to avoid. */
-export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): ArtLuck {
+export function thaiDayLuck(dayPlanet: DayPlanet, birthPlanet?: DayPlanet): ArtLuck {
   const rows = thaiRows(dayPlanet, false)
   if (birthPlanet) {
-    const bad = (S.taksa(birthPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
+    const bad = S.taksa(birthPlanet)['กาลกิณี']
     rows.push({
       occasion: { en: 'Your own colour to avoid, every day', th: 'สีที่คุณควรเลี่ยงทุกวัน' },
       term: 'กาลกิณี',
@@ -170,7 +162,7 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
     },
     basis: {
       en: `Every day of the week has its own planet. Today’s is ${nameIn(dayPlanet)}, and it decides the colour for each matter below. Thai newspapers print the same table.`,
-      th: `แต่ละวันมีดาวประจำวัน วันนี้คือดาว${THAI_PLANET[dayPlanet].th} สีของแต่ละเรื่องจึงเริ่มนับจากดาวนี้ แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์`,
+      th: `แต่ละวันมีดาวประจำวัน วันนี้คือดาว${DAY_PLANET_TH[dayPlanet]} สีของแต่ละเรื่องจึงเริ่มนับจากดาวนี้ แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์`,
     },
     rows,
     table: dayTable(dayPlanet, birthPlanet),
@@ -195,14 +187,14 @@ const PLACE_TODAY: Record<S.TaksaPlace, Tr> = {
  * their birth planet); today's planet says which place the day falls on for them; any colour that
  * is today's กาลกิณี (counted from the day's planet) or the person's own กาลกิณี is set aside.
  */
-function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtLuck {
-  const mine = S.taksa(birthPlanet) as Record<S.TaksaPlace, ThaiPlanet>
-  const todayBad = (S.taksa(dayPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
+function thaiPersonDayLuck(dayPlanet: DayPlanet, birthPlanet: DayPlanet): ArtLuck {
+  const mine = S.taksa(birthPlanet)
+  const todayBad = S.taksa(dayPlanet)['กาลกิณี']
   const myBad = mine['กาลกิณี']
-  const where = (Object.keys(mine) as S.TaksaPlace[]).find((k) => mine[k] === dayPlanet)!
+  const where = S.taksaPlace(birthPlanet, dayPlanet)
   const rows: LuckRow[] = thaiRows(birthPlanet, true)
     .filter((r) => !r.avoid)
-    .map((r) => ({ ...r, colours: [swatch(r.numbers![0] as ThaiPlanet, [myBad, todayBad])] }))
+    .map((r) => ({ ...r, colours: [swatch(r.numbers![0] as DayPlanet, [myBad, todayBad])] }))
     .map((r) =>
       r.numbers![0] === todayBad
         ? { ...r, avoid: true, why: { en: `skip ${THAI_COLOUR[todayBad].name.en} today: it is usually yours for this, but it is unlucky today`, th: `วันนี้งดสี${THAI_COLOUR[todayBad].name.th}ไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้` } }
@@ -239,7 +231,7 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
 
 /** The registry's lucky rules: for a person, and for a day with or without a person chosen. */
 export const thaiLucky = {
-  person: (p: GdPerson): ArtLuck | null => (p.thaiPlanet ? thaiPersonLuck(p.thaiPlanet as ThaiPlanet) : null),
+  person: (p: GdPerson): ArtLuck | null => (p.thaiPlanet ? thaiPersonLuck(p.thaiPlanet as DayPlanet) : null),
   day: (_date: YMD, weekday: number, person: GdPerson | null): ArtLuck =>
-    person?.thaiPlanet ? thaiPersonDayLuck((weekday + 1) as ThaiPlanet, person.thaiPlanet as ThaiPlanet) : thaiDayLuck((weekday + 1) as ThaiPlanet),
+    person?.thaiPlanet ? thaiPersonDayLuck((weekday + 1) as DayPlanet, person.thaiPlanet as DayPlanet) : thaiDayLuck((weekday + 1) as DayPlanet),
 }

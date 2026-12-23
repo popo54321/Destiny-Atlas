@@ -99,15 +99,15 @@ export const DIGNITY_TEXT: Record<DignityKey, { en: string; strength: number; te
   nich: { en: 'fallen', strength: -3, text: 'At its lowest (นิจ). Its areas of life are where you meet setbacks, though textbooks say effort and good company can lift it.' },
 }
 
-export const WEEKDAY_TEXT: Record<DayPlanet, { day: string; colour: string; hex: string; profile: string; strengths: string; cautions: string }> = {
-  1: { day: 'Sunday', colour: 'red', hex: '#c0352b', profile: 'Thai tradition sees Sunday people as proud, dignified and independent, natural leaders who keep their word.', strengths: 'leadership; generosity; self-respect', cautions: 'pride; a hot temper; not asking for help' },
-  2: { day: 'Monday', colour: 'yellow', hex: '#d9b52b', profile: 'Monday people are said to be gentle, charming and sensitive, with good memories and a feel for art.', strengths: 'kindness; charm; imagination', cautions: 'moodiness; worry; indecision' },
-  3: { day: 'Tuesday', colour: 'pink', hex: '#d96a9a', profile: 'Tuesday people are said to be brave, hard-working and direct, quick to defend others.', strengths: 'courage; energy; loyalty', cautions: 'rashness; quarrels; impatience' },
-  4: { day: 'Wednesday (day)', colour: 'green', hex: '#2f7a4f', profile: 'Wednesday daytime people are said to be clever, talkative and sociable, quick learners with a head for trade.', strengths: 'wit; speech; adaptability', cautions: 'restlessness; gossip; spreading too thin' },
-  8: { day: 'Wednesday (night)', colour: 'grey', hex: '#55565c', profile: 'Wednesday night people fall under Rahu: bold, ambitious and unconventional, hard to fool and drawn to the unusual.', strengths: 'nerve; cleverness; independence', cautions: 'secrecy; excess; taking risks too far' },
-  5: { day: 'Thursday', colour: 'orange', hex: '#d9822b', profile: 'Thursday people are said to be wise, calm and principled, respected like teachers.', strengths: 'wisdom; honesty; patience', cautions: 'rigidity; preaching; holding back' },
-  6: { day: 'Friday', colour: 'light blue', hex: '#5b9bd5', profile: 'Friday people are said to be charming, artistic and kind, with good taste and a love of pleasure.', strengths: 'charm; taste; warmth', cautions: 'laziness; overspending; being led by love' },
-  7: { day: 'Saturday', colour: 'purple', hex: '#6b3fa0', profile: 'Saturday people are said to be patient, serious and tough, building their lives by their own effort.', strengths: 'endurance; responsibility; discipline', cautions: 'gloom; distrust; stubbornness' },
+export const WEEKDAY_TEXT: Record<DayPlanet, { day: string; profile: string; strengths: string; cautions: string }> = {
+  1: { day: 'Sunday', profile: 'Thai tradition sees Sunday people as proud, dignified and independent, natural leaders who keep their word.', strengths: 'leadership; generosity; self-respect', cautions: 'pride; a hot temper; not asking for help' },
+  2: { day: 'Monday', profile: 'Monday people are said to be gentle, charming and sensitive, with good memories and a feel for art.', strengths: 'kindness; charm; imagination', cautions: 'moodiness; worry; indecision' },
+  3: { day: 'Tuesday', profile: 'Tuesday people are said to be brave, hard-working and direct, quick to defend others.', strengths: 'courage; energy; loyalty', cautions: 'rashness; quarrels; impatience' },
+  4: { day: 'Wednesday (day)', profile: 'Wednesday daytime people are said to be clever, talkative and sociable, quick learners with a head for trade.', strengths: 'wit; speech; adaptability', cautions: 'restlessness; gossip; spreading too thin' },
+  8: { day: 'Wednesday (night)', profile: 'Wednesday night people fall under Rahu: bold, ambitious and unconventional, hard to fool and drawn to the unusual.', strengths: 'nerve; cleverness; independence', cautions: 'secrecy; excess; taking risks too far' },
+  5: { day: 'Thursday', profile: 'Thursday people are said to be wise, calm and principled, respected like teachers.', strengths: 'wisdom; honesty; patience', cautions: 'rigidity; preaching; holding back' },
+  6: { day: 'Friday', profile: 'Friday people are said to be charming, artistic and kind, with good taste and a love of pleasure.', strengths: 'charm; taste; warmth', cautions: 'laziness; overspending; being led by love' },
+  7: { day: 'Saturday', profile: 'Saturday people are said to be patient, serious and tough, building their lives by their own effort.', strengths: 'endurance; responsibility; discipline', cautions: 'gloom; distrust; stubbornness' },
 }
 
 export const TAKSA_TEXT: Record<TaksaPlace, { en: string; text: string }> = {
@@ -119,18 +119,6 @@ export const TAKSA_TEXT: Record<TaksaPlace, { en: string; text: string }> = {
   อุตสาหะ: { en: 'Effort', text: 'work, diligence and persistence' },
   มนตรี: { en: 'Support', text: 'patrons, advisers and protection from elders' },
   กาลกิณี: { en: 'Misfortune', text: 'obstacles and bad luck; its letters are avoided in names and its colour in clothes' },
-}
-
-/** Thai letters ruled by each planet, used for names (ทักษา). */
-export const LETTERS: Record<DayPlanet, string> = {
-  1: 'all vowels (สระ) and อ',
-  2: 'ก ข ฃ ค ฅ ฆ ง',
-  3: 'จ ฉ ช ซ ฌ ญ',
-  4: 'ฎ ฏ ฐ ฑ ฒ ณ',
-  5: 'บ ป ผ ฝ พ ฟ ภ ม',
-  6: 'ศ ษ ส ห ฬ ฮ',
-  7: 'ด ต ถ ท ธ น',
-  8: 'ย ร ล ว',
 }
 
 export const REUK_TEXT: Record<ReukGroup, string> = {
@@ -187,4 +175,14 @@ export const DIRECTION_EN: Record<Direction, string> = {
   northwest: 'north-west',
   north: 'north',
   northeast: 'north-east',
+}
+
+/** The Buddhist holy days of the library's year list. */
+export const HOLY_EN: Record<string, string> = {
+  makhaBucha: 'Makha Bucha',
+  visakhaBucha: 'Visakha Bucha',
+  asalhaBucha: 'Asalha Bucha',
+  khaoPhansa: 'Start of Buddhist Lent',
+  okPhansa: 'End of Buddhist Lent',
+  loyKrathong: 'Loy Krathong',
 }

@@ -10,7 +10,7 @@ const get = (): ChantSize => {
   const v = read(KEYS.chantSize)
   return CHANT_SIZES.find((s) => s === v) ?? 'large'
 }
-const store = createStore(get)
+const store = createStore(get, KEYS.chantSize)
 export const useChantSize = (): ChantSize => useStore(store, () => 'large')
 export function setChantSize(size: ChantSize): void {
   write(KEYS.chantSize, size)

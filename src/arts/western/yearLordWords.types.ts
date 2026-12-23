@@ -15,9 +15,6 @@ export interface LordText {
 export type YearSubject = 'love' | 'work' | 'money' | 'health' | 'family'
 
 export interface YearLordWords {
-  /** The planet inside a sentence ("the Sun", "Saturn"). */
-  planet: Record<Lord, string>
-  sign: Record<Sign, string>
   /** Between a sentence and the one after it in a list. */
   stop: string
   /** The twelve areas, house 1 first. `childArea` and the other child versions replace a line for anyone under 18. */

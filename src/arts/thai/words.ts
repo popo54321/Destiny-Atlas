@@ -5,21 +5,21 @@ import type { DignityKey } from 'suriyayatra'
 import type { Lang } from '../../i18n/lang.ts'
 import { BODY_EN, DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, type Body, type DayPlanet, type YMD } from './thai.ts'
 import { PLAIN_AREA, PLAIN_BODY, PLAIN_DAY, PLAIN_HOUSE, PLAIN_MAHA, PLAIN_REUK, fromSemi } from './plainTexts.ts'
-import { andList, SIGN_TH } from '../../core/text/index.ts'
-import { ASPECT_TEXT, DIGNITY_TEXT, DIRECTION_EN, HOUSE_TEXT, KALA_TEXT, LETTERS, MAHA_TEXT, PAIR_TEXT, PLANET_TEXT, REUK_TEXT, SIGN_TEXT, TAKSA_TEXT, WEEKDAY_TEXT } from './texts.ts'
+import { andList, cap, lowerFirst, ordinal, SIGN_TH } from '../../core/text/index.ts'
+import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
+import { ASPECT_TEXT, DIGNITY_TEXT, DIRECTION_EN, HOUSE_TEXT, KALA_TEXT, MAHA_TEXT, PAIR_TEXT, PLANET_TEXT, REUK_TEXT, SIGN_TEXT, TAKSA_TEXT, WEEKDAY_TEXT } from './texts.ts'
+import { THAI_COLOUR } from './lucky.ts'
 import { TH } from './words.th.ts'
 import type { Point, ThaiWords } from './words.types.ts'
 
 export type { Point, PlainLink, ThaiWords } from './words.types.ts'
 
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-const fmtDate = (d: YMD) => `${d.day} ${MONTHS[d.month - 1]} ${d.year}`
-const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
+const fmtDate = (d: YMD) => `${d.day} ${SHORT_MONTHS_EN[d.month - 1]} ${d.year}`
 const list = andList
 const semi = (xs: string[]) => xs.join('; ')
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 const bodyName = (b: Body) => `${BODY_EN[b]} (${THAI_DIGIT[S.BODY_NUMBER[b]]} ${S.BODY_TH[b]})`
 const dayPlanetName = (p: DayPlanet) => `${DAY_PLANET_EN[p]} (${THAI_DIGIT[p]} ${DAY_PLANET_TH[p]})`
+const colour = (p: DayPlanet) => THAI_COLOUR[p].name.en
 const houseName = (h: number) => `${ordinal(h)} house, ${HOUSE_TEXT[h - 1].en} (${S.HOUSE_TH[h - 1]})`
 const houseLower = (h: number) => HOUSE_TEXT[h - 1].en.toLowerCase()
 const dignityList = (ds: DignityKey[]) => ds.map((d) => DIGNITY_TEXT[d].en).join(', ')
@@ -28,36 +28,19 @@ const pairEn = (l: { a: string; b: string }) => `your ${l.a} and your ${l.b}`
 
 export const EN: ThaiWords = {
   list,
-  semi,
   date: fmtDate,
-  ordinal,
   body: (b) => BODY_EN[b],
-  bodyName,
-  dayPlanet: (p) => DAY_PLANET_EN[p],
   dayPlanetName,
   sign: (s) => SIGN_EN[s],
-  signFull: (s) => `${SIGN_EN[s]} (${SIGN_TH[s]})`,
-  houseName,
   houseLower,
-  lunar: (c) => lunarEn(c.lunar),
 
   planetText: PLANET_TEXT,
   signText: SIGN_TEXT,
-  lagnaLower: (s) => `${SIGN_TEXT[s].lagna.charAt(0).toLowerCase()}${SIGN_TEXT[s].lagna.slice(1)}`,
-  houseText: HOUSE_TEXT,
   dignity: DIGNITY_TEXT,
-  dignityList,
   weekday: WEEKDAY_TEXT,
-  semiList: fromSemi,
   weekdayShort: (p) => (WEEKDAY_TEXT[p].day === 'Wednesday (day)' ? 'Wednesday' : WEEKDAY_TEXT[p].day),
   taksa: TAKSA_TEXT,
-  letters: LETTERS,
   reuk: REUK_TEXT,
-  maha: MAHA_TEXT,
-  aspect: ASPECT_TEXT,
-  pair: PAIR_TEXT,
-  direction: DIRECTION_EN,
-  directionPlain: DIRECTION_EN,
   kala: KALA_TEXT,
 
   plainBody: PLAIN_BODY,
@@ -65,7 +48,6 @@ export const EN: ThaiWords = {
   plainArea: PLAIN_AREA,
   plainDay: PLAIN_DAY,
   plainMaha: PLAIN_MAHA,
-  plainReuk: PLAIN_REUK,
 
   start: '06:00',
 
@@ -93,7 +75,7 @@ export const EN: ThaiWords = {
     },
     lagnaStar: (c) => `The rising degree sits in the lunar mansion ${c.lagna!.nakshatra.th}, ${REUK_TEXT[c.lagna!.nakshatra.reuk]}.`,
     lagnaNear: (o) => `Your birth time is close to a border. Born ${o.minutes} minute${o.minutes > 1 ? 's' : ''} ${o.when}, your rising sign would be ${SIGN_EN[o.sign]} (${SIGN_TH[o.sign]}) and every house would move by one. Check the time on your birth certificate, and read the ${SIGN_EN[o.sign]} description too.`,
-    plainNear: (o) => `Check your exact birth time. Only ${o.minutes} minute${o.minutes > 1 ? 's' : ''} ${o.when}, this part would read like this: ${SIGN_TEXT[o.sign].lagna.charAt(0).toLowerCase()}${SIGN_TEXT[o.sign].lagna.slice(1)} The areas of your life below would change too.`,
+    plainNear: (o) => `Check your exact birth time. Only ${o.minutes} minute${o.minutes > 1 ? 's' : ''} ${o.when}, this part would read like this: ${lowerFirst(SIGN_TEXT[o.sign].lagna)} The areas of your life below would change too.`,
     lagnaAbroad: 'You were born well north or south of Thailand, where the signs rise at a different pace. The rising sign was counted from sunrise as Thai books do, with rising times worked out for your birth place instead of the Thai table.',
     polar: 'You were born so near a pole that some signs never rise there, so this method can’t give a rising sign.',
     noPlace: 'The rising sign needs a birth place with latitude, so it is left out.',
@@ -101,7 +83,7 @@ export const EN: ThaiWords = {
     plainBorn: (p) => `You were born on a ${PLAIN_DAY[p].name}. Thai tradition sees ${PLAIN_DAY[p].name} people as ${PLAIN_DAY[p].traits}.`,
     plainStrengths: (o) =>
       `${o.previous ? `You were born before ${o.previous}, so by Thai custom your birth day counts as the day before. ` : ''}Your strengths are ${fromSemi(WEEKDAY_TEXT[o.p].strengths)}. Watch out for ${fromSemi(WEEKDAY_TEXT[o.p].cautions)}.`,
-    plainLagna: (s) => `How you come across to others: ${SIGN_TEXT[s].lagna.charAt(0).toLowerCase()}${SIGN_TEXT[s].lagna.slice(1)}`,
+    plainLagna: (s) => `How you come across to others: ${lowerFirst(SIGN_TEXT[s].lagna)}`,
     plainAdd: (timeKnown) => `Add your birth ${timeKnown ? 'place' : 'time'} to see how you come across to others.`,
   },
   lord: {
@@ -188,11 +170,11 @@ export const EN: ThaiWords = {
     plainTitle: 'Your lucky colours',
     p1: (p) => `ทักษา places the eight weekday planets around you, starting from your birth planet ${dayPlanetName(p)}. Thais use it to choose colours and lucky days.`,
     colours: (o) =>
-      `For colours, ${WEEKDAY_TEXT[o.sri].colour} (Fortune), ${WEEKDAY_TEXT[o.det].colour} (Power) and ${WEEKDAY_TEXT[o.montri].colour} (Support) suit you; Thai custom avoids ${WEEKDAY_TEXT[o.bad].colour}, your Misfortune colour.`,
+      `For colours, ${colour(o.sri)} (Fortune), ${colour(o.det)} (Power) and ${colour(o.montri)} (Support) suit you; Thai custom avoids ${colour(o.bad)}, your Misfortune colour.`,
     bullet: (k, p) => `${TAKSA_TEXT[k].en} (${k}): ${dayPlanetName(p)}, ${TAKSA_TEXT[k].text}.`,
     plain1: (p) => `Thai custom uses a wheel based on your ${PLAIN_DAY[p].name} birth to choose lucky colours and days.`,
     plain2: (o) =>
-      `Colours that suit you are ${WEEKDAY_TEXT[o.sri].colour}, ${WEEKDAY_TEXT[o.det].colour} and ${WEEKDAY_TEXT[o.montri].colour}. Thai custom avoids ${WEEKDAY_TEXT[o.bad].colour} for you, so wear it less on important days.`,
+      `Colours that suit you are ${colour(o.sri)}, ${colour(o.det)} and ${colour(o.montri)}. Thai custom avoids ${colour(o.bad)} for you, so wear it less on important days.`,
   },
   periods: {
     title: 'Life periods',
@@ -226,12 +208,12 @@ export const EN: ThaiWords = {
     dirs: (d) =>
       `Directions by the houses of your chart: money (2nd) ${DIRECTION_EN[d(2)]}, career (10th) ${DIRECTION_EN[d(10)]}, gains (11th) ${DIRECTION_EN[d(11)]}, home (4th) ${DIRECTION_EN[d(4)]}. Thai custom uses these when placing a desk, a door or a shop.`,
     colour: (o) =>
-      `Your birth colour is ${WEEKDAY_TEXT[o.birth].colour}. Your Fortune planet is ${DAY_PLANET_EN[o.sri]}, so its day (${WEEKDAY_TEXT[o.sri].day}) favours asking for money or luck; your Power planet ${DAY_PLANET_EN[o.det]} rules ${WEEKDAY_TEXT[o.det].day}, a good day to negotiate.`,
+      `Your birth colour is ${colour(o.birth)}. Your Fortune planet is ${DAY_PLANET_EN[o.sri]}, so its day (${WEEKDAY_TEXT[o.sri].day}) favours asking for money or luck; your Power planet ${DAY_PLANET_EN[o.det]} rules ${WEEKDAY_TEXT[o.det].day}, a good day to negotiate.`,
     lagnaLord: (l) => `Strengthen your rising-sign lord ${DAY_PLANET_EN[l]} by growing its qualities: ${PLANET_TEXT[DAY_PLANET_BODY[l]].gift}.`,
     plainDirs: (m, c) =>
       `Thai custom says ${m === c ? `facing ${DIRECTION_EN[m]} helps with both money and career` : `facing ${DIRECTION_EN[m]} helps with money and facing ${DIRECTION_EN[c]} helps your career`}. Try it when you place a desk or choose a seat.`,
     plainColour: (o) =>
-      `Your birth colour is ${WEEKDAY_TEXT[o.birth].colour}. ${PLAIN_DAY[o.sri].name} is a good day to ask for money or a favour, and ${PLAIN_DAY[o.det].name} is good for negotiating.`,
+      `Your birth colour is ${colour(o.birth)}. ${PLAIN_DAY[o.sri].name} is a good day to ask for money or a favour, and ${PLAIN_DAY[o.det].name} is good for negotiating.`,
     plainLagnaLord: (l) => `Qualities worth growing: ${PLAIN_BODY[DAY_PLANET_BODY[l]].gift}.`,
   },
   headline: (o) => `${WEEKDAY_TEXT[o.birth].day}-born${o.lagna != null ? `, ${SIGN_EN[o.lagna]} rising (ลัคนา${SIGN_TH[o.lagna]})` : ''}, now in the ${DAY_PLANET_EN[o.period]} period`,

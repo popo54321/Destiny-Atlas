@@ -19,7 +19,7 @@ import type { DayTopic } from '../../core/agree/types.ts'
 const POINT_TOPICS: Record<string, DayTopic[]> = { Sun: ['work'], Moon: ['home', 'health'], Mercury: ['study', 'travel'], Venus: ['love', 'money'], Mars: ['health', 'work'], Ascendant: ['health'], Midheaven: ['work'] }
 
 /** The month's topics: each slow transit adds +1 (harmony) or −1 (tension) to its point's topics, within ±2; other topics have no view. */
-export function westernMonthTopics(hits: { b: string; tone: 'good' | 'hard' | 'mixed' }[]): Partial<Record<DayTopic, number>> {
+function westernMonthTopics(hits: { b: string; tone: 'good' | 'hard' | 'mixed' }[]): Partial<Record<DayTopic, number>> {
   const out: Partial<Record<DayTopic, number>> = {}
   for (const h of hits) for (const t of POINT_TOPICS[h.b] ?? []) out[t] = Math.max(-2, Math.min(2, (out[t] ?? 0) + (h.tone === 'good' ? 1 : h.tone === 'hard' ? -1 : 0)))
   return out
@@ -96,7 +96,8 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
     out.push({ art: 'western', date: ymdOf(t), tone: 'neutral', title: w.western.birthdayTitle, text: theme ? w.western.lord.birthday(theme.name) : w.western.birthdayText(sun), term: w.western.birthdayTerm(sun) })
   }
   for (let y = y0; y <= y1; y++)
-    for (const r of retroPeriods(y).filter((x) => x.body === 'Mercury')) {
+    // One that runs over New Year is in both years' lists; it is told in the year it begins.
+    for (const r of retroPeriods(y).filter((x) => x.body === 'Mercury' && x.from.getFullYear() === y)) {
       const t = r.from.getTime()
       if (t >= from && t < to) out.push({ art: 'western', date: ymdOf(t), tone: 'mixed', title: w.western.retroTitle, text: w.western.retroText(ymdOf(r.to.getTime())), term: w.western.retroTerm })
     }

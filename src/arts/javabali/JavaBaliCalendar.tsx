@@ -7,7 +7,7 @@ import { marketOf, valueOf } from '../../core/javabali/cycle.ts'
 import { baliMoon } from '../../core/javabali/moon.ts'
 import { dayNumber } from '../../core/lunisolar/index.ts'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
-import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
+import { daysInMonth, isoOf, type YMD, weekdayOf } from '../../core/time/index.ts'
 import { todayIso } from '../../core/time/today.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { MONTHS_EN, MONTHS_TH, longDate, yearIn } from '../../i18n/dates.ts'
@@ -42,7 +42,7 @@ export default function JavaBaliCalendar({ day: hook }: { day?: CalendarDayHook 
   const days = useMemo<YMD[]>(() => (inRange(ym.year) ? Array.from({ length: daysInMonth(ym.year, ym.month) }, (_, k) => ({ year: ym.year, month: ym.month, day: k + 1 })) : []), [ym])
   /** The day of their own coming round: every 35 days in Java, every 210 in Bali. */
   const returns = (d: YMD) => !!birth && num(d) > num(birth) && (num(d) - num(birth)) % (island === 'java' ? 35 : 210) === 0
-  const first = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
+  const first = weekdayOf({ ...ym, day: 1 })
   const months = lang === 'th' ? MONTHS_TH : MONTHS_EN
   const now = todayIso()
   const sel = selected ? days[selected - 1] : undefined

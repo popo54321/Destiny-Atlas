@@ -1,7 +1,7 @@
 // The shape of Mahabote's words (words.ts in English, words.th.ts in Thai).
 import type { House, PairAnswer, PairList } from './mahabote.ts'
 
-export interface HouseWords {
+interface HouseWords {
   /** The plain title: the only name for the house on a card, a picture or a chart. Ours, not a translation. */
   title: string
   /** One or two words for its box on the chart. */

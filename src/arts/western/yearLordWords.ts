@@ -2,17 +2,13 @@
 // is in yearLordWords.th.ts. What each line rests on is in docs/world-2026/arts/yearlord/: rules.md
 // for the meanings, culture.md for the wording and sources.md for the care lines. House 12's gentle
 // meaning, and joining the lots with the houses, are the app's own.
-import { SIGNS, type Sign } from '../../astro/ephemeris.ts'
+import { cap, ordinal } from '../../core/text/index.ts'
 import type { YearLordWords } from './yearLordWords.types.ts'
 import { TH } from './yearLordWords.th.ts'
 
 const planet = { Sun: 'the Sun', Moon: 'the Moon', Mercury: 'Mercury', Venus: 'Venus', Mars: 'Mars', Jupiter: 'Jupiter', Saturn: 'Saturn' }
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
-export const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
 
 const EN: YearLordWords = {
-  planet,
-  sign: Object.fromEntries(SIGNS.map((s) => [s, s])) as Record<Sign, string>,
   stop: '. ',
   area: [
     { name: 'you and how you look after yourself', theme: 'You: how you look after yourself, how you come across, and what you want to begin.' },

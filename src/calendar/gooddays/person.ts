@@ -3,7 +3,7 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import { simplePillars, type SimplePillar } from '../../arts/bazi/pillars.ts'
 import type { HelpResult } from '../../arts/bazi/helping.ts'
 import { yearPillar, type Branch } from '../../core/ganzhi/index.ts'
-import { thaiChart, type DayPlanet } from '../../arts/thai/thai.ts'
+import { thaiOf, type DayPlanet } from '../../arts/thai/thai.ts'
 import { westernFromChart, type WesternChart } from '../../arts/western/western.ts'
 import { nineStarChart, solarYearMonth, type NineStarChart } from '../../arts/ninestar/ninestar.ts'
 import { dateNumbers, type DateNumbers } from '../../arts/numerology/numerology.ts'
@@ -52,7 +52,7 @@ export function gdPerson(chart: ChartResult, name = 'you'): GdPerson {
     sajuDayBranch: chartForArt(chart, 'saju').pillars.find((p) => p.key === 'day')!.branch,
     yearBranch: pillars.find((p) => p.key === 'year')!.branch,
     solarYearBranch: yearPillar(sy).branch,
-    thaiPlanet: safe(() => thaiChart(chart).weekday.planet),
+    thaiPlanet: safe(() => thaiOf(chart)?.weekday.planet),
     western: safe(() => westernFromChart(chart)),
     nineStar: safe(() => nineStarChart(chart)),
     numerology: safe(() => dateNumbers(input.date)),

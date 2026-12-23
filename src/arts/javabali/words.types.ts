@@ -28,7 +28,7 @@ export interface JavaBaliWords {
     two: string
     intro: string
     same: string
-    why: { head: string; java: string; bali: string; both: string; right: string }
+    why: { head: string; java: string; bali: string; right: string }
     dateOnly: string
     noTime: Record<Island, (day: string) => string>
     near: (a: string, b: string) => string
@@ -76,7 +76,6 @@ export interface JavaBaliWords {
     dependsSay: (heads: string[]) => string
     others: string
     othersWord: string
-    outside: string
   }
   calendar: {
     title: string

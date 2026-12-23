@@ -9,7 +9,7 @@ function getReadingMode(): ReadingMode {
   return read(KEYS.readingMode) === 'detail' ? 'detail' : 'plain'
 }
 
-const store = createStore(getReadingMode)
+const store = createStore(getReadingMode, KEYS.readingMode)
 
 function setReadingMode(m: ReadingMode): void {
   write(KEYS.readingMode, m) // if storage is blocked, the choice holds until reload

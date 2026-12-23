@@ -2,6 +2,7 @@
 import type { ReukGroup } from 'suriyayatra'
 import type { ThaiTogetherWords } from './togetherWords.ts'
 import { TH as TT } from './words.th.ts'
+import { THAI_COLOUR } from './lucky.ts'
 import { THAI_VIEW } from './plainView.ts'
 import { DAY_PLANET_TH } from './thai.ts'
 
@@ -17,7 +18,7 @@ const GOOD_AT = (r: ReukGroup) => (r === 'choro' ? 'เรื่องที่�
 
 export const THAI_TOGETHER_TH: ThaiTogetherWords = {
   born: 'วันเกิด',
-  bornValue: (p) => `${TT.weekday[p].day} สีประจำวันคือสี${TT.weekday[p].colour}`,
+  bornValue: (p) => `${TT.weekday[p].day} สีประจำวันคือสี${THAI_COLOUR[p].name.th}`,
   rising: 'คนอื่นมองคุณแบบไหน (ลัคนา)',
   moon: 'ความรู้สึกและเรื่องที่ถนัด (ดาวจันทร์)',
   risingValue: (s) => `${TT.sign(s)} ${MANNER[s]}`,

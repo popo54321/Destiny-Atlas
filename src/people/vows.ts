@@ -1,7 +1,7 @@
 // A person's vows (บนไว้ / แก้บน, ROADMAP J35): who the vow was made to, where, what was asked,
 // what was promised, a day to give thanks by, and whether it is done. Kept in this browser only,
 // each vow under the person who made it, and carried in the same file as the people (people.ts).
-import { KEYS, createStore, readJson, useStore, writeJson } from '../core/store/index.ts'
+import { KEYS, createSaved, useStore } from '../core/store/index.ts'
 
 export interface Vow {
   id: string
@@ -38,46 +38,51 @@ function clean(v: unknown): Vow | null {
   if (!str(o.id) || !str(o.personId)) return null
   return { id: str(o.id), personId: str(o.personId), to: str(o.to), where: str(o.where), asked: str(o.asked), promised: str(o.promised), made: day(o.made), due: day(o.due), done: day(o.done) || null, updated: str(o.updated) || now() }
 }
-export const cleanVows = (list: unknown): Vow[] => (Array.isArray(list) ? list.map(clean).filter((v) => v !== null) : [])
-
-let cache: Vow[] | null = null
-const load = (): Vow[] => (cache ??= cleanVows(readJson<unknown>(KEYS.vows, [])))
-const store = createStore(load)
-function save(list: Vow[]) {
-  cache = list
-  writeJson(KEYS.vows, list)
-  store.notify()
+export function cleanVows(list: unknown, lost?: () => void): Vow[] {
+  const all = Array.isArray(list) ? list : []
+  const vows = all.map(clean).filter((v) => v !== null)
+  if (vows.length < all.length || (list !== undefined && !Array.isArray(list))) lost?.()
+  return vows
 }
 
-export const getVows = (): Vow[] => load()
+const store = createSaved<Vow[]>(KEYS.vows, cleanVows)
+
+export const getVows = store.get
 export const useVows = (): Vow[] => useStore(store)
-export const vowsOf = (personId: string, list: Vow[] = load()): Vow[] => list.filter((v) => v.personId === personId)
+export const vowsOf = (personId: string, list: Vow[] = getVows()): Vow[] => list.filter((v) => v.personId === personId)
 
 const tidy = (f: VowForm): VowForm => ({ to: f.to.trim(), where: f.where.trim(), asked: f.asked.trim(), promised: f.promised.trim(), made: day(f.made), due: day(f.due) })
 
 export function addVow(personId: string, form: VowForm): string {
   const v: Vow = { id: newId(), personId, ...tidy(form), done: null, updated: now() }
-  save([...load(), v])
+  store.change((list) => [...list, v])
   return v.id
 }
-const change = (id: string, part: Partial<Vow>) => save(load().map((v) => (v.id === id ? { ...v, ...part, updated: now() } : v)))
+function change(id: string, part: Partial<Vow>): void {
+  const updated = now()
+  store.change((list) => list.map((v) => (v.id === id ? { ...v, ...part, updated } : v)))
+}
 export const updateVow = (id: string, form: VowForm): void => change(id, tidy(form))
 /** Marks a vow done on a day, or not done (null). */
 export const setVowDone = (id: string, done: string | null): void => change(id, { done })
-export const removeVow = (id: string): void => save(load().filter((v) => v.id !== id))
+export const removeVow = (id: string): void => void store.change((list) => list.filter((v) => v.id !== id))
 /** Forgets a person's vows, when the person is removed. */
 export function removeVowsOf(personId: string): void {
-  if (vowsOf(personId).length) save(load().filter((v) => v.personId !== personId))
+  store.change((list) => list.filter((v) => v.personId !== personId))
 }
 
-/** Adds vows from a file: the newer copy of a vow wins, and a vow whose person isn't here is left out. */
-export function mergeVows(incoming: Vow[], personIds: readonly string[]): void {
-  const byId = new Map(load().filter((v) => personIds.includes(v.personId)).map((v) => [v.id, v]))
-  for (const v of incoming) {
-    const have = byId.get(v.id)
-    if (personIds.includes(v.personId) && (!have || have.updated < v.updated)) byId.set(v.id, v)
-  }
-  if (byId.size || load().length) save([...byId.values()])
+/** Adds vows from a file: the newer copy of a vow wins, and a vow whose person isn't here is left out. False when the browser couldn't keep them. */
+export function mergeVows(incoming: Vow[], personIds: readonly string[]): boolean {
+  const mine = (v: Vow) => personIds.includes(v.personId)
+  if (!incoming.some(mine) && getVows().every(mine)) return true
+  return store.change((list) => {
+    const byId = new Map(list.filter(mine).map((v) => [v.id, v]))
+    for (const v of incoming) {
+      const have = byId.get(v.id)
+      if (mine(v) && (!have || have.updated < v.updated)) byId.set(v.id, v)
+    }
+    return [...byId.values()]
+  })
 }
 
 // ---------- Days ----------
@@ -98,5 +103,5 @@ export function inOrder(list: Vow[]): Vow[] {
 
 /** For tests. */
 export function _resetVowsCache(): void {
-  cache = null
+  store.forget()
 }

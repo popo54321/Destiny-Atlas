@@ -1,12 +1,12 @@
+import { fmtTime } from '../../core/time/index.ts'
 import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
-import { BANGKOK, amantaMonth, bestMidday, chandraBala, panchangMonth, personalDay, personalMark, personalParts, purnimantaMonth, taraOf, type Place } from './panchang.ts'
+import { BANGKOK, amantaMonth, bestMidday, chandraBala, panchangMonth, personalMark, personalParts, purnimantaMonth, taraOf, type Place } from './panchang.ts'
 import { vedicExtras, vedicFromChart, vedicReading, vedicText } from './reading.ts'
 import {
   ayanamsa,
   currentDasha,
   dasamsaSign,
-  fmtTime,
   g,
   karanaName,
   navamsaSign,
@@ -76,6 +76,14 @@ describe('published chart: the 14th Dalai Lama', () => {
     expect(Math.abs(d.mahas[1].start - Date.UTC(1944, 7, 1, 4, 52))).toBeLessThan(1.5 * 86400000)
     expect(Math.abs(d.mahas[2].start - Date.UTC(1950, 7, 1, 12))).toBeLessThan(1.5 * 86400000)
     expect(d.balance.years).toBeCloseTo(9.075, 3)
+  })
+})
+
+describe('a lunar day that holds two sunrises', () => {
+  it('is marked on the first of them, across the end of a month too', () => {
+    // The two sunrises at Bangkok fall on 30 September and 1 October 2016, as inside any month.
+    const marks = [...panchangMonth(2016, 9, BANGKOK, 28), ...panchangMonth(2016, 10, BANGKOK, 1, 3)].flatMap((d) => d.special.filter((x) => x === 'Amavasya').map(() => d.iso))
+    expect(marks).toEqual(['2016-09-30'])
   })
 })
 
@@ -278,8 +286,8 @@ describe('the day in the Indian calendar', () => {
   it('follows the Moon through the day for a person', () => {
     // 15 April 1994, 09:31, Bangkok: Moon in Rohini, Taurus.
     const d = panchangMonth(2027, 2, BANGKOK)[1]
-    expect(personalDay(3, 1, d).feel).toBe('good') // at sunrise
     const parts = personalParts(3, 1, d)
+    expect(parts[0].feel).toBe('good') // at sunrise
     const eighth = parts.find((p) => p.cb.house === 8)!
     expect(bkk(eighth.from)).toBe('10:52')
     expect(parts.filter((p) => p.from < eighth.from).every((p) => p.cb.house === 7)).toBe(true)
@@ -291,16 +299,15 @@ describe('the day in the Indian calendar', () => {
       for (let nak = 0; nak < 27; nak++) {
         const sign = Math.floor((nak * 4) / 9)
         const parts = personalParts(nak, sign, d)
-        const first = personalDay(nak, sign, d)
         expect([parts[0].from, parts[parts.length - 1].to]).toEqual([d.sunrise, d.nextSunrise])
-        expect([parts[0].tara, parts[0].cb, parts[0].feel]).toEqual([first.tara, first.cb, first.feel])
+        expect([parts[0].tara, parts[0].cb]).toEqual([taraOf(nak, d.nakshatras[0].index), chandraBala(sign, d.moonSign)])
         parts.slice(1).forEach((p, i) => {
           expect(p.from).toBe(parts[i].to)
           expect(p.to - p.from).toBeGreaterThanOrEqual(60000)
         })
         const mark = personalMark(parts, d)
         if (mark.eighth) expect(mark.feel).not.toBe('good')
-        if (parts.length === 1) expect(mark.feel).toBe(first.feel)
+        if (parts.length === 1) expect(mark.feel).toBe(parts[0].feel)
       }
     }
   })

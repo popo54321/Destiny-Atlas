@@ -3,6 +3,7 @@
 // its grade becomes a score (Excellent +2, Good +1, Fair 0, Avoid −1, a ban −2 with a firm don't).
 // With a purpose chosen, the purpose's own row is every art read for that purpose, and the
 // purpose's topics are not read again; the other topics are read by their own purposes.
+import { safeOr } from '../../core/text/index.ts'
 import { ARTS, ART_BASE } from '../../arts/registry.ts'
 import type { ArtId } from '../../arts/ids.ts'
 import { allAgree, combineRow, DAY_TOPICS, hasPurpose, overall, purposeBoost, purposeTopics, type ArtScore, type DayTopic, type Overall, type RowResult, type TraditionId, WEIGHT } from '../../core/agree/index.ts'
@@ -82,12 +83,8 @@ export function run(art: ArtId, ctx: DayCtx, purpose: Purpose = ctx.purpose): Ar
   const key = `${art}|${ctx.iso}|${purpose.id}|${ctx.place.timeZone}|${ctx.place.latitude}|${ctx.place.longitude}|${ctx.daytimeOnly}|${ctx.lang ?? 'en'}|${!!ctx.plain}|${getThaiRegion()}|${getYears(ctx.lang ?? 'en')}`
   if (m.has(key)) return m.get(key)!
   if (m.size > 6_000) m.clear()
-  let out: ArtDay | null
-  try {
-    out = ARTS[art].goodDays?.({ ...ctx, purpose }) ?? null
-  } catch {
-    out = null // an art outside its date range
-  }
+  // An art outside its date range has nothing to say.
+  const out = safeOr(() => ARTS[art].goodDays?.({ ...ctx, purpose }) ?? null, null)
   m.set(key, out)
   return out
 }

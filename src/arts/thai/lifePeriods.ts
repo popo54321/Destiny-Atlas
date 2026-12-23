@@ -1,11 +1,11 @@
 // Thai astrology in the Life periods view (src/lifeperiods/): its long stretches of life.
-import { thaiChart } from './thai.ts'
+import { thaiOf } from './thai.ts'
 import { decYmd } from '../../lifeperiods/scale.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { ArtPeriods, LpContext, LpStretch } from '../../lifeperiods/types.ts'
 
-function read(c: ChartResult, { w, today }: LpContext): LpStretch[] {
-  return thaiChart(c, today).mahaRound.map((r) => ({ from: decYmd(r.start), to: decYmd(r.end), plain: w.maha[r.lord], term: w.terms.thai(r.lord), tone: 'neutral' as const }))
+function read(c: ChartResult, { w, today }: LpContext): LpStretch[] | null {
+  return thaiOf(c, today)?.mahaRound.map((r) => ({ from: decYmd(r.start), to: decYmd(r.end), plain: w.maha[r.lord], term: w.terms.thai(r.lord), tone: 'neutral' as const })) ?? null
 }
 
 export const thaiPeriods: ArtPeriods = {

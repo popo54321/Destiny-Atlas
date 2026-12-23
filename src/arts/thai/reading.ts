@@ -223,7 +223,7 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   })
 
   // 11. Coming months
-  const tr = upcomingTransits(c, 6)
+  const tr = upcomingTransits(c, 182)
   if (tr.length) {
     sections.push({
       id: 'transits',

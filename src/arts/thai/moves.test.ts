@@ -3,8 +3,12 @@
 import { describe, expect, it } from 'vitest'
 import * as S from 'suriyayatra'
 import { isoOf } from '../../core/time/date.ts'
-import { houseFrom, isStrong, lahiriMoves, movesBetween, pairMoves, signNow, thaiChartOf, yearRole, MOVERS, type Mover } from '../planetMoves.ts'
+import { houseFrom, isStrong, lahiriMoves, movesBetween, pairMoves, signNow, yearRole, MOVERS, type Mover } from '../planetMoves.ts'
+import { thaiChart } from './thai.ts'
 import { MOVE_TEXT } from './movesText.ts'
+import { yearEvents } from './yearAhead.ts'
+import { YA_WORDS } from '../../yearahead/words.ts'
+import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 
 const day = (iso: string) => {
@@ -73,7 +77,7 @@ describe('the parts of the chart', () => {
 })
 
 describe('the year of life', () => {
-  const chart = thaiChartOf(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', latitude: 13.75, longitude: 100.5, gender: 'male' } as Parameters<typeof computeChart>[0]))
+  const chart = thaiChart(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', latitude: 13.75, longitude: 100.5, gender: 'male' } as Parameters<typeof computeChart>[0]))
   it('names the planet to be careful with, until the next birthday', () => {
     for (let y = 2026; y < 2036; y++) {
       const on = { year: y, month: 12, day: 1 }
@@ -85,5 +89,13 @@ describe('the year of life', () => {
         if (role) expect(role.until).toEqual({ year: y + 1, month: 4, day: 15 })
       }
     }
+  })
+  it('keeps a birthday on 29 February on 1 March in other years', () => {
+    const leapling = computeChart({ date: day('2000-02-29'), time: { hour: 9, minute: 0 }, timeZone: 'Asia/Bangkok', latitude: 13.75, longitude: 100.5, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+    const dates = yearEvents(gdPerson(leapling), Date.UTC(2026, 11, 1), Date.UTC(2028, 11, 1), YA_WORDS.en).map((e) => isoOf(e.date))
+    expect(dates).toEqual(expect.arrayContaining(['2027-03-01', '2028-02-29']))
+    const until = (on: string) => MOVERS.flatMap((m) => yearRole(thaiChart(leapling), m, day(on)) ?? []).map((r) => isoOf(r.until))
+    expect(until('2027-02-28')).toEqual(['2027-03-01'])
+    expect(until('2027-03-01')).toEqual(['2028-02-29'])
   })
 })

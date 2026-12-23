@@ -1,4 +1,5 @@
 // Hindu astrology's Read together words in Thai (see togetherWords.ts). Years are พ.ศ.
+import { SHORT_MONTHS_TH } from '../../i18n/dates.ts'
 import { SIGN_TH } from '../../core/text/index.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 import { NAKSHATRA_TH } from 'suriyayatra'
@@ -7,15 +8,14 @@ import type { VedicTogetherWords } from './togetherWords.ts'
 import { NAK_PLAIN_TH, PLANET_PLAIN_TH } from './plainTexts.th.ts'
 
 const GRAHA: Record<Graha, string> = { Sun: 'อาทิตย์', Moon: 'จันทร์', Mars: 'อังคาร', Mercury: 'พุธ', Jupiter: 'พฤหัสบดี', Venus: 'ศุกร์', Saturn: 'เสาร์', Rahu: 'ราหู', Ketu: 'เกตุ' }
-const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
 /** "15 ธ.ค. 2569" */
 const date = (ms: number) => {
   const d = new Date(ms)
-  return `${d.getUTCDate()} ${MONTH_SHORT[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`
+  return `${d.getUTCDate()} ${SHORT_MONTHS_TH[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`
 }
 const monthYear = (ms: number) => {
   const d = new Date(ms)
-  return `${MONTH_SHORT[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`
+  return `${SHORT_MONTHS_TH[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`
 }
 const thSign = (s: number) => `ราศี${SIGN_TH[s]}`
 

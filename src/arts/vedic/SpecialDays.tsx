@@ -7,7 +7,7 @@ import { DAY_HOURS } from './dayHoursWords.ts'
 import type { PanchangDay } from './panchang.ts'
 import { usableRuns, type SpecialKind } from './specialDays.ts'
 import { SPECIAL_DAYS } from './specialDaysWords.ts'
-import { fmtTime } from './vedic.ts'
+import { fmtTime } from '../../core/time/index.ts'
 
 export function DaySpecials({ d, t, lang }: { d: PanchangDay; t: (ms: number) => string; lang: Lang }) {
   const w = SPECIAL_DAYS[lang]

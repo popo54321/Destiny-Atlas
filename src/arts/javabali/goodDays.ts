@@ -9,7 +9,7 @@ import { openingOn } from './javabali.ts'
 import { JAVABALI_WORDS } from './words.ts'
 
 /** Looked up by the matter's own id: `ruleId` would send others to a rule of the same family. */
-export const OPENING: ReadonlySet<string> = new Set(['business', 'sidehustle'])
+const OPENING: ReadonlySet<string> = new Set(['business', 'sidehustle'])
 
 export function javabaliDay({ date, purpose, lang = 'en' }: DayCtx): ArtDay | null {
   if (!inRange(date.year)) return null

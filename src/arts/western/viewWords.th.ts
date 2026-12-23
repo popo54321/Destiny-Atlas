@@ -1,9 +1,0 @@
-// The Thai words of the Western astrology reading views. The English is in viewWords.ts.
-import type { WesternViewWords } from './viewWords.types.ts'
-
-export const TH: WesternViewWords = {
-  birthChartWheel: 'วงดวงกำเนิด',
-  rising: 'ลัคนา',
-  risingSignAscendantHow: 'ลัคนา คนอื่นมองคุณแบบไหน',
-  yourReading: 'คำทำนายดวงกำเนิด',
-}

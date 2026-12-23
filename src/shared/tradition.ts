@@ -17,7 +17,7 @@ export function getTradition(): TraditionId | null {
   return cache.v
 }
 
-const store = createStore(getTradition)
+const store = createStore(getTradition, KEYS.tradition, () => { cache = null })
 
 export function setTradition(t: TraditionId | null): void {
   cache = { v: t }

@@ -61,7 +61,7 @@ describe('the wording', () => {
     for (const lang of LANGS) {
       const w = YEAR_LORD_WORDS[lang]
       expect([w.area.length, w.fortune.length, w.spirit.length]).toEqual([12, 12, 12])
-      for (const k of LORDS) expect(w.planet[k] && w.lord[k].well && w.lord[k].care && w.here[k], `${lang} ${k}`).toBeTruthy()
+      for (const k of LORDS) expect(w.lord[k].well && w.lord[k].care && w.here[k], `${lang} ${k}`).toBeTruthy()
       for (const s of SUBJECTS) {
         expect(Object.keys(w.subject.year[s])).toEqual(Object.keys(YEAR_LORD_WORDS.en.subject.year[s]))
         expect(Object.keys(w.subject.lord[s])).toEqual(Object.keys(YEAR_LORD_WORDS.en.subject.lord[s]))

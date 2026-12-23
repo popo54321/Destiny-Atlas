@@ -1,8 +1,8 @@
+import { PLAIN_NU_VIEW } from './plainView.ts'
 import { pick } from '../../i18n/lang.ts'
 import type { numerologyChart } from './reading.ts'
 import type { NumerologyWords } from './words.ts'
 import type { PlainNumerologyView } from './plainView.ts'
-import { NUMEROLOGY_VIEW_WORDS as UI_WORDS } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 type NumerologyChart = ReturnType<typeof numerologyChart>
@@ -21,13 +21,13 @@ export default function ChaldeanCard({ c, w, pv }: { c: NumerologyChart; w: Nume
             {' '}· {pv.fromName} {c.chaldean.name.name.toLowerCase().replace(/\b[a-z]/g, (x) => x.toUpperCase())} <b>{c.chaldean.name.compound}/{c.chaldean.name.single}</b> ({w.theme[c.chaldean.name.single]})
             {c.chaldean.name.compound !== c.chaldean.name.total && <span className="muted">
                 {' '}
-                ({pick(UI_WORDS).totalLower} {c.chaldean.name.total})
+                ({pick(PLAIN_NU_VIEW).totalLower} {c.chaldean.name.total})
               </span>}
           </>
         )}
       </p>
       <p className="small muted">
-        {pick(UI_WORDS).chaldeanValues}: 1 A I J Q Y · 2 B K R · 3 C G L S · 4 D M T · 5 E H N X · 6 U V W · 7 O Z · 8 F P. {pv.chaldeanNote}
+        {pick(PLAIN_NU_VIEW).chaldeanValues}: 1 A I J Q Y · 2 B K R · 3 C G L S · 4 D M T · 5 E H N X · 6 U V W · 7 O Z · 8 F P. {pv.chaldeanNote}
       </p>
       <AskAi title={pv.chaldeanTitle[0]} />
     </section>

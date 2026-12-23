@@ -1,5 +1,5 @@
 // Calendar export for Western astrology: the Export tab's section for the art.
-import { A, SIGNS, fmtDeg, placePoint, pointLon, type Body, type HouseSystem } from '../../astro/ephemeris.ts'
+import { A, SIGNS, fmtDeg, phaseAt, placePoint, pointLon, type Body, type HouseSystem } from '../../astro/ephemeris.ts'
 import { localToUtc } from '../../chart/engine/time.ts'
 import { vocPeriods } from './goodDays.ts'
 import { transits, westernFromChart, type WesternChart } from './western.ts'
@@ -16,15 +16,13 @@ import type { ArtExport } from '../../export/calendar/arts/types.ts'
 const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 
 const HOUSES: Record<HouseSystem, string> = { placidus: 'Placidus', whole: 'whole-sign', equal: 'equal' }
-const houseSystem = (): HouseSystem => {
+/** The way of drawing the houses the reader chose on the reading. */
+export const houseSystem = (): HouseSystem => {
   const v = read(KEYS.westernHouses)
   return v === 'whole' || v === 'equal' ? v : 'placidus'
 }
 const natalOf = (p: ExportPerson): WesternChart =>
   cached(p.chart, `western-${houseSystem()}`, () => westernFromChart(p.chart, houseSystem()))
-const PHASES = ['New Moon', 'Waxing Crescent', 'First Quarter', 'Waxing Gibbous', 'Full Moon', 'Waning Gibbous', 'Last Quarter', 'Waning Crescent']
-const phaseName = (angle: number) => PHASES[Math.floor((((angle + 22.5) % 360) + 360) % 360 / 45) % 8]
-const lit = (angle: number) => Math.round(((1 - Math.cos((angle * Math.PI) / 180)) / 2) * 100)
 const RETRO: Body[] = ['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto']
 const pointName = (k: string) => (k === 'Node' ? 'North Node' : k)
 
@@ -85,7 +83,7 @@ export const westernExport: ArtExport = {
       const b = ms[i + 1]
       const noon = new Date((a + b) / 2)
       const sign = SIGNS[Math.floor(pointLon('Moon', noon) / 30)]
-      const angle = A.MoonPhase(noon)
+      const phase = phaseAt(A.MoonPhase(noon))
       const ev = events.filter((x) => x.at.getTime() >= a && x.at.getTime() < b)
       const v = voc.filter((x) => x.to > a && x.from < b).map((x) => `${timeOn(x.from, tz, d.iso)}–${timeOn(x.to, tz, d.iso)}`)
       const rx = RETRO.filter((p) => placePoint(p, noon).speed < 0)
@@ -93,7 +91,7 @@ export const westernExport: ArtExport = {
       return [
         wd(d),
         sign,
-        `${phaseName(angle)}, ${lit(angle)}% lit`,
+        `${phase.name}, ${phase.illumination}% lit`,
         list(ev.map((x) => `${timeOn(x.at.getTime(), tz, d.iso)} ${eventText(x)}`), '; '),
         list(v),
         list(rx),

@@ -3,6 +3,7 @@
 // ours. Three rules hold for every line here. Vitality is never "life" or anything that could run out, the
 // body is only energy and rest, and nothing foretells death, illness or a feeling. The harsh Tibetan names
 // (the light weekday, the quiet pair, the four other directions) are never shown or translated.
+import { DAYS_EN, SHORT_DAYS_EN } from '../../i18n/dates.ts'
 import { andList } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
 import { SEAT_NAMES } from '../../shared/seat/countWords.ts'
@@ -31,7 +32,6 @@ const EN: TibetanWords = {
     { name: 'Pig', is: 'You’re self-disciplined and committed. You’re good-hearted, truthful and peaceful.', grow: 'You spend generously, so look at the accounts now and then.' },
   ],
   sign: (el, a) => `${el} ${a}`,
-  yearName: (s) => `the ${s} year`,
   force: {
     vitality: {
       name: 'Vitality', about: 'Your spark and your drive.', short: 'drive', term: 'སྲོག, said “sok”',
@@ -90,7 +90,6 @@ const EN: TibetanWords = {
     title: 'Tibetan elements',
     sign: {
       title: 'Your Tibetan birth year',
-      sheep: '',
       traits: 'These are light readings from short lists in The Tibet Journal and Daily Bhutan. Bhutan shares this art.',
       element: (el, is) => `Your year’s element is ${el}: ${is}.`,
       forces: 'Your birth year gives an element to each of five parts of life. They are only the start for comparing years, and no element is better than another:',
@@ -160,8 +159,8 @@ const EN: TibetanWords = {
     gain: { name: 'Gain', text: 'good for buying and bringing things home' },
     travel: { name: 'Travel', text: 'good for setting out' },
   },
-  weekday: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-  weekdayShort: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  weekday: DAYS_EN,
+  weekdayShort: SHORT_DAYS_EN,
   days: {
     pair: {
       build: { cell: 'Build', text: 'Today is very good for building and settling in.', mark: 'Very good for building and settling in' },

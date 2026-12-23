@@ -7,7 +7,7 @@ import { chapterFor, familyOf, hasTime, headlineYogas, oneIn, shareOf } from './
 import { easiestPart, meetsSadeSati, nextStretches, saturnFacts } from './saturn.ts'
 import type { VedicExtras } from './reading.types.ts'
 import type { PatternSay, VedicWords } from './words.types.ts'
-import type { Yoga } from './yogas.types.ts'
+import type { MahaPlanet, Yoga } from './yogas.types.ts'
 
 type Strength = 'strong' | 'weak' | 'mixed'
 type StrengthFn = (c: VedicChart, p: Graha) => Strength
@@ -104,7 +104,7 @@ export const AREA_SHORT = ['your sense of self', 'your savings', 'your skills', 
 
 export const BODY_PLAIN = ['the head and energy levels', 'the throat and neck', 'the lungs, arms and nerves', 'the chest and digestion', 'the heart and back', 'the gut and digestion', 'the kidneys and lower back', 'the reproductive and eliminative organs', 'the hips and liver', 'the knees, bones and joints', 'the ankles and circulation', 'the feet, sleep and immunity']
 
-export const MAHAPURUSHA_PLAIN: Partial<Record<Graha, string>> = {
+export const MAHAPURUSHA_PLAIN: Record<MahaPlanet, string> = {
   Mars: 'courage and leadership',
   Mercury: 'a way with words',
   Jupiter: 'wisdom and good fortune',

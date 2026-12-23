@@ -1,9 +1,12 @@
+import { fmtTime } from '../../core/time/index.ts'
+import { ordinal } from '../../core/text/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import {
   DASHA_YEAR_DAYS,
+  YEAR_MS,
   GRAHAS,
   NAKSHATRAS,
   RASHI,
@@ -17,14 +20,12 @@ import {
   fmtDate,
   fmtDms,
   fmtPos,
-  fmtTime,
   g,
   houseFrom,
   housesRuled,
   isStrongDignity,
   karanaName,
   lordOfHouse,
-  ordinal,
   vedicChart,
   siderealLon,
   subPeriods,
@@ -44,10 +45,13 @@ import { vedicPlain } from './plainTexts.ts'
 import { EN, VEDIC_WORDS } from './words.ts'
 import type { VedicWords } from './words.types.ts'
 
-/** Build the Vedic chart from the shared birth chart. */
+const kept = new WeakMap<ChartResult, VedicChart>()
+/** The Vedic chart of the shared birth chart, worked out once. */
 export function vedicFromChart(base: ChartResult): VedicChart {
+  const had = kept.get(base)
+  if (had) return had
   const { input } = base
-  return vedicChart({
+  const chart = vedicChart({
     utcMillis: base.utcMillis,
     timeKnown: !!input.time,
     latitude: input.latitude,
@@ -55,6 +59,8 @@ export function vedicFromChart(base: ChartResult): VedicChart {
     timeZone: input.timeZone,
     offsetMinutes: zoneOffsetMinutes(input.timeZone, base.utcMillis),
   })
+  kept.set(base, chart)
+  return chart
 }
 
 const nakName = (n: number) => NAKSHATRAS[n]
@@ -111,12 +117,11 @@ export type { VedicExtras } from './reading.types.ts'
 export function vedicExtras(c: VedicChart, today: Date = new Date(), lang: Lang = 'en'): VedicExtras {
   const moon = g(c, 'Moon')
   const at = today.getTime()
-  const Y = 365.25 * 86400000
-  const horizon = Math.max(c.utcMillis + 95 * Y, at + 32 * Y)
+  const horizon = Math.max(c.utcMillis + 95 * YEAR_MS, at + 32 * YEAR_MS)
   return {
     ...extrasWords(c, lang),
     // Scan past the horizon so the last period is complete, then drop any that start after it.
-    phases: saturnPhases(moon.sign, Math.min(c.utcMillis, at - 10 * Y), horizon + 12 * Y).filter((p) => p.start < horizon),
+    phases: saturnPhases(moon.sign, Math.min(c.utcMillis, at - 10 * YEAR_MS), horizon + 12 * YEAR_MS).filter((p) => p.start < horizon),
     saturn: saturnNow(moon.sign, at),
     now: currentDasha(c, at),
   }

@@ -1,7 +1,8 @@
 // The Good days screen words (ROADMAP 8e, Po's rule: nothing is just jargon). Every reason,
 // warning, best time, hour label and hour note the page shows must start with everyday words;
 // the art's own terms may only follow as the small grey note after the TERM mark.
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
+import { LATE_IDS, loadArts } from '../../arts/load.ts'
 import { findDays, type DayResult } from './finder.ts'
 import { splitTerm, TERM } from './term.ts'
 import { ART_ORDER } from './types.ts'
@@ -74,6 +75,8 @@ function problems(days: DayResult[], lang: Lang): string[] {
 const from = { year: 2027, month: 1, day: 1 }
 const run = (lang: Lang, purposeId: string, days: number, person: number | null, start = from, daytimeOnly = true) =>
   findDays(ART_ORDER, { purpose: purposeById(purposeId)!, from: start, days, person: person === null ? null : gdOf(PEOPLE[person]), place: BANGKOK, daytimeOnly, lang, plain: true })
+
+beforeAll(async () => await loadArts(LATE_IDS))
 
 describe('Good days screen words are plain, with terms only as notes', () => {
   for (const lang of ['th', 'en'] as const) {

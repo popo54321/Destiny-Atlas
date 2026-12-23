@@ -3,7 +3,7 @@
 // clock, nothing about a person. The table and its sources are in docs/world-2026/arts/thaimore/
 // rules.md and sources.md. It never counts in a score: every day has one of each mark, so a score
 // could not tell two days apart.
-import { addDays, type YMD } from '../../core/time/index.ts'
+import { addDays, type YMD, weekdayOf } from '../../core/time/index.ts'
 import type { TimeSlot } from '../../calendar/gooddays/types.ts'
 
 /** ●●●●, ●●, an empty box, ● and ✕ in the old table. */
@@ -23,8 +23,6 @@ export interface Watch {
   night: boolean
   mark: Mark
 }
-
-const weekdayOf = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
 
 /** One box of the table: weekday 0 (Sunday) to 6, watch 0 to 4. */
 export const boxOf = (weekday: number, watch: number): Mark => SUNDAY[(((watch - weekday) % 5) + 5) % 5]

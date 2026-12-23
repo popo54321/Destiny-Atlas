@@ -1,10 +1,11 @@
 // Mahabote (မဟာဘုတ်), the Burmese art of seven birth houses (ROADMAP J59): the sums, with no words. The
 // rules are in docs/world-2026/arts/mahabote/: calculation.md for the dates, rules.md for the rest, both as
 // corrected by sources.md. What isn't used, and why, is in HANDOVER "Mahabote".
-import * as S from 'suriyayatra'
+import { sunTimes } from '../../astro/ephemeris.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import { localToUtc } from '../../chart/engine/time.ts'
 import { burmeseBirthDays, burmeseDate, burmeseYear, festivalLastDay, inLent, yearTurns, type BurmeseMonth } from '../../core/burmese/calendar.ts'
-import { addDays, isoOf, type YMD } from '../../core/time/index.ts'
+import { addDays, isoOf, type YMD, weekdayOf } from '../../core/time/index.ts'
 
 export type House = 'binga' | 'marana' | 'ahtun' | 'thike' | 'yaza' | 'puti' | 'adipati'
 /** The traditional order, which is the order they are drawn and read in. */
@@ -28,10 +29,8 @@ export function houseOf(my: number, weekday: number): House {
   return HOUSES.find((h) => chart[h] === weekday)!
 }
 
-const weekdayOf = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
-
 /** A second answer some astrologers would give: born on the last day of the festival, or after midnight and before sunrise. */
-export interface OtherHouse {
+interface OtherHouse {
   why: 'festival' | 'sunrise'
   house: House
 }
@@ -47,14 +46,13 @@ export interface Mahabote {
   others: OtherHouse[]
 }
 
-/** Minutes after midnight of sunrise at the birthplace; 6 o'clock where the place isn't known. */
-function sunriseOf(d: YMD, latitude?: number, longitude?: number): number {
-  if (latitude === undefined || longitude === undefined) return 360
-  try {
-    return S.sunriseMinute(d, latitude, longitude) ?? 0
-  } catch {
-    return 0
-  }
+/** Born after midnight and before the sun came up at the birthplace; before 6 o'clock where the place isn't known. */
+function beforeSunrise({ input, utcMillis }: ChartResult): boolean {
+  const { date, time, latitude, longitude, timeZone } = input
+  if (!time) return false
+  if (latitude === undefined || longitude === undefined) return time.hour < 6
+  const { rise } = sunTimes(new Date(localToUtc({ ...date, hour: 0, minute: 0 }, timeZone)), latitude, longitude)
+  return !!rise && utcMillis < rise.getTime()
 }
 
 /** The year by the exact moment it turned, which some astrologers go by. */
@@ -65,7 +63,7 @@ function yearByMoment(birth: YMD, utc: number | null, year: number): number {
 }
 
 function read(chart: ChartResult): Mahabote | null {
-  const { date: birth, time, latitude, longitude } = chart.input
+  const { date: birth, time } = chart.input
   if (!inRange(birth.year)) return null
   const year = burmeseYear(birth)
   const weekday = weekdayOf(birth)
@@ -73,7 +71,7 @@ function read(chart: ChartResult): Mahabote | null {
   const others: OtherHouse[] = []
   const exact = yearByMoment(birth, time ? chart.utcMillis : null, year)
   if (exact !== year) others.push({ why: 'festival', house: houseOf(exact, weekday) })
-  if (time && time.hour * 60 + time.minute < sunriseOf(birth, latitude, longitude)) {
+  if (beforeSunrise(chart)) {
     const eve = addDays(birth, -1)
     const early = houseOf(burmeseYear(eve), weekdayOf(eve))
     if (early !== house) others.push({ why: 'sunrise', house: early })

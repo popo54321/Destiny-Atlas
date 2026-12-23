@@ -1,7 +1,9 @@
 // Thai astrology's words on the Read together card (systems/togetherWords.ts puts them under `thai`).
 import type { ReukGroup } from 'suriyayatra'
+import { lowerFirst } from '../../core/text/index.ts'
 import { DAY_PLANET_EN, SIGN_EN as THAI_SIGN_EN, type DayPlanet, type YMD } from './thai.ts'
 import { fmtDate as thaiDate } from './reading.ts'
+import { THAI_COLOUR } from './lucky.ts'
 import { SIGN_TEXT, WEEKDAY_TEXT } from './texts.ts'
 import { THAI_VIEW } from './plainView.ts'
 
@@ -20,14 +22,12 @@ export interface ThaiTogetherWords {
   animalValue: (en: string, th: string) => string
 }
 
-const low = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
-
 export const THAI_TOGETHER_EN: ThaiTogetherWords = {
   born: 'The day you were born',
-  bornValue: (p) => `${WEEKDAY_TEXT[p].day}, lucky colour ${WEEKDAY_TEXT[p].colour}`,
+  bornValue: (p) => `${WEEKDAY_TEXT[p].day}, lucky colour ${THAI_COLOUR[p].name.en}`,
   rising: 'How you come across (rising sign, ลัคนา)',
   moon: 'Your feelings and instincts (Moon sign)',
-  risingValue: (s) => `${THAI_SIGN_EN[s]}: ${low(SIGN_TEXT[s].lagna.split('.')[0])}`,
+  risingValue: (s) => `${THAI_SIGN_EN[s]}: ${lowerFirst(SIGN_TEXT[s].lagna.split('.')[0])}`,
   moonValue: (s, reuk) => `${THAI_SIGN_EN[s]}, with a feel for ${THAI_VIEW.en.reuk[reuk]}`,
   maha: 'Your life chapter now (มหาทักษา)',
   mahaValue: (p, a, b) => `${thaiDate(a)} to ${thaiDate(b)} (${DAY_PLANET_EN[p]} period)`,

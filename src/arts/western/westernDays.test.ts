@@ -1,5 +1,7 @@
+import { planetHours, sunDay } from '../../calendar/gooddays/sun.ts'
+import { BANGKOK } from '../../core/time/index.ts'
 import { describe, expect, it } from 'vitest'
-import { eventsBetween, planetaryHours, retroPeriods, westernMonth } from './westernDays.ts'
+import { eventsBetween, retroPeriods, westernMonth } from './westernDays.ts'
 
 describe('Western calendar', () => {
   it('lists a month of days with moon phases and sign changes', () => {
@@ -21,9 +23,8 @@ describe('Western calendar', () => {
     expect(ev.filter((e) => e.kind === 'eclipse').length).toBeGreaterThanOrEqual(4)
   })
   it('works out planetary hours from sunrise', () => {
-    const h = planetaryHours(new Date(2026, 11, 13), 13.75, 100.5)!
-    expect(h).toHaveLength(24)
-    expect(h[0].ruler).toBe(new Date(2026, 11, 13).getDay() === 0 ? 'Sun' : h[0].ruler)
-    expect(h[1].ruler).toBe(h[0].ruler === 'Sun' ? 'Venus' : h[1].ruler)
+    const h = planetHours(sunDay({ year: 2026, month: 12, day: 13 }, BANGKOK), 0) // a Sunday
+    expect(h.map((x) => x.ruler).slice(0, 8)).toEqual(['Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter', 'Mars', 'Sun'])
+    expect([h.length, h[12].index, h[12].night, h[12].ruler]).toEqual([24, 1, true, 'Jupiter'])
   })
 })

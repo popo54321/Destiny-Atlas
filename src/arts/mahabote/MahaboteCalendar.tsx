@@ -5,7 +5,7 @@ import MonthStep from '../../calendar/MonthStep.tsx'
 import Tech from '../../calendar/Tech.tsx'
 import { CONFIRMED_TO, burmeseDate, type BurmeseDate } from '../../core/burmese/calendar.ts'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
-import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
+import { daysInMonth, isoOf, type YMD, weekdayOf } from '../../core/time/index.ts'
 import { todayIso } from '../../core/time/today.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { MONTHS_EN, MONTHS_TH, longDate, yearIn } from '../../i18n/dates.ts'
@@ -43,7 +43,7 @@ export default function MahaboteCalendar({ day: hook }: { day?: CalendarDayHook 
       return { date, iso: isoOf(date), mark: dayMark(date), burmese: burmeseDate(date) }
     })
   }, [ym])
-  const first = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
+  const first = weekdayOf({ ...ym, day: 1 })
   const months = lang === 'th' ? MONTHS_TH : MONTHS_EN
   const now = todayIso()
   const sel = selected ? days[selected - 1] : undefined

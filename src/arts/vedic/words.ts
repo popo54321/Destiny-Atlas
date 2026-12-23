@@ -3,8 +3,9 @@
 // words.th.ts with the same shape. The code picks one set with
 // pick(VEDIC_WORDS, lang). The English tables stay in texts.ts and
 // plainTexts.ts, so other code that imports them keeps working.
+import { norm } from '../../astro/ephemeris.ts'
 import type { Lang } from '../../i18n/lang.ts'
-import { GRAHA_SA, NAKSHATRAS, RASHI, SIGN_EN, SIGN_LORD, VARA, WEEKDAY_EN, YOGAS, fmtDate, fmtDm, fmtTime, ordinal, signName, tithiName, type Dignity, type Graha } from './vedic.ts'
+import { GRAHA_SA, NAKSHATRAS, RASHI, SIGN_EN, SIGN_LORD, VARA, WEEKDAY_EN, YOGAS, fmtDate, fmtDm, signName, tithiName, type Dignity, type Graha } from './vedic.ts'
 import {
   DIGNITY_EN,
   GANA_TEXT,
@@ -16,7 +17,6 @@ import {
   PLACEMENT_TONE,
   SADE_SATI_TEXT,
   SIGN_TEXT,
-  SPECIAL_TEXT,
   TITHI_GROUP,
   TITHI_GROUP_TEXT,
   VARA_TEXT,
@@ -37,19 +37,18 @@ import {
   monthYear,
 } from './plainTexts.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap, ordinal } from '../../core/text/index.ts'
+import { fmtTime } from '../../core/time/index.ts'
 import type { Weight } from './ashtakavarga.ts'
+import type { MahaPlanet } from './yogas.types.ts'
 import type { PatternSay, Strength, FromPoint, VedicWords } from './words.types.ts'
 
 export type { DoshaStatus, VedicWords } from './words.types.ts'
 
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 const verdict = (s: Strength, good: string, bad: string, mid: string) => (s === 'strong' ? good : s === 'weak' ? bad : mid)
-const norm = (x: number) => ((x % 360) + 360) % 360
 const fmtPos = (lon: number) => `${fmtDm(norm(lon) % 30)} ${SIGN_EN[Math.floor(norm(lon) / 30)]}`
 const houseName = (h: number) => `${ordinal(h)} house (${HOUSE_TEXT[h - 1].sa}, ${HOUSE_TEXT[h - 1].en})`
 const dig = (d: Dignity) => DIGNITY_EN[d]
-const ord = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
 const fromWord: Record<FromPoint, string> = { lagna: 'the lagna', moon: 'the Moon', venus: 'Venus' }
 const kendraFrom = (f: 'lagna' | 'moon') => (f === 'lagna' ? 'a kendra from the lagna' : 'a kendra from the Moon')
 
@@ -99,19 +98,12 @@ const BORDER_NAME = { rising: 'your rising sign (lagna)', star: 'your birth star
 const SADE_PART: Record<number, string> = { 12: 'first', 1: 'middle', 2: 'last' }
 
 export const EN: VedicWords = {
-  list,
   cap,
   date: fmtDate,
-  monthYear,
   graha: (p) => p,
   signName,
-  rashi: (s) => RASHI[s],
-  signEn: (s) => SIGN_EN[s],
   nak: (n) => NAKSHATRAS[n],
-  pos: fmtPos,
-  houseName,
   nakBrief: (n) => NAK_TEXT[n].text.split('.')[0],
-  themeBrief: (h) => HOUSE_TEXT[h - 1].themes.split(',')[0],
   weekday: (d) => WEEKDAY_EN[d],
   vara: (d) => VARA[d],
   tithiName,
@@ -119,38 +111,18 @@ export const EN: VedicWords = {
   karanaName: (k) => k,
   flag: { retro: 'retrograde (vakri)', combust: 'combust (asta, hidden by the Sun)', vargottama: 'vargottama (same sign in the navamsa, which strengthens it)' },
 
-  signText: SIGN_TEXT,
-  nakText: NAK_TEXT,
-  gana: GANA_TEXT,
-  grahaText: GRAHA_TEXT,
-  houseText: HOUSE_TEXT,
-  placementTone: PLACEMENT_TONE,
-  partnerStyle: PARTNER_STYLE,
-  dignity: DIGNITY_EN,
-  tithiGroup: TITHI_GROUP,
-  tithiGroupText: TITHI_GROUP_TEXT,
   varaText: VARA_TEXT,
   yogaGloss: YOGA_GLOSS,
   karanaGloss: KARANA_GLOSS,
-  sadeSatiText: SADE_SATI_TEXT,
-  special: SPECIAL_TEXT,
-  career: CAREER,
-  careerBrief: (p) => CAREER[p].split(', ').slice(0, 3).join(', '),
-  bodyDetail: BODY_DETAIL,
 
   signPlain: SIGN_PLAIN,
-  nakPlain: NAK_PLAIN,
   planetPlain: PLANET_PLAIN,
   areaPlain: AREA_PLAIN,
   areaShort: AREA_SHORT,
-  bodyPlain: BODY_PLAIN,
-  mahapurushaPlain: MAHAPURUSHA_PLAIN,
   doshaPlain: DOSHA_PLAIN,
   careerFields: CAREER_FIELDS,
   tithiPlain: TITHI_PLAIN,
   karanaPlain: KARANA_PLAIN,
-  colourChoice: (p) => GRAHA_TEXT[p].colour.replace(' and ', ' or '),
-  heartJoin: (s) => SIGN_PLAIN[s].heartShort.replace(', ', ' and '),
 
   lordSentence,
   periodMeaning,
@@ -435,7 +407,7 @@ export const EN: VedicWords = {
       meaning: (id) => {
         if (id === 'gajakesari') return 'a good name that protects you'
         if (id === 'budhaditya') return 'a sharp mind'
-        if (id.startsWith('mahapurusha-')) return MAHAPURUSHA_PLAIN[id.slice(12) as Graha] ?? 'a gift that stands out'
+        if (id.startsWith('mahapurusha-')) return MAHAPURUSHA_PLAIN[id.slice(12) as MahaPlanet]
         if (id.startsWith('raja-')) return 'rising in status'
         if (id.startsWith('dhana-')) return 'building wealth'
         if (id.startsWith('neecha-')) return 'turning weakness into strength'
@@ -515,22 +487,22 @@ export const EN: VedicWords = {
         case 'combust':
           return `${n.p} is combust (too close to the Sun)`
         case 'dusthana':
-          return `${n.p} sits in the ${ord(n.house)} house, a house of struggle`
+          return `${n.p} sits in the ${ordinal(n.house)} house, a house of struggle`
         case 'rules':
-          return `${n.p} also rules the ${list(n.houses.map(ord))}`
+          return `${n.p} also rules the ${list(n.houses.map(ordinal))}`
       }
     },
     gajakesari: {
       name: 'Gajakesari yoga',
       gloss: 'the elephant and the lion',
       formedBy: 'Jupiter in a kendra (1st, 4th, 7th or 10th) from the Moon',
-      from: (h) => `Jupiter is in the ${ord(h)} sign from the Moon.`,
+      from: (h) => `Jupiter is in the ${ordinal(h)} sign from the Moon.`,
       weak: 'Jupiter is weak (debilitated, combust or in an enemy sign), so the classics say the yoga gives less.',
     },
     budhaditya: {
       name: 'Budhaditya yoga',
       gloss: 'Mercury with the Sun',
-      formedBy: (h) => `the Sun and Mercury together in ${h !== null ? `the ${ord(h)} house` : 'one sign'}`,
+      formedBy: (h) => `the Sun and Mercury together in ${h !== null ? `the ${ordinal(h)} house` : 'one sign'}`,
       combust: (d) => `Mercury is ${d.toFixed(0)}° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away.`,
       clear: (d) => `Mercury is ${d.toFixed(0)}° from the Sun, clear of combustion, so the yoga is effective.`,
     },
@@ -538,7 +510,7 @@ export const EN: VedicWords = {
       name: (nm) => `${nm} yoga`,
       gloss: (gift) => `one of the five great-person yogas (Pancha Mahapurusha), for ${gift}`,
       formedBy: (p) => `${p} in its own or exaltation sign in a kendra`,
-      at: (p, d, h) => `${p} is ${d} in the ${ord(h)} house.`,
+      at: (p, d, h) => `${p} is ${d} in the ${ordinal(h)} house.`,
       combust: (p) => `${p} is combust, which the texts say dims the yoga.`,
       names: {
         Mars: ['Ruchaka', 'courage, drive and command'],
@@ -550,16 +522,14 @@ export const EN: VedicWords = {
     },
     yogakaraka: {
       line: (formedBy, note) => `Your yogakaraka, the planet that helps this lagna most, is ${formedBy}. ${note}`,
-      name: 'Yogakaraka',
-      gloss: 'a single planet that rules both a kendra and a trikona, the best planet for this lagna',
-      formedBy: (p, hs) => `${p}, lord of the ${list(hs.map(ord))} houses`,
+      formedBy: (p, hs) => `${p}, lord of the ${list(hs.map(ordinal))} houses`,
       reduced: (ns) => `Its results are reduced because ${list(ns)}.`,
-      good: (p, h) => `${p} is well placed in the ${ord(h)} house, so it can deliver, above all in its dasha.`,
+      good: (p, h) => `${p} is well placed in the ${ordinal(h)} house, so it can deliver, above all in its dasha.`,
     },
     raja: {
       name: 'Raja yoga',
       gloss: 'a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)',
-      formedBy: (o) => `${o.a} (lord of the ${list(o.ar.map(ord))}) and ${o.b} (lord of the ${list(o.br.map(ord))}), ${o.link}`,
+      formedBy: (o) => `${o.a} (lord of the ${list(o.ar.map(ordinal))}) and ${o.b} (lord of the ${list(o.br.map(ordinal))}), ${o.link}`,
       mixed: (ns) => `Its strength is mixed because ${list(ns)}.`,
       good: 'Both planets are free of the main weaknesses, so the yoga is strong, above all in their dashas.',
     },
@@ -603,7 +573,7 @@ export const EN: VedicWords = {
       name: 'Kuja (Mangal) dosha',
       gloss: 'the Mars affliction checked before marriage',
       absent: (o) => `Mars is not in the 1st, 2nd, 4th, 7th, 8th or 12th house from ${o.known ? 'the lagna' : 'the Moon'}.${o.where.length ? ` It is in one of those places counted from ${list(o.where.map((w) => fromWord[w]))}, which most astrologers treat as mild.` : ''}`,
-      detail: (o) => `Mars is in the ${ord(o.house)} house from ${o.known ? 'the lagna' : 'the Moon'}${o.also.length ? ` (and also counted from ${list(o.also.map((w) => fromWord[w]))})` : ''}.`,
+      detail: (o) => `Mars is in the ${ordinal(o.house)} house from ${o.known ? 'the lagna' : 'the Moon'}${o.also.length ? ` (and also counted from ${list(o.also.map((w) => fromWord[w]))})` : ''}.`,
     },
     kaalSarp: {
       name: 'Kaal Sarp',
@@ -627,7 +597,7 @@ export const EN: VedicWords = {
         case 'mars-exalted':
           return 'Mars is exalted'
         case 'textbook':
-          return `Mars in the ${ord(c.house)} house in this sign is one of the textbook exceptions`
+          return `Mars in the ${ordinal(c.house)} house in this sign is one of the textbook exceptions`
         case 'yogakaraka':
           return 'for a Cancer or Leo lagna Mars is the yogakaraka, so it does not harm'
         case 'mars-joined':

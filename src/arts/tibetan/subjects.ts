@@ -1,6 +1,7 @@
 // The Tibetan art in the readings by subject (systems/subjects.ts): work, money and rest, for the present
 // Tibetan year. Love and family have no rule, so the art is listed as silent there. No mark (`ease`): the other
 // arts' marks there are about a whole life, and this is about one year.
+import { lowerFirst } from '../../core/text/index.ts'
 import { newYear } from '../../core/tibetan/calendar.ts'
 import { addDays } from '../../core/time/index.ts'
 import { shortDate } from '../../i18n/dates.ts'
@@ -22,7 +23,7 @@ export const tibetanSubjects: ArtSubjects = {
     const until = w.subject.until(shortDate(addDays(newYear(now + 1), -1), x.lang))
     const line = s === 'money' ? w.subject.money[r] : f.lines[r]
     return {
-      say: [`${until} ${line.charAt(0).toLowerCase()}${line.slice(1)}`],
+      say: [`${until} ${lowerFirst(line)}`],
       todo: s === 'health' ? f.about : s === 'money' ? w.subject.sameForce : f.about,
       ease: null,
       term: `${f.name}${x.lang === 'th' ? ' ' : ': '}${w.result[r]}`,

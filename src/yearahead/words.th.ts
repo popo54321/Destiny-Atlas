@@ -38,6 +38,7 @@ const WESTERN_ADVICE: Record<string, [string, string]> = {
 }
 
 export const TH: YaWords = {
+  lang: 'th',
   months: MONTHS_TH,
   date,
   monthLabel: (y, m) => monthYear(y, m, 'th'),

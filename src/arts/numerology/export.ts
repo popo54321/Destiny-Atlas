@@ -2,7 +2,7 @@
 import { byMonths, cached, type ExportPerson } from '../../export/calendar/context.ts'
 import { WEEKDAY, monthsOf, type DayRef } from '../../export/calendar/range.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { isoOf, pad2 } from '../../core/time/index.ts'
 import { numerologyMonth, type NumDay } from './calendarDays.ts'
 import { ageOn, cycleAt, cycleLabel, dateNumbers, label, personalMonth, personalYear, universalMonth, universalYear, type DateNumbers } from './numerology.ts'
 import { numerologyChart, numerologyReading, numerologyText } from './reading.ts'
@@ -37,7 +37,7 @@ export const numerologyExport: ArtExport = {
     }
     for (const { year, month } of monthsOf(ctx.from, ctx.to)) {
       const pm = personalMonth(birth, year, month)
-      out.push(`${year}-${String(month).padStart(2, '0')}: Personal Month ${cycleLabel(pm)} (${PERSONAL_MONTH[pm.value]}); Universal Month ${cycleLabel(universalMonth(year, month))}`)
+      out.push(`${year}-${pad2(month)}: Personal Month ${cycleLabel(pm)} (${PERSONAL_MONTH[pm.value]}); Universal Month ${cycleLabel(universalMonth(year, month))}`)
     }
     return out
   },

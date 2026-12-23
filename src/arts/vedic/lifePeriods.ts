@@ -1,12 +1,11 @@
 // Indian astrology in the Life periods view (src/lifeperiods/): its long stretches of life.
 import { vedicFromChart, strength as grahaStrength } from './reading.ts'
+import { STRENGTH_TONE } from './yearAhead.ts'
 import { VEDIC_WORDS } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
 import { decMs } from '../../lifeperiods/scale.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { ArtPeriods, LpContext, LpStretch } from '../../lifeperiods/types.ts'
-
-const STRENGTH_TONE = { strong: 'good', mixed: 'mixed', weak: 'hard' } as const
 
 function read(c: ChartResult, { w, lang, birth }: LpContext): LpStretch[] {
   const v = vedicFromChart(c)

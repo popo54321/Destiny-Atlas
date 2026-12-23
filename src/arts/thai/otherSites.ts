@@ -2,13 +2,13 @@
 // stand by ลาหิรี, which two Thais in three would find different somewhere on another site, and the
 // rising sign counted from 06:00 in place of the real sunrise. The app's own chart never uses these.
 // Ketu is left out, since Thai Ketu is a point with a rule of its own, and so is Uranus.
+import { houseFrom } from '../../astro/ephemeris.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import { BANGKOK } from '../../core/time/index.ts'
 import { siderealAscendant, siderealLon, type Graha } from '../vedic/vedic.ts'
 import { S, type Body, type ThaiChart } from './thai.ts'
 
 const GRAHA = { sun: 'Sun', moon: 'Moon', mars: 'Mars', mercury: 'Mercury', jupiter: 'Jupiter', venus: 'Venus', saturn: 'Saturn', rahu: 'Rahu' } as const satisfies Partial<Record<Body, Graha>>
-/** Where Bangkok stands in for a missing birth place, as in the chart itself. */
-const BANGKOK = { latitude: 13.75, longitude: 100.5 }
 
 export interface SignPair {
   key: 'ascendant' | keyof typeof GRAHA
@@ -28,10 +28,11 @@ export interface OtherSites {
 
 export function otherSites(base: ChartResult, c: ThaiChart): OtherSites {
   const ms = base.utcMillis
+  // Bangkok stands in for a missing birth place, as in the chart itself.
   const { latitude, longitude } = c.lagnaFrom === 'bangkok' ? BANGKOK : base.input
   const signOf = (lon: number) => Math.floor(lon / 30) % 12
   const rising = c.lagna && latitude != null && longitude != null ? signOf(siderealAscendant(ms, latitude, longitude)) : undefined
-  const house = (sign: number) => (rising === undefined ? undefined : ((sign - rising + 12) % 12) + 1)
+  const house = (sign: number) => (rising === undefined ? undefined : houseFrom(rising, sign))
   const rows: SignPair[] = []
   if (c.lagna && rising !== undefined) rows.push({ key: 'ascendant', ours: c.lagna.sign, theirs: rising, ourHouse: 1, theirHouse: 1 })
   for (const p of c.planets) {

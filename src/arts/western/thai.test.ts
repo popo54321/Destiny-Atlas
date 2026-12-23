@@ -19,26 +19,17 @@ describe('Western astrology in Thai', () => {
     for (const s of SIGNS) {
       expect(TH.sign[s]).toBeTruthy()
       for (const f of ['keywords', 'profile', 'gift', 'shadow'] as const) expect(TH.signText[s][f], `${s}.${f}`).toBeTruthy()
-      expect(TH.plainMoonNeed[s], s).toBeTruthy()
     }
     for (const k of Object.keys(EN.pointText) as Key[]) {
-      expect(TH.point[k] && TH.label[k] && TH.pointText[k].role && TH.pointText[k].asks && TH.plainPoint[k], k).toBeTruthy()
+      expect(TH.point[k] && TH.label[k] && TH.pointText[k].role && TH.plainPoint[k], k).toBeTruthy()
     }
     expect(TH.houseText).toHaveLength(12)
     for (const t of [
       [EN.aspectText, TH.aspectText],
       [EN.aspectName, TH.aspectName],
-      [EN.elementText, TH.elementText],
-      [EN.modalityText, TH.modalityText],
-      [EN.dignityText, TH.dignityText],
       [EN.dignityName, TH.dignityName],
       [EN.phaseName, TH.phaseName],
-      [EN.phaseText, TH.phaseText],
-      [EN.plainElement, TH.plainElement],
       [EN.plainMode, TH.plainMode],
-      [EN.plainPhase, TH.plainPhase],
-      [EN.plainLink, TH.plainLink],
-      [EN.plainForce, TH.plainForce],
       [EN.hourUse, TH.hourUse],
       [EN.hourLine, TH.hourLine],
     ] as Record<string, unknown>[][])

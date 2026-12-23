@@ -1,4 +1,4 @@
-import { type Point, type Sign } from '../../astro/ephemeris.ts'
+import { SIGNS, type Point, type Sign, norm } from '../../astro/ephemeris.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { moonSigns, progressed, returns, transits, type ElementW, type Modality, type WesternChart } from './western.ts'
@@ -6,9 +6,8 @@ import { helpersSection, yearSection } from './yearLordText.ts'
 import { YEAR_LORD_WORDS } from './yearLordWords.ts'
 import { WESTERN_WORDS, type AspectFacts, type Key, type WesternWords } from './words.ts'
 
-const SIGN_ORDER = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'] as const
-export const signOf = (lon: number) => SIGN_ORDER[Math.floor((((lon % 360) + 360) % 360) / 30)]
-const opposite = (s: string) => SIGN_ORDER[(SIGN_ORDER.indexOf(s as (typeof SIGN_ORDER)[number]) + 6) % 12]
+export const signOf = (lon: number) => SIGNS[Math.floor(norm(lon) / 30)]
+const opposite = (s: string) => SIGNS[(SIGNS.indexOf(s as (typeof SIGNS)[number]) + 6) % 12]
 const MINOR: Point[] = ['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto']
 
 /** `other`: about someone else than the reader (an export's second person), so the planet that teaches patience is left out. */

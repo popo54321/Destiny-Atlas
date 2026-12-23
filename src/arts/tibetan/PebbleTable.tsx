@@ -4,7 +4,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { FORCES, PEBBLES, RESULTS, meetYear, yearForces, type El, type Result, type Tibetan } from './tibetan.ts'
 import { TIBETAN_WORDS } from './words.ts'
 
-export function Pebbles({ result }: { result: Result }) {
+function Pebbles({ result }: { result: Result }) {
   const [lang] = useLang()
   const [white, black] = PEBBLES[result]
   return (

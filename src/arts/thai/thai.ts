@@ -1,8 +1,9 @@
 import * as S from 'suriyayatra'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { angles, norm, pointLon } from '../../astro/ephemeris.ts'
-import { SIGN_TH } from '../../core/text/index.ts'
-import { addDays, dateAtOffset, pad2, todayYmd, type YMD } from '../../core/time/index.ts'
+import { ANIMAL_YEAR_EN } from './animals.ts'
+import { SIGNS, angles, norm, pointLon } from '../../astro/ephemeris.ts'
+import { SIGN_TH, ordinal } from '../../core/text/index.ts'
+import { addDays, dateAtOffset, isoOf, pad2, todayIso, todayYmd, type YMD } from '../../core/time/index.ts'
 
 export type Body = S.Body
 export type DayPlanet = S.DayPlanet
@@ -20,8 +21,8 @@ export const BODY_EN: Record<Body, string> = {
   ketu: 'Ketu',
   uranus: 'Uranus',
 }
-const ANIMAL_EN = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig']
-export const SIGN_EN = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
+/** The zodiac signs, Aries first. */
+export { SIGNS as SIGN_EN } from '../../astro/ephemeris.ts'
 /** Thai numerals used on a Thai chart, 0 for Uranus. */
 export const THAI_DIGIT = ['๐', '๑', '๒', '๓', '๔', '๕', '๖', '๗', '๘', '๙']
 export const DAY_PLANET_BODY: Record<DayPlanet, Body> = { 1: 'sun', 2: 'moon', 3: 'mars', 4: 'mercury', 5: 'jupiter', 6: 'venus', 7: 'saturn', 8: 'rahu' }
@@ -39,7 +40,6 @@ export interface ThaiPlanet {
   longitude: number
   house?: number
   nakshatra: S.Nakshatra
-  navamsa: number
   dignities: S.DignityKey[]
   retrograde: boolean
 }
@@ -66,7 +66,7 @@ export interface ThaiChart {
   lagnaNear?: { sign: number; when: 'earlier' | 'later'; minutes: number }
   /** True when the place is too near a pole for the signs to rise in turn. */
   lagnaPolar?: boolean
-  lagna?: { sign: number; degree: number; minute: number; longitude: number; nakshatra: S.Nakshatra; navamsa: number }
+  lagna?: { sign: number; degree: number; minute: number; longitude: number; nakshatra: S.Nakshatra }
   planets: ThaiPlanet[]
   natal?: S.NatalChart
   houses?: HouseInfo[]
@@ -89,18 +89,19 @@ export interface ThaiChart {
   today: YMD
 }
 
-export const fmtThaiDeg = (p: { sign: number; degree: number; minute: number }) => `${p.degree}°${pad2(p.minute)}′ ${SIGN_EN[p.sign]} (${SIGN_TH[p.sign]})`
+export const fmtThaiDeg = (p: { sign: number; degree: number; minute: number }) => `${p.degree}°${pad2(p.minute)}′ ${SIGNS[p.sign]} (${SIGN_TH[p.sign]})`
 
+/** A library moment (Bangkok mean time, UTC+06:42) as a time. */
+export const momentMs = (m: S.Moment): number => (m.jdn - 2_440_588) * 86_400_000 + (m.minute - 402) * 60_000
 /** Thai calendar date (UTC+7) of a moment in time. */
-function thaiDateOf(ms: number): YMD & { hour: number; minute: number } {
+export function thaiDateOf(ms: number): YMD & { hour: number; minute: number } {
   const d = dateAtOffset(ms, 7)
   return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), hour: d.getUTCHours(), minute: d.getUTCMinutes() }
 }
 
-const ord = (n: number) => `${n}${n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'}`
 /** Thai lunar date in plain English, e.g. "5th day of the waxing moon, 5th month". */
 export function lunarEn(l: { day: number; phase: string; month: number; secondEighth?: boolean }): string {
-  return `${ord(l.day)} day of the ${l.phase} moon, ${l.secondEighth ? 'second 8th' : ord(l.month)} month`
+  return `${ordinal(l.day)} day of the ${l.phase} moon, ${l.secondEighth ? 'second 8th' : ordinal(l.month)} month`
 }
 
 /** When the Thai birth day starts, in minutes on the birth clock: 06:00, by the textbook (ตำราพื้นฐาน). */
@@ -118,7 +119,7 @@ const rad = Math.PI / 180
  * Thai zodiac starts: the Sun's real place less its สุริยยาตร์ place. Null beyond the polar
  * circles, where some signs never rise.
  */
-export function risingTable(latitude: number, utcMs: number, at: S.Moment): number[] | null {
+function risingTable(latitude: number, utcMs: number, at: S.Moment): number[] | null {
   const d = new Date(utcMs)
   const eps = angles(d, 0, 0).obliquity * rad
   const zero = norm(pointLon('Sun', d) - S.longitude('sun', at) / 60)
@@ -162,6 +163,10 @@ function nearSign(input: S.AscendantInput, sunriseOn: (d: YMD) => number | null)
   return undefined
 }
 
+/** The first birth year the art reads: the library's Thai lunar calendar starts in the spring of 1888. */
+export const THAI_FROM = 1889
+
+/** The chart as it stands on a day. For a birth in the years it covers: pages ask `thaiOf`. */
 export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChart {
   const { input } = base
   const timeKnown = !!input.time
@@ -207,7 +212,7 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
   }
 
   const pos = natal ? null : S.positions(at)
-  const retro = new Set(S.RETROGRADE_BODIES.filter((b) => S.isRetrograde(b, local)))
+  const retro = new Set(S.RETROGRADE_BODIES.filter((b) => S.isRetrograde(b, t)))
   const planets: ThaiPlanet[] = S.BODIES.map((key) => {
     const p = natal ? natal.bodies[key] : pos![key]
     return {
@@ -221,7 +226,6 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
       longitude: p.longitude,
       house: natal ? natal.bodies[key].house : undefined,
       nakshatra: natal ? natal.bodies[key].nakshatra : S.nakshatra(p.longitude),
-      navamsa: (natal ? natal.bodies[key].navamsa : S.navamsa(p.longitude)).sign,
       dignities: S.dignities(key, p.sign),
       retrograde: key === 'rahu' || key === 'ketu' ? false : retro.has(key as never),
     }
@@ -240,7 +244,9 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
     }))
   }
 
-  const todayD = todayYmd(today)
+  // Before the birth (a baby born this month, or one still on the way) the chart stands as on the birthday.
+  const now = todayYmd(today)
+  const todayD = isoOf(now) < isoOf(local) ? local : now
   // Before 06:00 the lunar day, the year animal and จ.ศ. belong to the day before too, like the weekday.
   const thaiDay = weekday.previousDay ? addDays(local, -1) : local
   const lunar = S.toThaiLunar(thaiDay)
@@ -271,7 +277,6 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
           minute: natal.ascendant.minute,
           longitude: natal.ascendant.longitude,
           nakshatra: natal.ascendant.nakshatra,
-          navamsa: natal.ascendant.navamsa.sign,
         }
       : undefined,
     planets,
@@ -283,7 +288,7 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
     taksa: S.taksa(birthPlanet),
     lunar,
     animal: yearAnimal.th,
-    animalEn: ANIMAL_EN[yearAnimal.index],
+    animalEn: ANIMAL_YEAR_EN[yearAnimal.index],
     be: local.year + 543,
     cs: lunar.cs,
     birth: local,
@@ -296,6 +301,18 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
   }
 }
 
+const kept = new WeakMap<ChartResult, { on: string; chart: ThaiChart }>()
+/** The person's Thai chart on a day, worked out once, or null for a birth before the years the art covers. */
+export function thaiOf(base: ChartResult, today: Date = new Date()): ThaiChart | null {
+  if (base.input.date.year < THAI_FROM) return null
+  const on = todayIso(today)
+  const had = kept.get(base)
+  if (had?.on === on) return had.chart
+  const chart = thaiChart(base, today)
+  kept.set(base, { on, chart })
+  return chart
+}
+
 /**
  * The ดาวเสวยอายุ chapter in force today, the one after it (none after the last of the 108
  * years) and each chapter's age at its end, from the round in `mahaRound`.
@@ -306,9 +323,10 @@ export function mahaNowNext(c: ThaiChart) {
   return { index, now: c.mahaRound[index], next: index >= 0 ? c.mahaRound[index + 1] : undefined, ends }
 }
 
-export function upcomingTransits(c: ThaiChart, months = 6): S.TransitHighlight[] {
+/** The transits that set off birth points in the days from the chart's own today, 400 at most. */
+export function upcomingTransits(c: ThaiChart, days: number): S.TransitHighlight[] {
   if (!c.natal) return []
-  return S.transitHighlights(c.natal, c.today, addDays(c.today, Math.round(months * 30.4)))
+  return S.transitHighlights(c.natal, c.today, addDays(c.today, days))
 }
 
 export function rasiSvg(c: ThaiChart, transitOn?: YMD): string | null {

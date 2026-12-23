@@ -8,7 +8,7 @@ import { bornAt, hourBorder } from '../../chart/engine/border.ts'
 import { DEFAULT_FORM, formToInput, type FormState } from '../../chart/formState.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { setLang } from '../../i18n/lang.ts'
-import { _resetPeopleCache, addPerson, activePerson, exportPeople, getPeople, importPeople } from '../../people/people.ts'
+import { _resetPeopleCache, addPerson, activePerson, exportPeople, getPeople, importPeople, removePerson } from '../../people/people.ts'
 import { birthCount, chartFor } from '../../people/personChart.ts'
 import { ziweiBorders } from './borders.ts'
 import Borders from './Borders.tsx'
@@ -165,7 +165,8 @@ describe('on the page', () => {
     act(() => button('own count').click())
     draw()
     expect(activePerson().form.borderPick).toBeUndefined()
-    importPeople(file, 'replace')
+    removePerson(activePerson().id)
+    importPeople(file)
     expect(getPeople().people.find((p) => p.form.name === 'Test')!.form.borderPick).toMatchObject({ hour: '辰' })
   })
   it('speaks Thai with no Chinese signs', () => {

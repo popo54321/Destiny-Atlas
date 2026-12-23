@@ -9,6 +9,7 @@ vi.hoisted(() => {
 })
 import { act, type ReactElement } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
+import { homes } from '../../arts/flyingstars/homes.ts'
 import CompassPage from './CompassPage.tsx'
 import { COMPASS_WORLD } from '../../sections/compass/handle.ts'
 import HousePage from '../house/HousePage.tsx'
@@ -30,6 +31,7 @@ afterEach(() => {
   root = null
   box?.remove()
   localStorage.clear()
+  homes.forget()
   _resetLensCache()
 })
 

@@ -1,4 +1,5 @@
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
+import { LATE_IDS, loadArts } from '../../arts/load.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { PURPOSES } from '../purposes.ts'
 import { ROKUYO } from '../../arts/ninestar/ninestar.ts'
@@ -25,6 +26,8 @@ function texts(a: ArtDay): string[] {
   for (const s of a.slots ?? []) out.push(s.label, ...(s.note ? [s.note] : []))
   return out
 }
+
+beforeAll(async () => await loadArts(LATE_IDS))
 
 describe('Good days in Thai', () => {
   it('has Thai for every almanac activity a purpose asks for', () => {

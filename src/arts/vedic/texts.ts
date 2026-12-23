@@ -1,6 +1,7 @@
 // Interpretation texts for the Vedic reading. Plain British English, with the
 // Sanskrit term glossed the first time it appears.
-import type { Graha } from './vedic.ts'
+import type { Special } from './panchang.ts'
+import type { Dignity, Graha } from './vedic.ts'
 
 export const SIGN_TEXT: { element: string; quality: string; lagna: string; moon: string; sun: string }[] = [
   { element: 'fire', quality: 'movable', lagna: 'direct, quick to act and happiest when leading from the front. You meet life head-on, recover fast and dislike waiting', moon: 'emotionally quick and honest: feelings flare, are spoken and pass. You need independence and a challenge to feel alive', sun: 'a pioneering soul that wants to begin things and be first; the Sun is exalted here, so confidence and will are strong' },
@@ -94,7 +95,7 @@ export const PLACEMENT_TONE: string[] = [
 
 export const PARTNER_STYLE = ['direct and spirited', 'steady and sensual', 'witty and curious', 'caring and protective', 'proud and warm-hearted', 'careful and helpful', 'charming and fair-minded', 'intense and private', 'frank and adventurous', 'ambitious and dutiful', 'independent and idealistic', 'gentle and imaginative']
 
-export const DIGNITY_EN: Record<string, string> = {
+export const DIGNITY_EN: Record<Dignity, string> = {
   exalted: 'exalted (uchcha, at its strongest)',
   moolatrikona: 'in moolatrikona (its office sign, very strong)',
   'own sign': 'in its own sign (swakshetra, comfortable and strong)',
@@ -134,7 +135,7 @@ export const SADE_SATI_TEXT: Record<number, string> = {
   2: 'the setting phase, when Saturn is in the 2nd from your Moon: family, money and how you speak ask for care, and the rewards of the earlier effort begin to show',
 }
 
-export const SPECIAL_TEXT: Record<string, string> = {
+export const SPECIAL_TEXT: Record<Special, string> = {
   Ekadashi: 'the 11th lunar day, sacred to Vishnu and kept as a fast by many Hindus (marked here by the sunrise rule; Vaishnava calendars can differ by a day)',
   Purnima: 'full moon day: good for worship, charity and completion',
   Amavasya: 'new moon day: for remembering ancestors; avoided for new beginnings',

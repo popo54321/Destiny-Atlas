@@ -14,7 +14,7 @@ export const groundOf = (house: number): Ground => (house === 6 || house === 8 |
 export function dignityScore(p: Pick<ThaiPlanet, 'dignities'>): number {
   return p.dignities.reduce((s, d) => s + DIGNITY_TEXT[d].strength, 0)
 }
-export function powerOf(p: Pick<ThaiPlanet, 'dignities'>): Power {
+function powerOf(p: Pick<ThaiPlanet, 'dignities'>): Power {
   const n = dignityScore(p)
   return n > 0 ? 'strong' : n < 0 ? 'weak' : 'plain'
 }

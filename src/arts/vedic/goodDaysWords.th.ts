@@ -10,7 +10,7 @@ export const NAK = [
   'สวาตี', 'วิสาขา', 'อนุราธา', 'เชษฐา', 'มูละ', 'ปุรพาษาฒ', 'อุตราษาฒ', 'ศรวณะ', 'ธนิษฐา', 'ศตภิษัช', 'ปุรพภัทรบท', 'อุตรภัทรบท', 'เรวดี',
 ]
 export const CHOG: Record<string, string> = { Udveg: 'อุทเวค', Chal: 'จร', Labh: 'ลาภ', Amrit: 'อมฤต', Kaal: 'กาล', Shubh: 'ศุภ', Rog: 'โรค' }
-export const CHOG_GLOSS: Record<string, string> = { Udveg: 'ความกังวล', Chal: 'เคลื่อนไหว', Labh: 'ได้ลาภ', Amrit: 'น้ำอมฤต', Kaal: 'สูญเสีย', Shubh: 'มงคล', Rog: 'เจ็บป่วย' }
+const CHOG_GLOSS: Record<string, string> = { Udveg: 'ความกังวล', Chal: 'เคลื่อนไหว', Labh: 'ได้ลาภ', Amrit: 'น้ำอมฤต', Kaal: 'สูญเสีย', Shubh: 'มงคล', Rog: 'เจ็บป่วย' }
 
 export const VEDIC_GD_TH: VedicGdWords = {
   tithi: (shukla, t) => `${shukla ? 'ศุกลปักษ์' : 'กฤษณปักษ์'} ${tithiNameTh(t)}`,

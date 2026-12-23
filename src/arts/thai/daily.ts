@@ -5,12 +5,12 @@
 //   B. จันทร์จรเข้าภพ: the house the Moon passes through, counted from the rising sign.
 //   C. The houses of the Sun, Mercury and Venus, which stay for weeks and only break a tie.
 // None of it moves the day's grade.
+import { houseFrom } from '../../astro/ephemeris.ts'
 import type { DayCtx } from '../../calendar/gooddays/types.ts'
-import type { ChartResult } from '../../chart/engine/chart.ts'
 import { nowIn, type YMD } from '../../core/time/index.ts'
 import type { AreaSigns, ArtDaily, DailyArea } from '../daily.types.ts'
 import { HOW, MOON_HOUSE, SAY, STAR_DAY, type SlowPlanet } from './dailyTexts.ts'
-import { S, thaiChart } from './thai.ts'
+import { S, thaiOf } from './thai.ts'
 
 /** The Moon is read as people start their day. A move to the next house counts as news until this evening hour. */
 const MORNING = 8 * 60
@@ -27,23 +27,6 @@ const SLOW_FOR: Record<DailyArea, readonly SlowPlanet[]> = { money: ['venus'], w
 
 /** Which of the nine kinds of day it is: the Moon's star today counted from the birth star, both 0 to 26. */
 export const starDay = (today: number, birth: number): number => ((today - birth + 27) % 27) % 9 + 1
-export const houseOf = (sign: number, rising: number): number => ((sign - rising + 12) % 12) + 1
-
-interface Natal {
-  star: number
-  rising: number | null
-  near: boolean
-}
-const natals = new WeakMap<ChartResult, Natal>()
-function natalOf(chart: ChartResult): Natal {
-  let n = natals.get(chart)
-  if (!n) {
-    const c = thaiChart(chart)
-    n = { star: c.planets.find((p) => p.key === 'moon')!.nakshatra.index - 1, rising: c.lagna?.sign ?? null, near: !!c.lagnaNear }
-    natals.set(chart, n)
-  }
-  return n
-}
 
 /** A clock time on a date at a place, as a moment. */
 function momentAt(d: YMD, minute: number, timeZone: string): number {
@@ -55,8 +38,10 @@ const lon = (body: S.Body, ms: number) => S.longitude(body, S.fromDate(new Date(
 const signOf = (arcmin: number) => S.position(arcmin).sign
 
 export function thaiDaily(ctx: DayCtx): ArtDaily | null {
-  if (!ctx.person) return null
-  const { star: birthStar, rising, near } = natalOf(ctx.person.chart)
+  const natal = ctx.person && thaiOf(ctx.person.chart)
+  if (!ctx.person || !natal) return null
+  const birthStar = natal.planets.find((p) => p.key === 'moon')!.nakshatra.index - 1
+  const rising = natal.lagna?.sign ?? null
   const at = momentAt(ctx.date, MORNING, ctx.place.timeZone)
   /** Counts the days, so that the ways to say a thing take turns. */
   const turn = Math.floor(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day) / 86_400_000)
@@ -71,7 +56,7 @@ export function thaiDaily(ctx: DayCtx): ArtDaily | null {
   let later: ArtDaily['later']
   let house: number | null = null
   if (rising !== null) {
-    house = houseOf(signOf(moon), rising)
+    house = houseFrom(rising, signOf(moon))
     const m = MOON_HOUSE[house - 1]
     lead = { text: m.lines[turn % 3], why: SAY.moonAt(house) }
     signs(m.area).day.push(m.lean)
@@ -89,7 +74,7 @@ export function thaiDaily(ctx: DayCtx): ArtDaily | null {
   if (rising !== null)
     for (const a of Object.keys(SLOW_FOR) as DailyArea[])
       for (const p of SLOW_FOR[a]) {
-        const h = houseOf(signOf(lon(p, at)), rising)
+        const h = houseFrom(rising, signOf(lon(p, at)))
         const v = SLOW[p][h - 1]
         if (!v) continue
         signs(a).slow += v
@@ -104,7 +89,7 @@ export function thaiDaily(ctx: DayCtx): ArtDaily | null {
     areas,
     needsTime: !timeKnown || undefined,
     term: HOW.term(house, n, S.REUK_TH[S.REUK_GROUPS[n - 1]]),
-    how: [HOW.rules, ...(timeKnown ? [] : [HOW.noTime]), ...(near ? [HOW.near] : [])],
+    how: [HOW.rules, ...(timeKnown ? [] : [HOW.noTime]), ...(natal.lagnaNear ? [HOW.near] : [])],
   }
 }
 

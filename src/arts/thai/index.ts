@@ -15,7 +15,7 @@ import { thaiDay } from './goodDays.ts'
 import { thaiLucky } from './lucky.ts'
 import { thaiMatch } from './match.ts'
 import { thaiTopics } from './topics.ts'
-import { yearEvents } from './yearAhead.ts'
+import { yearEvents, yearMonth } from './yearAhead.ts'
 
 export const thai: ArtModule = {
   ...thaiBase,
@@ -27,8 +27,7 @@ export const thai: ArtModule = {
   export: thaiExport,
   exportSize: { perDay: 420, profile: 1300, msPerDay: 0.08 },
   lucky: thaiLucky,
-  // The months are read in yearahead/yearAhead.ts, which works the window out once.
-  yearAhead: { keyDates: yearEvents, needsTime: true },
+  yearAhead: { month: yearMonth, keyDates: yearEvents, needsTime: true },
   topics: thaiTopics,
   article: { en: articleEn, th: articleTh },
 }

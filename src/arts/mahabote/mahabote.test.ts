@@ -74,6 +74,15 @@ describe('births on an edge', () => {
     ['1900-01-01', undefined, BANGKOK, '1261 puti'],
     ['2100-12-31', undefined, BANGKOK, '1462 binga'],
   ] as const)('%s %s', (iso, at, place, want) => expect(say(born(iso, at, place))).toBe(want))
+  it.each([
+    ['New York', NEW_YORK, '05:20', '05:30'], // sunrise 05:25
+    ['London', { timeZone: 'Europe/London', latitude: 51.5, longitude: -0.13 }, '04:35', '04:55'], // 04:43
+    ['Auckland', AUCKLAND, '07:20', '07:40'], // 07:30
+    ['Bangkok', BANGKOK, '05:45', '05:55'], // 05:51
+  ])('asks for the sun at the birthplace, in its own time: %s', (_, place, before, after) => {
+    const early = (at: string) => born('1990-06-14', at, place).others.map((o) => o.why)
+    expect([early(before), early(after), early('09:00'), early('15:00')]).toEqual([['sunrise'], [], [], []])
+  })
   it('counts the new year in Auckland before the moment it turned in Burma', () => {
     expect(say(born('2019-04-17', '01:00', AUCKLAND))).toMatch(/^1381 thike festival marana/)
   })

@@ -19,7 +19,6 @@ export const NUMEROLOGY_TOGETHER_TH: NumerologyTogetherWords = {
   birthday: 'พรสวรรค์ ดูจากวันที่เกิด (เลขวันเกิด)',
   year: (y) => `ปี ${y} ของคุณเป็นอย่างไร (เลขปีส่วนตัว)`,
   cheiro: 'ดาวของคุณตามตำราเลขแบบเก่า (ไคโร)',
-  number,
   themed: (label, s) => `${number(label)} คือ${PLAIN_TABLES_TH.shortTheme[s]}`,
   yearValue: (label, s) => `${number(label)} ${PLAIN_TABLES_TH.year[s].gist}`,
   cheiroValue: (n) => `${CHEIRO_PLANET[n]} เลข ${n} ${PLAIN_TABLES_TH.old[n]}`,

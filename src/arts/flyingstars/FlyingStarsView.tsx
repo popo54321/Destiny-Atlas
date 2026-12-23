@@ -39,7 +39,8 @@ import { PLACE_WORDS } from './placeWords.ts'
 import { RoomPlan } from './RoomPlan.tsx'
 import { ROOM_WORDS } from './roomWords.ts'
 import { ChoiceList } from '../../shared/answer/AdjustRow.tsx'
-import { chartYears, freshBeds, homeAdvice, homeChart, homeFront, loadHomes, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
+import { chartYears, freshBeds, homeAdvice, homeChart, homeFront, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
+import { useHomes } from './homes.ts'
 import { chartSummary, flyingStarsReading, flyingStarsText } from './reading.ts'
 import { PALACE_ZH } from './texts.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
@@ -68,19 +69,14 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
   const gender = base.input.gender
   const kua = useMemo(() => kuaProfile(solarYear, gender), [solarYear, gender])
 
-  const [homesState, setHomesState] = useState<{ id: string; homes: Home[] }>(() => ({ id: personId, homes: loadHomes(personId) }))
   const others = useMemo(() => bedMates(people, personId, lang), [people, personId, lang])
-  const stored = homesState.id === personId ? homesState.homes : loadHomes(personId)
+  const stored = useHomes(personId)
   const homes = useMemo(() => freshBeds(stored, others), [stored, others])
-  if (homesState.id !== personId) setHomesState({ id: personId, homes: stored })
   // The reading and the AI export read the saved homes, so a corrected bed is saved too.
   useEffect(() => {
     if (JSON.stringify(homes) !== JSON.stringify(stored)) saveHomes(personId, homes)
   }, [homes, stored, personId])
-  const setHomes = (hs: Home[]) => {
-    setHomesState({ id: personId, homes: hs })
-    saveHomes(personId, hs)
-  }
+  const setHomes = (hs: Home[]) => saveHomes(personId, hs)
   const [editing, setEditing] = useState<Home | null>(null)
   const [openId, setOpenId] = useState<string | null>(null)
   const open = homes.find((h) => h.id === openId) ?? homes[0]

@@ -88,7 +88,7 @@ describe('a draft', () => {
     keepDraft({ person: me, date: '2026-12-20', text: 'unsaved secret', dreams: [] })
     const file = exportPeople()
     expect(file).not.toContain('unsaved secret')
-    importPeople(file, 'replace')
+    importPeople(file)
     expect(draftOf(me)?.text).toBe('unsaved secret')
   })
 })
@@ -98,11 +98,9 @@ describe('the diary in the people file', () => {
     const me = getPeople().people[0].id
     saveEntry({ person: me, date: '2026-12-20', text: 'A snake', dreams: ['snake'] })
     const file = exportPeople()
-    for (const mode of ['merge', 'replace'] as const) {
-      wipe()
-      importPeople(file, mode)
-      expect(diaryOf(me)).toMatchObject([{ date: '2026-12-20', text: 'A snake', dreams: ['snake'] }])
-    }
+    wipe()
+    importPeople(file)
+    expect(diaryOf(me)).toMatchObject([{ date: '2026-12-20', text: 'A snake', dreams: ['snake'] }])
   })
   it('merges: both sides stay, and the later change wins', () => {
     const me = getPeople().people[0].id
@@ -125,7 +123,6 @@ describe('the diary in the people file', () => {
     expect(file).not.toContain('dreamDiary')
     saveEntry({ person: me, date: '2026-12-20', text: 'keep me', dreams: [] })
     importPeople(file)
-    importPeople(file, 'replace')
     expect(diaryOf(me).map((e) => e.text)).toEqual(['keep me'])
   })
 })

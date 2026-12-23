@@ -3,6 +3,10 @@ import { computeChart, type ChartInput } from '../../chart/engine/chart.ts'
 import { plainProblems } from '../../reading/plainCheck.ts'
 import type { NameEntry } from './names.ts'
 import { numerologyChart, numerologyReading } from './reading.ts'
+import { LESSON_TEXT, MASTER_YEAR } from './texts.ts'
+import { LESSON_TH, MASTER_YEAR_TH, YEAR_BRIEF_TH } from './texts.th.ts'
+import { THAI_PAIR } from './thaiTexts.ts'
+import { THAI_PAIR_TH } from './thaiTexts.th.ts'
 import { EN } from './words.ts'
 import { TH } from './words.th.ts'
 
@@ -48,7 +52,10 @@ describe('Numerology in Thai', () => {
       expect(TH.plain.p[k], `plain ${k}`).toBeTruthy()
       for (const f of Object.keys(EN.plain.p[k]) as (keyof (typeof EN.plain.p)[1])[]) expect(TH.plain.p[k][f], `plain ${k}.${f}`).toBeTruthy()
     }
-    const tables = ['personalYear', 'masterYear', 'personalMonth', 'daySuits', 'pinnacle', 'challenge', 'karmicDebt', 'lesson', 'bridge', 'cheiroSingle', 'thaiTotal', 'thaiPair'] as const
+    const tables = ['personalYear', 'personalMonth', 'daySuits', 'pinnacle', 'challenge', 'karmicDebt', 'cheiroSingle', 'thaiTotal'] as const
+    expect(Object.keys(LESSON_TH)).toEqual(Object.keys(LESSON_TEXT))
+    expect(Object.keys(MASTER_YEAR_TH)).toEqual(Object.keys(MASTER_YEAR))
+    expect(Object.keys(THAI_PAIR_TH)).toEqual(Object.keys(THAI_PAIR))
     for (const t of tables) for (const k of Object.keys(EN[t])) expect((TH[t] as Record<string, unknown>)[k], `${t}.${k}`).toBeTruthy()
     const plainTables = ['shortTheme', 'year', 'masterYear', 'chapter', 'lesson', 'missing', 'habit', 'old', 'balance', 'month'] as const
     for (const t of plainTables) for (const k of Object.keys(EN.plain[t])) expect((TH.plain[t] as Record<string, unknown>)[k], `plain ${t}.${k}`).toBeTruthy()
@@ -57,7 +64,7 @@ describe('Numerology in Thai', () => {
       expect(TH.challengeBrief(n)).toBeTruthy()
       expect(TH.bridgeBrief(n)).toBeTruthy()
     }
-    for (let n = 1; n <= 9; n++) expect(TH.lessonBrief(n) && TH.yearTextBrief(n)).toBeTruthy()
+    for (let n = 1; n <= 9; n++) expect(TH.lessonBrief(n) && YEAR_BRIEF_TH[n]).toBeTruthy()
   })
 
   it('reads many charts in Thai with plain Thai and no English left', () => {

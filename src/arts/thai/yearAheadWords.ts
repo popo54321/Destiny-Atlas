@@ -2,7 +2,8 @@
 import type { TaksaPlace } from 'suriyayatra'
 import type { Tone } from '../../core/tone/index.ts'
 import type { YMD } from '../../core/time/index.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
+import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
 import { PLAIN_MAHA } from './plainTexts.ts'
 import { BODY_EN, SIGN_EN, type Body, type DayPlanet } from './thai.ts'
 import { TAKSA_TEXT } from './texts.ts'
@@ -31,7 +32,7 @@ export interface ThaiPeriod {
   end: number
 }
 /** A new year of life by ทักษาจร. */
-export interface ThaiYearFacts {
+interface ThaiYearFacts {
   /** The running age (อายุย่าง) that begins. */
   age: number
   planet: DayPlanet
@@ -66,9 +67,7 @@ export interface ThaiYaWords {
   joinTerms: (xs: string[]) => string
 }
 
-const SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-const date = (d: YMD) => `${d.day} ${SHORT[d.month - 1]} ${d.year}`
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
+const date = (d: YMD) => `${d.day} ${SHORT_MONTHS_EN[d.month - 1]} ${d.year}`
 /** The twelve houses as parts of everyday life. */
 const PART = ['you yourself', 'money', 'brothers and sisters', 'home', 'children', 'rivals and obstacles', 'your partner', 'sudden trouble', 'luck', 'work', 'income', 'spending']
 /** Up to four parts of life in full; more than that is "many parts of life", with the first three named. */
@@ -78,8 +77,8 @@ const days = (t: { from: YMD; to: YMD }) => (t.from.month === t.to.month ? `${t.
 export const THAI_YA_EN: ThaiYaWords = {
   title: (p) => `A time for ${PLAIN_MAHA[p].theme}`,
   period: (p, tone) => `${tone === 'good' ? 'These things tend to go your way now.' : tone === 'hard' ? 'These things take more care now, so go slowly and keep it simple.' : 'It is neither easy nor hard.'} ${PLAIN_MAHA[p].tip}`,
-  before: (p, until) => `Until ${until.day} ${SHORT[until.month - 1]} it is still about ${PLAIN_MAHA[p].theme}.`,
-  after: (p, from) => `From ${from.day} ${SHORT[from.month - 1]} it turns to ${PLAIN_MAHA[p].theme}.`,
+  before: (p, until) => `Until ${until.day} ${SHORT_MONTHS_EN[until.month - 1]} it is still about ${PLAIN_MAHA[p].theme}.`,
+  after: (p, from) => `From ${from.day} ${SHORT_MONTHS_EN[from.month - 1]} it turns to ${PLAIN_MAHA[p].theme}.`,
   periodTerm: (p, place) => `${dayPlanetName(p)} period of the year (อนุทักษา), your ${place} (${TAKSA_TEXT[place].en.toLowerCase()})`,
   yearTitle: (f) => `A new year of your life, about ${PLAIN_MAHA[f.planet].theme}`,
   yearText: (f) => `${PLAIN_MAHA[f.planet].tip} What tends to go well this year: ${PLAIN_MAHA[f.sri].theme}. Take more care with ${PLAIN_MAHA[f.bad].theme}.`,

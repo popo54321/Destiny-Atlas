@@ -1,6 +1,6 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
 // from here, so the English and Thai files no longer import each other.
-import type { Point, Sign } from '../../astro/ephemeris.ts'
+import type { PhaseName, Point, Sign } from '../../astro/ephemeris.ts'
 import type { AspectName, Dignity, ElementW, Modality } from './western.ts'
 
 export type Key = Point | 'Ascendant' | 'Midheaven'
@@ -10,11 +10,9 @@ export type Deg = { degree: number; minute: number; sign: Sign }
 export interface SignText { keywords: string; profile: string; gift: string; shadow: string }
 
 /** An aspect as the sentences need it. */
-export interface AspectFacts { a: string; b: string; glyph: string; name: string; orb: number; applying: boolean }
+export interface AspectFacts { a: string; b: string; glyph: string; name: AspectName; orb: number; applying: boolean }
 
 export interface WesternWords {
-  /** "a, b and c" in this language. */
-  list: (xs: string[]) => string
   sign: Record<Sign, string>
   /** A planet or point as the reading names it ("North Node", "Black Moon Lilith"). */
   point: Record<Key, string>
@@ -23,27 +21,16 @@ export interface WesternWords {
   /** "15°31′ Aries". */
   deg: (p: Deg) => string
   signText: Record<Sign, SignText>
-  pointText: Record<Key, { role: string; asks: string }>
+  pointText: Record<Key, { role: string }>
   houseText: string[]
-  aspectText: Record<string, string>
+  aspectText: Record<AspectName, string>
   aspectName: Record<AspectName, string>
   element: Record<ElementW, string>
-  modality: Record<Modality, string>
-  elementText: Record<string, { high: string; low: string }>
-  modalityText: Record<string, string>
-  dignityText: Record<string, string>
   dignityName: Record<Dignity, string>
   /** Moon phase names, keyed by the English name the ephemeris gives. */
-  phaseName: Record<string, string>
-  /** What being born in each Moon phase says about a person. */
-  phaseText: Record<string, string>
+  phaseName: Record<PhaseName, string>
   plainPoint: Record<Key, string>
-  plainMoonNeed: Record<Sign, string>
-  plainElement: Record<string, { high: string; low: string; streak: string }>
-  plainMode: Record<string, string>
-  plainPhase: Record<string, string>
-  plainLink: Record<string, string>
-  plainForce: Record<string, string>
+  plainMode: Record<Modality, string>
 
   /** `moon` holds two signs when the birth time is unknown and the Moon changed sign that day. */
   headline: (o: { sun: Sign; moon: Sign[]; asc: Sign | null; element: ElementW }) => string
@@ -55,11 +42,11 @@ export interface WesternWords {
     moon: (signs: Sign[], timeKnown: boolean, dignity: Dignity | null) => string
     asc: (asc: Deg, ruler: Point | null) => string
     noAsc: string
-    phase: (name: string, illumination: number) => string
+    phase: (name: PhaseName, illumination: number) => string
     plainTitle: string
     plainSun: (sign: Sign) => string
     plainMoon: (signs: Sign[], timeKnown: boolean) => string
-    plainAsc: (asc: Sign | null, phase: string) => string
+    plainAsc: (asc: Sign | null, phase: PhaseName) => string
   }
   planets: {
     title: string
@@ -145,7 +132,7 @@ export interface WesternWords {
   }
 
   /** Calendar words. */
-  months: string[]
+  months: readonly string[]
   weekdays: string[]
   quarter: { name: string; text: string }[]
   /** What each planetary hour suits, as a full line, by ruler. */

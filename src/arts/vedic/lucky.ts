@@ -2,14 +2,13 @@
 // weekday planet's colour for a day, for the lucky colours card (src/lucky). Numbers are the planets'
 // numbers in Indian numerology.
 import type { Tr } from '../../i18n/lang.ts'
-import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { YMD } from '../../core/time/index.ts'
-import { safe } from '../../core/text/index.ts'
+import { ordinal } from '../../core/text/index.ts'
 import { sw, type ArtLuck, type LuckRow, type Swatch } from '../../lucky/lucky.ts'
 import { vedicFromChart } from './reading.ts'
+import { SEVEN, SIGN_LORD, type Graha } from './vedic.ts'
 
-type Graha = 'Sun' | 'Moon' | 'Mars' | 'Mercury' | 'Jupiter' | 'Venus' | 'Saturn' | 'Rahu' | 'Ketu'
 const GRAHA_NAME: Record<Graha, Tr> = {
   Sun: { en: 'Sun (Surya)', th: 'อาทิตย์' }, Moon: { en: 'Moon (Chandra)', th: 'จันทร์' }, Mars: { en: 'Mars (Mangala)', th: 'อังคาร' },
   Mercury: { en: 'Mercury (Budha)', th: 'พุธ' }, Jupiter: { en: 'Jupiter (Guru)', th: 'พฤหัสบดี' }, Venus: { en: 'Venus (Shukra)', th: 'ศุกร์' },
@@ -28,7 +27,6 @@ const GRAHA_COLOURS: Record<Graha, Swatch[]> = {
 }
 /** Numbers of the planets in Indian numerology (अंक ज्योतिष). */
 const GRAHA_NUMBER: Record<Graha, number> = { Sun: 1, Moon: 2, Jupiter: 3, Rahu: 4, Mercury: 5, Venus: 6, Ketu: 7, Saturn: 8, Mars: 9 }
-const SIGN_LORD: Graha[] = ['Mars', 'Venus', 'Mercury', 'Moon', 'Sun', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Saturn', 'Jupiter']
 
 const grahaRow = (occasion: Tr, ps: Graha[], why: Tr, avoid = false): LuckRow => ({
   occasion,
@@ -52,7 +50,7 @@ const about = (hs: number[]): Tr => ({
   en: `${hs.map((h) => HOUSE_ABOUT[h - 1].en).join(', and ')} (your ${ordinals(hs)} house${hs.length > 1 ? 's' : ''})`,
   th: `${hs.map((h) => `เรื่อง${HOUSE_ABOUT[h - 1].th}`).join(' และ')} (ภพที่ ${hs.join(' และ ')} ของคุณ)`,
 })
-const ordinals = (hs: number[]) => hs.map((h) => `${h}${h === 1 ? 'st' : h === 2 ? 'nd' : h === 3 ? 'rd' : 'th'}`).join(' and ')
+const ordinals = (hs: number[]) => hs.map(ordinal).join(' and ')
 const shortEn = (p: Graha) => inText(p).replace(/ \(.*\)$/, '')
 const colourNames = (cs: Swatch[]): Tr => ({ en: cs.map((c) => c.name.en).join(' and '), th: cs.map((c) => `สี${c.name.th}`).join('และ') })
 
@@ -130,7 +128,7 @@ export function vedicLuck(firstSign: number, lagnaKnown: boolean): ArtLuck {
 
 /** Hindu colour of the day: the weekday lord’s colour (0 Sunday). */
 function vedicDayLuck(weekday: number): ArtLuck {
-  const p: Graha = (['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'] as Graha[])[weekday]
+  const p = SEVEN[weekday]
   return {
     art: 'vedic',
     title: { en: 'Indian colour of the day', th: 'สีประจำวันแบบอินเดีย' },
@@ -146,7 +144,7 @@ function vedicDayLuck(weekday: number): ArtLuck {
  * the lagna lord for everything else. Anything else: the lagna lord's colour, with the day's also fine.
  */
 function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: boolean): ArtLuck {
-  const p: Graha = (['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'] as Graha[])[weekday]
+  const p = SEVEN[weekday]
   const lord = (h: number) => SIGN_LORD[(firstSign + h - 1) % 12]
   const l1 = lord(1)
   const { role, houses, matters, hard } = vedicRole(p, firstSign)
@@ -195,21 +193,10 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
 
 // ---------- For a person and for a day (the registry's lucky slot) ----------
 
-export function vedicPerson(p: GdPerson): ArtLuck | null {
-  const v = safe(() => vedicFromChart(p.chart))
-  return v ? vedicLuck(v.lagnaKnown ? v.lagna.sign : v.grahas[1].sign, v.lagnaKnown) : null
+/** Counted from the lagna's sign, or from the Moon's without a birth time. */
+function startOf(p: GdPerson): [firstSign: number, lagnaKnown: boolean] {
+  const v = vedicFromChart(p.chart)
+  return [v.lagnaKnown ? v.lagna.sign : v.grahas[1].sign, v.lagnaKnown]
 }
-
-const vedicCache = new WeakMap<ChartResult, { firstSign: number; lagnaKnown: boolean } | null>()
-function vedicStart(chart: ChartResult) {
-  if (!vedicCache.has(chart)) {
-    const v = safe(() => vedicFromChart(chart))
-    vedicCache.set(chart, v ? { firstSign: v.lagnaKnown ? v.lagna.sign : v.grahas[1].sign, lagnaKnown: v.lagnaKnown } : null)
-  }
-  return vedicCache.get(chart)!
-}
-
-export function vedicLuckDay(_date: YMD, weekday: number, person: GdPerson | null): ArtLuck {
-  const v = person ? vedicStart(person.chart) : null
-  return v ? vedicPersonDayLuck(weekday, v.firstSign, v.lagnaKnown) : vedicDayLuck(weekday)
-}
+export const vedicPerson = (p: GdPerson): ArtLuck => vedicLuck(...startOf(p))
+export const vedicLuckDay = (_date: YMD, weekday: number, person: GdPerson | null): ArtLuck => (person ? vedicPersonDayLuck(weekday, ...startOf(person)) : vedicDayLuck(weekday))

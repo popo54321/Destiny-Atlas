@@ -1,5 +1,7 @@
 // Hindu astrology's words on the Year ahead page (yearahead/words.ts puts them under `vedic`).
 // The plain words come from the art's own planetPlain set, so the page says what Readings says.
+import { cap, ordinal } from '../../core/text/index.ts'
+import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
 import type { YMD } from '../../core/time/index.ts'
 import { SIGN_EN, type Graha } from './vedic.ts'
 import { VEDIC_WORDS } from './words.ts'
@@ -51,9 +53,7 @@ export interface VedicYaWords {
 export type JupiterSay = 'helps' | 'even' | 'tests'
 export type TestKind = SaturnPhase['kind']
 
-const SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-const date = (d: YMD) => `${d.day} ${SHORT[d.month - 1]} ${d.year}`
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
+const date = (d: YMD) => `${d.day} ${SHORT_MONTHS_EN[d.month - 1]} ${d.year}`
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`
 const planet = (g: string) => VEDIC_WORDS.en.planetPlain[g as Graha]
 /** What a Vedic planet brings, by how strong it is in the chart. */
@@ -66,7 +66,6 @@ const JUPITER: Record<number, string> = {
   9: 'good fortune, teachers and long journeys', 10: 'your work and your good name', 11: 'your income, your friends and your hopes', 12: 'spending and rest',
 }
 const KIND_EN: Record<TestKind, string> = { 'sade-sati': 'Sade Sati', ashtama: 'Ashtama Shani, Saturn 8th from the Moon', kantaka: 'Kantaka Shani, Saturn 4th from the Moon' }
-const nth = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
 
 /** How a Saturn stretch weighs by the person's own chart. */
 const weigh = (w: Weight | null) => (w === 'heavy' ? ' By your own chart it’s on the heavy side, so take on one big thing at a time.' : w === 'even' ? ' By your own chart it’s neither heavy nor light.' : w === 'light' ? ' By your own chart it’s on the light side.' : '')
@@ -89,11 +88,11 @@ export const VEDIC_YA_EN: VedicYaWords = {
     ]
       .filter(Boolean)
       .join(' '),
-  gocharTerm: (j, s) => `. Gochar: Jupiter ${nth(j)} and Saturn ${nth(s)} from your Moon`,
+  gocharTerm: (j, s) => `. Gochar: Jupiter ${ordinal(j)} and Saturn ${ordinal(s)} from your Moon`,
   sadeTitle: (part) => (part === 12 ? 'Seven slower years begin' : part === 1 ? 'The middle of the seven slower years begins' : 'The last part of the seven slower years begins'),
   sadeText: (part, until, weight) =>
     `${part === 12 ? 'Money and sleep may feel tighter. Spend less, clear old debts and rest more.' : part === 1 ? 'You may feel tired and unsure of yourself. Rest properly, and leave big changes until you have.' : 'Money and family ask for care. Speak gently and keep a budget; earlier effort starts to pay.'} This part lasts until ${date(until)}.${weigh(weight)}`,
-  sadeTerm: (part, end) => `Sade Sati: Saturn enters the ${nth(part)} sign from your Moon. The whole stretch ends on ${date(end)}`,
+  sadeTerm: (part, end) => `Sade Sati: Saturn enters the ${ordinal(part)} sign from your Moon. The whole stretch ends on ${date(end)}`,
   testTitle: (k) => (k === 'ashtama' ? 'Saturn starts a slower stretch' : 'Saturn asks for more care at home'),
   testText: (k, until, weight) => `Until ${date(until)}, ${k === 'ashtama' ? 'take big plans one step at a time, and read things twice before you sign.' : 'give your home, your family and your rest more time, and think before you move or buy property.'}${weigh(weight)}`,
   testTerm: (k) => KIND_EN[k],
@@ -111,7 +110,7 @@ export const VEDIC_YA_EN: VedicYaWords = {
   nodesTerm: (r, k) => `Rahu enters ${SIGN_EN[r]} and Ketu ${SIGN_EN[k]} (mean nodes, Lahiri)`,
   jupiterTitle: (h, say) => (say === 'helps' ? `Jupiter begins to help ${JUPITER[h]}` : say === 'even' ? `Jupiter turns to ${JUPITER[h]}` : 'Jupiter moves on, and luck turns quieter'),
   jupiterText: (h, say) => (say === 'helps' ? 'Jupiter is the planet of luck and growth. Say yes to chances in this part of your life.' : say === 'even' ? 'Jupiter is the planet of luck and growth. This part of your life comes forward, neither easy nor hard, so give it some time.' : `Count on yourself more than on luck for now, and take care with ${JUPITER[h]}.`),
-  jupiterTerm: (h) => `Jupiter enters the ${nth(h)} sign from your Moon (gochar)`,
+  jupiterTerm: (h) => `Jupiter enters the ${ordinal(h)} sign from your Moon (gochar)`,
   monthTitle: (maha, antar) => (maha === antar ? cap(planet(maha).short) : `${cap(planet(maha).short)}, with a turn of ${planet(antar).short}`),
   monthText: (o) => `Until ${date(o.until)}, ${brings(o.antar, o.as)}. ${planet(o.antar).tip}`,
   monthTerm: (maha, antar) => `${maha} mahadasha, ${maha === antar ? `opening ${antar}` : antar} antardasha (Vimshottari)`,

@@ -3,7 +3,7 @@
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { nineRows, sevenOf, type SevenLine } from '../../sections/small/sevenNumbers.ts'
+import { nineRows, sevenOf, tooEarly, type SevenLine } from '../../sections/small/sevenNumbers.ts'
 import { LATE_PLACES, PLACES, SEVEN_SOURCES, SUMS } from '../../sections/small/sevenText.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Sources } from '../shelf/Shelf.tsx'
@@ -41,6 +41,8 @@ export function SevenNumbers({ chart }: { chart: ChartResult }) {
   const w = words.seven
   const [lang] = useLang()
   const people = usePicturePeople()
+  const outside = tooEarly(chart, lang)
+  if (outside) return <p>{outside}</p>
   const me = sevenOf(chart)
   const rows = nineRows(me.grid)
   const sums = [...new Set(me.grid.sums)].sort((a, b) => a - b)

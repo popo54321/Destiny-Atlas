@@ -3,7 +3,7 @@
 import type { TaksaPlace } from 'suriyayatra'
 import { tenGod, type Stem, type TenGod } from '../core/ganzhi/index.ts'
 import { relation, type Relation } from '../arts/ninestar/ninestar.ts'
-import { thaiChart, S } from '../arts/thai/thai.ts'
+import { thaiOf, S } from '../arts/thai/thai.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import type { Match } from './match.ts'
 import { bondOf, type MatchPerson } from './types.ts'
@@ -70,15 +70,10 @@ function roleVotes(a: MatchPerson, b: MatchPerson, arts: readonly RoleArt[], art
     add(GOD_ROLES[tenGod(db, da)], 1, art('bazi'))
   }
   if (arts.includes('ninestar') && a.nineStar && b.nineStar) add(STAR_ROLES[relation(a.nineStar.honmei, b.nineStar.honmei)], 0, art('ninestar'))
-  if (arts.includes('thai')) try {
-    const pa = thaiChart(a.chart).weekday.planet
-    const pb = thaiChart(b.chart).weekday.planet
-    if (pa !== pb) {
-      add(TAKSA_ROLES[S.taksaPlace(pa, pb)], 0, art('thai'))
-      add(TAKSA_ROLES[S.taksaPlace(pb, pa)], 1, art('thai'))
-    }
-  } catch {
-    // Thai chart unreadable: no Thai votes.
+  const [pa, pb] = arts.includes('thai') ? [a, b].map((p) => thaiOf(p.chart)?.weekday.planet) : []
+  if (pa && pb && pa !== pb) {
+    add(TAKSA_ROLES[S.taksaPlace(pa, pb)], 0, art('thai'))
+    add(TAKSA_ROLES[S.taksaPlace(pb, pa)], 1, art('thai'))
   }
   return { votes, equal }
 }

@@ -10,7 +10,7 @@ import { createRoot, type Root } from 'react-dom/client'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/index.ts'
 import { dayLuck } from '../../lucky/forPerson.ts'
-import { _resetPeopleCache, activePerson, exportPeople, getPeople, importPeople, isUnfilled, startWithDate, updatePerson, confirmPerson } from '../../people/people.ts'
+import { _resetPeopleCache, activePerson, exportPeople, getPeople, importPeople, removePerson, isUnfilled, startWithDate, updatePerson, confirmPerson } from '../../people/people.ts'
 import { personFor } from '../../people/usePerson.ts'
 import ProfilePage from '../../people/ProfilePage.tsx'
 import { chineseNewYear, startYear } from '../../sections/birth/chong.ts'
@@ -202,7 +202,8 @@ describe('what a date alone rests on', () => {
     // Bangkok, when the person picks it themselves, is given too.
     updatePerson(id, activePerson().form, 'place')
     expect(activePerson().dateOnly).toBeFalsy()
-    importPeople(file, 'replace')
+    removePerson(id)
+    importPeople(file)
     expect(activePerson().dateOnly).toBe(true)
     confirmPerson(id)
     expect(activePerson().dateOnly).toBeFalsy()
