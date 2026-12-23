@@ -1,9 +1,8 @@
 // @vitest-environment happy-dom
 // Birth details asks "Which tradition do you follow most?" only while the arts are combined (J47), folds the
 // birth-time choices, and the copy button under the Bazi chart speaks the reader's language.
-import { afterEach, beforeAll, describe, expect, it } from 'vitest'
-import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { afterEach, describe, expect, it } from 'vitest'
+import { box, draw, reset } from '../testing/page.tsx'
 import ProfilePage from './ProfilePage.tsx'
 import { CopyForClaudeButton } from '../arts/bazi/CopyForClaudeButton.tsx'
 import { _resetLensCache } from '../shared/lens/lens.ts'
@@ -11,26 +10,13 @@ import { setLang, type Lang } from '../i18n/lang.ts'
 import { DEFAULT_FORM } from '../chart/formState.ts'
 import { _resetPeopleCache, addPerson, setActive } from './people.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
+  reset()
   setLang('en')
 })
 function show(ui: React.ReactNode, lang: Lang = 'en') {
   setLang(lang)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(ui))
+  draw(ui)
 }
 
 describe('Which tradition do you follow most?', () => {

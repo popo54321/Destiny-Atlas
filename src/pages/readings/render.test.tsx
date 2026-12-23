@@ -1,6 +1,6 @@
 // Renders every group page, the All systems page and every themed calendar to
 // HTML, to be sure nothing throws. localStorage is a simple in-memory stand-in.
-import { beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import '../../arts/everyArt.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
@@ -8,20 +8,6 @@ import CalendarPage from '../calendar/CalendarPage.tsx'
 import GroupPage from './GroupPage.tsx'
 import { GROUPS } from '../../systems/groups.ts'
 import SystemsPage from './SystemsPage.tsx'
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const po = computeChart({
   date: { year: 1994, month: 4, day: 15 },
@@ -88,8 +74,8 @@ describe('group pages render', () => {
 describe('calendars render in their theme', () => {
   for (const art of GROUPS.flatMap((g) => g.arts)) {
     it(art, () => {
-      mem.set('bazi.calendarArt', art)
-      mem.set('bazi.calendarView.v1', 'arts')
+      localStorage.setItem('bazi.calendarArt', art)
+      localStorage.setItem('bazi.calendarView.v1', 'arts')
       const html = renderToString(<CalendarPage />)
       expect(html).toContain('cal-theme')
     })

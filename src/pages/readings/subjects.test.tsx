@@ -3,41 +3,27 @@
 // its own when they are not, only the arts chosen under "What to see", and every answer with its why.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { PO, box, draw, reset, savePeople } from '../../testing/page.tsx'
 import ReadPage from './ReadPage.tsx'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 
-const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 afterEach(() => {
   vi.useRealTimers()
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
+  reset()
   clearGoodDaysAsk()
-  _resetLensCache()
 })
 
 function show(lang: 'en' | 'th', lens: object, timeUnknown = false) {
   vi.useFakeTimers({ now: new Date('2026-12-22T05:00:00Z') })
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
-  const form = { name: 'A', date: '1994-04-15', time: '09:31', timeUnknown, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'a', meId: 'a' }))
-  _resetPeopleCache()
-  _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<ReadPage onEdit={() => {}} />))
+  savePeople({ ...PO, timeUnknown })
+  draw(<ReadPage onEdit={() => {}} />)
 }
 const click = (text: string) => act(() => [...box.querySelectorAll<HTMLElement>('button, a')].find((b) => b.textContent?.trim() === text)!.click())
 const months = () => act(() => void vi.advanceTimersByTime(50))

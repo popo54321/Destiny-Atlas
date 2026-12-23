@@ -2,13 +2,13 @@
 // The Calendar's month grid (ROADMAP J19): seven columns from Sunday, the chosen tradition's date
 // under each day, festival labels, the "Dates from" choice (only the cultures in the choice of what
 // to see), dots that follow that choice, and the day panel with the date in plain words.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { PO, box, choose, draw, reset, savePeople } from '../../testing/page.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import CalendarPage from './CalendarPage.tsx'
@@ -16,33 +16,12 @@ import { closeNewestPanel, openPanels } from '../../app/back.ts'
 
 vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
-// Po, as in src/golden/fixtures.ts (which this happy-dom test cannot load: it replaces localStorage).
-const FORM = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
-
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetPeopleCache()
-  _resetLensCache()
-})
+afterEach(reset)
 
 function show(lang: 'en' | 'th', lens: Lens, combine = false) {
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form: FORM, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
-  _resetPeopleCache()
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine, chosen: true }))
-  _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<CalendarPage />))
+  savePeople(PO)
+  choose(lens, lang, combine)
+  draw(<CalendarPage />)
 }
 const cell = (n: number) => box.querySelectorAll<HTMLButtonElement>('.mg-day')[n - 1]
 const trad = (n: number) => cell(n).querySelector('.mg-trad')?.textContent

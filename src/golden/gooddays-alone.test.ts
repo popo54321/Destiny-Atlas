@@ -3,12 +3,12 @@
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
-  ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'UTC'
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { firstNine } from '../arts/base.ts'
 import { ART_ORDER } from '../calendar/gooddays/types.ts'
+import { fold } from './fold.ts'
 import { LANGS, head, stable } from './fixtures.ts'
 import { PURPOSE_IDS, dayText, rankedText, run } from './gooddaysText.ts'
 
@@ -29,7 +29,7 @@ describe('golden: good days, each art alone', () => {
         const days = run([art], 'any', true, 'en')
         out.push(head('almanac data'), stable(days.map((d) => ({ iso: d.iso, almanac: d.arts[0]?.almanac }))))
       }
-      await expect(out.join('\n')).toMatchFileSnapshot(`__snapshots__/gooddays-${art}.txt`)
+      await expect(fold(out.join('\n'))).toMatchFileSnapshot(`__snapshots__/gooddays-${art}.txt`)
     }, 60_000)
   }
 })

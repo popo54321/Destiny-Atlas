@@ -1,23 +1,9 @@
-import { beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import YearAheadPage from './YearAheadPage.tsx'
 import { filterYear, monthTone, yearAhead, yearArts, type ArtMonth } from '../../yearahead/yearAhead.ts'
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const base = { date: { year: 1994, month: 4, day: 15 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male' as const, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 const po = gdPerson(computeChart({ ...base, time: { hour: 9, minute: 31 } }), 'Po')
@@ -78,7 +64,7 @@ describe('Year ahead', () => {
   })
 
   it('renders the forecast for the saved person', () => {
-    mem.set(
+    localStorage.setItem(
       'bazi.people.v1',
       JSON.stringify({
         people: [{ id: 'p1', form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 }],

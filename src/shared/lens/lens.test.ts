@@ -9,20 +9,8 @@ import { lensLabel, shortLensLabel } from './lensLabel.ts'
 /** The three East Asian cultures: the family button's choice. */
 const EAST: Lens = 'mix:chinese+korean+japanese'
 
-const mem = new Map<string, string>()
-globalThis.localStorage = {
-  getItem: (k: string) => mem.get(k) ?? null,
-  setItem: (k: string, v: string) => void mem.set(k, String(v)),
-  removeItem: (k: string) => void mem.delete(k),
-  clear: () => mem.clear(),
-  key: (i: number) => [...mem.keys()][i] ?? null,
-  get length() {
-    return mem.size
-  },
-} as Storage
-
 afterEach(() => {
-  mem.clear()
+  localStorage.clear()
   _resetLensCache()
 })
 
@@ -156,7 +144,7 @@ describe('saving the choice', () => {
     setCombine(true)
     _resetLensCache()
     expect(getLensState()).toEqual({ lens: 'culture:korean', combine: true, chosen: true })
-    mem.set('bazi.lens.v1', JSON.stringify({ lens: 'culture:atlantis', combine: true }))
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:atlantis', combine: true }))
     _resetLensCache()
     expect(getLensState().lens).toBe('all')
   })
@@ -168,11 +156,11 @@ describe('a family saved before J97', () => {
     ['family:south', 'mix:indian+thai', ['thai', 'vedic']],
     ['family:west', 'culture:western', ['western', 'numerology']],
   ])('%s is read as the cultures it held, and holds the same arts', (old, now, arts) => {
-    mem.set('bazi.lens.v1', JSON.stringify({ lens: old, combine: true, chosen: true }))
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: old, combine: true, chosen: true }))
     _resetLensCache()
     expect(getLensState()).toEqual({ lens: now, combine: true, chosen: true })
     expect(lensArts(getLensState().lens)).toEqual(arts)
-    mem.set('bazi.goodDaysArt', old.replace('family', 'group'))
+    localStorage.setItem('bazi.goodDaysArt', old.replace('family', 'group'))
     expect(loadArt()).toBe(now)
     expect([...chosenArts(loadArt(), true, 'all')].sort()).toEqual([...arts].sort())
   })
@@ -182,14 +170,14 @@ describe('a family saved before J97', () => {
   })
   it('an unknown family is not a choice', () => {
     expect(readLens('family:north')).toBeNull()
-    mem.set('bazi.goodDaysArt', 'group:north')
+    localStorage.setItem('bazi.goodDaysArt', 'group:north')
     expect(loadArt()).toBe('all')
   })
 })
 
 describe('a Thai + Chinese choice saved before any mix could be ticked', () => {
   it('still opens as Thai + Chinese', () => {
-    mem.set('bazi.lens.v1', JSON.stringify({ lens: 'mix:thai-chinese', combine: true, chosen: true }))
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'mix:thai-chinese', combine: true, chosen: true }))
     _resetLensCache()
     expect(getLensState()).toEqual({ lens: THAI_CHINESE, combine: true, chosen: true })
   })

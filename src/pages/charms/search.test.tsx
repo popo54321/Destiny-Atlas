@@ -3,7 +3,7 @@
 // languages, the rest of the world's too, and the way from one list to the other.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset } from '../../testing/page.tsx'
 import CharmsPage from './CharmsPage.tsx'
 import { searchBoth } from './search.ts'
 import { stonePeople } from './filters.ts'
@@ -52,28 +52,16 @@ describe('what a search finds', () => {
   })
 })
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
+  reset()
   CHARMS_WORLD._set()
 })
 function show(lens: string) {
-  localStorage.setItem('bazi.lang.v1', 'en')
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<CharmsPage />))
+  choose(lens)
+  draw(<CharmsPage />)
 }
 const type = (q: string) => {
   const input = box.querySelector<HTMLInputElement>('input[type=search]')!

@@ -37,7 +37,6 @@ const button = (text: string) => [...box.querySelectorAll('button')].find((b) =>
 const w = INSTALL_WORDS.en
 
 beforeEach(() => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   localStorage.clear()
   setLang('en')
   Object.assign(phone, { native: true, version: '2.1.0', saved: 0, asked: 0 })

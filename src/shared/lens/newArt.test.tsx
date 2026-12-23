@@ -29,7 +29,7 @@ vi.mock('../../arts/views.ts', async (load) => {
   return { ...real, ART_VIEWS: { ...real.ART_VIEWS, pretend: () => <p>The pretend reading</p> } }
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw, reset } from '../../testing/page.tsx'
 import { SYSTEMS } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtId } from '../../arts/ids.ts'
@@ -41,35 +41,23 @@ import NewArtCard from './NewArtCard.tsx'
 import { _resetNewArtsCache } from './newArts.ts'
 
 const PRETEND = 'pretend' as ArtId
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   SYSTEMS.push({ ...SYSTEMS.find((s) => s.id === 'ninestar')!, id: PRETEND, name: 'Pretend art' })
   ;(SYSTEMS_TH as Record<string, unknown>).pretend = { ...SYSTEMS_TH.ninestar, name: 'ศาสตร์สมมติ' }
 })
-const clear = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
 const forget = () => {
   _resetLensCache()
   _resetNewArtsCache()
 }
 afterEach(() => {
-  clear()
-  localStorage.clear()
+  reset()
   forget()
 })
 function show(el: React.ReactElement, saved: { lens: string; combine?: boolean; chosen?: boolean } | null, lang = 'en') {
   localStorage.setItem('bazi.lang.v1', lang)
   if (saved) localStorage.setItem('bazi.lens.v1', JSON.stringify({ combine: false, chosen: true, ...saved }))
   forget()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
   return box.textContent!
 }
 const press = (label: string) => act(() => [...box.querySelectorAll('button')].find((b) => (b.querySelector('b') ?? b).textContent === label)!.click())

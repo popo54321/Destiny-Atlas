@@ -2,41 +2,26 @@
 // The header's "What to see" button and the Today page following it (ROADMAP J16): a
 // choice of one culture shows only its arts, and several arts give one combined answer
 // only when the person combines them.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw, reset } from '../../testing/page.tsx'
 import TodayPage from '../../pages/today/TodayPage.tsx'
 import LensSwitch, { LensWelcome } from './LensSwitch.tsx'
 import { _resetFollowed, getFollowed } from './customs.ts'
 import { LensChoices } from './LensPanel.tsx'
 import { _resetLensCache, getLensState } from './lens.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetFollowed()
-})
+afterEach(reset)
 
 function show(ui: React.ReactNode, lens?: object) {
   localStorage.setItem('bazi.lang.v1', 'en')
   if (lens) localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
   _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(ui))
+  draw(ui)
 }
 const chips = () => [...box.querySelectorAll('.art-filter .person-chip')].map((b) => b.textContent)
 const row = (label: string) => [...box.querySelectorAll<HTMLButtonElement>('button.lens-row')].find((b) => b.querySelector('b')!.textContent === label)!
@@ -158,8 +143,7 @@ describe('the header button', () => {
     act(() => button('Keep only Chinese').click())
     expect(getLensState().lens).toBe('culture:chinese')
     expect(box.querySelector('.lens-mine')).toBeNull()
-    act(() => root!.unmount())
-    root = null
+    clear()
     show(<LensChoices lang="th" />, { lens: 'mix:chinese+thai+western', combine: false, chosen: true })
     act(() => button('เหลือแค่ไทย').click())
     expect(getLensState().lens).toBe('culture:thai')

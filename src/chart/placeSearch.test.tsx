@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, redraw } from '../testing/page.tsx'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import PlaceSearch from './PlaceSearch.tsx'
 import type { Place } from './engine/places.ts'
@@ -10,21 +10,15 @@ const asked: { query: string; answer: (found: Place[], offline?: boolean) => voi
 vi.mock('./engine/places.ts', async (load) => ({ ...(await load<typeof import('./engine/places.ts')>()), searchPlaces: (query: string) => new Promise((done) => asked.push({ query, answer: (places, offline = false) => done({ places, offline }) })) }))
 
 const LONDON: Place = { name: 'London', country: 'United Kingdom', latitude: 51.5, longitude: -0.13, timeZone: 'Europe/London' }
-let root: Root
-let box: HTMLDivElement
 const picked = vi.fn()
 
 beforeEach(() => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   vi.useFakeTimers()
   asked.length = 0
   picked.mockClear()
-  root = createRoot(document.body.appendChild((box = document.createElement('div'))))
-  act(() => root.render(<PlaceSearch label="Town" placeholder="" onPick={picked} />))
+  redraw(<PlaceSearch label="Town" placeholder="" onPick={picked} />)
 })
 afterEach(() => {
-  act(() => root.unmount())
-  box.remove()
   vi.useRealTimers()
 })
 
@@ -70,7 +64,7 @@ it('keeps saying it is searching when an older search ends', async () => {
 })
 
 it('says so when no town is found, and which one is still in use', async () => {
-  act(() => root.render(<PlaceSearch label="Town" placeholder="" using={LONDON} onPick={picked} />))
+  redraw(<PlaceSearch label="Town" placeholder="" using={LONDON} onPick={picked} />)
   const none = () => box.querySelector('.place-none')?.textContent
   type('Nowhere')
   expect(none()).toBeUndefined()

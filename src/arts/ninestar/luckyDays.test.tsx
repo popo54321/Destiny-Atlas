@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // The next strong days of the Japanese almanac (ROADMAP J91).
-import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../../testing/page.tsx'
 import { setLang } from '../../i18n/lang.ts'
 import { LuckyDays } from './LuckyDays.tsx'
 import { nextLuckyDays, type LuckyDay } from './luckyDays.ts'
@@ -34,20 +34,10 @@ describe('the strong days', () => {
 })
 
 describe('the list on the Calendar tab', () => {
-  let root: Root
-  let box: HTMLDivElement
-  beforeAll(() => {
-    ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-  })
   beforeEach(() => {
     vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-12-22T05:00:00Z') })
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
   })
   afterEach(() => {
-    act(() => root.unmount())
-    box.remove()
     vi.useRealTimers()
     setLang('en')
   })
@@ -60,7 +50,7 @@ describe('the list on the Calendar tab', () => {
 
   it('opens to six dates with their reasons, and a tap opens the day', () => {
     const picked: string[] = []
-    act(() => root.render(<LuckyDays onPick={(iso) => picked.push(iso)} />))
+    draw(<LuckyDays onPick={(iso) => picked.push(iso)} />)
     expect(box.querySelectorAll('li').length).toBe(0)
     open()
     expect(box.querySelectorAll('li').length).toBe(6)
@@ -71,7 +61,7 @@ describe('the list on the Calendar tab', () => {
   })
   it('reads in Thai', () => {
     setLang('th')
-    act(() => root.render(<LuckyDays />))
+    draw(<LuckyDays />)
     open()
     expect(box.textContent).toContain('วันอาทิตย์ที่ 27 ธันวาคม 2569')
     expect(box.querySelector('li button')).toBeNull()

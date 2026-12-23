@@ -2,7 +2,7 @@
 // The page on Rahu, Saturn and Jupiter changing sign (ROADMAP J77), and its card on Home.
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addPerson, setActive } from '../../people/people.ts'
 import { setLang } from '../../i18n/lang.ts'
@@ -11,14 +11,11 @@ import { peekChantAsk } from '../chants/handoff.ts'
 import SeasonCard from '../home/SeasonCard.tsx'
 import MovesPage from './MovesPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 const go = vi.fn()
 const born = (time?: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1994-04-15', time: time ?? '12:00', timeUnknown: !time }))
 const on = (iso: string) => vi.setSystemTime(new Date(`${iso}T05:00:00Z`))
 
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
@@ -28,20 +25,12 @@ beforeEach(() => {
   setLens('all')
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   setLang('en')
   setLens('all')
 })
 function show(el: ReactElement) {
-  act(() => root?.unmount())
-  box?.remove()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
   return box.textContent!
 }
 const page = () => show(<MovesPage go={go} tabs={[]} />)

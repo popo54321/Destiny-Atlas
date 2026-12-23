@@ -1,8 +1,7 @@
 // @vitest-environment happy-dom
 // The Thai colours of the day (ROADMAP J79): the shades people know, everyone's colours beside the
 // person's own, and the picture, which holds nothing about the person.
-import { act } from 'react'
-import { createRoot } from 'react-dom/client'
+import { box, redraw } from '../testing/page.tsx'
 import { afterEach, describe, expect, it } from 'vitest'
 import { thaiDayLuck, thaiLucky } from '../arts/thai/lucky.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
@@ -35,17 +34,12 @@ describe('the Thai colours of the day', () => {
       }
   })
   it('shows the two side by side only when somebody is chosen', () => {
-    ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-    const host = document.body.appendChild(document.createElement('div'))
-    const root = createRoot(host)
-    act(() => root.render(<LuckList list={[thaiLucky.day(day, 4, null)]} />))
-    expect(host.querySelector('.luck-day')).toBeNull()
-    act(() => root.render(<LuckList list={[thaiLucky.day(day, 4, born(1))]} />))
-    expect(host.querySelectorAll('.luck-day tbody tr')).toHaveLength(8)
+    redraw(<LuckList list={[thaiLucky.day(day, 4, null)]} />)
+    expect(box.querySelector('.luck-day')).toBeNull()
+    redraw(<LuckList list={[thaiLucky.day(day, 4, born(1))]} />)
+    expect(box.querySelectorAll('.luck-day tbody tr')).toHaveLength(8)
     // Born on a Sunday: light blue is to be avoided, and it is Thursday's colour for work.
-    expect(host.textContent).toContain('Light blue is a lucky colour for everyone today, but not for you.')
-    act(() => root.unmount())
-    host.remove()
+    expect(box.textContent).toContain('Light blue is a lucky colour for everyone today, but not for you.')
   })
   it('puts only everyone’s colours on the picture', () => {
     const [mine, everyone] = [born(1), null].map((p) => tableCard(thaiLucky.day(day, 4, p).table!.rows, day, 'th'))

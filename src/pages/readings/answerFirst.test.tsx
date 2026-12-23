@@ -7,7 +7,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw, reset } from '../../testing/page.tsx'
 import ReadPage from './ReadPage.tsx'
 import MatchPage from '../match/MatchPage.tsx'
 import GoodDaysView from '../gooddays/GoodDaysView.tsx'
@@ -18,19 +18,10 @@ import { KEYS } from '../../core/store/keys.ts'
 const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
 const form = (name: string, date: string, time: string, gender: string) => ({ name, date, time, timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-})
+afterEach(reset)
 
 function show(el: ReactElement, lang: 'en' | 'th', lens: object) {
   localStorage.setItem('bazi.lang.v1', lang)
@@ -41,10 +32,7 @@ function show(el: ReactElement, lang: 'en' | 'th', lens: object) {
   )
   _resetPeopleCache()
   _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
 }
 const button = (text: string) => {
   const b = [...box.querySelectorAll('button')].find((x) => x.textContent?.trim() === text) ?? [...box.querySelectorAll('button')].find((x) => x.textContent?.includes(text))

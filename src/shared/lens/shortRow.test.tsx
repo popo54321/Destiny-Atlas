@@ -10,7 +10,6 @@ import { createRoot } from 'react-dom/client'
 afterEach(() => vi.resetModules())
 
 async function panel(): Promise<HTMLAnchorElement | null> {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   const { LensChoices } = await import('./LensPanel.tsx')
   const box = document.createElement('div')
   const root = createRoot(box)

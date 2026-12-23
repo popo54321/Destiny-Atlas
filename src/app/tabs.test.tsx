@@ -7,7 +7,7 @@
 // the home page too.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, draw } from '../testing/page.tsx'
 import App from '../App.tsx'
 import { HOME, SHELL_TABS, TABS, buildTabs, tabOf } from './tabs.tsx'
 import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
@@ -101,25 +101,16 @@ describe('tabs from the registry', () => {
 })
 
 describe('the shell', () => {
-  let root: Root | null = null
-  let box: HTMLDivElement
   beforeAll(() => {
-    ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
     window.scrollTo = () => {}
   })
   afterEach(() => {
-    act(() => root?.unmount())
-    root = null
-    box?.remove()
     localStorage.clear()
   })
   function show(hash: string, lang: 'en' | 'th' = 'en') {
     localStorage.setItem('bazi.lang.v1', lang)
     history.replaceState(null, '', hash ? `#${hash}` : '#')
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root!.render(<App />))
+    draw(<App />)
   }
   const bar = () => [...box.querySelectorAll<HTMLButtonElement>('nav.bottom-bar button')]
   const here = () => box.querySelector('nav.bottom-bar button[aria-current="page"]')?.querySelectorAll('span')[1].textContent ?? undefined
@@ -170,8 +161,7 @@ describe('the shell', () => {
   it('gives Thai names to the tabs at the top', () => {
     show('gooddays', 'th')
     expect(sub().map((b) => b.textContent)).toEqual(['ปฏิทิน', 'หาฤกษ์', 'ฤกษ์รายเดือน'])
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     show('year', 'th')
     expect(sub().map((b) => b.textContent)).toEqual(['ดูดวง', 'ดวง 12 เดือน'])
   })

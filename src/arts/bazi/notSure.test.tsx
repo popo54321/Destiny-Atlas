@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // "Not sure of your birth time?" (J82).
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { box, redraw } from '../../testing/page.tsx'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { DEFAULT_FORM, guessedTime, type FormState } from '../../chart/formState.ts'
 import { chartFor } from '../../people/personChart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
@@ -80,20 +80,12 @@ describe('a time near a border', () => {
 })
 
 describe('on the page', () => {
-  let root: Root
-  let box: HTMLElement
   beforeEach(() => {
     localStorage.clear()
     _resetPeopleCache()
     setLang('en')
-    box = document.body.appendChild(document.createElement('div'))
-    root = createRoot(box)
   })
-  afterEach(() => {
-    act(() => root.unmount())
-    box.remove()
-  })
-  const show = () => act(() => root.render(<><DateOnlyNote /><NotSure chart={chartFor(activePerson().form).chart!} today={TODAY} /></>))
+  const show = () => redraw(<><DateOnlyNote /><NotSure chart={chartFor(activePerson().form).chart!} today={TODAY} /></>)
   const press = (text: string) => act(() => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!.click())
   const openHours = () =>
     act(() => {

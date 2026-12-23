@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { box, draw } from '../../testing/page.tsx'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { computeChart, type ChartInput } from '../../chart/engine/chart.ts'
 import { KEYS } from '../../core/store/index.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -18,15 +18,8 @@ const saved = (updated: string) => {
   _resetPeopleCache()
 }
 
-const g = globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }
-g.IS_REACT_ACT_ENVIRONMENT = true
-let root: Root | undefined
-let box: HTMLElement
 const show = (chart: typeof winter) => {
-  act(() => root?.unmount())
-  box = document.createElement('div')
-  root = createRoot(box)
-  act(() => root!.render(<HelpChangeNote chart={chart} />))
+  draw(<HelpChangeNote chart={chart} />)
   return box.textContent
 }
 
@@ -34,7 +27,6 @@ beforeEach(() => {
   localStorage.clear()
   _resetHelpChange()
 })
-afterEach(() => act(() => root?.unmount()))
 
 describe('telling people their helping element changed', () => {
   it('says what it was, what it is and why, and goes for good', () => {

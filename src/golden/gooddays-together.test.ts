@@ -5,7 +5,6 @@
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
-  ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'UTC'
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
@@ -17,6 +16,7 @@ import { ART_ORDER } from '../calendar/gooddays/types.ts'
 import { toIcs } from '../calendar/ics.ts'
 import { purposeById } from '../calendar/purposes.ts'
 import { BANGKOK } from '../arts/vedic/panchang.ts'
+import { fold } from './fold.ts'
 import { LANGS, TODAY, head } from './fixtures.ts'
 import { PURPOSE_IDS, dayText, rankedText, run } from './gooddaysText.ts'
 
@@ -33,7 +33,7 @@ describe('golden: good days, every art together', () => {
           out.push(head(`${lang}, daytime only ${daytimeOnly}`), ...days.map((d) => dayText(d)))
           out.push(head(`${lang}, daytime only ${daytimeOnly}: ranked`), rankedText(days))
         }
-      await expect(out.join('\n')).toMatchFileSnapshot(`__snapshots__/gooddays-all-${purposeId}.txt`)
+      await expect(fold(out.join('\n'))).toMatchFileSnapshot(`__snapshots__/gooddays-all-${purposeId}.txt`)
     }, 60_000)
   }
 
@@ -46,7 +46,7 @@ describe('golden: good days, every art together', () => {
         const days = run(firstNine(ART_ORDER), purposeId, true, lang, true).slice(0, 7)
         out.push(head(`${purposeId}, ${lang}`), ...days.map((d) => dayText(d, lang, purposeId === 'any').replace(TERM_RE, ' ⟨$1⟩')))
       }
-    await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/gooddays-plain.txt')
+    await expect(fold(out.join('\n'))).toMatchFileSnapshot('__snapshots__/gooddays-plain.txt')
   }, 60_000)
 
   it('calendar file of the chosen days', async () => {

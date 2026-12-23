@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // The three Maya cards (ROADMAP J63): each line under its own credit, blanks left out, the note for a
 // birth after dark, and the words the culture check rules out.
-import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act, type ComponentProps, type ReactElement } from 'react'
 import { createRoot } from 'react-dom/client'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -25,9 +25,6 @@ function show(card: ReactElement): string {
   act(() => root.unmount())
   return html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ')
 }
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 const born = (date: string, time: string | null = '09:31') => {
   const { chart } = chartFor({ ...DEFAULT_FORM, date, time: time ?? '12:00', timeUnknown: !time })
   return show(<MayaDay birth={chart!.input.date} chart={chart!} />)

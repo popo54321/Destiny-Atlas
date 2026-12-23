@@ -1,12 +1,12 @@
 // @vitest-environment happy-dom
 // The first minute (ROADMAP J76): Home's short way in, what it says it rests on, and the season card.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, clear, draw, reset } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/index.ts'
 import { dayLuck } from '../../lucky/forPerson.ts'
@@ -26,36 +26,22 @@ import { seasonOn } from './season.ts'
 import { weekdayColours } from './weekdayRows.ts'
 
 const ANN = { id: 'p0', form: { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31', gender: 'female' as const }, updated: '2026-12-01T00:00:00.000Z' }
-let root: Root | null = null
-let box: HTMLDivElement
 const went: string[] = []
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
+  reset()
   went.length = 0
-  _resetLensCache()
-  _resetPeopleCache()
 })
 const wait = async (done: () => boolean) => {
   for (let i = 0; i < 600 && !done(); i++) await act(() => new Promise((r) => setTimeout(r, 5)))
   expect(done()).toBe(true)
 }
-function draw(what: 'home' | 'profile', { lens = 'culture:thai' as Lens, lang = 'en', today = '2026-12-22', people = [] as unknown[] } = {}) {
+function open(what: 'home' | 'profile', { lens = 'culture:thai' as Lens, lang = 'en', today = '2026-12-22', people = [] as unknown[] } = {}) {
   vi.setSystemTime(new Date(`${today}T03:00:00Z`))
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
+  choose(lens, lang)
   if (people.length) localStorage.setItem('bazi.people.v1', JSON.stringify({ people, activeId: 'p0', meId: 'p0' }))
   _resetLensCache()
   _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(what === 'home' ? <HomePage sections={[]} more={[]} onGo={(t) => void went.push(t)} /> : <ProfilePage onRead={() => {}} />))
+  draw(what === 'home' ? <HomePage sections={[]} more={[]} onGo={(t) => void went.push(t)} /> : <ProfilePage onRead={() => {}} />)
 }
 const set = (el: HTMLInputElement | HTMLSelectElement, v: string) =>
   act(() => {
@@ -72,7 +58,7 @@ const button = (text: string) => [...box.querySelectorAll('button')].find((b) =>
 
 describe('the short way in', () => {
   it('a date and one button give the person’s own day, and it says it rests on the date alone', async () => {
-    draw('home')
+    open('home')
     expect(button('See my luck today').disabled).toBe(true)
     const [day, month] = box.querySelectorAll('select')
     set(day, '14')
@@ -89,7 +75,7 @@ describe('the short way in', () => {
     expect(personFor(getPeople(), p, 'en').chart!.input.time).toBeNull()
   })
   it('takes no birth date after today', () => {
-    draw('home')
+    open('home')
     const [day, month] = box.querySelectorAll('select')
     set(day, '25')
     set(month, '12')
@@ -97,7 +83,7 @@ describe('the short way in', () => {
     expect(button('See my luck today').disabled).toBe(true)
   })
   it('a weekday gives that weekday’s colours, says so, and is kept for next time', async () => {
-    draw('home', { lang: 'th' })
+    open('home', { lang: 'th' })
     act(() => button('วันพุธกลางคืน').click())
     await wait(() => !!box.querySelector('.quick-colours'))
     expect(box.querySelector('.quick-colours')!.textContent).toContain('ดูจากวันในสัปดาห์ที่เกิดอย่างเดียว')
@@ -108,7 +94,7 @@ describe('the short way in', () => {
     expect(isUnfilled(activePerson())).toBe(true)
   })
   it('the weekday buttons are Thai, so they go when Thai is not among what is shown', () => {
-    draw('home', { lens: 'culture:chinese' })
+    open('home', { lens: 'culture:chinese' })
     expect(box.querySelector('.quick-date')).toBeTruthy()
     expect(box.querySelector('.quick-week')).toBeNull()
   })
@@ -135,13 +121,12 @@ describe('the short way in', () => {
 describe('people already saved', () => {
   it('without a birth date that can be read, no name stands over the reading for everyone', async () => {
     const nameless = async (form: object, words: string) => {
-      draw('home', { people: [{ ...ANN, form: { ...ANN.form, ...form } }] })
+      open('home', { people: [{ ...ANN, form: { ...ANN.form, ...form } }] })
       await wait(() => !!box.querySelector('.your-day'))
       expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck')
       expect(box.querySelector('.moo-hero')!.textContent).not.toContain('Ann')
       expect(box.querySelector('.moo-hero')!.textContent).toContain(words)
-      act(() => root!.unmount())
-      box.remove()
+      clear()
     }
     await nameless({ date: '' }, 'Your birth date')
     await nameless({ date: '2037-04-15' }, 'Your birth date')
@@ -149,11 +134,10 @@ describe('people already saved', () => {
   })
   it('someone with no name has a number in the heading once there are two', async () => {
     const nameless = { ...ANN, form: { ...ANN.form, name: '' } }
-    draw('home', { people: [nameless] })
+    open('home', { people: [nameless] })
     expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck')
-    act(() => root!.unmount())
-    box.remove()
-    draw('home', { people: [{ ...ANN, id: 'p1' }, nameless] })
+    clear()
+    open('home', { people: [{ ...ANN, id: 'p1' }, nameless] })
     expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck for Person 2')
   })
   it('keep their name when Home’s short form fills in their missing date', () => {
@@ -165,7 +149,7 @@ describe('people already saved', () => {
     expect(activePerson().dateOnly).toBe('place')
   })
   it('see their own day as before, with no form and no note', async () => {
-    draw('home', { people: [ANN] })
+    open('home', { people: [ANN] })
     const before = localStorage.getItem('bazi.people.v1')
     await wait(() => !!box.querySelector('.your-day'))
     expect(box.querySelector('.quick, .date-only')).toBeNull()
@@ -210,7 +194,7 @@ describe('what a date alone rests on', () => {
     expect(birthLine(activePerson(), 0, 'en')).toContain('male')
   })
   it('on Birth details nothing is filled in beforehand, and typing a time unticks “I don’t know”', () => {
-    draw('profile')
+    open('profile')
     const time = () => box.querySelector<HTMLInputElement>('input[type=time]')!
     const unknown = () => box.querySelector<HTMLInputElement>('.time-field input[type=checkbox]')!
     expect(time().value).toBe('')
@@ -222,7 +206,7 @@ describe('what a date alone rests on', () => {
     expect(activePerson().form).toMatchObject({ time: '09:31', timeUnknown: false })
   })
   it('one box touched never makes the old example a person: not a name, the sex, a time, or half a date', () => {
-    draw('profile', { people: [{ ...ANN, form: DEFAULT_FORM }] })
+    open('profile', { people: [{ ...ANN, form: DEFAULT_FORM }] })
     const nobody = () => {
       expect(isUnfilled(activePerson())).toBe(true)
       expect(personFor(getPeople(), activePerson(), 'en').view).toBeNull()
@@ -246,7 +230,7 @@ describe('what a date alone rests on', () => {
     expect(activePerson().form).toMatchObject({ name: 'แนน', gender: 'female', date: '1997-02-14', time: '09:31' })
   })
   it('someone really born at the old example’s date and time is read, now and after the app opens again', () => {
-    draw('profile')
+    open('profile')
     typeDate('01', '01', '1990')
     set(box.querySelector<HTMLInputElement>('input[type=time]')!, '12:00')
     expect(isUnfilled(activePerson())).toBe(false)
@@ -266,7 +250,7 @@ describe('what a date alone rests on', () => {
   it('a tap on “Male” when it is ticked already says so', () => {
     startWithDate('1997-02-14')
     const kept = getPeople().people
-    draw('profile', { people: [{ ...kept[0], id: 'p0' }] })
+    open('profile', { people: [{ ...kept[0], id: 'p0' }] })
     expect(box.querySelector('.date-only')!.textContent).toContain('uses Bangkok and male')
     act(() => box.querySelectorAll<HTMLInputElement>('input[type=radio]')[0].click())
     expect(activePerson()).toMatchObject({ dateOnly: 'place', form: { gender: 'male' } })
@@ -275,7 +259,7 @@ describe('what a date alone rests on', () => {
     expect(box.querySelector('.date-only')).toBeNull()
   })
   it('half a year typed over a saved date changes nothing, and says so', () => {
-    draw('profile', { lang: 'th', people: [ANN] })
+    open('profile', { lang: 'th', people: [ANN] })
     const year = box.querySelector<HTMLInputElement>('.date-field input')!
     act(() => year.focus())
     set(year, '25')
@@ -290,7 +274,7 @@ describe('what a date alone rests on', () => {
     expect(box.querySelector('.date-field [role=alert]')).toBeNull()
   })
   it('unticking “I don’t know the time” leaves the reading as it was until a time is typed', () => {
-    draw('profile', { people: [{ ...ANN, form: { ...ANN.form, time: '', timeUnknown: true } }] })
+    open('profile', { people: [{ ...ANN, form: { ...ANN.form, time: '', timeUnknown: true } }] })
     const tick = box.querySelector<HTMLInputElement>('.time-field input[type=checkbox]')!
     act(() => tick.click())
     expect(tick.checked).toBe(false)
@@ -349,7 +333,7 @@ describe('the season', () => {
     expect(days).toEqual([])
   })
   it('answers for the person, and opens the festival it speaks of', async () => {
-    draw('home', { people: [ANN], today: '2027-02-05' })
+    open('home', { people: [ANN], today: '2027-02-05' })
     await wait(() => !!box.querySelector('.season'))
     const text = box.querySelector('.season')!.textContent!
     // Born April 1994, the Dog; 2027 is the Goat, a quarter turn away.
@@ -361,7 +345,7 @@ describe('the season', () => {
     expect(peekFestivalAsk()).toEqual({ id: 'chinese-new-year', year: 2027 })
   })
   it('with no birth date it lists the animals, in the reader’s years', async () => {
-    draw('home', { lang: 'th' })
+    open('home', { lang: 'th' })
     await wait(() => !!box.querySelector('.season'))
     const text = box.querySelector('.season')!.textContent!
     expect(text).toContain('ปีใหม่ 2570')

@@ -1,13 +1,13 @@
 // @vitest-environment happy-dom
 // Good days for two people in the browser (ROADMAP J38): the days are read a few at a time so the
 // page stays free, the answer comes when all are in, and each person's reasons name them.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T05:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw, reset } from '../../testing/page.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import { setLang } from '../../i18n/lang.ts'
@@ -17,18 +17,8 @@ import { askGoodDays, clearGoodDaysAsk } from './handoff.ts'
 const place = { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
 const who = (id: string, name: string, date: string, gender: string) => ({ id, form: { name, date, time: '09:00', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: '2026-12-01T00:00:00.000Z' })
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetPeopleCache()
-  _resetLensCache()
+  reset()
   clearGoodDaysAsk()
   setLang('en')
 })
@@ -40,10 +30,7 @@ function show(lang: 'en' | 'th', lens: Lens, days: number) {
   _resetLensCache()
   setLang(lang)
   askGoodDays({ purpose: 'wedding', from: '2027-01-01', days, with: 'p2' })
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<GoodDaysView />))
+  draw(<GoodDaysView />)
 }
 const finish = async () => {
   for (let i = 0; i < 400 && box.querySelector('progress'); i++) await act(() => new Promise((r) => setTimeout(r, 5)))

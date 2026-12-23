@@ -13,7 +13,6 @@ const Ann = { id: 'a', form: { ...NEW_FORM, name: 'Ann', date: '1994-04-15' }, u
 afterEach(() => vi.unstubAllGlobals())
 
 it('a half-typed date survives a change from the other window', () => {
-  vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true)
   localStorage.setItem(KEYS.people, JSON.stringify({ people: [Ann], activeId: 'a', meId: 'a' }))
   _resetPeopleCache()
   const box = document.body.appendChild(document.createElement('div'))

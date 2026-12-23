@@ -4,20 +4,14 @@ import { _resetMyChartCache, getMyChart } from '../arts/bazi/myChart.ts'
 import { birthCount } from './personChart.ts'
 import { DEFAULT_FORM } from '../chart/formState.ts'
 
-const store: Record<string, string> = {}
 beforeEach(() => {
-  for (const k of Object.keys(store)) delete store[k]
-  ;(globalThis as { localStorage?: Storage }).localStorage = {
-    getItem: (k: string) => store[k] ?? null,
-    setItem: (k: string, v: string) => { store[k] = v },
-    removeItem: (k: string) => { delete store[k] },
-  } as Storage
+  localStorage.clear()
   _resetPeopleCache()
 })
 
 describe('people store', () => {
   it('starts with one person and carries over the old form', () => {
-    store['bazi.chartForm.v1'] = JSON.stringify({ name: 'Po', date: '1994-04-15', time: '09:31' })
+    localStorage.setItem('bazi.chartForm.v1', JSON.stringify({ name: 'Po', date: '1994-04-15', time: '09:31' }))
     const s = getPeople()
     expect(s.people).toHaveLength(1)
     expect(s.people[0].form.name).toBe('Po')
@@ -41,7 +35,7 @@ describe('people store', () => {
 describe('gender migration', () => {
   it("reads people saved with 'unspecified' or no gender as male, and keeps female", () => {
     const { gender: _g, ...noGender } = DEFAULT_FORM
-    store['bazi.people.v1'] = JSON.stringify({
+    localStorage.setItem('bazi.people.v1', JSON.stringify({
       people: [
         { id: 'a', form: { ...DEFAULT_FORM, name: 'Old', gender: 'unspecified' }, updated: '2025-01-01T00:00:00Z' },
         { id: 'b', form: { ...noGender, name: 'Missing' }, updated: '2025-01-01T00:00:00Z' },
@@ -50,11 +44,11 @@ describe('gender migration', () => {
       ],
       activeId: 'a',
       meId: null,
-    })
-    store['bazi.flyingstars.gender.v1'] = JSON.stringify({ a: 'female' })
+    }))
+    localStorage.setItem('bazi.flyingstars.gender.v1', JSON.stringify({ a: 'female' }))
     const s = getPeople()
     expect(s.people.map((p) => [p.form.name, p.form.gender])).toEqual([['Old', 'male'], ['Missing', 'male'], ['Her', 'female']])
-    expect(store['bazi.flyingstars.gender.v1']).toBeUndefined()
+    expect(localStorage.getItem('bazi.flyingstars.gender.v1')).toBeNull()
   })
   it("imports an old file with 'unspecified' without crashing", () => {
     const file = JSON.stringify({
@@ -88,7 +82,7 @@ describe('gender migration', () => {
     expect(JSON.parse(exportPeople()).kind).toBe('bazi-iching-people')
   })
   it("reads a saved 'my chart' with 'unspecified' as male", () => {
-    store['bazi.myChart.v1'] = JSON.stringify({ gender: 'unspecified', birthYear: 1994, birth: '1994-04-15 09:31', pillars: { year: '甲戌', month: '戊辰', day: '辛未', hour: '癸巳' } })
+    localStorage.setItem('bazi.myChart.v1', JSON.stringify({ gender: 'unspecified', birthYear: 1994, birth: '1994-04-15 09:31', pillars: { year: '甲戌', month: '戊辰', day: '辛未', hour: '癸巳' } }))
     _resetMyChartCache()
     expect(getMyChart()?.gender).toBe('male')
     _resetMyChartCache()

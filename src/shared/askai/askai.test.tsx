@@ -1,30 +1,16 @@
 // @vitest-environment happy-dom
-import { act, type ReactNode } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { act } from 'react'
+import { box, draw } from '../../testing/page.tsx'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { setLang } from '../../i18n/lang.ts'
 import { AskAi } from './AskAi.tsx'
 import { askText } from './askText.ts'
 import { sectionText } from './sectionText.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   setLang('en')
   vi.restoreAllMocks()
 })
-function show(ui: ReactNode) {
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(ui))
-}
 const html = (s: string) => {
   const d = document.createElement('div')
   d.innerHTML = s
@@ -36,7 +22,7 @@ const html = (s: string) => {
 
 describe('two buttons on one page', () => {
   it('don’t look the same: the one for the whole page says so', () => {
-    show(
+    draw(
       <div data-ask>
         <section data-ask>
           <AskAi title="Lucky colours" />
@@ -104,7 +90,7 @@ describe('the button', () => {
   it('copies its own part of the page and nothing else', async () => {
     const wrote = vi.fn(() => Promise.resolve())
     Object.defineProperty(navigator, 'clipboard', { value: { writeText: wrote }, configurable: true })
-    show(
+    draw(
       <main data-ask-in="Thai astrology">
         <section data-ask>
           <h3>Love</h3>
@@ -132,7 +118,7 @@ describe('the button', () => {
   })
   it('names its part for screen readers, in Thai too', () => {
     setLang('th')
-    show(<section data-ask><AskAi title="ความรัก" /></section>)
+    draw(<section data-ask><AskAi title="ความรัก" /></section>)
     expect(box.querySelector('button')!.getAttribute('aria-label')).toBe('ถาม AI เรื่อง ความรัก')
   })
 })

@@ -1,4 +1,4 @@
-import { beforeAll, describe, expect, it, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 // Noon in Bangkok, the same date in UTC: with the real clock these failed from 00:00 to 07:00 in Bangkok, when a computer on UTC is still on the day before.
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
@@ -8,20 +8,6 @@ import { renderToString } from 'react-dom/server'
 import type { ArtDay, TimeSlot } from '../../calendar/gooddays/types.ts'
 import TodayPage from './TodayPage.tsx'
 import { combinedSlots, nextGood, nowIn, slotAt } from './today.ts'
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
 
 const slot = (from: number, to: number, rating: TimeSlot['rating']): TimeSlot => ({ from, to, rating, label: 'x' })
 const art = (id: ArtDay['art'], slots?: TimeSlot[]): ArtDay => ({ art: id, score: 0, grade: 'Fair', reasons: [], warnings: [], slots })

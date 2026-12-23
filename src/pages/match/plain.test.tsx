@@ -3,7 +3,7 @@
 // or Devanagari and none of the arts' bare terms, and what the page shows outside
 // the small grey notes and the "Details" toggles passes the same check.
 import { renderToString } from 'react-dom/server'
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
@@ -18,20 +18,6 @@ vi.mock('../../i18n/lang.ts', async (orig) => {
 })
 afterEach(() => {
   state.lang = 'en'
-})
-
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
 })
 
 /** Chinese, Korean and Devanagari: fine in a grey note, never on their own in the plain words. */
@@ -81,7 +67,7 @@ describe('Compatibility in plain words', () => {
     const form = (name: string, date: string, time: string, gender: string) => ({ name, date, time, timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
     for (const purpose of ['love', 'business'] as const)
       for (const lang of ['th', 'en'] as const) {
-        mem.set(
+        localStorage.setItem(
           'bazi.people.v1',
           JSON.stringify({
             people: [
@@ -92,7 +78,7 @@ describe('Compatibility in plain words', () => {
             meId: 'p1',
           }),
         )
-        mem.set('bazi.match.v1', JSON.stringify({ purpose }))
+        localStorage.setItem('bazi.match.v1', JSON.stringify({ purpose }))
         _resetPeopleCache()
         state.lang = lang
         const html = renderToString(<MatchPage />)

@@ -4,7 +4,7 @@
 // and only closes the app from the home page with nothing left to go back to.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act, useState } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../testing/page.tsx'
 import { backStep, depthOf, depthState, panelsIn, panelsMoved, useBackCloses } from './back.ts'
 import { initialOf } from './initial.ts'
 import { MORE_ORDER, moreTabs, placeOf } from './places.ts'
@@ -56,16 +56,10 @@ describe('the avatar letter', () => {
 })
 
 describe('in the app', () => {
-  let root: Root | null = null
-  let box: HTMLDivElement
   beforeAll(() => {
-    ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
     window.scrollTo = () => {}
   })
   afterEach(() => {
-    act(() => root?.unmount())
-    root = null
-    box?.remove()
     localStorage.clear()
     native.on = false
     native.back = null
@@ -82,10 +76,7 @@ describe('in the app', () => {
     localStorage.setItem('bazi.lang.v1', 'en')
     history.replaceState(null, '', '#calendar')
     const { default: App } = await import('../App.tsx')
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root!.render(<App />))
+    draw(<App />)
     await settle()
     expect(native.back).toBeTypeOf('function')
     const bar = () => [...box.querySelectorAll<HTMLButtonElement>('nav.bottom-bar button')]
@@ -120,10 +111,7 @@ describe('in the app', () => {
     localStorage.setItem('bazi.lang.v1', 'en')
     history.replaceState(null, '', '#calendar')
     const { default: App } = await import('../App.tsx')
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root!.render(<App />))
+    draw(<App />)
     await settle()
     const press = (selector: string) => act(() => box.querySelector<HTMLButtonElement>(selector)!.click())
     const goBack = async () => {
@@ -168,10 +156,7 @@ describe('in the app', () => {
       return <button onClick={() => setN(n + 1)} />
     }
     window.addEventListener('popstate', panelsMoved)
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root!.render(<Pages />))
+    draw(<Pages />)
     for (let i = 0; i < 2; i++) {
       act(() => box.querySelector('button')!.click())
       await settle()

@@ -4,7 +4,7 @@
 // is empty. Thai and English.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { PO, box, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import CharmsPage from '../charms/CharmsPage.tsx'
 import DreamsPage from '../dreams/DreamsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
@@ -13,40 +13,19 @@ import { filterSigns, orderedReadings, signTraditions, topicCounts } from '../si
 import { SIGNS } from '../../sections/signs/data.ts'
 import { filterStones } from '../charms/filters.ts'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from '../pray/filters.ts'
-import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { STONES } from '../../sections/charms/data.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import { _resetDiaryCache } from '../../people/dreamDiary.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
-})
-/** A real person saved: birth details nobody has filled in are not read as a chart (ROADMAP J22). */
-function savePeople() {
-  const form = { ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
-  _resetPeopleCache()
-}
-
+afterEach(reset)
 function show(el: React.ReactElement, lang: 'en' | 'th' = 'en') {
   localStorage.setItem('bazi.lang.v1', lang)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
 }
 const click = (text: string) => {
   const b = [...box.querySelectorAll('button')].find((x) => x.textContent?.includes(text))
@@ -71,7 +50,7 @@ describe('Charms', () => {
     expect(box.textContent).toContain('people born on Sunday')
   })
   it('makes a bracelet from the chart: stones, a bead ring, the size and which wrist', () => {
-    savePeople()
+    savePeople(PO)
     show(<CharmsPage />)
     click('Make a bracelet')
     const card = () => box.querySelector('.bracelet-card')!
@@ -125,7 +104,7 @@ describe('Charms', () => {
     expect(names()).toEqual(before)
   })
   it('makes the bracelet in Thai, from the Thai choice of what to see', () => {
-    savePeople()
+    savePeople(PO)
     localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:thai', combine: false, chosen: true }))
     _resetLensCache()
     show(<CharmsPage />, 'th')
@@ -139,7 +118,7 @@ describe('Charms', () => {
     _resetLensCache()
   })
   it('says when the chosen tradition gives no colours or wrist custom', () => {
-    savePeople()
+    savePeople(PO)
     const open = (lens: string) => {
       localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
       _resetLensCache()
@@ -150,8 +129,7 @@ describe('Charms', () => {
     // Zi Wei has no colours of its own.
     expect(open('art:ziwei')).toContain('None of the traditions you chose gives lucky colours')
     expect(box.querySelectorAll('.bead-ring .bead').length).toBeGreaterThan(0)
-    act(() => root?.unmount())
-    box.remove()
+    clear()
     // Korea has colours since J89, but still no custom for the wrist.
     const korean = open('culture:korean')
     expect(korean).not.toContain('None of the traditions you chose gives lucky colours')
@@ -357,8 +335,7 @@ describe('more from a dream (J32)', () => {
     press('My dream diary')
     press('Write down a dream')
     fill('.dream-form textarea', 'half a dream')
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     _resetDiaryCache()
     show(<DreamsPage />)
     press('My dream diary (not saved yet)')

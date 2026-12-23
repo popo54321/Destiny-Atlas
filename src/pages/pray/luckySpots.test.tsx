@@ -2,31 +2,18 @@
 // Lucky spots in Places to pray (J102): under a heading of their own, and their pages never speak of praying.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset } from '../../testing/page.tsx'
 import { PRAY_WORLD } from '../../sections/world.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import PrayPage from './PrayPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(async () => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   await PRAY_WORLD.load()
 }, 60_000)
-afterEach(() => {
-  act(() => root?.unmount())
-  box.remove()
-  localStorage.clear()
-  _resetLensCache()
-})
+afterEach(reset)
 function show(lens: string) {
-  localStorage.setItem('bazi.lang.v1', 'en')
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<PrayPage />))
+  choose(lens)
+  draw(<PrayPage />)
 }
 const press = (text: string) => act(() => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!.click())
 const inList = (el: Element) => !el.closest('.world-fold')

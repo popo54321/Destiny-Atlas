@@ -3,7 +3,7 @@
 // tradition filter, the year switch, the detail, and the link to Good days.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, drawLoaded } from '../../testing/page.tsx'
 import FestivalsPage from './FestivalsPage.tsx'
 import { dateLabel, festivalsOf, nextFestivals, yearAhead } from './list.ts'
 import { FESTIVALS_WORLD } from '../../sections/world.ts'
@@ -17,17 +17,11 @@ import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
 
 vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 let went: string[] = []
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   localStorage.clear()
   clearGoodDaysAsk()
   clearFestivalAsk()
@@ -35,12 +29,9 @@ afterEach(() => {
 })
 async function show(lang: 'en' | 'th' = 'en') {
   localStorage.setItem('bazi.lang.v1', lang)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
   // The rest of the world comes once the page has drawn; here it is always in.
   await FESTIVALS_WORLD.load()
-  await act(async () => root!.render(<FestivalsPage go={(t) => went.push(t)} tabs={[]} />))
+  await drawLoaded(<FestivalsPage go={(t) => went.push(t)} tabs={[]} />)
 }
 const click = (text: string) => {
   const b = [...box.querySelectorAll('button')].find((x) => x.textContent?.includes(text))
@@ -197,8 +188,7 @@ describe('festivals page', () => {
     await show()
     expect(box.querySelector('h2')!.textContent).toContain('Samhain')
     expect(box.textContent).toContain('31 October 2027')
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     clearFestivalAsk()
     askFestival({ id: 'easter', year: 2027 })
     await show()

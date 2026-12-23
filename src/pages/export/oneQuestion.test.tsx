@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // "Ask AI one question" (ROADMAP J96): short whatever is chosen, and the same answers as the pages.
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../../testing/page.tsx'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang, type Lang } from '../../i18n/lang.ts'
@@ -20,7 +20,6 @@ const SAVED = { purpose: 'any', place: 'bangkok', waking: false, hidden: [] } as
 let who: PersonView
 
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   localStorage.clear()
   _resetPeopleCache()
   setActive(addPerson({ ...DEFAULT_FORM, name: NAME, date: '1997-02-14', time: '09:31', timeUnknown: false }))
@@ -86,18 +85,11 @@ describe('the one-question text', () => {
 })
 
 describe('the card', () => {
-  let root: Root
-  let box: HTMLDivElement
   afterEach(() => {
-    act(() => root.unmount())
-    box.remove()
     _resetLensCache()
   })
   const show = (view: boolean) => {
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root.render(<OneQuestion who={{ ...personFor(getPeople(), who.person, 'en'), ...(view ? {} : { view: null }) }} />))
+    draw(<OneQuestion who={{ ...personFor(getPeople(), who.person, 'en'), ...(view ? {} : { view: null }) }} />)
   }
   it('shows the text before it is copied, with the name only when asked for', async () => {
     const wrote = vi.fn<(text: string) => Promise<void>>(() => Promise.resolve())

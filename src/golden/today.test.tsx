@@ -4,7 +4,6 @@
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
-  ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'UTC'
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
@@ -20,6 +19,7 @@ import { dayLuck } from '../lucky/forPerson.ts'
 import TodayPage from '../pages/today/TodayPage.tsx'
 import { combinedSlots, nextGood, nowIn, slotAt } from '../pages/today/today.ts'
 import { BANGKOK } from '../arts/vedic/panchang.ts'
+import { fold } from './fold.ts'
 import { LANGS, PEOPLE, TODAY, gdOf, head, htmlLines, inLang, savePeople, stable } from './fixtures.ts'
 
 const LONDON: Place = { name: 'London', latitude: 51.5, longitude: -0.13, timeZone: 'Europe/London' }
@@ -57,7 +57,7 @@ describe('golden: today', () => {
         })
       }
     }
-    await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/today.txt')
+    await expect(fold(out.join('\n'))).toMatchFileSnapshot('__snapshots__/today.txt')
   }, 60_000)
 
   it('Today page', async () => {
@@ -66,6 +66,6 @@ describe('golden: today', () => {
     for (const lang of LANGS) out.push(head(`Po (${lang})`), htmlLines(inLang(lang, () => renderToString(<TodayPage />))))
     savePeople([PEOPLE[1]])
     for (const lang of LANGS) out.push(head(`London 1987 (${lang})`), htmlLines(inLang(lang, () => renderToString(<TodayPage />))))
-    await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/page-today.html.txt')
+    await expect(fold(out.join('\n'))).toMatchFileSnapshot('__snapshots__/page-today.html.txt')
   }, 60_000)
 })

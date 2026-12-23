@@ -7,7 +7,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-22T05:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, drawLoaded } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addPerson, setActive } from '../../people/people.ts'
 import { setLang } from '../../i18n/lang.ts'
@@ -16,27 +16,18 @@ import YearAheadPage from './YearAheadPage.tsx'
 
 vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(async () => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1990-05-15', time: '09:31' }))
   await import('../small/KoreanYearBook.tsx')
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   setLang('en')
   setLens('all')
 })
 async function show(lens: Lens, lang: 'en' | 'th' = 'en') {
   setLang(lang)
   setLens(lens)
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  await act(async () => root!.render(<YearAheadPage />))
+  await drawLoaded(<YearAheadPage />)
 }
 const book = () => box.querySelector<HTMLDetailsElement>('details.ya-korean')
 
@@ -44,7 +35,7 @@ describe('Korea’s New Year fortune book', () => {
   it('is closed with everything chosen, and open when Korea is the only choice', async () => {
     await show('all')
     expect(book()!.open).toBe(false)
-    act(() => root!.unmount())
+    clear()
     await show('culture:korean')
     expect(book()!.open).toBe(true)
     // 15 May 1990 in 2027 is verse 163.

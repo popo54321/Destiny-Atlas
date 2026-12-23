@@ -3,7 +3,7 @@
 // the arrow on the Setsubun page, with and without a phone's compass, and the calendar file.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, clear, drawLoaded, reset } from '../../testing/page.tsx'
 import { festivalById } from '../../sections/festivals/data.ts'
 import { festivalDates } from '../../sections/festivals/dates.ts'
 import { luckyDirection, turnTo } from '../../sections/festivals/luckyDirection.ts'
@@ -11,27 +11,18 @@ import { festivalEvents } from './calendarFile.ts'
 import FestivalsPage from './FestivalsPage.tsx'
 import { askFestival, clearFestivalAsk } from './handoff.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
+  reset()
   clearFestivalAsk()
   vi.unstubAllGlobals()
 })
 async function open(lang: 'en' | 'th', year = 2027) {
   localStorage.setItem('bazi.lang.v1', lang)
   askFestival({ id: 'setsubun', year })
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  await act(async () => root!.render(<FestivalsPage go={() => {}} tabs={[]} />))
+  await drawLoaded(<FestivalsPage go={() => {}} tabs={[]} />)
 }
 const start = async () => {
   const b = box.querySelector<HTMLButtonElement>('.eho-go button')!
@@ -59,8 +50,7 @@ describe('the lucky direction', () => {
     await open('en')
     expect(box.textContent).toContain('North-north-west')
     expect(box.querySelector('.eho-dial g')?.getAttribute('transform')).toBe('rotate(345 100 100)')
-    act(() => root!.unmount())
-    box.remove()
+    clear()
     await open('th')
     expect(box.textContent).toContain('ทิศเหนือค่อนไปทางตะวันตก')
     expect(box.textContent).toContain('ปี 2570')

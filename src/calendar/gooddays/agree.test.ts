@@ -69,17 +69,12 @@ describe('the arts together, by tradition', () => {
 
 describe('the saved tradition', () => {
   it('keeps the choice under bazi.tradition.v1 and clears it for none', () => {
-    const g = globalThis as { localStorage?: Storage }
-    const original = g.localStorage
-    const mem = new Map<string, string>()
-    g.localStorage = { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v), removeItem: (k: string) => void mem.delete(k) } as Storage
     setTradition('thaiIndian')
     expect(getTradition()).toBe('thaiIndian')
     expect(read(KEYS.tradition)).toBe('thaiIndian')
     setTradition(null)
     expect(getTradition()).toBeNull()
     expect(read(KEYS.tradition)).toBeNull()
-    g.localStorage = original
   })
 })
 

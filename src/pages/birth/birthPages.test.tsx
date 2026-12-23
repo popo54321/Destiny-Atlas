@@ -2,8 +2,8 @@
 // The clash-year page and Your birthday (ROADMAP J28 and J29), drawn for people born on days that
 // are easy to get wrong, in both languages.
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { act } from 'react'
+import { box, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { addPerson, setActive } from '../../people/people.ts'
 import PrayPage from '../pray/PrayPage.tsx'
@@ -16,13 +16,10 @@ import ChongPage from './ChongPage.tsx'
 
 vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 const go = vi.fn()
 const born = (date: string, time?: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date, time: time ?? '12:00', timeUnknown: !time }))
 
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
@@ -31,28 +28,16 @@ beforeEach(() => {
   setLang('en')
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
   vi.useRealTimers()
   setLang('en')
 })
-function show(el: ReactElement) {
-  act(() => root?.unmount())
-  box?.remove()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
-  return box
-}
 const tap = (label: string | RegExp) => {
   const b = [...document.querySelectorAll('button')].find((x) => (typeof label === 'string' ? x.textContent!.trim() === label : label.test(x.textContent!)))
   expect(b, String(label)).toBeTruthy()
   act(() => b!.click())
 }
-const chong = () => show(<ChongPage go={go} tabs={[]} />)
-const birthday = () => show(<BirthdayPage go={go} tabs={[]} />)
+const chong = () => draw(<ChongPage go={go} tabs={[]} />)
+const birthday = () => draw(<BirthdayPage go={go} tabs={[]} />)
 
 describe('with nobody’s birth details', () => {
   it('asks for the animal and the day, and answers from a tap', () => {
@@ -130,13 +115,13 @@ describe('the clash year', () => {
     chong()
     tap(/Leng Noei Yi 2/)
     expect(go).toHaveBeenCalledWith('pray')
-    show(<PrayPage />)
+    draw(<PrayPage />)
     expect(box.querySelector('h2')!.textContent).toContain('Leng Noei Yi 2')
     expect(peekPlaceAsk()).toBeNull()
   })
   it('is one tap from Year ahead', () => {
     born('1994-04-15')
-    show(<YearAheadPage go={go} />)
+    draw(<YearAheadPage go={go} />)
     tap('Check the clash year')
     expect(go).toHaveBeenCalledWith('chong')
   }, 30_000)

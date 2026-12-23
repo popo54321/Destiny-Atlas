@@ -2,7 +2,7 @@
 // Where "Ask AI" stands on Readings, Year ahead and Compatibility: each button copies its own part,
 // and says what an AI needs to know with it (the art, the two people, the month).
 import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset } from '../../testing/page.tsx'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import ReadPage from './ReadPage.tsx'
 import MatchPage from '../match/MatchPage.tsx'
@@ -15,31 +15,18 @@ vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
 const form = (name: string, date: string) => ({ name, date, time: '09:31', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-})
+afterEach(reset)
 
 function show(el: ReactElement, lens: string) {
-  localStorage.setItem('bazi.lang.v1', 'en')
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
+  choose(lens)
   const people = [form('Po', '1994-04-15'), form('Qi', '1996-08-20')].map((f, i) => ({ id: `p${i}`, form: f, updated: '2026-12-01T00:00:00.000Z' }))
   localStorage.setItem('bazi.people.v1', JSON.stringify({ people, activeId: 'p0', meId: 'p0' }))
   _resetPeopleCache()
   _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
 }
 /** Every button by its name, and the text it copies. */
 function asked(inside: Element = box): { name: string; text: string }[] {

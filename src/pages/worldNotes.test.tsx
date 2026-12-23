@@ -1,9 +1,9 @@
 // @vitest-environment happy-dom
 // The honest lines on the look-things-up topics (J99, docs/world-2026/sections/fit.md W1): a page that
 // has nothing for the choice says so, and a value a topic doesn't know never borrows another people's custom.
-import { afterEach, beforeAll, describe, expect, it } from 'vitest'
-import { act, type ReactElement } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { afterEach, describe, expect, it } from 'vitest'
+import { type ReactElement } from 'react'
+import { box, choose, draw, reset } from '../testing/page.tsx'
 import { _resetPeopleCache } from '../people/people.ts'
 import { visitKindOf } from '../sections/pray/firstVisit.ts'
 import { thanksOf } from '../sections/pray/thanks.ts'
@@ -18,31 +18,10 @@ import HousePage from './house/HousePage.tsx'
 import NamesPage from './names/NamesPage.tsx'
 import { orderedReadings } from './signs/filters.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-const clear = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
-afterEach(() => {
-  clear()
-  localStorage.clear()
-  _resetLensCache()
-})
+afterEach(reset)
 function show(el: ReactElement, lens: string, lang = 'en'): string {
-  if (root) clear()
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  _resetLensCache()
-  _resetPeopleCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  choose(lens, lang)
+  draw(el)
   return box.textContent!
 }
 const page = { go: () => {}, tabs: [] }

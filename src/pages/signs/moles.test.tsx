@@ -3,29 +3,21 @@
 // apart, and nothing on the page frightens anyone or talks of removing a mole.
 import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../../testing/page.tsx'
 import { setLang } from '../../i18n/lang.ts'
 import { setLens } from '../../shared/lens/lens.ts'
 import { MOLES, MOLE_SOURCES, nearestMole } from '../../sections/signs/moles.ts'
 import SignsPage from './SignsPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
 beforeEach(() => {
   setLang('en')
   setLens('all')
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<SignsPage />))
+  draw(<SignsPage />)
 })
 afterEach(() => {
-  act(() => root?.unmount())
-  box.remove()
   setLang('en')
   setLens('all')
 })

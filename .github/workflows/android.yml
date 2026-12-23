@@ -1,16 +1,17 @@
 # The Android app (HANDOVER "Android app"): Capacitor puts the built web app inside the APK.
-# Builds a signed APK on pull requests and pushes to main that change the Android app. On main,
-# when package.json has a version with no release yet, it publishes release android-v<version>
-# with destiny-atlas.apk, marked latest, so releases/latest/download/destiny-atlas.apk is always
-# the newest. Web-only changes need no new APK: the app downloads new files by itself.
+# On a pull request that changes the Android side it builds a signed APK, to try it. On main it does
+# so only when package.json has a version with no release yet: it runs the tests, then publishes
+# release android-v<version> with destiny-atlas.apk, marked latest, so
+# releases/latest/download/destiny-atlas.apk is always the newest. Changes to the web app, src/install/
+# too, need no new APK: the app downloads new files by itself.
 name: Android app
 
 on:
   push:
     branches: [main]
-    paths: ['android/**', 'capacitor.config.ts', 'package.json', 'package-lock.json', 'src/install/**', '.github/workflows/android.yml']
+    paths: ['android/**', 'capacitor.config.ts', 'package.json', 'package-lock.json', '.github/workflows/android.yml']
   pull_request:
-    paths: ['android/**', 'capacitor.config.ts', 'package.json', 'package-lock.json', 'src/install/**', '.github/workflows/android.yml']
+    paths: ['android/**', 'capacitor.config.ts', 'package.json', 'package-lock.json', '.github/workflows/android.yml']
   workflow_dispatch:
 
 permissions:
@@ -21,23 +22,47 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.look.outputs.build }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: look
+        name: Is there an APK to build?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="android-v$(node -p "require('./package.json').version")"
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && gh release view "$TAG" > /dev/null 2>&1; then
+            echo "Release $TAG is out already. Raise the version in package.json to publish a new APK."
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+
   apk:
+    needs: version
+    if: needs.version.outputs.build == 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
 
       - run: npm ci
+      # A release must not go out on code that fails its tests, and the other workflow is not waited for.
+      - if: github.ref == 'refs/heads/main'
+        run: npm test
       - run: npm run build
 
       - name: Copy the web app into the Android project
         run: npx cap sync android
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: 21
@@ -83,7 +108,7 @@ jobs:
           # The SHA-256 must match the old app's (0B:B7:3B:8D…D5:9B) or phones won't install over it.
           "$BT/apksigner" verify --print-certs out/destiny-atlas.apk | grep -E "SHA-256|DN" || true
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: destiny-atlas-${{ env.VERSION }}
           path: out/destiny-atlas.apk

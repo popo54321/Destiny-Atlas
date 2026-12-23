@@ -1,22 +1,11 @@
 // @vitest-environment happy-dom
 // The panel that rises from the bottom (ROADMAP J18): it opens over the page, stops the page
 // scrolling, and closes with Done, the dimmed page, Escape, a drag down or the back button.
-import { afterEach, beforeAll, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { act, useState } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw, redraw } from '../../testing/page.tsx'
 import { Sheet } from './Sheet.tsx'
 import { closeNewestPanel, openPanels } from '../../app/back.ts'
-
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-})
 
 function Page() {
   const [open, setOpen] = useState(false)
@@ -31,10 +20,7 @@ function Page() {
 }
 
 function show() {
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<Page />))
+  draw(<Page />)
   act(() => box.querySelector('button')!.click())
 }
 const sheet = () => box.querySelector<HTMLElement>('.sheet')
@@ -108,10 +94,7 @@ describe('the bottom panel', () => {
       const [n, setN] = useState(2)
       return [1, 2].map((k) => <Sheet key={k} open={n >= k} onClose={() => setN(k - 1)} title={`Sheet ${k}`} done="Done">{null}</Sheet>)
     }
-    box = document.createElement('div')
-    document.body.append(box)
-    root = createRoot(box)
-    act(() => root!.render(<Two />))
+    draw(<Two />)
     const escape = () => act(() => void window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })))
     const titles = () => [...box.querySelectorAll('.sheet')].map((x) => x.getAttribute('aria-label'))
     escape()
@@ -121,9 +104,9 @@ describe('the bottom panel', () => {
     expect(titles()).toEqual([])
     expect(document.body.style.overflow).toBe('')
     // Both gone at once, as when the page is left.
-    act(() => root!.render(<Two key="again" />))
+    redraw(<Two key="again" />)
     expect(document.body.style.overflow).toBe('hidden')
-    act(() => root!.render(null))
+    redraw(null)
     expect(document.body.style.overflow).toBe('')
   })
 

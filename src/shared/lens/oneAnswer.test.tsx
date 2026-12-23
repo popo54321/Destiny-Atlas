@@ -8,7 +8,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
 })
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset, savePeople } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { STONES } from '../../sections/charms/data.ts'
 import { STONE_ORIGINS, STONE_TRADITIONS } from '../../sections/charms/traditions.ts'
@@ -31,40 +31,20 @@ import { _resetLensCache, setLens, type Lens } from './lens.ts'
 
 vi.mock('../useInSteps.ts', () => import('../atOnce.ts'))
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
-const clear = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
-afterEach(() => {
-  clear()
-  localStorage.clear()
-  _resetLensCache()
-  _resetPeopleCache()
-})
+afterEach(reset)
 
 const A = { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31', gender: 'female' as const }
 const B = { ...DEFAULT_FORM, name: 'Bob', date: '1987-11-03', time: '22:10' }
 function save(lens: Lens, combine = false, people = [A, B]) {
-  localStorage.setItem('bazi.lang.v1', 'en')
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine, chosen: true }))
+  choose(lens, 'en', combine)
   if (people.length)
-    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: people.map((form, i) => ({ id: `p${i}`, form, updated: '2026-12-01T00:00:00.000Z' })), activeId: 'p0', meId: 'p0' }))
-  _resetLensCache()
-  _resetPeopleCache()
+    savePeople(...people)
 }
 function show(el: React.ReactElement) {
-  clear()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(el))
+  draw(el)
   return box.textContent!
 }
 

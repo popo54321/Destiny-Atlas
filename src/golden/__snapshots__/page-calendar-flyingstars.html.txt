@@ -1,701 +1,701 @@
 
 ==================== en ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+<div class="plan-view-switch" role="group">⟦eFccYqh⟧
+<button class="person-chip" aria-pressed="false">For you, in plain words</button>⟦5_uU4pG⟧
+<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+<div class="cal-groups">⟦U68aNld⟧
+<span class="small muted">Calendar of:</span>⟦cOT4m9M⟧
+<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>⟦g23HNiQ⟧
 </button>
-<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>⟦kuUnKjg⟧
 </button>
-<button class="person-chip active" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+<button class="person-chip active" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>⟦zNPHrfQ⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>⟦aYyGgwI⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>⟦Q89KrCt⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif" data-art="flyingstars">
-<div class="calendar fs-cal">
-<h2>Flying Star calendar<!-- --> 玄空擇日 · 通勝</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+<div class="art-theme cal-theme" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif" data-art="flyingstars">⟦SXD2zvP⟧
+<div class="calendar fs-cal">⟦jyacH1k⟧
+<h2>Flying Star calendar<!-- --> 玄空擇日 · 通勝</h2>⟦elSn1fW⟧
+<div class="month-step">⟦PrhUWyF⟧
+<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>⟦vjQgZs8⟧
+<button type="button" class="btn secondary">Next month<!-- --> ›</button>⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+<option value="1">January</option>⟦Ogx0IJ3⟧
+<option value="2">February</option>⟦OFICmDh⟧
+<option value="3">March</option>⟦gK3AO4d⟧
+<option value="4">April</option>⟦DPpWMAl⟧
+<option value="5">May</option>⟦MTHco8R⟧
+<option value="6">June</option>⟦4COS1IT⟧
+<option value="7">July</option>⟦-ffFbS0⟧
+<option value="8">August</option>⟦aufLLVL⟧
+<option value="9">September</option>⟦GCfHiLJ⟧
+<option value="10">October</option>⟦b8t31M9⟧
+<option value="11">November</option>⟦_N_scwx⟧
+<option value="12" selected="">December</option>⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>
+<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>⟦JcJcemk⟧
 <div class="grid">
-<div class="wd">Sun</div>
-<div class="wd">Mon</div>
-<div class="wd">Tue</div>
-<div class="wd">Wed</div>
-<div class="wd">Thu</div>
-<div class="wd">Fri</div>
-<div class="wd">Sat</div>
+<div class="wd">Sun</div>⟦WlTlGH3⟧
+<div class="wd">Mon</div>⟦JDJR9jp⟧
+<div class="wd">Tue</div>⟦n2R6-C_⟧
+<div class="wd">Wed</div>⟦AZzirwC⟧
+<div class="wd">Thu</div>⟦YO97rZY⟧
+<div class="wd">Fri</div>⟦OT89unL⟧
+<div class="wd">Sat</div>⟦JgIYkpc⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day fs-day">
-<span class="date">1</span>
-<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>
+<button class="day fs-day">⟦9k1Nh0q⟧
+<span class="date">1</span>⟦Ue0o7oq⟧
+<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>⟦Tj_Yhj0⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
-<span class="fs-leg good">Start</span>
+<span class="fs-leg good">Build</span>⟦0htm8OB⟧
+<span class="fs-leg good">Start</span>⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="六白武曲 · 建除 開 · 己酉">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->開</span>
+<span class="cal-term" title="六白武曲 · 建除 開 · 己酉">⟦5vFA_Py⟧
+<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->開</span>⟦Dgyzlki⟧
 </button>
-<button class="day fs-day">
-<span class="date">2</span>
-<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
+⟦9k1Nh0q⟧
+<span class="date">2</span>⟦wH1iW4a⟧
+<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>⟦7g_03xy⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 閉 · 庚戌">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->閉</span>
+<span class="cal-term" title="五黃廉貞 · 建除 閉 · 庚戌">⟦AM_UiKh⟧
+<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->閉</span>⟦vUtP1zt⟧
 </button>
-<button class="day fs-day">
-<span class="date">3</span>
-<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>
+⟦9k1Nh0q⟧
+<span class="date">3</span>⟦gBDODW2⟧
+<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>⟦L0FQgKr⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 建 · 辛亥">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->建</span>
+<span class="cal-term" title="四綠文曲 · 建除 建 · 辛亥">⟦2g98aHh⟧
+<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->建</span>⟦qwNAGHm⟧
 </button>
-<button class="day fs-day">
-<span class="date">4</span>
-<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>
+⟦9k1Nh0q⟧
+<span class="date">4</span>⟦p8vgt1R⟧
+<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>⟦lGPDnKv⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+<span class="fs-leg good">Move</span>⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 除 · 壬子">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->除</span>
+<span class="cal-term" title="三碧祿存 · 建除 除 · 壬子">⟦zZcPdCP⟧
+<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->除</span>⟦R7f19Ac⟧
 </button>
-<button class="day fs-day">
-<span class="date">5</span>
-<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>
+⟦9k1Nh0q⟧
+<span class="date">5</span>⟦MnfUjLK⟧
+<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>⟦QBTAMK9⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 滿 · 癸丑">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->滿</span>
+<span class="cal-term" title="二黑巨門 · 建除 滿 · 癸丑">⟦0Yr67h6⟧
+<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->滿</span>⟦E3OjrME⟧
 </button>
-<button class="day fs-day">
-<span class="date">6</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+<span class="date">6</span>⟦yBObPyl⟧
+<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>⟦xDNThxo⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 平 · 甲寅">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->平</span>
+<span class="cal-term" title="一白貪狼 · 建除 平 · 甲寅">⟦xvWHmC1⟧
+<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->平</span>⟦WvE5TpB⟧
 </button>
-<button class="day fs-day">
-<span class="date">7</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+<span class="date">7</span>⟦JfMnkMI⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+<span class="fs-leg bad">Avoid</span>⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="九紫右弼 · 建除 平 · 乙卯">
-<span style="color:#6b3fa0">9</span> <!-- -->九紫<!-- --> <!-- -->平</span>
+<span class="cal-term" title="九紫右弼 · 建除 平 · 乙卯">⟦A6GiIZY⟧
+<span style="color:#6b3fa0">9</span> <!-- -->九紫<!-- --> <!-- -->平</span>⟦yq3nO_u⟧
 </button>
-<button class="day fs-day fs-clash">
-<span class="date">8</span>
-<span class="plain-word good" title="good for settling things: contracts, engagements, hiring and moving in">Sign, settle</span>
+<button class="day fs-day fs-clash">⟦1gghSJu⟧
+<span class="date">8</span>⟦WefOvwy⟧
+<span class="plain-word good" title="good for settling things: contracts, engagements, hiring and moving in">Sign, settle</span>⟦M4rKE_q⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="八白左輔 · 建除 定 · 丙辰">
-<span style="color:#a06a1c">8</span> <!-- -->八白<!-- --> <!-- -->定</span>
+<span class="cal-term" title="八白左輔 · 建除 定 · 丙辰">⟦4y2AcW4⟧
+<span style="color:#a06a1c">8</span> <!-- -->八白<!-- --> <!-- -->定</span>⟦k_YwGTo⟧
 </button>
-<button class="day fs-day">
-<span class="date">9</span>
-<span class="plain-word good" title="good for building, planting and collecting debts; poor for moving and travel">Build, plant</span>
+⟦9k1Nh0q⟧
+<span class="date">9</span>⟦RfacSIE⟧
+<span class="plain-word good" title="good for building, planting and collecting debts; poor for moving and travel">Build, plant</span>⟦KS1fb1X⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="七赤破軍 · 建除 執 · 丁巳">
-<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->執</span>
+<span class="cal-term" title="七赤破軍 · 建除 執 · 丁巳">⟦E_nnXDe⟧
+<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->執</span>⟦P4TAEaN⟧
 </button>
-<button class="day fs-day fs-po">
-<span class="date">10</span>
-<span class="plain-word bad" title="the month breaker day: avoid all important starts; fine only for demolition">No new starts</span>
+<button class="day fs-day fs-po">⟦-TxDZ3M⟧
+<span class="date">10</span>⟦ZvmaRy0⟧
+<span class="plain-word bad" title="the month breaker day: avoid all important starts; fine only for demolition">No new starts</span>⟦CJYHrmu⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="六白武曲 · 建除 破 · 戊午">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->破</span>
+<span class="cal-term" title="六白武曲 · 建除 破 · 戊午">⟦-E8xCd7⟧
+<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->破</span>⟦eXd4Wa-⟧
 </button>
-<button class="day fs-day">
-<span class="date">11</span>
-<span class="plain-word " title="take care with heights, travel and risky moves; small ceremonies are fine">Go carefully</span>
+⟦9k1Nh0q⟧
+<span class="date">11</span>⟦ntz9OVz⟧
+<span class="plain-word " title="take care with heights, travel and risky moves; small ceremonies are fine">Go carefully</span>⟦868gO1I⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 危 · 己未">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->危</span>
+<span class="cal-term" title="五黃廉貞 · 建除 危 · 己未">⟦Zhnb3bF⟧
+<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->危</span>⟦FbrD-MR⟧
 </button>
-<button class="day fs-day">
-<span class="date">12</span>
-<span class="plain-word good" title="one of the best days for most starts: opening, moving, weddings, signing">Good to start</span>
+⟦9k1Nh0q⟧
+<span class="date">12</span>⟦BUUFIOt⟧
+<span class="plain-word good" title="one of the best days for most starts: opening, moving, weddings, signing">Good to start</span>⟦n-yK39L⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 成 · 庚申">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->成</span>
+<span class="cal-term" title="四綠文曲 · 建除 成 · 庚申">⟦MrLsBVC⟧
+<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->成</span>⟦g_85uvT⟧
 </button>
-<button class="day fs-day">
-<span class="date">13</span>
-<span class="plain-word " title="good for collecting money, buying and storing; poor for funerals and medical treatment">Collect, buy</span>
+⟦9k1Nh0q⟧
+<span class="date">13</span>⟦Yp82Pqh⟧
+<span class="plain-word " title="good for collecting money, buying and storing; poor for funerals and medical treatment">Collect, buy</span>⟦OFjbxXa⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 收 · 辛酉">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->收</span>
+<span class="cal-term" title="三碧祿存 · 建除 收 · 辛酉">⟦sGOP9Fv⟧
+<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->收</span>⟦b3J40OD⟧
 </button>
-<button class="day fs-day">
-<span class="date">14</span>
-<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>
+⟦9k1Nh0q⟧
+<span class="date">14</span>⟦Ev38Ipn⟧
+⟦Tj_Yhj0⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 開 · 壬戌">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>
+<span class="cal-term" title="二黑巨門 · 建除 開 · 壬戌">⟦wKqUln3⟧
+<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>⟦pthfp6E⟧
 </button>
-<button class="day fs-day today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
+<button class="day fs-day today" aria-current="date">⟦oFll7VZ⟧
+<span class="date">15</span>⟦8BP3s_p⟧
+⟦7g_03xy⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 閉 · 癸亥">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->閉</span>
+<span class="cal-term" title="一白貪狼 · 建除 閉 · 癸亥">⟦vqIBjk0⟧
+<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->閉</span>⟦zsJ4NIg⟧
 </button>
-<button class="day fs-day">
-<span class="date">16</span>
-<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>
+⟦9k1Nh0q⟧
+<span class="date">16</span>⟦vtS7phB⟧
+⟦L0FQgKr⟧
 <span class="fs-acts">
-<span class="fs-leg good">Start</span>
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 建 · 甲子">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->建</span>
+<span class="cal-term" title="一白貪狼 · 建除 建 · 甲子">⟦vkjoqrC⟧
+<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->建</span>⟦ssxlozu⟧
 </button>
-<button class="day fs-day">
-<span class="date">17</span>
-<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>
+⟦9k1Nh0q⟧
+<span class="date">17</span>⟦XGmHeaI⟧
+⟦lGPDnKv⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
-<span class="fs-leg good">Start</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 除 · 乙丑">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->除</span>
+<span class="cal-term" title="二黑巨門 · 建除 除 · 乙丑">⟦OoTt9sJ⟧
+<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->除</span>⟦sibUmiN⟧
 </button>
-<button class="day fs-day">
-<span class="date">18</span>
-<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>
+⟦9k1Nh0q⟧
+<span class="date">18</span>⟦1HsJ9Pr⟧
+⟦QBTAMK9⟧
 <span class="fs-acts">
-<span class="fs-leg good">Start</span>
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 滿 · 丙寅">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->滿</span>
+<span class="cal-term" title="三碧祿存 · 建除 滿 · 丙寅">⟦KgpFtt6⟧
+<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->滿</span>⟦YosCh8r⟧
 </button>
-<button class="day fs-day">
-<span class="date">19</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+<span class="date">19</span>⟦dUmyZas⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 平 · 丁卯">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->平</span>
+<span class="cal-term" title="四綠文曲 · 建除 平 · 丁卯">⟦VSLFtw8⟧
+<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->平</span>⟦90upJ-r⟧
 </button>
-<button class="day fs-day fs-clash">
-<span class="date">20</span>
-<span class="plain-word good" title="good for settling things: contracts, engagements, hiring and moving in">Sign, settle</span>
+⟦1gghSJu⟧
+<span class="date">20</span>⟦7xQgULe⟧
+⟦M4rKE_q⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 定 · 戊辰">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->定</span>
+<span class="cal-term" title="五黃廉貞 · 建除 定 · 戊辰">⟦3Fwgl0S⟧
+<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->定</span>⟦LpLHVki⟧
 </button>
-<button class="day fs-day">
-<span class="date">21</span>
-<span class="plain-word good" title="good for building, planting and collecting debts; poor for moving and travel">Build, plant</span>
+⟦9k1Nh0q⟧
+<span class="date">21</span>⟦pIT6P-p⟧
+⟦KS1fb1X⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="六白武曲 · 建除 執 · 己巳">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->執</span>
+<span class="cal-term" title="六白武曲 · 建除 執 · 己巳">⟦6iBZFVx⟧
+<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->執</span>⟦rKzinX7⟧
 </button>
-<button class="day fs-day fs-po">
-<span class="date">22</span>
-<span class="plain-word bad" title="the month breaker day: avoid all important starts; fine only for demolition">No new starts</span>
+⟦-TxDZ3M⟧
+<span class="date">22</span>⟦8IDKsp5⟧
+⟦CJYHrmu⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="七赤破軍 · 建除 破 · 庚午">
-<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->破</span>
+<span class="cal-term" title="七赤破軍 · 建除 破 · 庚午">⟦1pruxt-⟧
+<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->破</span>⟦7wIvuma⟧
 </button>
-<button class="day fs-day">
-<span class="date">23</span>
-<span class="plain-word " title="take care with heights, travel and risky moves; small ceremonies are fine">Go carefully</span>
+⟦9k1Nh0q⟧
+<span class="date">23</span>⟦3GqHIp6⟧
+⟦868gO1I⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="八白左輔 · 建除 危 · 辛未">
-<span style="color:#a06a1c">8</span> <!-- -->八白<!-- --> <!-- -->危</span>
+<span class="cal-term" title="八白左輔 · 建除 危 · 辛未">⟦x5M9o59⟧
+<span style="color:#a06a1c">8</span> <!-- -->八白<!-- --> <!-- -->危</span>⟦WczTDxY⟧
 </button>
-<button class="day fs-day">
-<span class="date">24</span>
-<span class="plain-word good" title="one of the best days for most starts: opening, moving, weddings, signing">Good to start</span>
+⟦9k1Nh0q⟧
+<span class="date">24</span>⟦TjkxyQW⟧
+⟦n-yK39L⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
+⟦dRDYC81⟧
 </span>
-<span class="cal-term" title="九紫右弼 · 建除 成 · 壬申">
-<span style="color:#6b3fa0">9</span> <!-- -->九紫<!-- --> <!-- -->成</span>
+<span class="cal-term" title="九紫右弼 · 建除 成 · 壬申">⟦-ca49J9⟧
+<span style="color:#6b3fa0">9</span> <!-- -->九紫<!-- --> <!-- -->成</span>⟦gkXGyx8⟧
 </button>
-<button class="day fs-day">
-<span class="date">25</span>
-<span class="plain-word " title="good for collecting money, buying and storing; poor for funerals and medical treatment">Collect, buy</span>
+⟦9k1Nh0q⟧
+<span class="date">25</span>⟦p7AtVQ9⟧
+⟦OFjbxXa⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 收 · 癸酉">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->收</span>
+<span class="cal-term" title="一白貪狼 · 建除 收 · 癸酉">⟦OR61yvD⟧
+<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->收</span>⟦10JzSxN⟧
 </button>
-<button class="day fs-day">
-<span class="date">26</span>
-<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>
+⟦9k1Nh0q⟧
+<span class="date">26</span>⟦4O4Y15I⟧
+⟦Tj_Yhj0⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 開 · 甲戌">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>
+<span class="cal-term" title="二黑巨門 · 建除 開 · 甲戌">⟦_32Eodn⟧
+⟦pthfp6E⟧
 </button>
-<button class="day fs-day">
-<span class="date">27</span>
-<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
+⟦9k1Nh0q⟧
+<span class="date">27</span>⟦jB8UDa-⟧
+⟦7g_03xy⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 閉 · 乙亥">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->閉</span>
+<span class="cal-term" title="三碧祿存 · 建除 閉 · 乙亥">⟦qb2sQHR⟧
+<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->閉</span>⟦mSpgQ1n⟧
 </button>
-<button class="day fs-day">
-<span class="date">28</span>
-<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>
+⟦9k1Nh0q⟧
+<span class="date">28</span>⟦aBrWCXT⟧
+⟦L0FQgKr⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 建 · 丙子">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->建</span>
+<span class="cal-term" title="四綠文曲 · 建除 建 · 丙子">⟦mJHNyG5⟧
+⟦qwNAGHm⟧
 </button>
-<button class="day fs-day">
-<span class="date">29</span>
-<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>
+⟦9k1Nh0q⟧
+<span class="date">29</span>⟦VUS7qZe⟧
+⟦lGPDnKv⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
-<span class="fs-leg good">Start</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 除 · 丁丑">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->除</span>
+<span class="cal-term" title="五黃廉貞 · 建除 除 · 丁丑">⟦xi8DVp1⟧
+<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->除</span>⟦CR4WviU⟧
 </button>
-<button class="day fs-day">
-<span class="date">30</span>
-<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>
+⟦9k1Nh0q⟧
+<span class="date">30</span>⟦cUMHujW⟧
+⟦QBTAMK9⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="六白武曲 · 建除 滿 · 戊寅">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->滿</span>
+<span class="cal-term" title="六白武曲 · 建除 滿 · 戊寅">⟦-mJvMpY⟧
+<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->滿</span>⟦Oqe_6YX⟧
 </button>
-<button class="day fs-day">
-<span class="date">31</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+<span class="date">31</span>⟦PojVWjE⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="七赤破軍 · 建除 平 · 己卯">
-<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->平</span>
+<span class="cal-term" title="七赤破軍 · 建除 平 · 己卯">⟦UAdeWkS⟧
+<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->平</span>⟦PQ9q2L8⟧
 </button>
 </div>
-<p class="small muted cal-today">
+<p class="small muted cal-today">⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <section>
-<h3>Where the bad stars sit this month</h3>
-<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
+<h3>Where the bad stars sit this month</h3>⟦9E0Zo1p⟧
+<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>⟦Yq0H4d9⟧
 <div class="fs-period">
-<figure class="fs-board">
-<figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>
+<figure class="fs-board">⟦RB8xQqF⟧
+<figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>⟦TfsDkoM⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#6b3fa0">9</b>
+<span class="fs-dir">south-east</span>⟦sW9n4cW⟧
+<b style="color:#6b3fa0">9</b>⟦2Ux_sf8⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">south</span>
-<b style="color:#c49a1c">5</b>
-<span class="fs-tag">太歲</span>
-</div>
-<div class="fs-scell">
-<span class="fs-dir">south-west</span>
-<b style="color:#c0352b">7</b>
+<div class="fs-scell five">⟦myslATw⟧
+<span class="fs-dir">south</span>⟦mkKJF8T⟧
+<b style="color:#c49a1c">5</b>⟦UYw1Sr9⟧
+<span class="fs-tag">太歲</span>⟦BYyOsY2⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">east</span>
-<b style="color:#a06a1c">8</b>
+<span class="fs-dir">south-west</span>⟦sa8OIsE⟧
+<b style="color:#c0352b">7</b>⟦5V-ZpSz⟧
+</div>
+<div class="fs-scell">
+<span class="fs-dir">east</span>⟦oMSCbvS⟧
+<b style="color:#a06a1c">8</b>⟦ZWGAK_m⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#8a9bb0">1</b>
+<b style="color:#8a9bb0">1</b>⟦ovIF1cU⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#2c7a7b">3</b>
+<span class="fs-dir">west</span>⟦q-MnAFh⟧
+<b style="color:#2c7a7b">3</b>⟦xCLkAk0⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-east</span>
-<b style="color:#2f7a4f">4</b>
+<span class="fs-dir">north-east</span>⟦7XOxHvB⟧
+<b style="color:#2f7a4f">4</b>⟦mGw6LVj⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#7d7f86">6</b>
-<span class="fs-tag">歲破</span>
-<span class="fs-tag">三煞</span>
+<span class="fs-dir">north</span>⟦CiWbhXe⟧
+<b style="color:#7d7f86">6</b>⟦pH0owt0⟧
+<span class="fs-tag">歲破</span>⟦QuMBVET⟧
+<span class="fs-tag">三煞</span>⟦lGuBldQ⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">north-west</span>
-<b style="color:#3a332c">2</b>
+<div class="fs-scell two">⟦kwtm-kd⟧
+<span class="fs-dir">north-west</span>⟦zZstEAf⟧
+<b style="color:#3a332c">2</b>⟦e2roSZc⟧
 </div>
 </div>
 </figure>
-<figure class="fs-board">
-<figcaption>亥 month from 7 Nov</figcaption>
+⟦RB8xQqF⟧
+<figcaption>亥 month from 7 Nov</figcaption>⟦mrzO2eO⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#c0352b">7</b>
-<span class="fs-tag">月破</span>
+⟦sW9n4cW⟧
+⟦5V-ZpSz⟧
+<span class="fs-tag">月破</span>⟦WxocN_F⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">south</span>
-<b style="color:#2c7a7b">3</b>
+⟦mkKJF8T⟧
+⟦xCLkAk0⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">south-west</span>
-<b style="color:#c49a1c">5</b>
+⟦myslATw⟧
+⟦sa8OIsE⟧
+⟦UYw1Sr9⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">east</span>
-<b style="color:#7d7f86">6</b>
+⟦oMSCbvS⟧
+⟦pH0owt0⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#a06a1c">8</b>
+⟦ZWGAK_m⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#8a9bb0">1</b>
-<span class="fs-tag">三煞</span>
+⟦q-MnAFh⟧
+⟦ovIF1cU⟧
+⟦lGuBldQ⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">north-east</span>
-<b style="color:#3a332c">2</b>
-</div>
-<div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#2f7a4f">4</b>
+⟦kwtm-kd⟧
+⟦7XOxHvB⟧
+⟦e2roSZc⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-west</span>
-<b style="color:#6b3fa0">9</b>
+⟦CiWbhXe⟧
+⟦mGw6LVj⟧
+</div>
+<div class="fs-scell">
+⟦zZstEAf⟧
+⟦2Ux_sf8⟧
 </div>
 </div>
 </figure>
-<div class="small fs-period-text">
+<div class="small fs-period-text">⟦ZY5coxZ⟧
 <p>
-<b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
+<b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>⟦a8DSvrv⟧
 <p>
-<b>This month:</b> 五黃 in the <!-- -->south-west<!-- -->, 二黑 in the <!-- -->north-east<!-- -->, Month Breaker 月破 at <!-- -->巳<!-- -->, monthly 三煞 in the <!-- -->west<!-- -->.</p>
-<h4>What 2026 brings to each part of the home</h4>
-<ul class="fs-visits small">
+<b>This month:</b> 五黃 in the <!-- -->south-west<!-- -->, 二黑 in the <!-- -->north-east<!-- -->, Month Breaker 月破 at <!-- -->巳<!-- -->, monthly 三煞 in the <!-- -->west<!-- -->.</p>⟦lfLteES⟧
+<h4>What 2026 brings to each part of the home</h4>⟦mNxrlQG⟧
+<ul class="fs-visits small">⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>⟦CvEwZac⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>⟦0pLv_Es⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>⟦HRn-7zm⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>⟦xy4Lkjk⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>⟦bw7rLV4⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>⟦wmbZJoL⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>⟦sj0u2mL⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>⟦TJUL3mX⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>⟦eU9xKv4⟧
 </span>
 </li>
 </ul>
-<h4>What this month brings to each part of the home</h4>
-<ul class="fs-visits small">
+<h4>What this month brings to each part of the home</h4>⟦5-dhRr5⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+<b>north</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>⟦mmhKqEC⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+<b>north-east</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>⟦KbWvjjA⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+<b>east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>⟦QVlJcJE⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away; no building work here (月破)<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+<b>south-east</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away; no building work here (月破)<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>⟦PntYnmU⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+<b>south</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>⟦o-ByGf5⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+<b>south-west</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>⟦kzFkIys⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->good for career moves, learning and meeting people; do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+<b>west</b>: <!-- -->good for career moves, learning and meeting people; do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>⟦ZufJqS8⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+<b>north-west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>⟦4AYMoXP⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+<b>Centre</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>⟦D6FlRxM⟧
 </span>
 </li>
 </ul>
 </div>
 </div>
 <div class="fs-period">
-<figure class="fs-board">
-<figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>
+⟦RB8xQqF⟧
+⟦TfsDkoM⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#6b3fa0">9</b>
+⟦sW9n4cW⟧
+⟦2Ux_sf8⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">south</span>
-<b style="color:#c49a1c">5</b>
-<span class="fs-tag">太歲</span>
-</div>
-<div class="fs-scell">
-<span class="fs-dir">south-west</span>
-<b style="color:#c0352b">7</b>
+⟦myslATw⟧
+⟦mkKJF8T⟧
+⟦UYw1Sr9⟧
+⟦BYyOsY2⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">east</span>
-<b style="color:#a06a1c">8</b>
+⟦sa8OIsE⟧
+⟦5V-ZpSz⟧
+</div>
+<div class="fs-scell">
+⟦oMSCbvS⟧
+⟦ZWGAK_m⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#8a9bb0">1</b>
+⟦ovIF1cU⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#2c7a7b">3</b>
+⟦q-MnAFh⟧
+⟦xCLkAk0⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-east</span>
-<b style="color:#2f7a4f">4</b>
+⟦7XOxHvB⟧
+⟦mGw6LVj⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#7d7f86">6</b>
-<span class="fs-tag">歲破</span>
-<span class="fs-tag">三煞</span>
+⟦CiWbhXe⟧
+⟦pH0owt0⟧
+⟦QuMBVET⟧
+⟦lGuBldQ⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">north-west</span>
-<b style="color:#3a332c">2</b>
+⟦kwtm-kd⟧
+⟦zZstEAf⟧
+⟦e2roSZc⟧
 </div>
 </div>
 </figure>
-<figure class="fs-board">
-<figcaption>子 month from 7 Dec</figcaption>
+⟦RB8xQqF⟧
+<figcaption>子 month from 7 Dec</figcaption>⟦o57FIW2⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#7d7f86">6</b>
+⟦sW9n4cW⟧
+⟦pH0owt0⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">south</span>
-<b style="color:#3a332c">2</b>
-<span class="fs-tag">月破</span>
-<span class="fs-tag">三煞</span>
+⟦kwtm-kd⟧
+⟦mkKJF8T⟧
+⟦e2roSZc⟧
+⟦WxocN_F⟧
+⟦lGuBldQ⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">south-west</span>
-<b style="color:#2f7a4f">4</b>
+⟦sa8OIsE⟧
+⟦mGw6LVj⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">east</span>
-<b style="color:#c49a1c">5</b>
+⟦myslATw⟧
+⟦oMSCbvS⟧
+⟦UYw1Sr9⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#c0352b">7</b>
+⟦5V-ZpSz⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#6b3fa0">9</b>
+⟦q-MnAFh⟧
+⟦2Ux_sf8⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-east</span>
-<b style="color:#8a9bb0">1</b>
+⟦7XOxHvB⟧
+⟦ovIF1cU⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#2c7a7b">3</b>
+⟦CiWbhXe⟧
+⟦xCLkAk0⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-west</span>
-<b style="color:#a06a1c">8</b>
+⟦zZstEAf⟧
+⟦ZWGAK_m⟧
 </div>
 </div>
 </figure>
-<div class="small fs-period-text">
+⟦ZY5coxZ⟧
 <p>
-<b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
+⟦a8DSvrv⟧
 <p>
-<b>This month:</b> 五黃 in the <!-- -->east<!-- -->, 二黑 in the <!-- -->south<!-- -->, Month Breaker 月破 at <!-- -->午<!-- -->, monthly 三煞 in the <!-- -->south<!-- -->.<!-- --> The south holds both a 5 and a 2 this month: the most sensitive spot.</p>
-<h4>What 2026 brings to each part of the home</h4>
-<ul class="fs-visits small">
+<b>This month:</b> 五黃 in the <!-- -->east<!-- -->, 二黑 in the <!-- -->south<!-- -->, Month Breaker 月破 at <!-- -->午<!-- -->, monthly 三煞 in the <!-- -->south<!-- -->.<!-- --> The south holds both a 5 and a 2 this month: the most sensitive spot.</p>⟦B0sT-wH⟧
+⟦mNxrlQG⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+⟦CvEwZac⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+⟦0pLv_Es⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+⟦HRn-7zm⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+⟦xy4Lkjk⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+⟦bw7rLV4⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+⟦wmbZJoL⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+⟦sj0u2mL⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+⟦TJUL3mX⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+⟦eU9xKv4⟧
 </span>
 </li>
 </ul>
-<h4>What this month brings to each part of the home</h4>
-<ul class="fs-visits small">
+⟦5-dhRr5⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+<b>north</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>⟦ByoEp7c⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+<b>north-east</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>⟦2DxtZwA⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+<b>east</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>⟦pxyxNzR⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+<b>south-east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>⟦69usg40⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑); no building work here (月破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+<b>south</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑); no building work here (月破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>⟦MafEuPb⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+<b>south-west</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>⟦Uno98Wk⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+<b>west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>⟦yrKwrb3⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+<b>north-west</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>⟦gI9aqTU⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+<b>Centre</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>⟦8y620Zs⟧
 </span>
 </li>
 </ul>
@@ -704,705 +704,705 @@
 </section>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>⟦1ea_OAO⟧
 
 ==================== th ====================
 
-<div class="plan-view-switch" role="group">
-<button class="person-chip" aria-pressed="false">For you, in plain words</button>
-<button class="person-chip active" aria-pressed="true">Each art’s calendar</button>
+⟦eFccYqh⟧
+⟦5_uU4pG⟧
+⟦pMfQFN0⟧
 </div>
-<div class="cal-groups">
-<span class="small muted">Calendar of:</span>
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>
+⟦U68aNld⟧
+⟦cOT4m9M⟧
+⟦MFJKPsm⟧
 </button>
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>
+⟦eCxmEJV⟧
 </button>
-<button class="person-chip" style="--accent:#1f2f5c;--gold:#3a73ad;--accent3:#3a73ad;--bg:#f5efe0;--card:#fdf9ef;--border:#d6caab;--heading:#1f2f5c;--heading-font:Garamond, &#x27;EB Garamond&#x27;, Baskerville, &#x27;Baskerville Old Face&#x27;, &#x27;Hoefler Text&#x27;, Georgia, serif">Western<!-- --> <span class="small">☉ · 1–9</span>
+⟦Vt88fRf⟧
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>
+⟦g23HNiQ⟧
 </button>
-<button class="person-chip" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>
+⟦kuUnKjg⟧
 </button>
-<button class="person-chip active" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>
+⟦zNPHrfQ⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>
+⟦aYyGgwI⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>
+⟦Q89KrCt⟧
 </button>
 </div>
-<div class="art-theme cal-theme" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif" data-art="flyingstars">
-<div class="calendar fs-cal">
-<h2>Flying Star calendar<!-- --> 玄空擇日 · 通勝</h2>
-<div class="month-step">
-<button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
-<button type="button" class="btn secondary">Next month<!-- --> ›</button>
+⟦SXD2zvP⟧
+⟦jyacH1k⟧
+⟦elSn1fW⟧
+⟦PrhUWyF⟧
+⟦vjQgZs8⟧
+⟦IKkujDp⟧
 </div>
 <div class="controls">
-<label>Year<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+⟦qQIvVdV⟧
 </label>
 <label>Month<select>
-<option value="1">January</option>
-<option value="2">February</option>
-<option value="3">March</option>
-<option value="4">April</option>
-<option value="5">May</option>
-<option value="6">June</option>
-<option value="7">July</option>
-<option value="8">August</option>
-<option value="9">September</option>
-<option value="10">October</option>
-<option value="11">November</option>
-<option value="12" selected="">December</option>
+⟦Ogx0IJ3⟧
+⟦OFICmDh⟧
+⟦gK3AO4d⟧
+⟦DPpWMAl⟧
+⟦MTHco8R⟧
+⟦4COS1IT⟧
+⟦-ffFbS0⟧
+⟦aufLLVL⟧
+⟦GCfHiLJ⟧
+⟦b8t31M9⟧
+⟦_N_scwx⟧
+⟦LMRiCmU⟧
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>
+⟦JcJcemk⟧
 <div class="grid">
-<div class="wd">Sun</div>
-<div class="wd">Mon</div>
-<div class="wd">Tue</div>
-<div class="wd">Wed</div>
-<div class="wd">Thu</div>
-<div class="wd">Fri</div>
-<div class="wd">Sat</div>
+⟦WlTlGH3⟧
+⟦JDJR9jp⟧
+⟦n2R6-C_⟧
+⟦AZzirwC⟧
+⟦YO97rZY⟧
+⟦OT89unL⟧
+⟦JgIYkpc⟧
 <div>
 </div>
 <div>
 </div>
-<button class="day fs-day">
-<span class="date">1</span>
-<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>
+⟦9k1Nh0q⟧
+⟦Ue0o7oq⟧
+⟦Tj_Yhj0⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
-<span class="fs-leg good">Start</span>
+⟦0htm8OB⟧
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="六白武曲 · 建除 開 · 己酉">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->開</span>
+⟦5vFA_Py⟧
+⟦Dgyzlki⟧
 </button>
-<button class="day fs-day">
-<span class="date">2</span>
-<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
+⟦9k1Nh0q⟧
+⟦wH1iW4a⟧
+⟦7g_03xy⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 閉 · 庚戌">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->閉</span>
+⟦AM_UiKh⟧
+⟦vUtP1zt⟧
 </button>
-<button class="day fs-day">
-<span class="date">3</span>
-<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>
+⟦9k1Nh0q⟧
+⟦gBDODW2⟧
+⟦L0FQgKr⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 建 · 辛亥">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->建</span>
+⟦2g98aHh⟧
+⟦qwNAGHm⟧
 </button>
-<button class="day fs-day">
-<span class="date">4</span>
-<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>
+⟦9k1Nh0q⟧
+⟦p8vgt1R⟧
+⟦lGPDnKv⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 除 · 壬子">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->除</span>
+⟦zZcPdCP⟧
+⟦R7f19Ac⟧
 </button>
-<button class="day fs-day">
-<span class="date">5</span>
-<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>
+⟦9k1Nh0q⟧
+⟦MnfUjLK⟧
+⟦QBTAMK9⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 滿 · 癸丑">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->滿</span>
+⟦0Yr67h6⟧
+⟦E3OjrME⟧
 </button>
-<button class="day fs-day">
-<span class="date">6</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+⟦yBObPyl⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 平 · 甲寅">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->平</span>
+⟦xvWHmC1⟧
+⟦WvE5TpB⟧
 </button>
-<button class="day fs-day">
-<span class="date">7</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+⟦JfMnkMI⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="九紫右弼 · 建除 平 · 乙卯">
-<span style="color:#6b3fa0">9</span> <!-- -->九紫<!-- --> <!-- -->平</span>
+⟦A6GiIZY⟧
+⟦yq3nO_u⟧
 </button>
-<button class="day fs-day fs-clash">
-<span class="date">8</span>
-<span class="plain-word good" title="good for settling things: contracts, engagements, hiring and moving in">Sign, settle</span>
+⟦1gghSJu⟧
+⟦WefOvwy⟧
+⟦M4rKE_q⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="八白左輔 · 建除 定 · 丙辰">
-<span style="color:#a06a1c">8</span> <!-- -->八白<!-- --> <!-- -->定</span>
+⟦4y2AcW4⟧
+⟦k_YwGTo⟧
 </button>
-<button class="day fs-day">
-<span class="date">9</span>
-<span class="plain-word good" title="good for building, planting and collecting debts; poor for moving and travel">Build, plant</span>
+⟦9k1Nh0q⟧
+⟦RfacSIE⟧
+⟦KS1fb1X⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="七赤破軍 · 建除 執 · 丁巳">
-<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->執</span>
+⟦E_nnXDe⟧
+⟦P4TAEaN⟧
 </button>
-<button class="day fs-day fs-po">
-<span class="date">10</span>
-<span class="plain-word bad" title="the month breaker day: avoid all important starts; fine only for demolition">No new starts</span>
+⟦-TxDZ3M⟧
+⟦ZvmaRy0⟧
+⟦CJYHrmu⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="六白武曲 · 建除 破 · 戊午">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->破</span>
+⟦-E8xCd7⟧
+⟦eXd4Wa-⟧
 </button>
-<button class="day fs-day">
-<span class="date">11</span>
-<span class="plain-word " title="take care with heights, travel and risky moves; small ceremonies are fine">Go carefully</span>
+⟦9k1Nh0q⟧
+⟦ntz9OVz⟧
+⟦868gO1I⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 危 · 己未">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->危</span>
+⟦Zhnb3bF⟧
+⟦FbrD-MR⟧
 </button>
-<button class="day fs-day">
-<span class="date">12</span>
-<span class="plain-word good" title="one of the best days for most starts: opening, moving, weddings, signing">Good to start</span>
+⟦9k1Nh0q⟧
+⟦BUUFIOt⟧
+⟦n-yK39L⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 成 · 庚申">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->成</span>
+⟦MrLsBVC⟧
+⟦g_85uvT⟧
 </button>
-<button class="day fs-day">
-<span class="date">13</span>
-<span class="plain-word " title="good for collecting money, buying and storing; poor for funerals and medical treatment">Collect, buy</span>
+⟦9k1Nh0q⟧
+⟦Yp82Pqh⟧
+⟦OFjbxXa⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 收 · 辛酉">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->收</span>
+⟦sGOP9Fv⟧
+⟦b3J40OD⟧
 </button>
-<button class="day fs-day">
-<span class="date">14</span>
-<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>
+⟦9k1Nh0q⟧
+⟦Ev38Ipn⟧
+⟦Tj_Yhj0⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 開 · 壬戌">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>
+⟦wKqUln3⟧
+⟦pthfp6E⟧
 </button>
-<button class="day fs-day today" aria-current="date">
-<span class="date">15</span>
-<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
+⟦oFll7VZ⟧
+⟦8BP3s_p⟧
+⟦7g_03xy⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 閉 · 癸亥">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->閉</span>
+⟦vqIBjk0⟧
+⟦zsJ4NIg⟧
 </button>
-<button class="day fs-day">
-<span class="date">16</span>
-<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>
+⟦9k1Nh0q⟧
+⟦vtS7phB⟧
+⟦L0FQgKr⟧
 <span class="fs-acts">
-<span class="fs-leg good">Start</span>
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 建 · 甲子">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->建</span>
+⟦vkjoqrC⟧
+⟦ssxlozu⟧
 </button>
-<button class="day fs-day">
-<span class="date">17</span>
-<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>
+⟦9k1Nh0q⟧
+⟦XGmHeaI⟧
+⟦lGPDnKv⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
-<span class="fs-leg good">Start</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 除 · 乙丑">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->除</span>
+⟦OoTt9sJ⟧
+⟦sibUmiN⟧
 </button>
-<button class="day fs-day">
-<span class="date">18</span>
-<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>
+⟦9k1Nh0q⟧
+⟦1HsJ9Pr⟧
+⟦QBTAMK9⟧
 <span class="fs-acts">
-<span class="fs-leg good">Start</span>
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 滿 · 丙寅">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->滿</span>
+⟦KgpFtt6⟧
+⟦YosCh8r⟧
 </button>
-<button class="day fs-day">
-<span class="date">19</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+⟦dUmyZas⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 平 · 丁卯">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->平</span>
+⟦VSLFtw8⟧
+⟦90upJ-r⟧
 </button>
-<button class="day fs-day fs-clash">
-<span class="date">20</span>
-<span class="plain-word good" title="good for settling things: contracts, engagements, hiring and moving in">Sign, settle</span>
+⟦1gghSJu⟧
+⟦7xQgULe⟧
+⟦M4rKE_q⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 定 · 戊辰">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->定</span>
+⟦3Fwgl0S⟧
+⟦LpLHVki⟧
 </button>
-<button class="day fs-day">
-<span class="date">21</span>
-<span class="plain-word good" title="good for building, planting and collecting debts; poor for moving and travel">Build, plant</span>
+⟦9k1Nh0q⟧
+⟦pIT6P-p⟧
+⟦KS1fb1X⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="六白武曲 · 建除 執 · 己巳">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->執</span>
+⟦6iBZFVx⟧
+⟦rKzinX7⟧
 </button>
-<button class="day fs-day fs-po">
-<span class="date">22</span>
-<span class="plain-word bad" title="the month breaker day: avoid all important starts; fine only for demolition">No new starts</span>
+⟦-TxDZ3M⟧
+⟦8IDKsp5⟧
+⟦CJYHrmu⟧
 <span class="fs-acts">
-<span class="fs-leg bad">Avoid</span>
+⟦7r_FE05⟧
 </span>
-<span class="cal-term" title="七赤破軍 · 建除 破 · 庚午">
-<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->破</span>
+⟦1pruxt-⟧
+⟦7wIvuma⟧
 </button>
-<button class="day fs-day">
-<span class="date">23</span>
-<span class="plain-word " title="take care with heights, travel and risky moves; small ceremonies are fine">Go carefully</span>
+⟦9k1Nh0q⟧
+⟦3GqHIp6⟧
+⟦868gO1I⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="八白左輔 · 建除 危 · 辛未">
-<span style="color:#a06a1c">8</span> <!-- -->八白<!-- --> <!-- -->危</span>
+⟦x5M9o59⟧
+⟦WczTDxY⟧
 </button>
-<button class="day fs-day">
-<span class="date">24</span>
-<span class="plain-word good" title="one of the best days for most starts: opening, moving, weddings, signing">Good to start</span>
+⟦9k1Nh0q⟧
+⟦TjkxyQW⟧
+⟦n-yK39L⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
+⟦dRDYC81⟧
 </span>
-<span class="cal-term" title="九紫右弼 · 建除 成 · 壬申">
-<span style="color:#6b3fa0">9</span> <!-- -->九紫<!-- --> <!-- -->成</span>
+⟦-ca49J9⟧
+⟦gkXGyx8⟧
 </button>
-<button class="day fs-day">
-<span class="date">25</span>
-<span class="plain-word " title="good for collecting money, buying and storing; poor for funerals and medical treatment">Collect, buy</span>
+⟦9k1Nh0q⟧
+⟦p7AtVQ9⟧
+⟦OFjbxXa⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="一白貪狼 · 建除 收 · 癸酉">
-<span style="color:#8a9bb0">1</span> <!-- -->一白<!-- --> <!-- -->收</span>
+⟦OR61yvD⟧
+⟦10JzSxN⟧
 </button>
-<button class="day fs-day">
-<span class="date">26</span>
-<span class="plain-word good" title="good for opening a business, starting work, moving in and weddings; poor for burials">Open, begin</span>
+⟦9k1Nh0q⟧
+⟦4O4Y15I⟧
+⟦Tj_Yhj0⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="二黑巨門 · 建除 開 · 甲戌">
-<span style="color:#3a332c">2</span> <!-- -->二黑<!-- --> <!-- -->開</span>
+⟦_32Eodn⟧
+⟦pthfp6E⟧
 </button>
-<button class="day fs-day">
-<span class="date">27</span>
-<span class="plain-word bad" title="a closing day: fine for building walls and filling holes, poor for new starts">Rest, save</span>
+⟦9k1Nh0q⟧
+⟦jB8UDa-⟧
+⟦7g_03xy⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="三碧祿存 · 建除 閉 · 乙亥">
-<span style="color:#2c7a7b">3</span> <!-- -->三碧<!-- --> <!-- -->閉</span>
+⟦qb2sQHR⟧
+⟦mSpgQ1n⟧
 </button>
-<button class="day fs-day">
-<span class="date">28</span>
-<span class="plain-word " title="good for starting plans, meetings and taking up a post; poor for breaking ground or moving">Plan, meet</span>
+⟦9k1Nh0q⟧
+⟦aBrWCXT⟧
+⟦L0FQgKr⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="四綠文曲 · 建除 建 · 丙子">
-<span style="color:#2f7a4f">4</span> <!-- -->四綠<!-- --> <!-- -->建</span>
+⟦mJHNyG5⟧
+⟦qwNAGHm⟧
 </button>
-<button class="day fs-day">
-<span class="date">29</span>
-<span class="plain-word good" title="good for clearing out, cleaning, ending bad habits and seeing a doctor">Clear out</span>
+⟦9k1Nh0q⟧
+⟦VUS7qZe⟧
+⟦lGPDnKv⟧
 <span class="fs-acts">
-<span class="fs-leg good">Move</span>
-<span class="fs-leg good">Build</span>
-<span class="fs-leg good">Start</span>
+⟦dRDYC81⟧
+⟦0htm8OB⟧
+⟦sDo6Itr⟧
 </span>
-<span class="cal-term" title="五黃廉貞 · 建除 除 · 丁丑">
-<span style="color:#c49a1c">5</span> <!-- -->五黃<!-- --> <!-- -->除</span>
+⟦xi8DVp1⟧
+⟦CR4WviU⟧
 </button>
-<button class="day fs-day">
-<span class="date">30</span>
-<span class="plain-word " title="good for gatherings, deals and filling stores; poor for medical treatment and lawsuits">Stock up</span>
+⟦9k1Nh0q⟧
+⟦cUMHujW⟧
+⟦QBTAMK9⟧
 <span class="fs-acts">
-<span class="fs-leg good">Build</span>
+⟦0htm8OB⟧
 </span>
-<span class="cal-term" title="六白武曲 · 建除 滿 · 戊寅">
-<span style="color:#7d7f86">6</span> <!-- -->六白<!-- --> <!-- -->滿</span>
+⟦-mJvMpY⟧
+⟦Oqe_6YX⟧
 </button>
-<button class="day fs-day">
-<span class="date">31</span>
-<span class="plain-word " title="an even day for repairs, paving and small jobs; poor for big new starts">Small jobs</span>
+⟦9k1Nh0q⟧
+⟦PojVWjE⟧
+⟦xDNThxo⟧
 <span class="fs-acts">
 </span>
-<span class="cal-term" title="七赤破軍 · 建除 平 · 己卯">
-<span style="color:#c0352b">7</span> <!-- -->七赤<!-- --> <!-- -->平</span>
+⟦UAdeWkS⟧
+⟦PQ9q2L8⟧
 </button>
 </div>
-<p class="small muted cal-today">
+⟦kBz4aXn⟧
 <i>
 </i> <!-- -->Today</p>
 <section>
-<h3>Where the bad stars sit this month</h3>
-<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
+⟦9E0Zo1p⟧
+⟦Yq0H4d9⟧
 <div class="fs-period">
-<figure class="fs-board">
-<figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>
+⟦RB8xQqF⟧
+⟦TfsDkoM⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#6b3fa0">9</b>
+⟦sW9n4cW⟧
+⟦2Ux_sf8⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">south</span>
-<b style="color:#c49a1c">5</b>
-<span class="fs-tag">太歲</span>
-</div>
-<div class="fs-scell">
-<span class="fs-dir">south-west</span>
-<b style="color:#c0352b">7</b>
+⟦myslATw⟧
+⟦mkKJF8T⟧
+⟦UYw1Sr9⟧
+⟦BYyOsY2⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">east</span>
-<b style="color:#a06a1c">8</b>
+⟦sa8OIsE⟧
+⟦5V-ZpSz⟧
+</div>
+<div class="fs-scell">
+⟦oMSCbvS⟧
+⟦ZWGAK_m⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#8a9bb0">1</b>
+⟦ovIF1cU⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#2c7a7b">3</b>
+⟦q-MnAFh⟧
+⟦xCLkAk0⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-east</span>
-<b style="color:#2f7a4f">4</b>
+⟦7XOxHvB⟧
+⟦mGw6LVj⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#7d7f86">6</b>
-<span class="fs-tag">歲破</span>
-<span class="fs-tag">三煞</span>
+⟦CiWbhXe⟧
+⟦pH0owt0⟧
+⟦QuMBVET⟧
+⟦lGuBldQ⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">north-west</span>
-<b style="color:#3a332c">2</b>
+⟦kwtm-kd⟧
+⟦zZstEAf⟧
+⟦e2roSZc⟧
 </div>
 </div>
 </figure>
-<figure class="fs-board">
-<figcaption>亥 month from 7 Nov</figcaption>
+⟦RB8xQqF⟧
+⟦mrzO2eO⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#c0352b">7</b>
-<span class="fs-tag">月破</span>
+⟦sW9n4cW⟧
+⟦5V-ZpSz⟧
+⟦WxocN_F⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">south</span>
-<b style="color:#2c7a7b">3</b>
+⟦mkKJF8T⟧
+⟦xCLkAk0⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">south-west</span>
-<b style="color:#c49a1c">5</b>
+⟦myslATw⟧
+⟦sa8OIsE⟧
+⟦UYw1Sr9⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">east</span>
-<b style="color:#7d7f86">6</b>
+⟦oMSCbvS⟧
+⟦pH0owt0⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#a06a1c">8</b>
+⟦ZWGAK_m⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#8a9bb0">1</b>
-<span class="fs-tag">三煞</span>
+⟦q-MnAFh⟧
+⟦ovIF1cU⟧
+⟦lGuBldQ⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">north-east</span>
-<b style="color:#3a332c">2</b>
-</div>
-<div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#2f7a4f">4</b>
+⟦kwtm-kd⟧
+⟦7XOxHvB⟧
+⟦e2roSZc⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-west</span>
-<b style="color:#6b3fa0">9</b>
+⟦CiWbhXe⟧
+⟦mGw6LVj⟧
+</div>
+<div class="fs-scell">
+⟦zZstEAf⟧
+⟦2Ux_sf8⟧
 </div>
 </div>
 </figure>
-<div class="small fs-period-text">
+⟦ZY5coxZ⟧
 <p>
-<b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
+⟦a8DSvrv⟧
 <p>
-<b>This month:</b> 五黃 in the <!-- -->south-west<!-- -->, 二黑 in the <!-- -->north-east<!-- -->, Month Breaker 月破 at <!-- -->巳<!-- -->, monthly 三煞 in the <!-- -->west<!-- -->.</p>
-<h4>What 2026 brings to each part of the home</h4>
-<ul class="fs-visits small">
+⟦lfLteES⟧
+⟦mNxrlQG⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+⟦CvEwZac⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+⟦0pLv_Es⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+⟦HRn-7zm⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+⟦xy4Lkjk⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+⟦bw7rLV4⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+⟦wmbZJoL⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+⟦sj0u2mL⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+⟦TJUL3mX⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+⟦eU9xKv4⟧
 </span>
 </li>
 </ul>
-<h4>What this month brings to each part of the home</h4>
-<ul class="fs-visits small">
+⟦5-dhRr5⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+⟦mmhKqEC⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+⟦KbWvjjA⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+⟦QVlJcJE⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away; no building work here (月破)<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+⟦PntYnmU⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+⟦o-ByGf5⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+⟦kzFkIys⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->good for career moves, learning and meeting people; do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+⟦ZufJqS8⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+⟦4AYMoXP⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+⟦D6FlRxM⟧
 </span>
 </li>
 </ul>
 </div>
 </div>
 <div class="fs-period">
-<figure class="fs-board">
-<figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>
+⟦RB8xQqF⟧
+⟦TfsDkoM⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#6b3fa0">9</b>
+⟦sW9n4cW⟧
+⟦2Ux_sf8⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">south</span>
-<b style="color:#c49a1c">5</b>
-<span class="fs-tag">太歲</span>
-</div>
-<div class="fs-scell">
-<span class="fs-dir">south-west</span>
-<b style="color:#c0352b">7</b>
+⟦myslATw⟧
+⟦mkKJF8T⟧
+⟦UYw1Sr9⟧
+⟦BYyOsY2⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">east</span>
-<b style="color:#a06a1c">8</b>
+⟦sa8OIsE⟧
+⟦5V-ZpSz⟧
+</div>
+<div class="fs-scell">
+⟦oMSCbvS⟧
+⟦ZWGAK_m⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#8a9bb0">1</b>
+⟦ovIF1cU⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#2c7a7b">3</b>
+⟦q-MnAFh⟧
+⟦xCLkAk0⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-east</span>
-<b style="color:#2f7a4f">4</b>
+⟦7XOxHvB⟧
+⟦mGw6LVj⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#7d7f86">6</b>
-<span class="fs-tag">歲破</span>
-<span class="fs-tag">三煞</span>
+⟦CiWbhXe⟧
+⟦pH0owt0⟧
+⟦QuMBVET⟧
+⟦lGuBldQ⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">north-west</span>
-<b style="color:#3a332c">2</b>
+⟦kwtm-kd⟧
+⟦zZstEAf⟧
+⟦e2roSZc⟧
 </div>
 </div>
 </figure>
-<figure class="fs-board">
-<figcaption>子 month from 7 Dec</figcaption>
+⟦RB8xQqF⟧
+⟦o57FIW2⟧
 <div class="fs-sgrid">
 <div class="fs-scell">
-<span class="fs-dir">south-east</span>
-<b style="color:#7d7f86">6</b>
+⟦sW9n4cW⟧
+⟦pH0owt0⟧
 </div>
-<div class="fs-scell two">
-<span class="fs-dir">south</span>
-<b style="color:#3a332c">2</b>
-<span class="fs-tag">月破</span>
-<span class="fs-tag">三煞</span>
+⟦kwtm-kd⟧
+⟦mkKJF8T⟧
+⟦e2roSZc⟧
+⟦WxocN_F⟧
+⟦lGuBldQ⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">south-west</span>
-<b style="color:#2f7a4f">4</b>
+⟦sa8OIsE⟧
+⟦mGw6LVj⟧
 </div>
-<div class="fs-scell five">
-<span class="fs-dir">east</span>
-<b style="color:#c49a1c">5</b>
+⟦myslATw⟧
+⟦oMSCbvS⟧
+⟦UYw1Sr9⟧
 </div>
 <div class="fs-scell">
 <span class="fs-dir">
 </span>
-<b style="color:#c0352b">7</b>
+⟦5V-ZpSz⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">west</span>
-<b style="color:#6b3fa0">9</b>
+⟦q-MnAFh⟧
+⟦2Ux_sf8⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-east</span>
-<b style="color:#8a9bb0">1</b>
+⟦7XOxHvB⟧
+⟦ovIF1cU⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north</span>
-<b style="color:#2c7a7b">3</b>
+⟦CiWbhXe⟧
+⟦xCLkAk0⟧
 </div>
 <div class="fs-scell">
-<span class="fs-dir">north-west</span>
-<b style="color:#a06a1c">8</b>
+⟦zZstEAf⟧
+⟦ZWGAK_m⟧
 </div>
 </div>
 </figure>
-<div class="small fs-period-text">
+⟦ZY5coxZ⟧
 <p>
-<b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
+⟦a8DSvrv⟧
 <p>
-<b>This month:</b> 五黃 in the <!-- -->east<!-- -->, 二黑 in the <!-- -->south<!-- -->, Month Breaker 月破 at <!-- -->午<!-- -->, monthly 三煞 in the <!-- -->south<!-- -->.<!-- --> The south holds both a 5 and a 2 this month: the most sensitive spot.</p>
-<h4>What 2026 brings to each part of the home</h4>
-<ul class="fs-visits small">
+⟦B0sT-wH⟧
+⟦mNxrlQG⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+⟦CvEwZac⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+⟦0pLv_Es⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+⟦HRn-7zm⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+⟦xy4Lkjk⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+⟦bw7rLV4⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+⟦wmbZJoL⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+⟦sj0u2mL⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+⟦TJUL3mX⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+⟦eU9xKv4⟧
 </span>
 </li>
 </ul>
-<h4>What this month brings to each part of the home</h4>
-<ul class="fs-visits small">
+⟦5-dhRr5⟧
+⟦eagC2fv⟧
 <li>
-<b>north</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+⟦ByoEp7c⟧
 </span>
 </li>
 <li>
-<b>north-east</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+⟦2DxtZwA⟧
 </span>
 </li>
 <li>
-<b>east</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+⟦pxyxNzR⟧
 </span>
 </li>
 <li>
-<b>south-east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+⟦69usg40⟧
 </span>
 </li>
 <li>
-<b>south</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑); no building work here (月破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+⟦MafEuPb⟧
 </span>
 </li>
 <li>
-<b>south-west</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+⟦Uno98Wk⟧
 </span>
 </li>
 <li>
-<b>west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+⟦yrKwrb3⟧
 </span>
 </li>
 <li>
-<b>north-west</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+⟦gI9aqTU⟧
 </span>
 </li>
 <li>
-<b>Centre</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+⟦8y620Zs⟧
 </span>
 </li>
 </ul>
@@ -1411,4 +1411,4 @@
 </section>
 </div>
 </div>
-<p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>
+⟦1ea_OAO⟧

@@ -2,7 +2,7 @@
 // The Reminders page (ROADMAP J40): everything off, permission asked only for the first one turned
 // on, and honest words on the web and in an Android app from before the reminders.
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, drawLoaded } from '../../testing/page.tsx'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetReminders, getReminders } from '../../reminders/settings.ts'
@@ -22,23 +22,16 @@ vi.mock('../../reminders/notify.ts', () => ({
   planStart: () => ({ year: 2026, month: 12, day: 22 }),
 }))
 
-let root: Root
-let host: HTMLElement
 beforeEach(() => {
-  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   localStorage.clear()
   _resetReminders()
   Object.assign(phone, { way: 'web', allowed: false, answer: true, asked: 0, planned: 0 })
-  host = document.body.appendChild(document.createElement('div'))
-  root = createRoot(host)
 })
-afterEach(async () => {
-  await act(async () => root.unmount())
-  host.remove()
+afterEach(() => {
   setLang('en')
 })
-const show = () => act(async () => root.render(<RemindersPage />))
-const switches = () => [...host.querySelectorAll<HTMLElement>('[role=switch]')]
+const show = () => drawLoaded(<RemindersPage />)
+const switches = () => [...box.querySelectorAll<HTMLElement>('[role=switch]')]
 const settle = () => act(async () => void (await new Promise((r) => setTimeout(r, 20))))
 
 describe('the Reminders page', () => {
@@ -46,7 +39,7 @@ describe('the Reminders page', () => {
     for (const lang of ['en', 'th'] as const) {
       setLang(lang)
       await show()
-      expect(host.textContent).toContain(REMINDERS_WORDS[lang].way.web)
+      expect(box.textContent).toContain(REMINDERS_WORDS[lang].way.web)
       expect(switches().length).toBeGreaterThanOrEqual(4)
       expect(switches().every((s) => s.getAttribute('aria-checked') === 'false')).toBe(true)
     }
@@ -73,15 +66,15 @@ describe('the Reminders page', () => {
     await act(async () => switches()[0].click())
     await settle()
     expect(getReminders().on).toEqual([])
-    expect(host.textContent).toContain(REMINDERS_WORDS.en.blocked)
+    expect(box.textContent).toContain(REMINDERS_WORDS.en.blocked)
   })
   it('tells an older Android app to update, and still offers the calendar file', async () => {
     phone.way = 'old-app'
     await show()
-    expect(host.textContent).toContain(REMINDERS_WORDS.en.way['old-app'])
-    expect(host.querySelector('a.btn')!.getAttribute('href')).toMatch(/\.apk$/)
+    expect(box.textContent).toContain(REMINDERS_WORDS.en.way['old-app'])
+    expect(box.querySelector('a.btn')!.getAttribute('href')).toMatch(/\.apk$/)
     await act(async () => switches()[0].click())
     expect(phone.asked).toBe(0)
-    expect(host.textContent).toContain(REMINDERS_WORDS.en.save)
+    expect(box.textContent).toContain(REMINDERS_WORDS.en.save)
   })
 })

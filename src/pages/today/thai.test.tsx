@@ -1,4 +1,4 @@
-import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterAll, describe, expect, it, vi } from 'vitest'
 // Noon in Bangkok, the same date in UTC: with the real clock these failed from 00:00 to 07:00 in Bangkok, when a computer on UTC is still on the day before.
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
@@ -10,20 +10,7 @@ import { ART_NAMES, ART_NAMES_TH, artNameIn } from '../../calendar/gooddays/type
 import TodayPage from './TodayPage.tsx'
 import { combinedSlots, tallyLabel } from './today.ts'
 
-const mem = new Map<string, string>()
-beforeAll(() => {
-  globalThis.localStorage = {
-    getItem: (k: string) => mem.get(k) ?? null,
-    setItem: (k: string, v: string) => void mem.set(k, String(v)),
-    removeItem: (k: string) => void mem.delete(k),
-    clear: () => mem.clear(),
-    key: (i: number) => [...mem.keys()][i] ?? null,
-    get length() {
-      return mem.size
-    },
-  } as Storage
-})
-afterAll(() => mem.clear())
+afterAll(() => localStorage.clear())
 
 const slot = (from: number, to: number, rating: TimeSlot['rating']): TimeSlot => ({ from, to, rating, label: 'x' })
 const art = (id: ArtDay['art'], slots?: TimeSlot[]): ArtDay => ({ art: id, score: 0, grade: 'Fair', reasons: [], warnings: [], slots })
@@ -45,9 +32,9 @@ describe('Today in Thai', () => {
   })
 
   it('shows the page’s own words in Thai', () => {
-    mem.set('bazi.lang.v1', 'th')
+    localStorage.setItem('bazi.lang.v1', 'th')
     const html = renderToString(<TodayPage />)
-    mem.delete('bazi.lang.v1')
+    localStorage.removeItem('bazi.lang.v1')
     for (const t of ['วันนี้', '今日', 'ภาพรวมวันนี้', 'ตอนนี้ในแต่ละศาสตร์', 'แต่ละศาสตร์ทั้งวัน', 'ดูวันสำหรับ', 'เปลี่ยนตัวเลือก', 'ทำไม', 'สีมงคลและเลขมงคลวันนี้']) expect(html).toContain(t)
     for (const t of ['Today overall', 'Right now in each art', 'Each art through the day', 'What for', 'Times for', 'Waking hours', 'Why this rating?', 'Adjust', 'Hide the details']) expect(html).not.toContain(t)
   })

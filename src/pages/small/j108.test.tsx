@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 // The filter and the seven small arts of ROADMAP J108. The dates are published ones where the comment says so.
-import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, draw } from '../../testing/page.tsx'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
@@ -11,11 +11,6 @@ import { _resetFollowed, setFollowed, toggleFollow } from '../../shared/lens/cus
 import { setLens } from '../../shared/lens/lens.ts'
 import ShortPage from './ShortPage.tsx'
 
-let root: Root | null = null
-let box: HTMLDivElement
-beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-})
 const NOW = '2026-12-22T05:00:00Z'
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'], now: new Date(NOW) })
@@ -24,23 +19,13 @@ beforeEach(() => {
   _resetFollowed()
   setLens('all')
 })
-const close = () => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-}
 afterEach(() => {
-  close()
   vi.useRealTimers()
   setLang('en')
   setLens('all')
 })
 function show(ids?: string[]) {
-  close()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<ShortPage go={() => {}} list={ids ? SMALL_ARTS.filter((a) => ids.includes(a.id)) : SMALL_ARTS} />))
+  draw(<ShortPage go={() => {}} list={ids ? SMALL_ARTS.filter((a) => ids.includes(a.id)) : SMALL_ARTS} />)
 }
 const titles = () => [...box.querySelectorAll('.short-part > details .fold-title')].map((t) => t.textContent)
 async function card(id: string): Promise<HTMLElement> {

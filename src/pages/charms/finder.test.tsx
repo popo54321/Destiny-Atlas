@@ -3,7 +3,7 @@
 // where a charm is kept; one charm's page; the guide to getting one safely; and what the data must say.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
-import { createRoot, type Root } from 'react-dom/client'
+import { box, choose, draw, reset } from '../../testing/page.tsx'
 import CharmsPage from './CharmsPage.tsx'
 import { FINDER_START, filterCharms, type FinderFilters } from './finder.ts'
 import { CHARMS, CHARM_ORIGINS } from '../../sections/charms/charmList.ts'
@@ -13,27 +13,13 @@ import { BUY_SAFELY, BUY_SOURCES } from '../../sections/charms/buySafely.ts'
 import { purposeById } from '../../calendar/purposes.ts'
 import { _resetLensCache, setLens, startFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 
-let root: Root | null = null
-let box: HTMLDivElement
 beforeAll(() => {
-  ;(globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true
   window.scrollTo = () => {}
 })
-afterEach(() => {
-  act(() => root?.unmount())
-  root = null
-  box?.remove()
-  localStorage.clear()
-  _resetLensCache()
-})
+afterEach(reset)
 function show(lens: string, lang: 'en' | 'th' = 'en', go?: (tab: string) => void) {
-  localStorage.setItem('bazi.lang.v1', lang)
-  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
-  _resetLensCache()
-  box = document.createElement('div')
-  document.body.append(box)
-  root = createRoot(box)
-  act(() => root!.render(<CharmsPage go={go} />))
+  choose(lens, lang)
+  draw(<CharmsPage go={go} />)
 }
 const click = (text: string) => {
   const b = [...box.querySelectorAll('button')].find((x) => x.textContent?.includes(text))
