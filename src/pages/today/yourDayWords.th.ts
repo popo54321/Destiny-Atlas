@@ -18,6 +18,8 @@ export const TH: YourDayWords = {
   stillFine: 'วันนี้ยังทำได้',
   leave: 'เก็บไว้วันอื่น',
   wear: 'สีมงคล',
+  allColours: 'ดูสีมงคลครบทุกเรื่อง',
+  fewerColours: 'ย่อสีมงคล',
   skip: 'สีที่ควรเลี่ยง',
   direction: 'ทิศมงคล',
   number: 'เลขมงคล',

@@ -3,6 +3,7 @@
 // finding things: what is saved is cultures and arts (lens.ts), never a region.
 import { useEffect, useState, type ReactNode } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
+import { ORDER } from '../../arts/base.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { SECTIONS } from '../../sections/registry.ts'
 import { groupInfo, readyArts } from '../../systems/groups.ts'
@@ -10,7 +11,7 @@ import { REGIONS, type RegionId } from '../../systems/regions.ts'
 import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
 import { useBackCloses } from '../../app/back.ts'
-import { EVERYTHING, HAS_LATER_ARTS, isWide, laterArtsIn, lensArts, lensCultures, regionCultures, setCombine, setLens, toggled, useLens, wholeCultures } from './lens.ts'
+import { EVERYTHING, HAS_LATER_ARTS, holdsFirstNine, isWide, laterArtsIn, lensArts, lensCultures, regionCultures, setCombine, setLens, toggled, useLens, wholeCultures } from './lens.ts'
 import { CustomsOnly } from './CustomsOnly.tsx'
 import { cultureName, lensLabel } from './lensLabel.ts'
 import { LENS_WORDS } from './words.ts'
@@ -114,10 +115,12 @@ export function LensChoices({ lang, onLeave }: { lang: Lang; /** A row that open
   const w = pick(LENS_WORDS, lang)
   const { lens, combine, arts } = useLens()
   const mine = isWide(lens) ? [] : lensCultures(lens)
+  const held = lensArts(lens).length
+  const full = held === ORDER.culture.length
   return (
     <div className="lens-choices">
-      <Row on={lens === EVERYTHING || (!HAS_LATER_ARTS && isWide(lens))} onTap={() => setLens(EVERYTHING)} label={w.everything} note={HAS_LATER_ARTS ? w.everythingLater : w.everythingNote} />
-      {HAS_LATER_ARTS && <Row on={lens === 'all'} onTap={() => setLens('all')} label={w.firstNine} />}
+      {/* One row, however much of it is on: "the first nine" is how a choice is saved, never a choice to offer (Po, 23 December 2026). */}
+      <Row on={full || (holdsFirstNine(lens) && 'some')} onTap={() => setLens(EVERYTHING)} label={w.everything} note={!full && holdsFirstNine(lens) ? w.someOn(held, ORDER.culture.length) : HAS_LATER_ARTS ? w.everythingLater : w.everythingNote} />
       {/* With one culture there is nothing to take off: the last one stays. */}
       {mine.length > 1 && (
         <div className="lens-mine" role="group" aria-label={w.yourChoice}>

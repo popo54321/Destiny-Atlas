@@ -102,6 +102,8 @@ export function dayHours(a: DayAnswer, own: TraditionId | null, minute: number):
 
 export interface DayLucky {
   art: ArtId | null
+  /** All of that art's colours for the day, when it has more than `wear` shows. */
+  all: ArtLuck | null
   /** The colours to wear: two rows at most (Thai gives one for each kind of matter). */
   wear: LuckRow[]
   skip: Swatch[]
@@ -118,6 +120,7 @@ export function dayLucky(a: DayAnswer, arts: readonly ArtId[]): DayLucky {
   const avoid = luck?.rows.filter((r) => r.avoid && r.colours.length) ?? []
   return {
     art: luck?.art ?? null,
+    all: luck && luck.rows.filter((r) => !r.avoid && r.colours.length).length > wear.length ? luck : null,
     wear,
     skip: avoid[avoid.length - 1]?.colours ?? [],
     numbers: [...new Set(wear.flatMap((r) => r.numbers ?? []))],

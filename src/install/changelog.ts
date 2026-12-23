@@ -10,6 +10,28 @@ export interface ChangeEntry {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: '2026-12-23',
+    en: {
+      title: 'Every lucky colour, on Home',
+      notes: ['Tap “See every lucky colour” on Home to open the colours for work, money, love, health and more, with everyone’s for the day beside your own. You can share the day’s table as a picture from there.'],
+    },
+    th: {
+      title: 'ดูสีมงคลครบทุกเรื่องได้ที่หน้าแรก',
+      notes: ['กด “ดูสีมงคลครบทุกเรื่อง” ที่หน้าแรก จะเห็นสีเรื่องงาน เงิน ความรัก สุขภาพ และเรื่องอื่นๆ มีทั้งสีของวันนี้สำหรับทุกคนและสีตามวันเกิดคุณ แชร์ตารางเป็นรูปจากตรงนั้นได้เลย'],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'A simpler “What to see”',
+      notes: ['There is now one “Everything” to choose. If newer arts are still off, it says how many are on, and one tap turns on the rest.'],
+    },
+    th: {
+      title: 'หน้า “ดูดวงแบบไหน” เลือกง่ายขึ้น',
+      notes: ['ตอนนี้มี “ทั้งหมด” ให้เลือกแค่อันเดียว ถ้ายังมีศาสตร์ใหม่ที่ไม่ได้เปิด จะบอกว่าเปิดอยู่กี่ศาสตร์ กดครั้งเดียวก็เปิดครบ'],
+    },
+  },
+  {
     date: '2026-12-22',
     en: {
       title: 'Four old arts rebuilt from their books',

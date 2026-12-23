@@ -7,7 +7,7 @@ const EN: LensWords = {
   panelHelp: 'Every page shows only what you tick here. Tap a region to see its traditions. The arrow beside one opens its arts, the different ways it reads luck.',
   everything: 'Everything',
   everythingNote: 'All six traditions and all nine arts',
-  firstNine: 'The first nine arts',
+  someOn: (on, total) => `${on} of ${total} arts are on. Tap to turn them all on`,
   andMore: (first, more) => `${first} + ${more} more`,
   everythingLater: 'Every tradition and art, and new ones when they come',
   chosenNow: (name, n) => `${name}: ${n} ${n === 1 ? 'art' : 'arts'}`,

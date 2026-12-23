@@ -148,6 +148,12 @@ export function lensArts(lens: Lens): ArtId[] {
   return ORDER.culture.filter((a) => wanted.has(a))
 }
 
+/** Whether a choice holds all of the first nine arts, alone or with later ones: it then goes by the name "Everything". */
+export const holdsFirstNine = (lens: Lens): boolean => {
+  const arts = lensArts(lens)
+  return FIRST_NINE.every((a) => arts.includes(a))
+}
+
 /** The cultures a choice holds whole (every art of them); a single art of a bigger culture doesn't count. */
 export function wholeCultures(lens: Lens): CultureId[] {
   const arts = new Set(lensArts(lens))

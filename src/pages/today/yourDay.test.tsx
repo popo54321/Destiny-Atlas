@@ -204,6 +204,21 @@ describe('the card', () => {
     await show('art:thai', false, 'th', had, '16:59')
     expect(box.textContent).toMatch(/ช่วงดีของวันนี้ผ่านไปแล้วช่วงดีถัดไปคือ.+ \d\d:\d\d–\d\d:\d\d น\./)
   })
+  it('opens every lucky colour in the card, with the table to share, and closes it again', async () => {
+    await show('art:thai')
+    const button = () => box.querySelector<HTMLButtonElement>('.yd-colours-btn')!
+    expect(button().getAttribute('aria-expanded')).toBe('false')
+    expect(box.querySelector('.luck-day')).toBeNull()
+    act(() => button().click())
+    expect(button().getAttribute('aria-expanded')).toBe('true')
+    expect(box.querySelectorAll('.luck-day tbody tr')).toHaveLength(8)
+    expect(box.textContent).toContain('Share the day’s colours')
+    // The two on the card are the first two of the person's own in the table.
+    const own = [...box.querySelectorAll('.luck-day tbody tr td:last-child')].map((x) => x.textContent!)
+    for (const c of box.querySelectorAll('.yd-colour .luck-swatch')) expect(own.some((x) => x.startsWith(c.textContent!) && !x.includes('(avoid)'))).toBe(true)
+    act(() => button().click())
+    expect(box.querySelector('.luck-day')).toBeNull()
+  })
   it('says when to set out next, only when the card reads Thai (J66)', async () => {
     const rows = () => [...box.querySelectorAll('.yd-row')].filter((r) => r.querySelector('dt')!.textContent!.includes('Set out'))
     await show('art:thai')

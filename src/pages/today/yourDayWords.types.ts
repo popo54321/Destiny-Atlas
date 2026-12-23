@@ -18,6 +18,9 @@ export interface YourDayWords {
   stillFine: string
   leave: string
   wear: string
+  /** The button that opens and closes the whole table of colours. */
+  allColours: string
+  fewerColours: string
   skip: string
   direction: string
   number: string
