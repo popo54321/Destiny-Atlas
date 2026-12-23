@@ -13,6 +13,8 @@ export interface DayRef extends YMD {
 export const MAX_YEARS = 10
 
 export const WEEKDAY = SHORT_DAYS_EN
+/** A day as the export writes it: "2026-12-23 Wed". */
+export const dayLabel = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 const dayNum = (d: YMD) => dayNumber(d.year, d.month, d.day)
 
 export function parseIso(s: string): YMD | null {

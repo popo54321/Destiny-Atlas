@@ -2,7 +2,7 @@
 // month's 월운, the year's 세운 at 입춘, and the 입춘 that opens each of the three 삼재 years. The
 // themes are the reading's own (plainTexts.ts), so the page says what Readings says.
 import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
 import type { YMD } from '../../core/time/index.ts'
 import type { Verdict } from '../bazi/flow.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
@@ -52,7 +52,6 @@ const YEAR_TIP: Record<Verdict, string> = {
 }
 const YEAR_WORD: Record<Verdict, string> = { favourable: 'a good year for you', mixed: 'a mixed year for you', challenging: 'a year that needs care' }
 const SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 /** What balances the person, and what to go gently with. */
 const more = (f: SajuFlowFacts) =>
   [

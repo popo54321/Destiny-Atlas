@@ -5,13 +5,14 @@ import { thaiList as list } from '../../i18n/thai.ts'
 import type { Choku, Palace, Rokuyo } from './ninestar.ts'
 import type { DayOnly, NineStarGdWords } from './goodDaysWords.ts'
 import { TH as NS } from './words.th.ts'
+import { ANIMAL_TH } from '../../core/ganzhi/index.ts'
 
 const ROKUYO: Record<Rokuyo, string> = { 大安: 'สงบสุขใหญ่', 赤口: 'ปากแดง', 先勝: 'ชนะก่อน', 友引: 'ดึงเพื่อน', 先負: 'แพ้ก่อน', 仏滅: 'วันบุทสึเมตสึ' }
 const rk = (r: Rokuyo) => `${r} (${ROKUYO[r]})`
 const dir = (p: Palace) => `ทิศ${NS.palace[p]}`
 const dirs = (ps: Palace[]) => list(ps.map(dir))
 /** The twelve 刻 by their Thai animal names, 子 (ชวด) first. */
-const KOKU_TH = ['ชวด', 'ฉลู', 'ขาล', 'เถาะ', 'มะโรง', 'มะเส็ง', 'มะเมีย', 'มะแม', 'วอก', 'ระกา', 'จอ', 'กุน']
+const KOKU_TH = Object.values(ANIMAL_TH)
 const ROKUYO_TIME: Record<Rokuyo, string | undefined> = {
   大安: 'ได้ทั้งวัน (大安 ดีตลอดวัน)',
   先勝: 'ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")',

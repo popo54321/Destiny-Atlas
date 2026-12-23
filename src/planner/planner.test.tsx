@@ -113,14 +113,13 @@ const button = (text: string) => [...box.querySelectorAll('button')].find((b) =>
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 // The Calendar's month is a seven-column grid since ROADMAP J19 (src/pages/calendar/monthGrid.test.tsx
-// has the rest). J15's words for each day now open in the day panel; the best days stay under the grid.
+// has the rest). J15's words for each day now open in the day panel; the best days under the grid are the green dots (J110, src/pages/sayTheSame.test.tsx).
 describe('Calendar: For you, in plain words', () => {
   const cell = (n: number) => box.querySelectorAll<HTMLButtonElement>('.mg-day')[n - 1]
   it('opens on this month for the person, in English', () => {
     show(<CalendarPage />, 'en')
     expect(box.querySelector('.plan-month h3')!.textContent).toBe('Your month: December 2026')
     expect(box.querySelectorAll('.mg-day')).toHaveLength(31)
-    expect(box.querySelector('.plan-best')!.textContent).toContain('Fri 4 December')
     // 5 December clashes Po's birth day: a red corner on the day, and the words in its panel.
     expect(cell(5).querySelector('.mg-clash')).not.toBeNull()
     act(() => cell(5).click())

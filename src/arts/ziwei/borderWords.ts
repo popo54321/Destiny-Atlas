@@ -1,7 +1,35 @@
-// The English words for two charts of one birth (Borders.tsx). The Thai is in borderWords.th.ts.
-import type { BorderWords } from './borderWords.types.ts'
-import { TH } from './borderWords.th.ts'
+// The words for two charts of one birth (Borders.tsx).
+import type { Border } from './borders.ts'
 import { pad2 } from '../../core/time/index.ts'
+
+export interface BorderWords {
+  /** The closed fold: what is special about this birth, and what is inside. */
+  title: Record<Border['kind'], string>
+  compare: string
+  chose: (label: string) => string
+  change: string
+  /** A two-hour slot, a day or a month, as a name for a chart. */
+  slot: (from: number, to: number) => string
+  night: { same: string; next: string }
+  month: (m: number) => string
+  why: {
+    near: (o: { minutes: number; bySun: boolean; earlier: boolean }) => string
+    sun: string
+    night: string
+    leap: string
+  }
+  /** What to ask the family: the clock time where one chart changes to the other. */
+  ask: (clock: string) => string
+  rows: { like: string; later: string; now: string }
+  same: string
+  laterSame: string
+  shown: string
+  question: string
+  use: (label: string) => string
+  keep: (label: string) => string
+  follows: string
+  undo: string
+}
 
 const EN: BorderWords = {
   title: {
@@ -32,6 +60,37 @@ const EN: BorderWords = {
   keep: (label) => `Keep ${label.replace(/^The /, 'the ')}`,
   follows: 'Everything the app reads from Zi Wei follows your choice. The other arts count your birth as before.',
   undo: 'Go back to the app’s own count',
+}
+
+const TH: BorderWords = {
+  title: {
+    hour: 'เวลาเกิดของคุณคาบเกี่ยวสองช่วงเวลา',
+    night: 'คุณเกิดก่อนเที่ยงคืนไม่นาน',
+    leap: 'คุณเกิดในเดือนที่ปฏิทินจีนเพิ่มเข้ามา',
+  },
+  compare: 'เทียบดวงสองแบบ',
+  chose: (label) => `คุณเลือก: ${label}`,
+  change: 'ดูทั้งสองแบบอีกครั้ง',
+  slot: (from, to) => `${pad2(from)}:00–${pad2(to)}:00 น.`,
+  night: { same: 'วันที่กำลังจะหมด', next: 'วันที่กำลังจะเริ่ม' },
+  month: (m) => `เดือนจีนที่ ${m}`,
+  why: {
+    near: ({ minutes, bySun, earlier }) =>
+      `จื่อเวยเปลี่ยนผังดวงทุกสองชั่วโมง ${bySun ? 'ถ้านับตามดวงอาทิตย์ที่เมืองเกิด' : 'ถ้าดูตามนาฬิกา'} คุณเกิด${minutes === 0 ? 'ตอนเปลี่ยนช่วงพอดี' : `${earlier ? 'หลัง' : 'ก่อน'}เปลี่ยนช่วงแค่ ${minutes} นาที`} ถ้านาฬิกาตอนนั้นเดินไม่ตรง ดวงก็อาจเป็นอีกแบบได้`,
+    sun: 'จื่อเวยเปลี่ยนผังดวงทุกสองชั่วโมง เวลาเกิดของคุณนับตามดวงอาทิตย์ที่เมืองเกิดได้ช่วงหนึ่ง นับตามนาฬิกาได้อีกช่วงหนึ่ง แอปนับตามดวงอาทิตย์ แต่อาจารย์บางคนนับตามนาฬิกา',
+    night: 'คนที่เกิดช่วง 23:00 น. ถึงเที่ยงคืน อาจารย์บางคนนับเป็นวันที่กำลังจะหมด บางคนนับเป็นวันที่กำลังจะเริ่ม แอปนับเป็นวันที่กำลังจะเริ่ม',
+    leap: 'ทุกสองสามปีปฏิทินจีนจะมีเดือนเพิ่มมาหนึ่งเดือน อาจารย์บางคนนับเป็นเดือนเดิมที่ซ้ำ บางคนนับเป็นเดือนถัดไป แอปดูจากวันที่ ถ้าไม่เกินวันที่ 15 นับแบบแรก ตั้งแต่วันที่ 16 นับแบบที่สอง',
+  },
+  ask: (clock) => `ถ้าในบ้านมีคนจำได้ ลองถามว่าคุณเกิดก่อนหรือหลัง ${clock} น. ตามนาฬิกา ถ้าก่อนคือแบบแรก ถ้าหลังคือแบบที่สอง`,
+  rows: { like: 'นิสัยของคุณ', later: 'เมื่ออายุมากขึ้น', now: 'ช่วงสิบปีนี้' },
+  same: 'เหมือนกันทั้งสองแบบ',
+  laterSame: 'คุณจะเป็นแบบเดิมไปตลอดชีวิต',
+  shown: 'ใช้อยู่ตอนนี้',
+  question: 'แบบไหนเหมือนคุณมากกว่า ให้ดูจากชีวิตจริงที่ผ่านมา ถึงอีกแบบจะฟังดูโชคดีกว่าก็ตาม ถ้าบอกไม่ได้ก็ปล่อยไว้อย่างเดิม',
+  use: (label) => `ใช้ ${label}`,
+  keep: (label) => `ใช้ ${label} ต่อ`,
+  follows: 'ทุกอย่างที่แอปดูจากจื่อเวยจะใช้แบบที่คุณเลือก ส่วนศาสตร์อื่นนับเวลาเกิดเหมือนเดิม',
+  undo: 'กลับไปใช้แบบที่แอปนับให้',
 }
 
 export const BORDER_WORDS = { en: EN, th: TH }

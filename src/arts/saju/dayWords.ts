@@ -4,22 +4,22 @@
 import { andList } from '../../core/text/index.ts'
 import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
 import { godKo, stageKo } from './korean.ts'
-import { MONTH_NAMES } from './texts.ts'
 import { dayNameEn, PORTRAITS_EN } from './portraits.ts'
 import { DAY_TH } from './dayWords.th.ts'
 import type { DayWords, StarPlace } from './dayWords.types.ts'
+import { MONTHS_EN } from '../../i18n/dates.ts'
+import { hhmm } from '../../core/time/index.ts'
 
 const PLACE: Record<StarPlace, string> = { strong: 'You feel this one strongly.', work: 'It shows most at work.', light: 'In your chart it is a light touch.' }
-const two = (n: number) => String(n).padStart(2, '0')
 
-export const DAY_EN: DayWords = {
+const DAY_EN: DayWords = {
   name: dayNameEn,
   title: 'Your birth day',
   plainTitle: (o) => `Your birth day: ${o.name}, the ${o.element.toLowerCase()} ${BRANCH_INFO[o.branch].animal.toLowerCase()}`,
   portraits: PORTRAITS_EN,
   portrait: (p) => [p.see, p.home, `Your gift is ${p.gift}. Watch for ${p.watch}. ${p.tryIt}`],
   note: (o) => `“${o.name}” (${o.hangul}) is the Korean name of the day you were born, one of sixty that take turns. A Korean reading starts here.`,
-  moved: (o) => `Korea counts the birth time its own way: yours comes to ${two(o.hour)}:${two(o.minute)} on ${o.day} ${MONTH_NAMES[o.month - 1]}, so that is the day you read.`,
+  moved: (o) => `Korea counts the birth time its own way: yours comes to ${hhmm(o.hour * 60 + o.minute)} on ${o.day} ${MONTHS_EN[o.month - 1]}, so that is the day you read.`,
   noTime: 'If you were born close to midnight, your day may be the one before or after. Add your birth time to be sure.',
   detail: {
     p1: (o) => `Your 일주 (日柱, day pillar) is ${o.gz}, number ${o.number} of the sixty. Korean readers begin with this pair (일주론): the top sign is you, and the bottom sign is your seat, which speaks of home and partner.`,

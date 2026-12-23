@@ -5,6 +5,7 @@ import { ART_BASE } from '../../arts/registry.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { ALL_ARTS } from './options.ts'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
+import { Native } from '../../shared/Native.tsx'
 
 /** The arts to export: a button per culture, all or none, and a box per art. */
 export default function ArtsFieldset({ arts, allowed = ALL_ARTS, pickOnly, toggleArt, lang }: { arts: ArtId[]; allowed?: readonly ArtId[]; pickOnly: (ids: ArtId[]) => void; toggleArt: (id: ArtId, on: boolean) => void; lang: Lang }) {
@@ -17,7 +18,7 @@ export default function ArtsFieldset({ arts, allowed = ALL_ARTS, pickOnly, toggl
       <div className="export-shortcuts">
         {families.length > 1 && families.map((f) => (
           <button key={f.id} type="button" className="person-chip" style={groupThemeStyle(f.groups[0])} onClick={() => pickOnly(familyArts(f).filter((a) => allowed.includes(a)))} title={w.tickOnlyTheArts(tr(f.name, 'en'), tr(f.name, 'th'))}>
-            {tr(f.name)} <span className="small">{f.native}</span>
+            {tr(f.name)} <Native of={f.native} name={tr(f.name)} />
           </button>
         ))}
         <button type="button" className="person-chip" onClick={() => pickOnly([...allowed])}>

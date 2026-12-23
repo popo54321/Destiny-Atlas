@@ -5,6 +5,7 @@ import type { DayReason } from './flow.ts'
 import { PALACE_TEXT } from './texts.ts'
 import type { YearWord } from './layers.ts'
 import { LAYER_EN } from './layerWords.ts'
+import { cap } from '../../core/text/index.ts'
 
 export interface ZiweiYaWords {
   monthTitle: (name: PalaceName) => string
@@ -30,7 +31,6 @@ const WHY: Record<DayReason['kind'], string> = {
 /** The stars behind it, for the small note. */
 export const monthStars = (why: DayReason[]) => why.map((r) => (r.kind === 'ji-ming' ? '化忌 命宮' : 'stars' in r ? r.stars.join(' ') : `${r.star} 化${r.kind === 'hua-in' ? r.hua : r.kind.startsWith('lu') ? '祿' : '忌'}`)).filter((x, i, a) => a.indexOf(x) === i)
 
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`
 
 export const ZIWEI_YA_EN: ZiweiYaWords = {

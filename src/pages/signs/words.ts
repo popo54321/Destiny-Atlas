@@ -5,7 +5,7 @@ import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const EN: SignsWords = {
   title: 'Signs and everyday beliefs',
-  intro: 'What does it mean when your eye twitches, a house lizard calls, or a black cat crosses your path? Type it or pick a sign, and see what Thai, Chinese, Japanese, Korean, Indian and Western beliefs say about it, side by side. There are also the everyday don’ts people keep, and what they do to undo a bad sign.',
+  intro: 'What does it mean when your eye twitches, a house lizard calls, or a black cat crosses your path? Type it or pick a sign, and see what Thai, Chinese, Japanese, Korean, Indian and Western beliefs say about it, side by side, with more from the rest of the world. There are also the everyday don’ts people keep, and what they do to undo a bad sign.',
   notice: 'These are beliefs, not predictions. A sign cannot tell what will happen, so there is no need to worry over one. If something in your body keeps going, such as a twitch that lasts for weeks, see a doctor.',
   cowAlt: 'The cow with a little house lizard on its hoof',
   signs: 'Signs',

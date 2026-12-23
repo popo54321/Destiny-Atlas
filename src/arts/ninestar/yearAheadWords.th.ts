@@ -1,6 +1,6 @@
 // Nine Star Ki's Year ahead words in Thai (see yearAheadWords.ts).
 import { shortDate } from '../../i18n/dates.ts'
-import { HIT_TH } from './hitWords.th.ts'
+import { HIT_TH } from './hitWords.ts'
 import { TH as NINESTAR_TH } from './words.th.ts'
 import type { NineStarYaWords } from './yearAheadWords.ts'
 

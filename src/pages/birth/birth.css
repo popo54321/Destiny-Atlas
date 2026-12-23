@@ -28,7 +28,7 @@
 .birth-swatch { width: 1.6rem; height: 1.6rem; border: 1px solid var(--text); border-radius: 50%; }
 .birth-page .shelf-part > .chant + p, .birth-page .fold-body > * { margin: 0.5rem 0 0; }
 .birth-page .shelf-part > .fold, .birth-page .shelf-part > .birth-places { margin-top: 0.6rem; }
-.birth-more { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
+.birth-page .btn-row { margin-top: 0.8rem; }
 /* The unlucky ages (J44). */
 .birth-page .birth-lead { font-weight: 600; }
 .age-years { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }

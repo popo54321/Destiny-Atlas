@@ -7,7 +7,7 @@ import { activityWord } from '../../core/almanac/almanac.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { STARS, board, solarYearMonth } from '../../core/luoshu/index.ts'
 import { avoidDay, clashesPerson, fsMonth, type Activity, type FsDay } from './calendarDays.ts'
-import { BRANCH_ANIMAL, BRANCHES, monthOverlay, periodOfYear, yearBranchOf, yearOverlay, type Overlay, type Palace } from './flyingstars.ts'
+import { BRANCH_ANIMAL, monthOverlay, periodOfYear, yearOverlay, type Overlay, type Palace } from './flyingstars.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 import { SimpleGrid } from './FsGrid.tsx'
 import { VisitList } from './VisitList.tsx'
@@ -23,6 +23,7 @@ import './flyingstars.css'
 import type { CalendarDayHook } from '../types.ts'
 import { isoOf } from '../../core/time/index.ts'
 import { FLYINGSTARS_CALENDAR_WORDS as W } from './calendarWords.ts'
+import { BRANCHES, yearPillar } from '../../core/ganzhi/index.ts'
 
 const WEEK: Record<Lang, string[]> = { en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], th: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'] }
 const ACTS: Activity[] = ['move', 'renovate', 'start']
@@ -33,7 +34,7 @@ function useMe() {
     if (!who) return null
     const { person: me, chart } = who
     const sy = solarYearMonth(chart.utcMillis).year
-    return { name: me.form.name.trim(), yearBranch: yearBranchOf(sy), homes: loadHomes(me.id) }
+    return { name: me.form.name.trim(), yearBranch: yearPillar(sy).branch, homes: loadHomes(me.id) }
   }, [who])
 }
 

@@ -9,14 +9,15 @@ import type { Relation } from '../../core/ganzhi/index.ts'
 import { SOLAR_TERM_TH } from '../../calendar/words.th.ts'
 import { CN_DAY, SHA_DIRECTION } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
-import { hhmm } from '../../core/time/index.ts'
-import { longDate, shortDate, yearIn } from '../../i18n/dates.ts'
+import { hhmm, weekdayOf } from '../../core/time/index.ts'
+import { longDate, shortDate, yearIn, DAYS_EN, DAYS_TH } from '../../i18n/dates.ts'
 import { pick, tr, type Lang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { OFFICERS } from '../saju/almanac.ts'
 import { OFFICER_TH as OFFICER_TH_KO } from '../saju/almanac.th.ts'
 import { BAZI_CALENDAR_WORDS as W } from './calendarWords.ts'
-import { STAR_TERM, dayHours, dayStars, dayTone, nextTerm, personDay, thaiSide, type Personal } from './dayPage.ts'
+import { STAR_TERM, dayHours, dayStars, dayTone, nextTerm, personDay, thaiSide } from './dayPage.ts'
+import type { Personal } from './rateDay.ts'
 import { DAY_PAGE_WORDS, strengthOf } from './dayPageWords.ts'
 import type { meetPillar } from './flow.ts'
 import { hourUse } from './goodDays.ts'
@@ -55,8 +56,6 @@ function flowNotesTh(f: ReturnType<typeof meetPillar>, strength: StrengthResult)
 
 const el = (s: Stem) => `el-${stemElement(s).toLowerCase()}`
 
-const DAY_NAMES_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
-const DAY_NAMES_TH = ['อาทิตย์', 'จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์']
 
 /** Activities shown before "See the whole list". */
 const FIRST = 3
@@ -103,7 +102,7 @@ export function DayDetail({ d, chart, personal, lang, utcOffset = 7, title = tru
   const stars = dayStars(a)
   const next = nextTerm(d.date, utcOffset)
   const thai = thaiSide(d.date)
-  const weekday = th ? DAY_NAMES_TH[new Date(Date.UTC(y, m - 1, dd)).getUTCDay()] : DAY_NAMES_EN[new Date(Date.UTC(y, m - 1, dd)).getUTCDay()]
+  const weekday = (th ? DAYS_TH : DAYS_EN)[weekdayOf({ year: y, month: m, day: dd })]
   const termName = (t: { zh: string; en: string }) => (th ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en)
   return (
     <section className="detail">

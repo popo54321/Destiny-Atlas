@@ -86,7 +86,7 @@ export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, 
         )}
         {events.length > 0 && (
           <div className="small today-ics" data-no-ask>
-            <button className="btn secondary" onClick={() => downloadIcs(`good-times-${iso}.ics`, toIcs(events, `Good times: ${purpose.en}`))}>
+            <button className="btn secondary" onClick={() => downloadIcs(`good-times-${iso}.ics`, toIcs(events, lang === 'th' ? `ช่วงเวลาดีสำหรับ${purpose.th ?? purpose.en}` : `Good times: ${purpose.en}`))}>
               {pick(
                 {
                   en: `Add today’s ${events.length === 1 ? 'good stretch' : `${events.length} good stretches`} to my calendar`,

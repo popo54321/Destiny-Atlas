@@ -4,7 +4,8 @@ import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
 import HomePage from '../home/HomePage.tsx'
 import GroupPage from './GroupPage.tsx'
-import { GROUPS, groupText } from '../../systems/groups.ts'
+import { lensCultures } from '../../shared/lens/lens.ts'
+import { GROUPS, groupInfo, groupText } from '../../systems/groups.ts'
 import { SYSTEMS, systemText } from '../../systems/systems.ts'
 import SystemsPage from './SystemsPage.tsx'
 import { readTogether } from '../../systems/together.ts'
@@ -109,7 +110,7 @@ describe('shared pages in Thai', () => {
       <HomePage sections={[{ id: 'charts', name: 'ดวงชะตา', note: 'x', links: [] }, { id: 'dreams', name: 'ทำนายฝัน', note: 'x', placeholder: true, links: [] }]} more={[]} onGo={() => {}} />,
     )
     for (const t of ['สวัสดีจ้า', 'ดวงวันนี้', 'อยากดูเรื่องไหนดี', 'เร็วๆ นี้', 'หมวดที่กำลังจะเพิ่ม', 'โปรดใช้วิจารณญาณ']) expect(home).toContain(t)
-    for (const g of GROUPS) expect(home).toContain(`ดูดวงแบบ${groupText(g, 'th').name}`)
+    for (const g of lensCultures('all')) expect(home).toContain(`ดูดวงแบบ${groupText(groupInfo(g), 'th').name}`)
     for (const t of ['Coming later', 'Placeholder', ' readings', 'Hello']) expect(home).not.toContain(t)
     mem.delete('bazi.lang.v1')
   })

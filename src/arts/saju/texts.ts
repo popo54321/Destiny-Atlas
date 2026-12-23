@@ -1,7 +1,8 @@
 // Interpretation texts for the Korean Saju reading. Traditional meanings, plain English.
 import type { Structure } from '../bazi/strength.ts'
 import type { Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
-import type { Shinsal12 } from './sinsal.ts'
+import type { RelationKo } from './relations.ts'
+import type { Shinsal12, ShinsalKo } from './sinsal.ts'
 
 /** The Korean image of each day stem (일간), as Korean teachers describe it. */
 export const ILGAN: Record<Stem, { ko: string; image: string }> = {
@@ -111,7 +112,7 @@ export const SHINSAL12_TEXT: Record<Shinsal12, string> = {
 }
 
 /** Special 신살 meanings. */
-export const SHINSAL_TEXT: Record<string, string> = {
+export const SHINSAL_TEXT: Record<ShinsalKo, string> = {
   천을귀인: 'the greatest of the noble stars: helpers appear in time of need and trouble tends to turn out well',
   문창귀인: 'a scholar star: quick learning, writing and success in exams',
   양인살: 'the blade: courage, drive and a fierce temper; suits medicine, law, the armed forces or other precise, surgical work, and is a reason to drive carefully',
@@ -124,7 +125,7 @@ export const SHINSAL_TEXT: Record<string, string> = {
 }
 
 /** How each relation type reads. */
-export const RELATION_TEXT: Record<string, string> = {
+export const RELATION_TEXT: Record<RelationKo, string> = {
   천간합: 'a bond and attraction between those parts of life; it can also tie you down',
   천간충: 'clashing ideas and choices between those parts of life',
   육합: 'a close, quiet bond; help comes from those people or areas',
@@ -187,4 +188,3 @@ export const ELEMENT_FIELDS: Record<Element, string> = {
 }
 
 export const NUMBER_WORDS: Record<number, string> = { 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven' }
-export const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']

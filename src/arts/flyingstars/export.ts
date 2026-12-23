@@ -2,18 +2,18 @@
 // person's Gua directions, their homes and the daily star with the almanac's verdicts.
 import { localToUtc } from '../../chart/engine/time.ts'
 import { byMonths, cached, type ExportPerson } from '../../export/calendar/context.ts'
-import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
+import { dayLabel } from '../../export/calendar/range.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import { dashList as list } from '../../core/text/index.ts'
 import { isoOf } from '../../core/time/index.ts'
 import { ACTIVITY_EN as FS_ACTIVITY, fsMonth, type Activity, type FsDay } from './calendarDays.ts'
-import { BAD_MANSIONS, BRANCH_ANIMAL, BRANCHES, GOOD_MANSIONS, kuaProfile, monthOverlay, yearOverlay, type Overlay, type Palace } from './flyingstars.ts'
+import { BAD_MANSIONS, BRANCH_ANIMAL, GOOD_MANSIONS, kuaProfile, monthOverlay, yearOverlay, type Overlay, type Palace } from './flyingstars.ts'
 import { homeChart } from './home.ts'
 import { flyingStarsReading, flyingStarsText } from './reading.ts'
 import { MANSION_TEXT, OFFICER_TEXT, PALACE_EN, STAR_FS } from './texts.ts'
+import { BRANCHES } from '../../core/ganzhi/index.ts'
 
-const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 const kuaOf = (p: ExportPerson) => cached(p.chart, 'kua', () => kuaProfile(solarYearMonth(p.chart.utcMillis).year, p.chart.input.gender))
 const ACTS: Activity[] = ['move', 'renovate', 'start']
 const overlayText = (o: Overlay, year: boolean) =>
@@ -65,7 +65,7 @@ export const flyingStarsExport: ArtExport = {
         return `${FS_ACTIVITY[a].split(' ')[0].toLowerCase()} ${x.verdict === 'good' ? 'good' : x.verdict === 'bad' ? 'avoid' : '-'}`
       }
       return [
-        wd(d),
+        dayLabel(d),
         f.ganzhi,
         `${f.star} ${STAR_FS[f.star].zh}`,
         `${f.officer} ${OFFICER_TEXT[f.officer]?.en ?? ''}`.trim(),

@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { almanacFor, enActivity } from '../../core/almanac/almanac.ts'
+import { dayPillar } from '../../core/lunisolar/index.ts'
+import { addDays } from '../../core/time/index.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
-import { findGoodDays } from './rateDay.ts'
+import { rateDay } from './rateDay.ts'
 import { analyseChart } from './analysis.ts'
 import type { SimplePillar } from './pillars.ts'
 
@@ -36,11 +38,16 @@ describe('almanac', () => {
 describe('good day finder', () => {
   const strength = analyseChart(po).strength
   const contract = PURPOSES.find((p) => p.id === 'contract')!
-  const days = findGoodDays({ purpose: contract, from: { year: 2027, month: 1, day: 1 }, days: 60, chart: { pillars: po, strength } })
+  const days = Array.from({ length: 60 }, (_, i) => {
+    const { year, month, day } = addDays({ year: 2027, month: 1, day: 1 }, i)
+    const { stem, branch } = dayPillar(year, month, day)
+    const almanac = almanacFor(year, month, day)
+    return { ...rateDay(almanac, stem, branch, { purpose: contract, chart: { pillars: po, strength } }), almanac }
+  })
 
   it('never recommends a day that clashes the day branch or that the almanac rules out', () => {
     for (const d of days.filter((x) => x.grade !== 'Avoid')) {
-      expect(d.branch).not.toBe('丑') // 丑 clashes 未
+      expect(d.facts.pillar[1]).not.toBe('丑') // 丑 clashes 未
       expect(contract.terms.some((t) => d.almanac.ji.includes(t))).toBe(false)
       expect(d.almanac.yi).not.toContain('诸事不宜')
     }
@@ -50,13 +57,13 @@ describe('good day finder', () => {
     const best = [...days].sort((a, b) => b.score - a.score)[0]
     expect(best.grade).toBe('Excellent')
     expect(contract.terms.some((t) => best.almanac.yi.includes(t))).toBe(true)
-    expect(best.personal).toBe('favourable')
+    expect(best.facts.person!.verdict).toBe('favourable')
   })
 
   it('suggests daytime hours that do not clash the chart', () => {
     for (const d of days) for (const h of d.hours) {
-      expect(['辰', '巳', '午', '未', '申', '酉', '戌']).toContain(h.hour.branch)
-      expect(h.hour.branch).not.toBe('丑')
+      expect(['辰', '巳', '午', '未', '申', '酉', '戌']).toContain(h.branch)
+      expect(h.branch).not.toBe('丑')
     }
   })
 })

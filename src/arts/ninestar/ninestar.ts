@@ -6,17 +6,15 @@ import { dateAtOffset, type YMD } from '../../core/time/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { UTC9, type SolarMonth } from '../../core/lunisolar/index.ts'
 import type { DayInfo } from './almanac.ts'
-import { FLIGHT, OPPOSITE, STARS, board, japaneseDayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { CTRL, FLIGHT, GEN, OPPOSITE, SOLAR_MONTH_START, STARS, board, japaneseDayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { BRANCHES, yearPillar, type Branch } from '../../core/ganzhi/index.ts'
 
 export { FLIGHT, PALACE_EN, PALACE_JA, STARS, board, japaneseDayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Palace, type Star } from '../../core/luoshu/index.ts'
-export { CHOKU, MARKS, ROKUYO, dayInfo, nineStarMonth, type Choku, type DayInfo, type Mark, type Rokuyo, type Spell } from './almanac.ts'
+export { ROKUYO, dayInfo, nineStarMonth, type Choku, type DayInfo, type Mark, type Rokuyo, type Spell } from './almanac.ts'
 export type { YMD } from '../../core/time/index.ts'
 
-const BRANCHES = '子丑寅卯辰巳午未申酉戌亥'
 const BRANCH_PALACE: Palace[] = ['N', 'NE', 'NE', 'E', 'SE', 'SE', 'S', 'SW', 'SW', 'W', 'NW', 'NW']
 
-const GEN: Record<Element, Element> = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' }
-const CTRL: Record<Element, Element> = { water: 'fire', fire: 'metal', metal: 'wood', wood: 'earth', earth: 'water' }
 export type Relation = 'same' | 'supports-you' | 'you-support' | 'you-control' | 'controls-you'
 export function relation(you: Star, other: Star): Relation {
   const a = STARS[you].element
@@ -42,7 +40,7 @@ export interface DirectionInfo {
  * yakumoin.info/kyusei/direction_year/id/6/3). A direction with any bad mark is never good, however
  * well its star suits the person; the marks only some teachers count make it `mild`.
  */
-function directions(b: Board, honmei: Star, getsumei: Star | null, branch: string, breakLabel: string): DirectionInfo[] {
+function directions(b: Board, honmei: Star, getsumei: Star | null, branch: Branch, breakLabel: string): DirectionInfo[] {
   const five = FLIGHT.find((p) => b[p] === 5)!
   const mine = FLIGHT.find((p) => b[p] === honmei)!
   const inner = getsumei && getsumei !== honmei ? palaceOf(b, getsumei) : null
@@ -82,7 +80,6 @@ export interface NineStarChart {
   solarYear: number
   birthBoard: Board
   monthBoard: Board
-  gender: string
 }
 
 export function nineStarChart(base: ChartResult): NineStarChart {
@@ -100,14 +97,15 @@ export function nineStarChart(base: ChartResult): NineStarChart {
     solarYear: sy.year,
     birthBoard: board(honmei),
     monthBoard: mb,
-    gender: base.input.gender,
   }
 }
 
-const yearBranch = (solarYear: number) => BRANCHES[(((solarYear - 4) % 12) + 12) % 12]
 const monthBranchOf = (solarMonth: number) => BRANCHES[(solarMonth + 1) % 12]
-/** Solar month 1 (寅) starts at 立春 in early February, so month m starts in Gregorian month m + 1. */
-export const SOLAR_MONTH_START = ['4 Feb', '6 Mar', '5 Apr', '5 May', '6 Jun', '7 Jul', '7 Aug', '8 Sep', '8 Oct', '7 Nov', '7 Dec', '6 Jan']
+/** About when a solar month starts: month 1 (寅) in early February, month 12 in the January after. */
+export function monthStartOf(solarYear: number, solarMonth: number): YMD {
+  const [day, month] = SOLAR_MONTH_START[solarMonth - 1]
+  return { year: solarMonth === 12 ? solarYear + 1 : solarYear, month, day }
+}
 
 /**
  * The solar year and month whose boards rule a calendar day in Japan: the whole day a solar term
@@ -125,7 +123,7 @@ export interface Period {
   solarMonth?: number
   center: Star
   board: Board
-  branch: string
+  branch: Branch
   mine: Palace
   dirs: DirectionInfo[]
 }
@@ -133,7 +131,7 @@ export interface Period {
 export function yearPeriod(c: NineStarChart, solarYear: number): Period {
   const center = yearStar(solarYear)
   const b = board(center)
-  const branch = yearBranch(solarYear)
+  const branch = yearPillar(solarYear).branch
   return { solarYear, center, board: b, branch, mine: palaceOf(b, c.honmei), dirs: directions(b, c.honmei, c.getsumei, branch, '歳破') }
 }
 
@@ -180,5 +178,5 @@ export function nextCycleYear(c: NineStarChart, solarYear: number, kind: CycleKi
 }
 
 export function dayDirections(c: NineStarChart, info: DayInfo): DirectionInfo[] {
-  return directions(board(info.star), c.honmei, c.getsumei, info.ganzhi[1], '日破')
+  return directions(board(info.star), c.honmei, c.getsumei, info.ganzhi[1] as Branch, '日破')
 }

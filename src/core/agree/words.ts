@@ -1,5 +1,6 @@
 // The English words of how the arts are combined. The Thai is in words.th.ts.
 import { andList as list } from '../text/list.ts'
+import { sidesTaken } from './engine.ts'
 import { CUT, SOLO_CUT } from './types.ts'
 import type { AgreeWords } from './words.types.ts'
 import { TH } from './words.th.ts'
@@ -16,7 +17,12 @@ const EN: AgreeWords = {
   match: { overall: 'Overall', talking: 'Talking', money: 'Money', family: 'Family', passion: 'Passion' },
   tradition: { chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', thaiIndian: 'Thai and Indian', western: 'Western', burmese: 'Burmese', tibetan: 'Tibetan', javabali: 'Java and Bali' },
   traditionNative: { chinese: '中華', japanese: '日本', korean: '한국', thaiIndian: 'ไทย · भारत', western: 'Western', burmese: 'မြန်မာ', tibetan: 'བོད', javabali: 'weton · dewasa' },
-  agreeCount: (agree, total) => (total === 1 ? 'Only one tradition reads this.' : `${agree} of ${total} traditions agree.`),
+  agreeCount: (r) => {
+    const total = r.traditions.length
+    if (total === 1) return 'Only one tradition reads this.'
+    const says = { good: 'good', mixed: 'neither', avoid: 'no' }
+    return `${sidesTaken(r).map(({ side, n }, i) => `${n}${i ? '' : ` of ${total} traditions`} ${n === 1 ? 'says' : 'say'} ${says[side]}`).join(', ')}.`
+  },
   forPurpose: (v, p) =>
     ({
       veryGood: `Very good for ${lower(p)}.`,

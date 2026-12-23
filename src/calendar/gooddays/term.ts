@@ -4,6 +4,8 @@
 // words and puts the term in small grey type. A string with no mark is shown as it is, so the
 // ordinary word sets (calendar files, Export, Today) pass through untouched.
 
+import type { Branch } from '../../core/ganzhi/index.ts'
+
 /** The mark between the plain words and the term (U+2063, an invisible separator). */
 export const TERM = '\u2063'
 
@@ -56,3 +58,6 @@ export function pt(strings: TemplateStringsArray, ...vals: (string | number)[]):
   })
   return withTerm(text, ...terms)
 }
+
+/** The 子 hour's two halves, in words; nothing for another hour. The Thai one is in hours.th.ts. */
+export const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? `, ${late}` : branch === '子' ? ', early part' : '')

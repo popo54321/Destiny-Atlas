@@ -5,7 +5,6 @@ import type { PalaceName } from './chart.ts'
 import type { Hua } from './stars.ts'
 
 export interface ZiweiMatchWords {
-  palaceGloss: (p: PalaceName) => string
   hua: Record<'祿' | '權' | '科' | '忌', string>
   where: (me: string, p: PalaceName) => string
   fly: (other: string, stem: string, star: string, hua: string, huaWord: string, where: string) => string
@@ -26,7 +25,6 @@ export interface ZiweiMatchPlainWords {
 }
 
 export const ZIWEI_MATCH_EN: ZiweiMatchWords = {
-  palaceGloss: (p) => PALACE_TEXT[p].en.toLowerCase(),
   hua: { 祿: 'blessing and money', 權: 'power', 科: 'reputation', 忌: 'trouble and worry' },
   where: (me, p) => `${me}'s ${p} palace (${PALACE_TEXT[p].en.toLowerCase()})`,
   fly: (o, stem, star, hua, word, where) => `${o}'s birth-year stem ${stem} turns ${star} into 化${hua} (${word}) in ${where}.`,

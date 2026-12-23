@@ -9,14 +9,14 @@ import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import { analyseChart } from './analysis.ts'
 import { meetPillar, type Verdict } from './flow.ts'
 import { stretchNow } from './luckNow.ts'
-import type { SimplePillar } from './pillars.ts'
+import { simplePillars, type SimplePillar } from './pillars.ts'
+import { hhmm } from '../../core/time/index.ts'
 
 /** From how many of the twelve hours the first helping element counts as settled. */
-export const SETTLED = 9
+const SETTLED = 9
 /** How near a 節 a birth has to be, in minutes, for the other month to be shown. */
-export const NEAR_TERM = 60
+const NEAR_TERM = 60
 
-const simple = (c: ChartResult): SimplePillar[] => c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
 const gz = (ps: SimplePillar[], k: SimplePillar['key']) => ps.filter((p) => p.key === k).map((p) => p.stem + p.branch).join('')
 
 // ---------- No birth time ----------
@@ -31,7 +31,7 @@ export interface HourGroup {
 }
 
 /** The date holds the start of a Chinese month (and perhaps a year): before `at`, one; from then on, the other. */
-export interface PillarChange {
+interface PillarChange {
   /** hh:mm on the clock of the birth place. */
   at: string
   month: [string, string]
@@ -53,18 +53,18 @@ export const HOUR_SPANS = Array.from({ length: 12 }, (_, i) => ({ time: { hour: 
 const atTime = (c: ChartResult, hour: number, minute: number) => computeChart({ ...c.input, ...BIRTH_TIME, time: { hour, minute } })
 
 function pillarChange(c: ChartResult): PillarChange | null {
-  const [first, last] = [atTime(c, 0, 0), atTime(c, 23, 59)].map(simple)
+  const [first, last] = [atTime(c, 0, 0), atTime(c, 23, 59)].map(simplePillars)
   if (gz(first, 'month') === gz(last, 'month')) return null
   let [lo, hi] = [0, 1439]
   while (hi - lo > 1) {
     const mid = (lo + hi) >> 1
-    if (gz(simple(atTime(c, Math.floor(mid / 60), mid % 60)), 'month') === gz(first, 'month')) lo = mid
+    if (gz(simplePillars(atTime(c, Math.floor(mid / 60), mid % 60)), 'month') === gz(first, 'month')) lo = mid
     else hi = mid
   }
   const animal = (ps: SimplePillar[]) => ps.find((p) => p.key === 'year')!.branch
   return {
     // The minute the 節 falls in.
-    at: `${String(Math.floor(lo / 60)).padStart(2, '0')}:${String(lo % 60).padStart(2, '0')}`,
+    at: hhmm(lo),
     month: [gz(first, 'month'), gz(last, 'month')],
     year: animal(first) === animal(last) ? null : [animal(first), animal(last)],
   }
@@ -142,7 +142,7 @@ function moved(c: ChartResult, by: number): ChartResult {
 export function baziBorders(c: ChartResult, today: Date): BaziBorder[] {
   if (!c.input.time) return []
   const out: BaziBorder[] = []
-  const mine = simple(c)
+  const mine = simplePillars(c)
   const add = (kind: BaziBorder['kind'], pillars: SimplePillar[], luck: ChartResult['luck'], otherFirst: boolean, more: Partial<BaziBorder> = {}) => {
     const own = sideOf(mine, c, c.luck, true, today)
     const other = sideOf(pillars, c, luck, false, today)
@@ -154,25 +154,25 @@ export function baziBorders(c: ChartResult, today: Date): BaziBorder[] {
     const other = h.why === 'sun' ? computeChart({ ...c.input, useTrueSolarTime: false }) : moved(c, h.earlier ? -h.minutes - 1 : h.minutes)
     const slots = [slotHours(slotOf(h.counted)), slotHours(slotOf(h.other))]
     if (h.earlier) slots.reverse()
-    add('hour', simple(other), other.luck, h.earlier, { hour: { ...h, slots: slots as [[number, number], [number, number]] } })
+    add('hour', simplePillars(other), other.luck, h.earlier, { hour: { ...h, slots: slots as [[number, number], [number, number]] } })
   }
 
   if (isLateNight(c.usedLocalTime)) {
     const other = computeChart({ ...c.input, ziHourRule: 'same-day' })
-    add('night', simple(other), other.luck, true)
+    add('night', simplePillars(other), other.luck, true)
   }
 
   for (const step of [-1, 1]) {
     const far = moved(c, step * NEAR_TERM)
-    if (gz(simple(far), 'month') === gz(mine, 'month')) continue
+    if (gz(simplePillars(far), 'month') === gz(mine, 'month')) continue
     let [near, over] = [0, NEAR_TERM]
     while (over - near > 1) {
       const mid = (near + over) >> 1
-      if (gz(simple(moved(c, step * mid)), 'month') === gz(mine, 'month')) near = mid
+      if (gz(simplePillars(moved(c, step * mid)), 'month') === gz(mine, 'month')) near = mid
       else over = mid
     }
     // The other month and year with this birth's own day and hour: only the 節 is in question here.
-    const there = simple(far)
+    const there = simplePillars(far)
     const pillars = mine.map((p) => (p.key === 'month' || p.key === 'year' ? there.find((x) => x.key === p.key)! : p))
     const animal = (ps: SimplePillar[]) => ps.find((p) => p.key === 'year')!.branch
     const animals: [Branch, Branch] | null = animal(there) === animal(mine) ? null : step < 0 ? [animal(there), animal(mine)] : [animal(mine), animal(there)]

@@ -2,16 +2,17 @@
 // the next twelve years, each with the signs that speak for a subject. The signs are from the books
 // (三命通會, 淵海子平, 子平真詮); counting them one by one is the app's own setting. The year's own mark
 // (flow.ts) stands beside them, so a year that needs care is never called a strong one. Facts only.
-import { CONTROLS, GENERATES, SIX_CLASH, SIX_COMBINE, findFrames, pairKey, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { CONTROLS, GENERATES, SIX_COMBINE, findFrames, pairKey, clashes, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
-import type { YMD } from '../../core/time/index.ts'
+import { isAdult } from '../../core/time/age.ts'
+import { todayYmd } from '../../core/time/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { meetYear, stretchOfYear, type FlowAssessment, type Verdict } from './flow.ts'
-import type { SimplePillar } from './pillars.ts'
+import { simplePillars, type SimplePillar } from './pillars.ts'
 import { starBranches } from './stars.ts'
 import { STRUCTURE_OF, controllerOf, generatorOf, type Structure } from './strength.ts'
 
-export const WHEN_SUBJECTS = ['love', 'money', 'work', 'study', 'move'] as const
+const WHEN_SUBJECTS = ['love', 'money', 'work', 'study', 'move'] as const
 export type WhenSubject = (typeof WHEN_SUBJECTS)[number]
 
 /** Why a year speaks for a subject. The words for each are in whenWords.ts. */
@@ -44,13 +45,7 @@ const RANK_STRONG = 20
 const NEARLY_OVER = 90
 const DAY = 86_400_000
 
-const pillarsOf = (c: ChartResult): SimplePillar[] => c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
 const isFemale = (c: ChartResult) => c.input.gender === 'female'
-
-/** Someone's age on a date. */
-export const ageOn = (born: YMD, on: YMD): number => on.year - born.year - (on.month < born.month || (on.month === born.month && on.day < born.day) ? 1 : 0)
-/** Love, money, work and moving house are read for people of 18 and over only. */
-export const isAdult = (c: ChartResult, today: Date): boolean => ageOn(c.input.date, { year: today.getFullYear(), month: today.getMonth() + 1, day: today.getDate() }) >= 18
 
 /** The first year to plan by: the running Chinese year, or the next when this one is nearly over. */
 export function firstYear(today: Date): number {
@@ -99,7 +94,7 @@ function signsOf(c: ChartResult, pillars: SimplePillar[], f: FlowAssessment, yea
       break
     case 'move':
       say('travel', has('驛馬'))
-      say('shift', f.verdict !== 'challenging' && [month, day].some((p) => SIX_CLASH.has(pairKey(p.branch, f.branch))))
+      say('shift', f.verdict !== 'challenging' && [month, day].some((p) => clashes(p.branch, f.branch)))
   }
   return out
 }
@@ -122,12 +117,12 @@ export interface When {
 
 /** The twelve years from `from`, each inside its ten-year stretch. */
 export const yearsAhead = (c: ChartResult, from: number): { year: number; f: FlowAssessment }[] => {
-  const pillars = pillarsOf(c)
+  const pillars = simplePillars(c)
   return Array.from({ length: YEARS }, (_, i) => ({ year: from + i, f: meetYear(from + i, pillars, c.analysis.help, c.luck.pillars) }))
 }
 
 export function whenOf(c: ChartResult, s: WhenSubject, years: ReturnType<typeof yearsAhead>): When {
-  const pillars = pillarsOf(c)
+  const pillars = simplePillars(c)
   const all: WhenYear[] = []
   for (const { year, f } of years) {
     const signs = signsOf(c, pillars, f, year, s)
@@ -141,6 +136,7 @@ export function whenOf(c: ChartResult, s: WhenSubject, years: ReturnType<typeof 
 /** Every subject the person is old enough for. */
 export function whenAll(c: ChartResult, today: Date): When[] {
   const years = yearsAhead(c, firstYear(today))
-  return WHEN_SUBJECTS.filter((s) => s === 'study' || isAdult(c, today)).map((s) => whenOf(c, s, years)).filter((w) => w.show.length)
+  const adult = isAdult(c.input.date, todayYmd(today))
+  return WHEN_SUBJECTS.filter((s) => adult || s === 'study').map((s) => whenOf(c, s, years)).filter((w) => w.show.length)
 }
 

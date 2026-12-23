@@ -11,7 +11,7 @@ import { starHits, periodEnd, type Hit } from './hits.ts'
 import { CYCLE_KIND, boardsOn, relation, yearPeriod, type CycleKind, type NineStarChart, type Palace, type Period } from './ninestar.ts'
 
 /** The next year is told as well once it is this many days away or less. */
-export const NEXT_YEAR_LEAD = 60
+const NEXT_YEAR_LEAD = 60
 
 export interface CoupleYear {
   /** The first day, for a year still to come; the last day otherwise. */

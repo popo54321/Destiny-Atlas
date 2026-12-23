@@ -15,9 +15,9 @@ import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { useTold } from '../../sections/festivals/useTold.ts'
 import { useLens } from '../../shared/lens/lens.ts'
-import { officerTone } from '../../calendar/plainDay.ts'
-import { bestDays, monthPlan, type PlanDay } from '../../planner/month.ts'
-import { BestDays, HowItWorks, type HeadOf } from '../../planner/MonthGrid.tsx'
+import { monthPlan, type PlanDay } from '../../planner/month.ts'
+import { HowItWorks, type HeadOf } from '../../planner/MonthGrid.tsx'
+import { themeOf } from '../../planner/theme.ts'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { shiftMonth as shift, thisMonth, todayIso } from '../../core/time/index.ts'
 import { gridKey, tradMonth, type TradDay } from '../../calendar/month/dates.ts'
@@ -35,6 +35,7 @@ import { currentLayout, useLayout } from '../../app/layout.ts'
 import { openPanels } from '../../app/back.ts'
 import './month.css'
 import { yearIn } from '../../i18n/years.ts'
+import { monthYear } from '../../i18n/dates.ts'
 
 export interface PlainMonthProps {
   /** Each day's result for the dots: undefined while it is still being worked out. */
@@ -78,7 +79,6 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const followed = useFollowed()
   const { festivals } = useTold()
   const plan = useMemo(() => (views && chinese ? monthPlan(ym.year, ym.month, views) : []), [views, chinese, ym.year, ym.month])
-  const best = useMemo(() => bestDays(plan, (o) => officerTone(o) !== 'bad'), [plan])
   const trad = useMemo(() => tradMonth(culture, ym.year, ym.month, lang), [culture, ym.year, ym.month, lang])
   const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, [...cultures, ...followed]), festivals), [culture, cultures, followed, festivals, ym.year, ym.month])
   const key = gridKey(culture, trad, lang)
@@ -90,11 +90,16 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const lead = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
   const today = todayIso()
   const heads = isos.map((iso) => head?.(iso))
-  const goodDays = isos.filter((_, k) => dotOf(heads[k]) === 'good').slice(0, 5)
+  /** The month's best days: the strongest of the green dots above them, so the two can never disagree (J110). */
+  const goodDays = isos
+    .flatMap((iso, k) => (dotOf(heads[k]) === 'good' ? [{ iso, plan: plan[k], score: heads[k]!.score }] : []))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5)
+    .sort((a, b) => a.iso.localeCompare(b.iso))
   const allIn = heads.every((h) => h !== undefined)
   /** The arts read name the days and mark none (ArtDay.noView), so there are no dots to explain. */
   const silent = allIn && heads.every((h) => h?.verdict === null)
-  const dotSource = dotArts.length > 1 ? dw.dotsAll : dotArts.length ? dw.dotsFrom(tr(ART_BASE[dotArts[0]].names.short, lang)) : ''
+  const dotSource = dotArts.length > 1 ? dw.dotsAll : dotArts.length ? dw.dotsFrom(tr(ART_BASE[dotArts[0]].names.short, lang), !!who) : ''
   /** Each day in words: for its button's name, and for "Ask AI" in place of the grid. */
   const said = isos.map((iso, k) => saidOf({ iso, trad: trad[k], fests: fests.get(iso) ?? [], dot: dotOf(heads[k]), plan: plan[k], today: iso === today, lang }))
   const shown = open && open.startsWith(isos[0].slice(0, 8)) ? open : null
@@ -126,9 +131,10 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
     e.preventDefault()
     closeBeside()
   }
+  const title = who ? w.title(w.months[ym.month - 1], ym.year) : monthYear(ym.year, ym.month, lang)
   const month = (
     <>
-      <h3>{w.title(w.months[ym.month - 1], ym.year)}</h3>
+      <h3>{title}</h3>
       <p className="small muted" data-no-ask>{beside ? dw.monthIntroWide(forWhom, mw.smallDate[culture]) : dw.monthIntro(forWhom, mw.smallDate[culture])}</p>
       {/* With no birth details the dates, festivals and general day dots still show (ROADMAP J22). */}
       {!who && (
@@ -192,7 +198,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         ))}
       </div>
       {!silent && <p className="small muted mg-legend">
-        <span data-no-ask>{dw.legend} {dotArts.length > 1 && `${dw.legendSplit} `}</span>{dotSource}
+        <span data-no-ask>{dw.legend(!!who)} {dotArts.length > 1 && `${dw.legendSplit} `}</span>{dotSource}
         {chinese && views && <span data-no-ask> {dw.legendClash}</span>}
       </p>}
       {key && (
@@ -215,30 +221,27 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           }}
         />
       )}
-      {chinese && views ? (
-        <BestDays days={best} lang={lang} monthName={w.months[ym.month - 1]} />
-      ) : (
-        allIn && !silent && (
-          <section className="plan-best">
-            <h4>{w.best}</h4>
-            {goodDays.length ? (
-              <ul>
-                {goodDays.map((iso) => (
-                  <li key={iso}>
-                    <button className="mg-link" data-ask-keep onClick={() => setOpen(iso)}>
-                      {w.weekdays[new Date(`${iso}T00:00:00Z`).getUTCDay()]} {dayMonth(iso, lang)}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="small muted">{dw.noGood}</p>
-            )}
-          </section>
-        )
+      {allIn && !silent && (
+        <section className="plan-best">
+          <h4>{w.best}</h4>
+          {goodDays.length ? (
+            <ul>
+              {goodDays.map(({ iso, plan: p }) => (
+                <li key={iso}>
+                  <button className="mg-link" data-ask-keep onClick={() => setOpen(iso)}>
+                    {w.weekdays[new Date(`${iso}T00:00:00Z`).getUTCDay()]} {dayMonth(iso, lang)}
+                  </button>
+                  {p && <span className="small"> {themeOf(p, lang)}{clashes(p) && ` · ${dw.clashMark}`}</span>}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="small muted">{dw.noGood(!!who)}</p>
+          )}
+        </section>
       )}
       {chinese && views && <HowItWorks lang={lang} />}
-      <AskAi title={w.title(w.months[ym.month - 1], ym.year)} />
+      <AskAi title={title} />
     </>
   )
   if (beside)

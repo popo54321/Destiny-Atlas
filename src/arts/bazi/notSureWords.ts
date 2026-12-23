@@ -2,9 +2,8 @@
 import type { NotSureWords } from './notSureWords.types.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { NOT_SURE_TH } from './notSureWords.th.ts'
+import { andList as list } from '../../core/text/index.ts'
 
-
-const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`)
 const minutesOf = (n: number) => `${n} ${n === 1 ? 'minute' : 'minutes'}`
 
 export const NOT_SURE_EN: NotSureWords = {

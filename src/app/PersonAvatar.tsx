@@ -8,6 +8,7 @@ import { personLabel, setActive } from '../people/people.ts'
 import { useActivePerson } from '../people/usePerson.ts'
 import { PEOPLE_WORDS } from '../people/words.ts'
 import { CowFace } from '../mascot/Cow.tsx'
+import { useModal } from '../shared/sheet/useModal.ts'
 import { useBackCloses } from './back.ts'
 import { initialOf } from './initial.ts'
 import { APP_WORDS } from './words.ts'
@@ -18,15 +19,13 @@ export default function PersonAvatar({ onEdit, withName = false }: { onEdit: () 
   const pw = pick(PEOPLE_WORDS, lang)
   const { people, person } = useActivePerson()
   const [open, setOpen] = useState(false)
-  const button = useRef<HTMLButtonElement>(null)
   const index = people.people.findIndex((p) => p.id === person.id)
   const name = personLabel(person, Math.max(0, index), lang)
   const initial = initialOf(person.form.name)
-  const close = () => {
-    setOpen(false)
-    button.current?.focus()
-  }
+  const close = () => setOpen(false)
   useBackCloses(open, close)
+  const panel = useRef<HTMLDivElement>(null)
+  useModal(open, panel)
   useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => {
@@ -37,7 +36,7 @@ export default function PersonAvatar({ onEdit, withName = false }: { onEdit: () 
   }, [open])
   return (
     <div className="avatar-switch">
-      <button ref={button} type="button" className={`avatar-button${withName ? ' with-name' : ''}`} aria-haspopup="dialog" aria-expanded={open} aria-label={w.switchPerson(name)} title={name} onClick={() => setOpen(!open)}>
+      <button type="button" className={`avatar-button${withName ? ' with-name' : ''}`} aria-haspopup="dialog" aria-expanded={open} aria-label={w.switchPerson(name)} title={name} onClick={() => setOpen(!open)}>
         {withName ? (
           <>
             <span className="avatar-circle" aria-hidden="true">
@@ -57,7 +56,7 @@ export default function PersonAvatar({ onEdit, withName = false }: { onEdit: () 
       {open && (
         <>
           <div className="moo-sheet-backdrop" onClick={close} />
-          <div className="moo-sheet card" role="dialog" aria-label={w.whoseReading}>
+          <div ref={panel} className="moo-sheet card" role="dialog" aria-modal="true" tabIndex={-1} aria-label={w.whoseReading}>
             <h3>{w.whoseReading}</h3>
             <div className="avatar-people">
               {people.people.map((p, i) => (

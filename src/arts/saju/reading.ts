@@ -1,16 +1,15 @@
 // Rule-based Korean Saju reading, with Korean terms glossed. The rules live here;
 // every word comes from the word set in words.ts (English) or words.th.ts (Thai).
-import { hhmm } from '../../core/time/index.ts'
+import { hhmm, isoOf } from '../../core/time/index.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
-import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
+import { STRUCTURES, STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
-import { yearGanZhi } from '../bazi/flow.ts'
 import { stretchIndex, stretchNow } from '../bazi/luckNow.ts'
-import { BRANCH_INFO, BRANCHES, STEM_INFO, tenGod, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, STEM_INFO, tenGod, yearPillar, type Branch, type Element, type TenGod } from '../../core/ganzhi/index.ts'
 import { ipchun, lunarDate } from './almanac.ts'
 import { fromDayNumber } from '../../core/lunisolar/index.ts'
-import { BRANCH_TTI, JIJANGGAN, TEN_GOD_KO, STAGE_KO, charKo, elKo, godKo, gzKo } from './korean.ts'
+import { BRANCH_TTI, TEN_GOD_KO, STAGE_KO, charKo, elKo, godKo, gzKo, mainQi } from './korean.ts'
 import { PILLAR_KO, type SajuChart } from './chart.ts'
 import { seun, type SeunYear } from './daeun.ts'
 import { SHINSAL12_HANJA, type ShinsalHit } from './sinsal.ts'
@@ -20,8 +19,6 @@ import { STRONG, windowsOf } from './when.ts'
 import { WHEN_WORDS } from './whenWords.ts'
 import { SAJU_WORDS, type PatternFacts, type Season, type StrengthFacts, type SajuWords, type YearRole, type YearWhy, type YongsinFacts } from './words.ts'
 
-const STRUCTURES: Structure[] = ['Companion', 'Output', 'Wealth', 'Influence', 'Resource']
-const mainQi = (b: Branch): Stem => JIJANGGAN[b][JIJANGGAN[b].length - 1].stem
 /** The saju year (from 입춘 in Korean time) that a moment falls in. */
 export function sajuYearOf(d: Date): number {
   const y = d.getUTCFullYear()
@@ -40,7 +37,7 @@ export function yearEnding(year: number, today: Date): { year: number; month: nu
 /** The birth animal counted from lunar New Year, when that is not the one from 입춘. */
 function everydayAnimal(c: SajuChart, saju: Branch): Branch | null {
   const { year, month, day } = c.base.input.date
-  const b = BRANCHES[(((lunarDate(year, month, day).year - 4) % 12) + 12) % 12]
+  const b = yearPillar(lunarDate(year, month, day).year).branch
   return b === saju ? null : b
 }
 
@@ -426,7 +423,7 @@ function whenSection(c: SajuChart, from: number, today: Date, w: SajuWords, lang
   const k = pick(WHEN_WORDS, lang)
   const { adult, subjects, eitherWay, change } = windowsOf(c, from, today)
   const gz = (y: number) => {
-    const p = yearGanZhi(y)
+    const p = yearPillar(y)
     return gzKo(p.stem, p.branch)
   }
   const making = subjects.find((s) => s.subject === 'output')
@@ -521,7 +518,7 @@ export function nextSamjae(c: SajuChart, from: number): { year: number; kind: st
 export function sajuText(c: SajuChart, name?: string, today: Date = new Date()): string {
   const L: string[] = [`Korean Saju (사주팔자) chart${name ? ` for ${name}` : ''}`]
   const i = c.base.input
-  L.push(`Birth: ${i.date.year}-${String(i.date.month).padStart(2, '0')}-${String(i.date.day).padStart(2, '0')}${i.time ? ` ${String(i.time.hour).padStart(2, '0')}:${String(i.time.minute).padStart(2, '0')}` : ' (time unknown)'} ${i.placeName ?? i.timeZone}, ${c.gender}${c.time ? `, birth time counted the Korean way as ${hhmm(c.time.time.hour * 60 + c.time.time.minute)} (${c.time.minutes} min from the clock)` : ''}`)
+  L.push(`Birth: ${isoOf(i.date)}${i.time ? ` ${hhmm(i.time.hour * 60 + i.time.minute)}` : ' (time unknown)'} ${i.placeName ?? i.timeZone}, ${c.gender}${c.time ? `, birth time counted the Korean way as ${hhmm(c.time.time.hour * 60 + c.time.time.minute)} (${c.time.minutes} min from the clock)` : ''}`)
   for (const p of [...c.pillars].reverse()) {
     L.push(
       `${PILLAR_KO[p.key].ko} ${gzKo(p.stem, p.branch)}: 천간 ${p.stemGod ? TEN_GOD_KO[p.stemGod].ko : '일간'}, 지지 ${TEN_GOD_KO[p.branchGod].ko}; 지장간 ${p.hidden.map((h) => `${h.role} ${charKo(h.stem)} ${h.days}일 ${TEN_GOD_KO[h.god].ko}`).join(', ')}; 12운성 ${STAGE_KO[p.stage].ko} (자좌 ${STAGE_KO[p.selfStage].ko}); 12신살 ${p.byYear} (년지) / ${p.byDay} (일지); 납음 ${p.naYin}`,

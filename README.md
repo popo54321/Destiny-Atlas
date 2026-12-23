@@ -1,6 +1,6 @@
 # Holy Moo
 
-Good fortune from every tradition. Holy Moo (มู as in มูเตลู, with a cow for a mascot) is a web app that reads a person's birth chart in nine traditional arts, grouped by where they come from: Chinese (Bazi, Zi Wei Dou Shu, Feng shui Flying Stars), Japanese (Nine Star Ki), Korean (Saju), Thai, Indian (Vedic) and Western (astrology, numerology). Each tradition has one page where its arts are read together.
+Good fortune from every tradition. Holy Moo (มู as in มูเตลู, with a cow for a mascot) is a web app that reads a person's birth chart in thirteen traditional arts, grouped by where they come from: Chinese (Bazi, Zi Wei Dou Shu, Feng shui Flying Stars), Japanese (Nine Star Ki, Sukuyō), Korean (Saju), Thai, Indian (Vedic), Western (astrology, numerology), Burmese (Mahabote), Tibetan (elements), and Java and Bali. Each tradition has one page where its arts are read together.
 
 Every art has its own calendar and its own light colour theme. A bar at the bottom of the screen leads to Today (the day's good and poor hours), Me (your readings and the year ahead month by month), Calendar (a month grid with each tradition's own dates, and a good-day finder) and Together (compatibility between two people). More holds the other sections and the tools: the Export page writes a person's charts and calendar for a chosen period as one document for Claude to read. On a computer the same places sit in a sidebar. Everything runs in the browser, and the same app installs on Android.
 
@@ -21,7 +21,7 @@ npm run build    # production build
 
 ## Layout
 
-- `src/arts/` – one folder per art (`bazi`, `saju`, `ziwei`, `flyingstars`, `ninestar`, `thai`, `vedic`, `western`, `numerology`), each with its chart, reading and words, calendar, Good days scorer, Year ahead, Compatibility, Export section and article; `registry.ts` lists them, and pages reach an art only through the files at the top of `src/arts/`
+- `src/arts/` – one folder per art (`bazi`, `saju`, `ziwei`, `flyingstars`, `ninestar`, `thai`, `vedic`, `western`, `numerology`, `sukuyo`, `mahabote`, `tibetan`, `javabali`), each with its chart, reading and words, calendar, Good days scorer, Year ahead, Compatibility, Export section and article; `registry.ts` lists them, and pages reach an art only through the files at the top of `src/arts/`
 - `src/core/` – shared building blocks with no art or page code: the Chinese almanac (`almanac/`, also used by the command-line calendar `scripts/calendar.ts`), stems and branches (`ganzhi/`), the Lo Shu board (`luoshu/`), how the arts are combined (`agree/`), dates and time zones, saved settings (`store/`, every storage key) and small text helpers
 - `src/chart/` – the birth details form; maths in `src/chart/engine/`
 - `src/sections/` – the sections registry; one folder per section (`charts`, `charms`, `pray`, `dreams`, `festivals`, `signs`, `names`, `house`) with its data and its tabs

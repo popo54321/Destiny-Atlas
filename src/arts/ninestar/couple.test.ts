@@ -4,7 +4,7 @@ import { board, yearPeriod, type NineStarChart, type Star } from './ninestar.ts'
 import { coupleYears, softened } from './couple.ts'
 import { coupleNow } from './coupleWords.ts'
 
-const who = (honmei: Star, getsumei: Star): NineStarChart => ({ honmei, getsumei, nichimei: 1, keisha: null, solarYear: 1994, birthBoard: board(honmei), monthBoard: board(getsumei), gender: 'male' })
+const who = (honmei: Star, getsumei: Star): NineStarChart => ({ honmei, getsumei, nichimei: 1, keisha: null, solarYear: 1994, birthBoard: board(honmei), monthBoard: board(getsumei) })
 const DEC = { year: 2026, month: 12, day: 22 }
 
 describe('the year for a couple', () => {

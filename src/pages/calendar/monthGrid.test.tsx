@@ -103,14 +103,16 @@ describe('Calendar month grid', () => {
     expect(box.querySelector('.plan-best h4')!.textContent).toBe('วันดีที่สุดของเดือนนี้')
   }, 60000)
 
-  it('keeps J15’s clash marks and best days when Chinese is in the choice', () => {
+  it('keeps J15’s clash marks and best days when Chinese is in the choice', async () => {
     show('en', 'culture:chinese')
     expect(cell(5).querySelector('.mg-clash')).not.toBeNull()
     expect(cell(8).querySelector('.mg-clash')).not.toBeNull()
     expect(cell(7).querySelector('.mg-clash')).toBeNull()
-    expect(box.querySelector('.plan-best')!.textContent).toContain('Fri 4 December')
     expect(box.querySelector('.mg-legend')!.textContent).toContain('The dots come from your Chinese reading')
-  })
+    // The list waits for the dots it is made of, and says what each day is about (J110).
+    for (let k = 0; k < 400 && !box.querySelector('.plan-best'); k++) await act(() => sleep(50))
+    expect(box.querySelector('.plan-best')!.textContent).toContain('Theme of the day: ')
+  }, 60000)
 
   it('opens a day: the date in plain words in each calendar, the festival, and the day’s reading', () => {
     show('en', 'all', true)

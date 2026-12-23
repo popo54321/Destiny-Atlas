@@ -86,7 +86,7 @@ describe('the short way in', () => {
     const p = activePerson()
     expect(getPeople().people).toHaveLength(1)
     expect(p).toMatchObject({ dateOnly: true, form: { date: '1997-02-14', timeUnknown: true, time: '' } })
-    expect(personFor(getPeople(), p).chart!.input.time).toBeNull()
+    expect(personFor(getPeople(), p, 'en').chart!.input.time).toBeNull()
   })
   it('takes no birth date after today', () => {
     draw('home')
@@ -118,7 +118,7 @@ describe('the short way in', () => {
       _resetPeopleCache()
       localStorage.clear()
       startWithDate(date)
-      const views = personFor(getPeople(), activePerson()).view!.views
+      const views = personFor(getPeople(), activePerson(), 'en').view!.views
       expect(views.thaiPlanet).toBe(day)
       for (let i = 0; i < 7; i++) {
         const d = addDays({ year: 2026, month: 12, day: 22 }, i)
@@ -191,7 +191,7 @@ describe('what a date alone rests on', () => {
     updatePerson(id, { ...activePerson().form, name: 'Bee' })
     expect(activePerson().dateOnly).toBe(true)
     const file = exportPeople()
-    expect(exportPerson(personFor(getPeople(), activePerson()), { birth: '', current: '' } as never).person!.dateOnly).toBe(true)
+    expect(exportPerson(personFor(getPeople(), activePerson(), 'en'), { birth: '', current: '' } as never).person!.dateOnly).toBe(true)
     expect(birthLine(activePerson(), 0, 'en')).toContain('not given')
     // A birth time says nothing about the place or the sex (J117).
     updatePerson(id, { ...activePerson().form, time: '09:31', timeUnknown: false })
@@ -224,7 +224,7 @@ describe('what a date alone rests on', () => {
     draw('profile', { people: [{ ...ANN, form: DEFAULT_FORM }] })
     const nobody = () => {
       expect(isUnfilled(activePerson())).toBe(true)
-      expect(personFor(getPeople(), activePerson()).view).toBeNull()
+      expect(personFor(getPeople(), activePerson(), 'en').view).toBeNull()
       expect([...box.querySelectorAll('select'), box.querySelector('.date-field input')!].map((x) => (x as HTMLInputElement).value).join('')).not.toContain('1990')
     }
     nobody()
@@ -294,11 +294,11 @@ describe('what a date alone rests on', () => {
     act(() => tick.click())
     expect(tick.checked).toBe(false)
     expect(box.querySelector('.time-field')!.textContent).toContain('Put in the time')
-    const r = personFor(getPeople(), activePerson())
+    const r = personFor(getPeople(), activePerson(), 'en')
     expect(r.error).toBeUndefined()
     expect(r.chart!.input.time).toBeNull()
     set(box.querySelector<HTMLInputElement>('input[type=time]')!, '09:31')
-    expect(personFor(getPeople(), activePerson()).chart!.input.time).toEqual({ hour: 9, minute: 31 })
+    expect(personFor(getPeople(), activePerson(), 'en').chart!.input.time).toEqual({ hour: 9, minute: 31 })
   })
 })
 

@@ -5,21 +5,20 @@ import { getCalendar, type CalendarDay } from '../../core/almanac/days.ts'
 import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
 import { toExportChart } from '../../chart/engine/toExport.ts'
 import { baziReading } from './reading.ts'
-import { meetMonth, meetPillar, meetYear, yearGanZhi, type FlowAssessment } from './flow.ts'
-import { TEN_GOD_EN, pillarText } from '../../core/ganzhi/index.ts'
+import { meetMonth, meetPillar, meetYear, type FlowAssessment } from './flow.ts'
+import { TEN_GOD_EN, pillarText, yearPillar, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { formatChartForClaude } from './claude/formatForClaude.ts'
 import { byMonths, offsetLabel, type ExportCtx, type ExportPerson } from '../../export/calendar/context.ts'
 import { dashList as list } from '../../core/text/index.ts'
-import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
+import { dayLabel } from '../../export/calendar/range.ts'
 import { isoOf } from '../../core/time/index.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
+import { simplePillars } from './pillars.ts'
 
-const pillarsOf = (p: ExportPerson) => p.chart.pillars.map((x) => ({ key: x.key, stem: x.stem, branch: x.branch }))
-const flow = (p: ExportPerson, stem: string, branch: string): FlowAssessment => meetPillar(stem as never, branch as never, pillarsOf(p), p.chart.analysis.help)
-const flowYear = (p: ExportPerson, year: number) => meetYear(year, pillarsOf(p), p.chart.analysis.help, p.chart.luck.pillars)
-const flowMonth = (p: ExportPerson, stem: string, branch: string, year: number) => meetMonth(stem as never, branch as never, year, pillarsOf(p), p.chart.analysis.help, p.chart.luck.pillars)
+const flow = (p: ExportPerson, stem: Stem, branch: Branch): FlowAssessment => meetPillar(stem, branch, simplePillars(p.chart), p.chart.analysis.help)
+const flowYear = (p: ExportPerson, year: number) => meetYear(year, simplePillars(p.chart), p.chart.analysis.help, p.chart.luck.pillars)
+const flowMonth = (p: ExportPerson, stem: Stem, branch: Branch, year: number) => meetMonth(stem, branch, year, simplePillars(p.chart), p.chart.analysis.help, p.chart.luck.pillars)
 const flowShort = (a: FlowAssessment) => `${a.verdict} (${a.stemTenGod} ${TEN_GOD_EN[a.stemTenGod]} / ${a.branchTenGod} ${TEN_GOD_EN[a.branchTenGod]}${a.relations.length ? `; ${a.relations.map((r) => `${r.zh} ${r.with.join('+')}`).join(', ')}` : ''})`
-const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 const utcHours = (ctx: ExportCtx) => zoneOffsetMinutes(ctx.place.timeZone, Date.UTC(ctx.from.year, ctx.from.month - 1, ctx.from.day, 12)) / 60
 
 /** The Chinese calendar days of the range, for the place's UTC offset (solar-term times). */
@@ -61,7 +60,7 @@ export const baziExport: ArtExport = {
     if (!days.length) return out
     const seenY = new Set<string>()
     // A year pillar's own number: until the Start of Spring it is the year before.
-    const numberOf = (gz: string, iso: string) => (pillarText(yearGanZhi(Number(iso.slice(0, 4)))) === gz ? 0 : -1) + Number(iso.slice(0, 4))
+    const numberOf = (gz: string, iso: string) => (pillarText(yearPillar(Number(iso.slice(0, 4)))) === gz ? 0 : -1) + Number(iso.slice(0, 4))
     const addYear = (y: string, date: string, since: string) => {
       if (seenY.has(y)) return
       seenY.add(y)
@@ -83,14 +82,14 @@ export const baziExport: ArtExport = {
     const terms = (state.terms ??= new Set<string>()) as Set<string>
     return ctx.days.map((d) => {
       const c = cal.get(d.iso)
-      if (!c) return `${wd(d)} | outside the calendar's range`
+      if (!c) return `${dayLabel(d)} | outside the calendar's range`
       const a = almanacFor(d.year, d.month, d.day)
       a.yi.forEach((x) => terms.add(x))
       a.ji.forEach((x) => terms.add(x))
       const month = c.monthChange ? `${pillarText(c.month)}→${pillarText(c.monthChange.month)} ${c.monthChange.at.slice(-5)}` : pillarText(c.month)
       const lucky = a.hours.filter((h) => h.lucky).map((h) => h.branch).join('')
       return [
-        wd(d),
+        dayLabel(d),
         `${pillarText(c.day)} (${c.naYin})`,
         month,
         `${c.lunar.leap ? '闰' : ''}${c.lunar.month}月${c.lunar.day}`,

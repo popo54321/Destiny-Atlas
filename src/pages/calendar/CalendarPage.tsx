@@ -32,6 +32,7 @@ import { PLANNER_WORDS } from '../../planner/words.ts'
 import { CALENDAR_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 import { longDate } from './longDate.ts'
+import { Native } from '../../shared/Native.tsx'
 
 /** The calendars in the registry's order, each with the Calendar tab's own name for it. */
 const ARTS = ORDER.calendar.map((id) => ({ id, ...ART_BASE[id].names.calendar }))
@@ -117,7 +118,7 @@ export default function CalendarPage() {
           <span className="small muted">{pickWords(W, lang).calendarOf}</span>
           {families.map((f) => (
             <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && pick(familyArts(f).filter((a) => lens.has(a) && ARTS.some((x) => x.id === a))[0])}>
-              {tr(f.name, lang)} <span className="small">{f.native}</span>
+              {tr(f.name, lang)} <Native of={f.native} name={tr(f.name, lang)} />
             </button>
           ))}
         </div>
@@ -126,7 +127,7 @@ export default function CalendarPage() {
         <div className="cal-arts">
           {inGroup.map((a) => (
             <button key={a.id} className={`person-chip${art === a.id ? ' active' : ''}`} style={themeStyle(a.id)} onClick={() => pick(a.id)}>
-              {tr(a.name, lang)} <span className="small">{a.native}</span>
+              {tr(a.name, lang)} <Native of={a.native} name={tr(a.name, lang)} />
             </button>
           ))}
         </div>

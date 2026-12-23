@@ -10,7 +10,7 @@
 import { Solar } from 'lunar-typescript'
 import { ruleId, type Purpose } from '../../calendar/purposes.ts'
 import type { Almanac } from '../../core/almanac/almanac.ts'
-import { SIX_CLASH, pairKey, type Branch } from '../../core/ganzhi/index.ts'
+import { clashes } from '../../core/ganzhi/index.ts'
 
 /**
  * What 協紀辨方書 卷10 lets a 月破 day keep ("止不忌祭祀…入學解除沐浴求醫療病掃舍宇…破屋壞垣捕捉畋獵取魚"),
@@ -65,15 +65,15 @@ export interface DayRules {
   mansionGood: boolean
 }
 
-export const isWedding = (p: Purpose) => ['wedding', 'engagement'].includes(ruleId(p))
+const isWedding = (p: Purpose) => ['wedding', 'engagement'].includes(ruleId(p))
 
-export function weddingWarnings(date: string): WeddingWarnings {
+function weddingWarnings(date: string): WeddingWarnings {
   const [y, m, d] = date.split('-').map(Number)
   const l = Solar.fromYmd(y, m, d).getLunar()
   const next = l.next(1).getJieQi()
   const lunarDay = l.getDay()
   return {
-    yearBreak: SIX_CLASH.has(pairKey(l.getDayZhi() as Branch, l.getYearZhiByLiChun() as Branch)),
+    yearBreak: clashes(l.getDayZhi(), l.getYearZhiByLiChun()),
     eve: SPLIT.has(next) ? '四離' : SEVER.has(next) ? '四絕' : null,
     sanNiang: SAN_NIANG.has(lunarDay) ? lunarDay : null,
     home: homeDay(l.getMonthZhi(), l.getDayZhi()),

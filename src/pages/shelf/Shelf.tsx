@@ -6,6 +6,7 @@ import { Cow, type CowPose } from '../../mascot/Cow.tsx'
 import { useWords } from '../../core/text/t.ts'
 import type { Source } from '../../sections/content.types.ts'
 import { SHELF_WORDS } from './words.ts'
+import { useBackCloses } from '../../app/back.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { useLang, tr } from '../../i18n/lang.ts'
 import { mineOption } from '../../shared/lens/lensLabel.ts'
@@ -201,7 +202,7 @@ export function ShelfNotFound({ query, near, tip, offers, onOpen, onReset }: { q
       </p>
       {!near && <p>{tip ?? w.notFoundTip}</p>}
       <h3>{near ? w.closest : w.common}</h3>
-      <div className="shelf-offers">
+      <div className="btn-row shelf-offers">
         {offers.map((o) => (
           <button key={o.id} type="button" className="btn secondary" onClick={() => onOpen(o.id)}>
             {o.label}
@@ -232,8 +233,11 @@ export function ShelfList({ pose, total, shown, onReset, children }: { pose: Cow
   )
 }
 
+/** A word on a card. One that calls something bad, or neither good nor bad, isn't in the green of the rest. */
+export type ShelfTag = string | { label: string; tone: 'bad' | 'even' }
+
 /** One card in a list: a button that opens the entry. */
-export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; sub?: string; text: string; tags: string[]; onOpen: () => void }) {
+export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; sub?: string; text: string; tags: readonly ShelfTag[]; onOpen: () => void }) {
   return (
     <button className="shelf-card card" onClick={onOpen}>
       <strong>{title}</strong>
@@ -241,11 +245,14 @@ export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; s
       <span className="shelf-card-text">{text}</span>
       {tags.length > 0 && (
         <span className="shelf-tags">
-          {tags.map((t) => (
-            <span key={t} className="shelf-tag small">
-              {t}
-            </span>
-          ))}
+          {tags.map((t) => {
+            const { label, tone } = typeof t === 'string' ? { label: t, tone: undefined } : t
+            return (
+              <span key={label} className={`shelf-tag small${tone ? ` ${tone}` : ''}`}>
+                {label}
+              </span>
+            )
+          })}
         </span>
       )}
     </button>
@@ -253,8 +260,10 @@ export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; s
 }
 
 /** The frame of one entry's page: back, the title and the parts. With `origins`, the end of the page has "Always show … customs" for its peoples (J100). With `ask`, "Ask AI" about the entry, which is about nobody in particular. */
-export function ShelfDetail({ title, sub, back, onBack, ask, origins, children }: { title: string; sub?: string; origins?: readonly OriginId[]; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; ask?: boolean; children: ReactNode }) {
+export function ShelfDetail({ title, sub, back, onBack, ask, origins, stacked, children }: { /** The page counts its open screens itself for Back (Dreams). */ stacked?: boolean; title: string; sub?: string; origins?: readonly OriginId[]; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; ask?: boolean; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
+  // Back goes to the list, not to the page before it.
+  useBackCloses(!stacked, onBack)
   return (
     <article className="shelf-detail" data-ask={ask ? '' : undefined}>
       <button className="btn secondary" onClick={onBack}>

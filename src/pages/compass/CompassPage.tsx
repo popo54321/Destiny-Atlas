@@ -83,7 +83,7 @@ function FindCard({ stance, setStance, onUse, win, condo }: { condo: boolean; st
             <p>{w.gives(live.front.dir, live.back.dir)}</p>
             {!c.flat && <p className="compass-warn small" role="status">{w.tilt}</p>}
             {c.calibrate && <p className="compass-warn small" role="status">{w.calibrate}</p>}
-            <p className="compass-actions">
+            <p className="btn-row">
               <button
                 type="button"
                 className="btn"
@@ -106,7 +106,7 @@ function FindCard({ stance, setStance, onUse, win, condo }: { condo: boolean; st
               {status}
             </p>
           )}
-          <p className="compass-actions">
+          <p className="btn-row">
             {c.status !== 'asking' && c.status !== 'waiting' && (
               <button type="button" className={failed ? 'btn secondary' : 'btn'} onClick={c.start}>
                 {c.status === 'idle' ? w.start : w.startAgain}
@@ -140,7 +140,7 @@ function FindCard({ stance, setStance, onUse, win, condo }: { condo: boolean; st
             </select>
           </label>
           <p>{w.typedGives(mountainOf(typedFacing, lang).dir, deg(typedFacing), mountainOf(sittingFrom(typedFacing), lang).dir)}</p>
-          <p className="compass-actions">
+          <p className="btn-row">
             <button type="button" className={failed || c.status === 'idle' ? 'btn' : 'btn secondary'} onClick={() => onUse(roundHalf(typedFacing))}>
               {w.useThis}
             </button>
@@ -206,7 +206,7 @@ function AnswerCard({ a, condo, w, lang, name, onAgain, onSave, saved, go }: { a
           {w.saved(saved)}
         </p>
       )}
-      <p className="compass-actions">
+      <p className="btn-row">
         <button type="button" className="btn secondary" onClick={onAgain}>
           {w.measureAgain}
         </button>

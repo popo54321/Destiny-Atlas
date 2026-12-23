@@ -1,7 +1,7 @@
 // The Korean year around a person (ROADMAP J89, rules 8 and 10 of docs/world-2026/core/korean.md): the
 // three careful years (삼재) with their dates, what a year is to each birth animal, and the two sides of
 // a home left alone in a year (대장군방, 삼살방). Years turn at 입춘.
-import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
+import { BRANCHES, yearPillar, type Branch } from '../../core/ganzhi/index.ts'
 import { fromDayNumber } from '../../core/lunisolar/index.ts'
 import type { YMD } from '../../core/time/index.ts'
 import type { BranchKind } from '../../match/kinds.ts'
@@ -10,7 +10,7 @@ import { ipchun } from './almanac.ts'
 import { samjaeBranches } from './sinsal.ts'
 
 /** The sign of the Saju year that starts in a calendar year. */
-export const yearSign = (year: number): Branch => BRANCHES[(((year - 4) % 12) + 12) % 12]
+export const yearSign = (year: number): Branch => yearPillar(year).branch
 
 export interface CarefulYears {
   from: number

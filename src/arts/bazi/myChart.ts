@@ -1,6 +1,6 @@
 // "My chart": the chart the user marks as their own, shared with the calendar,
 // the good-day finder and the reading. Kept in localStorage.
-import { isBranch, isStem, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { isBranch, isStem } from '../../core/ganzhi/index.ts'
 import { analyseChart, type ChartAnalysis } from './analysis.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
 import { KEYS, createStore, readJson, remove, useStore, writeJson } from '../../core/store/index.ts'
@@ -47,7 +47,7 @@ function myChartPillars(c: MyChart): SimplePillar[] {
     const gz = c.pillars[key]
     if (!gz) continue
     const [s, b] = [...gz]
-    if (isStem(s) && isBranch(b)) out.push({ key, stem: s as Stem, branch: b as Branch })
+    if (isStem(s) && isBranch(b)) out.push({ key, stem: s, branch: b })
   }
   return out
 }

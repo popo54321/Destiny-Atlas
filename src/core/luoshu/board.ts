@@ -27,6 +27,10 @@ export const PALACE_TH: Record<Palace, string> = {
 export const FLIGHT: Palace[] = ['C', 'NW', 'W', 'NE', 'S', 'N', 'SW', 'E', 'SE']
 export const OPPOSITE: Record<Palace, Palace> = { C: 'C', NW: 'SE', SE: 'NW', W: 'E', E: 'W', NE: 'SW', SW: 'NE', S: 'N', N: 'S' }
 
+/** The element each one feeds, and the one it holds down. */
+export const GEN: Record<Element, Element> = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' }
+export const CTRL: Record<Element, Element> = { water: 'fire', fire: 'metal', metal: 'wood', wood: 'earth', earth: 'water' }
+
 /** A number counted round the nine stars (10 is 1, 0 is 9). */
 export const wrap = (n: number): Star => ((((n - 1) % 9) + 9) % 9 + 1) as Star
 

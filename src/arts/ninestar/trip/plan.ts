@@ -8,7 +8,7 @@
 //   four nights and up, or 500 km and up   the year's
 //   moving house                           the year's and the month's, both good; no good direction in
 //                                          a year when your star is in the centre
-import { addDays, type YMD } from '../../../core/time/index.ts'
+import { addDays, ymdNumber, type YMD } from '../../../core/time/index.ts'
 import { boardsOn, dayDirections, dayInfo, monthPeriod, yearPeriod, type DirectionInfo, type NineStarChart } from '../ninestar.ts'
 import { TOO_NEAR_KM, kmBetween, sidesOf, SIDES, type Side, type Spot } from './bearing.ts'
 
@@ -161,10 +161,9 @@ export function goodSides(c: NineStarChart, today: YMD, length: Length): Plan[] 
     return kind === 'good' ? windows[0] : undefined
   }
   const first = (p: Plan) => (level === 'day' ? p.days[0] : best(p)?.from)
-  const at = (d: YMD) => d.year * 10000 + d.month * 100 + d.day
   return SIDES.map((s) => planTrip(ahead, level, [s]))
     .filter(first)
-    .sort((a, b) => at(first(a)!) - at(first(b)!))
+    .sort((a, b) => ymdNumber(first(a)!) - ymdNumber(first(b)!))
 }
 
 /** Up to `max` towns to go to in a direction, the nearest first, none on the line between two directions; a day trip stays under 200 km and a short one under 500. */

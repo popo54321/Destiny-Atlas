@@ -4,7 +4,11 @@ import { TH } from './words.th.ts'
 
 const EN: HomePageWords = {
   hello: (name) => (name ? `Hello, ${name}!` : 'Hello there!'),
-  luckToday: (name) => (name ? `Today’s luck for ${name}` : 'Today’s luck'),
+  luck: {
+    today: (name) => (name ? `Today’s luck for ${name}` : 'Today’s luck'),
+    tomorrow: (name) => (name ? `Tomorrow’s luck for ${name}` : 'Tomorrow’s luck'),
+    week: (name) => (name ? `The next 7 days for ${name}` : 'The next 7 days'),
+  },
   generalReading: 'Below is today’s reading for everyone. It is not worked out from your birth date.',
   seeToday: 'See today’s good times',
   enterBirthDetails: 'Enter birth details',

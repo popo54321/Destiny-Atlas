@@ -4,7 +4,6 @@ import { HUA_TH, PALACE_TH } from './texts.th.ts'
 import type { ZiweiMatchPlainWords, ZiweiMatchWords } from './matchWords.ts'
 
 export const ZIWEI_MATCH_TH: ZiweiMatchWords = {
-  palaceGloss: (p) => PALACE_TH[p].en,
   hua: { 祿: `${HUA_TH.祿.short}และเงินทอง`, 權: HUA_TH.權.short, 科: HUA_TH.科.short, 忌: `${HUA_TH.忌.short}และความกังวล` },
   where: (me, p) => `ตำหนัก${p} (${PALACE_TH[p].en}) ของ ${me}`,
   fly: (o, stem, star, hua, word, where) => `ก้านปีเกิด ${stem} ของ ${o} ทำให้ดาว ${star} เป็น 化${hua} (${word}) ใน${where}`,

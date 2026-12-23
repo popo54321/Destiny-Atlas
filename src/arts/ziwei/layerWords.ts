@@ -1,14 +1,13 @@
 // English words for birth, ten years and year read together, and for the year's own areas (layers.ts).
 // The Thai is in layerWords.th.ts.
-import { kindTerm as kind } from './layers.ts'
+import { kindTerm as kind, type Rating } from './layers.ts'
 import type { PalaceName } from './chart.ts'
-import type { Rating } from './layers.ts'
 import type { LayerWords } from './layerWords.types.ts'
 import { PLAIN_AREA } from './plainTexts.ts'
 import { PALACE_TEXT } from './texts.ts'
+import { lowerFirst } from '../../core/text/index.ts'
 
 const area = (p: PalaceName) => (p === '命宮' ? 'your own plans' : PLAIN_AREA[p].area)
-const lc = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
 const IN: Partial<Record<PalaceName, string>> = { 夫妻: 'In love', 官祿: 'At work', 財帛: 'With money' }
 
 const careDo: Record<PalaceName, string> = {
@@ -44,17 +43,17 @@ export const LAYER_EN: LayerWords = {
       case 'doubleLu':
         return `The same good luck comes twice in ${area(p)}, from the year and from the ten years around it, so put your effort there.`
       case 'doubleJi':
-        return `The same snag comes twice in ${area(p)}, so deal with it early: ${lc(careDo[p])}`
+        return `The same snag comes twice in ${area(p)}, so deal with it early: ${lowerFirst(careDo[p])}`
       case 'jiOnLu':
         return `You are usually lucky with ${area(p)}, but ${ten ? 'in these years' : 'this time'} it may be held up, so leave some slack.`
       case 'jiOnJi':
-        return `An old worry about ${area(p)} comes up again${ten ? ' in these years' : ''}: ${lc(careDo[p])}`
+        return `An old worry about ${area(p)} comes up again${ten ? ' in these years' : ''}: ${lowerFirst(careDo[p])}`
     }
   },
   luHeld: (p) => `Good luck comes twice in ${area(p)}, but something may hold it up, so start early.`,
-  both: (p) => `The year’s luck and its snag are both in ${area(p)}: ${lc(careDo[p])}`,
+  both: (p) => `The year’s luck and its snag are both in ${area(p)}: ${lowerFirst(careDo[p])}`,
   lu: (p) => `The year’s good luck comes through ${area(p)}.`,
-  ji: (p) => `Go carefully with ${area(p)}: ${lc(careDo[p])}`,
+  ji: (p) => `Go carefully with ${area(p)}: ${lowerFirst(careDo[p])}`,
   how: (o) => {
     const say = (r: Rating) => (r === 'good' ? 'good' : 'hard')
     return `Birth, ten years and year read together: the birth chart is ${say(o.birth)}, ${o.ten ? `the ten-year period (大限) is ${say(o.ten)}` : 'there is no ten-year period yet'} and the year (流年) is ${say(o.year)}.${kind(o.term) ? ` The old name for that is ${o.term}.` : ''}`
@@ -84,7 +83,6 @@ export const LAYER_EN: LayerWords = {
   join: (a, b, but) => `${a}, ${but ? 'but' : 'and'} ${b}`,
   twoYears: (p, now, next) => `${IN[p] ?? area(p)}, this year ${now.lead}: ${now.facts}. Next year ${next.lead}: ${next.facts}.`,
 }
-
 
 const MOVING: Record<string, string> = {
   流祿: 'income or a favour', 流羊: 'haste and sharp words', 流陀: 'delay', 流魁: 'help from a senior', 流鉞: 'help from a senior', 流昌: 'study and exams', 流曲: 'study and exams',

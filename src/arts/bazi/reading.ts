@@ -1,20 +1,22 @@
 // Rule-based Bazi reading built from a computed chart. No network, no AI.
 // The rules live here; every word comes from a word set in words.ts.
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { BRANCH_INFO, CONTROLS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, CONTROLS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, yearPillar, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
+import { isAdult } from '../../core/time/age.ts'
+import { todayYmd } from '../../core/time/index.ts'
 import { johuStems } from './climate.ts'
 import type { HelpResult } from './helping.ts'
 import { STRUCTURE_OF, controllerOf, generatorOf, type StrengthResult, type Structure } from './strength.ts'
 import type { ChartAnalysis } from './analysis.ts'
-import type { PillarKey, SimplePillar } from './pillars.ts'
+import { simplePillars, type PillarKey, type SimplePillar } from './pillars.ts'
 import { patternKey } from './pattern.ts'
-import { meetPillar, meetYear, nextGoodYear, yearGanZhi, type FlowAssessment } from './flow.ts'
+import { meetPillar, meetYear, nextGoodYear, type FlowAssessment } from './flow.ts'
 import { stretchNow } from './luckNow.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { peopleOf } from './people.ts'
 import { PEOPLE_WORDS } from './peopleWords.ts'
-import { isAdult, whenAll } from './when.ts'
+import { whenAll } from './when.ts'
 import { WHEN_WORDS } from './whenWords.ts'
 import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type LoveStep, type PatternFacts, type RelFacts, type StrengthFacts, type WayPicked } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
@@ -137,7 +139,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const dm = chart.dayMaster
   const info = w.dayMaster[dm.stem]
   const s = a.help
-  const simple: SimplePillar[] = chart.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
+  const simple: SimplePillar[] = simplePillars(chart)
   const female = chart.input.gender === 'female'
   const sections: ReadingSection[] = []
   const year = today.getFullYear()
@@ -410,7 +412,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const yrs = [running, running + 1, running + 2].map((y, i) => ({
     y,
     turns: turnDay && i < 2 ? ({ kind: i ? 'from' : 'until', day: turnDay } as const) : undefined,
-    ...yearGanZhi(y),
+    ...yearPillar(y),
   }))
   const met = yrs.map((x) => ({ ...x, f: meetYear(x.y, simple, s, chart.luck.pillars) }))
   const nextGood = nextGoodYear(running + 3, simple, s, chart.luck.pillars)
@@ -431,7 +433,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
 
   // When love, money, work, study and a move come up
   const ww = pick(WHEN_WORDS, lang)
-  const adult = isAdult(chart, today)
+  const adult = isAdult(chart.input.date, todayYmd(today))
   const windows = whenAll(chart, today)
   sections.push({
     id: 'when',

@@ -7,13 +7,13 @@ import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { useMemo, useState } from 'react'
 import '../../calendar/calendar.css'
 import './match.css'
-import { personLabel, type Person } from '../../people/people.ts'
+import { isUnfilled, personLabel, type Person } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
 import { personFor, usePersonChart, type PersonView } from '../../people/usePerson.ts'
 import { useNameEntry } from '../../arts/personData.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import CopyText from '../../systems/CopyText.tsx'
-import { tr, useLang, type Lang, getLang, pick } from '../../i18n/lang.ts'
+import { tr, useLang, type Lang, pick } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { compare, countedArts, MATCH_ROWS, matchText, type Match } from '../../match/match.ts'
 import { adviceText, matchAdvice, type Advice } from '../../match/advice.ts'
@@ -39,6 +39,7 @@ import { TwoLives } from './TwoLives.tsx'
 import { matchCard } from './shareCard.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { Native } from '../../shared/Native.tsx'
 
 const PURPOSE_LABEL: Record<Purpose, { en: string; th: string }> = {
   love: { en: W.en.partnerOrMarriage, th: W.th.partnerOrMarriage },
@@ -145,7 +146,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
   return (
     <div className={`card mt-art mt-${m.tone}`} data-ask>
       <h3>
-        {m.name} <span className="muted">{m.native}</span> {!m.noMark && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
+        {m.name} <Native of={m.native} name={m.name} className="muted" /> {!m.noMark && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
         {!m.tie && <span className="mt-score small muted"> {ui.of100(m.score)}</span>}
       </h3>
       <p className="mt-headline">
@@ -324,14 +325,11 @@ function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a:
   const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const first = v.watch[0]
   return (
-    <div className={`card mt-summary mt-${m.tone}`}>
+    <div className={`card mt-summary${one ? ` mt-${m.tone}` : ''}`}>
       <h3>
         {ui.and(a, b)} {one && countedArts(m).some((x) => !x.noMark) && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
       {one && <p>{summaryOf(m, lang)}</p>}
-      {m.arts.flatMap((x) => x.always ?? []).map((line) => (
-        <p key={line} className="small">{line}</p>
-      ))}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
           <div key={x.art} className="mt-bar-row" data-ask-as="line">
@@ -350,6 +348,12 @@ function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a:
         ))}
       </div>
       {m.arts.some((x) => !x.tie) && <p className="small muted">{ui.scoreScale}</p>}
+      {/* An art's standing words, after the results they are about. */}
+      {m.arts.filter((x) => x.always?.length).map((x) => (
+        <p key={x.art} className="small">
+          <b>{x.name}:</b> {x.always!.join(' ')}
+        </p>
+      ))}
       {first && (
         <p className="small mt-first">
           <b>
@@ -390,9 +394,9 @@ function FindDays({ purpose, withId, lang }: { purpose: Purpose; withId: string;
   const ui = pick(W, lang)
   const from = today()
   return (
-    <div className="mt-days" data-no-ask>
+    <div className="btn-row mt-days" data-no-ask>
       {DAYS_FOR[purpose].map((d) => (
-        <a key={d.purpose} className="btn secondary mt-link" href="#gooddays" onClick={() => askGoodDays({ purpose: d.purpose, from, days: d.days, with: withId })}>
+        <a key={d.purpose} className="btn secondary" href="#gooddays" onClick={() => askGoodDays({ purpose: d.purpose, from, days: d.days, with: withId })}>
           {ui[d.label]}
         </a>
       ))}
@@ -435,15 +439,17 @@ export default function MatchPage() {
   const nA = JSON.stringify(namesA)
   const nB = JSON.stringify(namesB)
   // The first person comes from the header; the second is worked out the same way.
-  const whoB = useMemo(() => (pb ? personFor(s, pb) : null), [s, pb])
+  const whoB = useMemo(() => (pb ? personFor(s, pb, lang) : null), [s, pb, lang])
   const result = useMemo(() => {
     const a = toMatchPerson(who.view, JSON.parse(nA))
     const b = toMatchPerson(whoB?.view, JSON.parse(nB))
     if (!a || !b) return null
     const m = compare(a, b, purpose, undefined, lang, own, lens.arts)
-    // The text for an AI chat stays English, whatever the page shows.
-    const en = lang === 'en' ? m : compare(a, b, purpose, undefined, 'en', own, lens.arts)
-    return { a, b, m, en, v: matchAdvice(m, a, b, lang), vEn: matchAdvice(en, a, b, 'en') }
+    // The text for an AI chat stays English, whatever the page shows, down to "Person 1" for someone with no name.
+    const inEnglish = (x: MatchPerson, v: PersonView): MatchPerson => ({ ...x, name: personLabel(v.person, v.index, 'en') })
+    const [aEn, bEn] = [inEnglish(a, who.view!), inEnglish(b, whoB!.view!)]
+    const en = lang === 'en' ? m : compare(aEn, bEn, purpose, undefined, 'en', own, lens.arts)
+    return { a, b, m, v: matchAdvice(m, a, b, lang), textEn: matchText(en, aEn, bEn, adviceText(matchAdvice(en, aEn, bEn, 'en'))) }
   }, [who.view, whoB, purpose, nA, nB, lang, own, lens.arts])
   const one = !!result && (lens.combined || result.m.arts.length === 1)
   // Each topic's advice is given once: in the summary when the arts are read together, otherwise in the first card that raises it.
@@ -459,7 +465,7 @@ export default function MatchPage() {
       </p>
       {people.length < 2 || !pa || !pb ? (
         <>
-          <NeedsDetails text={ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
+          <NeedsDetails text={!pa || isUnfilled(pa) ? ui.addTwoPeople : ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
           {lens.has('thai') && <BirthYearsPicker lang={lang} />}
         </>
       ) : noneHas(lens.arts, 'match') ? (
@@ -471,15 +477,15 @@ export default function MatchPage() {
             title={ui.adjustTitle}
             summary={
               <>
-                <b>{ui.pair(personLabel(pa, people.indexOf(pa), getLang()), personLabel(pb, people.indexOf(pb), getLang()))}</b> · {tr(PURPOSE_LABEL[purpose], lang)}
+                <b>{ui.pair(personLabel(pa, people.indexOf(pa), lang), personLabel(pb, people.indexOf(pb), lang))}</b> · {tr(PURPOSE_LABEL[purpose], lang)}
               </>
             }
           >
             <p className="small">
-              {ui.firstPerson} <b>{personLabel(pa, people.indexOf(pa), getLang())}</b> <span className="muted">{ui.changeAtTheTop}</span>
+              {ui.firstPerson} <b>{personLabel(pa, people.indexOf(pa), lang)}</b> <span className="muted">{ui.changeAtTheTop}</span>
             </p>
             <label>
-              {ui.secondPerson} <PersonSelect value={pb.id} onChange={(b) => update({ b })} lang={getLang()} exclude={pa.id} showDate />
+              {ui.secondPerson} <PersonSelect value={pb.id} onChange={(b) => update({ b })} lang={lang} exclude={pa.id} showDate />
             </label>
             <label>
               {ui.matchFor}
@@ -511,7 +517,7 @@ export default function MatchPage() {
                   {result.m.arts.map((x, k) => (
                     <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} tipAbove={told[k]} people={[pa, pb]} />
                   ))}
-                  <CopyText text={matchText(result.en, result.a, result.b, adviceText(result.vEn))} label={ui.copyTheComparison} />
+                  <CopyText text={result.textEn} label={ui.copyTheComparison} />
                 </Fold>
               </div>
               <details className="small muted mt-how">

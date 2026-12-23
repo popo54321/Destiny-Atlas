@@ -13,7 +13,7 @@ const calm = (s: StarPlacement) => s.brightness === '廟' || s.brightness === '�
 const fallen = (s: StarPlacement) => s.brightness === '陷' || s.brightness === '不'
 
 /** What reaches an area, its own box first. */
-export function reaches(c: ZiweiChart, p: ZiweiPalace): { help: Help[]; snag: Snag[] } {
+function reaches(c: ZiweiChart, p: ZiweiPalace): { help: Help[]; snag: Snag[] } {
   const help: Help[] = []
   const snag: Snag[] = []
   for (const pos of sanFang(p.pos)) {

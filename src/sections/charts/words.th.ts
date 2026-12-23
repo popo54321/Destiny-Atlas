@@ -3,7 +3,7 @@ import type { ChartsSectionWords } from './words.types.ts'
 
 export const TH: ChartsSectionWords = {
   destiny: 'ดวงชะตา',
-  destinyNote: 'ดวงของคุณจาก 9 ศาสตร์ ดวงวันนี้ และฤกษ์ดี',
+  destinyNote: 'วันเกิดบอกอะไรเกี่ยวกับคุณ ดวงวันนี้ และฤกษ์ดี',
   today: 'วันนี้',
   goodAndPoorTimes: 'วันนี้ดีไหม ช่วงไหนดี และใส่สีอะไร',
   readings: 'ดูดวง',

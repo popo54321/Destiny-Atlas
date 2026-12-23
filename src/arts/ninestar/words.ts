@@ -2,17 +2,16 @@
 // reading.ts. English is here; Thai is in words.th.ts with the same shape.
 // The reading code picks one set with pick(NINESTAR_WORDS, lang).
 import type { Lang } from '../../i18n/lang.ts'
-import type { Star } from './ninestar.ts'
-import { PALACE_EN, STARS } from './ninestar.ts'
-import { MONTH_FULL, NUMBER_WORD, PERIOD_PLAIN, homeSpot } from './plainTexts.ts'
+import { PALACE_EN, STARS, type Star } from './ninestar.ts'
+import { NUMBER_WORD, PERIOD_PLAIN, homeSpot } from './plainTexts.ts'
 import { ELEMENT_EN, KEISHA_TEXT, PALACE_THEME, RELATION_TEXT, STAR_TEXT } from './texts.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
 import type { NineStarWords } from './words.types.ts'
+import { MONTHS_EN, SHORT_MONTHS_EN } from '../../i18n/dates.ts'
 
 export type { PeriodDirs, NineStarWords } from './words.types.ts'
 
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 const byStar = <T,>(f: (s: Star) => T) => Object.fromEntries(([1, 2, 3, 4, 5, 6, 7, 8, 9] as Star[]).map((s) => [s, f(s)])) as Record<Star, T>
 
 export const EN: NineStarWords = {
@@ -27,11 +26,8 @@ export const EN: NineStarWords = {
   relation: RELATION_TEXT,
   periodPlain: PERIOD_PLAIN,
   numberWord: NUMBER_WORD,
-  monthStart: (start, year) => {
-    const [dd, mon] = start.split(' ')
-    return `${dd} ${MONTH_FULL[mon]} ${year}`
-  },
-  monthStartShort: (start, year) => `${start} ${year}`,
+  date: (d) => `${d.day} ${MONTHS_EN[d.month - 1]} ${d.year}`,
+  shortDate: (d) => `${d.day} ${SHORT_MONTHS_EN[d.month - 1]} ${d.year}`,
   homeSpot,
   natureBrief: (s) => STAR_TEXT[s].nature.split('.')[0],
   palaceBrief: (p) => PALACE_THEME[p].text.split('.')[0],

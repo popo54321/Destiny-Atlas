@@ -12,9 +12,9 @@ import type { PillarKey } from './pillars.ts'
 import { DAY_MASTER, ELEMENT_LIFE, PATTERN_TEXT, TEN_GOD_THEME, VERDICT_TEXT } from './texts.ts'
 import {
   AREA_PLAIN, AREA_SHORT, ELEMENT_PLAIN, MISSING_HELPS_PLAIN, MISSING_ROLE_PLAIN, PATTERN_COSTS, PATTERN_PLAIN, POLARITY_PLAIN, ROLE_PLAIN, STAR_PLAIN, PALACE_PLAIN, STEM_TIP, VERDICT_PLAIN, WORK_COSTS, WORK_PLAIN,
-  alsoList, cap, flatList, selfNature,
+  alsoList, flatList, selfNature,
 } from './plain.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
 import type { SeasonState, BaziWords, WayPicked, YearTurn } from './words.types.ts'
 
@@ -257,7 +257,7 @@ export const EN: BaziWords = {
     life: PILLAR_LIFE,
     bullet: (o) => {
       const short = TEN_GOD_THEME[o.god].short
-      return `${o.key[0].toUpperCase() + o.key.slice(1)} pillar ${o.stem}${o.branch}, ${PILLAR_LIFE[o.key]}: ${god(o.god)}${o.fromBranch ? ' (from the branch)' : ''}, ${{ supportive: 'good', demanding: 'needs care', neutral: 'neutral' }[o.tone]}. ${short[0].toUpperCase() + short.slice(1)} mark this area.`
+      return `${cap(o.key)} pillar ${o.stem}${o.branch}, ${PILLAR_LIFE[o.key]}: ${god(o.god)}${o.fromBranch ? ' (from the branch)' : ''}, ${{ supportive: 'good', demanding: 'needs care', neutral: 'neutral' }[o.tone]}. ${cap(short)} mark this area.`
     },
     plainSupportive: (areas) => (areas.length ? `The parts of life that help you most: ${list(areas.map((k) => AREA_PLAIN[k]))}.` : 'No part of life is a free ride, but steady effort pays off in each.'),
     plainDemanding: (areas) =>

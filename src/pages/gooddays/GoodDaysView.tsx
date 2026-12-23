@@ -127,7 +127,7 @@ function GoodDays() {
   const people = chart.people
   const [secondId, setSecondId] = useState(ask?.with ?? '')
   const second = secondId && secondId !== chart.person.id ? people.people.find((x) => x.id === secondId) : undefined
-  const whoB = useMemo(() => (second ? personFor(people, second).view : null), [people, second])
+  const whoB = useMemo(() => (second ? personFor(people, second, lang).view : null), [people, second, lang])
   const personB = person && whoB ? whoB.views : null
   const two = useMemo(() => (person && personB ? { a: person, b: personB } : null), [person, personB])
   const names = { a: personLabel(chart.person, people.people.indexOf(chart.person), lang), b: second ? personLabel(second, people.people.indexOf(second), lang) : '' }
@@ -210,7 +210,7 @@ function GoodDays() {
   }
 
   const artChoice = wide ? (
-    <ArtPicker art={art} setArt={setArt} chosenGroup={chosenGroup} arts={arts} all={all} lang={lang} />
+    <ArtPicker art={art} setArt={setArt} chosenGroup={chosenGroup} arts={arts} all={all} inLens={inLens} lang={lang} />
   ) : (
     inLens.length > 1 && (
       <div className="gd-arts" role="group" aria-label={w.artsLabel}>

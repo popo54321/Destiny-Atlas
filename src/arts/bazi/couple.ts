@@ -2,19 +2,21 @@
 // both and the years that ask care of both, when love comes up for both, and the months a bride's family
 // chooses by her birth animal, told as a custom. Words only: nothing here moves the score, and nothing
 // says that two people should part or stay. Days and hours for both are on Good days.
-import { isoOf } from '../../core/time/index.ts'
+import { isAdult } from '../../core/time/age.ts'
+import { isoOf, todayYmd } from '../../core/time/index.ts'
 import type { MatchNow, MatchPerson } from '../../match/types.ts'
 import { brideMonths } from './brideMonths.ts'
 import { COUPLE_WORDS } from './coupleWords.ts'
 import type { CoupleFacts, CoupleYear } from './couple.types.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { starBranches } from './stars.ts'
-import { firstYear, isAdult, whenOf, yearsAhead } from './when.ts'
+import { firstYear, whenOf, yearsAhead } from './when.ts'
 
 const SHOWN = 3
 
 export function coupleFacts(a: MatchPerson, b: MatchPerson, today: Date): CoupleFacts | null {
-  if (!isAdult(a.chart, today) || !isAdult(b.chart, today)) return null
+  const on = todayYmd(today)
+  if (!isAdult(a.chart.input.date, on) || !isAdult(b.chart.input.date, on)) return null
   const from = firstYear(today)
   const [ya, yb] = [yearsAhead(a.chart, from), yearsAhead(b.chart, from)]
   const years = ya.map(({ year, f }, i): CoupleYear => ({ year, a: f.verdict, b: yb[i].f.verdict }))

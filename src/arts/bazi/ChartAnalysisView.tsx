@@ -1,10 +1,10 @@
 import { ELEMENT_CN, type Element } from '../../core/ganzhi/index.ts'
 import { STRUCTURE_ZH } from './strength.ts'
 import type { ChartAnalysis } from './analysis.ts'
-import type { PillarKey } from './pillars.ts'
+import { simplePillars, type PillarKey } from './pillars.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { andList } from '../../core/text/index.ts'
+import { andList, cap } from '../../core/text/index.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { BAZI_WORDS } from './words.ts'
 import { patternKey } from './pattern.ts'
@@ -62,9 +62,9 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
   const areas = (ks: PillarKey[]) => {
     const xs = ks.map((k) => w.areaShort[k])
     const joined = th ? thaiList(xs) : andList(xs)
-    return th ? joined : joined.charAt(0).toUpperCase() + joined.slice(1)
+    return th ? joined : cap(joined)
   }
-  const pf = patternFacts(a, chart.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch })))
+  const pf = patternFacts(a, simplePillars(chart))
   const patternGod = patternKey(a.pattern)
   return (
     <>

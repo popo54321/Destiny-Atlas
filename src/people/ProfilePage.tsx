@@ -94,7 +94,7 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
               </div>
             ))}
           </div>
-          <div className="profile-actions">
+          <div className="btn-row">
             {s.meId === person.id ? (
               <span className="small">{w.thisIsYouMarked}</span>
             ) : (
@@ -108,7 +108,7 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
 
       {/* Files and locks come after the details, so a newcomer meets the birth date first (ROADMAP J76). */}
       <section className="card people-bar">
-        <div className="people-actions small">
+        <div className="btn-row small">
           <button className="btn secondary" onClick={downloadPeople}>{w.downloadAll}</button>
           <button className="btn secondary" onClick={() => fileRef.current?.click()}>{w.loadFromFile}</button>
           <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { onFile(e.target.files?.[0], 'merge'); e.target.value = '' }} />

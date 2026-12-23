@@ -76,7 +76,7 @@ function JapanAges({ born }: { born: Born }) {
       <p>{w.japanCount}</p>
       <p className="small muted">{w.japanTerm}</p>
       <p className="small" data-no-ask>{w.sexLabel}</p>
-      <div className="shelf-switch" role="group" aria-label={w.sexLabel}>
+      <div className="btn-row shelf-switch" role="group" aria-label={w.sexLabel}>
         {(['male', 'female'] as const).map((s) => (
           <button key={s} type="button" className={`person-chip${s === sex ? ' active' : ''}`} aria-pressed={s === sex} onClick={() => setPicked(s)}>
             {w.sex[s]}

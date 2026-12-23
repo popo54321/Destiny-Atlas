@@ -1,5 +1,5 @@
-// Bazi's Read together words in Thai (see togetherWords.ts). The element names and verdicts are
-// also used by the notes in systems/togetherWords.th.ts that compare Bazi with other arts.
+// Bazi's Read together words in Thai (see togetherWords.ts). The element names are also
+// used by the notes in systems/togetherWords.th.ts that compare Bazi with other arts.
 import type { Element } from '../../core/ganzhi/index.ts'
 import { thaiList as list, thaiYear } from '../../i18n/thai.ts'
 import type { Verdict } from './flow.ts'
@@ -11,8 +11,6 @@ export const E: Record<Element, string> = { Wood: 'ไม้', Fire: 'ไฟ', E
 /** Elements in a Thai list: "ไม้ และน้ำ". */
 export const els = (xs: Element[]) => list(xs.map((e) => E[e]))
 const STRENGTH: Record<StrengthLabel, string> = { 'Very strong': 'แข็งมาก', Strong: 'แข็ง', Balanced: 'สมดุล', Weak: 'อ่อน', 'Very weak': 'อ่อนมาก' }
-/** A Bazi verdict in Thai. */
-export const VERDICT: Record<Verdict, string> = { favourable: 'ดี', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
 
 const STRENGTH_PLAIN: Record<StrengthLabel, string> = {
   'Very strong': 'ควรมีเรื่องให้ลงแรงเยอะๆ',

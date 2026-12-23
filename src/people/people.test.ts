@@ -103,6 +103,10 @@ describe('how each art counts a birth', () => {
     expect(thai.text).toContain('born on Friday')
     expect(lines('03:00')[2].text).toContain('born on Thursday')
   })
+  it('has a line for every art, the four later ones too (J110)', () => {
+    const arts = lines('09:31').map((l) => l.arts).join(' ')
+    for (const a of ['Mahabote', 'Tibetan', 'Java and Bali', 'Sukuyō']) expect(arts).toContain(a)
+  })
   it('explains a late-night birth, a missing map position and a missing time', () => {
     expect(lines('23:40')[0].text).toContain('already count the next day')
     expect(lines('23:40')[1].text).toContain('stays on the same day')

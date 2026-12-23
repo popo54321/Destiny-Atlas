@@ -7,7 +7,6 @@ export interface SajuCalendarWords {
   calendarTitle: string
   year: string
   month: string
-  thisMonth: string
   yearRange: (MIN: string | number, MAX: string | number) => string
   lunarDatesAndSolar: string
   daysWhoseBranchClashes: (whose: string | null, x: string | number, dayBranch: string | number) => string

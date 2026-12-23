@@ -5,6 +5,7 @@ import { shortDate } from '../../i18n/dates.ts'
 import type { YMD } from '../../core/time/index.ts'
 import type { Hit } from './hits.ts'
 import { HIT_EN } from './hitWords.ts'
+import { cap } from '../../core/text/index.ts'
 
 export interface NineStarYaWords {
   monthTitle: (p: Palace) => string
@@ -16,8 +17,6 @@ export interface NineStarYaWords {
   /** What lands on your own star that month or year, and when it lifts. */
   hit: (hits: Hit[], end: YMD) => string
 }
-
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 export const NINESTAR_YA_EN: NineStarYaWords = {
   monthTitle: (p) => cap(PERIOD_PLAIN[p].short),

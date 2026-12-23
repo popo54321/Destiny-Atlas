@@ -3,6 +3,7 @@
 // Export) build it with `personFor`, the same steps without React.
 import { useMemo } from 'react'
 import type { ChartResult } from '../chart/engine/chart.ts'
+import { useLang, type Lang } from '../i18n/lang.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
 import type { Place } from '../core/time/index.ts'
 import { activePerson, isUnfilled, personLabel, usePeople, type PeopleState, type Person } from './people.ts'
@@ -13,14 +14,12 @@ export interface PersonView {
   person: Person
   /** Where the person sits in the saved list, for "Person 2" labels. */
   index: number
-  /** `personLabel(person, index)`: the name, or "Person 2". English, so text for an AI chat stays English. */
+  /** `personLabel(person, index, lang)`: the name, or "Person 2" in the language asked for. */
   name: string
   /** The person marked as "me". */
   isMe: boolean
   chart: ChartResult
   birthPlace: Place | null
-  /** "1990-02-01 08:30", or the date alone when the birth time is unknown. */
-  birth: string
   /** Every art's view of the chart (the Good days person), worked out on first use and kept per chart. */
   readonly views: GdPerson
 }
@@ -53,9 +52,9 @@ export function viewsOf(chart: ChartResult, name: string): GdPerson {
 }
 
 /** Builds the result from a chart already worked out for `p`. */
-export function personResult(s: PeopleState, p: Person, result: { chart?: ChartResult; error?: string }): PersonResult {
+export function personResult(s: PeopleState, p: Person, result: { chart?: ChartResult; error?: string }, lang: Lang): PersonResult {
   const index = s.people.indexOf(p)
-  const name = personLabel(p, index)
+  const name = personLabel(p, index, lang)
   const isMe = p.id === s.meId
   const { chart, error } = result
   if (!chart) return { people: s, person: p, index, name, isMe, error, view: null }
@@ -67,7 +66,6 @@ export function personResult(s: PeopleState, p: Person, result: { chart?: ChartR
     isMe,
     chart,
     birthPlace: place && { ...place, ...(p.form.place?.th ? { th: p.form.place.th } : {}) },
-    birth: `${p.form.date}${chart.input.time ? ` ${p.form.time}` : ''}`,
     get views() {
       return viewsOf(chart, name)
     },
@@ -76,12 +74,12 @@ export function personResult(s: PeopleState, p: Person, result: { chart?: ChartR
 }
 
 /** No chart is read from birth details nobody has filled in. */
-const resultFor = (s: PeopleState, p: Person, result: { chart?: ChartResult; error?: string } | null): PersonResult =>
-  result ? personResult(s, p, result) : { ...personResult(s, p, {}), unfilled: true }
+const resultFor = (s: PeopleState, p: Person, result: { chart?: ChartResult; error?: string } | null, lang: Lang): PersonResult =>
+  result ? personResult(s, p, result, lang) : { ...personResult(s, p, {}, lang), unfilled: true }
 
-/** Any saved person with their chart: the second person on Compatibility and Export. */
-export function personFor(s: PeopleState, p: Person): PersonResult {
-  return resultFor(s, p, isUnfilled(p) ? null : chartFor(p.form))
+/** Any saved person with their chart: the second person on Compatibility and Export. `lang` names them when they gave no name. */
+export function personFor(s: PeopleState, p: Person, lang: Lang): PersonResult {
+  return resultFor(s, p, isUnfilled(p) ? null : chartFor(p.form), lang)
 }
 
 /** The person chosen in the header, without working out a chart: for pages that only need the birth details. */
@@ -93,8 +91,9 @@ export function useActivePerson(): { people: PeopleState; person: Person } {
 /** The person chosen in the header, with their chart or the reason there is none. */
 export function usePersonChart(): PersonResult {
   const { people: s, person: p } = useActivePerson()
+  const [lang] = useLang()
   const result = useMemo(() => (isUnfilled(p) ? null : chartFor(p.form)), [p])
-  return useMemo(() => resultFor(s, p, result), [s, p, result])
+  return useMemo(() => resultFor(s, p, result, lang), [s, p, result, lang])
 }
 
 /** The person chosen in the header, or null when their birth details give no chart or are not filled in. */

@@ -1,11 +1,10 @@
 // Korean Saju's 대운 (大運, ten-year luck) and 세운 (歲運, the year's pillar): how each outside
 // pillar meets the chart, judged against the 용신 and 희신 (via arts/bazi/flow.ts), with its 십성,
 // 12운성, 신살, relations and, for a year, 삼재. chart.ts builds the 대운 list with daeunOf.
-import type { ChartResult } from '../../chart/engine/chart.ts'
-import { lifeStage } from '../../chart/engine/chart.ts'
-import type { SimplePillar } from '../bazi/pillars.ts'
-import { assessPillar, yearGanZhi, type Verdict } from '../bazi/flow.ts'
-import { BRANCH_INFO, STEM_INFO, tenGod, type Branch, type Element, type Stem } from '../../core/ganzhi/index.ts'
+import { lifeStage, type ChartResult } from '../../chart/engine/chart.ts'
+import { simplePillars, type SimplePillar } from '../bazi/pillars.ts'
+import { assessPillar, type Verdict } from '../bazi/flow.ts'
+import { BRANCH_INFO, STEM_INFO, tenGod, yearPillar, type Branch, type Element, type Stem } from '../../core/ganzhi/index.ts'
 import type { SajuChart, Yongsin } from './chart.types.ts'
 import { mainQi } from './korean.ts'
 import { flowLinks, flowRelations } from './relations.ts'
@@ -67,7 +66,7 @@ type OutsidePillar = Pick<SeunYear, 'stem' | 'branch' | 'stemGod' | 'branchGod' 
 
 /** One outside pillar against the chart: its 십성, its clashes and combinations, and the verdict by 용신 and 희신. */
 export function pillarMeets(c: SajuChart, stem: Stem, branch: Branch): OutsidePillar {
-  const simple: SimplePillar[] = c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
+  const simple: SimplePillar[] = simplePillars(c)
   const pseudo = { ...c.base.analysis.strength, favourable: [c.yongsin.yongsin, c.yongsin.huisin], unfavourable: [c.yongsin.gisin, c.yongsin.gusin] }
   const a = assessPillar(stem, branch, simple, pseudo)
   return {
@@ -88,7 +87,7 @@ export function seun(c: SajuChart, from: number, count: number): SeunYear[] {
   const dayB = c.pillars.find((p) => p.key === 'day')!.branch
   const out: SeunYear[] = []
   for (let y = from; y < from + count; y++) {
-    const { stem, branch } = yearGanZhi(y)
+    const { stem, branch } = yearPillar(y)
     out.push({
       ...pillarMeets(c, stem, branch),
       year: y,

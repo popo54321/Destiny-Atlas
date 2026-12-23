@@ -33,7 +33,7 @@ export const STRUCTURE_ZH: Record<Structure, string> = {
   Influence: '官殺',
   Resource: '印',
 }
-const STRUCTURES: Structure[] = ['Companion', 'Output', 'Wealth', 'Influence', 'Resource']
+export const STRUCTURES: Structure[] = ['Companion', 'Output', 'Wealth', 'Influence', 'Resource']
 
 export interface Score<K extends string> {
   key: K

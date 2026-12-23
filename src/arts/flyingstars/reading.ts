@@ -4,7 +4,6 @@ import { yearIn } from '../../i18n/dates.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import {
   BAD_MANSIONS,
-  BRANCHES,
   FLIGHT,
   GOOD_MANSIONS,
   isPastFormation,
@@ -29,6 +28,7 @@ import { placedRooms, roomFacts, twoFronts } from './rooms.ts'
 import { ROOM_WORDS } from './roomWords.ts'
 import type { VisitSummary } from './words.types.ts'
 import { FLYINGSTARS_WORDS, deg, type FlyingStarsWords, type GoodFor } from './words.ts'
+import { BRANCHES } from '../../core/ganzhi/index.ts'
 
 const starName = (s: Star) => `${s} ${STAR_FS[s].zh.slice(0, 2)}`
 const uniq = <T,>(xs: T[]) => [...new Set(xs)]

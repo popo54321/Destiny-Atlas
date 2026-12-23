@@ -5,6 +5,7 @@ import { GROUP_THEME, groupThemeStyle, themeStyle } from '../../systems/themes.t
 import type { NoteKind, Together } from '../../systems/together.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { Native } from '../../shared/Native.tsx'
 
 const TAG: Record<NoteKind, { en: string; th: string }> = {
   agree: { en: W.en.agree, th: W.th.agree },
@@ -34,7 +35,7 @@ export default function TogetherCard({ group, together: said, onJump }: { group:
               <button className="link together-jump" data-ask-keep onClick={() => onJump(a.id)}>
                 {a.name}
               </button>{' '}
-              {a.native !== a.name && <span className="native">{a.native}</span>}
+              <Native of={a.native} name={a.name} className="native" />
             </h3>
             <p className="together-headline">{a.headline}</p>
             {a.facts.length > 0 && (

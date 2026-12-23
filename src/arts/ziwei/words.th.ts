@@ -10,14 +10,13 @@ import type { PalaceName } from './chart.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { AREA_TH } from './areaWords.th.ts'
 import { LAYER_TH } from './layerWords.th.ts'
+import { MONTHS_TH } from '../../i18n/dates.ts'
 
 const list = thaiList
-const MONTHS = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
 /** "ตำหนักทรัพย์": a palace by its Thai name alone. */
 const tam = (p: PalaceName) => `ตำหนัก${PALACE_TH[p].en}`
 
 export const TH: ZiweiWords = {
-  list,
   mainStar: MAIN_STAR_TH,
   strengthBrief: STRENGTH_BRIEF_TH,
   pair: PAIR_TH,
@@ -82,7 +81,7 @@ export const TH: ZiweiWords = {
     }
   },
   lunarText: (l) => `ปี ${l.yearStem}${l.yearBranch} ${l.isLeap ? 'เดือนแทรก' : 'เดือน'} ${l.month} วันที่ ${l.day}`,
-  date: (d, m, y) => `${d} ${MONTHS[m - 1]} ${thaiYear(y)}`,
+  date: (d, m, y) => `${d} ${MONTHS_TH[m - 1]} ${thaiYear(y)}`,
   years: (a, b) => `${thaiYear(a)} ถึง ${thaiYear(b)}`,
   schoolNote:
     'ดวงนี้ตั้งตามสำนัก 三合 (ซานเหอ) ที่โปรแกรมสมัยใหม่ส่วนใหญ่ใช้ ปีเริ่มที่ตรุษจีน ถ้าเกิดในเดือนแทรก วันที่ 1 ถึง 15 นับเป็นเดือนนั้น ตั้งแต่วันที่ 16 นับเป็นเดือนถัดไป และก้านฟ้า 庚 ใช้ตาราง 陽武陰同 ที่ใช้กันทั่วไป (บางสำนักให้ 化科 ตกที่ 天府 หรือ 天同 แทน)',

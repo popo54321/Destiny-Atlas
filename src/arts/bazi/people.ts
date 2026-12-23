@@ -4,8 +4,9 @@
 // Nothing here says that anyone is ill, dies, leaves or is missing, and children are never counted.
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { STEM_INFO, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { isAdult } from '../../core/time/age.ts'
+import { todayYmd } from '../../core/time/index.ts'
 import type { PillarKey } from './pillars.ts'
-import { isAdult } from './when.ts'
 
 export const PEOPLE = ['mother', 'father', 'siblings', 'partner', 'children'] as const
 export type PersonKey = (typeof PEOPLE)[number]
@@ -54,7 +55,7 @@ function find(chart: ChartResult, gods: TenGod[], place: PillarKey): ChartPerson
 
 export function peopleOf(chart: ChartResult, today: Date): ChartPerson[] {
   const { help, interactions } = chart.analysis
-  const adult = isAdult(chart, today)
+  const adult = isAdult(chart.input.date, todayYmd(today))
   return PEOPLE.filter((k) => adult || (k !== 'partner' && k !== 'children')).map((key) => {
     const place = PLACE[key]
     const star = starsFor(key, chart.input.gender === 'female').map((g) => find(chart, g, place)).find(Boolean)

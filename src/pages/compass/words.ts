@@ -106,7 +106,7 @@ const EN: CompassWords = {
   howHoldTitle: 'How to hold the phone',
   howHold: [
     'Feng shui reads a house from its front: usually the side with the main door, the street or the most light. In a condo this page uses the balcony or the largest window. Some teachers use the building’s main entrance or the condo’s own door; they don’t all agree. Choose Condo or flat under Adjust.',
-    'Stand just inside the front doorway, looking out. Hold the phone flat in your palm, screen up, like a tray, with its top edge pointing straight out of the door.',
+    'Stand in the front doorway, or a step outside it, looking out. Hold the phone flat in your palm, screen up, like a tray, with its top edge pointing straight out of the door.',
     'Wait a few seconds for the number to settle, then tap Use this direction.',
     'Take two or three readings a step or two apart. If they differ by more than a few degrees, something nearby is pulling the needle (see “When the compass reads wrong”).',
   ],

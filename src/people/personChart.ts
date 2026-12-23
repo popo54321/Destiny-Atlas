@@ -64,6 +64,7 @@ export function birthCount(form: FormState, lang: Lang = 'en'): CountLine[] | nu
     const day = birthWeekday(chart.input.date, t.hour, t.minute, THAI_DAY_START)
     out.push({ arts: w.thaiArt, text: w.thaiDay(lang === 'th' ? day.dayTh : WEEKDAY_EN[day.index]) })
     out.push({ arts: w.artsByMoment, text: w.byMoment })
+    out.push({ arts: w.burmeseArt, text: w.byNoon }, { arts: w.tibetanArt, text: w.tibetanDay }, { arts: w.javaBaliArt, text: w.javaBaliDay })
   } else out.push({ arts: w.everyArt, text: w.noTimeToAdjust })
   out.push({ arts: w.artsByDate, text: w.byDate })
   return out

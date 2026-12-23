@@ -4,24 +4,22 @@
 // rules for "any important matter", so the calendar and Good days never disagree.
 import { getSolarTerms, type SolarTermMoment } from '../../core/almanac/solarTerms.ts'
 import type { Almanac } from '../../core/almanac/almanac.ts'
-import { SIX_CLASH, pairKey, type Branch, type Pillar } from '../../core/ganzhi/index.ts'
+import { clashes, type Pillar } from '../../core/ganzhi/index.ts'
 import { purposeById } from '../../calendar/purposes.ts'
 import { S } from '../thai/thai.ts'
 import { kalaClash } from '../thai/thaiDays.ts'
 import { meetPillar, type FlowAssessment } from './flow.ts'
 import type { SimplePillar } from './pillars.ts'
-import { judgeHour, nextDayClash, rateDay } from './rateDay.ts'
-import type { StrengthResult } from './strength.ts'
+import { judgeHour, nextDayClash, rateDay, type Personal } from './rateDay.ts'
 import { yearClash, type YearClash } from './yearClash.ts'
-
-export type Personal = { pillars: SimplePillar[]; strength: StrengthResult }
+import { isoOf } from '../../core/time/index.ts'
 
 const ANY = purposeById('any')!
 
 /** Good for most, fair on the lucky or the plain side, or hard: Good days' own grade for any important matter. */
 export type DayTone = 'good' | 'lucky' | 'plain' | 'hard'
 export function dayTone(a: Almanac, day: Pillar): DayTone {
-  const r = rateDay(a, day.stem, day.branch, { purpose: ANY, from: { year: 0, month: 0, day: 0 }, days: 1 })
+  const r = rateDay(a, day.stem, day.branch, { purpose: ANY })
   // Good days calls a day Avoid from -2 down (goodDays.ts).
   if (r.score <= -2) return 'hard'
   return r.grade === 'Good' || r.grade === 'Excellent' ? 'good' : a.yellowPath ? 'lucky' : 'plain'
@@ -41,7 +39,7 @@ export function personDay(day: Pillar, p: Personal): PersonDay {
   const of = (k: SimplePillar['key']) => p.pillars.find((x) => x.key === k)
   const [year, own] = [of('year'), of('day')]
   const byYear = year ? yearClash(day, year) : null
-  const byDay = !!own && SIX_CLASH.has(pairKey(day.branch, own.branch))
+  const byDay = !!own && clashes(day.branch, own.branch)
   return { flow, byYear, byDay, verdict: byYear || byDay ? 'challenging' : flow.verdict }
 }
 
@@ -49,7 +47,7 @@ export function personDay(day: Pillar, p: Personal): PersonDay {
 export function dayHours(a: Almanac, p?: Personal) {
   return [...a.hours, a.lateHour].map((h) => {
     const late = h === a.lateHour
-    return { hour: h, late, verdict: judgeHour(h, late ? nextDayClash(a) : (a.clashBranch as Branch), ANY, p) }
+    return { hour: h, late, verdict: judgeHour(h, late ? nextDayClash(a) : a.clashBranch, ANY, p) }
   })
 }
 
@@ -65,8 +63,7 @@ export function dayStars(a: Almanac): DayStar[] {
 /** The first season marker after the day. */
 export function nextTerm(iso: string, utcOffset: number): SolarTermMoment {
   const year = Number(iso.slice(0, 4))
-  const isoAt = (t: SolarTermMoment) => `${t.at.year}-${String(t.at.month).padStart(2, '0')}-${String(t.at.day).padStart(2, '0')}`
-  return [...getSolarTerms(year, utcOffset), ...getSolarTerms(year + 1, utcOffset)].find((t) => isoAt(t) > iso)!
+  return [...getSolarTerms(year, utcOffset), ...getSolarTerms(year + 1, utcOffset)].find((t) => isoOf(t.at) > iso)!
 }
 
 /** The Thai calendar's own word on the weekday this year (กาลโยค), which Thai-Chinese calendars print beside the Chinese signs. */

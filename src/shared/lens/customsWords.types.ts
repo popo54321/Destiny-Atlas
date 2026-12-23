@@ -11,6 +11,8 @@ export interface CustomsWords {
   help: string
   /** What one of the first six brings, under its name in that row. */
   sixNote: string
+  /** The other peoples' entries on the clash-year page: ages they mark, and no clash. */
+  ages: string
   /** The bar over the list: how many are ticked, and the button that takes them all off or brings them back. */
   ticked: (n: number) => string
   takeAllOff: string

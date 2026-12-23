@@ -1,6 +1,7 @@
 // The Export page's saved choices (arts, time frame, place, what to include)
 // and the small helpers its parts share.
 import type { PersonResult } from '../../people/usePerson.ts'
+import { personLabel } from '../../people/people.ts'
 import type { NameEntry } from '../../arts/personData.ts'
 import type { ExportPerson, PlaceChoice } from '../../export/calendar/context.ts'
 import { ORDER } from '../../arts/base.ts'
@@ -63,9 +64,10 @@ export function saveOptions(o: Options): void {
 /** A saved person as the export needs them, or an error when the birth details do not work. */
 export function exportPerson(r: PersonResult | null, names: NameEntry): { person?: ExportPerson; error?: string } {
   if (!r) return {}
-  const { person: p, name: label, chart, error } = r
-  if (!chart) return { error: `${label}: ${error ?? tr({ en: 'the birth details are incomplete.', th: 'ข้อมูลวันเกิดยังไม่ครบ' })}` }
-  return { person: { id: p.id, name: label, chart, names, ...(p.dateOnly ? { dateOnly: p.dateOnly } : {}) } }
+  const { person: p, index, name, chart, error } = r
+  if (!chart) return { error: `${name}: ${error ?? tr({ en: 'the birth details are incomplete.', th: 'ข้อมูลวันเกิดยังไม่ครบ' })}` }
+  // The file is English, whatever language the page is in.
+  return { person: { id: p.id, name: personLabel(p, index, 'en'), chart, names, ...(p.dateOnly ? { dateOnly: p.dateOnly } : {}) } }
 }
 
 export interface Part {

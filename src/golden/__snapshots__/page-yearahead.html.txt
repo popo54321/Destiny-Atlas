@@ -16,16 +16,16 @@
 <div class="ya-strip" aria-label="Month by month">
 <span class="ya-cell good" data-ask-as="line" data-ask-say="December 2026: Good" title="December 2026: Good">Dec</span>
 <span class="ya-cell hard" data-ask-as="line" data-ask-say="January 2027: Needs care" title="January 2027: Needs care">Jan</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="February 2027: Good" title="February 2027: Good">Feb</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="March 2027: Good" title="March 2027: Good">Mar</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="April 2027: Good" title="April 2027: Good">Apr</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="May 2027: Good" title="May 2027: Good">May</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="February 2027: Very good" title="February 2027: Very good">Feb</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="March 2027: Very good" title="March 2027: Very good">Mar</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="April 2027: Very good" title="April 2027: Very good">Apr</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="May 2027: Very good" title="May 2027: Very good">May</span>
 <span class="ya-cell mixed" data-ask-as="line" data-ask-say="June 2027: Mixed" title="June 2027: Mixed">Jun</span>
 <span class="ya-cell hard" data-ask-as="line" data-ask-say="July 2027: Needs care" title="July 2027: Needs care">Jul</span>
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="August 2027: Mixed" title="August 2027: Mixed">Aug</span>
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="September 2027: Mixed" title="September 2027: Mixed">Sep</span>
+<span class="ya-cell mixed" data-ask-as="line" data-ask-say="August 2027: Split" title="August 2027: Split">Aug</span>
+<span class="ya-cell mixed" data-ask-as="line" data-ask-say="September 2027: Split" title="September 2027: Split">Sep</span>
 <span class="ya-cell hard" data-ask-as="line" data-ask-say="October 2027: Needs care" title="October 2027: Needs care">Oct</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="November 2027: Good" title="November 2027: Good">Nov</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="November 2027: Very good" title="November 2027: Very good">Nov</span>
 </div>
 <p class="ya-next">
 <b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->A new year begins: a year of expression and enjoyment</p>
@@ -126,7 +126,7 @@
 <p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions say good, 2 say neither, 1 says no.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -305,7 +305,7 @@
 <p class="small muted ya-count">1 of 7 say good, 3 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions say no, 1 says good.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -476,14 +476,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>February 2027</b> <span class="ya-tone good">Good</span>
+<b>February 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">3 of 6 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 4 traditions say good, 1 says neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -648,14 +648,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>March 2027</b> <span class="ya-tone good">Good</span>
+<b>March 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel and study; unclear for home and family.</span>
 </summary>
 <p class="small muted ya-count">3 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; unclear for home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; unclear for home and family.</span> <span class="small muted">4 of 5 traditions say good, 1 says no.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -824,14 +824,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>April 2027</b> <span class="ya-tone good">Good</span>
+<b>April 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, love, health, travel and home and family; not good for money.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel and home and family; not good for money.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel and home and family; not good for money.</span> <span class="small muted">2 of 5 traditions say good, 3 say neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1000,14 +1000,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>May 2027</b> <span class="ya-tone good">Good</span>
+<b>May 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">3 of 7 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions say good, 1 says neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1177,7 +1177,7 @@
 <p class="small muted ya-count">2 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions say neither, 1 says good.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1352,7 +1352,7 @@
 <p class="small muted ya-count">0 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions say no, 1 says good, 1 says neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1524,7 +1524,7 @@
 <details class="card ya-month ya-mixed" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>August 2027</b> <span class="ya-tone mixed">Mixed</span>
+<b>August 2027</b> <span class="ya-tone mixed">Split</span>
 </span>
 <span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
@@ -1539,7 +1539,7 @@
 <li class="no">Korean says no: Study, paperwork, qualifications and support from others</li>
 </ul>
 <p class="agree-nearest">The nearest good month that no tradition is against: November 2027.</p>
-<p class="agree-follow">
+<p class="btn-row">
 <button class="btn secondary">Follow Japanese</button>
 <button class="btn secondary">Follow Korean</button>
 </p>
@@ -1716,7 +1716,7 @@
 <details class="card ya-month ya-mixed" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>September 2027</b> <span class="ya-tone mixed">Mixed</span>
+<b>September 2027</b> <span class="ya-tone mixed">Split</span>
 </span>
 <span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
@@ -1731,7 +1731,7 @@
 <li class="no">Korean says no: Unusual knowledge, intuition and specialist skills</li>
 </ul>
 <p class="agree-nearest">The nearest good month that no tradition is against: November 2027.</p>
-<p class="agree-follow">
+<p class="btn-row">
 <button class="btn secondary">Follow Japanese</button>
 <button class="btn secondary">Follow Korean</button>
 </p>
@@ -1917,7 +1917,7 @@
 <p class="small muted ya-count">0 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions say no, 1 says good, 1 says neither.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -2093,14 +2093,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>November 2027</b> <span class="ya-tone good">Good</span>
+<b>November 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions say good, 2 say neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -2462,18 +2462,18 @@
 <p>
 <b>Months that need the most care:</b> <!-- -->January 2027, July 2027, October 2027.</p>
 <div class="ya-strip" aria-label="Month by month">
-<span class="ya-cell good" data-ask-as="line" data-ask-say="December 2026: ดี" title="December 2026: ดี">Dec</span>
-<span class="ya-cell hard" data-ask-as="line" data-ask-say="January 2027: ต้องระวัง" title="January 2027: ต้องระวัง">Jan</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="February 2027: ดี" title="February 2027: ดี">Feb</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="March 2027: ดี" title="March 2027: ดี">Mar</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="April 2027: ดี" title="April 2027: ดี">Apr</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="May 2027: ดี" title="May 2027: ดี">May</span>
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="June 2027: กลางๆ" title="June 2027: กลางๆ">Jun</span>
-<span class="ya-cell hard" data-ask-as="line" data-ask-say="July 2027: ต้องระวัง" title="July 2027: ต้องระวัง">Jul</span>
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="August 2027: กลางๆ" title="August 2027: กลางๆ">Aug</span>
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="September 2027: กลางๆ" title="September 2027: กลางๆ">Sep</span>
-<span class="ya-cell hard" data-ask-as="line" data-ask-say="October 2027: ต้องระวัง" title="October 2027: ต้องระวัง">Oct</span>
-<span class="ya-cell good" data-ask-as="line" data-ask-say="November 2027: ดี" title="November 2027: ดี">Nov</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="December 2026: Good" title="December 2026: Good">Dec</span>
+<span class="ya-cell hard" data-ask-as="line" data-ask-say="January 2027: Needs care" title="January 2027: Needs care">Jan</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="February 2027: Very good" title="February 2027: Very good">Feb</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="March 2027: Very good" title="March 2027: Very good">Mar</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="April 2027: Very good" title="April 2027: Very good">Apr</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="May 2027: Very good" title="May 2027: Very good">May</span>
+<span class="ya-cell mixed" data-ask-as="line" data-ask-say="June 2027: Mixed" title="June 2027: Mixed">Jun</span>
+<span class="ya-cell hard" data-ask-as="line" data-ask-say="July 2027: Needs care" title="July 2027: Needs care">Jul</span>
+<span class="ya-cell mixed" data-ask-as="line" data-ask-say="August 2027: Split" title="August 2027: Split">Aug</span>
+<span class="ya-cell mixed" data-ask-as="line" data-ask-say="September 2027: Split" title="September 2027: Split">Sep</span>
+<span class="ya-cell hard" data-ask-as="line" data-ask-say="October 2027: Needs care" title="October 2027: Needs care">Oct</span>
+<span class="ya-cell good" data-ask-as="line" data-ask-say="November 2027: Very good" title="November 2027: Very good">Nov</span>
 </div>
 <p class="ya-next">
 <b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->A new year begins: a year of expression and enjoyment</p>
@@ -2567,14 +2567,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>December 2026</b> <span class="ya-tone good">ดี</span>
+<b>December 2026</b> <span class="ya-tone good">Good</span>
 </span>
 <span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions say good, 2 say neither, 1 says no.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -2746,14 +2746,14 @@
 <details class="card ya-month ya-hard" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>January 2027</b> <span class="ya-tone hard">ต้องระวัง</span>
+<b>January 2027</b> <span class="ya-tone hard">Needs care</span>
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">1 of 7 say good, 3 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions say no, 1 says good.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -2924,14 +2924,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>February 2027</b> <span class="ya-tone good">ดี</span>
+<b>February 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">3 of 6 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 4 traditions say good, 1 says neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3096,14 +3096,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>March 2027</b> <span class="ya-tone good">ดี</span>
+<b>March 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel and study; unclear for home and family.</span>
 </summary>
 <p class="small muted ya-count">3 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; unclear for home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; unclear for home and family.</span> <span class="small muted">4 of 5 traditions say good, 1 says no.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -3272,14 +3272,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>April 2027</b> <span class="ya-tone good">ดี</span>
+<b>April 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, love, health, travel and home and family; not good for money.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel and home and family; not good for money.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel and home and family; not good for money.</span> <span class="small muted">2 of 5 traditions say good, 3 say neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3448,14 +3448,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>May 2027</b> <span class="ya-tone good">ดี</span>
+<b>May 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">3 of 7 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions say good, 1 says neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3618,14 +3618,14 @@
 <details class="card ya-month ya-mixed" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>June 2027</b> <span class="ya-tone mixed">กลางๆ</span>
+<b>June 2027</b> <span class="ya-tone mixed">Mixed</span>
 </span>
 <span class="ya-month-line small">Good for love, health, travel and study; not good for work and money.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions say neither, 1 says good.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3793,14 +3793,14 @@
 <details class="card ya-month ya-hard" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>July 2027</b> <span class="ya-tone hard">ต้องระวัง</span>
+<b>July 2027</b> <span class="ya-tone hard">Needs care</span>
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">0 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions say no, 1 says good, 1 says neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3972,7 +3972,7 @@
 <details class="card ya-month ya-mixed" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>August 2027</b> <span class="ya-tone mixed">กลางๆ</span>
+<b>August 2027</b> <span class="ya-tone mixed">Split</span>
 </span>
 <span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
@@ -3987,7 +3987,7 @@
 <li class="no">Korean says no: Study, paperwork, qualifications and support from others</li>
 </ul>
 <p class="agree-nearest">The nearest good month that no tradition is against: November 2027.</p>
-<p class="agree-follow">
+<p class="btn-row">
 <button class="btn secondary">Follow Japanese</button>
 <button class="btn secondary">Follow Korean</button>
 </p>
@@ -4164,7 +4164,7 @@
 <details class="card ya-month ya-mixed" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>September 2027</b> <span class="ya-tone mixed">กลางๆ</span>
+<b>September 2027</b> <span class="ya-tone mixed">Split</span>
 </span>
 <span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
@@ -4179,7 +4179,7 @@
 <li class="no">Korean says no: Unusual knowledge, intuition and specialist skills</li>
 </ul>
 <p class="agree-nearest">The nearest good month that no tradition is against: November 2027.</p>
-<p class="agree-follow">
+<p class="btn-row">
 <button class="btn secondary">Follow Japanese</button>
 <button class="btn secondary">Follow Korean</button>
 </p>
@@ -4358,14 +4358,14 @@
 <details class="card ya-month ya-hard" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>October 2027</b> <span class="ya-tone hard">ต้องระวัง</span>
+<b>October 2027</b> <span class="ya-tone hard">Needs care</span>
 </span>
 <span class="ya-month-line small">Unclear for love; not good for work, money, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">0 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions say no, 1 says good, 1 says neither.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -4541,14 +4541,14 @@
 <details class="card ya-month ya-good" data-ask="true">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>November 2027</b> <span class="ya-tone good">ดี</span>
+<b>November 2027</b> <span class="ya-tone good">Very good</span>
 </span>
 <span class="ya-month-line small">Good for work, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions say good, 2 say neither.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -4865,7 +4865,7 @@
 <li>
 <span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เด่นเรื่องอะไร แต่ไม่ได้บอกว่าดีหรือร้าย เลขศาสตร์และฮวงจุ้ยดูแบบนี้ จึงไม่ได้นับรวม</li>
 </ul>
-<p>แต่ละเดือนมีป้าย ดี กลางๆ หรือต้องระวัง ตามที่ศาสตร์ส่วนใหญ่ว่าไว้ ถ้าสูสีกันจะเป็นกลางๆ ศาสตร์ที่มาจากตำราเดียวกัน เช่น จีน จะนับรวมกันก่อน แล้วค่อยเทียบกับตำราอื่น</p>
+<p>ถ้าดูศาสตร์เดียว ป้ายของแต่ละเดือนเป็นของศาสตร์นั้น ถ้ารวมหลายศาสตร์ ป้ายมาจากค่าเฉลี่ย ศาสตร์ที่มาจากตำราเดียวกัน เช่น จีน เฉลี่ยกันเองก่อน แล้วค่อยเฉลี่ยกับตำราอื่น</p>
 </details>
 <details class="small muted ya-how">
 <summary>แต่ละศาสตร์ดูดวงปีอย่างไร</summary>

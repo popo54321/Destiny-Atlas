@@ -10,6 +10,7 @@ const EN: CustomsWords = {
   title: 'Customs only: festivals, charms, signs',
   help: 'Tick a people to see its customs on your pages, without its fortune telling. Its festivals also come to Home, Today and the Calendar, and you can turn on reminders for them on the Reminders page. Your readings stay the same.',
   sixNote: 'Festivals, charms and signs',
+  ages: 'Special ages',
   ticked: (n) => `${n} ticked`,
   takeAllOff: 'Untick all',
   takenOff: (n) => `${n} unticked`,

@@ -3,6 +3,7 @@
 // match/plainView.ts take these fields into their word sets (MatchWords, MatchPlainWords).
 import { BRANCH_INFO, ELEMENT_CN, TEN_GOD_EN, type Branch, type Element, type TenGod } from '../../core/ganzhi/index.ts'
 import type { BranchKind } from '../../match/kinds.ts'
+import { cap } from '../../core/text/index.ts'
 
 /** What one day master is to the other, after the head: a tail in plain words, without a full stop. */
 type GodLines = Record<TenGod, (me: string, other: string) => string>
@@ -115,7 +116,7 @@ export const BAZI_MATCH_PLAIN_EN: BaziMatchPlainWords = {
   stemCombineTerm: (x, y, made) => `day masters ${x} + ${y}: 天干五合, making ${made}`,
   stemClash: 'You have different instincts about how and when to act.',
   stemClashTerm: (x, y) => `day masters ${x} + ${y}: 天干相沖`,
-  godTail: (t) => `${t.charAt(0).toUpperCase()}${t.slice(1)}.`,
+  godTail: (t) => `${cap(t)}.`,
   godTerm: (me, o, g) => `Ten Gods: ${o} is ${me}'s ${TEN_GOD_EN[g]} ${g}`,
   wifeMain: (me, o) => `By the old rules, ${o} is just the partner ${me}'s chart looks for: steady care and a shared home.`,
   wife: (me, o) => `${me}'s chart is drawn to ${o}: warm and generous, but freedom-loving.`,

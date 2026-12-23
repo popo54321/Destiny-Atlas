@@ -17,6 +17,7 @@ import type { ArtId } from '../../arts/types.ts'
 import '../../systems/themes.css'
 import './readings.css'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import { Native } from '../../shared/Native.tsx'
 
 /** One art's full existing view. */
 function ArtView({ id, chart, name, personId }: { id: ArtId; chart: ChartResult; name?: string; personId: string }): ReactNode {
@@ -105,7 +106,7 @@ export default function GroupPage({
       {!bare && (
         <header id={groupHeadId(group.id)} tabIndex={-1} className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
           <h2>
-            {pick(W).tradition(g.name)} {group.native !== group.name && <span className="native">{group.native}</span>}
+            {pick(W).tradition(g.name)} <Native of={group.native} name={g.name} className="native" />
           </h2>
           <details className="read-origin small">
             <summary>{pick(W).whereFrom}</summary>
@@ -128,7 +129,7 @@ export default function GroupPage({
           <section key={id} id={`art-${id}`} className={`art-section art-theme${open ? '' : ' closed'}`} style={themeStyle(id)} data-art={id} data-ask-in={s.name}>
             <div className="art-head">
               <h2>
-                {s.name} {s.native.split(' · ')[0] !== s.name && <span className="native">{s.native.split(' · ')[0]}</span>}
+                {s.name} <Native of={s.native.split(' · ')[0]} name={s.name} className="native" />
               </h2>
               <button className="btn secondary art-toggle" aria-expanded={open} aria-controls={`art-body-${id}`} onClick={() => setOpen(id, !open)}>
                 {open ? pick(W).hide : pick(W).readFull}

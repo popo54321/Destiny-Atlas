@@ -3,4 +3,5 @@
 // Imports end in .ts so the plain-Node calendar script can load these files.
 export * from './tables.ts'
 export * from './relations.ts'
+export * from './pillars.ts'
 export * from './interact.ts'

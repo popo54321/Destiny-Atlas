@@ -6,7 +6,8 @@
 // None of it moves the day's grade, which rests on the almanac and the whole pillar (rateDay.ts).
 import { Solar } from 'lunar-typescript'
 import type { DayCtx } from '../../calendar/gooddays/types.ts'
-import { BRANCH_INFO, SIX_CLASH, STEMS, pairKey, tenGod, type Branch, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, STEMS, tenGod, clashes, type Branch, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { isAdult } from '../../core/time/age.ts'
 import type { AreaSigns, ArtDaily, DailyArea } from '../daily.types.ts'
 import { BEST_SIDE, BEST_STAR, HOW, SAY, SIDE_DAY, type DayStar } from './dailyTexts.ts'
 import { meetPillar } from './flow.ts'
@@ -32,8 +33,9 @@ export function baziDaily(ctx: DayCtx): ArtDaily | null {
   const f = meetPillar(stem, branch, p.pillars, p.strength)
   const side = STRUCTURE_OF[f.stemTenGod]
   const other = STRUCTURE_OF[f.branchTenGod]
+  const adult = isAdult(p.birth, ctx.date)
   const partner: Structure = p.chart.input.gender === 'female' ? 'Influence' : 'Wealth'
-  const clash = SIX_CLASH.has(pairKey(branch, p.dayBranch))
+  const clash = clashes(branch, p.dayBranch)
   const joins = !clash && f.relations.some((r) => ['six-combine', 'three-harmony', 'directional', 'half-three-harmony'].includes(r.type) && r.with.includes('day'))
   const stars = STARS.filter((z) => starBranches(z, p.pillars).includes(branch))
 
@@ -51,7 +53,7 @@ export function baziDaily(ctx: DayCtx): ArtDaily | null {
   if (stars.includes('祿神')) sign('money', 1, SAY.star('祿神'))
   bring('work', 'Influence')
   if (stars.includes('將星')) sign('work', 1, SAY.star('將星'))
-  bring('love', partner, true)
+  if (adult) bring('love', partner, true)
   if (clash) sign('love', -1, SAY.clash)
   if (joins) sign('love', 1, SAY.joins)
   if (stars.includes('桃花')) sign('love', 1, SAY.star('桃花'))
@@ -59,7 +61,7 @@ export function baziDaily(ctx: DayCtx): ArtDaily | null {
   // The month's own sides, the same for weeks.
   const monthSides = new Set([STRUCTURE_OF[tenGod(dm.stem, mStem)], STRUCTURE_OF[mainGod(dm.stem, mBranch)]])
   for (const [a, k] of [['money', 'Wealth'], ['work', 'Influence'], ['love', partner]] as const) {
-    if (!monthSides.has(k)) continue
+    if (!monthSides.has(k) || (a === 'love' && !adult)) continue
     const s = (areas[a] ??= { day: [], slow: 0, why: [] })
     s.slow += helps[k] ? 1 : -1
     s.why.push(SAY.month(a === 'love' ? 'partner' : k, helps[k]))

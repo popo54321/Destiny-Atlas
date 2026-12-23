@@ -6,8 +6,6 @@ import { andList } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
 import type { SukuyoWords } from './words.types.ts'
 
-export type { SukuyoWords } from './words.types.ts'
-
 const EN: SukuyoWords = {
   stations: [
     { name: 'Kaku', indian: 'Chitra', is: 'good at running things and clever with your hands, and what you make pleases people' },
@@ -80,7 +78,6 @@ const EN: SukuyoWords = {
   },
   list: andList,
   spell: {
-    short: 'Keep plans simple',
     text: 'In this spell people in Japan keep plans simple and don’t decide big things in a hurry.',
     more: (from, to) => `It runs from ${from} to ${to}. Some teachers say good and bad days change places in it (凌犯期間). It isn’t counted in the marks here.`,
   },

@@ -20,6 +20,7 @@ import { lunarOf, ziweiChart } from '../arts/ziwei/chart.ts'
 import { periodFor } from '../arts/ziwei/flow.ts'
 import type { Reading } from '../reading/types.ts'
 import { TOGETHER_WORDS, type TogetherWords } from './togetherWords.ts'
+import { simplePillars } from '../arts/bazi/pillars.ts'
 
 export interface TogetherOptions {
   today?: Date
@@ -74,7 +75,7 @@ export class Context {
     this.once('luck', () => {
       const l = this.base.luck && stretchNow(this.base.luck, this.today)
       if (!l) return null
-      const simple = this.base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
+      const simple = simplePillars(this.base)
       return { l, a: meetPillar(l.stem, l.branch, simple, this.strength()) }
     })
   ziwei = () => this.once('ziwei', () => ziweiChart(this.base))

@@ -17,7 +17,7 @@ export const house: SectionModule = {
       id: 'house',
       label: { en: 'Lucky home', th: 'บ้านมงคล' },
       icon: '🏠',
-      note: { en: 'Thai and Chinese beliefs for a lucky home', th: 'ความเชื่อไทยและจีนเรื่องบ้าน' },
+      note: { en: 'Thai and Chinese beliefs for a lucky home, and more from around the world', th: 'ความเชื่อเรื่องบ้านของไทย จีน และที่อื่นในโลก' },
       Page: lazyPage(() => import('../../pages/house/HousePage.tsx')),
     },
   ],

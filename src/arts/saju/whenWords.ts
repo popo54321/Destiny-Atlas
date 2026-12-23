@@ -62,7 +62,7 @@ const TODO_SMALL: Record<Subject, string> = {
 const years = (ys: readonly number[]) => andList(ys.map(String))
 const ALL = ['', 'It', 'Both', 'All three']
 
-export const WHEN_EN: WhenWords = {
+const WHEN_EN: WhenWords = {
   title: 'When: love, money, work and study',
   plainTitle: 'When love, money, work and study come up',
   young: 'When study comes up',
@@ -118,7 +118,7 @@ const TODO_SMALL_TH: Record<Subject, string> = {
 const yearsTh = (ys: readonly number[]) => `ปี ${thaiList(ys.map((y) => String(thaiYear(y))))}`
 const ALL_TH = ['', 'ปีนั้น', 'ทั้งสองปี', 'ทั้งสามปี']
 
-export const WHEN_TH: WhenWords = {
+const WHEN_TH: WhenWords = {
   title: 'จังหวะของความรัก เงิน งาน และการเรียน',
   plainTitle: 'ความรัก เงิน งาน และการเรียน จะเด่นช่วงไหน',
   young: 'การเรียนจะเด่นช่วงไหน',

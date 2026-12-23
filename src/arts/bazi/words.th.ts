@@ -4,7 +4,7 @@
 // Terms: Day Master = ธาตุประจำตัว, Ten Gods = สิบเทพ, luck pillars = วัยจร,
 // 財 = ธาตุทรัพย์, 官 = ธาตุอำนาจ, 印 = ธาตุอุปถัมภ์, 食傷 = ธาตุแสดงออก,
 // 比劫 = ธาตุเพื่อน (the same words as src/lucky/lucky.ts).
-import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
+import { ANIMAL_TH, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import type { PatternKey } from './pattern.ts'
 import type { PillarKey } from './pillars.ts'
 import type { StrengthLabel, Structure } from './strength.ts'
@@ -43,10 +43,6 @@ const STRUCTURE: Record<Structure, string> = {
   Wealth: 'ธาตุทรัพย์',
   Influence: 'ธาตุอำนาจ',
   Resource: 'ธาตุอุปถัมภ์',
-}
-
-const ANIMAL: Record<Branch, string> = {
-  子: 'ชวด', 丑: 'ฉลู', 寅: 'ขาล', 卯: 'เถาะ', 辰: 'มะโรง', 巳: 'มะเส็ง', 午: 'มะเมีย', 未: 'มะแม', 申: 'วอก', 酉: 'ระกา', 戌: 'จอ', 亥: 'กุน',
 }
 
 export const LIFE_STAGE: Record<string, string> = {
@@ -534,7 +530,7 @@ export const TH: BaziWords = {
   polarity: { Yang: 'หยาง', Yin: 'หยิน' },
   tenGod: TEN_GOD,
   god,
-  animal: ANIMAL,
+  animal: ANIMAL_TH,
   lifeStage: LIFE_STAGE,
   structure: STRUCTURE,
   pillarCap: PILLAR,

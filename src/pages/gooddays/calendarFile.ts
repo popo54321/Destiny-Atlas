@@ -4,7 +4,7 @@ import type { PairDay, Stretch } from '../../calendar/gooddays/pair.ts'
 import { ART_NAMES, type ArtDay, type Place, type TimeSlot, type YMD } from '../../calendar/gooddays/types.ts'
 import { GRADE_WORD, type Grade } from '../../core/tone/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
-import { notesTh, pairNotesTh, titleTh } from './calendarFile.th.ts'
+import { notesTh, pairNotesTh, titleTh, todayNotesTh } from './calendarFile.th.ts'
 import { bestStretch, goodStretches, hhmmWrap, type IcsEvent } from './ics.ts'
 
 export type EventShape = 'day' | 'best'
@@ -107,8 +107,8 @@ export function todayEvents(date: YMD, slots: TimeSlot[], minute: number, arts: 
       from: s.from,
       to: s.to,
       timeZone: c.place.timeZone,
-      title: `${c.purpose.en}: good time`,
-      description: [
+      title: c.lang === 'th' ? titleTh(c.purpose, 'Good', 'ช่วงเวลาดี') : `${c.purpose.en}: good time`,
+      description: c.lang === 'th' ? todayNotesTh(date, s, arts, c) : [
         `Picked by Holy Moo${c.name ? ` for ${c.name}` : ''}, for: ${c.purpose.en}.`,
         `${s.label || 'A good stretch'}. Times are for ${c.place.name}.`,
         '',

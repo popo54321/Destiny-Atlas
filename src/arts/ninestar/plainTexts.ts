@@ -16,10 +16,5 @@ export const PERIOD_PLAIN: Record<Palace, { short: string; text: string }> = {
 
 export const NUMBER_WORD: Record<Star, string> = { 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine' }
 
-export const MONTH_FULL: Record<string, string> = {
-  Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June',
-  Jul: 'July', Aug: 'August', Sep: 'September', Oct: 'October', Nov: 'November', Dec: 'December',
-}
-
 /** "the north-west side of your home", or "the middle of your home" for the centre. */
 export const homeSpot = (dir: string) => (dir === 'centre' ? 'the middle of your home' : `the ${dir} side of your home`)

@@ -2,7 +2,7 @@
 // in Chinese; directions and animals use the art's own Thai names.
 import { OFFICER_TH, thActivity as act } from '../../core/almanac/almanac.ts'
 import { addTerm, joinTermed, withTerm } from '../../calendar/gooddays/term.ts'
-import { ANIMAL } from '../../calendar/gooddays/hours.th.ts'
+import { ANIMAL, ziPart } from '../../calendar/gooddays/hours.th.ts'
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { PALACE_TH as DIR_TH, type Palace, type Star } from '../../core/luoshu/index.ts'
 import { thaiList as list, thaiYear } from '../../i18n/thai.ts'
@@ -67,7 +67,6 @@ export const FLYINGSTARS_GD_TH: FlyingStarsGdWords = {
 
 // ---------- Plain Thai ----------
 
-const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? ` ${late}` : branch === '子' ? ' ช่วงต้น' : '')
 const MANSION: Record<FsMansion, string> = { shengQi: 'ความสำเร็จ', tianYi: 'สุขภาพ', yanNian: 'ความรักและครอบครัว', fuWei: 'ความสงบ' }
 const MANSION_ZH: Record<FsMansion, string> = { shengQi: '生氣', tianYi: '天醫', yanNian: '延年', fuWei: '伏位' }
 const FS_WHY_PLAIN = {

@@ -1,6 +1,5 @@
 // The tabs at the top of a place that holds more than one page (ROADMAP J17): Me has
-// Readings and Year ahead, Calendar has the calendars and "Find a good day for…" (Good
-// days). The pages themselves are drawn as they are, under these tabs.
+// Readings and Year ahead, Calendar has the calendars and Good days. The pages themselves are drawn as they are, under these tabs.
 import { pick, tr, useLang } from '../i18n/lang.ts'
 import { useLens } from '../shared/lens/lens.ts'
 import type { TabEntry } from '../sections/types.ts'

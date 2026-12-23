@@ -1,7 +1,7 @@
 // The words of the next strong days of the Japanese almanac (LuckyDays.tsx), in both languages.
 import type { Against, LuckySign } from './luckyDays.ts'
 
-export interface LuckyDaysWords {
+interface LuckyDaysWords {
   title: string
   note: string
   intro: string

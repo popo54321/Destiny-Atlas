@@ -93,6 +93,6 @@ describe('Birth details in plain words', () => {
     expect(html).toContain('The app adjusts this date and time to suit each art by itself')
     expect(html.match(/<select/g) ?? []).toHaveLength(2) // the day and month of the birth date
     expect(html.match(/type="checkbox"/g)).toHaveLength(1) // only "I don't know the birth time"
-    for (const art of ['Chinese astrology and Zi Wei', 'Korean Saju', 'Thai astrology', 'Western and Indian astrology and Nine Star Ki', 'Feng shui and numerology']) expect(html).toContain(art)
+    for (const art of ['Chinese astrology and Zi Wei', 'Korean Saju', 'Thai astrology', 'Western and Indian astrology and Nine Star Ki', 'Feng shui, numerology and Sukuyō']) expect(html).toContain(art)
   })
 })

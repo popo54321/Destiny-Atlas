@@ -21,8 +21,6 @@ export interface ZiweiPalace {
   pos: number
   stem: Stem
   name: PalaceName
-  /** 0 = 命宮, 1 = 兄弟 … */
-  order: number
   isBody: boolean
   stars: StarPlacement[]
   /** 長生十二神 (the life-stage cycle of the bureau). */
@@ -30,7 +28,7 @@ export interface ZiweiPalace {
   /** 博士十二神 (the cycle that starts at 祿存). */
   boshi?: string
   /** Ten-year period (大限), nominal ages. */
-  decade?: { start: number; end: number; index: number }
+  decade?: { start: number; end: number }
   /** Nominal ages whose minor period (小限) falls here. */
   ages?: number[]
 }
@@ -159,17 +157,16 @@ export function buildZiwei(input: ZiweiInput): ZiweiChart {
   const yangYear = Y % 2 === 0
   const forward = (input.gender === 'male') === yangYear
 
-  const palaces: ZiweiPalace[] = BRANCHES.map((branch, pos) => {
-    const order = mod(ming - pos)
-    return { branch, pos, stem: palaceStem(input.yearStem, pos), name: PALACE_NAMES[order], order, isBody: pos === body, stars: stars[pos] }
-  })
+  const palaces: ZiweiPalace[] = BRANCHES.map((branch, pos) => (
+    { branch, pos, stem: palaceStem(input.yearStem, pos), name: PALACE_NAMES[mod(ming - pos)], isBody: pos === body, stars: stars[pos] }
+  ))
 
   const csStart = B(CS_START[bureau.n])
   for (let i = 0; i < 12; i++) {
     palaces[mod(csStart + (forward ? i : -i))].changsheng = CHANGSHENG[i]
     palaces[mod(lu + (forward ? i : -i))].boshi = BOSHI[i]
     const p = palaces[mod(ming + (forward ? i : -i))]
-    p.decade = { start: bureau.n + 10 * i, end: bureau.n + 10 * i + 9, index: i }
+    p.decade = { start: bureau.n + 10 * i, end: bureau.n + 10 * i + 9 }
   }
   // 小限: starts at 辰 (寅午戌), 戌 (申子辰), 未 (巳酉丑) or 丑 (亥卯未); men clockwise, women anticlockwise
   const start = [10, 7, 4, 1][g]

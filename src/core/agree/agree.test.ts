@@ -13,10 +13,13 @@ import {
   slotRatingOf,
   traditionViews,
   verdictOf,
+  TRADITIONS,
   type ArtScore,
   type DayTopic,
   type RowResult,
   type TraditionId,
+  type TraditionView,
+  type Verdict,
 } from '.'
 
 const art = (art: string, tradition: TraditionId, score: number | null, weight = 1, firm?: string[]): ArtScore => ({ art, tradition, score, weight, ...(firm ? { firm } : {}) })
@@ -283,8 +286,16 @@ describe('headline sentences', () => {
   it('names the purpose in the sentence', () => {
     expect(EN.forPurpose('good', 'Signing a contract or deal')).toBe('Good for signing a contract or deal.')
     expect(EN.forPurpose('split', 'Wedding')).toBe('The traditions disagree on wedding.')
-    expect(EN.agreeCount(3, 4)).toBe('3 of 4 traditions agree.')
-    expect(TH.agreeCount(3, 4)).toBe('3 ใน 4 ตำราเห็นตรงกัน')
+  })
+
+  it('says how many traditions stand where, the result’s side first (J110)', () => {
+    const row = (verdict: Verdict, ...scores: number[]) => ({ verdict, traditions: scores.map((score, i): TraditionView => ({ tradition: TRADITIONS[i], score, weight: 1, arts: [] })) })
+    expect(EN.agreeCount(row('good', 1, 0, 0, 0, 0))).toBe('1 of 5 traditions says good, 4 say neither.')
+    expect(TH.agreeCount(row('good', 1, 0, 0, 0, 0))).toBe('1 ใน 5 ตำราว่าดี อีก 4 ตำราว่ากลางๆ')
+    expect(EN.agreeCount(row('avoid', 1, -1, -1, 0))).toBe('2 of 4 traditions say no, 1 says good, 1 says neither.')
+    expect(TH.agreeCount(row('avoid', 1, -1, -1, 0))).toBe('2 ใน 4 ตำราว่าไม่ดี อีก 1 ตำราว่าดี และ 1 ตำราว่ากลางๆ')
+    expect(EN.agreeCount(row('veryGood', 1, 1, 1))).toBe('3 of 3 traditions say good.')
+    expect(EN.agreeCount(row('good', 1))).toBe('Only one tradition reads this.')
   })
 
   it('has every word in both languages', () => {

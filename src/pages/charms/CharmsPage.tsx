@@ -155,7 +155,7 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
       <ShelfIntro pose="bracelet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
-      <div className="shelf-switch" role="group" aria-label={w.title}>
+      <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
         {(['charms', 'stones', 'maker'] as const).map((s) => (
           <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
             {w[s]}

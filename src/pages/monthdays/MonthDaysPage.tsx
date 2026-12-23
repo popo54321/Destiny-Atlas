@@ -35,7 +35,7 @@ function Days({ days, today }: { days: readonly DayResult[]; today: string }) {
   return (
     <ul className="gd-best-list">
       {days.map((d) => {
-        const { reasons, best, anyTime } = d.iso === today ? d.arts[0] : thatDay({ reasons: d.arts[0].reasons, best: d.arts[0].best, anyTime: d.arts[0].anyTime })
+        const { reasons, best, anyTime, notes } = d.iso === today ? d.arts[0] : thatDay({ reasons: d.arts[0].reasons, best: d.arts[0].best, anyTime: d.arts[0].anyTime, notes: d.arts[0].notes })
         const moon = tradMonth('thai', d.date.year, d.date.month, lang).find((x) => x.iso === d.iso)?.full
         return (
           <li key={d.iso} className={`grade-${d.grade.toLowerCase()}`}>
@@ -56,7 +56,7 @@ function Days({ days, today }: { days: readonly DayResult[]; today: string }) {
             )}
             {anyTime && <span className="small gd-best-time">{anyTime}</span>}
             {/* When to leave home comes from another table, and a second time would crowd the list: Good days has it. */}
-            <DayNotes notes={d.arts[0].notes?.filter((n) => n.kind !== 'setout')} />
+            <DayNotes notes={notes?.filter((n) => n.kind !== 'setout')} />
           </li>
         )
       })}

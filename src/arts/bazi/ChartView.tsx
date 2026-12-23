@@ -15,7 +15,7 @@ import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
 import { PLAIN_CHART } from './plainChart.ts'
 import { BAZI_VIEW_WORDS as W } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
-
+import { simplePillars } from './pillars.ts'
 
 function God({ g, w, plain }: { g: TenGod; w: BaziWords; plain: string }) {
   return (
@@ -46,7 +46,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
   const dm = chart.dayMaster
   const u = chart.usedLocalTime
   const a = chart.analysis
-  const simple = useMemo(() => chart.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch })), [chart])
+  const simple = useMemo(() => simplePillars(chart), [chart])
   const luckAssess = useMemo(
     () => chart.luck.pillars.map((l) => meetPillar(l.stem, l.branch, simple, a.help)),
     [chart, simple, a.help],

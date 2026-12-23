@@ -58,6 +58,6 @@ describe('the birth time, in Thai', () => {
 describe('the copy button', () => {
   it('is in the reader’s language', () => {
     show(<CopyForClaudeButton chart={null} />, 'th')
-    expect(box.textContent).toBe('คัดลอกดวงนี้ไปให้ Claude')
+    expect(box.textContent).toBe('คัดลอกดวงนี้ไปถาม AI')
   })
 })

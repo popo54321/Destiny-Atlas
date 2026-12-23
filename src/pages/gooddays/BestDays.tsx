@@ -27,8 +27,11 @@ export default function BestDays({ days, silent, searched, lang, people }: { day
       ) : (
         <ol className="gd-best-list">
           {best.map((d) => {
-            const only = d.arts.length === 1 ? { reasons: d.arts[0].reasons.slice(0, 1), best: d.arts[0].best, anyTime: d.arts[0].anyTime } : null
-            const one = only && d.iso !== todayIso() ? thatDay(only) : only
+            const said = {
+              one: d.arts.length === 1 ? { reasons: d.arts[0].reasons.slice(0, 1), best: d.arts[0].best, anyTime: d.arts[0].anyTime } : null,
+              notes: d.arts.flatMap((a) => a.notes ?? []),
+            }
+            const { one, notes } = d.iso === todayIso() ? said : thatDay(said)
             return (
               <li key={d.iso} className={`grade-${d.grade.toLowerCase()}`}>
                 <span className="gd-best-head">
@@ -38,7 +41,7 @@ export default function BestDays({ days, silent, searched, lang, people }: { day
                 {d.together ? (
                   <span className="small">
                     {daySentence(d.together, lang)}
-                    {d.together.head.total > 0 && d.together.head.verdict !== 'split' && <span className="muted"> · {aw.agreeCount(d.together.head.agree, d.together.head.total)}</span>}
+                    {d.together.head.total > 0 && d.together.head.verdict !== 'split' && <span className="muted"> · {aw.agreeCount(d.together.head)}</span>}
                   </span>
                 ) : (
                   one?.reasons[0] && (
@@ -54,7 +57,7 @@ export default function BestDays({ days, silent, searched, lang, people }: { day
                   </span>
                 )}
                 {one?.anyTime && <span className="small gd-best-time">{one.anyTime}</span>}
-                <DayNotes notes={d.arts.flatMap((a) => a.notes ?? [])} />
+                <DayNotes notes={notes} />
               </li>
             )
           })}

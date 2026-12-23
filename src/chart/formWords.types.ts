@@ -57,6 +57,12 @@ export interface FormWords {
   thaiDay: (day: string) => string
   artsByMoment: string
   byMoment: string
+  burmeseArt: string
+  byNoon: string
+  tibetanArt: string
+  tibetanDay: string
+  javaBaliArt: string
+  javaBaliDay: string
   artsByDate: string
   byDate: string
   everyArt: string

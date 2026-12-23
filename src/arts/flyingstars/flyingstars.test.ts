@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { mingGua } from '../bazi/mingGua.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
-import { avoidDay, clashesPerson, dayGanzhi, fsDay, fsMonth } from './calendarDays.ts'
+import { avoidDay, clashesPerson, fsDay, fsMonth } from './calendarDays.ts'
 import {
   MOUNTAINS,
   afflictions,
@@ -252,7 +252,7 @@ describe('calendar', () => {
     const m = fsMonth(2026, 12)
     expect(m).toHaveLength(31)
     expect(m.filter((x) => x.officer === '破').every((x) => x.verdicts.move.verdict === 'bad')).toBe(true)
-    expect(dayGanzhi({ year: 1994, month: 4, day: 15 })).toBe('辛未')
+    expect(fsDay({ year: 1994, month: 4, day: 15 }).ganzhi).toBe('辛未')
     // 10 and 22 December are 破 days; 7, 9 and 12 December are closed to everything (诸事不宜).
     expect(m.filter(avoidDay).map((x) => x.date.day)).toEqual([7, 9, 10, 12, 22])
     // 27 December is a 閉 day, but the almanac lists moving, so the almanac wins.

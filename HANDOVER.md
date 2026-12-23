@@ -2204,3 +2204,45 @@ Everything of the art is in `src/arts/javabali/`: `birth.ts` (which day a birth 
 - `PlaceSearch.tsx` and `placeSearch.test.tsx`: J113's fix is in here as its own commit (997e9a4), so take this branch's version. `searchPlaces` now returns `{ places, offline }`.
 - `HomePage.tsx`, `people.ts` (`personLabel`), `firstMinute.test.tsx`: J110 changes nearby lines; keep both.
 - The web app keeps only files it has already fetched for offline use (`public/sw.js`), so `worldTowns` is there offline only once the box was used online. The Android app has every file. The offline job needs to include it.
+
+## J111 (added 23 December 2026)
+
+- **Sun time near the date line.** `meanSolarOffsetMinutes(longitude, zoneOffset)` in `src/chart/engine/time.ts` is the only place that turns a longitude into minutes. It stays within 12 hours of the place's clock, so the date is always the one the place keeps. `trueSolarOffsetMinutes` takes the zone's offset as a third argument, and `koreanOffsetMinutes` and Saju's `lmtShift` use the same helper. **For the lead: this touches `chart.ts` (3 lines) and `time.ts`, where J113 works too.**
+- **Korean hours** (`koreanSlots` in `src/arts/saju/goodDays.ts`). Where the shift is over 60 minutes, midnight falls inside 해시. Its piece after midnight belongs to the day before: stem, hour god, 귀인 and clash. Only the late 자시 takes the next day's stem, and it keeps the day's own hour gods as before.
+- **Ages.** `ageOn(birth, on)` and `isAdult(birth, on)` in `src/core/time/age.ts`. `isAdult` has gone from both `when.ts` files.
+- **New shared helpers in core** (J112 and J113 can use them, and may have made the same ones):
+  - `core/ganzhi/pillars.ts`: `yearPillar(year)`, `clashes(a, b)`. They replace `yearGanZhi`, `pillarOfYear`, `yearBranchOf` and the hand-written sums.
+  - `core/luoshu/kua.ts`: `kuaNumber`, `groupOf`, `mansions`, `GOOD_MANSIONS`, `BAD_MANSIONS`. Bazi's `mingGua` is built from it.
+  - `core/luoshu/monthStart.ts`: `SOLAR_MONTH_START`, as [day, month].
+  - `core/luoshu/board.ts`: `GEN`, `CTRL` added. `core/luoshu/solar.ts`: its own branch string is gone and it returns `Branch` (this is J113's D14, for that file only).
+  - `core/text/case.ts`: `cap`, `lowerFirst`. `andList(xs, word = 'and')` takes another joiner.
+  - `export/calendar/range.ts`: `dayLabel(d)`. `calendar/gooddays/term.ts` and `hours.th.ts`: `ziPart`.
+  - `arts/bazi/pillars.ts`: `simplePillars(chart)`.
+- **The Chinese day has one set of rules.** `rateDay` (`src/arts/bazi/rateDay.ts`) works out `ChineseDayFacts` once, scores from them and returns them. All four word sets say the day from those facts, English included, and the bans come from the facts, no longer from a search through the English text. `findGoodDays` is gone. The type `Personal` now lives in `rateDay.ts`.
+- **Small word sets** hold both languages in one file: `viewWords` (Nine Star, Saju, Zi Wei), `hitWords`, `borderWords`. The line "Interface text: English in `x.ts`, Thai in `x.th.ts`, the shape in `x.types.ts`" now holds for the bigger sets only.
+- Old HANDOVER lines now wrong: `almanac.published.ts` is `almanac.fixture.ts` (Nine Star, "Tests"); the "Interface text" line, as above.
+
+Files touched outside my folders: `src/arts/personData.ts`, `planetMoves.ts`; `src/calendar/gooddays/{term,hours.th,person}.ts` and `slots-chinese.test.ts`; `src/chart/engine/{time,chart}.ts` and `artTime.test.ts`; `src/core/{ganzhi,luoshu,text,time}` (new files, and lines in their index files); `src/export/calendar/range.ts`; `src/sections/birth/chong.ts`; `src/systems/context.ts`.
+
+## J110 (added 23 December 2026)
+
+- **Names of people.** `personLabel(p, index, lang)`, `personFor(s, p, lang)` and `personResult(…, lang)` need a language; `usePersonChart` takes the page's. Text for an AI and the Export file ask for `'en'` themselves (`exportPerson`, `MatchPage`'s `inEnglish`). `PersonView.birth` is gone.
+- **Opening Readings on something:** `askReading({ culture, art? })` in `src/pages/readings/handoff.ts`, for one visit. With an art, that art opens. Use it, not `saveGroupChoice`, from other pages. `openHouseChart` first adds feng shui to "What to see" with `withArt`.
+- **Buttons in a row:** class `btn-row` (`src/index.css`). On a phone it is a grid whose buttons have one width; `--btn-least` is the least width of a button, `btn-row short` is for short pairs such as Save and Cancel. `shelf-switch` is two by two. Don't write another flex row for buttons.
+- **A name in its own script beside a name:** `<Native of name>` (`src/shared/Native.tsx`). It shows nothing when the two are the same, or in Thai when it has English letters.
+- **Calendar's best days** are the five strongest green dots (`PlainMonth.tsx`), so the list waits for the dots. `bestDays` in `src/planner/month.ts` is only for "Print my year", whose grid has the Chinese colours and no dots. `themeOf` is in `src/planner/theme.ts`.
+- **`agreeCount(result)`** says where the traditions stand ("3 of 5 traditions say good, 2 say neither"), from `sidesTaken` in `core/agree/engine.ts`.
+- **Year ahead:** `monthWord` gives a month's mark, the same word closed, open and printed. An art with no months for an unknown birth time says `yearAhead.needsTime` in its registry entry.
+- **An art's notes about a day (`ArtDay.notes`)** must go through `thatDay` for any day but today; `DayNotes` doesn't do it itself.
+- **Panels over the page** use `useModal(open, ref)` (`src/shared/sheet/useModal.ts`): focus, and a page behind that doesn't scroll. J114 can join the two stacks from here.
+- `ShelfDetail` calls `useBackCloses` itself, so Back closes an open sign, place, charm, chant, tip or festival. Pass `stacked` where the page counts its own open screens, as Dreams does. A `ShelfTag` can have a tone (`bad`, `even`).
+- In an effect, never return what `scrollIntoView` gives: newer Chromium returns a promise and React then crashes on it.
+- Tests of these: `src/pages/sayTheSame.test.tsx`.
+
+HANDOVER lines that are now wrong:
+- "Today 今日" and "Languages" / J38: "The Today page's file is still English", and J47 "The calendar file has its own ordinary English run": Today's file follows the language; only the English file has its own run.
+- J15 and J19: the Calendar's best days no longer come from the day officer and the Bazi verdict.
+- J17: the sub-tab "Find a good day for…" is now "Good days", and so is the page's title.
+- "Export 匯出 for Claude": the English tab is "Ask AI", and the buttons say "Copy for AI".
+- J15/README: "nine arts" is thirteen (README is corrected).
+- J68/J100: Birth details' "How does each art count it?" has all thirteen arts; "Customs only" says "Special ages", not "Clash year".

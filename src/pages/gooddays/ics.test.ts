@@ -71,4 +71,16 @@ describe('calendar file', () => {
       [900, 960],
     ])
   })
+
+  it('writes Today’s good stretches in Thai for a Thai page, with the same id and times (J110)', () => {
+    const slots = [{ from: 540, to: 660, rating: 'good' as const, label: '' }]
+    const about = { purpose: { id: 'any', en: 'Anything', th: 'เรื่องสำคัญ' }, place: BKK, waking: true, name: 'คนที่ 1' }
+    const date = { year: 2027, month: 1, day: 8 }
+    const [en] = todayEvents(date, slots, 0, [art({})], about)
+    const [th] = todayEvents(date, slots, 0, [art({})], { ...about, lang: 'th' })
+    expect(th.title).toBe('เรื่องสำคัญ ช่วงเวลาดี')
+    expect(th.description).toContain('09:00–11:00 น. เป็นช่วงเวลาดี')
+    expect(th.description).not.toMatch(/Picked by|good stretch|A tradition/)
+    expect({ ...th, title: '', description: '' }).toEqual({ ...en, title: '', description: '' })
+  })
 })

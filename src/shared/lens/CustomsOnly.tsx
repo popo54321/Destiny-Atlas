@@ -57,7 +57,7 @@ function Peoples({ lang }: { lang: Lang }) {
   const topics = has instanceof Map ? has : null
   // A followed people stays on the list whatever happens, so that it can always be taken off.
   const offered = originsIn([...FIRST_SIX, ...(topics?.keys() ?? []), ...followed]).filter((o) => !chosen.includes(o) || (followed.includes(o) && !FIRST_SIX.includes(o)))
-  const label = (tab: string) => tr(SECTIONS.flatMap((s) => s.tabs).find((t) => t.id === tab)!.label, lang)
+  const label = (tab: string) => tab === 'chong' ? w.ages : tr(SECTIONS.flatMap((s) => s.tabs).find((t) => t.id === tab)!.label, lang)
   return (
     <>
       <p className="small muted">{w.help}</p>

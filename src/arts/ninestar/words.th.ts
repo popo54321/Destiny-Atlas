@@ -5,17 +5,9 @@ import type { StarText } from './texts.ts'
 import type { NineStarWords } from './words.types.ts'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import { PALACE_TH } from '../../core/luoshu/index.ts'
+import { MONTHS_TH, SHORT_MONTHS_TH } from '../../i18n/dates.ts'
 
 const list = thaiList
-
-const MONTH_TH: Record<string, string> = {
-  Jan: 'มกราคม', Feb: 'กุมภาพันธ์', Mar: 'มีนาคม', Apr: 'เมษายน', May: 'พฤษภาคม', Jun: 'มิถุนายน',
-  Jul: 'กรกฎาคม', Aug: 'สิงหาคม', Sep: 'กันยายน', Oct: 'ตุลาคม', Nov: 'พฤศจิกายน', Dec: 'ธันวาคม',
-}
-const MONTH_TH_SHORT: Record<string, string> = {
-  Jan: 'ม.ค.', Feb: 'ก.พ.', Mar: 'มี.ค.', Apr: 'เม.ย.', May: 'พ.ค.', Jun: 'มิ.ย.',
-  Jul: 'ก.ค.', Aug: 'ส.ค.', Sep: 'ก.ย.', Oct: 'ต.ค.', Nov: 'พ.ย.', Dec: 'ธ.ค.',
-}
 
 /** The squares' Thai names, shared with Flying Stars (core/luoshu). */
 const PALACE: Record<Palace, string> = PALACE_TH
@@ -179,14 +171,8 @@ export const TH: NineStarWords = {
   relation: RELATION,
   periodPlain: PERIOD_PLAIN,
   numberWord: { 1: 'หนึ่ง', 2: 'สอง', 3: 'สาม', 4: 'สี่', 5: 'ห้า', 6: 'หก', 7: 'เจ็ด', 8: 'แปด', 9: 'เก้า' },
-  monthStart: (start, year) => {
-    const [dd, mon] = start.split(' ')
-    return `${dd} ${MONTH_TH[mon]} ${thaiYear(year)}`
-  },
-  monthStartShort: (start, year) => {
-    const [dd, mon] = start.split(' ')
-    return `${dd} ${MONTH_TH_SHORT[mon]} ${thaiYear(year)}`
-  },
+  date: (d) => `${d.day} ${MONTHS_TH[d.month - 1]} ${thaiYear(d.year)}`,
+  shortDate: (d) => `${d.day} ${SHORT_MONTHS_TH[d.month - 1]} ${thaiYear(d.year)}`,
   homeSpot: (dir) => (dir === 'ตรงกลาง' ? 'กลางบ้าน' : `ทิศ${dir}ของบ้าน`),
   natureBrief: (s) => NATURE_BRIEF[s],
   palaceBrief: (p) => PERIOD_PLAIN[p].short,

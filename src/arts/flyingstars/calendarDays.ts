@@ -3,10 +3,11 @@
 import { almanacFor } from '../../core/almanac/almanac.ts'
 import { dayStar, type Star, type YMD } from '../../core/luoshu/index.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { BRANCHES } from './flyingstars.ts'
+import { dayPillar } from '../../core/lunisolar/index.ts'
 import { EN, FLYINGSTARS_WORDS, type Activity, type FlyingStarsWords } from './words.ts'
-import { daysInMonth } from '../../core/time/index.ts'
+import { daysInMonth, weekdayOf } from '../../core/time/index.ts'
 import type { AlmanacVerdict } from '../../core/tone/index.ts'
+import type { Branch } from '../../core/ganzhi/index.ts'
 
 export type { Activity }
 type Verdict = AlmanacVerdict
@@ -24,14 +25,14 @@ export interface FsDay {
   date: YMD
   weekday: number
   ganzhi: string
-  branch: string
+  branch: Branch
   /** Daily flying star in the centre (日家紫白). */
   star: Star
   officer: string
   yi: string[]
   ji: string[]
   /** The branch this day clashes. */
-  clash: string
+  clash: Branch
   verdicts: Record<Activity, { verdict: Verdict; reasons: string[] }>
 }
 
@@ -58,12 +59,12 @@ export function fsDay(d: YMD, lang: Lang = 'en'): FsDay {
     renovate: judge('renovate', a.officer, a.yi, a.ji, w),
     start: judge('start', a.officer, a.yi, a.ji, w),
   }
-  const ganzhi = dayGanzhi(d)
+  const { stem, branch } = dayPillar(d.year, d.month, d.day)
   return {
     date: d,
-    weekday: new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay(),
-    ganzhi,
-    branch: ganzhi[1],
+    weekday: weekdayOf(d),
+    ganzhi: stem + branch,
+    branch,
     star: dayStar(d),
     officer: a.officer,
     yi: a.yi,
@@ -71,14 +72,6 @@ export function fsDay(d: YMD, lang: Lang = 'en'): FsDay {
     clash: a.clashBranch,
     verdicts,
   }
-}
-
-const STEMS = '甲乙丙丁戊己庚辛壬癸'
-/** Day stem and branch, counted from a known 甲子 day (16 December 2026). */
-export function dayGanzhi(d: YMD): string {
-  const n = Math.floor(Date.UTC(d.year, d.month - 1, d.day) / 86400000) - Math.floor(Date.UTC(2026, 11, 16) / 86400000)
-  const i = ((n % 60) + 60) % 60
-  return STEMS[i % 10] + BRANCHES[i % 12]
 }
 
 export function fsMonth(year: number, month: number, lang: Lang = 'en'): FsDay[] {

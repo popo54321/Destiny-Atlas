@@ -33,6 +33,7 @@ import { AGREE_WORDS, allAgree, DAY_TOPICS, type DayTopic } from '../../core/agr
 import { AgreeHeadline, AgreeRows, TraditionPicker, type FindNearest } from '../../shared/agree/AgreeBlock.tsx'
 import { monthRows, overallSentence } from '../../shared/agree/rows.ts'
 import { useTradition } from '../../shared/tradition.ts'
+import { monthWord } from './monthWord.ts'
 import PrintYear from './PrintYear.tsx'
 import { ArtYearFold } from './ArtYears.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
@@ -154,12 +155,14 @@ function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: YaMonth
   const w = pick(YA_WORDS, lang)
   const rated = m.arts.filter((a) => a.tone !== 'neutral').length
   const nearest = nearestMonth(months, m, lang)
+  /** The month's mark in a word: with several arts, the same word as the badge inside. */
+  const mark = monthWord(m, lang)
   const line = !one ? null : m.arts.length > 1 ? overallSentence(m.together.overall, lang) : m.arts[0]?.title
   return (
     <details className={`card ya-month ya-${one ? m.tone : 'neutral'}`} data-ask>
       <summary className="ya-month-head">
         <span className="ya-month-name">
-          <b>{m.label}</b> {one && m.arts.length > 0 && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
+          <b>{m.label}</b> {one && m.arts.length > 0 && <span className={`ya-tone ${m.tone}`}>{mark}</span>}
         </span>
         {!m.arts.length && <span className="ya-month-line small muted">{pick(W, lang).quietMonth}</span>}
         {line && <span className="ya-month-line small">{line}</span>}
@@ -226,7 +229,7 @@ function ToneKey() {
 /** Arts chosen but with no months to show: the true reason, and the page that does have something. */
 function Silent({ arts, timeKnown, lang }: { arts: ArtId[]; timeKnown: boolean; lang: Lang }) {
   const p = pick(W, lang)
-  const needsTime = (a: ArtId) => !timeKnown && (a === 'thai' || a === 'ziwei')
+  const needsTime = (a: ArtId) => !timeKnown && !!ARTS[a].yearAhead?.needsTime
   const name = (a: ArtId) => systemText(a, lang).name
   return (
     <section className="card ya-silent">
@@ -284,7 +287,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
           </p>}
           {rated && <div className="ya-strip" aria-label={p.monthByMonth}>
             {ya.months.map((m) => (
-              <span key={m.label} className={`ya-cell ${m.tone}`} data-ask-as="line" data-ask-say={`${m.label}: ${toneWord(m.tone)}`} title={`${m.label}: ${toneWord(m.tone)}`}>
+              <span key={m.label} className={`ya-cell ${m.tone}`} data-ask-as="line" data-ask-say={`${m.label}: ${monthWord(m, lang)}`} title={`${m.label}: ${monthWord(m, lang)}`}>
                 {STRIP[lang][m.month - 1]}
               </span>
             ))}
@@ -353,12 +356,12 @@ function ClashYearLink({ go }: { go?: (tab: string) => void }) {
   const w = pick(BIRTH_WORDS).fromYearAhead
   if (!go) return null
   return (
-    <p className="card ya-chong" data-no-ask>
+    <div className="card ya-chong" data-no-ask>
       <span>{w.text}</span>{' '}
       <button type="button" className="btn secondary" onClick={() => go('chong')}>
         {w.button}
       </button>
-    </p>
+    </div>
   )
 }
 

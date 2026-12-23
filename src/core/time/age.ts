@@ -8,8 +8,11 @@ export function birthdayIn(birth: YMD, year: number): YMD {
   return { year, month: birth.month, day: birth.day }
 }
 
+/** Someone's age on a date: the birthdays completed. */
+export const ageOn = (birth: YMD, on: YMD): number => on.year - birth.year - (ymdNumber(on) < ymdNumber(birthdayIn(birth, on.year)) ? 1 : 0)
+
 /** The age someone is going on today (อายุย่าง): one more than the birthdays completed. */
-export function runningAge(birth: YMD, today: YMD): number {
-  const full = today.year - birth.year - (ymdNumber(today) < ymdNumber(birthdayIn(birth, today.year)) ? 1 : 0)
-  return full + 1
-}
+export const runningAge = (birth: YMD, today: YMD): number => ageOn(birth, today) + 1
+
+/** 18 and over: love, money and work are read for grown-ups only. */
+export const isAdult = (birth: YMD, on: YMD): boolean => ageOn(birth, on) >= 18

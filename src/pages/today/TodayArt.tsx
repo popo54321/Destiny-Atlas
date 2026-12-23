@@ -9,6 +9,7 @@ import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
+import { Native } from '../../shared/Native.tsx'
 
 /** One art through the day: its verdict, best time, hours and, opened, its reasons. */
 export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDay; aim: Tr; waking: boolean; now?: number; today: boolean }) {
@@ -19,10 +20,10 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
   return (
     <div className="gd-art" data-ask>
       <div className="gd-art-head">
-        <b>{artName(a.art)}</b> <span className="today-term">{ART_NAMES[a.art].native}</span>{' '}
+        <b>{artName(a.art)}</b> <Native of={ART_NAMES[a.art].native} name={artName(a.art)} className="today-term" />{' '}
         <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a)}</span>
       </div>
-      <div className="small">{tr(artDayLine(a.grade, aim, today))}</div>
+      {!a.noView && <div className="small">{tr(artDayLine(a.grade, aim, today))}</div>}
       {best && (
         <div className="small">
           {pick(W).bestTime} {best.times}

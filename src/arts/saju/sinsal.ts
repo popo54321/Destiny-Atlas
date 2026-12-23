@@ -1,8 +1,9 @@
 // Korean Saju's 신살 (神殺): the 12신살 counted from the year or day branch, the special 신살 read
 // off the pillars, and the 삼재 years, which are the 역마, 육해 and 화개 branches of the birth year's
 // group. chart.ts puts them on the chart, daeun.ts on each 대운 and 세운.
-import { STEM_INFO, chartPairs, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { STEM_INFO, chartPairs, type Branch } from '../../core/ganzhi/index.ts'
 import type { PillarKey, SimplePillar } from '../bazi/pillars.ts'
+import { HONGYAN, NOBLEMAN, WENCHANG, YANGREN } from '../bazi/stars.ts'
 import { branchAt, branchIndex } from './korean.ts'
 
 // ---------- 12신살 ----------
@@ -37,8 +38,9 @@ export type ShinsalBasis = 'day-stem' | 'year-stem' | 'pillar' | 'day-pillar' | 
 /** Which side note a special 신살 carries. */
 export type ShinsalNote = 'year-stem' | 'yin-yangin' | 'mujin' | 'near-day' | 'adjacent' | 'far' | 'needle'
 
+export type ShinsalKo = '천을귀인' | '문창귀인' | '양인살' | '백호살' | '괴강살' | '귀문관살' | '원진살' | '홍염살' | '현침살'
 export interface ShinsalHit {
-  ko: string
+  ko: ShinsalKo
   hanja: string
   pillars: PillarKey[]
   base: string
@@ -48,10 +50,6 @@ export interface ShinsalHit {
   noteId?: ShinsalNote
 }
 
-const NOBLE: Record<Stem, string> = { 甲: '丑未', 戊: '丑未', 庚: '丑未', 乙: '子申', 己: '子申', 丙: '亥酉', 丁: '亥酉', 辛: '寅午', 壬: '卯巳', 癸: '卯巳' }
-const MUNCHANG: Record<Stem, Branch> = { 甲: '巳', 乙: '午', 丙: '申', 丁: '酉', 戊: '申', 己: '酉', 庚: '亥', 辛: '子', 壬: '寅', 癸: '卯' }
-const YANGIN: Record<Stem, Branch> = { 甲: '卯', 丙: '午', 戊: '午', 庚: '酉', 壬: '子', 乙: '辰', 丁: '未', 己: '未', 辛: '戌', 癸: '丑' }
-const HONGYEOM: Record<Stem, Branch> = { 甲: '午', 乙: '申', 丙: '寅', 丁: '未', 戊: '辰', 己: '辰', 庚: '戌', 辛: '酉', 壬: '子', 癸: '申' }
 const BAEKHO = ['甲辰', '乙未', '丙戌', '丁丑', '戊辰', '壬戌', '癸丑']
 const GOEGANG = ['庚辰', '庚戌', '壬辰', '壬戌', '戊戌']
 const HYEONCHIM = ['甲', '辛', '卯', '午', '申']
@@ -63,14 +61,14 @@ export function specialShinsal(pillars: SimplePillar[]): ShinsalHit[] {
   const year = pillars.find((p) => p.key === 'year')!
   const dm = day.stem
   const where = (test: (p: SimplePillar) => boolean) => pillars.filter(test).map((p) => p.key)
-  const add = (ko: string, hanja: string, ps: PillarKey[], base: string, basis: ShinsalHit['basis'], note?: string, noteId?: ShinsalNote) => {
+  const add = (ko: ShinsalKo, hanja: string, ps: PillarKey[], base: string, basis: ShinsalHit['basis'], note?: string, noteId?: ShinsalNote) => {
     if (ps.length) out.push({ ko, hanja, pillars: ps, base, note, basis, noteId })
   }
-  add('천을귀인', '天乙貴人', where((p) => NOBLE[dm].includes(p.branch)), `day stem ${dm} → ${[...NOBLE[dm]].join(' ')}`, { by: 'day-stem', chars: `${dm} → ${[...NOBLE[dm]].join(' ')}` })
-  if (year.stem !== dm) add('천을귀인', '天乙貴人', where((p) => p.key !== 'year' && NOBLE[year.stem].includes(p.branch)), `year stem ${year.stem} → ${[...NOBLE[year.stem]].join(' ')}`, { by: 'year-stem', chars: `${year.stem} → ${[...NOBLE[year.stem]].join(' ')}` }, 'Counted from the year stem, a secondary base.', 'year-stem')
-  add('문창귀인', '文昌貴人', where((p) => p.branch === MUNCHANG[dm]), `day stem ${dm} → ${MUNCHANG[dm]}`, { by: 'day-stem', chars: `${dm} → ${MUNCHANG[dm]}` })
+  add('천을귀인', '天乙貴人', where((p) => NOBLEMAN[dm].includes(p.branch)), `day stem ${dm} → ${[...NOBLEMAN[dm]].join(' ')}`, { by: 'day-stem', chars: `${dm} → ${[...NOBLEMAN[dm]].join(' ')}` })
+  if (year.stem !== dm) add('천을귀인', '天乙貴人', where((p) => p.key !== 'year' && NOBLEMAN[year.stem].includes(p.branch)), `year stem ${year.stem} → ${[...NOBLEMAN[year.stem]].join(' ')}`, { by: 'year-stem', chars: `${year.stem} → ${[...NOBLEMAN[year.stem]].join(' ')}` }, 'Counted from the year stem, a secondary base.', 'year-stem')
+  add('문창귀인', '文昌貴人', where((p) => p.branch === WENCHANG[dm]), `day stem ${dm} → ${WENCHANG[dm]}`, { by: 'day-stem', chars: `${dm} → ${WENCHANG[dm]}` })
   const yin = STEM_INFO[dm].polarity === 'Yin'
-  add('양인살', '羊刃殺', where((p) => p.branch === YANGIN[dm]), `day stem ${dm} → ${YANGIN[dm]}`, { by: 'day-stem', chars: `${dm} → ${YANGIN[dm]}` }, yin ? 'This is the yin-stem form; many Korean teachers count 양인 for yang stems only, so read it lightly.' : undefined, yin ? 'yin-yangin' : undefined)
+  add('양인살', '羊刃殺', where((p) => p.branch === YANGREN[dm]), `day stem ${dm} → ${YANGREN[dm]}`, { by: 'day-stem', chars: `${dm} → ${YANGREN[dm]}` }, yin ? 'This is the yin-stem form; many Korean teachers count 양인 for yang stems only, so read it lightly.' : undefined, yin ? 'yin-yangin' : undefined)
   add('백호살', '白虎殺', where((p) => BAEKHO.includes(p.stem + p.branch)), 'the pillar itself: 갑진 을미 병술 정축 무진 임술 계축', { by: 'pillar', chars: '갑진 을미 병술 정축 무진 임술 계축' })
   add('괴강살', '魁罡殺', GOEGANG.includes(dm + day.branch) ? ['day'] : [], 'the day pillar: 경진 경술 임진 임술 무술', { by: 'day-pillar', chars: '경진 경술 임진 임술 무술' }, 'Some schools also add 무진.', 'mujin')
   for (const [kind, ko, hanja] of [['gwimun', '귀문관살', '鬼門關殺'], ['wonjin', '원진살', '怨嗔殺']] as const) {
@@ -80,7 +78,7 @@ export function specialShinsal(pillars: SimplePillar[]): ShinsalHit[] {
       add(ko, hanja, [a.key, b.key], `branch pair ${a.branch}${b.branch}`, { by: 'pair', chars: a.branch + b.branch }, adjacent && touchesDay ? 'Next to the day branch, so it is felt most.' : adjacent ? 'Adjacent pillars, so it is clearly felt.' : 'Pillars far apart, so it is mild.', adjacent && touchesDay ? 'near-day' : adjacent ? 'adjacent' : 'far')
     }
   }
-  add('홍염살', '紅艶殺', where((p) => p.branch === HONGYEOM[dm]), `day stem ${dm} → ${HONGYEOM[dm]}`, { by: 'day-stem', chars: `${dm} → ${HONGYEOM[dm]}` })
+  add('홍염살', '紅艶殺', where((p) => p.branch === HONGYAN[dm]), `day stem ${dm} → ${HONGYAN[dm]}`, { by: 'day-stem', chars: `${dm} → ${HONGYAN[dm]}` })
   const needles = pillars.flatMap((p) => [p.stem, p.branch].filter((c) => HYEONCHIM.includes(c)).map((c) => ({ c, key: p.key })))
   if (needles.length >= 2 || needles.some((n) => n.key === 'day'))
     add('현침살', '懸針殺', [...new Set(needles.map((n) => n.key))], `needle-shaped characters 甲 辛 卯 午 申: ${needles.map((n) => n.c).join(' ')}`, { by: 'needles', chars: needles.map((n) => n.c).join(' ') }, 'Counted when it sits in the day pillar or appears twice or more. Some teachers also count 未.', 'needle')

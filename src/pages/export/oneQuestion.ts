@@ -82,7 +82,7 @@ export function* oneQuestionSteps(q: OneAsk): Generator<void, OneFacts> {
   const verdict = (r: RowResult | undefined): string => {
     const word = r && wordOf(r, lang)
     if (!r || !word) return w.noView
-    return [word, r.solo ? '' : r.sides && r.verdict === 'split' ? aw.splitLine(r.sides.yes.map((t) => aw.tradition[t.tradition]), r.sides.no.map((t) => aw.tradition[t.tradition])) : aw.agreeCount(r.agree, r.total)].filter(Boolean).join(lang === 'th' ? ' ' : '. ').replace(/\.$/, '')
+    return [word, r.solo ? '' : r.sides && r.verdict === 'split' ? aw.splitLine(r.sides.yes.map((t) => aw.tradition[t.tradition]), r.sides.no.map((t) => aw.tradition[t.tradition])) : aw.agreeCount(r)].filter(Boolean).join(lang === 'th' ? ' ' : '. ').replace(/\.$/, '')
   }
 
   let when: string

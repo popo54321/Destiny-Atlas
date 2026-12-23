@@ -2,6 +2,7 @@
 // from here, so the English and Thai files no longer import each other.
 import type { Palace, Relation, Star } from './ninestar.ts'
 import type { StarText } from './texts.ts'
+import type { YMD } from '../../core/time/index.ts'
 
 export interface PeriodDirs {
   best: string[]
@@ -28,10 +29,10 @@ export interface NineStarWords {
   relation: Record<Relation, string>
   periodPlain: Record<Palace, { short: string; text: string }>
   numberWord: Record<Star, string>
-  /** Start of a solar month, "4 February 2027", from the table's "4 Feb" and the year. */
-  monthStart: (start: string, year: number) => string
-  /** The same start in short form, "4 Feb 2027", for the detailed month list. */
-  monthStartShort: (start: string, year: number) => string
+  /** "4 February 2027". */
+  date: (d: YMD) => string
+  /** "4 Feb 2027", for the detailed month list. */
+  shortDate: (d: YMD) => string
   homeSpot: (dir: string) => string
   /** The first part of a star's nature text, for the inner side and the headline. */
   natureBrief: (s: Star) => string

@@ -28,7 +28,7 @@ export const thai: ArtModule = {
   exportSize: { perDay: 420, profile: 1300, msPerDay: 0.08 },
   lucky: thaiLucky,
   // The months are read in yearahead/yearAhead.ts, which works the window out once.
-  yearAhead: { keyDates: yearEvents },
+  yearAhead: { keyDates: yearEvents, needsTime: true },
   topics: thaiTopics,
   article: { en: articleEn, th: articleTh },
 }

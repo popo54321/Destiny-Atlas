@@ -6,8 +6,8 @@ import type { Lang } from '../../i18n/lang.ts'
 import { DAY_MASTER } from '../bazi/texts.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
 import type { Structure } from '../bazi/strength.ts'
-import { BRANCH_INFO, type Branch, type TenGod } from '../../core/ganzhi/index.ts'
-import { BRANCH_TTI, GROUP_KO, STAGE_KO, elKo, godKo, gzKo, stageKo } from './korean.ts'
+import { BRANCH_INFO, type Branch, type TenGod, type Element } from '../../core/ganzhi/index.ts'
+import { BRANCH_TTI, GROUP_KO, elKo, godKo, gzKo, stageKo } from './korean.ts'
 import {
   AREA_PLAIN,
   BODY_PLAIN,
@@ -23,7 +23,6 @@ import {
   VERDICT_PLAIN,
   YEAR_TIP,
   energy,
-  lowerFirst,
   unbracket,
 } from './plainTexts.ts'
 import { PILLAR_KO } from './chart.ts'
@@ -33,7 +32,6 @@ import {
   ELEMENT_LUCK,
   GROUP_TEXT,
   ILGAN,
-  MONTH_NAMES,
   NUMBER_WORDS,
   RELATION_TEXT,
   SHINSAL12_TEXT,
@@ -44,13 +42,12 @@ import {
   godText,
 } from './texts.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../../core/text/index.ts'
-import type { Element } from '../../core/ganzhi/index.ts'
+import { andList as list, cap, lowerFirst } from '../../core/text/index.ts'
 import type { SajuWords, YearRole } from './words.types.ts'
+import { MONTHS_EN } from '../../i18n/dates.ts'
 
 export type { StrengthFacts, Season, YearRole, YearWhy, YongsinFacts, PatternFacts, SajuWords } from './words.types.ts'
 
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 const pk = (k: PillarKey) => `${PILLAR_KO[k].ko} (${PILLAR_KO[k].en.toLowerCase()} pillar)`
 const GROUP_EN: Record<Structure, string> = { Companion: 'peers', Output: 'output', Wealth: 'wealth', Influence: 'authority', Resource: 'resource' }
 const groupName = (g: Structure) => `${GROUP_KO[g]} (${GROUP_EN[g]})`
@@ -70,38 +67,26 @@ const ROLE_YEAR: Record<YearRole, string> = {
 export const EN: SajuWords = {
   list,
   sentence: (x) => `${cap(x)}.`,
-  cap,
   ilgan: ILGAN,
   dayMaster: DAY_MASTER,
   stemPlain: STEM_PLAIN,
   animal,
   groupText: GROUP_TEXT,
   groupPlain: GROUP_PLAIN,
-  godText,
   godName: GOD_EN,
-  stageName: Object.fromEntries(Object.entries(STAGE_KO).map(([k, v]) => [k, v.en])),
   pillarName: { year: PILLAR_KO.year.en, month: PILLAR_KO.month.en, day: PILLAR_KO.day.en, hour: PILLAR_KO.hour.en },
   stageText: STAGE_TEXT,
   shinsal12Text: SHINSAL12_TEXT,
-  shinsalText: SHINSAL_TEXT,
-  relationText: RELATION_TEXT,
   spousePalace: SPOUSE_PALACE,
-  elementHealth: ELEMENT_HEALTH,
   elementLuck: ELEMENT_LUCK,
   elementPlain: ELEMENT_PLAIN,
-  bodyPlain: BODY_PLAIN,
   godPlain: GOD_PLAIN,
-  partnerPlain: PARTNER_PLAIN,
   areaPlain: AREA_PLAIN,
   tensionPlain: TENSION_PLAIN,
   verdictPlain: VERDICT_PLAIN,
-  yearTip: YEAR_TIP,
-  chapterTip: CHAPTER_TIP,
   verdictKo: VERDICT_KO,
   pillar: pk,
-  groupName,
   energy,
-  colourPlain: unbracket,
 
   shinsalLine: (h, pillars) => `${h.ko} (${h.hanja}) in your ${pillars}, from ${h.base}: ${SHINSAL_TEXT[h.ko]}.${h.note ? ` ${h.note}` : ''}`,
   seunLine: (y, gender) => {
@@ -162,7 +147,7 @@ export const EN: SajuWords = {
     plainTitle: 'Where life pulls and where it flows',
     intro:
       '합 (合) joins, 충 (沖) clashes, 형 (刑) punishes, 파 (破) breaks, 해 (害) harms and 원진 (怨嗔) resents. Each pillar stands for a part of life: year for ancestors and the wider world, month for parents and work, day for you and your spouse, hour for children and later life.',
-    bullet: (r, pillars) => `${r.ko} (${r.hanja}) between your ${pillars}: ${r.detail}. ${cap(RELATION_TEXT[r.ko] ?? '')}.`,
+    bullet: (r, pillars) => `${r.ko} (${r.hanja}) between your ${pillars}: ${r.detail}. ${cap(RELATION_TEXT[r.ko])}.`,
     hub: (hub, others) => `Most of the friction in your life runs through ${AREA_PLAIN[hub]}. It rubs against ${list(others.map((k) => AREA_PLAIN[k]))}.`,
     some: (all) => `There is some friction between ${list(all.map((k) => AREA_PLAIN[k]))}.`,
     effects: (effects) => `In practice that can mean ${list(effects)}. Give these things time and space; forcing them rarely helps.`,
@@ -242,7 +227,7 @@ export const EN: SajuWords = {
     title: 'Ten-year luck',
     plainTitle: 'Your ten-year chapters',
     p1: (o) =>
-      `대운 (大運, great luck) changes every ten years. Your 대운 run ${o.forward ? 'forwards (순행)' : 'backwards (역행)'}, because ${o.gender === 'male' ? 'a man' : 'a woman'} born in a ${o.yang ? 'yang' : 'yin'} year (${o.yearStem}) runs ${o.forward ? 'forwards' : 'backwards'}. Your 대운수 (大運數, start number) is ${o.daeunsu}: the first 대운 began on ${o.start.day} ${MONTH_NAMES[o.start.month - 1]} ${o.start.year}.`,
+      `대운 (大運, great luck) changes every ten years. Your 대운 run ${o.forward ? 'forwards (순행)' : 'backwards (역행)'}, because ${o.gender === 'male' ? 'a man' : 'a woman'} born in a ${o.yang ? 'yang' : 'yin'} year (${o.yearStem}) runs ${o.forward ? 'forwards' : 'backwards'}. Your 대운수 (大運數, start number) is ${o.daeunsu}: the first 대운 began on ${o.start.day} ${MONTHS_EN[o.start.month - 1]} ${o.start.year}.`,
     ages: `Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.`,
     current: (o) => `You are now in the ${o.gz} 대운 (${o.start} to ${o.end}): ${VERDICT_KO[o.verdict]}.`,
     bullet: (p, gender) =>
@@ -270,7 +255,7 @@ export const EN: SajuWords = {
       return `Overall it ${VERDICT_LOOKS[v]}, ${YEAR_TIP[v]}${good}${bad}`
     },
     plainSamjae: `It is also one of your three careful years in Korean folk belief. Take extra care with risky deals, contracts and travel, but there is no need to fear it.`,
-    ending: (y, last) => `In the Korean count ${y} ends on ${last.day} ${MONTH_NAMES[last.month - 1]} ${last.year}, so for new plans go by ${y + 1}.`,
+    ending: (y, last) => `In the Korean count ${y} ends on ${last.day} ${MONTHS_EN[last.month - 1]} ${last.year}, so for new plans go by ${y + 1}.`,
   },
   years: {
     title: 'The next few years',

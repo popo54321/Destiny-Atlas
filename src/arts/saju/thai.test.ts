@@ -15,9 +15,9 @@ const ENGLISH = /\b(the|and|your|you|with|from|year|years|pillar|pillars|stem|br
 describe('Korean Saju in Thai', () => {
   it('has every table filled for every key', () => {
     const tables = [
-      'ilgan', 'dayMaster', 'stemPlain', 'animal', 'groupText', 'groupPlain', 'godName', 'stageName', 'pillarName', 'stageText', 'shinsal12Text', 'shinsalText',
-      'relationText', 'spousePalace', 'elementHealth', 'elementLuck', 'elementPlain', 'bodyPlain', 'godPlain', 'partnerPlain', 'areaPlain',
-      'tensionPlain', 'verdictPlain', 'yearTip', 'chapterTip', 'verdictKo',
+      'ilgan', 'dayMaster', 'stemPlain', 'animal', 'groupText', 'groupPlain', 'godName', 'pillarName', 'stageText', 'shinsal12Text', 
+      'spousePalace', 'elementLuck', 'elementPlain', 'godPlain', 'areaPlain',
+      'tensionPlain', 'verdictPlain', 'verdictKo',
     ] as const
     for (const t of tables) {
       const en = EN[t] as Record<string, unknown>

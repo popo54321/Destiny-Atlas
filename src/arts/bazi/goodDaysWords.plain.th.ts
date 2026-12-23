@@ -1,16 +1,15 @@
 // ภาษาไทยแบบเข้าใจง่ายสำหรับดวงจีนในหน้าหาฤกษ์ (ROADMAP 8e). Same shape as BAZI_GD_TH: each
 // reason leads with everyday Thai, and the art's own term follows after the TERM mark
 // (src/calendar/gooddays/term.ts). Entries left as BAZI_GD_TH were plain already.
-import { ANIMAL } from '../../calendar/gooddays/hours.th.ts'
+import { ANIMAL, ziPart } from '../../calendar/gooddays/hours.th.ts'
 import { pt, termOf, textOf, withTerm } from '../../calendar/gooddays/term.ts'
 import type { Role } from '../../calendar/purposes.ts'
-import type { Branch, PillarName } from '../../core/ganzhi/index.ts'
+import type { PillarName } from '../../core/ganzhi/index.ts'
 import { thaiList as list } from '../../i18n/thai.ts'
 import type { BaziGdWords } from './goodDaysWords.ts'
 import { BAZI_GD_TH, EL, acts, god, officer } from './goodDaysWords.th.ts'
 
 const godTerm = (lucky: boolean, g: string) => `${lucky ? '黃道 ทางเหลือง' : '黑道 ทางดำ'} ${god(g)}`
-const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? ` ${late}` : branch === '子' ? ' ช่วงต้น' : '')
 
 const ROLE: Record<Role, string> = { Wealth: 'เงิน', Output: 'ไอเดียและผลงาน', Influence: 'ตำแหน่งและอำนาจ', Resource: 'คนช่วยและการเรียน', Companion: 'เพื่อนและพวกพ้อง' }
 const PILLAR: Record<PillarName, string> = { year: 'ปีเกิด', month: 'เดือนเกิด', day: 'วันเกิด', hour: 'เวลาเกิด' }

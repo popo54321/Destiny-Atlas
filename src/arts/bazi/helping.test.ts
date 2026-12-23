@@ -9,7 +9,7 @@ import { meetMonth, meetPillar, meetYear, nextGoodYear, stretchOfYear } from './
 import { helpingElement } from './helping.ts'
 import { chineseLuck } from './lucky.ts'
 import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
-import type { SimplePillar } from './pillars.ts'
+import { simplePillars, type SimplePillar } from './pillars.ts'
 import { baziReading } from './reading.ts'
 
 const today = new Date('2026-12-22T05:00:00Z')
@@ -17,7 +17,6 @@ const four = (s: string): SimplePillar[] => s.split(' ').map((gz, i) => ({ key: 
 const help = (s: string) => helpingElement(four(s))
 const born = (year: number, month: number, day: number, hour: number | null, minute: number, gender: 'male' | 'female') =>
   computeChart({ date: { year, month, day }, time: hour === null ? null : { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput)
-const simple = (c: ReturnType<typeof born>): SimplePillar[] => c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
 const said = (c: ReturnType<typeof born>, id: string, lang: 'en' | 'th' = 'en') => baziReading(c, today, lang).sections.find((s) => s.id === id)!.plain!.join(' ')
 
 describe('charts that follow, from 滴天髓闡微 (從象)', () => {
@@ -97,7 +96,7 @@ describe('roots', () => {
 
 describe('years inside their ten years', () => {
   const a = born(1994, 4, 15, 9, 31, 'male')
-  const n = simple(a)
+  const n = simplePillars(a)
   const h = a.analysis.help
   const luck = a.luck.pillars
 
@@ -159,7 +158,7 @@ describe('years inside their ten years', () => {
     for (let i = 0; i < people; i++) {
       const t = new Date(Date.UTC(1950, 0, 1) + i * 54.7 * 86400000)
       const c = born(t.getUTCFullYear(), t.getUTCMonth() + 1, t.getUTCDate(), (i * 7) % 24, (i * 13) % 60, i % 2 ? 'male' : 'female')
-      const p = simple(c)
+      const p = simplePillars(c)
       for (let y = 2020; y < 2032; y++) seen[meetYear(y, p, c.analysis.help, c.luck.pillars).verdict]++
       if (!c.luck.pillars.some((l) => meetPillar(l.stem, l.branch, p, c.analysis.help).verdict === 'favourable')) without++
     }

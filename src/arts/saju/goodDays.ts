@@ -2,12 +2,13 @@
 // (충) with the person's day and year branches, 윤달 (leap month) customs, 삼재 years, holidays and
 // the person's lucky and quiet days by age (생기복덕, ageDays.ts).
 import { CLASH_USE, CLASH_YEAR_GOOD_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, UNLUCKY_EASED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
-import { SIX_CLASH, pairKey, BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { BRANCHES, STEMS, clashes, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { NOBLEMAN } from '../bazi/stars.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
 import { AGE_DAY_POINTS, ageDay } from './ageDays.ts'
 import { samjaeOf } from './sinsal.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
-import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
+import { meanSolarOffsetMinutes, zoneOffsetMinutes } from '../../chart/engine/time.ts'
 import { doubleHours } from '../../calendar/gooddays/doubleHours.ts'
 import { Tally, type ArtDay, type DayCtx, type Place, type SlotRating, type TimeSlot, type YMD } from '../../calendar/gooddays/types.ts'
 import { ruleId } from '../../calendar/purposes.ts'
@@ -49,8 +50,6 @@ const NO_OFFICE = new Set(['ranked', 'competition'])
 /** Grade cuts: Excellent, Good, Fair. */
 const CUTS: [number, number, number] = [5, 3, -1.5]
 
-const clash = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
-
 export function koreanDay(ctx: DayCtx): ArtDay {
   const pid = ruleId(ctx.purpose)
   const words = gdWords(ctx.lang, ctx.plain)
@@ -83,13 +82,13 @@ export function koreanDay(ctx: DayCtx): ArtDay {
   // 충 with the person.
   const p = ctx.person
   if (p) {
-    if (clash(d.ilJin.branch, p.sajuDayBranch)) {
+    if (clashes(d.ilJin.branch, p.sajuDayBranch)) {
       if (pid === 'funeral' || pid === 'prayer') t.bad(1, w.clashDayRite(`${d.ilJin.stem}${d.ilJin.branch}`, p.sajuDayBranch))
       else t.block(w.clashDayBlock(`${d.ilJin.stem}${d.ilJin.branch}`, p.sajuDayBranch))
     }
-    if (clash(d.ilJin.branch, p.yearBranch)) t.bad(2, w.clashYear(d.ilJin.branch, p.yearBranch))
+    if (clashes(d.ilJin.branch, p.yearBranch)) t.bad(2, w.clashYear(d.ilJin.branch, p.yearBranch))
     const sy = solarYearMonth(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day, 3))
-    const sam = samjaeOf(p.yearBranch, sy.yearBranch as Branch)
+    const sam = samjaeOf(p.yearBranch, sy.yearBranch)
     // 삼재 is three whole years, so it says nothing about one day against the next: a reminder, with no points.
     if (sam && pid !== 'prayer' && pid !== 'funeral') t.bad(0, w.samjae(sam))
   }
@@ -141,12 +140,6 @@ export function hourGod(dayBranch: Branch, hourBranch: Branch) {
   return HOUR_GODS[(BRANCHES.indexOf(hourBranch) - start + 12) % 12]
 }
 
-/** 천을귀인 (天乙貴人) by day stem: 甲戊庚 丑未, 乙己 子申, 丙丁 亥酉, 壬癸 卯巳, 辛 寅午. */
-const GWIIN: Record<Stem, Branch[]> = {
-  甲: ['丑', '未'], 戊: ['丑', '未'], 庚: ['丑', '未'], 乙: ['子', '申'], 己: ['子', '申'],
-  丙: ['亥', '酉'], 丁: ['亥', '酉'], 壬: ['卯', '巳'], 癸: ['卯', '巳'], 辛: ['寅', '午'],
-}
-
 /**
  * Minutes the 시 boundaries sit after the clock's odd hours at this place: the zone's meridian
  * against the local one, to the nearest 5 minutes (Seoul: 32 → 30, as Korean almanacs give it).
@@ -154,45 +147,48 @@ const GWIIN: Record<Stem, Branch[]> = {
 export function lmtShift(d: YMD, place: Place): number {
   const noon = Date.UTC(d.year, d.month - 1, d.day, 12)
   const zone = zoneOffsetMinutes(place.timeZone, noon - 7 * 3_600_000)
-  return Math.round((zone - place.longitude * 4) / 5) * 5
+  return Math.round((zone - meanSolarOffsetMinutes(place.longitude, zone)) / 5) * 5
 }
 
 function koreanSlots(ctx: DayCtx, stem: Stem, branch: Branch, shift: number, words: GoodDaysWords): TimeSlot[] {
   const w = words.korean
   const pid = ruleId(ctx.purpose)
   const p = ctx.person
-  const dayStem = STEMS.indexOf(stem)
   return doubleHours(shift).map((h): TimeSlot => {
     const i = BRANCHES.indexOf(h.branch)
-    // 시 stems by 시두법 (甲己 days begin 甲子): a piece past midnight is the next day's 자시.
-    const hs = STEMS[((dayStem % 5) * 2 + i + (h.part === 1 ? 2 : 0)) % 10]
-    const god = hourGod(branch, h.branch)
+    // Where the 시 start over an hour late, 해시 runs past midnight: its last piece is still the day before's.
+    const before = h.part === -1 && h.branch !== '子'
+    const dayStem = before ? STEMS[(STEMS.indexOf(stem) + 9) % 10] : stem
+    const dayBranch = before ? BRANCHES[(BRANCHES.indexOf(branch) + 11) % 12] : branch
+    // 시 stems by 시두법 (甲己 days begin 甲子): the late 자시 takes the next day's.
+    const hs = STEMS[((STEMS.indexOf(dayStem) % 5) * 2 + i + (h.part === 1 && h.branch === '子' ? 2 : 0)) % 10]
+    const god = hourGod(dayBranch, h.branch)
     const notes = [w.god(god)]
     let score = god.yellow ? 2 : -1
     let poor = false
-    if (GWIIN[stem].includes(h.branch)) {
+    if (NOBLEMAN[dayStem].includes(h.branch)) {
       score += 1
       notes.push(w.gwiin)
     }
-    const clashDay = clash(h.branch, branch)
+    const clashDay = clashes(h.branch, dayBranch)
     if (clashDay) {
       poor = true
-      notes.push(w.clashDay(branch))
+      notes.push(w.clashDay(dayBranch))
     }
     if (p) {
-      if (clash(h.branch, p.sajuDayBranch)) {
+      if (clashes(h.branch, p.sajuDayBranch)) {
         notes.push(w.clashMyDay(p.sajuDayBranch))
         if (pid === 'funeral' || pid === 'prayer') score -= 1
         else poor = true
       }
-      if (clash(h.branch, p.yearBranch)) {
+      if (clashes(h.branch, p.yearBranch)) {
         score -= 1
         notes.push(w.clashMyYear(p.yearBranch))
       }
     }
     const rating: SlotRating = poor || score < 0 ? 'poor' : score >= 2 ? 'good' : 'fair'
     // The advice agrees with the rating: a lucky hour god never speaks for an hour that clashes.
-    const use = clashDay ? CLASH_USE : rating === 'poor' && god.yellow ? CLASH_YOU_USE : rating === 'fair' ? (god.yellow ? (p && clash(h.branch, p.yearBranch) ? CLASH_YEAR_GOOD_USE : LUCKY_WEAK_USE) : UNLUCKY_EASED_USE) : godUse(god.hanja)
+    const use = clashDay ? CLASH_USE : rating === 'poor' && god.yellow ? CLASH_YOU_USE : rating === 'fair' ? (god.yellow ? (p && clashes(h.branch, p.yearBranch) ? CLASH_YEAR_GOOD_USE : LUCKY_WEAK_USE) : UNLUCKY_EASED_USE) : godUse(god.hanja)
     const label = w.hourLabel(i, `${hs}${h.branch}`, h.branch, h.part)
     return { from: h.from, to: h.to, rating, label, note: words.semi(notes), use }
   })

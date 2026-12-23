@@ -3,7 +3,8 @@
 // practice; the points are the app's own scale. A window is a stretch of time with something to do in
 // it, never a promise, and the year's own mark (good, mixed, needs care) stays beside it.
 import { BRANCHES, STEMS, type Branch, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
-import type { YMD } from '../../core/time/index.ts'
+import { isAdult } from '../../core/time/age.ts'
+import { todayYmd, type YMD } from '../../core/time/index.ts'
 import type { Verdict } from '../bazi/flow.ts'
 import { stretchNow } from '../bazi/luckNow.ts'
 import { fromDayNumber } from '../../core/lunisolar/index.ts'
@@ -11,7 +12,7 @@ import { ipchun, termsAround } from './almanac.ts'
 import type { SajuChart } from './chart.types.ts'
 import { pillarMeets, seun, type SeunYear } from './daeun.ts'
 
-export const SUBJECTS = ['love', 'money', 'work', 'study', 'output'] as const
+const SUBJECTS = ['love', 'money', 'work', 'study', 'output'] as const
 export type Subject = (typeof SUBJECTS)[number]
 
 const WEALTH: TenGod[] = ['正财', '偏财']
@@ -23,7 +24,7 @@ const OUTPUT: TenGod[] = ['食神', '伤官']
 export const loveStars = (gender: SajuChart['gender']): TenGod[] => (gender === 'female' ? RANK : WEALTH)
 /** Under this share the chart is thin in money (as the Money part says), so skill doesn't yet turn into it. */
 const HAS_WEALTH = 10
-export function starsOf(c: SajuChart, s: Subject): TenGod[] {
+function starsOf(c: SajuChart, s: Subject): TenGod[] {
   switch (s) {
     case 'love':
       return loveStars(c.gender)
@@ -38,15 +39,9 @@ export function starsOf(c: SajuChart, s: Subject): TenGod[] {
   }
 }
 
-/** Love, money and work are read for people of 18 and over; anyone younger gets study only. */
-export function isAdult(c: SajuChart, on: YMD): boolean {
-  const b = c.base.input.date
-  return on.year - b.year - (on.month < b.month || (on.month === b.month && on.day < b.day) ? 1 : 0) >= 18
-}
-
 type Meets = ReturnType<typeof pillarMeets>
 /** Points for one year or month. `period` is the ten-year stretch running then, for a year. */
-export function starPoints(m: Meets, stars: readonly TenGod[], love: boolean, period?: { stemGod: TenGod; branchGod: TenGod }): number {
+function starPoints(m: Meets, stars: readonly TenGod[], love: boolean, period?: { stemGod: TenGod; branchGod: TenGod }): number {
   const withDay = (...kinds: string[]) => m.links.some((l) => kinds.includes(l.zh) && l.with.includes('day'))
   return (
     (stars.includes(m.stemGod) ? 2 : 0) +
@@ -59,7 +54,7 @@ export function starPoints(m: Meets, stars: readonly TenGod[], love: boolean, pe
 
 /** From this many points a year is a strong one; from OPEN on, it is worth a try. */
 export const STRONG = 4
-export const OPEN = 2
+const OPEN = 2
 const YEARS = 10
 const SHOWN = 3
 
@@ -73,7 +68,7 @@ export interface MonthWindow {
   /** The last day. */
   to: YMD
 }
-export interface SubjectWindows {
+interface SubjectWindows {
   subject: Subject
   stars: TenGod[]
   /** The best three at most, best first. */
@@ -92,7 +87,7 @@ const byBest = (a: { points: number; verdict: Verdict }, b: { points: number; ve
 const periodIn = (c: SajuChart, year: number) => stretchNow(c.daeun, new Date(year, 7, 5))
 
 /** The ten years from `from` with their points for some stars, those with fewer than two left out. */
-export function openYears(c: SajuChart, stars: readonly TenGod[], love: boolean, from: number, years: SeunYear[] = seun(c, from, YEARS)): YearWindow[] {
+function openYears(c: SajuChart, stars: readonly TenGod[], love: boolean, from: number, years: SeunYear[] = seun(c, from, YEARS)): YearWindow[] {
   return years.map((y) => ({ year: y.year, points: starPoints(y, stars, love, periodIn(c, y.year)), verdict: y.verdict })).filter((y) => y.points >= OPEN)
 }
 export const loveYears = (c: SajuChart, from: number): YearWindow[] => openYears(c, loveStars(c.gender), true, from)
@@ -134,9 +129,9 @@ export interface Windows {
 
 /** `from` is the first Saju year to look at: this one, or the next when this one is nearly over. */
 export function windowsOf(c: SajuChart, from: number, today: Date): Windows {
-  const date: YMD = { year: today.getFullYear(), month: today.getMonth() + 1, day: today.getDate() }
+  const date = todayYmd(today)
   const now = Math.floor(Date.UTC(date.year, date.month - 1, date.day) / 86_400_000)
-  const adult = isAdult(c, date)
+  const adult = isAdult(c.base.input.date, date)
   const years = seun(c, from, YEARS)
   const subjects = SUBJECTS.filter((s) => adult || s === 'study').flatMap((subject): SubjectWindows[] => {
     const stars = starsOf(c, subject)

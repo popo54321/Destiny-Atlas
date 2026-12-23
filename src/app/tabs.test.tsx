@@ -157,8 +157,8 @@ describe('the shell', () => {
     ['read', ['Readings', 'Year ahead'], 'Readings'],
     ['chart', ['Readings', 'Year ahead'], 'Readings'],
     ['year', ['Readings', 'Year ahead'], 'Year ahead'],
-    ['calendar', ['Calendar', 'Find a good day for…', 'Best days by month'], 'Calendar'],
-    ['gooddays', ['Calendar', 'Find a good day for…', 'Best days by month'], 'Find a good day for…'],
+    ['calendar', ['Calendar', 'Good days', 'Best days by month'], 'Calendar'],
+    ['gooddays', ['Calendar', 'Good days', 'Best days by month'], 'Good days'],
     ['today', [], undefined],
     ['match', [], undefined],
     ['more', [], undefined],
@@ -213,7 +213,7 @@ describe('the shell', () => {
     show('more')
     await until(() => box.querySelectorAll('.more-row').length > 0)
     const rows = [...box.querySelectorAll<HTMLButtonElement>('.more-row')]
-    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Short readings', 'Charms', 'Places to pray', 'Chants', 'My promises and thanks', 'Clash year (ปีชง)', 'Your birthday', 'Rahu, Saturn and Jupiter moves', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Export', 'Settings'])
+    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Short readings', 'Charms', 'Places to pray', 'Chants', 'My promises and thanks', 'Clash year (ปีชง)', 'Your birthday', 'Rahu, Saturn and Jupiter moves', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Ask AI', 'Settings'])
     act(() => rows[13].click())
     expect(location.hash).toBe('#names')
     expect(here()).toBe('More')

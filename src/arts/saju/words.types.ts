@@ -85,8 +85,6 @@ export interface SajuWords {
   list: (xs: string[]) => string
   /** A clause made into a sentence (capital and full stop in English). */
   sentence: (x: string) => string
-  /** The first letter in capitals, where the language has them. */
-  cap: (x: string) => string
 
   ilgan: Record<Stem, { ko: string; image: string }>
   dayMaster: Record<Stem, { nature: string; strengths: string; cautions: string }>
@@ -94,37 +92,23 @@ export interface SajuWords {
   animal: Record<Branch, string>
   groupText: Record<Structure, { heavy: string; none: string; work: string; money: string }>
   groupPlain: Record<Structure, { name: string; heavy: string; none: string; work: string; money: string }>
-  godText: (g: TenGod, gender: string) => string
   /** A ten god's everyday name, for the calendar's day detail. */
   godName: Record<TenGod, string>
-  /** A 12운성 stage's everyday name, shown beside the Korean in the chart table. */
-  stageName: Record<string, string>
   /** "Year", "Month" and so on, under the Korean pillar names in the chart table. */
   pillarName: Record<PillarKey, string>
   stageText: Record<string, string>
   shinsal12Text: Record<Shinsal12, string>
-  shinsalText: Record<string, string>
-  relationText: Record<string, string>
   spousePalace: Record<TenGod, string>
-  elementHealth: Record<Element, string>
   elementLuck: Record<Element, LuckLine>
   elementPlain: Record<Element, { word: string; gist: string }>
-  bodyPlain: Record<Element, string>
   godPlain: Record<TenGod, string>
-  partnerPlain: Record<TenGod, string>
   areaPlain: Record<PillarKey, string>
   tensionPlain: Record<string, string>
   verdictPlain: Record<Verdict, string>
-  yearTip: Record<Verdict, string>
-  chapterTip: Record<Verdict, string>
   verdictKo: Record<Verdict, string>
   /** "시주 (hour pillar)". */
   pillar: (k: PillarKey) => string
-  /** "비겁 (peers)". */
-  groupName: (g: Structure) => string
   energy: (e: Element) => string
-  /** A colour line without its Korean note, for plain mode. */
-  colourPlain: (colour: string) => string
 
   /** One special 신살 hit, for the detailed list and for Export. */
   shinsalLine: (h: ShinsalHit, pillars: string) => string

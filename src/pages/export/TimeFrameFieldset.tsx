@@ -43,7 +43,7 @@ export default function TimeFrameFieldset({ opts, update, range, days, noBirthPl
         {w.maxDays(days > 0 ? `${days} day${days === 1 ? '' : 's'}. ` : '', MAX_YEARS, days > 0 ? `${days} วัน ` : '')}
       </p>
       <div className="small">
-        {w.timesOnTheCalendar}{' '}
+        <div>{w.timesOnTheCalendar}</div>
         <label>
           <input type="radio" name="export-place" checked={opts.place === 'birth'} onChange={() => update({ place: 'birth' })} /> {w.theBirthPlace}
         </label>{' '}

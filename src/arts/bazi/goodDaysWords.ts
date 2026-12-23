@@ -11,6 +11,8 @@ import type { Role } from '../../calendar/purposes.ts'
 
 /** The Chinese almanac's verdict on a day, as facts, so each language can word it. */
 export interface ChineseDayFacts {
+  /** The day's own pillar, "甲子". */
+  pillar: string
   nothing: boolean
   /** "Nothing else" (餘事勿取) and this matter is not on the list: what the list names. */
   onlyListed: string[] | null
@@ -36,9 +38,11 @@ export interface ChineseDayFacts {
     clashYear: YearClash | null
     yearPillar: string
     verdict: 'favourable' | 'challenging' | 'mixed'
-    notes: ({ kind: 'el'; what: 'stem' | 'branch'; el: Element; good: boolean } | { kind: 'clash'; with: PillarName[]; zh: string })[]
+    notes: ({ kind: 'el'; what: 'stem' | 'branch'; el: Element; good: boolean } | { kind: 'clash'; with: PillarName[]; zh: string; detail: string })[]
     harmony: { zh: string; detail: string }[]
     helps: Role[]
+    /** What the day's pillar adds to the score for this person. */
+    points: number
   }
 }
 
@@ -66,8 +70,7 @@ export interface BaziGdWords {
   best: (range: string, gz: string, why: string[]) => string
   slotsNote: (chart: boolean) => string
   dayPillar: (gz: string) => string
-  /** The day's almanac lines; null keeps the almanac finder's own English (rateDay.ts). */
-  day: (f: ChineseDayFacts) => { reasons: string[]; warnings: string[] } | null
+  day: (f: ChineseDayFacts) => { reasons: string[]; warnings: string[] }
 }
 
 /** English for the twelve hour gods (lunar-typescript gives simplified forms). */
@@ -76,7 +79,8 @@ export const HOUR_GOD_EN: Record<string, string> = {
   天刑: 'Heavenly Punishment', 朱雀: 'Red Bird', 白虎: 'White Tiger', 天牢: 'Heavenly Prison', 玄武: 'Black Tortoise', 勾陈: 'Hooked Array',
 }
 
-const lowerActs = (terms: string[]) => terms.map(enActivity).join(', ').toLowerCase()
+const acts = (terms: string[]) => terms.map(enActivity).join(', ')
+const lowerActs = (terms: string[]) => acts(terms).toLowerCase()
 
 export const BAZI_GD_EN: BaziGdWords = {
   pathHour: (lucky, god) => `${lucky ? 'Yellow' : 'Black'} Path hour, ${god} ${HOUR_GOD_EN[god] ?? ''}`.trim(),
@@ -92,9 +96,42 @@ export const BAZI_GD_EN: BaziGdWords = {
     const name = `${stem}${branch} ${BRANCH_INFO[branch].animal} hour`
     return part === 1 ? `${name} (late 子, counted with the next day)` : branch === '子' ? `${name} (early 子)` : name
   },
-  bestWhy: (f) => [...(f.lucky ? [`Yellow Path hour (${f.god})`] : []), ...(f.fits.length ? [`suits ${f.fits.map(enActivity).join(', ')}`] : []), ...(f.el ? [`${f.el} hour helps you`] : [])],
+  bestWhy: (f) => [...(f.lucky ? [`Yellow Path hour (${f.god})`] : []), ...(f.fits.length ? [`suits ${acts(f.fits)}`] : []), ...(f.el ? [`${f.el} hour helps you`] : [])],
   best: (range, gz, why) => `${range} (${gz} hour${why.length ? `: ${why.join(', ')}` : ''})`,
   slotsNote: (chart) => `The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour${chart ? ' and your Bazi chart' : ''}.`,
   dayPillar: (gz) => `Day pillar ${gz}.`,
-  day: () => null,
+  day: (f) => {
+    const reasons: string[] = []
+    const warnings: string[] = []
+    if (f.nothing) warnings.push('The almanac marks this day "nothing is suitable".')
+    if (f.monthBreak === 'ban') warnings.push('Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.')
+    if (f.onlyListed) warnings.push(f.onlyListed.length ? `The almanac allows only ${acts(f.onlyListed)} today and nothing else (餘事勿取).` : 'The almanac allows nothing beyond everyday business today (餘事勿取).')
+    if (f.wedding?.yearBreak) warnings.push('The day clashes with the year (歲破), which many families avoid for a wedding.')
+    if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? 'The day before an equinox or solstice (四離), avoided for weddings by custom.' : 'The day before a new season (四絕), avoided for weddings by custom.')
+    if (f.wedding?.sanNiang) warnings.push(`Lunar day ${f.wedding.sanNiang}, a San Niang day (三娘煞): some families avoid it for weddings.`)
+    if (f.wedding?.home) warnings.push(`A day old books keep free of weddings and long trips home (${f.wedding.home}).`)
+    if (f.wedding?.mansion) warnings.push(`The old almanac's star of the day (${f.star}) isn't one for weddings.`)
+    if (f.suits.length) reasons.push(`Almanac says suitable for ${acts(f.suits)}.`)
+    if (f.avoid.length) warnings.push(`Almanac says avoid ${acts(f.avoid)}.`)
+    if (f.yellow) reasons.push(`Yellow Path day (${f.god}).`)
+    else warnings.push(`Black Path day (${f.god}).`)
+    if (f.officerGood === true) reasons.push(`Officer ${f.officer} ${f.officerEn} is a good officer.`)
+    else if (f.monthBreak === 'allowed') reasons.push('Month-breaking day (月破, officer 破): this is one of the few things the almanac still allows on it.')
+    else if (f.officerGood === false && !f.monthBreak) warnings.push(`Officer ${f.officer} ${f.officerEn} is unfavourable for new starts.`)
+    if (f.mansion) reasons.push(`Lucky mansion ${f.mansion}.`)
+    const p = f.person
+    if (p) {
+      const branch = f.pillar[1]
+      if (p.clashYear === 'animal') warnings.unshift(`The day branch ${branch} clashes your year branch ${p.year} (your animal).`)
+      else if (p.clashYear) warnings.unshift(`The day ${f.pillar} clashes your birth year ${p.yearPillar}, stem and branch (${p.clashYear === 'same' ? '天比地沖' : '天剋地沖'}).`)
+      if (p.clashDay) warnings.push(`The day branch ${branch} clashes your day branch ${p.day} (your own 破日).`)
+      const note = (n: (typeof p.notes)[number]) =>
+        n.kind === 'el' ? `${n.what === 'stem' ? 'Stem' : 'Branch'} ${n.el} is ${n.good ? 'favourable' : 'unfavourable'}` : `clashes your ${n.with.join(' and ')} branch (${n.detail})`
+      if (p.verdict === 'favourable') reasons.push(`Good for you: ${p.notes.filter((n) => n.kind === 'el' && n.good).map(note).join(', ')}.`)
+      if (p.verdict === 'challenging') warnings.push(`Weak for your chart: ${p.notes.map(note).join(', ')}.`)
+      for (const h of p.harmony) reasons.push(`${h.zh} with your day pillar (${h.detail}).`)
+      if (p.helps.length) reasons.push(`The day's Ten Gods bring ${p.helps.join(' and ')}, which helps this purpose.`)
+    }
+    return { reasons, warnings }
+  },
 }

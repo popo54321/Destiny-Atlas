@@ -2,19 +2,22 @@
 // then the sections (from the sections registry): the charts across the whole width, a card to tap
 // for each section with one page, a wider card for each with more, a
 // smaller tile for each planned section, and the shell's other tabs.
-import { Suspense, lazy, useRef } from 'react'
+import { Suspense, lazy, useRef, useState } from 'react'
 import InstallButton from '../../install/InstallButton.tsx'
 import AppCard, { APP_CARD_ID } from '../../install/AppCard.tsx'
 import { INSTALL_WORDS } from '../../install/words.ts'
 import '../../install/install.css'
-import { GROUPS, groupText, saveGroupChoice, type GroupId } from '../../systems/groups.ts'
+import { groupInfo, groupText, type GroupId } from '../../systems/groups.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import { personLabel } from '../../people/people.ts'
+import { lensCultures, useLens } from '../../shared/lens/lens.ts'
+import { askReading } from '../readings/handoff.ts'
 import NewArtCard from '../../shared/lens/NewArtCard.tsx'
 import { Cow } from '../../mascot/Cow.tsx'
 import DateOnlyNote, { DateOnlyLine } from '../../people/DateOnlyNote.tsx'
+import type { DayView } from '../today/DayTabs.tsx'
 import QuickStart from './QuickStart.tsx'
 import { SectionPicture } from './pictures.tsx'
 import './home.css'
@@ -74,6 +77,8 @@ export default function HomePage({ sections, more, onGo }: Props) {
   const w = pick(W, lang)
   const { people, person, index, unfilled, view } = usePersonChart()
   const hasPerson = !unfilled
+  const cultures = lensCultures(useLens().lens)
+  const [day, setDay] = useState<DayView>('today')
   const head = useRef<HTMLHeadingElement>(null)
   // Never over the reading for everyone, which is what shows when the details give no chart.
   const name = view ? person.form.name.trim() : ''
@@ -84,13 +89,13 @@ export default function HomePage({ sections, more, onGo }: Props) {
   const several = ready.filter((s) => s.id !== 'charts' && s.links.length > 1)
   const planned = sections.filter((s) => s.placeholder)
   const openGroup = (g: GroupId) => {
-    saveGroupChoice(g)
+    askReading({ culture: g })
     onGo('read')
   }
 
   const yourDay = (
     <Suspense fallback={<p className="moo-luck yd-wait">…</p>}>
-      <YourDay />
+      <YourDay onView={setDay} />
     </Suspense>
   )
 
@@ -104,15 +109,15 @@ export default function HomePage({ sections, more, onGo }: Props) {
         </div>
       </div>
       <Links links={s.links} onGo={onGo} />
-      {s.id === 'charts' && (
+      {s.id === 'charts' && cultures.length > 1 && (
         <div className="moo-cultures">
           <p className="small">{w.byCulture}</p>
           <div className="moo-culture-row">
-            {GROUPS.map((g) => {
-              const t = groupText(g, lang)
+            {cultures.map((id) => {
+              const { name } = groupText(groupInfo(id), lang)
               return (
-                <button key={g.id} className="moo-culture" aria-label={w.cultureReadings(t.name)} onClick={() => openGroup(g.id)}>
-                  {t.name}
+                <button key={id} className="moo-culture" aria-label={w.cultureReadings(name)} onClick={() => openGroup(id)}>
+                  {name}
                 </button>
               )
             })}
@@ -130,7 +135,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
           <div>
             <p className="moo-hello">{w.hello(name)}</p>
             <h2 ref={head} tabIndex={-1}>
-              {w.luckToday(name || (view && people.people.length > 1 ? personLabel(person, index, lang) : ''))}
+              {w.luck[day](name || (view && people.people.length > 1 ? personLabel(person, index, lang) : ''))}
             </h2>
           </div>
         </div>
@@ -153,7 +158,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
             </QuickStart>
           )}
           <DateOnlyNote />
-          <div className="moo-hero-actions">
+          <div className="btn-row moo-hero-actions">
             <button className="btn" onClick={() => onGo('today')}>
               {w.seeToday}
             </button>
