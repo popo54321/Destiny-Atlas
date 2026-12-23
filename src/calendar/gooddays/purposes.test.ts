@@ -109,8 +109,8 @@ describe('the modern purposes (games, luck and online)', () => {
           expect(['Excellent', 'Good', 'Fair', 'Avoid'], `${art} ${id}`).toContain(r!.grade)
           // Mahabote marks the whole day too, but for the Wednesdays it splits at noon.
           if (art === 'mahabote') continue
-          // Numerology, Sukuyō and the Tibetan art read the whole day.
-          if (art === 'numerology' || art === 'sukuyo' || art === 'tibetan') {
+          // Numerology, Sukuyō, the Tibetan art and Java read the whole day.
+          if (art === 'numerology' || art === 'sukuyo' || art === 'tibetan' || art === 'javabali') {
             expect(r!.slots, id).toBeUndefined()
             continue
           }
@@ -118,7 +118,7 @@ describe('the modern purposes (games, luck and online)', () => {
           if (r!.best) best++
           if (r!.slots!.some((s) => s.rating === 'good')) good++
         }
-        if (art === 'numerology' || art === 'sukuyo' || art === 'mahabote' || art === 'tibetan') continue
+        if (art === 'numerology' || art === 'sukuyo' || art === 'mahabote' || art === 'tibetan' || art === 'javabali') continue
         // Korean and Flying Stars rate every hour but name no single best time.
         if (art !== 'flyingstars' && art !== 'saju') expect(best, `${art} ${id} best time`).toBeGreaterThan(0)
         expect(good, `${art} ${id} good hours`).toBeGreaterThan(0)

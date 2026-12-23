@@ -27,6 +27,7 @@ export const COMBINE_EN: Article = {
         { lead: 'Western', text: 'Western astrology and numerology.' },
         { lead: 'Burmese', term: 'မြန်မာ', text: 'For those who add it. Its good and slow days are the same for every kind of start, so it has half a voice. Two of its rules are Thai rules too, most of the pairs of birth days and the days northern Thailand keeps free of celebrations, and those count once, on the Thai side.' },
         { lead: 'Tibetan', term: 'བོད', text: 'For those who add it. Only its day rules join the answer. Its yearly results, its directions and its match of two people stand on their own, and it gives no view on health or study.' },
+        { lead: 'Java and Bali', term: 'weton · dewasa', text: 'For those who add it. It has a rule for one matter only, opening a business. The rule comes from one village, so it has half a voice. Its couple sum is never counted.' },
       ],
     },
     {

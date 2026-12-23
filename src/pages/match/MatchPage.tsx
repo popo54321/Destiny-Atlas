@@ -329,6 +329,9 @@ function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a:
         {ui.and(a, b)} {one && countedArts(m).some((x) => !x.noMark) && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
       {one && <p>{summaryOf(m, lang)}</p>}
+      {m.arts.flatMap((x) => x.always ?? []).map((line) => (
+        <p key={line} className="small">{line}</p>
+      ))}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
           <div key={x.art} className="mt-bar-row" data-ask-as="line">

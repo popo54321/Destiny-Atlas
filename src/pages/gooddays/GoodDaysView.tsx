@@ -18,7 +18,7 @@ import { BANGKOK, addDays } from '../../core/time/index.ts'
 import type { Place } from '../../chart/engine/places.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
-import { ART_ORDER, type DayCtx } from '../../calendar/gooddays/types.ts'
+import { ART_ORDER, noViewLine, type DayCtx } from '../../calendar/gooddays/types.ts'
 import { useThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { RegionFold } from '../../shared/thaiRegion/RegionChoice.tsx'
 import { REGION_PURPOSES } from '../../arts/thaiRules.ts'
@@ -316,7 +316,7 @@ function GoodDays() {
         </>
       ) : (
         <>
-          <BestDays days={ranked} searched={span} lang={lang} people={askPeople} />
+          <BestDays days={ranked} silent={results[0] && noViewLine(results[0].arts, false)} searched={span} lang={lang} people={askPeople} />
           {shareCard && <SharePicture name="holy-moo-good-days" card={() => shareCard} people={useChart && who ? [cardPerson(who.person, who.index, lang)] : []} />}
         </>
       )}

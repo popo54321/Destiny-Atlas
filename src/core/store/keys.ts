@@ -37,6 +37,8 @@ export const KEYS = {
   sukuyoCalendar: 'bazi.sukuyoCalendar',
   burmeseCalendar: 'bazi.burmeseCalendar',
   tibetanCalendar: 'bazi.tibetanCalendar',
+  /** The month open in the Java and Bali calendar (J61). */
+  javaBaliCalendar: 'bazi.javaBaliCalendar',
   sajuCalendar: 'bazi.sajuCalendar',
   numerologyCalendar: 'bazi.numerologyCalendar',
   flyingstarsCalendar: 'bazi.flyingstarsCalendar',

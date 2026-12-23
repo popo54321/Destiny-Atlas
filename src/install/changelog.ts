@@ -12,6 +12,29 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'A new art from two islands: Java and Bali',
+      notes: [
+        'Your birth day has a second name in Java and in Bali, and the pair comes round every 35 days. See your day on each island and what an old list from each says about it.',
+        'A calendar with a tab for each island shows the market days, the days for opening a business and the Balinese moon.',
+        'Compatibility has a Javanese sum for couples, with a question to talk about and no score.',
+        'It’s switched off until you add it, from the card on Home or under “What to see”. If you combine the arts, it only joins in on opening a business.',
+        'When none of the arts you chose has a rule for a matter, the app now says so, and no longer calls it an ordinary day.',
+      ],
+    },
+    th: {
+      title: 'ศาสตร์ใหม่จากสองเกาะ: ชวาและบาหลี',
+      notes: [
+        'วันเกิดของคุณมีชื่อที่สองแบบชวาและแบบบาหลี เวียนมาทุก 35 วัน ดูได้ว่าแต่ละเกาะเรียกวันเกิดของคุณว่าอะไร และตำราเก่าว่าไว้อย่างไร',
+        'มีปฏิทินแยกแท็บของแต่ละเกาะ บอกวันตลาดนัด วันเหมาะจะเปิดร้าน และข้างขึ้นข้างแรมแบบบาหลี',
+        'หน้าดวงคู่มีสูตรชวาสำหรับคู่รัก มีคำถามให้ลองคุยกัน ไม่ให้คะแนน',
+        'ศาสตร์นี้ปิดไว้จนกว่าจะกดเพิ่ม จากการ์ดที่หน้าแรกหรือที่ “ดูดวงแบบไหน” ถ้ารวมทุกศาสตร์เป็นคำตอบเดียว จะมีผลเฉพาะเรื่องเปิดร้านหรือเริ่มธุรกิจ',
+        'ถ้าศาสตร์ที่เลือกไว้ไม่มีหลักเรื่องที่ถาม แอปจะบอกตรงๆ แทนที่จะบอกว่าเป็นวันกลางๆ',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Start again in one tap in “What to see”',
       notes: ['Ticked too many? “Customs only” now has an “Untick all” button, and you can undo it. With three or more traditions chosen, one tap keeps just one of them.'],
     },

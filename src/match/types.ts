@@ -73,6 +73,8 @@ export interface ArtMatch {
   noMark?: true
   /** The art has no answer for this pair, or the answer is counted elsewhere: shown, and left out when the arts are combined. */
   uncounted?: true
+  /** Lines that stand under every result, and on the picture to share too (Java). They are also among the points. */
+  always?: readonly string[]
   /** The rules behind the answer are another art's too: with that art in the choice this one isn't counted, and `why` says so. */
   sharedWith?: { art: ArtId; why: string }
   /** Thai, for a couple only: what the old books say of the two birth years (ROADMAP J66). Words only: it is not a point, so no score, topic or advice ever sees it. */

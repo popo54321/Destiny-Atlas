@@ -16,9 +16,9 @@ import type { ArtId } from './types.ts'
 const sorted = (xs: readonly string[]) => [...xs].sort()
 
 describe('art registry', () => {
-  it('holds each of the twelve arts once, under its own id', () => {
-    expect(ART_IDS).toHaveLength(12)
-    expect(new Set(ART_IDS).size).toBe(12)
+  it('holds each of the thirteen arts once, under its own id', () => {
+    expect(ART_IDS).toHaveLength(13)
+    expect(new Set(ART_IDS).size).toBe(13)
     expect(sorted(Object.keys(ARTS))).toEqual(sorted(ART_IDS))
     expect(sorted(Object.keys(ART_BASE))).toEqual(sorted(ART_IDS))
     expect(sorted(Object.keys(ART_ANSWERS))).toEqual(sorted(ART_IDS))
@@ -38,7 +38,7 @@ describe('art registry', () => {
   })
 
   it('keeps each page’s order as it was', () => {
-    expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan'])
+    expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan', 'javabali'])
     expect(SYSTEMS.map((s) => s.id)).toEqual([...ORDER.info])
     expect(ART_ORDER).toEqual([...ORDER.info])
     expect(ALL_GROUPED).toEqual([...ORDER.culture])
@@ -87,7 +87,7 @@ describe('art registry', () => {
   it('gives every art a reader for Good days, Compatibility and Export, and the lucky arts their rules', () => {
     // The first nine do everything; a later art may leave a part out, and then its list in ORDER does too.
     for (const slot of ['goodDays', 'calendar', 'match', 'export', 'yearAhead'] as const) expect(sorted(firstNine(ORDER[slot]))).toEqual(sorted(FIRST_NINE))
-    expect(ART_IDS.filter((id) => !hasSlot(id, 'yearAhead'))).toEqual(['sukuyo'])
+    expect(ART_IDS.filter((id) => !hasSlot(id, 'yearAhead'))).toEqual(['sukuyo', 'javabali'])
     for (const id of ART_IDS) {
       expect(typeof ARTS[id].goodDays === 'function', id).toBe(hasSlot(id, 'goodDays'))
       expect(typeof ARTS[id].match?.read === 'function', id).toBe(hasSlot(id, 'match'))

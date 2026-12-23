@@ -38,7 +38,7 @@ export function VerdictBadge({ v, lang, solo, word }: { v: Verdict | null; lang:
   const w = words(lang)
   // One art on its own: the word its own card uses for the same grade.
   if (solo && v) return <span className={`agree-badge ${v}`}>{tr(word ?? SOLO_WORD[v], lang)}</span>
-  return <span className={`agree-badge ${v ?? 'none'}`}>{v ? w.verdict[v] : w.noView}</span>
+  return <span className={`agree-badge ${v ?? 'none'}`}>{v ? w.verdict[v] : word ? tr(word, lang) : w.noView}</span>
 }
 
 /** An art's reason: its plain words, then its own term in small type (term.ts). */
@@ -119,13 +119,13 @@ function Nearest({ find, rowKey, lang }: { find: FindNearest; rowKey: string; la
 }
 
 /** The headline: the result, one sentence and how many traditions agree; the split note and firm don'ts under it. */
-export function AgreeHeadline({ r, sentence, lang, nearest, rowKey = 'purpose', follow = true, lead }: { r: RowResult; sentence: string; lang: Lang; nearest?: FindNearest; rowKey?: string; follow?: boolean; lead?: ReactNode }) {
+export function AgreeHeadline({ r, sentence, lang, nearest, rowKey = 'purpose', follow = true, lead, word }: { r: RowResult; sentence: string; lang: Lang; nearest?: FindNearest; rowKey?: string; follow?: boolean; lead?: ReactNode; /** The one art's own word where it has no view to give (ArtDay.word). */ word?: Tr }) {
   const w = words(lang)
   return (
     <div className={`agree-head${r.verdict === 'split' ? ' is-split' : ''}`}>
       <p className="agree-head-line">
         {lead}
-        <VerdictBadge v={r.verdict} lang={lang} solo={r.solo} word={r.traditions[0]?.arts[0]?.word} /> <span className="agree-sentence">{sentence}</span>{' '}
+        <VerdictBadge v={r.verdict} lang={lang} solo={r.solo} word={r.traditions[0]?.arts[0]?.word ?? word} /> <span className="agree-sentence">{sentence}</span>{' '}
         {r.total > 0 && r.verdict !== 'split' && !r.solo && <span className="small muted">{w.agreeCount(r.agree, r.total)}</span>}
       </p>
       {r.sides && (r.verdict === 'split' || r.settledBy) && <SplitNote r={r} lang={lang} nearest={nearest} rowKey={rowKey} follow={follow} />}

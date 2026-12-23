@@ -246,6 +246,26 @@ export const SYSTEMS: SystemInfo[] = [
     ],
     needs: 'Date of birth. The time matters only for a birth on Tibetan New Year’s Day.',
   },
+  {
+    id: 'javabali',
+    name: 'Java and Bali day count',
+    native: 'weton · dewasa',
+    ready: true,
+    origin: 'Java and Bali, two islands in Indonesia. Both use a five-day market week beside the seven-day one, and calendars there still print it. The lists of what each birth day means come from popular handbooks, and we couldn’t find the older text behind them.',
+    how: 'The weekday and the market day of your birth make one of 35 pairs, and each island has a list of what people born on that pair are like. In Java a new day starts at sunset and in Bali at sunrise, so many people have a different day on each island. The values of the two days add up to a number that is used in sums, for a couple or for opening a business.',
+    goodAt: [
+      'Your birth day has a second name in Java and in Bali, and it comes round every 35 days',
+      'What an old list from each island says about people born on your day',
+      'Days for opening a business, and something for a couple to talk about',
+    ],
+    limits: [
+      'It chooses days for opening a business and nothing else, by one village expert’s count. Bali’s own lists of days for each task aren’t in the app yet',
+      'It has nothing on the year ahead, health, lucky colours or lucky numbers',
+      'Java has several couple sums and they give different answers, so there is no score',
+      'No Javanese or Balinese reader has checked it yet',
+    ],
+    needs: 'Date of birth. With the time and place the app can tell which side of sunset or sunrise you were born on.',
+  },
 ]
 
 export const systemInfo = (id: ArtId) => SYSTEMS.find((s) => s.id === id)!

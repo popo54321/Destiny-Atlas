@@ -3,7 +3,7 @@ import { pick, type Lang } from '../../i18n/lang.ts'
 import ChineseWedding, { type Bride } from '../../calendar/ChineseWedding.tsx'
 import { PAIR_WORDS } from './pairWords.ts'
 
-const ORDER = ['thai', 'bazi', 'ninestar', 'vedic'] as const
+const ORDER = ['thai', 'bazi', 'ninestar', 'vedic', 'javabali'] as const
 
 /**
  * What families often keep beyond the day itself, for the arts being read (ROADMAP J38).

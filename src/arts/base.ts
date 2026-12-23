@@ -6,6 +6,7 @@ import type { ArtBase } from './base.types.ts'
 import type { ArtId } from './ids.ts'
 import { baziBase } from './bazi/base.ts'
 import { flyingstarsBase } from './flyingstars/base.ts'
+import { javabaliBase } from './javabali/base.ts'
 import { mahaboteBase } from './mahabote/base.ts'
 import { ninestarBase } from './ninestar/base.ts'
 import { numerologyBase } from './numerology/base.ts'
@@ -23,27 +24,27 @@ import { ziweiBase } from './ziwei/base.ts'
  */
 export const ORDER = {
   /** The All systems page, Good days, Today and the Calendar tab. */
-  info: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan'],
+  info: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan', 'javabali'],
   /** Culture by culture: the groups, the themes, Compatibility and Export. */
-  culture: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'sukuyo', 'saju', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan'],
+  culture: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'sukuyo', 'saju', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan', 'javabali'],
   /** Year ahead: the months' arts and the turning dates. */
   yearAhead: ['bazi', 'vedic', 'western', 'ninestar', 'ziwei', 'numerology', 'saju', 'thai', 'flyingstars', 'mahabote', 'tibetan'],
   /** Lucky colours and numbers. */
   lucky: ['thai', 'bazi', 'saju', 'vedic', 'western', 'ninestar', 'numerology'],
   /** About the arts. */
-  articles: ['bazi', 'saju', 'ziwei', 'ninestar', 'sukuyo', 'flyingstars', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan'],
+  articles: ['bazi', 'saju', 'ziwei', 'ninestar', 'sukuyo', 'flyingstars', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan', 'javabali'],
   /** Life periods: the rows, for the arts that mark long stretches of a life. */
   lifePeriods: ['thai', 'bazi', 'saju', 'ziwei', 'vedic', 'numerology', 'western', 'ninestar'],
   // What an art need not do (ArtModule): an art left out of one of these lists shows the page's
   // "this art doesn't do that" (shared/lens/NoSlot.tsx). registry.test.ts checks each list against the arts' code.
   /** Good days, Today and the dots on the month grid. */
-  goodDays: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan'],
+  goodDays: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan', 'javabali'],
   /** The Calendar tab's own calendar for the art. */
-  calendar: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan'],
+  calendar: ['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan', 'javabali'],
   /** Compatibility. */
-  match: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'sukuyo', 'saju', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan'],
+  match: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'sukuyo', 'saju', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan', 'javabali'],
   /** Export. */
-  export: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'sukuyo', 'saju', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan'],
+  export: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'sukuyo', 'saju', 'thai', 'vedic', 'western', 'numerology', 'mahabote', 'tibetan', 'javabali'],
 } as const satisfies Record<string, readonly ArtId[]>
 
 /** Every art, in the All systems order. */
@@ -80,4 +81,5 @@ export const ART_BASE: Record<ArtId, ArtBase> = {
   numerology: numerologyBase,
   mahabote: mahaboteBase,
   tibetan: tibetanBase,
+  javabali: javabaliBase,
 }

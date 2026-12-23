@@ -21,6 +21,7 @@ const EN: MonthGridWords = {
     western: 'the Moon’s shape that night',
     burmese: 'the Burmese lunar date: waxing while the Moon grows, waning while it shrinks',
     tibetan: 'the date of the Tibetan month; a number can stand twice or be left out',
+    javabali: 'the market day, from the five-day week of Java and Bali',
   },
 
   thaiShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,

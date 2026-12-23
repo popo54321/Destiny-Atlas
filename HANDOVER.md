@@ -2136,3 +2136,29 @@ The art is in `src/arts/tibetan/`: `tibetan.ts` (every sum and table), `words.ts
 **What it does to combined answers** (`node scripts/new-art-effect.ts tibetan`, 2027, three people; changed headlines, and split days before and after): with the first nine arts, any matter 27% (17% to 24%), wedding 5% (17% to 19%), move 17% (16% to 22%). With Thai alone, any matter 39% (0% to 10%), wedding 21%. With Western and numerology, 43%, and 6% to 8% of days go from good to care or back for any matter, a move or business. Only people who add the art see this. Split grows about as much as `app-fit.md` part 3 foresaw for one more voice, so the cut-offs were left alone; look at them again after J61.
 
 **Left empty, for want of a rule:** love, family, colours, numbers, life periods, hours, months. Dropped as the historian asked: the birth-number lines on nature, personal Moon places, the three kinds of animal, points for pebbles, "reputation".
+
+## Java and Bali, the thirteenth art (J61, added 22 December 2026)
+
+Everything of the art is in `src/arts/javabali/`: `birth.ts` (which day a birth belongs to), `javabali.ts` (the sums), `words.ts` and `words.th.ts` (every word), `calendarWords.ts` (the names of days and weeks; the month grid loads it for everyone, so keep the art's words out of it). The count itself is `src/core/javabali/cycle.ts` (210 days, 5 market days, 30 weeks) and `moon.ts` (the Balinese moon day).
+
+- **How it counts the birth time.** Java: a new day starts at sunset. Bali: at sunrise. Both by the sun at the birth place, from the clock time as typed, never from Bazi's sun time. About half of all births have two different days, so the page shows both side by side first. No birth time, or a birth within ten minutes of the change: the other possible day stands beside it. No place, or a sun that doesn't set: 18:00 and 06:00. Applying this to births is our own step, and the page says so.
+- **The islands are never added up.** Couples and opening days are Java's, from the Javanese day. The personal count is Bali's, from the Balinese day.
+- **By January 2029:** `moon.ts` covers 16 March 2010 to 4 March 2030 and a test in `cycle.test.ts` fails from January 2029. Check the new Nyepi date, then move `MOON_TO` on. The printed calendar is a fixed count, a day away from the real moon more than one time in three; don't replace it with `moonPhase`.
+- **What may be said** (`culture.md`, `sources.md`): never the 35 sign names (some are funeral words); the steps Lara and Pati only together with the other two under "How this is counted"; the eight couple names the same; nothing on death, illness or luck in games; no word on Java's religion. The Javanese "good direction" for work was left out too: its only source is a handbook named after Adam, read through a thesis on Islamic teaching. `pages.test.tsx` holds the names and words.
+- **Good days:** `business` and `sidehustle` only. Everything else is `noView`, "any important matter" too. Six days of the 210 are left out as the village expert does.
+- **Couples:** `noMark` and `uncounted`, always. The two fixed lines go under every result, on the page, in the copied text and on the picture.
+- **Left empty, for want of a rule:** Year ahead (the 210-day return is on the reading and the calendar), colours, numbers, direction, life periods, love and health.
+- **If Po wants the Balinese task days later:** `rules.md` 8 has the tables, corrected by `sources.md` 1 and 7. They need the eight-day and other small cycles of `calculation.md` 3, which `cycle.ts` doesn't have.
+
+**New in shared code:**
+- `noViewLine(arts)` in `calendar/gooddays/types.ts`: when no art read has a rule for the matter, Home, Today and Good days print the art's own line in place of "an ordinary day", and don't look for a better day. The month grid then explains no dots. Mahabote, Sukuyō and the Tibetan art get this too.
+- `speaksAlone` in `calendar/gooddays/agree.ts`: an art with no view no longer turns the one beside it from a single answer into a combined one, which has other cut-offs. Before this, adding Java and Bali to Thai changed 18% of days.
+- `ArtMatch.always`: lines that stand under every result, never folded, and on the picture.
+- `ArtBase.mascot: false`: no cow on pictures to share when every art chosen has it. The app's own cow stays in the header and on Home.
+- The note beside a tradition with half a voice now says "a single rule stands behind it", true of both that have one.
+
+**What it does to combined answers** (`node scripts/new-art-effect.ts javabali`): nothing for any matter, a wedding, a move, travel or a job. For opening a business the headline changes on 19% of days with the first nine or with Thai and Bazi, 43% with Thai alone and 76% with Western and numerology. None goes from good to care or back. Split days there go from 18% to 25% with the first nine.
+
+**Changes to earlier HANDOVER text:** "How each art counts the birth time" needs the line "Java: a new day starts at sunset. Bali: at sunrise." `javanese` and `balinese` now have `withCultures: ['javabali']`, so Galungan, Kuningan, Saraswati, Tumpek Wariga and Nyepi show and are told to people who add the art.
+
+**For the merge:** work/j61 already contains work/j59 (f194701) and work/j60 (7ea408e), with the shared lists in the order Mahabote, Tibetan, Java and Bali and the counts set to thirteen arts and 55 keys.

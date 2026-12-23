@@ -34,7 +34,7 @@ export interface TimeSlot {
  */
 export interface DayNote {
   /** 'cremation' belongs to the Good days page alone: Today and calendar files leave it out (ROADMAP J57). */
-  kind: 'setout' | 'isan' | 'north' | 'cremation' | 'weekday' | 'ryohan' | 'burmese' | 'tibetan'
+  kind: 'setout' | 'isan' | 'north' | 'cremation' | 'weekday' | 'ryohan' | 'burmese' | 'tibetan' | 'javabali'
   /** The line itself, the same for everyone. */
   text: string
   /** One more sentence that depends on the person. */
@@ -114,6 +114,16 @@ export const ART_ORDER: ArtId[] = [...ORDER.goodDays]
 
 /** The word for an art's day: its own where it has one, else the grade's. */
 export const dayWord = (a: Pick<ArtDay, 'grade' | 'word'>, lang: Lang = getLang()): string => tr(a.word ?? GRADE_WORD[a.grade], lang)
+
+/**
+ * What to say for a day when none of the arts read has a rule for the matter (ArtDay.noView), in place of "an
+ * ordinary day": each art's own line, after what it does say of that day (a note of its own kind). Null when any of
+ * them has a view. `day: false` leaves out what is about the one day, for an answer over many.
+ */
+export function noViewLine(arts: readonly ArtDay[], day = true): string | null {
+  if (!arts.length || !arts.every((a) => a.noView && a.slotsNote)) return null
+  return arts.flatMap((a) => [...(day ? (a.notes ?? []).filter((n) => n.kind === a.art).map((n) => n.text) : []), a.slotsNote!]).join(' ')
+}
 
 export const GRADE_POINTS: Record<Grade, number> = { Excellent: 3, Good: 2, Fair: 1, Avoid: -2 }
 

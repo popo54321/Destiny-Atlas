@@ -1,0 +1,20 @@
+/* Both birth days in two boxes of one size, and the tabs under them. */
+.jb-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0.6rem 0; }
+.jb-day { border: 1px solid var(--border); border-radius: 12px; background: var(--bg); padding: 10px 8px; text-align: center; }
+.jb-day span, .jb-day b { display: block; }
+.jb-day b { font-size: 1.1rem; color: var(--heading); overflow-wrap: anywhere; }
+@media (max-width: 340px) { .jb-two { grid-template-columns: 1fr; } }
+.jb-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0.8rem 0; }
+.jb-tabs button { min-height: 48px; border: 1px solid var(--accent); border-radius: 12px; background: var(--card); color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
+.jb-tabs button.on { background: var(--accent); color: #fcfdf4; }
+/* The 35 days: names down the side and across the top, squares between. */
+.jb-grid { display: grid; grid-template-columns: minmax(3.4em, auto) repeat(7, minmax(0, 1fr)); gap: 3px; max-width: 460px; margin: 0.6rem auto; align-items: center; }
+.jb-wd { font-size: 12px; text-align: center; }
+.jb-md { font-size: 13px; }
+.jb-box { aspect-ratio: 1; min-width: 0; padding: 0; border: 1px solid var(--border); border-radius: 4px; background: var(--card); color: var(--text); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.jb-box.mine { background: #e3e8b4; border: 2px solid var(--accent); }
+.jb-box[aria-pressed='true'] { outline: 2px solid var(--accent); outline-offset: 1px; }
+.jb-open { text-align: center; }
+.jb-open b, .jb-open span { display: block; }
+.jb-cal .day.jb-own { background: #e3e8b4; border-color: var(--accent); }
+.jb-cal .jb-word { overflow-wrap: anywhere; }

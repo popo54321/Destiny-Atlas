@@ -137,8 +137,8 @@ describe('Compatibility with one art', () => {
     save(`art:${art}`)
     const text = show(<MatchPage />)
     const head = box.querySelector('.mt-summary .mt-tone')?.textContent
-    // Mahabote and the Tibetan art give sentences and no mark (ArtMatch.noMark): no badge on the answer or on its card.
-    if (art === 'mahabote' || art === 'tibetan') {
+    // Mahabote, the Tibetan art and Java give a sentence and no mark (ArtMatch.noMark): no badge on the answer or on its card.
+    if (art === 'mahabote' || art === 'tibetan' || art === 'javabali') {
       expect(head).toBeUndefined()
       expect(box.querySelector('.mt-art .mt-tone')).toBeNull()
       expect(text).toMatch(/names the kind of tie you have and gives no score|in four parts of life and gives no score/)

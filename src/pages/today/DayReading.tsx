@@ -9,7 +9,7 @@ import '../../calendar/calendar.css'
 import '../gooddays/gooddays.css'
 import './today.css'
 import { nearestAgreedDay, run } from '../../calendar/gooddays/agree.ts'
-import { hm, wakingSlots, type ArtDay } from '../../calendar/gooddays/types.ts'
+import { hm, noViewLine, wakingSlots, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
@@ -156,6 +156,8 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           ctx={ctx}
           arts={ids}
           own={own}
+          word={solo ? arts[0].word : undefined}
+          silent={about(noViewLine(arts))}
         >
           {ownDay(!solo)}
         </DayVerdict>

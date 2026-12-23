@@ -92,6 +92,8 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const heads = isos.map((iso) => head?.(iso))
   const goodDays = isos.filter((_, k) => dotOf(heads[k]) === 'good').slice(0, 5)
   const allIn = heads.every((h) => h !== undefined)
+  /** The arts read name the days and mark none (ArtDay.noView), so there are no dots to explain. */
+  const silent = allIn && heads.every((h) => h?.verdict === null)
   const dotSource = dotArts.length > 1 ? dw.dotsAll : dotArts.length ? dw.dotsFrom(tr(ART_BASE[dotArts[0]].names.short, lang)) : ''
   /** Each day in words: for its button's name, and for "Ask AI" in place of the grid. */
   const said = isos.map((iso, k) => saidOf({ iso, trad: trad[k], fests: fests.get(iso) ?? [], dot: dotOf(heads[k]), plan: plan[k], today: iso === today, lang }))
@@ -189,10 +191,10 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           />
         ))}
       </div>
-      <p className="small muted mg-legend">
+      {!silent && <p className="small muted mg-legend">
         <span data-no-ask>{dw.legend} {dotArts.length > 1 && `${dw.legendSplit} `}</span>{dotSource}
         {chinese && views && <span data-no-ask> {dw.legendClash}</span>}
-      </p>
+      </p>}
       {key && (
         <section className="mg-key small">
           <b>{key.title}</b>
@@ -216,7 +218,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
       {chinese && views ? (
         <BestDays days={best} lang={lang} monthName={w.months[ym.month - 1]} />
       ) : (
-        allIn && (
+        allIn && !silent && (
           <section className="plan-best">
             <h4>{w.best}</h4>
             {goodDays.length ? (

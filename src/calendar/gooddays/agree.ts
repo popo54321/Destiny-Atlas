@@ -46,6 +46,9 @@ export function scoreOf(a: ArtDay, person: GdPerson | null): ArtScore {
 const scoresOf = (arts: readonly ArtDay[], person: GdPerson | null): ArtScore[] =>
   arts.map((a) => scoreOf(a.sharedWith && arts.some((x) => x.art === a.sharedWith) ? { ...a, noView: true } : a, person))
 
+/** One art speaks: the only one read, or the only one with a view. Its own answer then stands, so adding an art that has no rule for a matter changes nothing (Java and Bali). */
+const speaksAlone = (scores: readonly ArtScore[]): boolean => scores.length === 1 || scores.filter((x) => x.score !== null).length === 1
+
 /** What the combine needs beyond the day: the user's own tradition. */
 export interface AgreeOptions {
   own?: TraditionId | null
@@ -98,7 +101,8 @@ export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], b
     const a = map === 'mood' ? base.find((x) => x.art === id) : run(id, ctx, purposeById(map[topic]) ?? ctx.purpose)
     if (a) read.push(a)
   }
-  return combineRow(scoresOf(read, ctx.person), { own: opts.own, solo: arts.length === 1 })
+  const scores = scoresOf(read, ctx.person)
+  return combineRow(scores, { own: opts.own, solo: arts.length === 1 || (read.length === arts.length && speaksAlone(scores)) })
 }
 
 /**
@@ -121,10 +125,8 @@ export function* readInSteps(ctx: DayCtx, arts: readonly ArtId[], topics = !hasP
 
 /** The purpose's row: every art's verdict for the purpose, the traditions known for it counting double. */
 export function purposeRow(arts: readonly ArtDay[], purpose: Purpose, person: GdPerson | null, opts: AgreeOptions = {}): RowResult {
-  return combineRow(
-    scoresOf(arts, person),
-    { own: opts.own, boost: purposeBoost(purpose), solo: arts.length === 1 },
-  )
+  const scores = scoresOf(arts, person)
+  return combineRow(scores, { own: opts.own, boost: purposeBoost(purpose), solo: speaksAlone(scores) })
 }
 
 /**
@@ -137,11 +139,13 @@ export function dayAgree(ctx: DayCtx, arts: readonly ArtDay[], opts: AgreeOption
   if (!hasPurpose(ctx.purpose)) {
     const topics: Partial<Record<DayTopic, RowResult>> = {}
     for (const t of DAY_TOPICS) topics[t] = topicRow(t, ctx, ids, arts, opts)
-    const o = overall(topics, DAY_TOPICS, { own: opts.own, solo: arts.length === 1 })
+    const scores = scoresOf(arts, ctx.person)
+    const solo = speaksAlone(scores)
+    const o = overall(topics, DAY_TOPICS, { own: opts.own, solo })
     // The headline result is every art's general reading of the day ("Any important matter"); the
     // sentence comes from the topics. Averaging seven topics squeezes every day towards the middle,
     // so the topics alone would almost never give Good. A mostly split day stays Split.
-    const general = combineRow(scoresOf(arts, ctx.person), { own: opts.own, solo: arts.length === 1 })
+    const general = combineRow(scores, { own: opts.own, solo })
     const head = o.result.raw === 'split' ? o.result : general
     return { purpose: null, purposeRow: null, purposeTopics: [], topics, overall: { ...o, result: head }, head }
   }
