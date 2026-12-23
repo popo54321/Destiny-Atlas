@@ -14,6 +14,8 @@ import { setLens } from '../../shared/lens/lens.ts'
 import BirthdayPage from './BirthdayPage.tsx'
 import ChongPage from './ChongPage.tsx'
 
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
+
 let root: Root | null = null
 let box: HTMLDivElement
 const go = vi.fn()

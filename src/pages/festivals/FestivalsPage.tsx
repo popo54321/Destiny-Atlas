@@ -2,7 +2,7 @@
 // traditions in a year, with the dates worked out for that year, what each is for,
 // what to offer, what people do and an easy way in for someone new to it, links to
 // Good days and a calendar file. The data is in src/sections/festivals/.
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
@@ -11,7 +11,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { FESTIVALS, FESTIVAL_ORIGINS, festivalById } from '../../sections/festivals/data.ts'
-import { FESTIVAL_YEARS, datesOf, type FestivalDate } from '../../sections/festivals/dates.ts'
+import { FESTIVAL_YEARS, datesInSteps, datesOf, type FestivalDate } from '../../sections/festivals/dates.ts'
 import { firstTimeOf } from '../../sections/festivals/firstTime.ts'
 import { KINDS, type Festival, type GoodDaysLink, type Kind } from '../../sections/festivals/types.ts'
 import { kindOf } from '../../sections/festivals/upcoming.ts'
@@ -33,6 +33,8 @@ import { FESTIVALS_WORLD } from '../../sections/world.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { isOwn } from '../../shared/lens/lens.ts'
 import { restOf, useWorld } from '../../shared/lens/useWorld.ts'
+import { Loading } from '../../shared/Loading.tsx'
+import { useInSteps } from '../../shared/useInSteps.ts'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
 import { originsIn, type OriginId } from '../../systems/regions.ts'
@@ -198,6 +200,19 @@ function YearSwitch({ year, onChange }: { year: number; onChange: (y: number) =>
   )
 }
 
+const NONE: readonly Festival[] = []
+/**
+ * The dates take a phone a while, so they are worked out in steps: the app's own festivals first, then the
+ * world's, which count as not there until then. The years are the one shown and those around today, for what is on or next.
+ */
+function useDated(found: readonly Festival[], now: number, shown: number): { ready: boolean; world: readonly Festival[] } {
+  const years = useMemo(() => [...new Set([now - 1, now, now + 1, shown])], [now, shown])
+  const own = useMemo(() => () => datesInSteps(FESTIVALS, years), [years])
+  const ready = useInSteps(own, true) ?? false
+  const others = useMemo(() => (ready && found.length ? () => datesInSteps(found, years) : null), [ready, found, years])
+  return { ready, world: useInSteps(others) ? found : NONE }
+}
+
 export default function FestivalsPage({ go }: TabProps) {
   usePageArt(null)
   const [lang] = useLang()
@@ -212,10 +227,10 @@ export default function FestivalsPage({ go }: TabProps) {
   const [listYear, setListYear] = useState(today.year)
   // Starts on the culture chosen in the header (ROADMAP J16).
   // The rest of the world's come once the page has drawn (J100).
-  const { festivals: world } = useWorld(FESTIVALS_WORLD)
+  const { festivals: found } = useWorld(FESTIVALS_WORLD)
   useFollowed()
   const folds = useFolds()
-  const origins = originsIn([...FESTIVAL_ORIGINS, ...world.flatMap((f) => f.origins)])
+  const origins = originsIn([...FESTIVAL_ORIGINS, ...found.flatMap((f) => f.origins)])
   const [culture, setCulture] = useCultureFilter(origins)
   const [kind, setKind] = useState<Kind | null>(null)
   const [open, setOpen] = useState<string | null>(ask?.id ?? null)
@@ -223,7 +238,8 @@ export default function FestivalsPage({ go }: TabProps) {
     setOpen(id)
     window.scrollTo({ top: 0 })
   }
-  const festival = open ? (festivalById(open) ?? world.find((f) => f.id === open)) : undefined
+  const { ready, world } = useDated(found, today.year, year)
+  const festival = open ? (festivalById(open) ?? found.find((f) => f.id === open)) : undefined
   if (festival)
     return (
       <div className="shelf-page festivals-page">
@@ -238,14 +254,14 @@ export default function FestivalsPage({ go }: TabProps) {
   const thisYear = year === today.year
   // Without a filter the list is the app's own six calendars and the peoples chosen or followed; the rest of the world is in the fold.
   const all = [...FESTIVALS, ...(culture ? world : world.filter((f) => isOwn(f)))]
-  const inYear = (l: readonly Festival[], by: { culture?: typeof culture; kind: Kind | null }) => (thisYear ? yearAhead(l, today, by) : festivalsOf(l, year, by))
+  const inYear = (l: readonly Festival[], by: { culture?: typeof culture; kind: Kind | null }) => (!ready ? [] : thisYear ? yearAhead(l, today, by) : festivalsOf(l, year, by))
   const list = inYear(all, { culture, kind })
   const rest = inYear(restOf(FESTIVALS, world, list.map((x) => x.f), (l) => [...l], (f) => f.origins), { kind })
-  const next = nextFestivals(all, today, culture)
+  const next = ready ? nextFestivals(all, today, culture) : []
   // What is still to come first, then the monthly days, then what is over, folded up.
   const yearly = list.filter((x) => kindOf(x.f) !== 'monthly')
   const monthly = list.filter((x) => kindOf(x.f) === 'monthly')
-  const past = thisYear ? festivalsOf(all, year, { culture, kind }).filter((x) => kindOf(x.f) !== 'monthly' && !x.about && x.all.every((d) => isOver(d, today))) : []
+  const past = ready && thisYear ? festivalsOf(all, year, { culture, kind }).filter((x) => kindOf(x.f) !== 'monthly' && !x.about && x.all.every((d) => isOver(d, today))) : []
   const card = ({ f, date, about }: Dated) => (
     <ShelfCard
       key={f.id}
@@ -286,7 +302,7 @@ export default function FestivalsPage({ go }: TabProps) {
       <AdjustRow
         className="shelf-adjust"
         title={w.adjustTitle}
-        summary={[thisYear ? w.shownAhead(list.length) : w.shownShort(list.length, w.yearName(year)), filterLabel(culture, w.cultures, lang), kind && w.kinds[kind]].filter(Boolean).join(' · ')}
+        summary={[!ready ? w.yearName(year) : thisYear ? w.shownAhead(list.length) : w.shownShort(list.length, w.yearName(year)), filterLabel(culture, w.cultures, lang), kind && w.kinds[kind]].filter(Boolean).join(' · ')}
       >
         <div className="shelf-filters">
           <YearSwitch
@@ -300,6 +316,8 @@ export default function FestivalsPage({ go }: TabProps) {
           <Pills label={w.kind} options={KINDS.map((id) => ({ id, label: w.kinds[id] }))} value={kind} onChange={setKind} />
         </div>
       </AdjustRow>
+      {!ready ? <Loading /> : (
+        <>
       <AddToCalendar list={adding} file={`festivals-${year}${culture ? `-${culture}` : ''}`} />
       {!kind && adding.length > 0 && monthly.length > 0 && <p className="small muted">{w.addNoteMonthly}</p>}
       <ShelfList
@@ -329,6 +347,8 @@ export default function FestivalsPage({ go }: TabProps) {
       <WorldFold entries={rest} peopleOf={(x) => x.f.origins} folds={folds}>
         {(l) => <div className="shelf-cards">{l.map(card)}</div>}
       </WorldFold>
+        </>
+      )}
     </div>
   )
 }

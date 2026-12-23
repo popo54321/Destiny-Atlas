@@ -3,8 +3,6 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
-import { sukuyo as articleEn } from './article.ts'
-import { sukuyo as articleTh } from './article.th.ts'
 import { sukuyoBase } from './base.ts'
 import { sukuyoExport } from './export.ts'
 import { sukuyoDay } from './goodDays.ts'
@@ -22,5 +20,4 @@ export const sukuyo: ArtModule = {
   export: sukuyoExport,
   exportSize: { perDay: 150, profile: 1700, msPerDay: 0.05 },
   topics: sukuyoTopics,
-  article: { en: articleEn, th: articleTh },
 }

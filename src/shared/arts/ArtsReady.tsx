@@ -6,6 +6,7 @@ import { use, useEffect, type ReactNode } from 'react'
 import type { ArtId } from '../../arts/ids.ts'
 import { artsToWaitFor, isMissing, tryAgain, whyMissing } from '../../arts/loadParts.ts'
 import { andList } from '../../core/text/index.ts'
+import { repairIfMissing } from '../../install/missingFile.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { systemText } from '../../systems/systems.ts'
@@ -39,8 +40,7 @@ function Missing({ arts }: { arts: ArtId[] }) {
   const why = whyMissing(arts[0])
   useEffect(() => {
     // A download that arrived broken, or a new version since the page was opened: fetch good files.
-    // Offline there is nothing to fetch.
-    if (navigator.onLine) void import('../../install/androidUpdate.ts').then((m) => (m.isMissingFileError(why) ? m.repairMissingFiles() : false))
+    repairIfMissing(why)
   }, [why])
   return (
     <div className="card arts-missing" role="alert">

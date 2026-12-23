@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { baziMethod } from './goodDaysMethod.ts'
 import { baziMatchNames } from './matchNames.ts'
-import { bazi as articleEn } from './article.ts'
-import { bazi as articleTh } from './article.th.ts'
 import { baziBase } from './base.ts'
 import { wealthDirection } from './direction.ts'
 import { baziDaily } from './daily.ts'
@@ -31,5 +29,4 @@ export const bazi: ArtModule = {
   yearAhead: { month: baziMonth, keyDates: baziEvents },
   dayDirection: wealthDirection,
   topics: baziTopics,
-  article: { en: articleEn, th: articleTh },
 }

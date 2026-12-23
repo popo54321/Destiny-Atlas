@@ -12,6 +12,8 @@ import YearAheadPage from './YearAheadPage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
+
 const PO = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
 
 let root: Root | null = null

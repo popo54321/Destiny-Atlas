@@ -1,5 +1,5 @@
 // What the clash-year page and the birthday page share: the person's birth details as these
-// pages need them, dates and animals in words, and a place by its id.
+// pages need them, and dates and animals in words.
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
@@ -8,8 +8,6 @@ import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { ANIMAL_TH } from '../../people/thaiNames.ts'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
-import { PLACES } from '../../sections/pray/data.ts'
-import type { Place } from '../../sections/pray/types.ts'
 import { BIRTH_WORDS } from './words.ts'
 
 /** The chosen person, or null when nobody's birth details are in yet. */
@@ -38,6 +36,3 @@ export function longDate(d: YMD, lang: Lang): string {
 
 /** "Dog", "จอ". */
 export const animalName = (b: Branch, lang: Lang): string => (lang === 'th' ? ANIMAL_TH[b] : BRANCH_INFO[b].animal)
-
-/** A place in Places to pray, by its id. The test checks every id these pages use. */
-export const placeById = (id: string): Place => PLACES.find((p) => p.id === id)!

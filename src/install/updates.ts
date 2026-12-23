@@ -1,11 +1,10 @@
 // "App and updates": which build this is, and checking for a newer one.
-// vite.config.ts builds a stamp (time and commit) into the page as __BUILD__ and writes the
+// vite.config.ts puts a stamp (time and commit) in index.html as __BUILD__ and writes the
 // same stamp to version.json. The service worker never stores version.json, so fetching it
 // always gives the newest build on the site. The page itself is fetched fresh when online
 // (public/sw.js), so updating is a reload.
 import { ANDROID_PACKAGE } from './android.ts'
-import { isStandalone } from './install.ts'
-import { isNative } from './native.ts'
+import { isNative, isStandalone } from './native.ts'
 import { dateAtOffset } from '../core/time/index.ts'
 import { monthYear } from '../i18n/dates.ts'
 

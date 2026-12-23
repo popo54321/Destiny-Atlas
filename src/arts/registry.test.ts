@@ -8,6 +8,7 @@ import { SEALS } from '../systems/pageTheme.ts'
 import { SYSTEMS } from '../systems/systems.ts'
 import { THEMES } from '../systems/themes.ts'
 import { ARTS, ART_BASE, ART_IDS, FIRST_NINE, ORDER, firstNine, hasSlot } from './registry.ts'
+import { ART_ARTICLES } from './articles.ts'
 import { ART_ANSWERS } from './answers.ts'
 import { ART_CALENDARS } from './calendars.ts'
 import { ART_VIEWS } from './views.ts'
@@ -61,8 +62,8 @@ describe('art registry', () => {
   it('gives every art an article, a theme, a seal and its page names', () => {
     for (const id of ART_IDS) {
       const a = ARTS[id]
-      expect(a.article.en.id, id).toBe(id)
-      expect(a.article.th.id, id).toBe(id)
+      expect(ART_ARTICLES[id].en.id, id).toBe(id)
+      expect(ART_ARTICLES[id].th.id, id).toBe(id)
       expect(THEMES[id], id).toBe(a.theme)
       expect(a.theme.accent, id).toMatch(/^#[0-9a-f]{6}$/)
       expect(SEALS[id], id).toBe(a.names.seal)

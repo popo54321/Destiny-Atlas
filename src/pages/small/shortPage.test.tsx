@@ -14,6 +14,8 @@ import ReadPage from '../readings/ReadPage.tsx'
 import YearAheadPage from '../yearahead/YearAheadPage.tsx'
 import ShortPage from './ShortPage.tsx'
 
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
+
 let root: Root | null = null
 let box: HTMLDivElement
 const go = vi.fn()

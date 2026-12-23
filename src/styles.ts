@@ -3,6 +3,7 @@
 // sheets load with their page, so they always come after these, whichever page was opened first. A part
 // drawn on several pages whose rules can meet another sheet's on the same element belongs here too: left
 // out, it would come before or after the page's own sheet by chance.
+import './fonts/fonts.css'
 import './index.css'
 import './app/shell.css'
 import './app/wide.css'

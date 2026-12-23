@@ -11,6 +11,7 @@
 // - colours to wear: the Chinese day colours for you (src/arts/bazi/lucky.ts).
 // No React here, so the print page and the tests use it too.
 import { getCalendar, type CalendarDay } from '../core/almanac/index.ts'
+import { whole } from '../core/steps.ts'
 import { almanacFor } from '../core/almanac/almanac.ts'
 import type { TenGod } from '../core/ganzhi/index.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
@@ -83,8 +84,16 @@ function planDay(d: CalendarDay, person: GdPerson): PlanDay {
 }
 
 /** Every day of a month for the person, in the time zone given (hours from UTC; the device's in mid-month by default). */
-export function monthPlan(year: number, month: number, person: GdPerson, utcOffset = deviceOffset(new Date(year, month - 1, 15))): PlanDay[] {
-  return getCalendar(year, { utcOffset, month }).map((d) => planDay(d, person))
+export const monthPlan = (year: number, month: number, person: GdPerson, utcOffset?: number): PlanDay[] => whole(monthPlanInSteps(year, month, person, utcOffset))
+
+/** The same, stopping after each day, for the Calendar (shared/useInSteps.ts). */
+export function* monthPlanInSteps(year: number, month: number, person: GdPerson, utcOffset = deviceOffset(new Date(year, month - 1, 15))): Generator<void, PlanDay[]> {
+  const out: PlanDay[] = []
+  for (const d of getCalendar(year, { utcOffset, month })) {
+    yield
+    out.push(planDay(d, person))
+  }
+  return out
 }
 
 /** A month's best days for the person: good for them, on a day officer that allows it, with no clash. */

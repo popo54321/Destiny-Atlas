@@ -14,6 +14,8 @@ import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import CalendarPage from './CalendarPage.tsx'
 import { closeNewestPanel, openPanels } from '../../app/back.ts'
 
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
+
 // Po, as in src/golden/fixtures.ts (which this happy-dom test cannot load: it replaces localStorage).
 const FORM = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
 

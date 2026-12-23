@@ -3,7 +3,8 @@
 // beforeinstallprompt event); Safari on iPhone and iPad does not, so there the
 // app shows the Share, then Add to Home Screen steps instead.
 import { createStore, useStore } from '../core/store/index.ts'
-import { isNative } from './native.ts'
+import { isNative, isStandalone } from './native.ts'
+import { setUpOffline } from './offline.ts'
 
 interface InstallPromptEvent extends Event {
   prompt: () => Promise<void>
@@ -27,7 +28,7 @@ export function setUpInstall(win: Window = window): void {
   })
   if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     win.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {
+      navigator.serviceWorker.register('./sw.js').then(setUpOffline, () => {
         // No offline copy, but the app still works online.
       })
     })
@@ -43,9 +44,6 @@ export function installState(opts: { standalone: boolean; hasPrompt: boolean; us
   if (/iPhone|iPad|iPod/.test(opts.userAgent) || opts.touchMac) return 'ios'
   return 'manual'
 }
-
-/** Opened from the home screen, not in a browser tab. iPhones say it in their own way. */
-export const isStandalone = (): boolean => window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true
 
 function current(): InstallState {
   if (typeof window === 'undefined') return 'manual'

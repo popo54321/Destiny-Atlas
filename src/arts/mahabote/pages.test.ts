@@ -1,4 +1,5 @@
 // What Mahabote says on the pages: the reading, Good days, Year ahead, Compatibility and Export (ROADMAP J59).
+import { ART_ARTICLES } from '../articles.ts'
 import { afterEach, describe, expect, it } from 'vitest'
 import '../everyArt.ts'
 import { ARTS, FIRST_NINE } from '../registry.ts'
@@ -67,7 +68,7 @@ describe('the reading', () => {
     }
   })
   it.each(LANGS)('says nothing the culture reader took out, anywhere (%s)', (lang) => {
-    const all = [...strings(MAHABOTE_WORDS[lang]), ...strings(ARTS.mahabote.article[lang]), ...strings(systemText('mahabote', lang))]
+    const all = [...strings(MAHABOTE_WORDS[lang]), ...strings(ART_ARTICLES.mahabote[lang]), ...strings(systemText('mahabote', lang))]
     for (const s of all) expect(s).not.toMatch(MEMORY)
     const { name: _n, ...rest } = MAHABOTE_WORDS[lang].house.marana
     expect(strings(rest).join(' ')).not.toMatch(lang === 'en' ? /death|die/i : /ตาย/)

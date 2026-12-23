@@ -96,16 +96,16 @@ export function westernMonth(year: number, month: number): WDay[] {
   return days
 }
 
-/** Retrograde periods that overlap a span, for the year summary. */
-export function retroPeriods(year: number): { body: Body; from: Date; to: Date }[] {
+/** Retrograde periods that overlap a year, for the year summary; of all three planets, or only those asked for. */
+export function retroPeriods(year: number, bodies: Body[] = ['Mercury', 'Venus', 'Mars']): { body: Body; from: Date; to: Date }[] {
   const s = new Date(year, 0, 1)
   const e = new Date(year + 1, 0, 1)
   const out: { body: Body; from: Date; to: Date }[] = []
-  for (const b of ['Mercury', 'Venus', 'Mars'] as Body[]) {
+  for (const b of bodies) {
     let t = s.getTime() - 120 * 86400_000
-    let start: number | null = placePoint(b, new Date(t)).speed < 0 ? t : null
+    let r1 = placePoint(b, new Date(t)).speed < 0
+    let start: number | null = r1 ? t : null
     for (; t < e.getTime() + 120 * 86400_000; t += 86400_000) {
-      const r1 = placePoint(b, new Date(t)).speed < 0
       const r2 = placePoint(b, new Date(t + 86400_000)).speed < 0
       if (!r1 && r2) start = bisect(t, t + 86400_000, (x) => placePoint(b, new Date(x)).speed < 0)
       if (r1 && !r2 && start != null) {
@@ -113,6 +113,7 @@ export function retroPeriods(year: number): { body: Body; from: Date; to: Date }
         if (end > s.getTime() && start < e.getTime()) out.push({ body: b, from: new Date(start), to: new Date(end) })
         start = null
       }
+      r1 = r2
     }
   }
   return out.sort((a, b) => a.from.getTime() - b.from.getTime())

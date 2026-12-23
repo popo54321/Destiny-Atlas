@@ -2,6 +2,7 @@
 // suitable and unsuitable activities, the day's guardian god (Yellow or Black Path),
 // the 12 Officers, the 28 Mansions, good and bad spirits, and the hours.
 import { Solar } from 'lunar-typescript'
+import './lunarYears.ts'
 import type { Branch, Stem } from '../ganzhi/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { isoOf } from '../time/date.ts'

@@ -5,6 +5,7 @@
 import { Suspense, lazy, useRef, useState } from 'react'
 import InstallButton from '../../install/InstallButton.tsx'
 import AppCard, { APP_CARD_ID } from '../../install/AppCard.tsx'
+import NewApkCard from '../../install/NewApkCard.tsx'
 import { INSTALL_WORDS } from '../../install/words.ts'
 import '../../install/install.css'
 import { groupInfo, groupText, type GroupId } from '../../systems/groups.ts'
@@ -129,6 +130,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
 
   return (
     <div className="moo-home">
+      <NewApkCard />
       <section className="moo-hero card">
         <div className="moo-hero-head">
           <Cow size={150} title={w.cowHello} className="moo-hero-cow" />

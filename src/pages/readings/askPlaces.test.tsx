@@ -3,12 +3,14 @@
 // and says what an AI needs to know with it (the art, the two people, the month).
 import { act, type ReactElement } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
-import { afterEach, beforeAll, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import ReadPage from './ReadPage.tsx'
 import MatchPage from '../match/MatchPage.tsx'
 import YearAheadPage from '../yearahead/YearAheadPage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
+
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
 const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
 const form = (name: string, date: string) => ({ name, date, time: '09:31', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })

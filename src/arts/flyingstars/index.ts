@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { flyingstarsMethod } from './goodDaysMethod.ts'
 import { flyingstarsMatchNames } from './matchNames.ts'
-import { flyingstars as articleEn } from './article.ts'
-import { flyingstars as articleTh } from './article.th.ts'
 import { flyingstarsBase } from './base.ts'
 import { fengShuiDirection } from './direction.ts'
 import { flyingStarsExport } from './export.ts'
@@ -27,5 +25,4 @@ export const flyingstars: ArtModule = {
   dayDirection: fengShuiDirection,
   yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: flyingstarsTopics,
-  article: { en: articleEn, th: articleTh },
 }

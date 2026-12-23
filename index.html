@@ -1,6 +1,59 @@
 <!doctype html>
 <html lang="th">
   <head>
+    <script>
+      // Until the app draws, this page is all a person has. If the app's main file doesn't load, the message in
+      // #late shows (React puts the app in its place), and a downloaded Android version that can't start is
+      // given up at once: the app goes back to the files inside the APK. The names are androidUpdate.ts's.
+      ;(() => {
+        const late = () => document.getElementById('late')
+        const show = () => {
+          if (late()) late().hidden = false
+        }
+        const phone = () => (window.Capacitor?.isNativePlatform?.() ? window.Capacitor : null)
+        let damaged = false
+        /** Back to the APK's files. False when the app already runs from them. */
+        async function goBack() {
+          const { path } = await phone().nativePromise('WebView', 'getServerBasePath', {})
+          const build = path.match(/\/web\/([^/]+)\/?$/)?.[1]
+          if (!build) return false
+          const bad = JSON.parse(localStorage.getItem('holy-moo.update.bad') ?? '[]')
+          localStorage.setItem('holy-moo.update.bad', JSON.stringify([...bad, build]))
+          localStorage.removeItem('holy-moo.update.trying')
+          localStorage.removeItem('holy-moo.update.tries')
+          await phone().nativePromise('WebView', 'setServerAssetPath', { path: 'public' })
+          return true
+        }
+        addEventListener(
+          'error',
+          (e) => {
+            const { tagName } = e.target // none when a script arrived but broke
+            if (tagName && tagName !== 'SCRIPT') return
+            damaged = !tagName
+            // A moment, in case the app draws all the same.
+            setTimeout(() => {
+              show()
+              if (late() && phone()) goBack().catch(() => {})
+            }, 1500)
+          },
+          true,
+        )
+        setTimeout(show, 20000)
+        window.tryAgain = async () => {
+          try {
+            if (phone() && (await goBack())) return
+            // A stored main file that is damaged would be used again: fetch it afresh.
+            if (damaged && navigator.onLine) {
+              const store = await caches.open('destiny-atlas-v1')
+              for (const el of document.querySelectorAll('script[src], link[rel="modulepreload"]')) await store.delete(el.src || el.href)
+            }
+          } catch {
+            // Reload all the same.
+          }
+          location.reload()
+        }
+      })()
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
@@ -11,9 +64,6 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#a3325f" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Serif:wght@600&family=Mitr:wght@400;500;600&display=swap" />
     <!-- What a search result and a link shared in a chat show (HANDOVER "Being found"). The same for everyone: never put anything about the reader here. -->
     <title>Holy Moo ดูดวงฟรี ดวงวันนี้ สีมงคล หาฤกษ์</title>
     <meta name="description" content="ดูดวงฟรีจากวันเกิด มีทั้งดวงไทย ดวงจีน (ปาจื่อ) ดวงเกาหลี (ซาจู) ญี่ปุ่น อินเดีย และตะวันตก ดูดวงวันนี้ สีมงคล และหาฤกษ์ได้เลย ไม่มีโฆษณา ไม่ต้องสมัคร" />
@@ -30,7 +80,13 @@
     <meta name="twitter:card" content="summary" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="late" hidden style="max-width: 26rem; margin: 0 auto; padding: 20vh 1rem 0; font: 1rem/1.6 system-ui, sans-serif; text-align: center">
+        <p>Holy Moo ยังเปิดไม่ขึ้น เช็กว่าต่อเน็ตอยู่ไหม แล้วกดลองใหม่ รายชื่อคนที่บันทึกไว้ยังอยู่ครบ</p>
+        <p lang="en">Holy Moo hasn’t opened yet. Check that you’re online, then tap Try again. The people you saved are still here.</p>
+        <button type="button" onclick="tryAgain()" style="font: inherit; padding: 0.5rem 1.2rem">ลองใหม่ · Try again</button>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // The rest of the world in the look-things-up topics, and following a people's customs (J100), with pretend
 // entries, so the rules hold whatever the world files have in them.
-import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act, type ReactElement } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { monthFestivals } from '../calendar/month/festivals.ts'
@@ -35,6 +35,8 @@ import HousePage from './house/HousePage.tsx'
 import PrayPage from './pray/PrayPage.tsx'
 import SignsPage from './signs/SignsPage.tsx'
 import { holyToday } from './today/holyToday.ts'
+
+vi.mock('../shared/useInSteps.ts', () => import('../shared/atOnce.ts'))
 
 const T = (s: string) => ({ en: s, th: `ทดสอบ ${s}` })
 const FAIR = { year: 2027, month: 3, day: 10 }

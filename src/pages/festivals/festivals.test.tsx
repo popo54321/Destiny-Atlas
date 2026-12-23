@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // The Festivals and offerings page: the list for a year in date order, the
 // tradition filter, the year switch, the detail, and the link to Good days.
-import { afterEach, beforeAll, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import FestivalsPage from './FestivalsPage.tsx'
@@ -14,6 +14,8 @@ import { festivalDates } from '../../sections/festivals/dates.ts'
 import { FESTIVAL_WORDS } from './words.ts'
 import { FESTIVALS } from '../../sections/festivals/data.ts'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
+
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 
 let root: Root | null = null
 let box: HTMLDivElement

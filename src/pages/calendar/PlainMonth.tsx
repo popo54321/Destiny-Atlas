@@ -13,9 +13,13 @@ import { LuckyDays } from '../../arts/japaneseDays.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
+import { datesInSteps } from '../../sections/festivals/dates.ts'
+import { kindOf } from '../../sections/festivals/upcoming.ts'
 import { useTold } from '../../sections/festivals/useTold.ts'
+import { useInSteps } from '../../shared/useInSteps.ts'
+import { toldWith } from '../../systems/regions.ts'
 import { useLens } from '../../shared/lens/lens.ts'
-import { monthPlan, type PlanDay } from '../../planner/month.ts'
+import { monthPlanInSteps, type PlanDay } from '../../planner/month.ts'
 import { HowItWorks, type HeadOf } from '../../planner/MonthGrid.tsx'
 import { themeOf } from '../../planner/theme.ts'
 import { PLANNER_WORDS } from '../../planner/words.ts'
@@ -36,6 +40,9 @@ import { openPanels } from '../../app/back.ts'
 import './month.css'
 import { yearIn } from '../../i18n/years.ts'
 import { monthYear } from '../../i18n/dates.ts'
+
+/** What a month shows of the days' own words while they are still being worked out. */
+const NOT_YET = { plan: [] as PlanDay[], fests: new Map<string, DayFestival[]>() }
 
 export interface PlainMonthProps {
   /** Each day's result for the dots: undefined while it is still being worked out. */
@@ -78,9 +85,20 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   // The peoples followed for their customs bring their festivals, once their file is here (J100).
   const followed = useFollowed()
   const { festivals } = useTold()
-  const plan = useMemo(() => (views && chinese ? monthPlan(ym.year, ym.month, views) : []), [views, chinese, ym.year, ym.month])
+  // The dates show at once; the clashes and festivals follow, as the dots do.
+  const work = useMemo(
+    () =>
+      function* () {
+        const plan = views && chinese ? yield* monthPlanInSteps(ym.year, ym.month, views) : []
+        const told = festivalCultures(culture, [...cultures, ...followed])
+        yield* datesInSteps(festivals.filter((f) => kindOf(f) !== 'monthly' && toldWith(f).some((o) => told.includes(o))), [ym.year - 1, ym.year])
+        return { plan, fests: monthFestivals(ym.year, ym.month, told, festivals) }
+      },
+    [views, chinese, culture, cultures, followed, festivals, ym.year, ym.month],
+  )
+  const read = useInSteps(work, true)
+  const { plan, fests } = read ?? NOT_YET
   const trad = useMemo(() => tradMonth(culture, ym.year, ym.month, lang), [culture, ym.year, ym.month, lang])
-  const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, [...cultures, ...followed]), festivals), [culture, cultures, followed, festivals, ym.year, ym.month])
   const key = gridKey(culture, trad, lang)
   const now = thisMonth()
   const years = Array.from({ length: 11 }, (_, k) => now.year - 1 + k)
@@ -221,7 +239,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           }}
         />
       )}
-      {allIn && !silent && (
+      {read && allIn && !silent && (
         <section className="plan-best">
           <h4>{w.best}</h4>
           {goodDays.length ? (

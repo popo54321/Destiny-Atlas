@@ -29,6 +29,8 @@ import TodayPage from '../../pages/today/TodayPage.tsx'
 import YearAheadPage from '../../pages/yearahead/YearAheadPage.tsx'
 import { _resetLensCache, setLens, type Lens } from './lens.ts'
 
+vi.mock('../useInSteps.ts', () => import('../atOnce.ts'))
+
 let root: Root | null = null
 let box: HTMLDivElement
 beforeAll(() => {

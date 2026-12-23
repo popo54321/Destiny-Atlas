@@ -15,10 +15,11 @@ import SubTabs from './app/SubTabs.tsx'
 import PersonAvatar from './app/PersonAvatar.tsx'
 import SavedNotes from './app/SavedNotes.tsx'
 import SideBar from './app/SideBar.tsx'
+import { Loading } from './shared/Loading.tsx'
 import { useLayout } from './app/layout.ts'
 import { backStep, closeNewestPanel, depthOf, depthState, matchPanels, openPanels, panelsIn, panelsMoved } from './app/back.ts'
 import { isNative } from './install/native.ts'
-import { Cow, CowFace } from './mascot/Cow.tsx'
+import { CowFace } from './mascot/Cow.tsx'
 
 // The tabs, their pages and their looks all come from the registry: the shell's own tabs
 // in src/app/tabs.tsx and each section's in src/sections/ (see HANDOVER "How to add a
@@ -130,13 +131,7 @@ export default function App() {
   const mainRef = useRef<HTMLElement>(null)
   const page = (
     <PageGuard key={tab} page={tab}>
-      <Suspense
-        fallback={
-          <p className="moo-loading small">
-            <Cow size={56} /> {w.loading}
-          </p>
-        }
-      >
+      <Suspense fallback={<Loading />}>
         <ArtsReady arts={chosen}>
           <current.Page go={choose} tabs={TABS} />
         </ArtsReady>

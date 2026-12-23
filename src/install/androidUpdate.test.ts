@@ -1,5 +1,6 @@
+import { isMissingFileError } from './missingFile.ts'
 import { describe, expect, it } from 'vitest'
-import { canRemoveDownload, compareVersions, folderInUse, isMissingFileError, shouldUse } from './androidUpdate.ts'
+import { canRemoveDownload, compareVersions, folderInUse, shouldUse } from './androidUpdate.ts'
 
 const running = '20261217T095204-f775d11'
 const later = '20261218T080000-abc1234'
@@ -43,6 +44,7 @@ describe('Android app updates', () => {
 
   it('knows a part of the app that failed to load', () => {
     expect(isMissingFileError(new TypeError('Failed to fetch dynamically imported module: x.js'))).toBe(true)
+    expect(isMissingFileError(new Error('Unable to preload CSS for /assets/DreamsPage-x.css'))).toBe(true)
     expect(isMissingFileError(new Error('Something else'))).toBe(false)
   })
 })

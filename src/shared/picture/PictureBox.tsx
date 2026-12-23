@@ -11,8 +11,8 @@ import './picture.css'
 /** `make` draws the picture; a new function draws a new one. */
 export function PictureBox({ make, name, alt }: { make: () => Promise<Blob>; name: string; alt?: string }) {
   const w = useWords(PICTURE_WORDS)
-  const [pic, setPic] = useState<{ blob: Blob; url: string } | null>(null)
-  const [failed, setFailed] = useState(false)
+  // Kept with the `make` it came from: an older picture may still hold the name just unticked, so it goes at once.
+  const [done, setDone] = useState<{ of: typeof make; pic: { blob: Blob; url: string } | null } | null>(null)
   useEffect(() => {
     let live = true
     let url = ''
@@ -20,10 +20,9 @@ export function PictureBox({ make, name, alt }: { make: () => Promise<Blob>; nam
       (blob) => {
         if (!live) return
         url = URL.createObjectURL(blob)
-        setFailed(false)
-        setPic({ blob, url })
+        setDone({ of: make, pic: { blob, url } })
       },
-      () => live && setFailed(true),
+      () => live && setDone({ of: make, pic: null }),
     )
     return () => {
       live = false
@@ -31,8 +30,9 @@ export function PictureBox({ make, name, alt }: { make: () => Promise<Blob>; nam
     }
   }, [make])
 
-  if (failed) return <p role="alert">{w.failed}</p>
-  if (!pic) return <p className="muted">{w.making}</p>
+  if (done?.of !== make) return <p className="muted">{w.making}</p>
+  const { pic } = done
+  if (!pic) return <p role="alert">{w.failed}</p>
   const app = isNative()
   const share = app || canSharePicture(pic.blob)
   return (

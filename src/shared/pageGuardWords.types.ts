@@ -5,6 +5,9 @@ export interface PageGuardWords {
   pageError: string
   theOtherTabsStill: string
   tryAgain: string
+  /** When a page's file didn't arrive. */
+  notLoaded: string
+  connectAndTry: string
   resetThisPageS: string
   copied: string
   copyTheError: string

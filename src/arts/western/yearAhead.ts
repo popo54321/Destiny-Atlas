@@ -97,7 +97,7 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
   }
   for (let y = y0; y <= y1; y++)
     // One that runs over New Year is in both years' lists; it is told in the year it begins.
-    for (const r of retroPeriods(y).filter((x) => x.body === 'Mercury' && x.from.getFullYear() === y)) {
+    for (const r of retroPeriods(y, ['Mercury']).filter((x) => x.from.getFullYear() === y)) {
       const t = r.from.getTime()
       if (t >= from && t < to) out.push({ art: 'western', date: ymdOf(t), tone: 'mixed', title: w.western.retroTitle, text: w.western.retroText(ymdOf(r.to.getTime())), term: w.western.retroTerm })
     }

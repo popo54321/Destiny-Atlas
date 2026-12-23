@@ -3,8 +3,6 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
-import { mahabote as articleEn } from './article.ts'
-import { mahabote as articleTh } from './article.th.ts'
 import { mahaboteBase } from './base.ts'
 import { mahaboteExport } from './export.ts'
 import { mahaboteDay } from './goodDays.ts'
@@ -24,5 +22,4 @@ export const mahabote: ArtModule = {
   exportSize: { perDay: 90, profile: 1500, msPerDay: 0.02 },
   yearAhead: { year: mahaboteYears, keyDates: mahaboteDates },
   topics: mahaboteTopics,
-  article: { en: articleEn, th: articleTh },
 }

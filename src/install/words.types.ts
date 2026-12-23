@@ -13,6 +13,12 @@ export interface InstallWords {
   kindHomeScreen: string
   kindWebsite: string
   updatesArriveByThemselves: string
+  /** Whether the whole app is on the device; the size is in megabytes, 0 when it isn't known. */
+  offlineReady: string
+  offlineStoring: (percent: number) => string
+  offlinePaused: (percent: number) => string
+  offlineAsk: (size: number) => string
+  offlineGet: string
   checkForNewVersion: string
   checking: string
   newVersionReady: string
@@ -30,6 +36,12 @@ export interface InstallWords {
   justUpdated: string
   downloadingUpdate: (percent: number) => string
   newAndroidAppNeeded: string
+  savePeopleFirst: string
+  /** The card at the top of Home for the same (NewApkCard.tsx). */
+  newApkTitle: string
+  newApkText: string
+  newApkGet: string
+  newApkLater: string
   movingFromOldApp: string
   jumpToGetTheApp: string
 }

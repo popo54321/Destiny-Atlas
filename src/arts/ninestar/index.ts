@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { ninestarMethod } from './goodDaysMethod.ts'
 import { ninestarMatchNames } from './matchNames.ts'
-import { ninestar as articleEn } from './article.ts'
-import { ninestar as articleTh } from './article.th.ts'
 import { ninestarBase } from './base.ts'
 import { nineStarDirection } from './direction.ts'
 import { nineStarExport } from './export.ts'
@@ -29,5 +27,4 @@ export const ninestar: ArtModule = {
   yearAhead: { month: nineStarYaMonth, keyDates: nineStarYaEvents },
   dayDirection: nineStarDirection,
   topics: ninestarTopics,
-  article: { en: articleEn, th: articleTh },
 }

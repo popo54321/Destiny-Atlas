@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useLens } from '../../shared/lens/lens.ts'
 import { ART_BASE, ORDER, noneHas } from '../../arts/registry.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
@@ -17,16 +17,17 @@ import '../../people/people.css'
 import '../today/today.css'
 import '../../shared/agree/agree.css'
 import { usePerson } from '../../people/usePerson.ts'
+import { BUSY } from '../../core/steps.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import { load as loadToday, weekdayOf, ymdOfIso } from '../today/dayParts.ts'
-import { dateCultures, dotArts, startCulture } from '../../calendar/month/choice.ts'
-import { dayAgree, run } from '../../calendar/gooddays/agree.ts'
 import { ART_ORDER, type ArtDay } from '../../calendar/gooddays/types.ts'
+import { dateCultures, dotArts, startCulture } from '../../calendar/month/choice.ts'
+import { dayAgree, readInSteps, run } from '../../calendar/gooddays/agree.ts'
 import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { placeOfSaved } from '../today/dayAnswer.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
-import { AGREE_WORDS, type RowResult } from '../../core/agree/index.ts'
+import { AGREE_WORDS, hasPurpose, type RowResult } from '../../core/agree/index.ts'
 import PlainMonth from './PlainMonth.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { CALENDAR_PAGE_WORDS as W } from './words.ts'
@@ -73,7 +74,7 @@ export default function CalendarPage() {
   // to see. Page state only, like the month shown.
   const [own] = useTradition()
   const [picked, setCulture] = useState<CultureId | null>(null)
-  const cultures = dateCultures(lens.lens)
+  const cultures = useMemo(() => dateCultures(lens.lens), [lens.lens]) // the same list until it changes: the month is worked out from it
   const culture = picked && cultures.includes(picked) ? picked : startCulture(lens.lens, own, lang)
   const hidden = loadToday().hidden
   // The month grid's dots: one art, or every chosen art combined. The art calendars' split
@@ -144,7 +145,7 @@ export default function CalendarPage() {
  * Every tradition's combined result for each day the page shows: the two-colour corner on the art
  * calendars (days the traditions disagree on) and the dots on the month grid (ROADMAP J19). Each day
  * is read as the "Your day" panel reads it (the Today page's purpose, place and hours), for the person
- * in the header, with the arts given, a few days at a time after the calendar is drawn, so the month
+ * in the header, with the arts given, a few milliseconds at a time after the calendar is drawn, so the month
  * shows at once and the results follow. A split the user's own tradition settles gets no corner.
  */
 function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
@@ -158,17 +159,18 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   const purpose = PURPOSES.find((p) => p.id === saved.purpose) ?? PURPOSES[0]
   const context = `${purpose.id}|${place.name}|${place.latitude}|${saved.waking}|${arts.join(',')}|${own}|${combine}|${lang}`
   const cache = memoBy(person, 'dayHeads', () => new Map<string, RowResult | null>())
-  const read = (date: YMD, iso: string): RowResult | null => {
-    // Only the arts asked for are read, so one art's dots come quickly.
+  /** One day, an art's reading at a time. Only the arts asked for are read, so one art's dots come quickly. */
+  function* read(date: YMD, iso: string): Generator<void, RowResult | null> {
     const ctx = { date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }
-    const found = ART_ORDER.filter((a) => arts.includes(a)).map((a) => run(a, ctx)).filter((a): a is ArtDay => !!a)
+    const ids = ART_ORDER.filter((a) => arts.includes(a))
     // Several arts give one answer only when the person combines them (ROADMAP J16).
-    const one = found.length === 1 || (found.length > 1 && combine)
-    return one ? dayAgree(ctx, found, { own }).head : null
+    yield* readInSteps(ctx, ids, (combine || ids.length === 1) && !hasPurpose(purpose))
+    const found = ids.map((a) => run(a, ctx)).filter((d): d is ArtDay => !!d)
+    return found.length === 1 || (found.length > 1 && combine) ? dayAgree(ctx, found, { own }).head : null
   }
   // The days still to read. A calendar turns its month without this page drawing again, so the first
   // day it misses starts the work itself; an effect here would never hear of the new month.
-  const jobs = useRef(new Map<string, { of: string; into: typeof cache; run: () => void }>()).current
+  const jobs = useRef(new Map<string, { of: string; into: typeof cache; work: Generator<void, RowResult | null> }>()).current
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
   const now = useRef({ context, cache })
   useEffect(() => {
@@ -176,21 +178,30 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   }, [context, cache])
   useEffect(() => () => clearTimeout(timer.current), [])
   const step = () => {
-    let n = 0
+    const start = performance.now()
     for (const [k, job] of jobs) {
+      // One asked before the person, the place or the arts changed is dropped.
+      while (job.of === now.current.context && job.into === now.current.cache) {
+        const r = job.work.next()
+        if (r.done) {
+          job.into.set(k, r.value)
+          break
+        }
+        if (performance.now() - start >= BUSY) {
+          timer.current = setTimeout(step, 0)
+          return
+        }
+      }
       jobs.delete(k)
-      if (job.of !== now.current.context || job.into !== now.current.cache) continue // asked before the person, the place or the arts changed
-      job.run()
-      if (++n === 3) break
     }
-    timer.current = jobs.size ? setTimeout(step, 0) : undefined
-    if (!jobs.size) bump((x) => x + 1)
+    timer.current = undefined
+    bump((x) => x + 1)
   }
   /** The day's combined result: undefined while it is still being worked out, null when no art has a view. */
   const head = (iso: string): RowResult | null | undefined => {
     const k = `${iso}|${context}`
     if (!cache.has(k) && jobs.get(k)?.into !== cache) {
-      jobs.set(k, { of: context, into: cache, run: () => cache.set(k, read(ymdOfIso(iso), iso)) })
+      jobs.set(k, { of: context, into: cache, work: read(ymdOfIso(iso), iso) })
       timer.current ??= setTimeout(step, 50)
     }
     return cache.get(k)

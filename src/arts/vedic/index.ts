@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { vedicMethod } from './goodDaysMethod.ts'
 import { vedicMatchNames } from './matchNames.ts'
-import { vedic as articleEn } from './article.ts'
-import { vedic as articleTh } from './article.th.ts'
 import { vedicBase } from './base.ts'
 import { vedicExport } from './export.ts'
 import { vedicDay } from './goodDays.ts'
@@ -27,5 +25,4 @@ export const vedic: ArtModule = {
   lucky: { person: vedicPerson, day: vedicLuckDay },
   yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: vedicTopics,
-  article: { en: articleEn, th: articleTh },
 }
