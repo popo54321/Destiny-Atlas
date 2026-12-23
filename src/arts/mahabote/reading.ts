@@ -1,6 +1,7 @@
 // Mahabote's reading: the person's house, their house this year, their birthday corner, a second answer
 // where some would count the birth another way, and how it was worked out. A house's old name stands
 // only in the detail, with the same note for all seven.
+import { lowerFirst } from '../../core/text/index.ts'
 import { burmeseNewYear, burmeseYear } from '../../core/burmese/calendar.ts'
 import { addDays } from '../../core/time/index.ts'
 import { todayYmd } from '../../core/time/today.ts'
@@ -22,7 +23,7 @@ export function mahaboteReading(me: Mahabote, today = new Date(), lang: Lang = '
   const now = burmeseYear(todayYmd(today))
   const house = houseOf(now, me.weekday)
   const next = houseOf(now + 1, me.weekday)
-  const lower = (s: string) => (lang === 'th' ? s : s.charAt(0).toLowerCase() + s.slice(1))
+  const lower = (s: string) => (lang === 'th' ? s : lowerFirst(s))
   const until = r.year.until(lower(w.house[house].year), shortDate(addDays(burmeseNewYear(now + 1), -1), lang))
   const then = r.year.next(lower(w.house[next].year))
   const year = [until, ...(w.house[house].yearTodo ? [w.house[house].yearTodo!] : []), then]

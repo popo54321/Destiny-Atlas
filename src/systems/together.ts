@@ -163,6 +163,7 @@ function siderealNotes(x: Context, from: 'thai' | 'vedic'): TogetherNote[] {
   const t = x.thai()
   const v = x.vedic()
   const out: TogetherNote[] = []
+  if (!t) return out
   if (t.lagna && v.lagnaKnown) {
     out.push({ kind: t.lagna.sign === v.lagna.sign ? 'agree' : 'differ', title: w.risingTitle, text: w.rising({ thai: t.lagna.sign, vedic: v.lagna.sign, from }) })
   }

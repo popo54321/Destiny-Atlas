@@ -8,11 +8,9 @@ import { pick, type Lang } from '../../i18n/lang.ts'
 import type { ArtYear, YaEvent } from '../../yearahead/types.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
-import { TH } from '../../yearahead/words.th.ts'
 import { FORCES, animalOf, carefulYear, elementOf, meetYear, tibetanOf, yearOpening, type YearResults } from './tibetan.ts'
 import { TIBETAN_WORDS } from './words.ts'
 
-const langOf = (w: YaWords): Lang => (w === TH ? 'th' : 'en')
 
 /** "Fire Horse". */
 export const signOf = (year: number, lang: Lang): string => {
@@ -40,7 +38,7 @@ export function yearsBetween(from: YMD, to: YMD): { year: number; from: YMD; to:
 export function tibetanYears(p: GdPerson, from: number, to: number, ya: YaWords): ArtYear[] {
   const me = tibetanOf(p.chart)
   if (!me) return []
-  const lang = langOf(ya)
+  const { lang } = ya
   const w = pick(TIBETAN_WORDS, lang)
   return yearsBetween(ymdOf(from), ymdOf(to - 1))
     .filter((y) => y.year > me.year)
@@ -57,7 +55,7 @@ export function tibetanYears(p: GdPerson, from: number, to: number, ya: YaWords)
 
 export function tibetanDates(p: GdPerson, from: number, to: number, ya: YaWords): YaEvent[] {
   if (!tibetanOf(p.chart)) return []
-  const lang = langOf(ya)
+  const { lang } = ya
   const w = pick(TIBETAN_WORDS, lang)
   return yearsBetween(ymdOf(from), ymdOf(to - 1))
     .filter((y) => msOf(y.from) >= from)

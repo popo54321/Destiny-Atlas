@@ -1,8 +1,11 @@
 // The shape of the words in profileWords.ts and profileWords.th.ts, as a type only, so the two files
 // need not import each other.
 
+import type { Opened } from './people.ts'
+
 export interface ProfileWords {
-  loadedFrom: (n: string | number, x: string | number, name: string | number) => string
+  /** What came of opening a people file. `ask`: Android has to be asked again before it shows the reminders that came along. */
+  opened: (o: Opened, file: string, ask: boolean) => string
   addPerson: string
   downloadAll: string
   loadFromFile: string

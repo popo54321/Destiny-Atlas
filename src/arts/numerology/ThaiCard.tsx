@@ -1,9 +1,9 @@
+import { PLAIN_NU_VIEW } from './plainView.ts'
 import { useLang, pick } from '../../i18n/lang.ts'
 import NumberCheck from './NumberCheck.tsx'
 import type { numerologyChart } from './reading.ts'
 import { birthPlanet, THAI_TABLE } from './thaiNumbers.ts'
 import type { NumerologyWords } from './words.ts'
-import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 /** Thai name numbers: each letter's value, the whole name, the กาลกิณี letters, the letter table and the number check. */
@@ -12,9 +12,9 @@ export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChar
   const [lang] = useLang()
   return (
     <section className="card nu-chart" data-ask>
-      <h3>{pick(W).thaiNameNumbers} {lang === 'en' && <span className="nu-term" lang="th">เลขศาสตร์</span>}</h3>
+      <h3>{pick(PLAIN_NU_VIEW).thaiNameNumbers} {lang === 'en' && <span className="nu-term" lang="th">เลขศาสตร์</span>}</h3>
       <p className="small muted">
-        {pick(W).thaiPopularPracticeSeparate}
+        {pick(PLAIN_NU_VIEW).thaiPopularPracticeSeparate}
       </p>
       {c.thai ? (
         <>
@@ -37,25 +37,25 @@ export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChar
           </div>
           {c.thai.name.words.length > 1 && (
             <p>
-              {pick(W).wholeName}: <b>{c.thai.name.total}</b> {THAI_TOTAL[c.thai.name.total] && <span className={`nu-v ${THAI_TOTAL[c.thai.name.total].v}`}>{THAI_TOTAL[c.thai.name.total].title}</span>}
+              {pick(PLAIN_NU_VIEW).wholeName}: <b>{c.thai.name.total}</b> {THAI_TOTAL[c.thai.name.total] && <span className={`nu-v ${THAI_TOTAL[c.thai.name.total].v}`}>{THAI_TOTAL[c.thai.name.total].title}</span>}
             </p>
           )}
           <p className="small">
-            {pick(W).lettersAChildShould(w.day(c.thai.kalakini.dayTh))}: {[...c.thai.kalakini.letters].join(' ')}.{' '}
+            {pick(PLAIN_NU_VIEW).lettersAChildShould(w.day(c.thai.kalakini.dayTh))}: {[...c.thai.kalakini.letters].join(' ')}.{' '}
             {c.thai.kalakini.found.length ? (
               <span className="bad-text">
-                {pick(W).foundInTheName}: {c.thai.kalakini.found.join(' ')}
+                {pick(PLAIN_NU_VIEW).foundInTheName}: {c.thai.kalakini.found.join(' ')}
               </span>
             ) : (
-              <span className="good-text">{pick(W).noneInTheName}</span>
+              <span className="good-text">{pick(PLAIN_NU_VIEW).noneInTheName}</span>
             )}
           </p>
         </>
       ) : (
-        <p className="small">{pick(W).enterAThaiName}</p>
+        <p className="small">{pick(PLAIN_NU_VIEW).enterAThaiName}</p>
       )}
       <details className="small">
-        <summary>{pick(W).theLetterTable}</summary>
+        <summary>{pick(PLAIN_NU_VIEW).theLetterTable}</summary>
         <table className="nu-table thai-table">
           <tbody>
             {THAI_TABLE.map((r) => (
@@ -69,10 +69,10 @@ export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChar
           </tbody>
         </table>
         <p className="muted">
-          {pick(W).fromSinsaeComS}
+          {pick(PLAIN_NU_VIEW).fromSinsaeComS}
         </p>
       </details>
-      {c.thai && <AskAi title={pick(W).thaiNameNumbers} />}
+      {c.thai && <AskAi title={pick(PLAIN_NU_VIEW).thaiNameNumbers} />}
       <NumberCheck birth={birthPlanet(c.birth, c.time)} />
     </section>
   )

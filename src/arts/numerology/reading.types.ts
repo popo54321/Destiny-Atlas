@@ -21,6 +21,6 @@ export interface NumerologyChart {
   uy: CycleNumber
   pinnacle: number
   essence: Essence[]
-  chaldean: { birth: ReturnType<typeof chaldeanBirth>; name: ChaldeanName | null; nameUsed?: string }
+  chaldean: { birth: ReturnType<typeof chaldeanBirth>; name: ChaldeanName | null }
   thai: { name: ThaiName; text: string; kalakini: Kalakini } | null
 }

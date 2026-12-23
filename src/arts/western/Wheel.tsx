@@ -1,7 +1,7 @@
+import { WESTERN_VIEW } from './plainView.ts'
 import { POINT_GLYPH, SIGNS, SIGN_GLYPH } from '../../astro/ephemeris.ts'
 import type { WesternChart } from './western.ts'
 import { pick } from '../../i18n/lang.ts'
-import { WESTERN_VIEW_WORDS as W } from './viewWords.ts'
 import { WESTERN_WORDS } from './words.ts'
 
 const EL_COLOUR: Record<string, string> = { Fire: 'var(--fire)', Earth: 'var(--earth)', Air: 'var(--gold)', Water: 'var(--water)' }
@@ -31,9 +31,9 @@ export default function Wheel({ chart, size = 360 }: { chart: WesternChart; size
   const links = chart.aspects.filter((a) => a.nature !== 'blend' && a.a !== 'Lilith' && a.b !== 'Lilith' && a.orb < 6)
   // The lines between the planets, in words, for "Ask AI"; the table beside the wheel has the rest.
   const w = pick(WESTERN_WORDS)
-  const say = [pick(W).birthChartWheel, ...links.map((a) => `- ${w.label[a.a]} – ${w.label[a.b]}: ${w.aspectName[a.name]}`)].join('\n')
+  const say = [pick(WESTERN_VIEW).birthChartWheel, ...links.map((a) => `- ${w.label[a.a]} – ${w.label[a.b]}: ${w.aspectName[a.name]}`)].join('\n')
   return (
-    <svg data-ask-say={say} viewBox={`0 0 ${size} ${size}`} className="wheel" role="img" aria-label={pick(W).birthChartWheel}>
+    <svg data-ask-say={say} viewBox={`0 0 ${size} ${size}`} className="wheel" role="img" aria-label={pick(WESTERN_VIEW).birthChartWheel}>
       <circle cx={c} cy={c} r={rO} fill="none" stroke="var(--border)" />
       <circle cx={c} cy={c} r={rS} fill="none" stroke="var(--border)" />
       <circle cx={c} cy={c} r={rI} fill="none" stroke="var(--border)" />
@@ -86,8 +86,8 @@ export default function Wheel({ chart, size = 360 }: { chart: WesternChart; size
       })}
       {chart.asc && (
         <text x={6} y={c - 6} fontSize="10" fill="var(--accent)">
-          {pick(W).rising}
-          <title>{pick(W).risingSignAscendantHow}</title>
+          {pick(WESTERN_VIEW).wheelRising}
+          <title>{pick(WESTERN_VIEW).risingSignAscendantHow}</title>
         </text>
       )}
     </svg>

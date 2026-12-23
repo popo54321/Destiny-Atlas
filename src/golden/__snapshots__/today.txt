@@ -16074,9 +16074,9 @@ now: {
 }
 verdict: {
   "against": 2,
-  "agree": 2,
-  "grade": "Fair",
-  "score": 9.7
+  "agree": 1,
+  "grade": "Avoid",
+  "score": -0.7
 }
 combined slots:
   00:00-00:12 fair 2 of 7 arts say good, 2 say it needs care good 2-2 poor 2-2
@@ -16822,13 +16822,12 @@ arts:
   {
     "art": "western",
     "best": "12:12–13:09 (hour of Jupiter)",
-    "grade": "Good",
+    "grade": "Fair",
     "reasons": [
       "The Moon is waxing (37% of the way to full): good for things that should grow.",
-      "Transiting Moon sextile your natal Moon: a helpful link to you.",
       "Transiting Venus trine your natal Sun: a helpful link to you."
     ],
-    "score": 3.5,
+    "score": 2.5,
     "slots": [
       {
         "from": 0,
@@ -18539,28 +18538,27 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  et\, เทวีฤกษ์) Today the Moon gives เทวีฤกษ
  ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
  which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
- \nWestern: Good. Best time 12:12–13:09 (hour of Jupiter) The Moon is wax
- ing (37% of the way to full): good for things that should grow. Transiting
-  Moon sextile your natal Moon: a helpful link to you. Transiting Venus tri
- ne your natal Sun: a helpful link to you. Watch: The Moon is void of cours
- e 05:39–11:36: do not start then.\nJapanese: Good. Best time any time of
-  day (大安 is good all day) 大安 Great peace: the best of the six days
- \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
-  starts today multiplies (also true of debts\, so do not borrow). Watch: T
- he day star 一白水星 controls your main star 九紫火星: a day of pr
- essure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Close) is a clo
- sing officer (avoid openings\, travel and starting treatment).\nNumerology
- : Mixed. Your Personal Month 8 also suits this. Universal Day 1: starting 
- things\, applying\, launching\, taking the lead\, working alone. The best 
- number for this.\nFeng shui: Mixed. Day star 一白 One White: one of the 
- three white stars\, auspicious for most matters. Watch: 闭 Close day: poo
- r for new starts.\nIndian: Mixed. Best time 10:48–12:12\, taking in Abhi
- jit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:3
- 3): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moo
- n is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to t
- his. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh we
- ekday for auspicious starts.\n\nA tradition to reflect on\, not a promise 
- of how things will go.
+ \nWestern: Mixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is wa
+ xing (37% of the way to full): good for things that should grow. Transitin
+ g Venus trine your natal Sun: a helpful link to you. Watch: The Moon is vo
+ id of course 05:39–11:36: do not start then.\nJapanese: Good. Best time 
+ any time of day (大安 is good all day) 大安 Great peace: the best of t
+ he six days\, good for everything. 一粒万倍日 One grain\, ten-thousan
+ dfold: what starts today multiplies (also true of debts\, so do not borrow
+ ). Watch: The day star 一白水星 controls your main star 九紫火星: 
+ a day of pressure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Clos
+ e) is a closing officer (avoid openings\, travel and starting treatment).\
+ nNumerology: Mixed. Your Personal Month 8 also suits this. Universal Day 1
+ : starting things\, applying\, launching\, taking the lead\, working alone
+ . The best number for this.\nFeng shui: Mixed. Day star 一白 One White: 
+ one of the three white stars\, auspicious for most matters. Watch: 闭 Clo
+ se day: poor for new starts.\nIndian: Mixed. Best time 10:48–12:12\, tak
+ ing in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at su
+ nrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava kara
+ na. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically 
+ suited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars):
+  a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not
+  a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-810@destiny-atlas
@@ -18580,28 +18578,27 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  et\, เทวีฤกษ์) Today the Moon gives เทวีฤกษ
  ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
  which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
- \nWestern: Good. Best time 12:12–13:09 (hour of Jupiter) The Moon is wax
- ing (37% of the way to full): good for things that should grow. Transiting
-  Moon sextile your natal Moon: a helpful link to you. Transiting Venus tri
- ne your natal Sun: a helpful link to you. Watch: The Moon is void of cours
- e 05:39–11:36: do not start then.\nJapanese: Good. Best time any time of
-  day (大安 is good all day) 大安 Great peace: the best of the six days
- \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
-  starts today multiplies (also true of debts\, so do not borrow). Watch: T
- he day star 一白水星 controls your main star 九紫火星: a day of pr
- essure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Close) is a clo
- sing officer (avoid openings\, travel and starting treatment).\nNumerology
- : Mixed. Your Personal Month 8 also suits this. Universal Day 1: starting 
- things\, applying\, launching\, taking the lead\, working alone. The best 
- number for this.\nFeng shui: Mixed. Day star 一白 One White: one of the 
- three white stars\, auspicious for most matters. Watch: 闭 Close day: poo
- r for new starts.\nIndian: Mixed. Best time 10:48–12:12\, taking in Abhi
- jit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:3
- 3): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moo
- n is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to t
- his. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh we
- ekday for auspicious starts.\n\nA tradition to reflect on\, not a promise 
- of how things will go.
+ \nWestern: Mixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is wa
+ xing (37% of the way to full): good for things that should grow. Transitin
+ g Venus trine your natal Sun: a helpful link to you. Watch: The Moon is vo
+ id of course 05:39–11:36: do not start then.\nJapanese: Good. Best time 
+ any time of day (大安 is good all day) 大安 Great peace: the best of t
+ he six days\, good for everything. 一粒万倍日 One grain\, ten-thousan
+ dfold: what starts today multiplies (also true of debts\, so do not borrow
+ ). Watch: The day star 一白水星 controls your main star 九紫火星: 
+ a day of pressure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Clos
+ e) is a closing officer (avoid openings\, travel and starting treatment).\
+ nNumerology: Mixed. Your Personal Month 8 also suits this. Universal Day 1
+ : starting things\, applying\, launching\, taking the lead\, working alone
+ . The best number for this.\nFeng shui: Mixed. Day star 一白 One White: 
+ one of the three white stars\, auspicious for most matters. Watch: 闭 Clo
+ se day: poor for new starts.\nIndian: Mixed. Best time 10:48–12:12\, tak
+ ing in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at su
+ nrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava kara
+ na. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically 
+ suited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars):
+  a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not
+  a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -18621,28 +18618,27 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  et\, เทวีฤกษ์) Today the Moon gives เทวีฤกษ
  ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
  which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
- \nWestern: Good. Best time 12:12–13:09 (hour of Jupiter) The Moon is wax
- ing (37% of the way to full): good for things that should grow. Transiting
-  Moon sextile your natal Moon: a helpful link to you. Transiting Venus tri
- ne your natal Sun: a helpful link to you. Watch: The Moon is void of cours
- e 05:39–11:36: do not start then.\nJapanese: Good. Best time any time of
-  day (大安 is good all day) 大安 Great peace: the best of the six days
- \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
-  starts today multiplies (also true of debts\, so do not borrow). Watch: T
- he day star 一白水星 controls your main star 九紫火星: a day of pr
- essure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Close) is a clo
- sing officer (avoid openings\, travel and starting treatment).\nNumerology
- : Mixed. Your Personal Month 8 also suits this. Universal Day 1: starting 
- things\, applying\, launching\, taking the lead\, working alone. The best 
- number for this.\nFeng shui: Mixed. Day star 一白 One White: one of the 
- three white stars\, auspicious for most matters. Watch: 闭 Close day: poo
- r for new starts.\nIndian: Mixed. Best time 10:48–12:12\, taking in Abhi
- jit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:3
- 3): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moo
- n is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to t
- his. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh we
- ekday for auspicious starts.\n\nA tradition to reflect on\, not a promise 
- of how things will go.
+ \nWestern: Mixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is wa
+ xing (37% of the way to full): good for things that should grow. Transitin
+ g Venus trine your natal Sun: a helpful link to you. Watch: The Moon is vo
+ id of course 05:39–11:36: do not start then.\nJapanese: Good. Best time 
+ any time of day (大安 is good all day) 大安 Great peace: the best of t
+ he six days\, good for everything. 一粒万倍日 One grain\, ten-thousan
+ dfold: what starts today multiplies (also true of debts\, so do not borrow
+ ). Watch: The day star 一白水星 controls your main star 九紫火星: 
+ a day of pressure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Clos
+ e) is a closing officer (avoid openings\, travel and starting treatment).\
+ nNumerology: Mixed. Your Personal Month 8 also suits this. Universal Day 1
+ : starting things\, applying\, launching\, taking the lead\, working alone
+ . The best number for this.\nFeng shui: Mixed. Day star 一白 One White: 
+ one of the three white stars\, auspicious for most matters. Watch: 闭 Clo
+ se day: poor for new starts.\nIndian: Mixed. Best time 10:48–12:12\, tak
+ ing in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at su
+ nrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava kara
+ na. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically 
+ suited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars):
+  a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not
+  a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -18661,9 +18657,9 @@ now: {
 }
 verdict: {
   "against": 2,
-  "agree": 2,
-  "grade": "Fair",
-  "score": 9.7
+  "agree": 1,
+  "grade": "Avoid",
+  "score": -0.7
 }
 combined slots:
   00:00-00:12 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
@@ -19409,13 +19405,12 @@ arts:
   {
     "art": "western",
     "best": "12:12–13:09 (ชั่วโมงพฤหัส)",
-    "grade": "Good",
+    "grade": "Fair",
     "reasons": [
       "ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 37% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต",
-      "ดาวจันทร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ",
       "ดาวศุกร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ"
     ],
-    "score": 3.5,
+    "score": 2.5,
     "slots": [
       {
         "from": 0,

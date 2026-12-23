@@ -7,11 +7,9 @@ import { pick, type Lang } from '../../i18n/lang.ts'
 import type { ArtYear, YaEvent } from '../../yearahead/types.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
-import { TH } from '../../yearahead/words.th.ts'
 import { houseOf, inRange, mahaboteOf, remainderOf } from './mahabote.ts'
 import { MAHABOTE_WORDS, type MahaboteWords } from './words.ts'
 
-const langOf = (w: YaWords): Lang => (w === TH ? 'th' : 'en')
 /** "A year of moves and changes. Leave room for plans to shift." */
 export function yearLine(house: keyof MahaboteWords['house'], lang: Lang): string {
   const h = pick(MAHABOTE_WORDS, lang).house[house]
@@ -28,7 +26,7 @@ export function yearsBetween(weekday: number, from: YMD, to: YMD) {
 export function mahaboteYears(p: GdPerson, from: number, to: number, ya: YaWords): ArtYear[] {
   const me = mahaboteOf(p.chart)
   if (!me || !inRange(ymdOf(from).year)) return []
-  const lang = langOf(ya)
+  const { lang } = ya
   const w = pick(MAHABOTE_WORDS, lang)
   return yearsBetween(me.weekday, ymdOf(from), ymdOf(to - 1)).map((y) => ({
     art: 'mahabote', from: y.from, to: y.to,
@@ -40,7 +38,7 @@ export function mahaboteYears(p: GdPerson, from: number, to: number, ya: YaWords
 export function mahaboteDates(p: GdPerson, from: number, to: number, ya: YaWords): YaEvent[] {
   const me = mahaboteOf(p.chart)
   if (!me || !inRange(ymdOf(from).year)) return []
-  const lang = langOf(ya)
+  const { lang } = ya
   const w = pick(MAHABOTE_WORDS, lang)
   return yearsBetween(me.weekday, ymdOf(from), ymdOf(to - 1))
     .filter((y) => msOf(y.from) >= from)

@@ -10,7 +10,7 @@ import { isoOf } from '../../core/time/index.ts'
 import { dayPillar } from '../../core/lunisolar/index.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { formToInput } from '../formState.ts'
-import { normaliseForm } from '../../people/people.ts'
+import { cleanForm } from '../../people/cleanPerson.ts'
 
 // Friday 23 August 1996, 03:10 in Bangkok. Sun time there is about 17 minutes behind the clock,
 // so by the sun it is the 丑 hour (01:00 to 03:00) while the clock has 寅.
@@ -82,7 +82,7 @@ describe('each art counts the birth time its own way, with nothing to choose', (
 
   it('leaves aside what someone chose before, when there were choices', () => {
     const old = { date: '1996-08-23', time: '03:10', useTrueSolarTime: false, ziHourRule: 'same-day', artTime: { thaiDayStart: 'midnight' } }
-    expect(formToInput(normaliseForm(old as never))).toMatchObject(BIRTH_TIME)
+    expect(formToInput(cleanForm(old as never))).toMatchObject(BIRTH_TIME)
   })
 })
 

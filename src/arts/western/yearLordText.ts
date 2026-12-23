@@ -2,6 +2,7 @@
 // reading, the card on Year ahead, a line or two by subject, and the export. The sums are in
 // yearLord.ts and the words in yearLordWords.ts. Nothing here carries a mark or a score, and nothing
 // is said without a birth time and place.
+import { cap } from '../../core/text/index.ts'
 import { ymdOf } from '../../yearahead/dates.ts'
 import type { ArtYear } from '../../yearahead/types.ts'
 import type { ReadingSection } from '../../reading/types.ts'
@@ -17,7 +18,6 @@ const hereText = (w: YearLordWords, k: Lord, child: boolean): string => (child &
 const fortune = (w: YearLordWords, house: number, child: boolean) => (child && w.childFortune[house]) || w.fortune[house - 1]
 const spirit = (w: YearLordWords, house: number, child: boolean) => (child && w.childSpirit[house]) || w.spirit[house - 1]
 const said = (t: LordText, care: boolean) => (care ? `${t.well} ${t.care}` : t.well)
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
 const isChild = (y: YearSpan) => y.age < ADULT
 
 /** The year of life running on a date, with its first and last day. */

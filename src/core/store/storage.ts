@@ -13,11 +13,13 @@ export function read(key: StorageKey): string | null {
   }
 }
 
-export function write(key: StorageKey, value: string): void {
+/** Saves a string, and says whether the browser kept it: storage can be full or blocked. */
+export function write(key: StorageKey, value: string): boolean {
   try {
-    globalThis.localStorage?.setItem(key, value)
+    globalThis.localStorage!.setItem(key, value)
+    return true
   } catch {
-    /* storage full or blocked: the value holds until reload */
+    return false // the value holds until reload
   }
 }
 
@@ -43,10 +45,6 @@ export function readJson<T>(key: StorageKey, fallback: T): T {
   }
 }
 
-export function writeJson(key: StorageKey, value: unknown): void {
-  try {
-    globalThis.localStorage?.setItem(key, JSON.stringify(value))
-  } catch {
-    /* storage full or blocked: the value holds until reload */
-  }
+export function writeJson(key: StorageKey, value: unknown): boolean {
+  return write(key, JSON.stringify(value))
 }

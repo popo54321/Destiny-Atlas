@@ -9,8 +9,6 @@ const sign = WESTERN_TH.sign
 const EDGE = { sunrise: 'พระอาทิตย์ขึ้น', sunset: 'พระอาทิตย์ตก' }
 
 export const TH: YearLordWords = {
-  planet,
-  sign,
   stop: ' ',
   area: [
     { name: 'ตัวเองและการดูแลตัวเอง', theme: 'เรื่องของตัวเอง ดูแลตัวเองยังไง คนอื่นมองแบบไหน และอยากเริ่มอะไรใหม่' },

@@ -1,3 +1,4 @@
+import { ordinal } from '../../core/text/index.ts'
 import { yearsFor } from '../../i18n/yearText.ts'
 import { useMemo, useState } from 'react'
 import { KEYS, read, write } from '../../core/store/index.ts'
@@ -23,7 +24,6 @@ import {
   fmtDm,
   fmtDms,
   karanaName,
-  ordinal,
   type VedicChart,
 } from './vedic.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
@@ -32,7 +32,6 @@ import { plainLed } from '../../systems/plainLed.ts'
 import { Head, Note } from '../../systems/PlainTerm.tsx'
 import '../western/western.css'
 import './vedic.css'
-import { VEDIC_VIEW_WORDS as W } from './viewWords.ts'
 import { borders, clockTwice } from './border.ts'
 import { ranked } from './rarity.ts'
 import { MoreCharts } from './MoreCharts.tsx'
@@ -73,7 +72,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
   const ex = useMemo(() => extrasIn(exEn, chart, lang), [exEn, chart, lang])
   const reading = useMemo(() => vedicReading(chart, { gender: base.input.gender, today, extras: ex }, lang), [chart, base.input.gender, today, ex, lang])
   const shown = useMemo(() => plainLed(reading), [reading])
-  const [style, setStyleState] = useState<Style>(() => (read(KEYS.vedicStyle) as Style) || 'north')
+  const [style, setStyleState] = useState<Style>(() => (read(KEYS.vedicStyle) === 'south' ? 'south' : 'north'))
   const setStyle = (s: Style) => {
     setStyleState(s)
     write(KEYS.vedicStyle, s)
@@ -115,7 +114,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
   return (
     <>
       {!differs.seen && <ThaiDiffersBox lang={lang} onClose={differs.close} />}
-      <ReadingView reading={shown} title={pick(W).yourReading} chartBelow />
+      <ReadingView reading={shown} title={v.yourReading} chartBelow />
       <ChartPart system="vedic">
         <section className="card vd-card">
           <h2>
@@ -181,7 +180,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
             <summary>{v.details}</summary>
             <p>{v.method(fmtDms(chart.ayanamsa))}</p>
             <p>
-              {v.d9Line} {chart.lagnaKnown ? `${pick(W).lagna} ${signOf(chart.lagna.d9)}${th ? ' · ' : ', '}` : ''}
+              {v.d9Line} {chart.lagnaKnown ? `${v.lagna} ${signOf(chart.lagna.d9)}${th ? ' · ' : ', '}` : ''}
               {chart.grahas.map((x) => `${planet(x.key)} ${signOf(x.d9)}`).join(th ? ' · ' : ', ')}
             </p>
           </details>

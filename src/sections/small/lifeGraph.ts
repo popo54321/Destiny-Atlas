@@ -3,7 +3,7 @@
 // last five empty, the Thai lunar month and the animal year fill all twelve, and each column is added
 // up with twelve taken away. A birth before the Thai day starts counts as the day before, as sevenOf does.
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { S } from '../../arts/thai/thai.ts'
+import { runningAge } from '../../core/time/age.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { sevenOf } from './sevenNumbers.ts'
 
@@ -38,7 +38,7 @@ export function lifeGraph(chart: ChartResult, today: YMD): LifeGraph {
   const me = sevenOf(chart)
   const numbers = lifeNumbers(me.weekday, me.lunar.month, me.animal)
   const of = (level: Level) => numbers.map((n, i) => ({ n, i })).filter((x) => levelOf(x.n) === level)
-  const age = Math.max(1, S.runningAge(chart.input.date, today))
+  const age = Math.max(1, runningAge(chart.input.date, today))
   return {
     numbers,
     dayBefore: me.dayBefore,

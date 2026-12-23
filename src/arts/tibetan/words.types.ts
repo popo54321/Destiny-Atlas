@@ -10,7 +10,6 @@ export interface TibetanWords {
   /** "Earth Horse". */
   sign: (element: string, animal: string) => string
   /** "the Earth Horse year". */
-  yearName: (sign: string) => string
   force: Record<Force, { name: string; about: string; short: string; term: string; lines: Record<Result, string>; more?: string }>
   result: Record<Result, string>
   /** Why each result: how the two elements meet. */
@@ -27,7 +26,7 @@ export interface TibetanWords {
   reading: {
     system: string
     title: string
-    sign: { title: string; sheep: string; traits: string; element: (el: string, is: string) => string; forces: string; iron: string; number: (n: number, colour: string) => string; sameStar: string }
+    sign: { title: string; traits: string; element: (el: string, is: string) => string; forces: string; iron: string; number: (n: number, colour: string) => string; sameStar: string }
     year: { title: (from: string, to: string) => string; compare: (force: string, term: string, mine: string, theirs: string, why: string, line: string) => string; next: (date: string, opening: string) => string; everyone: string; flags: string }
     days: { title: string; best: string; good: string; light: string; bestText: string; goodText: string; lightText: string; from: string; plain: (best: string, good: string, light: string) => string }
     others: { title: string; dawn: (sign: string) => string; calendar: (year: number, sign: string, other: string) => string; astrologers: (sign: string, until: string, other: string) => string; also: string }

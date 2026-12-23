@@ -1,7 +1,8 @@
 // Year ahead for every art (ROADMAP J36): months and dates from each art's own method, checked by
 // hand or against an opened source (named beside each check).
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
 import * as S from 'suriyayatra'
+import { loadArts } from '../arts/load.ts'
 import { ORDER } from '../arts/registry.ts'
 import { monthFacts } from '../arts/flyingstars/yearAhead.ts'
 import { monthOverlay } from '../arts/flyingstars/flyingstars.ts'
@@ -139,5 +140,38 @@ describe('Western dates', () => {
     const sun = p.western!.planets.find((x) => x.key === 'Sun')!.lon
     const gap = Math.abs(((pointLon('Jupiter', d) - sun + 540) % 360) - 180)
     expect(Math.abs(gap - 120)).toBeLessThan(1 / 60)
+  })
+})
+
+describe('every art reads the year for anyone, from any month', () => {
+  // Any error an art hides fails the test (testSetup.ts).
+  beforeAll(async () => await loadArts(ORDER.yearAhead))
+  const births: [string, ReturnType<typeof person>][] = [
+    ['an ordinary birth', p],
+    ['29 February', person(2000, 2, 29, { hour: 9, minute: 0 })],
+    ['29 February with no time known', gdPerson(computeChart({ ...base, date: { year: 1996, month: 2, day: 29 }, time: null, gender: 'female' }), 'x')],
+    ['just before the Thai year turns', person(1994, 4, 15, { hour: 23, minute: 59 }, 'female')],
+    ['the turn of the Chinese year', person(1985, 2, 4, { hour: 0, minute: 5 }, 'female')],
+    ['New Year’s Eve', person(1975, 12, 31, { hour: 23, minute: 30 })],
+    ['a birth in New York on the day the clocks change', gdPerson(computeChart({ ...base, timeZone: 'America/New_York', longitude: -74, latitude: 40.7, date: { year: 1990, month: 4, day: 1 }, time: { hour: 2, minute: 30 }, gender: 'male' }), 'x')],
+    ['an old birth', person(1901, 1, 1, { hour: 5, minute: 0 })],
+    ['a baby born this month', person(2026, 12, 15, { hour: 10, minute: 0 })],
+  ]
+  it.each(births)('%s', (_, who) => {
+    // Start months from January 2026 to October 2030, three apart. Thai reads them all, the other arts each January.
+    for (let k = 0; k < 60; k += 3) {
+      const start = { year: 2026 + Math.floor(k / 12), month: (k % 12) + 1 }
+      const own = k % 12 ? (['thai'] as const) : ORDER.yearAhead
+      const year = yearAhead(who, start, 12, 'en', null, own)
+      if (who.timeKnown && start.year > who.birth.year) for (const m of year.months) expect(m.arts.some((a) => a.art === 'thai'), `thai ${m.label}`).toBe(true)
+    }
+  })
+  it.each([[2027, 3], [2028, 3]])('Thai has its twelve months from March %i', (year, month) => {
+    const { months } = yearAhead(p, { year, month }, 12, 'en', null, ['thai'])
+    expect(months.map((m) => m.arts.length)).toEqual(Array(12).fill(1))
+  })
+  it('tells a Mercury retrograde over New Year once', () => {
+    const retro = yearAhead(p, { year: 2029, month: 11 }, 12, 'en', null, ['western']).events.filter((e) => e.date.year === 2029 && e.date.month === 12 && /Mercury/.test(e.title + e.term))
+    expect(retro).toHaveLength(1)
   })
 })

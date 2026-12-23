@@ -1,8 +1,8 @@
-.profile-page { display: grid; gap: 0.75rem; }
+.profile-page { display: grid; gap: 0.75rem; overflow-wrap: anywhere; }
 .profile-page > .card { margin: 0; }
 .people-bar { display: grid; gap: 0.5rem; }
 .people-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.person-chip { border: 1px solid var(--border); background: var(--card); border-radius: 999px; padding: 0.3rem 0.8rem; min-height: 2.75rem; cursor: pointer; font: inherit; }
+.person-chip { border: 1px solid var(--border); background: var(--card); border-radius: 999px; padding: 0.3rem 0.8rem; min-height: 2.75rem; cursor: pointer; font: inherit; max-width: 100%; overflow-wrap: anywhere; }
 .person-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 .person-chip.add { border-style: dashed; color: var(--muted); }
 .me-tag { margin-left: 0.4rem; font-size: 0.75em; background: color-mix(in srgb, var(--gold) 70%, #000); color: #fff; border-radius: 999px; padding: 0 0.4rem; }

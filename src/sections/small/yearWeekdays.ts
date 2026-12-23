@@ -2,6 +2,7 @@
 // hold for. The rule is the library's, checked against the royal New Year announcements
 // (docs/world-2026/core/thai.md, part 2).
 import { S } from '../../arts/thai/thai.ts'
+import { eraStart } from '../../arts/thai/thaiDays.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
 
 export const YEAR_DAYS = ['thongchai', 'athibodi', 'ubat', 'lokawinat'] as const
@@ -20,17 +21,11 @@ export interface YearWeekdays {
   clash: number[]
 }
 
-/** The day in April on which a year's weekdays start (วันเถลิงศก). */
-function startOf(year: number): YMD {
-  let d: YMD = { year, month: 4, day: 10 }
-  while (S.csOfDay(d) !== year - 638) d = addDays(d, 1)
-  return d
-}
-
 export function yearWeekdays(year: number): YearWeekdays {
-  const days = S.kalayok(year - 638)
+  const cs = year - 638
+  const days = S.kalayok(cs)
   const bad: number[] = [days.ubat, days.lokawinat]
-  return { year, days, from: startOf(year), to: addDays(startOf(year + 1), -1), clash: [...new Set([days.thongchai, days.athibodi].filter((x) => bad.includes(x)))] }
+  return { year, days, from: eraStart(cs), to: addDays(eraStart(cs + 1), -1), clash: [...new Set([days.thongchai, days.athibodi].filter((x) => bad.includes(x)))] }
 }
 
 /** The year whose weekdays hold on a date. */

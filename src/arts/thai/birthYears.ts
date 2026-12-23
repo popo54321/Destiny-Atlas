@@ -3,7 +3,7 @@
 // The groups and what the books say of each pair are in docs/world-2026/arts/thaimore/rules.md, and
 // the wording below is culture.md's. Lines about parting, illness and death were left out for every
 // pair, and nothing here may ever tell a couple to put up with things, forgive or stay.
-import { BRANCHES, pairKey, SIX_CLASH, SIX_COMBINE, type Branch } from '../../core/ganzhi/index.ts'
+import { BRANCHES, pairKey, SIX_CLASH, SIX_COMBINE, yearPillar, type Branch } from '../../core/ganzhi/index.ts'
 import type { YMD } from '../../core/time/index.ts'
 import { chineseYearOf, songkranYearOf } from '../../sections/birth/chong.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
@@ -68,8 +68,6 @@ export function animalPair(x: Branch, y: Branch, lang: Lang): BirthYears {
   return { pair: named(x, y, lang), line: tr(PAIRS[pairOf(x, y)], lang), others: [], chinese: SIX_CLASH.has(k) ? 'clash' : SIX_COMBINE.has(k) ? 'harmony' : null }
 }
 
-const animalOfYear = (year: number): Branch => BRANCHES[(((year - 4) % 12) + 12) % 12]
-
 /** A person as this rule needs them: the animal their Thai chart gives (it changes on the first waxing day of month 5) and their birth date. */
 export interface YearBorn {
   animal: string
@@ -89,7 +87,7 @@ export function birthYears(a: YearBorn, c: YearBorn, lang: Lang): BirthYears {
     [chineseYearOf, (p: string, l: string) => (lang === 'th' ? `ถ้านับปีแบบตรุษจีน จะเป็น${p} ${l}` : `If you count from Chinese New Year, it is ${p}. ${l}`)],
     [songkranYearOf, (p: string, l: string) => (lang === 'th' ? `ถ้านับปีตั้งแต่ 13 เมษายน จะเป็น${p} ${l}` : `If you count from 13 April, it is ${p}. ${l}`)],
   ] as const) {
-    const [p, q] = [animalOfYear(yearOf(a.birth)), animalOfYear(yearOf(c.birth))]
+    const [p, q] = [yearPillar(yearOf(a.birth)).branch, yearPillar(yearOf(c.birth)).branch]
     if (seen.has(pairOf(p, q))) continue
     seen.add(pairOf(p, q))
     out.others.push(say(named(p, q, lang), tr(PAIRS[pairOf(p, q)], lang)))

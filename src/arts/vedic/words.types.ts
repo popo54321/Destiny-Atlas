@@ -106,29 +106,16 @@ export interface PatternSay {
 }
 
 export interface VedicWords {
-  /** "a, b and c" in this language. */
-  list: (xs: string[]) => string
   /** Upper-case the first letter (English only; Thai returns the text as it is). */
   cap: (x: string) => string
   /** "1 Aug 1944". */
   date: (ms: number, tz: string) => string
-  /** "August 1944". */
-  monthYear: (ms: number, tz: string) => string
   graha: (p: Graha) => string
   /** "Mesha (Aries)" in English. */
   signName: (s: number) => string
-  /** The sign's Sanskrit name alone in English ("Mesha"). */
-  rashi: (s: number) => string
-  /** The sign's everyday name ("Aries"). */
-  signEn: (s: number) => string
   nak: (n: number) => string
-  /** "12°30′ Aries". */
-  pos: (lon: number) => string
-  houseName: (h: number) => string
   /** The first part of a nakshatra's text, for the rising degree. */
   nakBrief: (n: number) => string
-  /** The first part of a house's themes, for lists of houses. */
-  themeBrief: (h: number) => string
   weekday: (d: number) => string
   vara: (d: number) => string
   tithiName: (t: number) => string
@@ -136,41 +123,18 @@ export interface VedicWords {
   karanaName: (k: string) => string
   flag: { retro: string; combust: string; vargottama: string }
 
-  signText: SignText[]
-  nakText: NakText[]
-  gana: Record<NakText['gana'], string>
-  grahaText: Record<Graha, GrahaText>
-  houseText: { sa: string; en: string; themes: string }[]
-  placementTone: string[]
-  partnerStyle: string[]
-  dignity: Record<string, string>
-  tithiGroup: string[]
-  tithiGroupText: string[]
   varaText: string[]
   yogaGloss: string[]
   karanaGloss: Record<string, string>
-  sadeSatiText: Record<number, string>
-  special: Record<string, string>
-  career: Record<Graha, string>
-  /** The first three career fields for a planet. */
-  careerBrief: (p: Graha) => string
-  bodyDetail: string[]
 
   signPlain: SignPlain[]
-  nakPlain: string[]
   planetPlain: Record<Graha, PlanetPlain>
   areaPlain: string[]
   areaShort: string[]
-  bodyPlain: string[]
-  mahapurushaPlain: Partial<Record<Graha, string>>
   doshaPlain: Record<string, string>
   careerFields: Record<Graha, string[]>
   tithiPlain: string[]
   karanaPlain: Record<string, string>
-  /** A planet's colours as choices for plain mode ("red, copper or gold"). */
-  colourChoice: (p: Graha) => string
-  /** The two parts of a short heart description joined ("quick and honest"). */
-  heartJoin: (s: number) => string
 
   lordSentence: (o: { lord: Graha; house: number; dignity: Dignity; flags: string[] }) => string
   periodMeaning: (o: { p: Graha; known: boolean; ruled: number[]; sign: number; house: number }) => string
@@ -442,7 +406,7 @@ export interface VedicWords {
     gajakesari: { name: string; gloss: string; formedBy: string; from: (h: number) => string; weak: string }
     budhaditya: { name: string; gloss: string; formedBy: (house: number | null) => string; combust: (deg: number) => string; clear: (deg: number) => string }
     mahapurusha: { name: (nm: string) => string; gloss: (gift: string) => string; formedBy: (p: Graha) => string; at: (p: Graha, dignity: Dignity, house: number) => string; combust: (p: Graha) => string; names: Partial<Record<Graha, [string, string]>> }
-    yogakaraka: { line: (formedBy: string, note: string) => string; name: string; gloss: string; formedBy: (p: Graha, houses: number[]) => string; reduced: (notes: string[]) => string; good: (p: Graha, house: number) => string }
+    yogakaraka: { line: (formedBy: string, note: string) => string; formedBy: (p: Graha, houses: number[]) => string; reduced: (notes: string[]) => string; good: (p: Graha, house: number) => string }
     raja: { name: string; gloss: string; formedBy: (o: { a: Graha; ar: number[]; b: Graha; br: number[]; link: string }) => string; mixed: (notes: string[]) => string; good: string }
     dhana: { name: string; gloss: string; weaker: (notes: string[]) => string; good: string }
     neecha: { name: string; gloss: string; rule: (r: RescueRule) => string; formedBy: (p: Graha, rules: string[]) => string; note: (n: number) => string }

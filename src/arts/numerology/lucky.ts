@@ -3,7 +3,7 @@
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { YMD } from '../../core/time/index.ts'
 import { sw, type ArtLuck, type Swatch } from '../../lucky/lucky.ts'
-import { personalDay } from './numerology.ts'
+import { personalDay, single } from './numerology.ts'
 import { DAY_SUITS } from './texts.ts'
 import { DAY_SUITS_TH } from './texts.th.ts'
 
@@ -12,7 +12,6 @@ const NUM_COLOUR: Record<number, Swatch> = {
   1: sw('#c8312b', 'red', 'แดง'), 2: sw('#e0822b', 'orange', 'ส้ม'), 3: sw('#e8c547', 'yellow', 'เหลือง'), 4: sw('#2f8a4f', 'green', 'เขียว'),
   5: sw('#2f5fa0', 'blue', 'น้ำเงิน'), 6: sw('#3b3f8a', 'indigo', 'คราม'), 7: sw('#8a4fb0', 'violet', 'ม่วง'), 8: sw('#e07fa8', 'rose', 'ชมพูกุหลาบ'), 9: sw('#c9a43b', 'gold', 'ทอง'),
 }
-const single = (n: number): number => (n > 9 ? single(String(n).split('').reduce((a, d) => a + Number(d), 0)) : n)
 
 function numerologyLuck(lifePath: number, birthday: number): ArtLuck {
   const lp = single(lifePath)

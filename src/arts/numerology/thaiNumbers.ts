@@ -32,8 +32,6 @@ interface ThaiWord {
 }
 
 export interface ThaiName {
-  /** The title in front (นาย, นาง, นางสาว …), left out of the sum; '' when there is none. */
-  title: string
   words: ThaiWord[]
   total: number
   /** Characters that have no value in the table, such as ฅ, ฦ or ๆ. */
@@ -41,7 +39,7 @@ export interface ThaiName {
 }
 
 /** Normalises นิคหิต + สระอา typed as two marks into สระอำ. */
-export const norm = (s: string) => s.normalize('NFC').replace(/ํา/g, 'ำ')
+const norm = (s: string) => s.normalize('NFC').replace(/ํา/g, 'ำ')
 
 /** Titles in front of a Thai name, longest first. */
 const TITLES = ['นางสาว', 'เด็กชาย', 'เด็กหญิง', 'น.ส.', 'ด.ช.', 'ด.ญ.', 'นาย', 'นาง', 'คุณ', 'ดร.', 'ดช.', 'ดญ.', 'นส.', 'ด.ช', 'ด.ญ', 'น.ส']
@@ -54,7 +52,7 @@ const NOT_A_TITLE = /^(นางเยาว์|นางนวล|นางฟ�
  * of the paperwork, not of the name, so it is never counted. คุณ and the Latin titles need a space
  * after them (คุณากร is a name), and a title is only taken when a name is left (นายิกา and นายก stay whole).
  */
-export function splitTitle(name: string): { title: string; name: string } {
+function splitTitle(name: string): { title: string; name: string } {
   const s = norm(name).trim()
   const latin = LATIN_TITLE.exec(s)
   if (latin) return { title: latin[0].trim(), name: s.slice(latin[0].length).trim() }
@@ -72,8 +70,7 @@ export function splitTitle(name: string): { title: string; name: string } {
 }
 
 export function thaiName(full: string): ThaiName | null {
-  const { title, name } = splitTitle(full)
-  const words = norm(name)
+  const words = norm(splitTitle(full).name)
     .split(/\s+/)
     .map((w) => [...w].filter((c) => /[฀-๿]/.test(c)).join(''))
     .filter(Boolean)
@@ -89,7 +86,7 @@ export function thaiName(full: string): ThaiName | null {
       .map((ch) => ({ ch, value: THAI_VALUE[ch] }))
     return { word, letters, total: letters.reduce((a, l) => a + l.value, 0) }
   })
-  return { title, words: out, total: out.reduce((a, w) => a + w.total, 0), skipped: [...skipped] }
+  return { words: out, total: out.reduce((a, w) => a + w.total, 0), skipped: [...skipped] }
 }
 
 // ---------- กาลกิณี letters ----------
@@ -104,15 +101,6 @@ export const PLANET_LETTERS: Record<S.DayPlanet, string> = {
   6: 'ศษสหฬฮ',
   7: 'ดตถทธน',
   8: 'ยรลว',
-}
-
-/** The ทักษา group (the weekday planet) a Thai letter or vowel belongs to; undefined for tone marks and signs that no group holds. */
-export function letterGroup(ch: string): S.DayPlanet | undefined {
-  for (const k of Object.keys(PLANET_LETTERS)) {
-    const p = Number(k) as S.DayPlanet
-    if (PLANET_LETTERS[p].includes(ch)) return p
-  }
-  return undefined
 }
 
 export interface Kalakini {
@@ -153,7 +141,7 @@ export interface PhoneCheck {
  * the country code (+66, 0066, or a bare 66 as phones often save it) reads as 0. A Thai number never
  * starts with 6 without the 0, so a bare 66 with 10 to 12 digits is always the country code.
  */
-export function phoneDigits(input: string): { digits: string; fromAbroad: boolean } {
+function phoneDigits(input: string): { digits: string; fromAbroad: boolean } {
   const digits = toArabic(input).replace(/\D/g, '')
   const bare = digits.replace(/^00(?=66)/, '')
   const coded = bare !== digits || (bare.startsWith('66') && (/^\s*[+＋]/.test(input) || (bare.length >= 10 && bare.length <= 12)))

@@ -2,7 +2,7 @@
 // the worked examples are in docs/world-2026/arts/yearlord/. Everything here counts whole signs from
 // the rising sign, whatever houses the reader chose for the wheel, so never read `planet.house` or
 // `chart.cusps`. Without a birth time and place there is no rising sign, and every function gives null.
-import { SIGNS, type Sign } from '../../astro/ephemeris.ts'
+import { SIGNS, type Sign, houseFrom, norm } from '../../astro/ephemeris.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/index.ts'
 import { birthdayIn, runningAge } from '../../core/time/age.ts'
 import { RULER, type WesternChart } from './western.ts'
@@ -43,7 +43,7 @@ const before = (a: YMD, b: YMD) => isoOf(a) < isoOf(b)
 /** The house of a point, one whole sign to a house, the rising sign first. */
 export function wholeHouse(c: WesternChart, lon: number): number | null {
   if (!c.asc) return null
-  return ((Math.floor((((lon % 360) + 360) % 360) / 30) - SIGNS.indexOf(c.asc.sign) + 12) % 12) + 1
+  return houseFrom(SIGNS.indexOf(c.asc.sign), Math.floor(norm(lon) / 30))
 }
 
 const planet = (c: WesternChart, k: Lord) => c.planets.find((p) => p.key === k)!

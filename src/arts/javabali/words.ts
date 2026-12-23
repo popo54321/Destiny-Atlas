@@ -167,7 +167,6 @@ const EN: JavaBaliWords = {
       head: 'Why are there two?',
       java: 'In Java a new day starts at sunset. You were born after it, so the next day had already begun.',
       bali: 'In Bali a new day starts at sunrise. You were born before it, so it was still the day before.',
-      both: 'In Java a new day starts at sunset, and in Bali at sunrise.',
       right: 'Both answers are right.',
     },
     dateOnly: 'Worked out from your birth date alone.',
@@ -271,7 +270,6 @@ const EN: JavaBaliWords = {
     dependsSay: (h) => `In Java the day changes at sunset, so without exact birth times this sum has more than one answer: ${h.map((x) => `“${x}”`).join(', ')}`,
     others: 'This Javanese sum is for couples, so it says nothing here',
     othersWord: 'Couples only',
-    outside: 'This count covers births from 1800 to 2199',
   },
   calendar: {
     title: 'Java and Bali calendar',

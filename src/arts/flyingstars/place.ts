@@ -3,9 +3,11 @@
 // outside. Rules only; the words are in placeWords.ts.
 import type { Star } from '../../core/luoshu/index.ts'
 import { BAD_MANSIONS, FLIGHT, GOOD_MANSIONS, periodStart, type KuaProfile, type MansionStar, type NatalChart, type Palace } from './flyingstars.ts'
-import { OUTSIDE_KINDS, type OutsideKind, type OutsidePlan } from './home.types.ts'
+import type { OutsideKind, OutsidePlan } from './home.types.ts'
 
 const mansionAt = (k: KuaProfile, p: Palace) => (Object.keys(k.dirs) as MansionStar[]).find((m) => k.dirs[m] === p)
+
+export { cleanOutside } from './homes.ts'
 
 // ---------- The stove ----------
 
@@ -108,12 +110,4 @@ export function outsideFacts(c: NatalChart, plan: OutsidePlan | undefined, now: 
 export function toggleOutside(plan: OutsidePlan | undefined, at: Palace, kind: OutsideKind): OutsidePlan {
   const { [at]: now, ...rest } = plan ?? {}
   return now === kind ? rest : { ...rest, [at]: kind }
-}
-
-/** A saved plan with only what can be read. */
-export function cleanOutside(x: unknown): OutsidePlan | undefined {
-  if (!x || typeof x !== 'object') return undefined
-  const from = x as Record<string, unknown>
-  const out = Object.fromEntries(FLIGHT.filter((p) => p !== 'C').flatMap((p) => { const k = OUTSIDE_KINDS.find((o) => o === from[p]); return k ? [[p, k]] : [] })) as OutsidePlan
-  return Object.keys(out).length ? out : undefined
 }

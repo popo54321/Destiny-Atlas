@@ -1,7 +1,7 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
 // from here, so the English and Thai files no longer import each other.
 import type { PlainTables } from './plainTexts.types.ts'
-import type { ThaiMeaning, Verdict } from './thaiTexts.ts'
+import type { ThaiMeaning } from './thaiTexts.ts'
 import type { CheiroCompound, NumberText, YearText } from './texts.ts'
 
 /** The core positions, as karmic debts and master numbers name them. */
@@ -12,7 +12,7 @@ type Level = 'high' | 'mid' | 'low'
 export interface NumerologyWords {
   /** "a, b and c" in this language. */
   list: (xs: string[]) => string
-  months: string[]
+  months: readonly string[]
   number: Record<number, NumberText>
   /** A number's name without the master-number note ("The Pioneer"). */
   bare: (n: number) => string
@@ -24,9 +24,6 @@ export interface NumerologyWords {
   personalYear: Record<number, YearText>
   /** The year's theme inside a sentence. */
   yearThemeLc: (n: number) => string
-  /** The first two sentences of a year's text. */
-  yearTextBrief: (n: number) => string
-  masterYear: Record<number, string>
   personalMonth: Record<number, string>
   daySuits: Record<number, { suits: string; avoid: string }>
   pinnacle: Record<number, string>
@@ -34,18 +31,14 @@ export interface NumerologyWords {
   /** The challenge's name alone ("choice", "self-assertion"). */
   challengeBrief: (n: number) => string
   karmicDebt: Record<number, string>
-  lesson: Record<number, string>
   lessonBullet: (n: number) => string
   /** What a missing number teaches, without the lead-in. */
   lessonBrief: (n: number) => string
-  bridge: Record<number, string>
   bridgeBrief: (n: number) => string
   cheiroSingle: Record<number, string>
   cheiro: (n: number) => CheiroCompound | null
   balance: (n: number) => string
   thaiTotal: Record<number, ThaiMeaning>
-  thaiPair: Record<string, { v: Verdict; text: string }>
-  verdict: Record<Verdict, string>
   /** A Thai day name for this language ("Sunday (อาทิตย์)"). */
   day: (dayTh: string) => string
   pos: Record<Pos, string>
@@ -204,7 +197,6 @@ export interface NumerologyWords {
 
 /** The plain-mode tables and sentences. */
 export interface PlainWords extends PlainTables {
-  list: (xs: string[]) => string
   /** "1, 5 or 7". */
   family: (n: number) => string
   ages: (from: number, to: number | null) => string

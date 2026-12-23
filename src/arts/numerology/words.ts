@@ -4,7 +4,7 @@
 import type { Lang } from '../../i18n/lang.ts'
 import { FAMILY, single } from './numerology.ts'
 import { PLAIN_TABLES } from './plainTexts.ts'
-import { THAI_PAIR, THAI_TOTAL, VERDICT_EN } from './thaiTexts.ts'
+import { THAI_TOTAL, VERDICT_EN } from './thaiTexts.ts'
 import {
   BRIDGE_TEXT,
   CHALLENGE_TEXT,
@@ -21,14 +21,12 @@ import {
   cheiroCompound,
 } from './texts.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap, lowerFirst as lower } from '../../core/text/index.ts'
+import { MONTHS_EN } from '../../i18n/dates.ts'
 import type { Pos, NumerologyWords, PlainWords } from './words.types.ts'
 
 export type { NumerologyWords } from './words.types.ts'
 
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
-const lower = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 const ageRange = (from: number, to: number | null) => (to === null ? `from age ${from}` : from === 0 ? `birth to age ${to}` : `age ${from} to ${to}`)
 const ages = (from: number, to: number | null) => (to === null ? `from age ${from} onwards` : from === 0 ? `from birth to age ${to}` : `from age ${from} to ${to}`)
 const DAY_EN: Record<string, string> = { อาทิตย์: 'Sunday', จันทร์: 'Monday', อังคาร: 'Tuesday', พุธ: 'Wednesday', พุธกลางคืน: 'Wednesday night', พฤหัสบดี: 'Thursday', ศุกร์: 'Friday', เสาร์: 'Saturday' }
@@ -51,7 +49,6 @@ const P = PLAIN_TABLES
 const PLAIN_EN: PlainWords = {
   ...P,
   theme: THEME,
-  list,
   family: (n) => FAMILY[single(n)].map(String).join(', ').replace(/, (\d)$/, ' or $1'),
   ages,
   agesCap: (a, b) => cap(ages(a, b)),
@@ -176,7 +173,7 @@ const POS: Record<Pos, string> = { lifePath: 'Life Path', expression: 'Expressio
 
 export const EN: NumerologyWords = {
   list,
-  months: MONTHS,
+  months: MONTHS_EN,
   number: NUMBER,
   bare: (n) => num(n).name.replace(' (master number)', ''),
   short: (n) => num(n).name.replace(/ \(master number\)/, '').replace(/^The /, 'the '),
@@ -184,25 +181,19 @@ export const EN: NumerologyWords = {
   theme: THEME,
   personalYear: PERSONAL_YEAR,
   yearThemeLc: (n) => PERSONAL_YEAR[n].theme.toLowerCase(),
-  yearTextBrief: (n) => PERSONAL_YEAR[n].text.split('. ').slice(0, 2).join('. ') + '.',
-  masterYear: MASTER_YEAR,
   personalMonth: PERSONAL_MONTH,
   daySuits: DAY_SUITS,
   pinnacle: PINNACLE_TEXT,
   challenge: CHALLENGE_TEXT,
   challengeBrief: (n) => CHALLENGE_TEXT[n].split(':')[0].replace('the challenge of ', ''),
   karmicDebt: KARMIC_DEBT_TEXT,
-  lesson: LESSON_TEXT,
   lessonBullet: (n) => cap(LESSON_TEXT[n]),
   lessonBrief: (n) => LESSON_TEXT[n].replace(/^no \d+s: learning /, ''),
-  bridge: BRIDGE_TEXT,
   bridgeBrief: (n) => BRIDGE_TEXT[n].replace(/^bridge with \d: /, ''),
   cheiroSingle: CHEIRO_SINGLE,
   cheiro: cheiroCompound,
   balance: (n) => BALANCE[n] ?? BALANCE[single(n)],
   thaiTotal: THAI_TOTAL,
-  thaiPair: THAI_PAIR,
-  verdict: VERDICT_EN,
   day: (th) => (DAY_EN[th] ? `${DAY_EN[th]} (${th})` : th),
   pos: POS,
   ageRange,
@@ -322,7 +313,7 @@ export const EN: NumerologyWords = {
     },
     intro: `Your Personal Year is your birth month plus birth day plus the year's own number, each reduced. It runs from 1 January to 31 December, the method most numerologists use (a few start it at the birthday). Personal Years move through a nine-year cycle from 1 (seeding) to 9 (completion).`,
     universal: (y, uy, para) => `${y} is a Universal Year ${uy} for everyone. ${para}`,
-    month: (m, pm, t) => `This month (${MONTHS[m - 1]}) is your Personal Month ${pm}: ${t}.`,
+    month: (m, pm, t) => `This month (${MONTHS_EN[m - 1]}) is your Personal Month ${pm}: ${t}.`,
   },
   pinnacles: {
     title: 'Pinnacles and challenges',

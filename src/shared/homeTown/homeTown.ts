@@ -48,7 +48,7 @@ export const homePlace = (): HomeTown | null => {
   return h?.on ? h : null
 }
 
-const store = createStore(savedHome)
+const store = createStore(savedHome, KEYS.homeTown, () => { held = null })
 function save(h: HomeTown) {
   const raw = JSON.stringify(h)
   write(KEYS.homeTown, raw)

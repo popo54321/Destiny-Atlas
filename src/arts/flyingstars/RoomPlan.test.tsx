@@ -60,7 +60,7 @@ describe('your rooms on the plan', () => {
     expect(box.querySelectorAll('.fs-plan button')).toHaveLength(9)
     press(chip('Kitchen'))
     press(square('South:'))
-    expect(saved()).toEqual({ ...old, rooms: { S: ['kitchen'] } })
+    expect(saved()).toEqual({ ...old, rooms: { S: ['kitchen'] }, updated: expect.any(String) })
     expect(plan().textContent).toContain('Kitchen in the south')
     expect(box.querySelector('[role=status]')!.textContent).toBe('Kitchen added: South.')
     expect(square('South:')!.getAttribute('aria-label')).toBe('South: Kitchen. Take off kitchen')
@@ -94,7 +94,7 @@ describe('your rooms on the plan', () => {
     press([...box.querySelectorAll('button')].find((b) => b.textContent === 'edit'))
     press([...box.querySelectorAll('button')].find((b) => b.textContent === 'Condo or flat'))
     press([...box.querySelectorAll('button')].find((b) => b.textContent === 'Save'))
-    expect(saved()).toEqual({ ...old, kind: 'condo', rooms: { S: ['desk'] } })
+    expect(saved()).toEqual({ ...old, kind: 'condo', rooms: { S: ['desk'] }, updated: expect.any(String) })
   })
 })
 

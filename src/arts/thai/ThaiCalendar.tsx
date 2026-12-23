@@ -5,10 +5,11 @@ import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
+import { DAYS_TH, MONTHS_EN, MONTHS_TH, SHORT_DAYS_EN, SHORT_DAYS_TH, monthYear } from '../../i18n/dates.ts'
 import { eraYear, yearIn } from '../../i18n/years.ts'
-import { DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, thaiChart, type DayPlanet } from './thai.ts'
-import { dayScore, kalaClash, rahuNight, taksaFeel, thaiMonth, thaiTime, yamAttakan, type ThaiDay } from './thaiDays.ts'
-import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
+import { DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, thaiOf, type DayPlanet } from './thai.ts'
+import { dayScore, eraStart, kalaClash, rahuNight, taksaFeel, thaiMonth, thaiTime, yamAttakan, type ThaiDay } from './thaiDays.ts'
+import { HOLY_EN, KALA_TEXT, TAKSA_TEXT } from './texts.ts'
 import { useThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { isanDay, ISAN_WORDS } from './isanDays.ts'
 import { northernDay, northSaid } from './northernDays.ts'
@@ -21,21 +22,14 @@ import { THAI_WATCH_USE } from '../../calendar/gooddays/hourUse.ts'
 import '../../calendar/calendar.css'
 import './thai.css'
 import type { CalendarDayHook } from '../types.ts'
-import { THAI_CALENDAR_WORDS as W } from './calendarWords.ts'
 
-const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const MONTHS_TH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-const WEEK_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-const WEEK_TH = ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.']
-/** Full weekday names for sentences in Thai. */
-const WEEK_TH_FULL = ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์']
 const names = (lang: Lang) => ({
   MONTHS: lang === 'th' ? MONTHS_TH : MONTHS_EN,
-  WEEK: lang === 'th' ? WEEK_TH : WEEK_EN,
+  WEEK: lang === 'th' ? SHORT_DAYS_TH : SHORT_DAYS_EN,
   /** A weekday in a sentence: "Tue" in English, "วันอังคาร" in Thai. */
-  day: (i: number) => (lang === 'th' ? WEEK_TH_FULL[i] : WEEK_EN[i]),
+  day: (i: number) => (lang === 'th' ? `วัน${DAYS_TH[i]}` : SHORT_DAYS_EN[i]),
   /** A calendar date, with the year in พ.ศ. in Thai. */
-  date: (d: { year: number; month: number; day: number }) => (lang === 'th' ? `${d.day} ${MONTHS_TH[d.month - 1]} ${yearIn(d.year, lang)}` : `${d.day} ${MONTHS_EN[d.month - 1]} ${yearIn(d.year, lang)}`),
+  date: (d: ThaiDay['date']) => `${d.day} ${monthYear(d.year, d.month, lang)}`,
 })
 const DITHI_EN: Record<string, string> = { amrit: 'nectar luck', sitthi: 'success luck', mahasitthi: 'great success luck', chai: 'victory luck', racha: 'royal luck' }
 const HOLY_TH: Record<string, string> = {
@@ -46,21 +40,13 @@ const HOLY_TH: Record<string, string> = {
   okPhansa: 'วันออกพรรษา',
   loyKrathong: 'วันลอยกระทง',
 }
-const HOLY_EN: Record<string, string> = {
-  makhaBucha: 'Makha Bucha',
-  visakhaBucha: 'Visakha Bucha',
-  asalhaBucha: 'Asalha Bucha',
-  khaoPhansa: 'Start of Buddhist Lent',
-  okPhansa: 'End of Buddhist Lent',
-  loyKrathong: 'Loy Krathong',
-}
 
 function useMe() {
   const who = usePerson()
   return useMemo(() => {
-    if (!who) return null
-    const c = thaiChart(who.chart)
-    return { name: who.person.form.name.trim() || pick(W).you, planet: c.weekday.planet }
+    const c = who && thaiOf(who.chart)
+    if (!c) return null
+    return { name: who.person.form.name.trim() || pick(THAI_CAL).noName, planet: c.weekday.planet }
   }, [who])
 }
 
@@ -94,27 +80,21 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
       return []
     }
   }, [be])
-  // The Thai year turns on วันเถลิงศก, 16 April, in mid-month: April carries the old year's weekdays and the new ones.
+  // The Thai year turns on วันเถลิงศก, in mid-April: April carries the old year's weekdays and the new ones.
   const turn = days.findIndex((d, i) => i > 0 && d.rules.cs !== days[i - 1].rules.cs)
-  const kalayok = !days.length
-    ? []
-    : turn < 0
-      ? [{ days: days[0].rules.kalayok, when: pc.kalaWhen(null) }]
-      : [
-          { days: days[0].rules.kalayok, when: pc.kalaWhen(`${days[turn - 1].date.day} ${MONTHS[ym.month - 1]}`, 'to') },
-          { days: days[turn].rules.kalayok, when: pc.kalaWhen(`${days[turn].date.day} ${MONTHS[ym.month - 1]}`, 'from') },
-        ]
+  const kalaOf = (d: ThaiDay, on: ThaiDay['date'], side: 'to' | 'from' | 'all') => ({ days: d.rules.kalayok, when: pc.kalaWhen(`${on.day} ${MONTHS[on.month - 1]}`, side) })
+  const kalayok = !days.length ? [] : turn < 0 ? [kalaOf(days[0], eraStart(days[0].rules.cs), 'all')] : [kalaOf(days[0], days[turn - 1].date, 'to'), kalaOf(days[turn], days[turn].date, 'from')]
 
   return (
     <div className="calendar">
-      <h2>{pick(W).thaiCalendar}</h2>
+      <h2>{pick(THAI_CAL).thaiCalendar}</h2>
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
+          {pick(THAI_CAL).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
-          {pick(W).month}
+          {pick(THAI_CAL).month}
           <select value={ym.month} onChange={(e) => set({ month: Number(e.target.value) })}>
             {MONTHS.map((m, k) => (
               <option key={m} value={k + 1}>{m}</option>
@@ -122,7 +102,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
           </select>
         </label>
       </div>
-      {!ok && <p className="error">{pick(W).theThaiCalendarHere}</p>}
+      {!ok && <p className="error">{pick(THAI_CAL).theThaiCalendarHere}</p>}
       {kalayok.map(({ days: k, when }) => (
         <p key={when} className="small">
           {when} {(['thongchai', 'athibodi', 'ubat', 'lokawinat'] as const).map((key, i) => (
@@ -159,8 +139,8 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
               {feel !== 'neutral' && <span className={`plain-word ${feel}`}>{feel === 'good' ? CAL_WORDS[lang].cellYou.good : CAL_WORDS[lang].cellYou.bad}</span>}
               {nightCare && <span className="plain-word bad">{pc.cell.night}</span>}
               {d.lunar.holyDay && <span className="term jie" title="วันพระ">{pc.cell.holy}</span>}
-              {region === 'isan' && isanDay(d.date) === 'chom' && <span className="cal-term">{pick(W).isanCell}</span>}
-              {region === 'chiangmai' && northernDay(d.date).free && <span className="cal-term">{pick(W).northCell}</span>}
+              {region === 'isan' && isanDay(d.date) === 'chom' && <span className="cal-term">{pick(THAI_CAL).isanCell}</span>}
+              {region === 'chiangmai' && northernDay(d.date).free && <span className="cal-term">{pick(THAI_CAL).northCell}</span>}
               {d.rules.kala.map((k) => (
                 <span key={k} className="cal-term" title={w.kala[k].text}>{th ? S.KALA_TH[k] : w.kala[k].en}</span>
               ))}
@@ -181,7 +161,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
           ))}
         </ul>
         <p className="small muted">
-          {pick(W).lunarDatesHolyDays}
+          {pick(THAI_CAL).lunarDatesHolyDays}
         </p>
       </section>
     </div>
@@ -263,7 +243,7 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
         </p>
       )}
       {r.akkhaniroth && <p className="small">{pc.avoidOnly(r.akkhaniroth)} <span className="cal-term">ดิถีอัคนิโรธ</span></p>}
-      {r.riangmon && <p className="good-text small">{pick(W).aTraditionalWeddingDay} <span className="cal-term">ดิถีเรียงหมอน</span></p>}
+      {r.riangmon && <p className="good-text small">{pick(THAI_CAL).aTraditionalWeddingDay} <span className="cal-term">ดิถีเรียงหมอน</span></p>}
       {mine && (
         <p className={`personal feel-${mine.feel}`}>
           <b>{pc.you.label}</b> {mine.feel === 'bad' ? pc.you.bad : mine.feel === 'good' ? pc.you.good(w.taksa[mine.place].text) : pc.you.plain(w.taksa[mine.place].text)}{' '}
@@ -275,9 +255,9 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
           {night.feel === 'bad' ? pc.nightBad : pc.nightGood} <span className="cal-term">{th ? `พุธกลางคืน ราหู ${night.place}` : `พุธกลางคืน, ราหู Rahu, your ${w.taksa[night.place].en.toLowerCase()} (${night.place})`}</span>
         </p>
       )}
-      <h4>{pick(W).watchesOfTheDay}</h4>
+      <h4>{pick(THAI_CAL).watchesOfTheDay}</h4>
       <p className="small muted">
-        {pick(W).each1HourWatch}{' '}
+        {pick(THAI_CAL).each1HourWatch}{' '}
         {pc.watchHelp}
       </p>
       <div className="hours">
@@ -297,11 +277,11 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
         {r.bad.length > 0 && <p>{th ? `ดิถีร้ายตามตำรา ${r.bad.join(', ')}` : `Unlucky lunar-day names by the textbook: ${r.bad.join(', ')}.`}</p>}
         {rhyme.picture && (
           <p>
-            {pick(W).rhyme}: {tr(rhyme.picture, lang)} {rhyme.old && <span className="cal-term">{rhyme.old}</span>}
+            {pick(THAI_CAL).rhyme}: {tr(rhyme.picture, lang)} {rhyme.old && <span className="cal-term">{rhyme.old}</span>}
           </p>
         )}
-        {r.mahasunMonth && <p>{pick(W).forThisLunarMonth}</p>}
-        <p>{pick(W).moonMansion}</p>
+        {r.mahasunMonth && <p>{pick(THAI_CAL).forThisLunarMonth}</p>}
+        <p>{pick(THAI_CAL).moonMansion}</p>
         <ul className="small">
           {nak.map((n, i) => (
             <li key={i}>
@@ -313,7 +293,7 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
         </ul>
         {changes.length > 0 && (
           <>
-            <p>{pick(W).planetsChangingSign}</p>
+            <p>{pick(THAI_CAL).planetsChangingSign}</p>
             <ul className="small">
               {changes.map((c, i) => (
                 <li key={i}>

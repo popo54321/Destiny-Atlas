@@ -4,10 +4,12 @@
 // เล็ง 180°, ตรีโกณ 120°, จตุโกณ 90°, โยค 60° and ควินคันซ์ 150°. Dignities use
 // the Thai names: เกษตร, อุจจ์, ประ and นิจ. Plain mode keeps only the ราศี
 // names, which every Thai reader knows from the newspaper horoscope.
-import type { Sign } from '../../astro/ephemeris.ts'
+import { MONTHS_TH } from '../../i18n/dates.ts'
+import type { PhaseName, Sign } from '../../astro/ephemeris.ts'
 import { POINT_GLYPH, SIGN_GLYPH } from '../../astro/ephemeris.ts'
 import { PLANET_HOUR_USE } from '../../calendar/gooddays/hourUse.ts'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
+import type { AspectName, Dignity, ElementW, Modality, SlowPoint } from './western.ts'
 import type { AspectFacts, Deg, Key, SignText, WesternWords } from './words.types.ts'
 
 const list = thaiList
@@ -101,21 +103,21 @@ const SIGN_TEXT: Record<Sign, SignText> = {
   },
 }
 
-const POINT_TEXT: Record<Key, { role: string; asks: string }> = {
-  Sun: { role: 'ตัวตนและเป้าหมายชีวิต', asks: 'อะไรทำให้คุณสดชื่น และคุณอยากเป็นคนแบบไหน' },
-  Moon: { role: 'อารมณ์และสิ่งที่ทำให้สบายใจ', asks: 'อะไรทำให้คุณสบายใจ และเจอเรื่องต่างๆ แล้วรู้สึกยังไง' },
-  Mercury: { role: 'ความคิดและการสื่อสาร', asks: 'คุณคิด เรียน และพูดอย่างไร' },
-  Venus: { role: 'ความรัก ความงาม และสิ่งที่สำคัญกับคุณ', asks: 'คุณชอบอะไรสวยๆ แบบไหน รักแบบไหน และอะไรสำคัญกับคุณ' },
-  Mars: { role: 'ความมุ่งมั่น ความอยาก และความโกรธ', asks: 'เวลาอยากได้อะไร คุณทำอย่างไร' },
-  Jupiter: { role: 'การเติบโต โชค และความเชื่อ', asks: 'เรื่องไหนมักมีโอกาสดีๆ และอะไรทำให้ชีวิตคุณมีความหมาย' },
-  Saturn: { role: 'วินัย ขีดจำกัด และความเป็นผู้ใหญ่', asks: 'เรื่องไหนที่ต้องพยายามมาก และเรื่องไหนที่จะเก่งขึ้นเรื่อยๆ' },
-  Uranus: { role: 'อิสรภาพและความเปลี่ยนแปลงกะทันหัน', asks: 'เรื่องที่คุณไม่อยากทำตามใคร' },
-  Neptune: { role: 'ความฝัน อุดมคติ และความเชื่อ', asks: 'เรื่องไหนที่คุณคิดฝันไปไกล บางทีได้ไอเดียดีๆ บางทีก็สับสน' },
-  Pluto: { role: 'อำนาจและการเปลี่ยนแปลงครั้งใหญ่', asks: 'เรื่องที่เปลี่ยนชีวิตคุณ' },
-  Node: { role: 'ทิศทางชีวิต', asks: 'เรื่องที่คุณควรหัดทำให้มากขึ้น' },
-  Lilith: { role: 'ความไม่ยอมใคร', asks: 'สิ่งที่คุณไม่ยอมทิ้งเพื่อเอาใจใคร' },
-  Ascendant: { role: 'ท่าทางและความประทับใจแรก', asks: 'คุณวางตัวแบบไหน และคนที่เพิ่งเจอมองคุณยังไง' },
-  Midheaven: { role: 'หน้าที่การงานและชื่อเสียง', asks: 'คนรู้จักคุณเรื่องอะไร และงานแบบไหนที่จะไปได้ไกล' },
+const POINT_TEXT: Record<Key, { role: string }> = {
+  Sun: { role: 'ตัวตนและเป้าหมายชีวิต' },
+  Moon: { role: 'อารมณ์และสิ่งที่ทำให้สบายใจ' },
+  Mercury: { role: 'ความคิดและการสื่อสาร' },
+  Venus: { role: 'ความรัก ความงาม และสิ่งที่สำคัญกับคุณ' },
+  Mars: { role: 'ความมุ่งมั่น ความอยาก และความโกรธ' },
+  Jupiter: { role: 'การเติบโต โชค และความเชื่อ' },
+  Saturn: { role: 'วินัย ขีดจำกัด และความเป็นผู้ใหญ่' },
+  Uranus: { role: 'อิสรภาพและความเปลี่ยนแปลงกะทันหัน' },
+  Neptune: { role: 'ความฝัน อุดมคติ และความเชื่อ' },
+  Pluto: { role: 'อำนาจและการเปลี่ยนแปลงครั้งใหญ่' },
+  Node: { role: 'ทิศทางชีวิต' },
+  Lilith: { role: 'ความไม่ยอมใคร' },
+  Ascendant: { role: 'ท่าทางและความประทับใจแรก' },
+  Midheaven: { role: 'หน้าที่การงานและชื่อเสียง' },
 }
 
 const HOUSE_TEXT = [
@@ -133,7 +135,7 @@ const HOUSE_TEXT = [
   'การอยู่คนเดียว เรื่องในใจ การปิดเรื่องเก่า และคนที่ช่วยโดยไม่บอก',
 ]
 
-const ASPECT_TEXT: Record<string, string> = {
+const ASPECT_TEXT: Record<AspectName, string> = {
   Conjunction: 'ไปด้วยกันเสมอ และเสริมกันมาก',
   Opposition: 'ไปคนละทาง ต้องคอยหาความพอดี และฟังคนอื่นบ้าง',
   Trine: 'เข้ากันได้ง่าย เป็นพรสวรรค์ที่คุณอาจไม่ทันสังเกต',
@@ -145,27 +147,27 @@ const ASPECT_TEXT: Record<string, string> = {
 const ELEMENT = { Fire: 'ไฟ', Earth: 'ดิน', Air: 'ลม', Water: 'น้ำ' } as const
 const MODALITY = { Cardinal: 'จร', Fixed: 'สถิร', Mutable: 'อุภัย' } as const
 
-const ELEMENT_TEXT: Record<string, { high: string; low: string }> = {
+const ELEMENT_TEXT: Record<ElementW, { high: string; low: string }> = {
   Fire: { high: 'ธาตุไฟเด่น คุณกระตือรือร้น กล้า อยากลงมือ และชวนคนอื่นให้อยากทำตาม', low: 'ธาตุไฟน้อย ความมั่นใจและความกล้าอาจต้องค่อยๆ ฝึก หรือให้คนอื่นชวนเริ่มก่อนก็ได้' },
   Earth: { high: 'ธาตุดินเด่น คุณอยู่กับความจริง หนักแน่น และสนใจผลที่จับต้องได้', low: 'ธาตุดินน้อย เรื่องกิจวัตร การใช้เงิน และสุขภาพ ต้องตั้งใจดูแลเป็นพิเศษ' },
   Air: { high: 'ธาตุลมเด่น คุณเก่งเรื่องความคิด การพูดคุย และการพาคนมาเจอกัน', low: 'ธาตุลมน้อย ลองถอยออกมามองภาพรวม และหัดบอกความรู้สึกให้คนอื่นรู้' },
   Water: { high: 'ธาตุน้ำเด่น คุณไวต่อความรู้สึก เดาใจคนเก่ง และเข้าใจหัวอกคนอื่น', low: 'ธาตุน้ำน้อย บางทีก็ไม่รู้ว่าตัวเองรู้สึกยังไง ให้เวลากับความรู้สึกบ้าง อย่าเพิ่งรีบแก้ปัญหา' },
 }
 
-const MODALITY_TEXT: Record<string, string> = {
+const MODALITY_TEXT: Record<Modality, string> = {
   Cardinal: 'ดาวส่วนใหญ่อยู่ราศีจร คุณเป็นคนเริ่มและลงมือก่อน',
   Fixed: 'ดาวส่วนใหญ่อยู่ราศีสถิร คุณอดทน ทำจนจบ และไม่เปลี่ยนใจง่ายๆ',
   Mutable: 'ดาวส่วนใหญ่อยู่ราศีอุภัย คุณปรับตัว เรียนรู้ และเปลี่ยนทางได้ง่าย',
 }
 
-const DIGNITY_TEXT: Record<string, string> = {
+const DIGNITY_TEXT: Record<Dignity, string> = {
   domicile: 'อยู่ราศีเกษตร (บ้านของตัวเอง) จึงส่งผลเต็มที่',
   exaltation: 'อยู่ราศีอุจจ์ ตำแหน่งที่ดาวมีกำลังมากที่สุด',
   detriment: 'อยู่ราศีประ จึงส่งผลไม่เต็มที่',
   fall: 'อยู่ราศีนิจ เรื่องของดาวจึงต้องเหนื่อยกว่าปกติ แต่ทำให้เข้าใจชีวิตมากขึ้น',
 }
 
-const PHASE_NAME: Record<string, string> = {
+const PHASE_NAME: Record<PhaseName, string> = {
   'New Moon': 'เดือนดับ',
   'Waxing Crescent': 'จันทร์เสี้ยวข้างขึ้น',
   'First Quarter': 'ขึ้นครึ่งดวง',
@@ -176,7 +178,7 @@ const PHASE_NAME: Record<string, string> = {
   'Waning Crescent': 'จันทร์เสี้ยวข้างแรม',
 }
 
-const PHASE_TEXT: Record<string, string> = {
+const PHASE_TEXT: Record<PhaseName, string> = {
   'New Moon': 'คนที่เกิดตอนเดือนดับมักทำตามความรู้สึก เห็นภาพในใจแล้วก็เริ่มเลย ไม่รอหลักฐาน',
   'Waxing Crescent': 'คนที่เกิดตอนจันทร์เสี้ยวข้างขึ้นมักก้าวออกจากของเก่าไปเริ่มสิ่งใหม่',
   'First Quarter': 'คนที่เกิดตอนขึ้นครึ่งดวงชอบลงมือสร้าง ยิ่งเจอเรื่องยากหรือต้องตัดสินใจยิ่งทำได้ดี',
@@ -241,20 +243,20 @@ const LIKES: Record<Sign, string> = {
   Pisces: 'มีเมตตา ช่างจินตนาการ และเดาใจคนเก่ง',
 }
 
-const PLAIN_ELEMENT: Record<string, { high: string; low: string; streak: string }> = {
+const PLAIN_ELEMENT: Record<ElementW, { high: string; low: string; streak: string }> = {
   Fire: { streak: 'ความใจสู้และความกระตือรือร้น', high: 'คุณกระตือรือร้น กล้า และอยากลงมือทำอยู่เสมอ', low: 'บางทีก็ไม่ค่อยมั่นใจ ค่อยๆ ฝึกไป และให้คนอื่นเริ่มก่อนบ้างก็ได้' },
   Earth: { streak: 'ความรอบคอบ', high: 'คุณอยู่กับความจริง หนักแน่น และสนใจผลที่จับต้องได้', low: 'เรื่องกิจวัตร การใช้เงิน และการพักผ่อน ต้องตั้งใจดูแลเป็นพิเศษ' },
   Air: { streak: 'ความช่างคิดช่างคุย', high: 'คุณคิดเยอะ ชอบไอเดียใหม่ๆ ชอบคุย และชอบพาคนมารู้จักกัน', low: 'ลองถอยออกมามองภาพรวม และหัดบอกความรู้สึกให้คนอื่นรู้' },
   Water: { streak: 'ความอ่อนไหวและความเห็นใจคนอื่น', high: 'คุณไวต่อความรู้สึก เดาใจคนเก่ง และเห็นใจคนอื่นมาก', low: 'บางทีก็ไม่รู้ว่าตัวเองรู้สึกยังไง ให้เวลากับความรู้สึกบ้าง อย่าเพิ่งรีบแก้' },
 }
 
-const PLAIN_MODE: Record<string, string> = {
+const PLAIN_MODE: Record<Modality, string> = {
   Cardinal: 'คุณชอบเป็นคนเริ่มและเป็นผู้นำ',
   Fixed: 'คุณทำอะไรแล้วทำจนจบ และไม่เปลี่ยนใจง่ายๆ',
   Mutable: 'คุณปรับตัวง่าย และเปลี่ยนทางได้เมื่อจำเป็น',
 }
 
-const PLAIN_PHASE: Record<string, string> = {
+const PLAIN_PHASE: Record<PhaseName, string> = {
   'New Moon': 'คุณเกิดคืนเดือนดับ คนที่เกิดช่วงนี้มักเริ่มอะไรตามความรู้สึก',
   'Waxing Crescent': 'คุณเกิดช่วงข้างขึ้นอ่อนๆ คนที่เกิดช่วงนี้มักก้าวออกจากของเก่าไปเริ่มสิ่งใหม่',
   'First Quarter': 'คุณเกิดคืนข้างขึ้นครึ่งดวง คนที่เกิดช่วงนี้ชอบลงมือสร้าง ยิ่งเจอเรื่องยากหรือต้องตัดสินใจยิ่งทำได้ดี',
@@ -266,7 +268,7 @@ const PLAIN_PHASE: Record<string, string> = {
 }
 
 /** Follows "สองอย่างนี้". */
-const PLAIN_LINK: Record<string, string> = {
+const PLAIN_LINK: Record<AspectName, string> = {
   Conjunction: 'ไปด้วยกันเสมอ และเสริมกันมาก',
   Opposition: 'ไปคนละทาง ต้องคอยหาความพอดี และฟังคนรอบข้างบ้าง',
   Trine: 'ไปด้วยกันได้ง่าย เป็นพรสวรรค์ที่คุณอาจไม่ทันสังเกต',
@@ -275,7 +277,7 @@ const PLAIN_LINK: Record<string, string> = {
   Quincunx: 'ไม่ค่อยเข้ากัน ต้องคอยปรับทีละนิดอยู่เรื่อยๆ',
 }
 
-const PLAIN_FORCE: Record<string, string> = {
+const PLAIN_FORCE: Record<SlowPoint, string> = {
   Jupiter: 'ช่วงเติบโตและมีโชค',
   Saturn: 'ช่วงงานหนักและความรับผิดชอบ',
   Uranus: 'ช่วงที่มีเรื่องเปลี่ยนกะทันหัน',
@@ -300,14 +302,12 @@ const PLAIN_TRANSIT: Record<string, (p: string) => string> = {
   Sextile: (p) => `มีโอกาสดีๆ เรื่อง${p}`,
 }
 
-const MONTHS = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
 const kw = (s: Sign) => SIGN_TEXT[s].keywords
 const house = (h: number) => HOUSE_TEXT[h - 1]
 const pp = (k: string) => PLAIN_POINT[k as Key]
 const role = (k: string) => POINT_TEXT[k as Key].role
 
 export const TH: WesternWords = {
-  list,
   sign: SIGN,
   point: POINT,
   label: POINT,
@@ -318,20 +318,10 @@ export const TH: WesternWords = {
   aspectText: ASPECT_TEXT,
   aspectName: { Conjunction: 'กุม', Opposition: 'เล็ง', Trine: 'ตรีโกณ', Square: 'จตุโกณ', Sextile: 'โยค', Quincunx: 'ควินคันซ์' },
   element: ELEMENT,
-  modality: MODALITY,
-  elementText: ELEMENT_TEXT,
-  modalityText: MODALITY_TEXT,
-  dignityText: DIGNITY_TEXT,
   dignityName: { domicile: 'เกษตร', exaltation: 'อุจจ์', detriment: 'ประ', fall: 'นิจ' },
   phaseName: PHASE_NAME,
-  phaseText: PHASE_TEXT,
   plainPoint: PLAIN_POINT,
-  plainMoonNeed: PLAIN_MOON_NEED,
-  plainElement: PLAIN_ELEMENT,
   plainMode: PLAIN_MODE,
-  plainPhase: PLAIN_PHASE,
-  plainLink: PLAIN_LINK,
-  plainForce: PLAIN_FORCE,
 
   headline: (o) => `${list([`ดาวอาทิตย์ใน${SIGN[o.sun]}`, `ดาวจันทร์ใน${o.moon.map((s) => SIGN[s]).join('หรือ')}`, ...(o.asc ? [`ลัคนา${SIGN[o.asc]}`] : [])])} ธาตุที่เด่นที่สุดคือธาตุ${ELEMENT[o.element]}`,
   plainHeadline: (o) => `คุณเป็นคน${kw(o.sun)} (${SIGN[o.sun]}) ${o.moon.length === 1 ? `สิ่งที่ทำให้สบายใจคือ${PLAIN_MOON_NEED[o.moon[0]]} ` : ''}และคุณมี${PLAIN_ELEMENT[o.element].streak}มาก`,
@@ -430,12 +420,12 @@ export const TH: WesternWords = {
     prog: (o) =>
       `ตอนอายุ ${o.age} ดาวอาทิตย์โปรเกรสอยู่${SIGN[o.sun]} และดาวจันทร์โปรเกรสอยู่${SIGN[o.moon]} ดาวจันทร์โปรเกรสย้ายราศีราวทุกสองปีครึ่ง ช่วงที่อยู่${SIGN[o.moon]} คุณจะอยากเป็นคน${kw(o.moon)}`,
     saturnReturn: (ds) =>
-      `ดาวเสาร์จะกลับมาที่ตำแหน่งตอนเกิดราวเดือน${list(ds.map((d) => `${MONTHS[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`))} แต่ละครั้งเป็นช่วงที่ต้องรับผิดชอบเรื่องใหญ่ขึ้น`,
+      `ดาวเสาร์จะกลับมาที่ตำแหน่งตอนเกิดราวเดือน${list(ds.map((d) => `${MONTHS_TH[d.getUTCMonth()]} ${thaiYear(d.getUTCFullYear())}`))} แต่ละครั้งเป็นช่วงที่ต้องรับผิดชอบเรื่องใหญ่ขึ้น`,
     bullet: (a) =>
       `${POINT[a.a as Key]}จร ${a.glyph} ${POINT[a.b as Key]}ของคุณ (${TH.aspectName[a.name as keyof typeof TH.aspectName]} ${a.applying ? 'กำลังเข้า' : 'กำลังคลาย'}) ${POINT[a.a as Key]}ซึ่งดูแลเรื่อง${role(a.a)} ${TRANSIT[a.name](role(a.b))}`,
     noTransit: 'ตอนนี้ไม่มีดาวเคลื่อนช้าดวงไหนทำมุมตรงกับดวงของคุณ ช่วงนี้จึงค่อนข้างราบเรียบ',
     plainProg: (s) => `ช่วงนี้คุณอยากเป็นคน${kw(s)} ความรู้สึกแบบนี้จะเปลี่ยนทุกสองถึงสามปี`,
-    plainTransit: (a) => `${PLAIN_FORCE[a.a] ?? pp(a.a)} ${PLAIN_TRANSIT[a.name](pp(a.b))}${a.applying ? ' และจะเห็นชัดขึ้นเรื่อยๆ' : ' แต่ใกล้ผ่านไปแล้ว'}`,
+    plainTransit: (a) => `${PLAIN_FORCE[a.a as SlowPoint] ?? pp(a.a)} ${PLAIN_TRANSIT[a.name](pp(a.b))}${a.applying ? ' และจะเห็นชัดขึ้นเรื่อยๆ' : ' แต่ใกล้ผ่านไปแล้ว'}`,
     plainNoTransit: 'ตอนนี้ไม่มีเรื่องใหญ่มากดดัน เหมาะจะค่อยๆ ทำสิ่งที่ตั้งใจไว้',
     plainAges: (ages, past) => {
       const at = (xs: number[]) => `อายุ ${list(xs.map(String))}`
@@ -447,7 +437,7 @@ export const TH: WesternWords = {
     saturnPasses: 'เดือนที่อยู่ใกล้กันนับเป็นรอบเดียวกัน ดาวเสาร์เดินผ่านจุดเดิม ถอยกลับมา แล้วเดินผ่านอีกครั้ง',
   },
 
-  months: MONTHS,
+  months: MONTHS_TH,
   weekdays: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'],
   quarter: [
     { name: 'เดือนดับ', text: 'คิดให้ชัดว่าอยากได้อะไร แล้วค่อยลงมืออีกหนึ่งหรือสองวัน ตอนเห็นจันทร์เสี้ยว' },

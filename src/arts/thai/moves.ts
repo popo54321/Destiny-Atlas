@@ -2,13 +2,14 @@
 // which part of a person's chart each one then stands in. The dates come from สุริยยาตร์
 // (suriyayatra), as in Thai almanacs, in Thai clock time. No React and no words.
 import * as S from 'suriyayatra'
-import { addDays, dateAtOffset, isoOf, pad2, type YMD } from '../../core/time/index.ts'
-import type { ThaiChart } from './thai.ts'
+import { birthdayIn } from '../../core/time/age.ts'
+import { addDays, hhmm, isoOf, type YMD } from '../../core/time/index.ts'
+import { momentMs, thaiDateOf, type ThaiChart } from './thai.ts'
 
 export const MOVERS = ['rahu', 'saturn', 'jupiter'] as const
 export type Mover = (typeof MOVERS)[number]
 /** The mover's number among the eight planets of ทักษา. */
-export const MOVER_PLANET: Record<Mover, S.DayPlanet> = { rahu: 8, saturn: 7, jupiter: 5 }
+const MOVER_PLANET: Record<Mover, S.DayPlanet> = { rahu: 8, saturn: 7, jupiter: 5 }
 
 export interface Move {
   planet: Mover
@@ -23,12 +24,10 @@ export interface Move {
   back: boolean
 }
 
-/** A library moment (Bangkok mean time, UTC+06:42) as a time. */
-const msOf = (m: S.Moment) => (m.jdn - 2_440_588) * 86_400_000 + (m.minute - 402) * 60_000
 /** A date and clock time in Thailand. */
 export function thaiClock(ms: number): { date: YMD; time: string } {
-  const d = dateAtOffset(ms, 7)
-  return { date: { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }, time: `${pad2(d.getUTCHours())}:${pad2(d.getUTCMinutes())}` }
+  const { hour, minute, ...date } = thaiDateOf(ms)
+  return { date, time: hhmm(hour * 60 + minute) }
 }
 const signAt = (planet: Mover, at: S.Moment) => Math.floor(S.longitude(planet, at) / 1800)
 
@@ -48,7 +47,7 @@ function movesOf(planet: Mover, first: number, last: number): Move[] {
   return spans
     .flatMap(([a, b]) => S.ingresses(planet, S.fromJdn(a), S.fromJdn(b)))
     .map((x) => {
-      const ms = msOf(x.at)
+      const ms = momentMs(x.at)
       return { planet, ms, ...thaiClock(ms), from: x.from, to: x.to, back: planet !== 'rahu' && (x.from - x.to + 12) % 12 === 1 }
     })
 }
@@ -80,9 +79,6 @@ export function signNow(planet: Mover, ms: number): number {
   return signAt(planet, { jdn: day + 2_440_588, minute: minutes - day * 1440 })
 }
 
-/** Which part of the chart (ภพ 1 to 12) a sign is, counted from the rising sign (ลัคนา). */
-export const houseFrom = (rising: number, sign: number) => ((sign - rising + 12) % 12) + 1
-
 /** The planet is strong in the sign (อุจ, or มหาจักร for Rahu). */
 export const isStrong = (planet: Mover, sign: number) => S.dignities(planet, sign).some((d) => d === 'uch' || d === 'mahachak')
 
@@ -95,8 +91,6 @@ export function yearRole(chart: ThaiChart, planet: Mover, on: YMD): { role: 'car
   const p = MOVER_PLANET[planet]
   const role = year.places['กาลกิณี'] === p ? 'care' : year.places['ศรี'] === p ? 'lucky' : null
   if (!role) return null
-  const { month, day } = chart.birth
-  const birthday = (y: number): YMD => (month === 2 && day === 29 && new Date(Date.UTC(y, 1, 29)).getUTCMonth() !== 1 ? { year: y, month: 3, day: 1 } : { year: y, month, day })
-  const this_ = birthday(on.year)
-  return { role, until: isoOf(on) < isoOf(this_) ? this_ : birthday(on.year + 1) }
+  const birthday = birthdayIn(chart.birth, on.year)
+  return { role, until: isoOf(on) < isoOf(birthday) ? birthday : birthdayIn(chart.birth, on.year + 1) }
 }

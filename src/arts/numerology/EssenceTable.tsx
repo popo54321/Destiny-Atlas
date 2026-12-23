@@ -1,9 +1,9 @@
+import { PLAIN_NU_VIEW } from './plainView.ts'
 import { pick } from '../../i18n/lang.ts'
 import { label } from './numerology.ts'
 import { essenceRuns, type numerologyChart } from './reading.ts'
 import type { NumerologyWords } from './words.ts'
 import type { PlainNumerologyView } from './plainView.ts'
-import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
 
 type NumerologyChart = ReturnType<typeof numerologyChart>
 
@@ -19,7 +19,7 @@ export default function EssenceTable({ c, w, pv }: { c: NumerologyChart; w: Nume
           <table className="nu-table">
             <thead>
               <tr>
-                <th>{pick(W).age}</th>
+                <th>{pick(PLAIN_NU_VIEW).age}</th>
                 <th>{pv.body}</th>
                 <th>{pv.mind}</th>
                 <th>{pv.spirit}</th>

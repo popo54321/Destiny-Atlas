@@ -1,4 +1,5 @@
 // The English words of the Indian special days (specialDays.ts). The Thai is in specialDaysWords.th.ts.
+import { SHORT_DAYS_EN } from '../../i18n/dates.ts'
 import type { SpecialDaysWords } from './specialDaysWords.types.ts'
 import { TH } from './specialDaysWords.th.ts'
 
@@ -32,7 +33,7 @@ const EN: SpecialDaysWords = {
   monthTitle: 'Special days this month',
   monthNone: 'None this month.',
   monthNote: 'Open a day to see what to do with it.',
-  date: (wd, day) => `${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][wd]} ${day}:`,
+  date: (wd, day) => `${SHORT_DAYS_EN[wd]} ${day}:`,
 }
 
 export const SPECIAL_DAYS = { en: EN, th: TH }

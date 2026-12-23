@@ -1,22 +1,21 @@
-import { SIGN_TH } from '../../core/text/index.ts'
+import { SIGN_TH, lowerFirst } from '../../core/text/index.ts'
 import { useMemo } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
-import { DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, THAI_DIGIT, mahaNowNext, rasiSvg, thaiChart, SIGN_EN, lunarEn, type ThaiChart } from './thai.ts'
+import { DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, THAI_DIGIT, mahaNowNext, rasiSvg, thaiOf, SIGN_EN, lunarEn, type ThaiChart } from './thai.ts'
 import { ANIMAL_TH, ANIMAL_YEAR_EN } from './animals.ts'
 import { certificateYearOf } from '../../sections/birth/chong.ts'
 import { THAI_VIEW } from './plainView.ts'
 import { plainLed } from '../../systems/plainLed.ts'
 import { Head, Note } from '../../systems/PlainTerm.tsx'
 import { thaiReading, thaiText } from './reading.ts'
-import { WEEKDAY_TEXT } from './texts.ts'
+import { THAI_COLOUR } from './lucky.ts'
 import { THAI_WORDS } from './words.ts'
 import '../../arts/western/western.css'
 import { pick, useLang } from '../../i18n/lang.ts'
 import './thai.css'
-import { THAI_VIEW_WORDS as W } from './viewWords.ts'
 import { shortDate } from '../../i18n/dates.ts'
 import { eraYear } from '../../i18n/years.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
@@ -29,28 +28,33 @@ import { weigh } from './weigh.ts'
 
 export default function ThaiView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const [lang] = useLang()
+  const chart = thaiOf(base)
+  return chart ? <ThaiFor chart={chart} base={base} name={name} /> : <p className="card">{THAI_VIEW[lang].outside}</p>
+}
+
+function ThaiFor({ chart, base, name }: { chart: ThaiChart; base: ChartResult; name?: string }) {
+  const [lang] = useLang()
   const th = lang === 'th'
   const w = pick(THAI_WORDS, lang)
-  const chart = useMemo(() => thaiChart(base), [base])
   const reading = useMemo(() => thaiReading(chart, lang), [chart, lang])
   // The animal a birth certificate can carry, one ahead of the chart's for about four months of the year.
   const paper = ANIMAL_TH[(certificateYearOf(chart.birth) + 8) % 12]
   const shown = useMemo(() => plainLed(reading), [reading])
   const svg = useMemo(() => rasiSvg(chart), [chart])
   const wd = w.weekday[chart.weekday.planet]
-  const hex = WEEKDAY_TEXT[chart.weekday.planet].hex
+  const hex = THAI_COLOUR[chart.weekday.planet].hex
   const v = THAI_VIEW[lang]
   const deeper = DEEPER_WORDS[lang]
   // With houses the column gives each planet's one conclusion; without a birth time, only how strong it is.
   const strength = chart.houses ? deeper.weigh.col : v.col.strength
   return (
     <>
-      <ReadingView reading={shown} title={pick(W).yourReading} chartBelow />
+      <ReadingView reading={shown} title={v.yourReading} chartBelow />
       <ChartPart system="thai">
         <section className="card thai-chart">
           <div className="western-top">
             {svg ? (
-              <div className="rasi" role="img" aria-label={pick(W).thaiBirthChartDrawing} dangerouslySetInnerHTML={{ __html: svg }} />
+              <div className="rasi" role="img" aria-label={v.thaiBirthChartDrawing} dangerouslySetInnerHTML={{ __html: svg }} />
             ) : null}
             <div className="western-side">
               <h2>
@@ -157,10 +161,10 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
                 const p = chart.taksa[k]
                 const bad = k === 'กาลกิณี'
                 return (
-                  <div key={k} data-ask-as="line" className={`taksa-cell${bad ? ' bad' : ''}`} style={{ borderColor: WEEKDAY_TEXT[p].hex }}>
+                  <div key={k} data-ask-as="line" className={`taksa-cell${bad ? ' bad' : ''}`} style={{ borderColor: THAI_COLOUR[p].hex }}>
                     <div className="taksa-place">{v.taksaPlace[k]}</div>
                     <div className="small muted">{k}</div>
-                    <div className="small"><span className="swatch" style={{ background: WEEKDAY_TEXT[p].hex }} /> <b>{th ? `สี${w.weekday[p].colour}` : w.weekday[p].colour}</b>{bad ? <span className="bad-text"> · {v.avoid}</span> : null}</div>
+                    <div className="small"><span className="swatch" style={{ background: THAI_COLOUR[p].hex }} /> <b>{th ? `สี${THAI_COLOUR[p].name.th}` : THAI_COLOUR[p].name.en}</b>{bad ? <span className="bad-text"> · {v.avoid}</span> : null}</div>
                     <div className="small muted">{th ? `ดาว${DAY_PLANET_TH[p]}` : DAY_PLANET_EN[p]} {THAI_DIGIT[p]}</div>
                   </div>
                 )
@@ -174,8 +178,6 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
     </>
   )
 }
-
-const lowerFirst = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
 
 /** ดาวเสวยอายุ: the life chapter now, the years it covers, the shorter stretch (ดาวแทรก) inside it, the next one, and all eight on a bar. */
 export function LifeChapter({ chart }: { chart: ThaiChart }) {
@@ -221,7 +223,7 @@ export function LifeChapter({ chart }: { chart: ThaiChart }) {
           <div
             key={r.lord}
             className={`chapter-seg${i === index ? ' now' : ''}`}
-            style={{ flexGrow: ends[i] - r.startAge, background: WEEKDAY_TEXT[r.lord].hex }}
+            style={{ flexGrow: ends[i] - r.startAge, background: THAI_COLOUR[r.lord].hex }}
             title={`${name(r.lord)} · ${date(r.start)} – ${date(r.end)}`}
           >
             <span>{THAI_DIGIT[r.lord]}</span>

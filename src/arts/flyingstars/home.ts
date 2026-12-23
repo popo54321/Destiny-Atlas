@@ -1,40 +1,12 @@
-// Reading a home's chart sector by sector, and the saved homes.
+// Reading a home's chart sector by sector. The saved homes are in homes.ts.
 import { CTRL, GEN, type Star } from '../../core/luoshu/index.ts'
 import { FLIGHT, GOOD_MANSIONS, elementOf, houseGua, groupOf, natalChart, periodStart, timeliness, timely, isPastFormation, type Afflictions, type FormationId, type KuaProfile, type MansionStar, type NatalChart, type Palace, type Timeliness } from './flyingstars.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { ROOM_KINDS, type BedMate, type HomeAdvice, type LayoutMood, type OutsidePlan, type RoomPlan, type VisitKind } from './home.types.ts'
-import { cleanOutside } from './place.ts'
+import type { HomeAdvice, LayoutMood, VisitKind } from './home.types.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
-import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
+import type { Home } from './homes.ts'
 
-export interface Home {
-  id: string
-  name: string
-  /** Compass bearing the front faces, in degrees. A condo's front is its balcony or largest window. */
-  facing: number
-  /** Period (元運) when it was built or moved into. */
-  period: Star
-  /** Year built or moved into, if given. */
-  year?: number
-  /** A condo or flat (J42); left out for a house, so homes saved before it still read as they did. */
-  kind?: 'condo'
-  /** A condo's second reading: the way the building's main entrance faces, in degrees. */
-  entrance?: number
-  /** Where the rooms are (J42). */
-  rooms?: RoomPlan
-  /** A condo's third reading: the way its own front door faces, in degrees (J86). */
-  door?: number
-  /** A condo whose balcony stays shut is read from its own door instead, once `door` is known (J86). */
-  shut?: true
-  /** The home is rented, so nothing that needs drilling, painting or moving a stove is suggested (J86). */
-  rent?: true
-  /** One room for everything (J86). */
-  studio?: true
-  /** Who else sleeps in the bed in each part of the home (J86). */
-  beds?: Partial<Record<Palace, BedMate>>
-  /** What stands outside on each side (J86). */
-  outside?: OutsidePlan
-}
+export { freshBeds, loadHomes, newHomeId, saveHomes, type Home } from './homes.ts'
 
 export interface Sector {
   palace: Palace
@@ -231,58 +203,3 @@ export function houseFit(k: KuaProfile, c: NatalChart): { houseGua: Star; houseG
   const find = (p: Palace) => (Object.entries(k.dirs).find(([, v]) => v === p)![0] as MansionStar)
   return { houseGua: hg, houseGroup: groupOf(hg), fits: groupOf(hg) === k.group, sittingMansion: find(c.sitting.palace), facingMansion: find(c.facing.palace) }
 }
-
-// ---------- Saved homes (per person) ----------
-
-const isBearing = (x: unknown): x is number => typeof x === 'number' && x >= 0 && x < 360
-
-/** A saved home with only the parts of J42 that can be read; everything older is left as it was saved. */
-function cleanHome(h: Home): Home {
-  const { kind, entrance, rooms, door, shut, rent, studio, beds, outside, ...old } = h
-  const sides = cleanOutside(outside)
-  const mates = Object.fromEntries(FLIGHT.flatMap((p) => { const b = beds?.[p]; return b && typeof b.id === 'string' && typeof b.name === 'string' && b.kua >= 1 && b.kua <= 9 && b.kua !== 5 ? [[p, b]] : [] }))
-  const plan: RoomPlan = {}
-  if (rooms && typeof rooms === 'object')
-    for (const p of FLIGHT) {
-      const list: unknown = rooms[p]
-      const kinds = Array.isArray(list) ? ROOM_KINDS.filter((k) => list.includes(k)) : []
-      if (kinds.length) plan[p] = kinds
-    }
-  return {
-    ...old,
-    ...(kind === 'condo' ? { kind } : {}),
-    ...(kind === 'condo' && isBearing(entrance) ? { entrance } : {}),
-    ...(Object.keys(plan).length ? { rooms: plan } : {}),
-    ...(kind === 'condo' && isBearing(door) ? { door } : {}),
-    ...(kind === 'condo' && shut === true ? { shut } : {}),
-    ...(rent === true ? { rent } : {}),
-    ...(studio === true ? { studio } : {}),
-    ...(Object.keys(mates).length ? { beds: mates } : {}),
-    ...(sides ? { outside: sides } : {}),
-  }
-}
-
-export function loadHomes(personId: string): Home[] {
-  try {
-    const all = readJson<Record<string, Home[]>>(KEYS.flyingstarsHomes, {})
-    return (all[personId] ?? []).filter((h) => typeof h.facing === 'number' && h.period >= 1 && h.period <= 9).map(cleanHome)
-  } catch {
-    return []
-  }
-}
-
-/** Homes with each shared bed's other person as they are saved now: a new name or birth date counts, and a removed person leaves the bed. */
-export const freshBeds = (homes: Home[], others: readonly BedMate[]): Home[] =>
-  homes.map((h) => {
-    if (!h.beds) return h
-    const beds = Object.fromEntries(Object.entries(h.beds).flatMap(([p, b]) => { const o = others.find((x) => x.id === b.id); return o ? [[p, o]] : [] }))
-    return { ...h, beds }
-  })
-
-export function saveHomes(personId: string, homes: Home[]): void {
-  const all = readJson<Record<string, Home[]>>(KEYS.flyingstarsHomes, {})
-  all[personId] = homes
-  writeJson(KEYS.flyingstarsHomes, all)
-}
-
-export const newHomeId = () => Math.random().toString(36).slice(2, 10)

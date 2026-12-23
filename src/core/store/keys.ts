@@ -16,6 +16,8 @@ export const KEYS = {
    * the device and goes only into the file people save themselves. Added 22 December 2026 (J32).
    */
   dreamDiary: 'bazi.dreamDiary.v1',
+  /** Saved people, promises, diary, names or numbers that couldn't be read, as they were found (core/store/saved.ts): a list of { key, text, at }. Added 23 December 2026 (J125). */
+  unread: 'bazi.unread.v1',
   // How the app looks
   lang: 'bazi.lang.v1',
   /** The years the app is shown in, พ.ศ. or ค.ศ. (src/i18n/years.ts); missing means the language's own. Added 22 December 2026. */

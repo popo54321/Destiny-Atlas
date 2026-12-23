@@ -15,7 +15,7 @@ import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { countIsan } from './isanDays.ts'
 import { countNorth, cremationNote } from './northernDays.ts'
 import { setOutNote } from './setOutNote.ts'
-import { WAKING } from '../../core/time/index.ts'
+import { WAKING, addDays } from '../../core/time/index.ts'
 
 type Place = S.TaksaPlace
 type Reuk = S.ReukGroup
@@ -296,9 +296,8 @@ function watchScore(ctx: DayCtx, fit: { places: Place[]; reuk: Reuk[] }, planet:
 function watchSlots(ctx: DayCtx, fit: { places: Place[]; reuk: Reuk[] }, spans: S.NakshatraSpan[], words: GoodDaysWords): TimeSlot[] {
   const tw = words.thai
   const d = ctx.date
-  const prev = new Date(Date.UTC(d.year, d.month - 1, d.day - 1))
-  const prevDate = { year: prev.getUTCFullYear(), month: prev.getUTCMonth() + 1, day: prev.getUTCDate() }
-  const prevDay = prev.getUTCDay()
+  const prevDate = addDays(d, -1)
+  const prevDay = (ctx.weekday + 6) % 7
   const watches = [...yamAttakan(prevDate).filter((y) => y.night && y.index >= 5).map((y) => ({ y, prev: true })), ...yamAttakan(d).filter((y) => !y.night || y.index <= 4).map((y) => ({ y, prev: false }))]
   return watches.map(({ y, prev }) => {
     const from = toMin(y.from)

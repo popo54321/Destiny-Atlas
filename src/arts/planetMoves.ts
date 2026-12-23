@@ -1,27 +1,22 @@
 // What the pages need for the moves of Rahu, Saturn and Jupiter (ROADMAP J77): the Thai dates and
 // meanings from the Thai art, the person's rising sign, and the dates by the Indian (ลาหิรี)
 // calculation, which some Thai sites print.
-import type { ChartResult } from '../chart/engine/chart.ts'
+import type { Lang } from '../i18n/langChoice.ts'
+import { THAI_VIEW } from './thai/plainView.ts'
+import { bisect } from '../astro/bisect.ts'
 import { addDays, type YMD } from '../core/time/index.ts'
 import { MOVERS, movesBetween, thaiClock, type Move, type Mover } from './thai/moves.ts'
-import { SIGN_EN, thaiChart, type ThaiChart } from './thai/thai.ts'
 import { siderealLon } from './vedic/vedic.ts'
 
-export { MOVERS, MOVE_AFTER, MOVE_LEAD, houseFrom, isStrong, movesBetween, movesNear, signNow, yearRole } from './thai/moves.ts'
+export { MOVERS, MOVE_AFTER, MOVE_LEAD, isStrong, movesBetween, movesNear, signNow, yearRole } from './thai/moves.ts'
 export type { Move, Mover } from './thai/moves.ts'
 export { MOVE_TEXT, type MoveMark } from './thai/movesText.ts'
 export { HOUSE_PART } from './thai/dailyTexts.ts'
+/** What a page says of a birth before the years the Thai art covers. */
+export const thaiOutside = (lang: Lang): string => THAI_VIEW[lang].outside
 export { TWO_WAYS } from './thai/twoWays.ts'
-export { SIGN_EN }
-export type { ThaiChart }
-
-const charts = new WeakMap<ChartResult, ThaiChart>()
-/** The person's Thai chart, worked out once. Its `lagna` is missing without a birth time and place. */
-export function thaiChartOf(chart: ChartResult): ThaiChart {
-  let c = charts.get(chart)
-  if (!c) charts.set(chart, (c = thaiChart(chart)))
-  return c
-}
+export { houseFrom } from '../astro/ephemeris.ts'
+export { SIGN_EN, thaiOf, type ThaiChart } from './thai/thai.ts'
 
 const GRAHA = { rahu: 'Rahu', saturn: 'Saturn', jupiter: 'Jupiter' } as const
 const DAY = 86_400_000
@@ -37,13 +32,8 @@ export function lahiriMoves(from: YMD, to: YMD, planets: readonly Mover[] = MOVE
     for (let t = start; t < end; t += DAY) {
       const after = sign(t + DAY)
       if (after === before) continue
-      let [a, b] = [t, t + DAY]
-      while (b - a > 30_000) {
-        const mid = (a + b) / 2
-        if (sign(mid) === before) a = mid
-        else b = mid
-      }
-      out.push({ planet, ms: b, ...thaiClock(b), from: before, to: after, back: planet !== 'rahu' && (before - after + 12) % 12 === 1 })
+      const ms = bisect(t, t + DAY, sign, 30_000)
+      out.push({ planet, ms, ...thaiClock(ms), from: before, to: after, back: planet !== 'rahu' && (before - after + 12) % 12 === 1 })
       before = after
     }
   }

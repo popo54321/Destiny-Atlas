@@ -14,7 +14,7 @@ const saved = (): Years | null => {
   const y = read(KEYS.years)
   return y === 'be' || y === 'ad' ? y : null
 }
-const store = createStore(saved)
+const store = createStore(saved, KEYS.years)
 
 export const getYears = (lang: Lang = getLang()): Years => saved() ?? (lang === 'th' ? 'be' : 'ad')
 

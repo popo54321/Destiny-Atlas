@@ -9,6 +9,54 @@ export interface ChangeEntry {
 }
 
 export const CHANGELOG: ChangeEntry[] = [
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'Fixes in the Thai, Indian, Western and Burmese arts',
+      notes: [
+        'Year ahead keeps Thai astrology’s twelve months in 2027 and 2028, and people born on 29 February get their Thai dates back.',
+        'Burmese: people born outside Southeast Asia are no longer told they were born before sunrise when they weren’t.',
+        'Without a birth time, Western astrology no longer counts links to your birth Moon in Good days, because its place that day isn’t known. Some days change their mark.',
+        'Indian hours are right on the days the clocks change. Planetary hours in the Western calendar follow the town where you live now.',
+        'Thai astrology now says it starts with births from 1889, and no longer stops the page for anyone born earlier.',
+      ],
+    },
+    th: {
+      title: 'แก้หลายจุดในดวงไทย อินเดีย ตะวันตก และพม่า',
+      notes: [
+        'หน้าดวงปีข้างหน้ามีดวงไทยครบสิบสองเดือนทั้งปี 2570 และ 2571 คนเกิด 29 กุมภาพันธ์ก็เห็นวันสำคัญแบบไทยแล้ว',
+        'ดวงพม่า: คนที่เกิดนอกเอเชียตะวันออกเฉียงใต้จะไม่ขึ้นว่าเกิดก่อนพระอาทิตย์ขึ้นผิดๆ อีก',
+        'ถ้าไม่รู้เวลาเกิด ดวงตะวันตกในหน้าหาฤกษ์จะไม่นับมุมกับดาวจันทร์ตอนเกิด เพราะไม่รู้ว่าอยู่ตรงไหนแน่ บางวันผลจึงเปลี่ยนไป',
+        'ยามแบบอินเดียตรงแล้วในวันที่ต่างประเทศปรับนาฬิกา ส่วนชั่วโมงดาวในปฏิทินตะวันตกใช้เมืองที่คุณอยู่ตอนนี้',
+        'ดวงไทยดูได้ตั้งแต่คนเกิดปี 2432 ใครเกิดก่อนนั้นแอปจะบอกตรงๆ และหน้าไม่ค้างแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'Your saved people are safer',
+      notes: [
+        'With the app open in two windows, both keep the people, promises and dreams you add in either.',
+        'Opening an older file keeps the newer birth details you already have, and tells you what it did.',
+        'If a file or something saved is damaged, the app opens and keeps everyone it can read.',
+        'The file you save now also holds names, numbers, homes and your settings, so a new phone starts where the old one left off.',
+        'Removing a person also removes their names, numbers and homes.',
+        'The app tells you when your device has no room to save people or promises.',
+      ],
+    },
+    th: {
+      title: 'รายชื่อที่บันทึกไว้ปลอดภัยขึ้น',
+      notes: [
+        'เปิดแอปสองหน้าต่างพร้อมกันได้ คน เรื่องที่บนไว้ และความฝันที่เพิ่มจากหน้าต่างไหนก็อยู่ครบ',
+        'เปิดไฟล์เก่าแล้ว ข้อมูลเกิดที่ใหม่กว่าในเครื่องไม่ถูกทับ และแอปบอกว่าทำอะไรไปบ้าง',
+        'ถ้าไฟล์หรือข้อมูลที่บันทึกไว้เสีย แอปยังเปิดได้ และเก็บทุกคนที่ยังอ่านได้ไว้',
+        'ไฟล์ที่บันทึกมีชื่อ ตัวเลข บ้าน และการตั้งค่าด้วยแล้ว เปิดในเครื่องใหม่ก็ใช้ต่อได้เลย',
+        'ลบคนออกแล้ว ชื่อ ตัวเลข และบ้านของคนนั้นหายไปด้วย',
+        'ที่เก็บข้อมูลในเครื่องเต็มเมื่อไร แอปจะบอก',
+      ],
+    },
+  },
   { date: '2026-12-23', en: { title: 'Pages that say what they show', notes: ['The best days on the Calendar are now picked from the days with a green dot. Before, the list could name a day with a red dot.', 'Beside a combined answer you now see where every tradition stands, such as “3 of 5 traditions say good, 2 say neither”.', 'Home shows buttons only for the traditions you chose, and “Open my house chart” opens the chart even if feng shui was not in your choice: it is then added to “What to see”.', 'In Thai, someone with no name is now “คนที่ 1” on every page.', 'On a phone, buttons under each other are now all the same width.', 'Today’s calendar file is in the language you use.', 'Birth details explain how all thirteen arts count your birth time.'] }, th: { title: 'แต่ละหน้าพูดตรงกับที่แสดง', notes: ['วันดีที่สุดในปฏิทินเลือกจากวันที่เป็นจุดเขียว เมื่อก่อนบางทีมีวันจุดแดงติดมาด้วย', 'ข้างคำตอบรวมบอกแล้วว่าแต่ละตำราว่าอย่างไร เช่น “3 ใน 5 ตำราว่าดี อีก 2 ตำราว่ากลางๆ”', 'หน้าแรกแสดงแค่ปุ่มของตำราที่เลือกไว้ ส่วนปุ่ม “เปิดผังบ้านของฉัน” เปิดผังให้เลย ถ้ายังไม่ได้เลือกฮวงจุ้ย แอปจะเพิ่มให้ใน “ดูดวงแบบไหน”', 'คนที่ไม่ได้ใส่ชื่อ หน้าภาษาไทยเรียกว่า คนที่ 1 แล้วทุกหน้า', 'ปุ่มที่เรียงต่อกันในมือถือกว้างเท่ากันหมด', 'ไฟล์ปฏิทินจากหน้าวันนี้เป็นภาษาไทยแล้ว', 'หน้าข้อมูลวันเกิดบอกครบทั้ง 13 ศาสตร์ว่านับเวลาเกิดอย่างไร'] } },
   {
     date: '2026-12-23',

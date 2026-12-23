@@ -3,15 +3,14 @@
 // Mercury, Venus and Mars retrograde, eclipses, the Moon's and benefics' aspects to the natal
 // Sun, Moon and Ascendant, and the planetary hour.
 import { MALEFIC_HOUR_USE, PLANET_HOUR_USE, VOC_USE } from '../../calendar/gooddays/hourUse.ts'
+import { bisect } from '../../astro/bisect.ts'
 import { A, norm, placePoint, pointLon, SIGNS, type Body, type Sign } from '../../astro/ephemeris.ts'
-import { fmtTime } from '../vedic/vedic.ts'
-import { sunDay } from '../../calendar/gooddays/sun.ts'
-import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
+import { dayClock, planetHours, sunDay, type PlanetHour } from '../../calendar/gooddays/sun.ts'
 import { Tally, type ArtDay, type DayCtx, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { forPurpose, ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
-import { WAKING } from '../../core/time/index.ts'
+import { WAKING, addDays, fmtTime } from '../../core/time/index.ts'
 
 /** Purposes that involve cutting, which the old Full Moon rule keeps away from. */
 const SURGERY = new Set(['medical', 'surgery', 'dental', 'cosmetic'])
@@ -87,12 +86,7 @@ function nextIngress(t: number): number {
     a = b
     b += 2 * H
   }
-  while (b - a > MIN) {
-    const m = (a + b) / 2
-    if (signAt(m) === s0) a = m
-    else b = m
-  }
-  return Math.round(b / MIN) * MIN
+  return Math.round(bisect(a, b, signAt) / MIN) * MIN
 }
 
 export interface Voc {
@@ -180,9 +174,6 @@ function eclipses(year: number) {
 
 // ---------- The day ----------
 
-const CHALDEAN: Body[] = ['Saturn', 'Jupiter', 'Mars', 'Sun', 'Venus', 'Mercury', 'Moon']
-const DAY_RULER: Body[] = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn']
-
 export function isRetrograde(body: Body, ms: number): boolean {
   return placePoint(body, new Date(ms)).speed < 0
 }
@@ -195,8 +186,9 @@ export function westernDay(ctx: DayCtx): ArtDay {
   const tz = ctx.place.timeZone
   const sun = sunDay(ctx.date, ctx.place)
   const noon = (sun.sunrise + sun.sunset) / 2
-  const dayFrom = ctx.daytimeOnly ? Math.max(sun.midnight + WAKING.from * 60_000, sun.sunrise) : sun.sunrise
-  const dayTo = ctx.daytimeOnly ? sun.midnight + WAKING.to * 60_000 : sun.sunset
+  const clock = dayClock(ctx.date, ctx.place)
+  const dayFrom = ctx.daytimeOnly ? Math.max(clock.at(WAKING.from), sun.sunrise) : sun.sunrise
+  const dayTo = ctx.daytimeOnly ? clock.at(WAKING.to) : sun.sunset
 
   const moonLon = pointLon('Moon', new Date(noon))
   const ms = Math.floor(moonLon / 30)
@@ -234,12 +226,12 @@ export function westernDay(ctx: DayCtx): ArtDay {
   }
 
   // Void of course.
-  const vocs = vocPeriods(sun.midnight, sun.midnight + DAY)
+  const vocs = vocPeriods(clock.midnight, clock.next)
   const window = [dayFrom, dayTo]
   const vocMs = vocs.reduce((a, v) => a + Math.max(0, Math.min(v.to, window[1]) - Math.max(v.from, window[0])), 0)
   if (rule.voc) {
     for (const v of vocs) {
-      const span = w.span(fmtTime(Math.max(v.from, sun.midnight), tz), v.to < sun.midnight + DAY ? fmtTime(v.to, tz) : null)
+      const span = w.span(fmtTime(Math.max(v.from, clock.midnight), tz), v.to < clock.next ? fmtTime(v.to, tz) : null)
       const all = vocMs >= window[1] - window[0] - MIN
       if (all) t.bad(3, w.vocAll(span))
       else if (vocMs > 0) t.bad(1, w.vocPart(span))
@@ -278,8 +270,9 @@ export function westernDay(ctx: DayCtx): ArtDay {
   if (natal) {
     const targets: { name: 'Sun' | 'Moon' | 'Ascendant'; lon: number }[] = [
       { name: 'Sun', lon: natal.planets.find((p) => p.key === 'Sun')!.lon },
-      { name: 'Moon', lon: natal.planets.find((p) => p.key === 'Moon')!.lon },
     ]
+    // Without a birth time the Moon may be 6° from where it is taken to be, more than any link here allows.
+    if (natal.timeKnown) targets.push({ name: 'Moon', lon: natal.planets.find((p) => p.key === 'Moon')!.lon })
     if (natal.asc) targets.push({ name: 'Ascendant', lon: natal.asc.lon })
     const movers: { body: Body; orb: number; kind: 'benefic' | 'malefic' | 'moon' }[] = [
       { body: 'Moon', orb: 5, kind: 'moon' },
@@ -305,15 +298,7 @@ export function westernDay(ctx: DayCtx): ArtDay {
 
   // Best planetary hour: a suitable ruler, out of the void-of-course Moon.
   let best: string | undefined
-  let k = CHALDEAN.indexOf(DAY_RULER[ctx.weekday])
-  const hours: { from: number; to: number; ruler: Body }[] = []
-  for (const [a, b] of [
-    [sun.sunrise, sun.sunset],
-    [sun.sunset, sun.nextSunrise],
-  ]) {
-    const len = (b - a) / 12
-    for (let i = 0; i < 12; i++, k++) hours.push({ from: a + i * len, to: a + (i + 1) * len, ruler: CHALDEAN[k % 7] })
-  }
+  const hours = planetHours(sun, ctx.weekday)
   for (const ruler of rule.hours) {
     const h = hours.find((x) => x.ruler === ruler && x.from >= window[0] - MIN && x.to <= window[1] + MIN && !vocs.some((v) => v.from < x.to && v.to > x.from))
     if (h) {
@@ -323,18 +308,12 @@ export function westernDay(ctx: DayCtx): ArtDay {
   }
   return t.done('western', [6, 3, -1.5], {
     best,
-    slots: planetarySlots(ctx, rule, hours, vocs, w),
+    slots: planetarySlots(ctx, rule, { today: hours, vocs, clock }, w),
     slotsNote: w.slotsNote,
   })
 }
 
 // ---------- Planetary hours as time slots ----------
-
-interface PlanetHour {
-  from: number
-  to: number
-  ruler: Body
-}
 
 /**
  * The civil day (local midnight to midnight) as planetary hours. Before sunrise run the last night hours of
@@ -342,29 +321,11 @@ interface PlanetHour {
  * A suitable ruler is good, Mars and Saturn (the malefics) are poor unless the purpose wants them, the rest are fair;
  * while the Moon is void of course a stretch is poor for anything meant to bring a result (fair at best otherwise).
  */
-function planetarySlots(ctx: DayCtx, rule: Rule, today: PlanetHour[], dayVocs: Voc[], w: GoodDaysWords['western']): TimeSlot[] {
-  const tz = ctx.place.timeZone
-  const sun = sunDay(ctx.date, ctx.place)
-  const prevT = new Date(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day) - DAY)
-  const prevDate = { year: prevT.getUTCFullYear(), month: prevT.getUTCMonth() + 1, day: prevT.getUTCDate() }
-  const prev = sunDay(prevDate, ctx.place)
-  const nextT = new Date(prevT.getTime() + 2 * DAY)
-  const nextMidnight = sunDay({ year: nextT.getUTCFullYear(), month: nextT.getUTCMonth() + 1, day: nextT.getUTCDate() }, ctx.place).midnight
+function planetarySlots(ctx: DayCtx, rule: Rule, { today, vocs, clock }: { today: PlanetHour[]; vocs: Voc[]; clock: ReturnType<typeof dayClock> }, w: GoodDaysWords['western']): TimeSlot[] {
   const prevDay = (ctx.weekday + 6) % 7
-  const vocs = nextMidnight === sun.midnight + DAY ? dayVocs : vocPeriods(sun.midnight, nextMidnight)
-
-  // Yesterday's night: its first hour follows the 12 day hours of yesterday's ruler.
-  type Labeled = PlanetHour & { kind: 'prevNight' | 'day' | 'night'; n: number }
-  const all: Labeled[] = []
-  const len = (sun.sunrise - prev.sunset) / 12
-  let k = CHALDEAN.indexOf(DAY_RULER[prevDay]) + 12
-  for (let i = 0; i < 12; i++, k++) all.push({ from: prev.sunset + i * len, to: prev.sunset + (i + 1) * len, ruler: CHALDEAN[k % 7], kind: 'prevNight', n: i + 1 })
-  today.forEach((h, i) => all.push({ ...h, kind: i < 12 ? 'day' : 'night', n: i < 12 ? i + 1 : i - 11 }))
-
-  // Wall-clock minutes after local midnight (handles a change of clocks during the day).
-  const base = Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day)
-  const fixed = zoneOffsetMinutes(tz, sun.midnight) === zoneOffsetMinutes(tz, nextMidnight - MIN)
-  const toMin = (ms: number) => (ms <= sun.midnight ? 0 : ms >= nextMidnight ? 1440 : Math.floor(fixed ? (ms - sun.midnight) / MIN : (ms + zoneOffsetMinutes(tz, ms) * MIN - base) / MIN))
+  // Yesterday's night comes first: its planets follow the 12 day hours of yesterday's ruler.
+  const lastNight = planetHours({ ...sunDay(addDays(ctx.date, -1), ctx.place), nextSunrise: today[0].from }, prevDay).slice(12)
+  const all = [...lastNight.map((h) => ({ ...h, kind: 'prevNight' as const })), ...today.map((h) => ({ ...h, kind: h.night ? ('night' as const) : ('day' as const) }))]
 
   const rate = (ruler: Body): [SlotRating, string] => {
     if (rule.hours.includes(ruler)) return ['good', w.hourSuits(ruler)]
@@ -373,10 +334,10 @@ function planetarySlots(ctx: DayCtx, rule: Rule, today: PlanetHour[], dayVocs: V
   }
   const out: TimeSlot[] = []
   for (const h of all) {
-    const a = Math.max(h.from, sun.midnight)
-    const b = Math.min(h.to, nextMidnight)
+    const a = Math.max(h.from, clock.midnight)
+    const b = Math.min(h.to, clock.next)
     if (b <= a) continue
-    const label = w.hourLabel({ ruler: h.ruler, kind: h.kind, n: h.n, weekday: prevDay, before: h.from < sun.midnight, past: h.to > nextMidnight })
+    const label = w.hourLabel({ ruler: h.ruler, kind: h.kind, n: h.index, weekday: prevDay, before: h.from < clock.midnight, past: h.to > clock.next })
     // Cut the hour where the Moon goes void of course or leaves it.
     const cuts = [a, b, ...vocs.flatMap((v) => [v.from, v.to]).filter((x) => x > a && x < b)].sort((x, y) => x - y)
     for (let i = 0; i + 1 < cuts.length; i++) {
@@ -390,8 +351,8 @@ function planetarySlots(ctx: DayCtx, rule: Rule, today: PlanetHour[], dayVocs: V
         }
         else if (rating === 'good') [rating, note] = ['fair', w.plusVoc(note)]
       }
-      const from = toMin(c)
-      const to = toMin(d)
+      const from = clock.minuteOf(c)
+      const to = clock.minuteOf(d)
       const last = out[out.length - 1]
       if (last && last.label === label && last.rating === rating && last.note === note) last.to = to
       else if (to > from) out.push({ from, to, rating, label, note, use })

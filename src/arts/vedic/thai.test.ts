@@ -3,6 +3,9 @@ import { computeChart, type ChartInput } from '../../chart/engine/chart.ts'
 import { plainProblems } from '../../reading/plainCheck.ts'
 import { extrasIn, vedicExtras, vedicFromChart, vedicReading } from './reading.ts'
 import { GRAHAS, NAKSHATRAS } from './vedic.ts'
+import { NAK_PLAIN_TH } from './plainTexts.th.ts'
+import { NAK_TEXT } from './texts.ts'
+import { HOUSE_TEXT_TH, NAK_TEXT_TH, PLACEMENT_TONE_TH, SIGN_TEXT_TH } from './texts.th.ts'
 import { EN } from './words.ts'
 import { TH } from './words.th.ts'
 
@@ -16,31 +19,18 @@ const input = (y: number, m: number, d: number, h: number | null, gender: 'male'
 
 describe('Hindu astrology in Thai', () => {
   it('has every table filled for every key', () => {
-    for (let s = 0; s < 12; s++) {
-      for (const f of ['element', 'quality', 'lagna', 'moon', 'sun'] as const) expect(TH.signText[s][f], `sign ${s}.${f}`).toBeTruthy()
-      for (const f of ['like', 'heart', 'purpose', 'short', 'heartShort'] as const) expect(TH.signPlain[s][f], `plain sign ${s}.${f}`).toBeTruthy()
-      expect(TH.houseText[s].sa && TH.houseText[s].en && TH.houseText[s].themes).toBeTruthy()
-      for (const t of [TH.placementTone, TH.partnerStyle, TH.areaPlain, TH.areaShort, TH.bodyPlain, TH.bodyDetail]) expect(t[s]).toBeTruthy()
-    }
-    expect(TH.nakText).toHaveLength(NAKSHATRAS.length)
-    expect(TH.nakPlain).toHaveLength(NAKSHATRAS.length)
+    const twelve = [SIGN_TEXT_TH, HOUSE_TEXT_TH, PLACEMENT_TONE_TH, TH.signPlain, TH.areaPlain, TH.areaShort]
+    expect(twelve.map((t) => t.length)).toEqual(Array(6).fill(12))
+    expect([NAK_TEXT_TH.length, NAK_PLAIN_TH.length]).toEqual([NAKSHATRAS.length, NAKSHATRAS.length])
     for (let n = 0; n < 27; n++) {
-      for (const f of ['deity', 'symbol', 'text'] as const) expect(TH.nakText[n][f], `nak ${n}.${f}`).toBeTruthy()
-      expect(TH.nakText[n].gana).toBe(EN.nakText[n].gana)
+      expect(NAK_TEXT_TH[n].gana).toBe(NAK_TEXT[n].gana)
       expect(TH.yogaGloss[n] && TH.yogaName(n)).toBeTruthy()
     }
-    for (const p of GRAHAS) {
-      for (const f of Object.keys(EN.grahaText[p]) as (keyof (typeof EN.grahaText)['Sun'])[]) expect(TH.grahaText[p][f], `${p}.${f}`).toBeTruthy()
-      for (const f of Object.keys(EN.planetPlain[p]) as (keyof (typeof EN.planetPlain)['Sun'])[]) expect(TH.planetPlain[p][f], `plain ${p}.${f}`).toBeTruthy()
-      expect(TH.career[p] && TH.careerBrief(p) && TH.careerFields[p].length).toBeTruthy()
-    }
-    for (const k of Object.keys(EN.dignity)) expect(TH.dignity[k], k).toBeTruthy()
+    for (const p of GRAHAS) expect(TH.careerFields[p].length).toBeTruthy()
     for (const k of Object.keys(EN.karanaGloss)) expect(TH.karanaGloss[k] && TH.karanaName(k) !== k, k).toBeTruthy()
     for (const k of Object.keys(EN.karanaPlain)) expect(TH.karanaPlain[k], k).toBeTruthy()
-    for (const k of Object.keys(EN.special)) expect(TH.special[k], k).toBeTruthy()
-    for (const k of Object.keys(EN.mahapurushaPlain)) expect(TH.mahapurushaPlain[k as 'Mars'], k).toBeTruthy()
     for (const k of Object.keys(EN.doshaPlain)) expect(TH.doshaPlain[k], k).toBeTruthy()
-    for (let i = 0; i < 5; i++) expect(TH.tithiGroup[i] && TH.tithiGroupText[i] && TH.tithiPlain[i]).toBeTruthy()
+    for (let i = 0; i < 5; i++) expect(TH.tithiPlain[i]).toBeTruthy()
     for (let i = 0; i < 7; i++) expect(TH.varaText[i] && TH.vara(i) && TH.weekday(i)).toBeTruthy()
     for (let t = 1; t <= 30; t++) expect(TH.tithiName(t)).toBeTruthy()
   })

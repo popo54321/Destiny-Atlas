@@ -19,7 +19,7 @@ let held: { v: ThaiRegion | null } | null = null
 /** Read afresh each time: the export workers are handed the settings after this file has loaded. */
 export const getThaiRegion = (): ThaiRegion | null => (held ? held.v : known(read(KEYS.thaiRegion)))
 
-const store = createStore(getThaiRegion)
+const store = createStore(getThaiRegion, KEYS.thaiRegion, () => { held = null })
 
 export function setThaiRegion(r: ThaiRegion | null): void {
   if (r) write(KEYS.thaiRegion, r)

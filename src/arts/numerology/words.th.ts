@@ -3,13 +3,14 @@
 // เลขศาสตร์ (numerology), เลขเส้นทางชีวิต (Life Path), เลขวันเกิด (Birthday),
 // เลขปี/เดือน/วันส่วนตัว (Personal Year/Month/Day), เลขมาสเตอร์ (11, 22, 33).
 // Names written in Latin letters stay as typed. Plain mode has no art terms.
+import { cap } from '../../core/text/index.ts'
+import { MONTHS_TH } from '../../i18n/dates.ts'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import { FAMILY, single } from './numerology.ts'
 import { PLAIN_TABLES_TH } from './plainTexts.th.ts'
 import {
   BALANCE_TH,
   BRIDGE_BRIEF_TH,
-  BRIDGE_TH,
   CHALLENGE_BRIEF_TH,
   CHALLENGE_TH,
   CHEIRO_SINGLE_TH,
@@ -26,17 +27,15 @@ import {
   YEAR_BRIEF_TH,
   cheiroCompoundTh,
 } from './texts.th.ts'
-import { THAI_PAIR_TH, THAI_TOTAL_TH, VERDICT_TH } from './thaiTexts.th.ts'
+import { THAI_TOTAL_TH, VERDICT_TH } from './thaiTexts.th.ts'
 import type { NumerologyWords, PlainWords, Pos } from './words.types.ts'
 
 const list = thaiList
 /** Several themes, each already a list, joined without commas: "งาน … และ … กับเรื่องบ้าน …". */
 const themesOf = (ts: string[]) => ts.join(' กับเรื่อง')
-const MONTHS = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
 const MASTER = ' (เลขมาสเตอร์)'
 const num = (n: number) => NUMBER_TH[n] ?? NUMBER_TH[single(n)]
 const bare = (n: number) => num(n).name.replace(MASTER, '')
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 const ageRange = (from: number, to: number | null) => (to === null ? `ตั้งแต่อายุ ${from} ปีขึ้นไป` : from === 0 ? `แรกเกิดถึงอายุ ${to} ปี` : `อายุ ${from} ถึง ${to} ปี`)
 const ages = (from: number, to: number | null) => (to === null ? `ตั้งแต่อายุ ${from} ปีเป็นต้นไป` : from === 0 ? `ตั้งแต่เกิดจนถึงอายุ ${to} ปี` : `ตั้งแต่อายุ ${from} ถึง ${to} ปี`)
 const times = (k: number) => `${k} ครั้ง`
@@ -45,7 +44,6 @@ const POS: Record<Pos, string> = { lifePath: 'เลขเส้นทางช�
 const PLAIN_TH: PlainWords = {
   ...PLAIN_TABLES_TH,
   theme: THEME_TH,
-  list,
   family: (n) => {
     const f = FAMILY[single(n)]
     return `${f[0]} ${f[1]} หรือ ${f[2]}`
@@ -174,7 +172,7 @@ const PLAIN_TH: PlainWords = {
 
 export const TH: NumerologyWords = {
   list,
-  months: MONTHS,
+  months: MONTHS_TH,
   number: NUMBER_TH,
   bare,
   short: bare,
@@ -182,25 +180,19 @@ export const TH: NumerologyWords = {
   theme: THEME_TH,
   personalYear: PERSONAL_YEAR_TH,
   yearThemeLc: (n) => PERSONAL_YEAR_TH[n].theme,
-  yearTextBrief: (n) => YEAR_BRIEF_TH[n],
-  masterYear: MASTER_YEAR_TH,
   personalMonth: PERSONAL_MONTH_TH,
   daySuits: DAY_SUITS_TH,
   pinnacle: PINNACLE_TH,
   challenge: CHALLENGE_TH,
   challengeBrief: (n) => CHALLENGE_BRIEF_TH[n],
   karmicDebt: KARMIC_DEBT_TH,
-  lesson: LESSON_TH,
   lessonBullet: (n) => LESSON_TH[n],
   lessonBrief: (n) => LESSON_BRIEF_TH[n],
-  bridge: BRIDGE_TH,
   bridgeBrief: (n) => BRIDGE_BRIEF_TH[n],
   cheiroSingle: CHEIRO_SINGLE_TH,
   cheiro: cheiroCompoundTh,
   balance: (n) => BALANCE_TH[n] ?? BALANCE_TH[single(n)],
   thaiTotal: THAI_TOTAL_TH,
-  thaiPair: THAI_PAIR_TH,
-  verdict: VERDICT_TH,
   day: (th) => `วัน${th}`,
   pos: POS,
   ageRange,
@@ -318,7 +310,7 @@ export const TH: NumerologyWords = {
     },
     intro: 'เลขปีส่วนตัวคือเดือนเกิดบวกวันเกิดบวกปี ค.ศ. นั้น โดยทำแต่ละส่วนให้เหลือหลักเดียวก่อน นับตั้งแต่ 1 มกราคมถึง 31 ธันวาคมแบบที่นักเลขศาสตร์ส่วนใหญ่ใช้ (บางคนเริ่มนับที่วันเกิด) เลขนี้วนเป็นรอบเก้าปี จาก 1 (เริ่มใหม่) ถึง 9 (ปิดเรื่องเก่า)',
     universal: (y, uy, para) => `ปี ${thaiYear(y)} เป็นเลขปีสากล ${uy} ของทุกคน ${para}`,
-    month: (m, pm, t) => `เดือนนี้ (${MONTHS[m - 1]}) เป็นเลขเดือนส่วนตัว ${pm} ของคุณ เหมาะจะ${t}`,
+    month: (m, pm, t) => `เดือนนี้ (${MONTHS_TH[m - 1]}) เป็นเลขเดือนส่วนตัว ${pm} ของคุณ เหมาะจะ${t}`,
   },
   pinnacles: {
     title: 'โอกาสและเรื่องที่ต้องฝึกในแต่ละช่วงชีวิต',

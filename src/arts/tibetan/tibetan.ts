@@ -9,6 +9,7 @@ import { yearStar, type Star } from '../../core/luoshu/index.ts'
 import { inTibetanRange, newYear, tibetanDate, tibetanDay, yearFromMonth11, yearOn } from '../../core/tibetan/calendar.ts'
 import type { Count, Seat } from '../../core/tibetan/seat.ts'
 import { todayYmd } from '../../core/time/today.ts'
+import { weekdayOf } from '../../core/time/date.ts'
 import { isoOf, type YMD } from '../../core/time/date.ts'
 
 const mod = (a: number, b: number) => ((a % b) + b) % b
@@ -189,7 +190,7 @@ export function dayPair(date: YMD): { pair: Pair; weekday: DayEl; moon: DayEl } 
   const iso = isoOf(date)
   const hit = pairs.get(iso)
   if (hit) return hit
-  const weekday = WEEKDAY_EL[new Date(Date.UTC(date.year, date.month - 1, date.day)).getUTCDay()]
+  const weekday = WEEKDAY_EL[weekdayOf(date)]
   const moon = PLACE_EL[tibetanDay(date).place]
   const out = { pair: PAIRS[[weekday, moon].sort().join(' ')], weekday, moon }
   if (pairs.size > 4000) pairs.clear()

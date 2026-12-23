@@ -1,5 +1,5 @@
 // The shape of the words in dayHoursWords.ts and dayHoursWords.th.ts.
-import type { HORA_ORDER } from './dayHours.ts'
+import type { HourPlanet } from '../../calendar/gooddays/sun.ts'
 
 export interface DayHoursWords {
   start: (from: string, to: string) => string
@@ -22,5 +22,5 @@ export interface DayHoursWords {
   varjyamNote: string
   hora: string
   horaNote: string
-  planets: Record<(typeof HORA_ORDER)[number], string>
+  planets: Record<HourPlanet, string>
 }

@@ -51,6 +51,8 @@ export interface VedicViewWords {
   saturnNow: string
   saturnNot: (sign: string, nth: string) => string
   saturnIn: (sign: string) => string
+  lagna: string
+  yourReading: string
 }
 
 const EN: VedicViewWords = {
@@ -123,6 +125,8 @@ const EN: VedicViewWords = {
   saturnNow: 'You are in Saturn’s slower years now.',
   saturnNot: (sign, nth) => `Not now. Saturn is in ${sign}, the ${nth} sign from your Moon.`,
   saturnIn: (sign) => `Saturn is in ${sign}.`,
+  lagna: 'Lagna',
+  yourReading: 'Your reading',
 }
 
 const TH: VedicViewWords = {
@@ -189,6 +193,8 @@ const TH: VedicViewWords = {
   saturnNow: 'ตอนนี้คุณอยู่ในช่วงเจ็ดปีครึ่งของดาวเสาร์',
   saturnNot: (sign, nth) => `ตอนนี้ไม่ได้อยู่ในช่วงนี้ ดาวเสาร์อยู่${sign} ราศีที่ ${nth} นับจากดาวจันทร์ของคุณ`,
   saturnIn: (sign) => `ดาวเสาร์อยู่${sign}`,
+  lagna: 'ลัคนา',
+  yourReading: 'คำทำนายดวงกำเนิด',
 }
 
 export const VEDIC_VIEW: Record<Lang, VedicViewWords> = { en: EN, th: TH }

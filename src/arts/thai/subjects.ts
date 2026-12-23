@@ -16,6 +16,7 @@ const THAI_TAKSA = { work: 'เดช', money: 'ศรี', health: 'อาย�
 
 const read: Read = (x, s, w) => {
   const c = x.thai()
+  if (!c) return null
   const r = readingOf(x, 'thai', () => thaiReading(c, x.lang))
   const t = pick(THAI_WORDS, x.lang)
   const houses = section(r, 'houses')

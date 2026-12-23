@@ -7,7 +7,7 @@ import { dasamsaSign, nakshatraOf, navamsaSign, siderealAscendant, siderealLon, 
 const MINUTES = 5
 
 /** What would be different: the rising sign, the Moon's star, the marriage chart (D9), the career chart (D10). */
-export type BorderPart = 'rising' | 'star' | 'd9' | 'd10'
+type BorderPart = 'rising' | 'star' | 'd9' | 'd10'
 export interface Border {
   part: BorderPart
   /** What it would change to, five minutes earlier or later: a sign, or a star for 'star'. */

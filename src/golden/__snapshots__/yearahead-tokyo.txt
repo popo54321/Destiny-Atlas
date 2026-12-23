@@ -465,6 +465,18 @@
       "tone": "neutral"
     },
     {
+      "art": "thai",
+      "date": {
+        "day": 1,
+        "month": 3,
+        "year": 2027
+      },
+      "term": "The yearly wheel (ทักษาจร) for running age 28: Mars (๓ อังคาร) leads (บริวาร), Jupiter (๕ พฤหัสบดี) is ศรี, Moon (๒ จันทร์) is กาลกิณี",
+      "text": "Take care on the road and count to ten before an argument. What tends to go well this year: growth, learning, mentors and a good name. Take more care with feelings, home, family and the public.",
+      "title": "A new year of your life, about action, competition and courage",
+      "tone": "neutral"
+    },
+    {
       "art": "vedic",
       "date": {
         "day": 3,
@@ -2764,6 +2776,18 @@
       "term": "ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิดราววันนี้",
       "text": "ปีใหม่ของชีวิตคุณเริ่มขึ้น เป็นวันที่ดีสำหรับตั้งเป้าของปีข้างหน้า",
       "title": "วันเกิดของคุณ",
+      "tone": "neutral"
+    },
+    {
+      "art": "thai",
+      "date": {
+        "day": 1,
+        "month": 3,
+        "year": 2027
+      },
+      "term": "ทักษาจร อายุย่าง 28 ปี: ดาวอังคาร (๓) เป็นบริวารจร ดาวพฤหัสบดี (๕) เป็นศรีจร ดาวจันทร์ (๒) เป็นกาลกิณีจร",
+      "text": "ขับรถให้ระวัง และนับหนึ่งถึงสิบก่อนเถียงกับใคร เรื่องที่มักไปได้ดีในปีนี้คือความเจริญ การเรียนรู้ ผู้ใหญ่ที่ช่วยเหลือ และชื่อเสียงดี ส่วนที่ควรระวังคือความรู้สึก บ้าน ครอบครัว และคนรอบตัว",
+      "title": "อายุย่างปีใหม่ ปีนี้เด่นเรื่องการลงมือทำ การแข่งขัน และความกล้า",
       "tone": "neutral"
     },
     {

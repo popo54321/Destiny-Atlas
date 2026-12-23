@@ -4,7 +4,6 @@
 
 export interface NumberText {
   name: string
-  keywords: string
   /** Core nature, any position. */
   core: string
   /** As a Life Path: the road and its purpose. */
@@ -29,7 +28,6 @@ export interface NumberText {
 export const NUMBER: Record<number, NumberText> = {
   1: {
     name: 'The Pioneer',
-    keywords: 'independence, initiative, will, originality',
     core: 'One is the first step: the drive to stand alone, start things and make your own mark. It thinks for itself, dislikes being told what to do and is happiest when it is out in front.',
     path: 'Your road is to become independent: to trust your own judgement, start what others only talk about and lead by example. Early life often pushes you to stand on your own feet, and the lesson is to do so without becoming hard or lonely.',
     talent: 'You are built to originate. You see the first move before others do, work best with authority over your own patch, and bring courage and decisiveness to any team.',
@@ -46,7 +44,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   2: {
     name: 'The Peacemaker',
-    keywords: 'co-operation, sensitivity, tact, partnership',
     core: 'Two is the number of partnership. It notices what others miss, feels the mood of a room and brings people together. Its power is quiet: diplomacy, patience and attention to detail.',
     path: 'Your road is to learn the strength of co-operation: to bring people together, to mediate and to support, while also learning to value yourself. The lesson is to be sensitive without being easily hurt.',
     talent: 'You are a natural diplomat and collaborator. You read people, handle detail with care and make any partnership work better. You do your best work beside others rather than alone at the top.',
@@ -63,7 +60,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   3: {
     name: 'The Communicator',
-    keywords: 'expression, creativity, joy, sociability',
     core: 'Three is the number of self-expression. It is creative, witty and warm, loves words, colour and company, and lifts the mood of everyone near it.',
     path: 'Your road is to express yourself: through words, art, performance or simply the way you light up a room. The lesson is to develop your talent with discipline instead of scattering it.',
     talent: 'You are a gifted communicator with imagination and charm. Writing, speaking, design and anything that needs inspiration come naturally; others are drawn to your enthusiasm.',
@@ -80,7 +76,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   4: {
     name: 'The Builder',
-    keywords: 'order, work, reliability, foundations',
     core: 'Four is the square: solid, practical and dependable. It builds slowly and well, values method and honesty, and is the person everyone relies on to get things done.',
     path: 'Your road is to build something lasting through steady effort: a home, a business, a skill, a system. The lesson is to work hard without becoming rigid, and to accept that slow progress is still progress.',
     talent: 'You are an organiser and a builder. You turn ideas into plans and plans into results, and you are trusted because you do what you say.',
@@ -97,7 +92,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   5: {
     name: 'The Adventurer',
-    keywords: 'freedom, change, curiosity, the senses',
     core: 'Five is the centre of the numbers and the number of freedom. It is curious, quick, adaptable and restless, and learns by experience rather than by rules.',
     path: 'Your road is to learn the right use of freedom: to explore, travel, change and taste life fully, and to find the discipline that makes freedom constructive rather than chaotic.',
     talent: 'You are versatile, persuasive and quick to learn. You handle change better than anyone and can sell, promote or adapt almost anything.',
@@ -114,7 +108,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   6: {
     name: 'The Nurturer',
-    keywords: 'responsibility, love, home, service, beauty',
     core: 'Six is the number of care and responsibility. It looks after family and community, loves beauty and harmony, and feels most alive when it is needed.',
     path: 'Your road is to learn love in action: to take responsibility for family, home and community, and to serve without controlling or sacrificing yourself. The lesson is to care for others and accept that they will live their own way.',
     talent: 'You are a natural carer, counsellor and teacher, with a strong eye for beauty and balance. People bring you their problems because you take them seriously.',
@@ -131,7 +124,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   7: {
     name: 'The Seeker',
-    keywords: 'analysis, wisdom, solitude, faith',
     core: 'Seven is the number of the mind and the spirit. It questions, studies and looks beneath the surface, needs time alone, and trusts what it has tested for itself.',
     path: 'Your road is to seek the truth: through study, reflection, research or spiritual practice. The lesson is to trust life and other people enough to open up, so that you share your wisdom instead of hiding it.',
     talent: 'You are an analyst and specialist with a deep, original mind. You see what others miss and do your best work given time, quiet and a subject worth mastering.',
@@ -148,7 +140,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   8: {
     name: 'The Executive',
-    keywords: 'power, achievement, authority, the material world',
     core: 'Eight is the number of power and results. It understands money, management and the way the world works, and has the drive and judgement to achieve on a large scale.',
     path: 'Your road is to learn the right use of power and money: to achieve, to lead and to manage resources well, and to balance material success with fairness. Big rises and setbacks teach you that power must be used for more than yourself.',
     talent: 'You are an organiser of people and resources with executive judgement. Business, finance and leadership come naturally; you think big and see how to make it pay.',
@@ -165,7 +156,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   9: {
     name: 'The Humanitarian',
-    keywords: 'compassion, idealism, completion, generosity',
     core: 'Nine is the last single number and holds something of all the others. It is broad-minded, generous and idealistic, and is moved by the needs of the wider world.',
     path: 'Your road is to serve something larger than yourself: to give, to forgive and to let go. Endings come more often to a nine than to others, and the lesson is to release the past gracefully and keep your heart open.',
     talent: 'You are a natural humanitarian, teacher and artist with a wide view of life. You inspire people and work best on causes that matter.',
@@ -182,7 +172,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   11: {
     name: 'The Illuminator (master number)',
-    keywords: 'intuition, inspiration, sensitivity, vision',
     core: 'Eleven is a master number: a doubled one that carries the gentleness of two (1 + 1). It brings strong intuition, nervous energy and the power to inspire. It is demanding, and many elevens live as a two until they grow into it.',
     path: 'Your road is to inspire: to trust your intuition and share insights that light the way for others. The lesson is to manage a highly sensitive nervous system and to turn inner tension into vision rather than anxiety.',
     talent: 'You are an inspirer with flashes of insight. Teaching, counselling, the arts and spiritual work suit you; people sense something special in you.',
@@ -199,7 +188,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   22: {
     name: 'The Master Builder (master number)',
-    keywords: 'vision made real, large-scale building, discipline',
     core: 'Twenty-two is the master builder: the vision of eleven joined to the practicality of four (2 + 2). It can turn great ideas into lasting structures that serve many people. The pressure is high, and many twenty-twos live as a four until they are ready.',
     path: 'Your road is to build something of lasting value on a large scale: an organisation, a movement, a body of work. The lesson is to keep the vision while doing the patient, practical work, and not to be crushed by your own expectations.',
     talent: 'You combine vision with method. You can plan and run large projects, manage people and resources, and see far ahead.',
@@ -216,7 +204,6 @@ export const NUMBER: Record<number, NumberText> = {
   },
   33: {
     name: 'The Master Teacher (master number)',
-    keywords: 'compassionate service, healing, selfless love',
     core: 'Thirty-three is the master teacher: the care of six raised to a higher level (3 + 3). It brings deep compassion and the wish to heal and uplift. It is rare as a core number, and many thirty-threes live as a six for much of life.',
     path: 'Your road is to serve through love and teaching: to heal, guide and uplift without losing yourself. The lesson is to give from strength, not from guilt.',
     talent: 'You are a healer, teacher and carer of unusual depth, able to inspire through example.',

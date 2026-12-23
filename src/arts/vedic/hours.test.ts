@@ -4,10 +4,11 @@ import { findDays } from '../../calendar/gooddays/finder.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { purposeById } from '../../calendar/purposes.ts'
 import type { ArtDay } from '../../calendar/gooddays/types.ts'
-import { beforeDawn, dayHours, horas, monthGrades, varjyam } from './dayHours.ts'
+import { beforeDawn, dayHours, monthGrades, varjyam } from './dayHours.ts'
+import { planetHours } from '../../calendar/gooddays/sun.ts'
 import { durMuhurta, judge } from './goodDays.ts'
-import { BANGKOK, panchangMonth, type PanchangDay, type Place } from './panchang.ts'
-import { fmtTime } from './vedic.ts'
+import { BANGKOK, bestMidday, panchangMonth, type PanchangDay, type Place } from './panchang.ts'
+import { fmtTime } from '../../core/time/index.ts'
 
 const DELHI: Place = { name: 'New Delhi', latitude: 28.6139, longitude: 77.209, timeZone: 'Asia/Kolkata' }
 const ymd = (iso: string) => {
@@ -133,15 +134,34 @@ describe('the hours of the day in the calendar', () => {
       expect(monthGrades(dec, BANGKOK).get(d.iso)).toBe(r.grade)
     }
   })
+  it('keeps the clock right on the day it changes', () => {
+    const NEW_YORK: Place = { name: 'New York', latitude: 40.7128, longitude: -74.006, timeZone: 'America/New_York' }
+    // Noon by the Sun is at 13:05 once the clocks go forward, and at 11:39 once they go back.
+    for (const [iso, noon] of [['2027-03-14', '13:05'], ['2026-11-01', '11:39']] as const) {
+      const { year, month, day } = ymd(iso)
+      const d = panchangMonth(year, month, NEW_YORK)[day - 1]
+      const middle = ([a, b]: [number, number]) => (a + b) / 2
+      const minute = (ms: number) => {
+        const [h, m] = fmtTime(ms, NEW_YORK.timeZone).split(':').map(Number)
+        return h * 60 + m
+      }
+      expect(fmtTime(middle(d.abhijit), NEW_YORK.timeZone)).toBe(noon)
+      const { parts } = dayHours(d, NEW_YORK, null, 'en')
+      for (const [name, at] of [['Abhijit', middle(bestMidday(d)!)], ['Rahu Kalam', middle(d.rahuKalam)]] as const) {
+        expect(read(iso, 'any', NEW_YORK).slots!.find((s) => s.from <= minute(at) && minute(at) < s.to)!.label, iso).toContain(name)
+        expect(parts.find((p) => p.from <= at && at < p.to)!.label, iso).toContain(name)
+      }
+    }
+  })
   it('begins the planetary hours with the weekday’s own planet', () => {
     const own = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn']
     for (const d of dec.slice(0, 8)) {
-      const h = horas(d)
-      expect(h[0].lord).toBe(own[d.weekday])
+      const h = planetHours(d, d.weekday)
+      expect(h[0].ruler).toBe(own[d.weekday])
       expect([h[0].from, Math.round(h[23].to)]).toEqual([d.sunrise, d.nextSunrise])
     }
     // Tuesday: Mars, Sun, Venus, Mercury, Moon, Saturn, Jupiter.
-    expect(horas(day(22)).slice(0, 7).map((x) => x.lord)).toEqual(['Mars', 'Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter'])
+    expect(planetHours(day(22), 2).slice(0, 7).map((x) => x.ruler)).toEqual(['Mars', 'Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter'])
   })
   it('keeps the same days as the search works out for itself', () => {
     const place = { ...BANGKOK, latitude: 13.751 }

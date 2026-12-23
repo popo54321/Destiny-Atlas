@@ -10,7 +10,7 @@ import { Lunar } from 'lunar-typescript'
 import { BRANCHES, DESTRUCTION, PUNISHMENT, SELF_PUNISH, SIX_CLASH, SIX_COMBINE, SIX_HARM, THREE_HARMONY, pairKey, yearPillar, type Branch } from '../../core/ganzhi/index.ts'
 import { getSolarTerms } from '../../core/almanac/solarTerms.ts'
 import type { YMD } from '../../core/time/date.ts'
-import { S } from '../../arts/thai/thai.ts'
+import { S, THAI_FROM } from '../../arts/thai/thai.ts'
 import { clashYears, yearClash } from '../../arts/bazi/yearClash.ts'
 
 /** Years the page can show. */
@@ -42,15 +42,16 @@ export const chineseYearOf = (d: YMD): number => (before(d, chineseNewYear(d.yea
 /**
  * The animal year a day falls in for Thai astrologers, changing on ขึ้น 1 ค่ำ เดือน 5 (mid-March to
  * mid-April). It is the Thai chart's own animal, so every Thai page names the same one (ROADMAP J69).
- * Give it the Thai birth day, which is the day before for a birth before 06:00.
+ * Give it the Thai birth day, which is the day before for a birth before 06:00. Before the
+ * library's lunar calendar starts (THAI_FROM), Songkran stands in for the day of the change.
  */
-export const thaiYearOf = (d: YMD): number => (mod12(d.year - 4) === S.yearAnimal(d).index ? d.year : d.year - 1)
+export const thaiYearOf = (d: YMD): number => (d.year < THAI_FROM ? songkranYearOf(d) : mod12(d.year - 4) === S.yearAnimal(d).index ? d.year : d.year - 1)
 /**
  * The animal year on a birth certificate, as in the royal calendar: from ขึ้น 1 ค่ำ เดือนอ้าย (late
  * November or December), so one ahead of the astrologers' through months 1 to 4. The Interior
  * Ministry's circular มท 0310.1/ว4 of 5 February 1996 set it; older certificates vary.
  */
-export const certificateYearOf = (d: YMD): number => thaiYearOf(d) + (S.toThaiLunar(d).month <= 4 ? 1 : 0)
+export const certificateYearOf = (d: YMD): number => thaiYearOf(d) + (d.year >= THAI_FROM && S.toThaiLunar(d).month <= 4 ? 1 : 0)
 /** The animal year a day falls in, changing at Songkran, as in the north, where the birth-year chedis are from. */
 export const songkranYearOf = (d: YMD): number => (before(d, songkranDay(d.year)) ? d.year - 1 : d.year)
 /** The animal year a day falls in, changing on the day of 立春. */

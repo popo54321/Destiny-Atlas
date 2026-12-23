@@ -18,7 +18,6 @@ interface TransitHit {
 
 export interface WeekdayWords {
   day: string
-  colour: string
   profile: string
   strengths: string
   cautions: string
@@ -27,46 +26,22 @@ export interface WeekdayWords {
 export interface ThaiWords {
   /** "a, b and c" in this language. */
   list: (xs: string[]) => string
-  /** Items joined as a run of separate phrases ("a; b; c" in English). */
-  semi: (xs: string[]) => string
   date: (d: YMD) => string
-  ordinal: (n: number) => string
   /** A planet's short name, e.g. "Sun". */
   body: (b: Body) => string
-  /** A planet's full name with its Thai number, e.g. "Sun (๑ อาทิตย์)". */
-  bodyName: (b: Body) => string
-  dayPlanet: (p: DayPlanet) => string
   dayPlanetName: (p: DayPlanet) => string
   sign: (s: number) => string
-  /** "Taurus (พฤษภ)" in English; the sign once in Thai. */
-  signFull: (s: number) => string
-  /** "2nd house, Wealth (กดุมภะ)". */
-  houseName: (h: number) => string
   /** A house's short theme in running text, e.g. "wealth". */
   houseLower: (h: number) => string
-  /** The Thai lunar date as written in a sentence. */
-  lunar: (c: ThaiChart) => string
 
   planetText: Record<Body, { rules: string; gift: string; risk: string }>
   signText: { element: string; quality: string; lagna: string }[]
-  /** The rising sign's text in lower case, to follow a colon. */
-  lagnaLower: (s: number) => string
-  houseText: { en: string; about: string }[]
   dignity: Record<DignityKey, { en: string; text: string }>
-  dignityList: (ds: DignityKey[]) => string
   weekday: Record<DayPlanet, WeekdayWords>
-  /** A weekday's strengths or cautions as a list for a sentence. */
-  semiList: (x: string) => string
   /** The weekday's name in the calendar's heading, without the day/night split. */
   weekdayShort: (p: DayPlanet) => string
   taksa: Record<TaksaPlace, { en: string; text: string }>
-  letters: Record<DayPlanet, string>
   reuk: Record<ReukGroup, string>
-  maha: Record<DayPlanet, string>
-  aspect: Record<AspectKind | 'special', string>
-  pair: Record<PairKind, string>
-  direction: Record<Direction, string>
-  directionPlain: Record<Direction, string>
   kala: Record<KalaKey, { en: string; text: string }>
 
   plainBody: Record<Body, { label: string; gift: string; watch: string }>
@@ -74,7 +49,6 @@ export interface ThaiWords {
   plainArea: string[]
   plainDay: Record<DayPlanet, { name: string; short: string; traits: string }>
   plainMaha: Record<DayPlanet, { theme: string; tip: string }>
-  plainReuk: Record<ReukGroup, string>
 
   /** When the birth day starts: the textbook 06:00 or the sunrise time used. */
   start: string

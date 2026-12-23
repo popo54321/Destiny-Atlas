@@ -2,7 +2,8 @@
 // English tables in texts.ts. Signs, houses and planets use the words Thai
 // astrology already uses (ราศีเมษ, ภพ, ดาวพฤหัสบดี), as in
 // src/arts/thai/words.th.ts; Sanskrit terms are written in Thai script.
-import type { Graha } from './vedic.ts'
+import type { Special } from './panchang.ts'
+import type { Dignity, Graha } from './vedic.ts'
 import type { GrahaText, NakText, SignText } from './words.types.ts'
 
 export const SIGN_TEXT_TH: SignText[] = [
@@ -97,7 +98,7 @@ export const PLACEMENT_TONE_TH: string[] = [
 
 export const PARTNER_STYLE_TH = ['ตรงไปตรงมาและกระตือรือร้น', 'หนักแน่นและอ่อนหวาน', 'มีไหวพริบและช่างสงสัย', 'ห่วงใยและคอยปกป้อง', 'ถือศักดิ์ศรีและอบอุ่น', 'รอบคอบและชอบช่วยเหลือ', 'มีเสน่ห์และยุติธรรม', 'จริงจังและเก็บตัว', 'พูดตรงและชอบเดินทาง', 'มีเป้าหมายสูงและรับผิดชอบ', 'เป็นตัวของตัวเองและมีอุดมคติ', 'อ่อนโยนและช่างจินตนาการ']
 
-export const DIGNITY_TH: Record<string, string> = {
+export const DIGNITY_TH: Record<Dignity, string> = {
   exalted: 'เป็นอุจ (มีกำลังมากที่สุด)',
   moolatrikona: 'อยู่ในมูลตรีโกณ (มีกำลังมาก)',
   'own sign': 'อยู่ในราศีเกษตร (บ้านของตัวเอง มีกำลัง)',
@@ -109,7 +110,7 @@ export const DIGNITY_TH: Record<string, string> = {
   debilitated: 'เป็นนิจ (มีกำลังน้อยที่สุด)',
 }
 /** A dignity in a word or two, for the yoga notes and the chart table. */
-export const DIGNITY_SHORT_TH: Record<string, string> = {
+export const DIGNITY_SHORT_TH: Record<Dignity, string> = {
   exalted: 'อุจ',
   moolatrikona: 'มูลตรีโกณ',
   'own sign': 'เกษตร',
@@ -165,14 +166,14 @@ export const SADE_SATI_TEXT_TH: Record<number, string> = {
   2: 'ช่วงขาลง ดาวเสาร์อยู่ภพที่ 2 จากดาวจันทร์ ต้องระวังเรื่องครอบครัว เงิน และคำพูด แต่สิ่งที่พยายามไว้จะเริ่มเห็นผล',
 }
 
-export const SPECIAL_TH: Record<string, string> = {
+export const SPECIAL_TH: Record<Special, string> = {
   Ekadashi: 'ดิถีที่ 11 ศักดิ์สิทธิ์ต่อพระวิษณุ ชาวฮินดูจำนวนมากถือศีลอด (ในแอปนับตามดิถีตอนพระอาทิตย์ขึ้น ปฏิทินของนิกายไวษณพอาจต่างกันหนึ่งวัน)',
   Purnima: 'วันเพ็ญ เหมาะกับการบูชา การให้ทาน และการปิดงาน',
   Amavasya: 'วันดับ ใช้ระลึกถึงบรรพบุรุษ และเลี่ยงการเริ่มเรื่องใหม่',
   Sankranti: 'ดวงอาทิตย์ย้ายเข้าราศีใหม่ (นับแบบนิรายนะ) เป็นวันให้ทานและอาบน้ำในแม่น้ำศักดิ์สิทธิ์',
   Pradosha: 'ดิถีที่ 13 ตอนพระอาทิตย์ตก ช่วงพลบค่ำศักดิ์สิทธิ์ต่อพระศิวะ',
 }
-export const SPECIAL_NAME_TH: Record<string, string> = { Ekadashi: 'เอกาทศี', Purnima: 'วันเพ็ญ', Amavasya: 'วันดับ', Sankranti: 'สงกรานต์', Pradosha: 'ประโทษ' }
+export const SPECIAL_NAME_TH: Record<Special, string> = { Ekadashi: 'เอกาทศี', Purnima: 'วันเพ็ญ', Amavasya: 'วันดับ', Sankranti: 'สงกรานต์', Pradosha: 'ประโทษ' }
 
 export const CAREER_TH: Record<Graha, string> = {
   Sun: 'ราชการ งานบริหาร การแพทย์ และงานที่มีอำนาจ',

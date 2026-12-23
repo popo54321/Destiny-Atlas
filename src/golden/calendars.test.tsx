@@ -16,8 +16,9 @@ import { nineStarMonth } from '../arts/ninestar/ninestar.ts'
 import { numerologyMonth } from '../arts/numerology/calendarDays.ts'
 import { koreanMonth } from '../arts/saju/almanac.ts'
 import { thaiMonth, yamAttakan } from '../arts/thai/thaiDays.ts'
+import { planetHours, sunDay } from '../calendar/gooddays/sun.ts'
 import { BANGKOK, panchangMonth, type Place } from '../arts/vedic/panchang.ts'
-import { planetaryHours, retroPeriods, westernMonth } from '../arts/western/westernDays.ts'
+import { retroPeriods, westernMonth } from '../arts/western/westernDays.ts'
 import { ziweiChart } from '../arts/ziwei/chart.ts'
 import { dayReasonText, flowMonth } from '../arts/ziwei/flow.ts'
 import { LANGS, PEOPLE, chartOf, gdOf, head, htmlLines, inLang, savePeople, stable } from './fixtures.ts'
@@ -57,7 +58,7 @@ describe('golden: calendar month data', () => {
         head('Western: retrograde periods of the year'),
         stable(retroPeriods(ym.year)),
         head('Western: planetary hours on the 15th, Bangkok'),
-        stable(planetaryHours(new Date(Date.UTC(ym.year, ym.month - 1, 15, 5)), BANGKOK.latitude, BANGKOK.longitude)),
+        stable(planetHours(sunDay(mid, BANGKOK), new Date(Date.UTC(ym.year, ym.month - 1, 15)).getUTCDay()).map((h) => ({ ...h, from: new Date(h.from), to: new Date(h.to) }))),
         head('Japanese: nineStarMonth'),
         stable(nineStarMonth(ym.year, ym.month)),
         head('Korean: koreanMonth'),

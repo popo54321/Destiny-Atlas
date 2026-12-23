@@ -2,7 +2,7 @@
 // person's ดาวเสวยอายุ and ดาวแทรก, and why another site may show another chart. The conclusions
 // follow docs/world-2026/core/thai.md, part 6 rules 3, 6 and 7.
 import type { TaksaPlace } from 'suriyayatra'
-import { andList } from '../../core/text/index.ts'
+import { andList, lowerFirst } from '../../core/text/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import type { ChapterTone } from './chapter.ts'
@@ -91,7 +91,7 @@ const span = (n: number, one: string) => (n ? [`${n} ${one}${n > 1 ? 's' : ''}`]
 const EN: DeeperWords = {
   weigh: {
     verdict: VERDICT_EN,
-    sum: (h, v) => `Weighed with house ${h}${[6, 8, 12].includes(h) ? ', one of the three houses of effort' : ''}: ${VERDICT_EN[v].charAt(0).toLowerCase()}${VERDICT_EN[v].slice(1)}`,
+    sum: (h, v) => `Weighed with house ${h}${[6, 8, 12].includes(h) ? ', one of the three houses of effort' : ''}: ${lowerFirst(VERDICT_EN[v])}`,
     life: (v, h) =>
       ({
         point: 'This part of your chart is strong, so you tend to stand on firm ground in life.',

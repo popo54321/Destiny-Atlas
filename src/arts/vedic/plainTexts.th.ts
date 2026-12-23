@@ -2,6 +2,7 @@
 // who has never studied astrology. Same shapes as the English tables in
 // plainTexts.ts. No Sanskrit, no art words, and Rahu and Ketu are never named.
 import type { Graha } from './vedic.ts'
+import type { MahaPlanet } from './yogas.types.ts'
 import type { PlanetPlain, SignPlain } from './words.types.ts'
 
 export const SIGN_PLAIN_TH: SignPlain[] = [
@@ -80,7 +81,7 @@ export const AREA_SHORT_TH = ['ความเป็นตัวเอง', 'เ
 
 export const BODY_PLAIN_TH = ['ศีรษะและความสดชื่นของร่างกาย', 'คอและลำคอ', 'ปอด แขน และเส้นประสาท', 'หน้าอกและการย่อยอาหาร', 'หัวใจและหลัง', 'ลำไส้และการย่อยอาหาร', 'ไตและหลังส่วนล่าง', 'อวัยวะสืบพันธุ์และระบบขับถ่าย', 'สะโพกและตับ', 'เข่า กระดูก และข้อต่อ', 'ข้อเท้าและการไหลเวียนเลือด', 'เท้า การนอน และภูมิคุ้มกัน']
 
-export const MAHAPURUSHA_PLAIN_TH: Partial<Record<Graha, string>> = {
+export const MAHAPURUSHA_PLAIN_TH: Record<MahaPlanet, string> = {
   Mars: 'ความกล้าและการเป็นผู้นำ',
   Mercury: 'การพูดและการเขียนเก่ง',
   Jupiter: 'ปัญญาและโชค',

@@ -1,3 +1,4 @@
+import { MONTHS_EN } from '../../i18n/dates.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import type { NameEntry } from './names.ts'
@@ -34,8 +35,7 @@ import type { NumerologyChart } from './reading.types.ts'
 
 export type { NumerologyChart } from './reading.types.ts'
 
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const fmtDate = (d: YMD) => `${d.day} ${MONTHS[d.month - 1]} ${d.year}`
+const fmtDate = (d: YMD) => `${d.day} ${MONTHS_EN[d.month - 1]} ${d.year}`
 const ageRange = (from: number, to: number | null) => (to === null ? `from age ${from}` : from === 0 ? `birth to age ${to}` : `age ${from} to ${to}`)
 
 export function numerologyChart(base: ChartResult, names: NameEntry, today: Date = new Date()): NumerologyChart {
@@ -70,7 +70,7 @@ export function numerologyChart(base: ChartResult, names: NameEntry, today: Date
     uy: universalYear(t.year),
     pinnacle: cycleAt(date.pinnacles, age),
     essence,
-    chaldean: { birth: chaldeanBirth(birth), name: chName ? chaldeanName(chName) : null, nameUsed: chName },
+    chaldean: { birth: chaldeanBirth(birth), name: chName ? chaldeanName(chName) : null },
     thai: tn && thaiSrc ? { name: tn, text: thaiSrc.trim(), kalakini: kalakini(thaiSrc, birth, base.input.time) } : null,
   }
 }
@@ -481,7 +481,7 @@ export function numerologyText(c: NumerologyChart, name?: string): string {
   c.date.pinnacles.forEach((p, i) => L.push(`  ${ageRange(p.from, p.to)}: Pinnacle ${label(p.number)}, Challenge ${c.date.challenges[i].number.value}${i === c.pinnacle ? '  <- now' : ''}`))
   L.push(`Universal Year ${c.today.year}: ${cycleLabel(c.uy)}`)
   c.years.forEach((y) => L.push(`Personal Year ${y.year}: ${cycleLabel(y.py)}`))
-  L.push(`Personal Month ${MONTHS[c.today.month - 1]} ${c.today.year}: ${cycleLabel(c.pm)}`)
+  L.push(`Personal Month ${MONTHS_EN[c.today.month - 1]} ${c.today.year}: ${cycleLabel(c.pm)}`)
   if (c.essence.length) {
     L.push('Transits (Physical/Mental/Spiritual) and Essence by age:')
     c.essence.slice(0, 6).forEach((e) => L.push(`  age ${e.age}: ${e.physical.letter}${e.mental.letter}${e.spiritual.letter} = ${label(e.essence)}`))

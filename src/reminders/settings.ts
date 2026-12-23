@@ -30,7 +30,7 @@ function clean(v: unknown): ReminderSettings {
 
 let cache: ReminderSettings | null = null
 export const getReminders = (): ReminderSettings => (cache ??= clean(readJson<unknown>(KEYS.reminders, null)))
-const store = createStore(getReminders)
+const store = createStore(getReminders, KEYS.reminders, () => { cache = null })
 export const useReminders = (): ReminderSettings => useStore(store)
 
 export function setReminders(part: Partial<ReminderSettings>): void {

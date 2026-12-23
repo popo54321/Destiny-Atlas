@@ -21,7 +21,7 @@ export function getFollowed(): readonly OriginId[] {
   }
   return cache
 }
-const store = createStore(getFollowed)
+const store = createStore(getFollowed, KEYS.customs, () => { cache = null })
 
 /** Follows a people's customs, or stops. */
 export function toggleFollow(id: OriginId): void {

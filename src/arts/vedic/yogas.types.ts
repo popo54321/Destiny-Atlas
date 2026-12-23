@@ -2,6 +2,9 @@
 // texts can name them without an import loop through the words.
 import type { Graha } from './vedic.ts'
 
+/** The five planets whose yoga of a great person (mahapurusha) there is. */
+export type MahaPlanet = 'Mars' | 'Mercury' | 'Jupiter' | 'Venus' | 'Saturn'
+
 export interface Yoga {
   id: string
   name: string
@@ -37,8 +40,8 @@ export interface Dosha {
 /** Mars dosha (Kuja), with where it was counted from. */
 export type KujaDosha = Dosha & { fromLagna: boolean | null; fromMoon: boolean; fromVenus: boolean }
 
-/** Kaal Sarp dosha, with its type and direction when present. */
-export type KaalSarp = Dosha & { type?: string; direction?: 'rahu-first' | 'ketu-first' }
+/** Kaal Sarp dosha, with its type when present. */
+export type KaalSarp = Dosha & { type?: string }
 
 export interface SaturnPhase {
   kind: 'sade-sati' | 'ashtama' | 'kantaka'

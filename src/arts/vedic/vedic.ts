@@ -7,7 +7,11 @@
 // (SE_SIDM_LAHIRI): 23°15′00.658″ at 21 March 1956 0h TT (true, with nutation),
 // carried forward with IAU 2006 general precession. Checked against swetest
 // (astro.com) to within a second of arc for 1935 and 1994.
-import { A, meanNode, norm, pointLon } from '../../astro/ephemeris.ts'
+import { A, SIGNS as SIGN_EN, houseFrom, meanNode, norm, pointLon } from '../../astro/ephemeris.ts'
+import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
+
+export { SIGN_EN, houseFrom }
+export { DAYS_EN as WEEKDAY_EN } from '../../i18n/dates.ts'
 
 export const GRAHAS = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'] as const
 export type Graha = (typeof GRAHAS)[number]
@@ -18,7 +22,6 @@ export const GRAHA_DEV: Record<Graha, string> = { Sun: 'सूर्य', Moon: 
 export const GRAHA_ABBR: Record<Graha, string> = { Sun: 'Su', Moon: 'Mo', Mars: 'Ma', Mercury: 'Me', Jupiter: 'Ju', Venus: 'Ve', Saturn: 'Sa', Rahu: 'Ra', Ketu: 'Ke' }
 
 export const RASHI = ['Mesha', 'Vrishabha', 'Mithuna', 'Karka', 'Simha', 'Kanya', 'Tula', 'Vrishchika', 'Dhanu', 'Makara', 'Kumbha', 'Meena']
-export const SIGN_EN = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
 export const signName = (s: number) => `${RASHI[s]} (${SIGN_EN[s]})`
 export const SIGN_LORD: Graha[] = ['Mars', 'Venus', 'Mercury', 'Moon', 'Sun', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Saturn', 'Jupiter']
 
@@ -144,7 +147,7 @@ function naturalRel(a: Graha, b: Graha): Rel {
 type Compound = 'great friend' | 'friend' | 'neutral' | 'enemy' | 'great enemy'
 /** Compound (panchadha) relationship: natural plus temporary (2nd, 3rd, 4th, 10th, 11th, 12th from each other = temporary friends). */
 function compoundRel(a: Graha, b: Graha, signOf: (g: Graha) => number): Compound {
-  const h = ((signOf(b) - signOf(a) + 12) % 12) + 1
+  const h = houseFrom(signOf(a), signOf(b))
   const temp = [2, 3, 4, 10, 11, 12].includes(h) ? 1 : -1
   const sum = naturalRel(a, b) + temp
   return sum === 2 ? 'great friend' : sum === 1 ? 'friend' : sum === 0 ? 'neutral' : sum === -1 ? 'enemy' : 'great enemy'
@@ -179,7 +182,7 @@ const COMBUST: Partial<Record<Graha, [number, number]>> = { Moon: [12, 12], Mars
 const ASPECT_HOUSES: Record<Graha, number[]> = {
   Sun: [7], Moon: [7], Mercury: [7], Venus: [7], Mars: [4, 7, 8], Jupiter: [5, 7, 9], Saturn: [3, 7, 10], Rahu: [5, 7, 9], Ketu: [5, 7, 9],
 }
-export const aspects = (g: Graha, from: number, to: number) => ASPECT_HOUSES[g].includes(((to - from + 12) % 12) + 1)
+export const aspects = (g: Graha, from: number, to: number) => ASPECT_HOUSES[g].includes(houseFrom(from, to))
 
 // ---------- Chart ----------
 
@@ -188,7 +191,6 @@ interface GrahaPos {
   lon: number
   sign: number
   deg: number
-  speed: number
   retro: boolean
   combust: boolean
   sunDistance: number
@@ -223,7 +225,6 @@ interface Panchang {
   tithi: number // 1 to 30
   paksha: 'Shukla' | 'Krishna'
   tithiName: string
-  tithiFraction: number
   vara: number // 0 Sunday
   sunrise: number | null
   nakshatra: number
@@ -246,7 +247,6 @@ export interface VedicChart {
 }
 
 export const g = (c: VedicChart, k: Graha) => c.grahas.find((x) => x.key === k)!
-export const houseFrom = (fromSign: number, sign: number) => ((sign - fromSign + 12) % 12) + 1
 export const lordOfHouse = (c: VedicChart, h: number) => SIGN_LORD[(c.lagna.sign + h - 1) % 12]
 export const housesRuled = (c: VedicChart, p: Graha) => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((h) => lordOfHouse(c, h) === p)
 
@@ -265,7 +265,6 @@ export function karanaName(k: number): string {
   return MOVABLE_KARANAS[(k - 1) % 7]
 }
 export const VARA = ['Ravivara', 'Somavara', 'Mangalavara', 'Budhavara', 'Guruvara', 'Shukravara', 'Shanivara']
-export const WEEKDAY_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
 export function panchangIndices(ms: number) {
   const { sun, moon } = sunMoon(ms)
@@ -274,7 +273,6 @@ export function panchangIndices(ms: number) {
     sun,
     moon,
     tithi: Math.floor(diff / 12) + 1,
-    tithiFraction: (diff % 12) / 12,
     karana: Math.floor(diff / 6),
     nakshatra: Math.floor(moon / NAK_SPAN) % 27,
     yoga: Math.floor(norm(sun + moon) / NAK_SPAN) % 27,
@@ -307,7 +305,6 @@ function birthPanchang(ms: number, place: VedicChart['place'], offsetMinutes: nu
     tithi: p.tithi,
     paksha: p.tithi <= 15 ? 'Shukla' : 'Krishna',
     tithiName: tithiName(p.tithi),
-    tithiFraction: p.tithiFraction,
     vara,
     sunrise,
     nakshatra: p.nakshatra,
@@ -320,7 +317,7 @@ function birthPanchang(ms: number, place: VedicChart['place'], offsetMinutes: nu
 
 /** Length of a dasha year in days. Most software uses the 365.25-day Julian year; schools differ by a day or two over a lifetime. */
 export const DASHA_YEAR_DAYS = 365.25
-const YEAR_MS = DASHA_YEAR_DAYS * 86400000
+export const YEAR_MS = DASHA_YEAR_DAYS * 86400000
 
 export function subPeriods(p: Period): Period[] {
   const start = DASHA_ORDER.indexOf(p.lord)
@@ -390,14 +387,13 @@ export function vedicChart(inp: VedicInput): VedicChart {
     const lon = lons[key]
     const sign = Math.floor(lon / 30)
     const nk = nakshatraOf(lon)
-    const speed = key === 'Ketu' ? speedOf('Rahu', ms) : speedOf(key, ms)
-    const retro = speed < 0
+    const retro = speedOf(key === 'Ketu' ? 'Rahu' : key, ms) < 0
     const sunDistance = Math.abs(((lon - sunLon + 540) % 360) - 180)
     const orb = COMBUST[key]
     const combust = !!orb && sunDistance < (retro ? orb[1] : orb[0])
     const d9 = navamsaSign(lon)
     return {
-      key, lon, sign, deg: lon - sign * 30, speed, retro, combust, sunDistance,
+      key, lon, sign, deg: lon - sign * 30, retro, combust, sunDistance,
       nak: nk.index, pada: nk.pada, nakLord: nk.lord,
       house: houseFrom(lagSign, sign), dignity: dignityOf(key, lon, signOf),
       d9, d10: dasamsaSign(lon), vargottama: d9 === sign,
@@ -433,17 +429,8 @@ export const fmtDm = (deg: number) => {
   return `${Math.floor(m / 60)}°${String(m % 60).padStart(2, '0')}′`
 }
 export const fmtPos = (lon: number) => `${fmtDm(norm(lon) % 30)} ${SIGN_EN[Math.floor(norm(lon) / 30)]}`
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 /** Date as "1 Aug 1944" in a time zone. */
 export function fmtDate(ms: number, timeZone = 'UTC'): string {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone, year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date(ms)).map((x) => [x.type, x.value]))
-  return `${Number(p.day)} ${MONTHS[Number(p.month) - 1]} ${p.year}`
+  return `${Number(p.day)} ${SHORT_MONTHS_EN[Number(p.month) - 1]} ${p.year}`
 }
-/** One clock per time zone, because making one is slow. */
-const clocks = new Map<string, Intl.DateTimeFormat>()
-export function fmtTime(ms: number, timeZone = 'UTC'): string {
-  let clock = clocks.get(timeZone)
-  if (!clock) clocks.set(timeZone, (clock = new Intl.DateTimeFormat('en-GB', { timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })))
-  return clock.format(new Date(ms))
-}
-export const ordinal = (n: number) => `${n}${n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th'}`

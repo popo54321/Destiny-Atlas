@@ -5,15 +5,15 @@
 // the day in good choghadiya (or Abhijit), clear of Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra). Muhurta reads the limbs at the moment of
 // the act, so the hours are cut where a new star, lunar day, yoga or Moon sign begins.
 import { ABHIJIT_USE, CHOG_USE, MOON8_USE, MUHURTA_WEAK_USE, RAHU_KALAM_USE } from '../../calendar/gooddays/hourUse.ts'
-import { TARAS, bestMidday, chandraBala, moonReaches, panchangMonth, taraOf, type Limb, type PanchangDay } from './panchang.ts'
-import { fmtTime, siderealLon, sunMoon } from './vedic.ts'
-import { sunDay } from '../../calendar/gooddays/sun.ts'
+import { RIKTA, TARAS, bestMidday, chandraBala, isVishti, moonReaches, panchangMonth, taraOf, type Limb, type PanchangDay } from './panchang.ts'
+import { houseFrom, siderealLon, sunMoon } from './vedic.ts'
+import { dayClock } from '../../calendar/gooddays/sun.ts'
 import { Tally, type ArtDay, type DayCtx, type Place, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { forPurpose, ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import { appendText, withTerm } from '../../calendar/gooddays/term.ts'
 import type { ChogNote, NakClass, VedicBar, VedicGdWords, WeakLimb } from './goodDaysWords.ts'
-import { WAKING, addDays } from '../../core/time/index.ts'
+import { WAKING, addDays, fmtTime } from '../../core/time/index.ts'
 import { specialFor, specialRuns } from './specialDays.ts'
 import { SPECIAL_DAYS } from './specialDaysWords.ts'
 
@@ -83,10 +83,8 @@ const NAK: Record<string, number[]> = {
 }
 const STARTS = new Set(['any', 'wedding', 'engagement', 'business', 'contract', 'money', 'move', 'property', 'renovation', 'travel', 'job', 'interview', 'launch', 'study', 'bed', 'planting', 'pets'])
 const SAMSKARA = new Set(['wedding', 'engagement', 'move']) // weddings and house-warming carry the season bars
-const RIKTA = [4, 9, 14, 19, 24, 29]
 const GOOD_TITHI = [2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 18, 20, 22]
 
-const isVishti = (k: number) => k > 0 && k < 57 && k % 7 === 0
 /** Start and end of each limb (the first began before sunrise). */
 function spans(limbs: Limb[], sunrise: number, nextSunrise: number) {
   return limbs.map((l, i) => ({ index: l.index, from: i === 0 ? sunrise - 12 * 3_600_000 : limbs[i - 1].ends!, to: l.ends ?? nextSunrise + 12 * 3_600_000 }))
@@ -131,12 +129,11 @@ export function judge(ctx: DayCtx): { day: ArtDay; window: Range | null } {
   const prevDay = panchangDay(addDays(ctx.date, -1), ctx.place)
   const tz = ctx.place.timeZone
   const start = STARTS.has(pid)
-  const H = 3_600_000
   const wd = ctx.weekday
   const pv = ctx.person?.vedic
   const list = forPurpose(NAK, ctx.purpose)
-  const localMid = sunDay(ctx.date, ctx.place).midnight
-  const midnight = localMid + 24 * H
+  const clock = dayClock(ctx.date, ctx.place)
+  const { midnight: localMid, next: midnight } = clock
   const ts = spans(d.tithis, d.sunrise, d.nextSunrise)
   const ns = spans(d.nakshatras, d.sunrise, d.nextSunrise)
   const ys = spans(d.yogas, d.sunrise, d.nextSunrise)
@@ -152,17 +149,16 @@ export function judge(ctx: DayCtx): { day: ArtDay; window: Range | null } {
 
   // Best window: a good slot (choghadiya or Abhijit, clear of Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti)
   // inside an open stretch.
-  const slots = muhurtaSlots(ctx, d, prevDay, localMid, ks, w, faults)
+  const slots = muhurtaSlots(ctx, d, prevDay, clock.minuteOf, ks, w, faults)
   const free: Range[] = []
   for (const sl of slots) {
     if (sl.rating !== 'good') continue
-    const a = localMid + sl.from * 60_000
-    const b = localMid + sl.to * 60_000
+    const [a, b] = [clock.at(sl.from), clock.at(sl.to)]
     const last = free[free.length - 1]
     if (last && last[1] === a) last[1] = b
     else free.push([a, b])
   }
-  const waking: Range = [Math.max(d.sunrise, localMid + WAKING.from * 60_000), localMid + WAKING.to * 60_000]
+  const waking: Range = [Math.max(d.sunrise, clock.at(WAKING.from)), clock.at(WAKING.to)]
   // By day first, then the evening until 21:00; a day is seldom planned for later than that.
   const byDay: Range = ctx.daytimeOnly ? [waking[0], Math.min(waking[1], d.sunset)] : [d.sunrise, d.sunset]
   const evening: Range = [byDay[0], waking[1]]
@@ -329,8 +325,6 @@ function bestIn(free: Range[], abhijit: Range | null): { at: Range; abhijit: 'is
   return best
 }
 
-const houseFrom = (natalSign: number, sign: number) => ((sign - natalSign + 12) % 12) + 1
-
 /**
  * A stretch that spoils a start: `bar` rules it out, `weak` keeps it at fair. `limb` marks those that close the
  * hour for everyone: the star, the lunar day and the yoga, not Dur Muhurta or the person's own.
@@ -430,7 +424,7 @@ function eight(a: number, b: number, first: number, seq: number[], night: boolea
  * Gulika and Vishti karana override to poor; Abhijit muhurta (not on Wednesday) to good. A limb that
  * spoils a start overrides both: to poor, or no better than fair (limbFaults).
  */
-function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: number, ks: ReturnType<typeof spans>, w: VedicGdWords, faults: LimbFault[]): TimeSlot[] {
+function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, toMin: (ms: number) => number, ks: ReturnType<typeof spans>, w: VedicGdWords, faults: LimbFault[]): TimeSlot[] {
   const pid = ruleId(ctx.purpose)
   const wd = ctx.weekday
   const pw = (wd + 6) % 7
@@ -450,7 +444,6 @@ function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: numbe
   const bars = [bar('rahu', [d.rahuKalam]), bar('yama', [d.yamaganda]), bar('gulika', [d.gulika]), bar('vishti', vishti), ...faults.flatMap((f) => ('bar' in f ? [bar(f.bar, [f.at])] : []))]
   const weak = faults.flatMap((f) => ('weak' in f ? [f] : []))
   const abhijit = wd !== 3 ? d.abhijit : null
-  const toMin = (t: number) => Math.min(1440, Math.max(0, Math.floor((t - mid) / 60_000)))
   const cuts = new Set<number>([0, 1440])
   for (const c of chog) cuts.add(toMin(c.from)).add(toMin(c.to))
   for (const b of bars) for (const [a, z] of b.at) cuts.add(toMin(a)).add(toMin(z))

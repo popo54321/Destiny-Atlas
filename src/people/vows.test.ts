@@ -53,7 +53,7 @@ describe('the people file', () => {
     _resetPeopleCache()
     _resetVowsCache()
     expect(getVows()).toEqual([])
-    expect(importPeople(file)).toBe(1)
+    expect(importPeople(file).loaded).toBe(1)
     expect(vowsOf(me)).toMatchObject([{ to: 'Rahu' }])
   })
   it('keeps the vows here when the file has none, and the newer copy when both have one', () => {

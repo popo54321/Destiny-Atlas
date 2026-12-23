@@ -44,6 +44,41 @@ export interface PlainNumerologyView {
   fromDate: string
   fromName: string
   chaldeanNote: string
+  numerology: string
+  numerologyNeedsTheFull: string
+  fullNameAtBirth: string
+  nameExample: string
+  nameYouUseNow: string
+  optional: string
+  nicknameOrMarriedName: string
+  thaiName: string
+  byTheUsualRule: string
+  alwaysAVowel: string
+  alwaysAConsonant: string
+  thisIsTheName: string
+  theNameNumbersNeed: string
+  thePythagoreanNumbersNeed: string
+  thaiNameNumbers: string
+  thaiPopularPracticeSeparate: string
+  wholeName: string
+  lettersAChildShould: (x: string | number) => string
+  foundInTheName: string
+  noneInTheName: string
+  enterAThaiName: string
+  theLetterTable: string
+  fromSinsaeComS: string
+  checkANumber: string
+  thisIsThaiPopular: string
+  moreOnNamesPage: string
+  yourNameInNumbers: string
+  vowels: string
+  consonants: string
+  shadedLettersAreCounted: string
+  noLessons: string
+  totalLower: string
+  chaldeanValues: string
+  profileReading: string
+  age: string
 }
 
 const EN: PlainNumerologyView = {
@@ -101,6 +136,41 @@ const EN: PlainNumerologyView = {
   fromDate: 'from your full birth date',
   fromName: 'from your name',
   chaldeanNote: 'It reads the name you use now. Totals over 52 are reduced by adding their digits.',
+  numerology: 'Numerology',
+  numerologyNeedsTheFull: 'Numerology needs the full name on your birth certificate: every given name and the family name, spelled as it was then. Names are kept in this browser for each person.',
+  fullNameAtBirth: 'Full name at birth',
+  nameExample: 'e.g. Somchai David Jaidee',
+  nameYouUseNow: 'Name you use now',
+  optional: '(optional)',
+  nicknameOrMarriedName: 'nickname or married name',
+  thaiName: 'Thai name ชื่อภาษาไทย',
+  byTheUsualRule: 'by the usual rule',
+  alwaysAVowel: 'always a vowel',
+  alwaysAConsonant: 'always a consonant',
+  thisIsTheName: 'This is the name saved for this person. If it is a nickname, replace it with the full name at birth.',
+  theNameNumbersNeed: 'The name numbers need at least one vowel and one consonant. Keep typing the full name at birth.',
+  thePythagoreanNumbersNeed: 'The Pythagorean numbers need Latin letters. Enter the romanised spelling here and the Thai script in the Thai name box.',
+  thaiNameNumbers: 'Thai name numbers',
+  thaiPopularPracticeSeparate: 'Thai popular practice, separate from Western numerology: every Thai letter, vowel and tone mark has a value from 1 to 9.',
+  wholeName: 'Whole name',
+  lettersAChildShould: (x) => `Letters a ${x} child should not have in their name (กาลกิณี)`,
+  foundInTheName: 'Found in the name',
+  noneInTheName: 'None in the name.',
+  enterAThaiName: 'Enter a Thai name above to see what its letters add up to.',
+  theLetterTable: 'The letter table',
+  fromSinsaeComS: 'From sinsae.com, s-momclub.com and programcalculator.com, which agree on every sign they list. ไม้ตรี is missing from some tables; 7 is the value common tables give it.',
+  checkANumber: 'Check a number',
+  thisIsThaiPopular: 'This is Thai popular practice, for fun and reflection.',
+  moreOnNamesPage: 'Compare several numbers on the Lucky numbers page.',
+  yourNameInNumbers: 'Your name in numbers',
+  vowels: 'vowels',
+  consonants: 'consonants',
+  shadedLettersAreCounted: 'Shaded letters are counted as vowels. Y follows the usual rule: a vowel when it carries the vowel sound (Lynn, Mary), a consonant after a vowel (Murray) or before one at the start (Yolanda).',
+  noLessons: 'none',
+  totalLower: 'total',
+  chaldeanValues: 'Chaldean values',
+  profileReading: 'Profile reading',
+  age: 'Age',
 }
 
 const TH: PlainNumerologyView = {
@@ -158,6 +228,41 @@ const TH: PlainNumerologyView = {
   fromDate: 'จากวันเดือนปีเกิด',
   fromName: 'จากชื่อ',
   chaldeanNote: 'ดูจากชื่อที่ใช้อยู่ ถ้าผลรวมเกิน 52 ให้บวกเลขแต่ละหลักเข้าด้วยกันอีกครั้ง',
+  numerology: 'เลขศาสตร์',
+  numerologyNeedsTheFull: 'เลขศาสตร์ต้องใช้ชื่อเต็มตามสูติบัตร ทั้งชื่อตัวทุกชื่อและนามสกุล สะกดแบบตอนนั้น ชื่อจะเก็บไว้ในเบราว์เซอร์นี้แยกตามแต่ละคน',
+  fullNameAtBirth: 'ชื่อเต็มตอนเกิด (ตัวอักษรอังกฤษ)',
+  nameExample: 'เช่น Somchai David Jaidee',
+  nameYouUseNow: 'ชื่อที่ใช้อยู่ตอนนี้',
+  optional: '(ไม่ใส่ก็ได้)',
+  nicknameOrMarriedName: 'ชื่อเล่น หรือชื่อหลังแต่งงาน',
+  thaiName: 'ชื่อภาษาไทย',
+  byTheUsualRule: 'ตามหลักทั่วไป',
+  alwaysAVowel: 'นับเป็นสระเสมอ',
+  alwaysAConsonant: 'นับเป็นพยัญชนะเสมอ',
+  thisIsTheName: 'นี่คือชื่อที่บันทึกไว้ของคนนี้ ถ้าเป็นชื่อเล่น ให้เปลี่ยนเป็นชื่อเต็มตอนเกิด',
+  theNameNumbersNeed: 'เลขจากชื่อต้องมีทั้งสระและพยัญชนะอย่างน้อยอย่างละตัว พิมพ์ชื่อเต็มตอนเกิดต่อได้เลย',
+  thePythagoreanNumbersNeed: 'เลขแบบพีทาโกรัสต้องใช้ตัวอักษรอังกฤษ ใส่ตัวสะกดภาษาอังกฤษที่นี่ และใส่ชื่อภาษาไทยในช่องชื่อภาษาไทย',
+  thaiNameNumbers: 'เลขศาสตร์แบบไทย',
+  thaiPopularPracticeSeparate: 'ความเชื่อแบบไทย แยกจากเลขศาสตร์ตะวันตก พยัญชนะ สระ และวรรณยุกต์ไทยทุกตัวมีค่า 1 ถึง 9',
+  wholeName: 'ทั้งชื่อ',
+  lettersAChildShould: (x) => `ตัวอักษรที่คนเกิด${x}ไม่ควรมีในชื่อ (อักษรกาลกิณี)`,
+  foundInTheName: 'พบในชื่อ',
+  noneInTheName: 'ไม่มีในชื่อ',
+  enterAThaiName: 'ใส่ชื่อภาษาไทยด้านบนเพื่อดูว่าตัวอักษรในชื่อรวมได้เท่าไร',
+  theLetterTable: 'ตารางค่าตัวอักษร',
+  fromSinsaeComS: 'จาก sinsae.com s-momclub.com และ programcalculator.com ซึ่งให้ค่าตรงกันทุกตัวที่มี บางตารางไม่มีไม้ตรี ค่าที่ตารางทั่วไปให้คือ 7',
+  checkANumber: 'เช็กเบอร์โทร ทะเบียนรถ บ้านเลขที่ หรือเลขบัญชี',
+  thisIsThaiPopular: 'เป็นความเชื่อแบบไทย ไว้ดูประกอบการตัดสินใจ',
+  moreOnNamesPage: 'เทียบหลายเบอร์ได้ที่หน้าเบอร์มงคล',
+  yourNameInNumbers: 'ชื่อของคุณเป็นตัวเลข',
+  vowels: 'สระ',
+  consonants: 'พยัญชนะ',
+  shadedLettersAreCounted: 'ตัวที่แรเงานับเป็นสระ ตัว Y ใช้หลักทั่วไป นับเป็นสระเมื่อเป็นเสียงสระ (Lynn, Mary) นับเป็นพยัญชนะเมื่ออยู่หลังสระ (Murray) หรือขึ้นต้นหน้าสระ (Yolanda)',
+  noLessons: 'ไม่มีเรื่องที่ต้องฝึกเพิ่ม',
+  totalLower: 'รวม',
+  chaldeanValues: 'ค่าแบบแคลเดียน',
+  profileReading: 'คำทำนายดวงกำเนิด',
+  age: 'อายุ',
 }
 
 export const PLAIN_NU_VIEW: Record<Lang, PlainNumerologyView> = { en: EN, th: TH }

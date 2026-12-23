@@ -3,6 +3,7 @@
 // share, in our own words, and a house's old name is shown in Details alone, always with its note. Never
 // add the lines on death, illness, children or poverty that the old books have, nor the Burmese memory words
 // for the pairs: one of them is also an insult.
+import { DAYS_EN, SHORT_DAYS_EN } from '../../i18n/dates.ts'
 import { andList } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
 import type { MahaboteWords } from './words.types.ts'
@@ -95,8 +96,8 @@ const EN: MahaboteWords = {
     },
   },
   nameNote: 'The seven houses have old names that say nothing about your life or health.',
-  weekday: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-  weekdayShort: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  weekday: DAYS_EN,
+  weekdayShort: SHORT_DAYS_EN,
   birthDay: [
     { on: 'Sunday', corner: 'north-east', animal: 'the garuda, a great bird' },
     { on: 'Monday', corner: 'east', animal: 'the tiger' },

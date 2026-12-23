@@ -1,7 +1,7 @@
 // Western (tropical) natal chart: planets, angles, houses, aspects, dignities,
 // balances, progressions and current transits.
-import { angles, houseOf, houses, moonPhase, norm, place, placePoint, pointLon, BODIES, SIGNS, type HouseSystem, type Placed, type Point, type Sign } from '../../astro/ephemeris.ts'
-import { bisect } from './westernDays.ts'
+import { angles, houseOf, houses, moonPhase, norm, place, placePoint, pointLon, BODIES, SIGNS, type HouseSystem, type PhaseName, type Placed, type Point, type Sign } from '../../astro/ephemeris.ts'
+import { bisect } from '../../astro/bisect.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { YMD } from '../../core/time/date.ts'
 
@@ -44,6 +44,8 @@ const ASPECTS = [
   { name: 'Sextile', angle: 60, orb: 5, nature: 'harmony', glyph: '⚹' },
   { name: 'Quincunx', angle: 150, orb: 3, nature: 'adjust', glyph: '⚻' },
 ] as const
+/** The slow points a transit is read from. */
+export type SlowPoint = 'Jupiter' | 'Saturn' | 'Uranus' | 'Neptune' | 'Pluto' | 'Node'
 export type AspectName = (typeof ASPECTS)[number]['name']
 
 export interface Aspect {
@@ -115,7 +117,7 @@ export interface WesternChart {
   dayChart: boolean | null
   /** With no birth time: where the Moon stood at the start and at the end of the birth day. Its links are left out. */
   moonRange?: { from: Placed; to: Placed }
-  moonPhase: { angle: number; name: string; illumination: number }
+  moonPhase: { angle: number; name: PhaseName; illumination: number }
 }
 
 /** The Part of Fortune and the Lot of Spirit: one is the other turned round, and so is day and night. */
@@ -213,7 +215,7 @@ export const westernFromChart = (c: ChartResult, houseSystem?: HouseSystem): Wes
 
 /** Planets at another moment aspecting the natal chart (transits), tight orbs. */
 export function transits(natal: WesternChart, at: Date): Aspect[] {
-  const now: Item[] = (['Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto', 'Node'] as Point[]).map((k) => {
+  const now: Item[] = (['Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto', 'Node'] as SlowPoint[]).map((k) => {
     const p = placePoint(k, at)
     return { key: k, lon: p.lon, speed: p.speed }
   })

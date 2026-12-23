@@ -24,7 +24,6 @@ import { ThaiDayDetail } from '../../arts/thai/ThaiCalendar.tsx'
 import { thaiMonth } from '../../arts/thai/thaiDays.ts'
 import { WesternDayDetail } from '../../arts/western/WesternCalendar.tsx'
 import { westernMonth } from '../../arts/western/westernDays.ts'
-import { WESTERN_WORDS } from '../../arts/western/words.ts'
 import { DayDetail as NineStarDetail } from '../../arts/ninestar/NineStarCalendar.tsx'
 import { nineStarChart, nineStarMonth } from '../../arts/ninestar/ninestar.ts'
 import { NINESTAR_WORDS } from '../../arts/ninestar/words.ts'
@@ -39,7 +38,7 @@ import { FLYINGSTARS_WORDS } from '../../arts/flyingstars/words.ts'
 import { DayDetail as ZiweiDetail } from '../../arts/ziwei/ZiweiCalendar.tsx'
 import { ziweiChart } from '../../arts/ziwei/chart.ts'
 import { flowMonth } from '../../arts/ziwei/flow.ts'
-import { DayDetail as VedicDetail, DayDetailTh as VedicDetailTh } from '../../arts/vedic/VedicCalendar.tsx'
+import { DayDetail as VedicDetail } from '../../arts/vedic/DayDetail.tsx'
 import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
 
 /** Han, kana, Hangul and Devanagari: the arts' own scripts. */
@@ -116,7 +115,7 @@ describe('calendar day details in plain words', () => {
   const details = (lang: Lang): ReactElement[] => [
     ...getCalendar(2026, { utcOffset: 7, month: 12 }).filter((_, i) => DAYS.includes(i + 1)).flatMap((d) => [<BaziDetail key={`b${d.date}`} d={d} chart={natal} personal={personal} lang={lang} />, <BaziDetail key={`c${d.date}`} d={d} lang={lang} />]),
     ...thaiMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <ThaiDayDetail key={`t${d.iso}`} d={d} mePlanet={5} lang={lang} />),
-    ...westernMonth(2026, 12).filter((d) => DAYS.includes(d.date.getDate())).map((d) => <WesternDayDetail key={`w${d.iso}`} d={d} me={null} w={pick(WESTERN_WORDS, lang)} />),
+    ...westernMonth(2026, 12).filter((d) => DAYS.includes(d.date.getDate())).map((d) => <WesternDayDetail key={`w${d.iso}`} d={d} me={null} lang={lang} />),
     ...nineStarMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <NineStarDetail key={`n${d.date.day}`} d={d} me={nineStarChart(chart)} w={pick(NINESTAR_WORDS, lang)} lang={lang} />),
     ...koreanMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <SajuDetail key={`s${d.date.day}`} d={d} me={{ name: 'you', dayStem: day.stem, dayBranch: day.branch, yearBranch: year.branch }} lang={lang} />),
     ...numerologyMonth(2026, 12, { birth: g.birth, date: g.numerology! }).filter((d) => DAYS.includes(d.date.day)).map((d) => <NumerologyDetail key={`u${d.date.day}`} d={d} me={{ name: 'Po', birth: g.birth, date: g.numerology! }} w={pick(NUMEROLOGY_WORDS, lang)} />),
@@ -126,7 +125,7 @@ describe('calendar day details in plain words', () => {
       .filter((d) => DAYS.includes(d.date.day))
       .map((d) => {
         const me = { name: 'Po', nak: 10, moonSign: 4, place: null }
-        return lang === 'th' ? <VedicDetailTh key={`v${d.iso}`} d={d} place={BANGKOK} me={me} /> : <VedicDetail key={`v${d.iso}`} d={d} place={BANGKOK} me={me} />
+        return <VedicDetail key={`v${d.iso}`} d={d} place={BANGKOK} me={me} lang={lang} />
       }),
   ]
 

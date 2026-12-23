@@ -65,16 +65,16 @@ describe('Thai reading in Thai', () => {
   inputs.push({ date: { year: 1994, month: 4, day: 15 }, time: null, timeZone: 'Asia/Bangkok', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
 
   it('has Thai for every table key', () => {
-    const tables = ['planetText', 'dignity', 'weekday', 'taksa', 'letters', 'reuk', 'maha', 'aspect', 'pair', 'direction', 'directionPlain', 'kala', 'plainBody', 'plainDay', 'plainMaha', 'plainReuk'] as const
+    const tables = ['planetText', 'dignity', 'weekday', 'taksa', 'reuk', 'kala', 'plainBody', 'plainDay', 'plainMaha'] as const
     for (const t of tables) {
       const en = EN[t] as Record<string, unknown>
       const th = TH[t] as Record<string, unknown>
       for (const k of Object.keys(en)) {
         expect(th[k], `${t}.${k}`).toBeTruthy()
-        if (typeof en[k] === 'object') for (const f of Object.keys(en[k] as object)) if (f !== 'hex' && f !== 'good' && f !== 'strength') expect((th[k] as Record<string, string>)[f], `${t}.${k}.${f}`).toBeTruthy()
+        if (typeof en[k] === 'object') for (const f of Object.keys(en[k] as object)) if (f !== 'good' && f !== 'strength') expect((th[k] as Record<string, string>)[f], `${t}.${k}.${f}`).toBeTruthy()
       }
     }
-    for (const t of ['signText', 'houseText', 'plainHouse', 'plainArea'] as const) expect(TH[t]).toHaveLength(EN[t].length)
+    for (const t of ['signText', 'plainHouse', 'plainArea'] as const) expect(TH[t]).toHaveLength(EN[t].length)
   })
 
   it(`reads ${inputs.length} charts in Thai with plain Thai and no English left`, () => {

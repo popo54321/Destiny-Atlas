@@ -13,6 +13,7 @@ import { APP_WORDS as UI_WORDS } from './app/words.ts'
 import BottomBar from './app/BottomBar.tsx'
 import SubTabs from './app/SubTabs.tsx'
 import PersonAvatar from './app/PersonAvatar.tsx'
+import SavedNotes from './app/SavedNotes.tsx'
 import SideBar from './app/SideBar.tsx'
 import { useLayout } from './app/layout.ts'
 import { backStep, closeNewestPanel, depthOf, depthState, matchPanels, openPanels, panelsIn, panelsMoved } from './app/back.ts'
@@ -162,6 +163,7 @@ export default function App() {
           <main key={mainKey} ref={mainRef} tabIndex={-1} className={`page-${tab}`}>
             <LensWelcome />
             <SubTabs tab={tab} tabs={TABS} go={choose} />
+            <SavedNotes tab={tab} />
             <div className="page-body">{page}</div>
           </main>
           {footer}
@@ -191,6 +193,7 @@ export default function App() {
       <main key={mainKey} className={`page-${tab}`}>
         <LensWelcome />
         <SubTabs tab={tab} tabs={TABS} go={choose} />
+        <SavedNotes tab={tab} />
         {page}
       </main>
       {footer}

@@ -28,7 +28,7 @@ import { tr, useLang, type Lang, pick } from '../../i18n/lang.ts'
 import { TH as BAZI_TH } from './words.th.ts'
 import { SOLAR_TERM_TH, WEEKDAY_TH } from '../../calendar/words.th.ts'
 import { copyText, download } from '../../core/text/index.ts'
-import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
+import { KEYS, readJson, savedMonth, writeJson } from '../../core/store/index.ts'
 import { CAL_WORDS, officerTone, officerWord } from '../../calendar/plainDay.ts'
 import { PLAIN_LUCK } from './plainLuck.ts'
 import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
@@ -40,7 +40,13 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 
 function loadSettings(): Settings {
-  return { ...defaultSettings(), ...readJson<Partial<Settings> | null>(KEYS.calendarSettings, {}) }
+  const d = defaultSettings()
+  const v = readJson<Partial<Settings> | null>(KEYS.calendarSettings, null)
+  return {
+    ...savedMonth(KEYS.calendarSettings),
+    utcOffset: typeof v?.utcOffset === 'number' && Math.abs(v.utcOffset) <= 14 ? v.utcOffset : d.utcOffset,
+    chart: typeof v?.chart === 'string' ? v.chart : d.chart,
+  }
 }
 
 function parseChartText(text: string, lang: Lang): { chart?: NatalChart; error?: string } {

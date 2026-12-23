@@ -4,11 +4,10 @@
 // plainTexts.ts both read this, so the detail and the plain text can't disagree.
 import { pointsOf, weightOf, type Weight } from './ashtakavarga.ts'
 import type { VedicExtras } from './reading.types.ts'
-import { g, type Period, type VedicChart } from './vedic.ts'
+import { YEAR_MS, g, type Period, type VedicChart } from './vedic.ts'
 import type { SaturnPhase } from './yogas.types.ts'
 
 type SadePart = 12 | 1 | 2
-const YEAR = 365.25 * 86_400_000
 
 /** Saturn's points in the sign that is this many places from the birth Moon. */
 export function saturnPoints(c: VedicChart, fromMoon: number): number | null {
@@ -61,5 +60,5 @@ export function nextStretches(c: VedicChart, at: number, n: number): (Period & {
 /** A new stretch of life that begins within a year of the next Sade Sati, among the next three. */
 export function meetsSadeSati(c: VedicChart, next: SaturnPhase | null, at: number): Period | null {
   if (!next) return null
-  return nextStretches(c, at, 3).find((a) => Math.abs(a.start - next.start) < YEAR) ?? null
+  return nextStretches(c, at, 3).find((a) => Math.abs(a.start - next.start) < YEAR_MS) ?? null
 }

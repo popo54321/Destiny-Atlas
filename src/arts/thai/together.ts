@@ -1,4 +1,5 @@
 // Thai astrology on the card of main results (systems/together.ts): its headline and its facts.
+import { THAI_VIEW } from './plainView.ts'
 import { thaiReading } from './reading.ts'
 import { plainFirst } from '../../systems/context.ts'
 import type { ArtResult, Context, Fact } from '../../systems/context.ts'
@@ -6,6 +7,7 @@ import type { ArtResult, Context, Fact } from '../../systems/context.ts'
 export function thaiResult(x: Context): ArtResult {
   const w = x.w
   const c = x.thai()
+  if (!c) return { headline: THAI_VIEW[x.lang].outside, facts: [] }
   const t = w.thai
   const moon = c.planets.find((p) => p.key === 'moon')
   const facts: Fact[] = [{ label: t.born, value: t.bornValue(c.weekday.planet) }]

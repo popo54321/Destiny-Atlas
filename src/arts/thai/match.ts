@@ -11,7 +11,7 @@ import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, typ
 import type { Purpose } from '../../match/kinds.ts'
 import { safeOr } from '../../core/text/index.ts'
 import { birthYears } from './birthYears.ts'
-import { thaiChart, S } from './thai.ts'
+import { thaiOf, S } from './thai.ts'
 import type { SignKind, TaksaPlace } from './matchWords.ts'
 
 const PLACE: Record<TaksaPlace, Record<Purpose, number>> = {
@@ -52,8 +52,9 @@ function signPoint(label: string, a: MatchPerson, sa: number, b: MatchPerson, sb
 export function thaiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en'): ArtMatch | null {
   const words = pick(MATCH_WORDS, lang)
   const pw = pick(MATCH_PLAIN, lang)
-  const ta = thaiChart(a.chart)
-  const tb = thaiChart(b.chart)
+  const ta = thaiOf(a.chart)
+  const tb = thaiOf(b.chart)
+  if (!ta || !tb) return null
   const pa = ta.weekday.planet
   const pb = tb.weekday.planet
   const points: MatchPoint[] = []

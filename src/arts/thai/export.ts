@@ -1,12 +1,13 @@
 // Thai astrology's section of the calendar export, with the Thai calendar.
-import { byMonths, cached, type ExportPerson } from '../../export/calendar/context.ts'
+import { byMonths } from '../../export/calendar/context.ts'
 import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
 import { dashList as list } from '../../core/text/index.ts'
-import { isoOf, todayIso } from '../../core/time/index.ts'
-import { DAY_PLANET_EN, DAY_PLANET_TH, S, lunarEn, thaiChart, type ThaiChart } from './thai.ts'
+import { isoOf } from '../../core/time/index.ts'
+import { DAY_PLANET_EN, DAY_PLANET_TH, S, lunarEn, thaiOf } from './thai.ts'
+import { THAI_VIEW } from './plainView.ts'
 import { thaiReading, thaiText } from './reading.ts'
-import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
+import { HOLY_EN, KALA_TEXT, TAKSA_TEXT } from './texts.ts'
 import { northernDay } from './northernDays.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { isanDay } from './isanDays.ts'
@@ -25,22 +26,25 @@ const MARK_EN: Record<Mark, string> = { best: 'best', good: 'good', ordinary: 'o
 const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 
 const DITHI_EN: Record<string, string> = { amrit: 'nectar', sitthi: 'success', mahasitthi: 'great success', chai: 'victory', racha: 'royal' }
-const HOLY_EN: Record<string, string> = { makhaBucha: 'Makha Bucha', visakhaBucha: 'Visakha Bucha', asalhaBucha: 'Asalha Bucha', khaoPhansa: 'Start of Buddhist Lent', okPhansa: 'End of Buddhist Lent', loyKrathong: 'Loy Krathong' }
-const th = (p: ExportPerson, today: Date): ThaiChart => cached(p.chart, `thai-${todayIso(today)}`, () => thaiChart(p.chart, today))
 const planetName = (p: number) => `${DAY_PLANET_EN[p as 1]} ${DAY_PLANET_TH[p as 1]}`
-const ymd = (d: { year: number; month: number; day: number }) => isoOf(d)
 
 export const thaiExport: ArtExport = {
   id: 'thai',
   title: 'Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย',
   school: () => `Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.${getThaiRegion() === 'isan' ? ' The reader follows Isan customs, so วันจม and วันฟู by the Isan books (ตำราอีสาน; other calendars use the same names for other days) count for weddings, new homes, opening a business and ordination.' : getThaiRegion() === 'chiangmai' ? ' The reader follows northern Thai (Lanna) customs, so วันเสีย (days the northern calendar keeps free of celebrations, by the Chiang Mai month count) rule a day out for weddings, new homes, opening a business, a new car, ordination and other celebrations, and Chiang Mai’s wedding days (วันหัวเรียงหมอน) count for weddings.' : ''}`,
   timing: () => 'The Thai calendar always runs on Thai time (UTC+07:00), whatever place is chosen. Moon ฤกษ์ change times are Thai time; ยามอัฐกาล watches are 1½ hours from 06:00 (day) and 18:00 (night).',
-  profile: (p, today) => thaiText(th(p, today), p.name),
-  reading: (p, today) => thaiReading(th(p, today)),
+  profile: (p, today) => {
+    const c = thaiOf(p.chart, today)
+    return c ? thaiText(c, p.name) : THAI_VIEW.en.outside
+  },
+  reading: (p, today) => {
+    const c = thaiOf(p.chart, today)
+    return c && thaiReading(c)
+  },
   periods: (ctx) => {
-    const c = th(ctx.person, ctx.today)
     const birth = ctx.person.chart.input.date
-    const planet = c.weekday.planet
+    const planet = thaiOf(ctx.person.chart, ctx.today)?.weekday.planet
+    if (!planet) return []
     const out: string[] = []
     const seen = new Set<string>()
     for (const on of [ctx.from, ctx.to]) {
@@ -48,7 +52,7 @@ export const thaiExport: ArtExport = {
       const k = `${m.lord.planet}-${m.sub.planet}`
       if (seen.has(k)) continue
       seen.add(k)
-      out.push(`มหาทักษา on ${isoOf(on)}: ruling ${planetName(m.lord.planet)} ${ymd(m.lord.start)} to ${ymd(m.lord.end)}, within it ${planetName(m.sub.planet)} ${ymd(m.sub.start)} to ${ymd(m.sub.end)}`)
+      out.push(`มหาทักษา on ${isoOf(on)}: ruling ${planetName(m.lord.planet)} ${isoOf(m.lord.start)} to ${isoOf(m.lord.end)}, within it ${planetName(m.sub.planet)} ${isoOf(m.sub.start)} to ${isoOf(m.sub.end)}`)
     }
     const ages = new Set([S.runningAge(birth, ctx.from), S.runningAge(birth, ctx.to)])
     for (const age of ages) {
@@ -70,7 +74,7 @@ export const thaiExport: ArtExport = {
     const toIso = isoOf(ctx.to)
     for (let y = ctx.from.year; y <= ctx.to.year; y++) {
       try {
-        for (const [k, d] of Object.entries(S.buddhistHolyDays(y + 543))) if (ymd(d) >= fromIso && ymd(d) <= toIso) out.push(`${HOLY_EN[k] ?? k} on ${ymd(d)}`)
+        for (const [k, d] of Object.entries(S.buddhistHolyDays(y + 543))) if (isoOf(d) >= fromIso && isoOf(d) <= toIso) out.push(`${HOLY_EN[k] ?? k} on ${isoOf(d)}`)
       } catch {
         /* outside the library's years */
       }
@@ -81,17 +85,18 @@ export const thaiExport: ArtExport = {
     return `${FIELDS}${getThaiRegion() === 'isan' ? ' | Isan day (วันจม: no celebrations; วันฟู: good for them)' : getThaiRegion() === 'chiangmai' ? ' | Northern month, and วันเสีย when northern custom keeps the day free of celebrations' : ''}`
   },
   days: (ctx) => {
-    const planet = th(ctx.person, ctx.today).weekday.planet
+    const planet = thaiOf(ctx.person.chart, ctx.today)?.weekday.planet
     const region = getThaiRegion()
     const all: Map<string, ThaiDay> = byMonths(ctx, thaiMonth, (x) => x.iso)
     return ctx.days.map((d) => {
       const x = all.get(d.iso)
       if (!x) return `${wd(d)} | outside 1890–2235`
       const r = x.rules
-      const mine = taksaFeel(planet, x.planet)
-      const yams = yamAttakan(x.date)
-        .filter((y) => taksaFeel(planet, y.planet).feel === 'good')
-        .map((y) => `${y.from}–${y.to} ${DAY_PLANET_EN[y.planet]} (${taksaFeel(planet, y.planet).place})`)
+      const mine = planet && taksaFeel(planet, x.planet)
+      const yams = yamAttakan(x.date).flatMap((y) => {
+        const f = planet && taksaFeel(planet, y.planet)
+        return f && f.feel === 'good' ? [`${y.from}–${y.to} ${DAY_PLANET_EN[y.planet]} (${f.place})`] : []
+      })
       const nak = S.moonNakshatras(x.date).map((n) => `${thaiTime(n.from)} ${S.NAKSHATRA_TH[n.nakshatra - 1]} ${S.REUK_TH[n.reuk]}`)
       return [
         wd(d),
@@ -104,7 +109,7 @@ export const thaiExport: ArtExport = {
         list([...r.bad, r.riangmon && 'เรียงหมอน (wedding day, good)', r.mahasunMonth && 'มหาสูญ of the month']),
         r.akkhaniroth || '-',
         list(nak, '; '),
-        `${mine.place} ${TAKSA_TEXT[mine.place].en} (${mine.feel})`,
+        mine ? `${mine.place} ${TAKSA_TEXT[mine.place].en} (${mine.feel})` : '-',
         list(yams, '; '),
         ...(region === 'isan' ? [ISAN_EXPORT[isanDay(x.date) ?? 'none']] : region === 'chiangmai' ? [northField(x.date)] : []),
       ].join(' | ')

@@ -1,9 +1,9 @@
 // กราฟชีวิต (ROADMAP J79): this year's part first, then the strongest parts and the ones to look after,
 // then the graph. All twelve readings and the sums are folded underneath.
-import { useMemo } from 'react'
 import { todayYmd } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { levelOf, lifeGraph, pointsTo } from '../../sections/small/lifeGraph.ts'
+import { tooEarly } from '../../sections/small/sevenNumbers.ts'
 import { LIFE_PARTS, LIFE_SOURCES, LIFE_WORDS } from '../../sections/small/lifeGraphText.ts'
 import type { SmallCardProps } from '../../sections/small/registry.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -17,8 +17,9 @@ export function LifeGraph({ chart }: SmallCardProps) {
   const [lang] = useLang()
   const w = pick(LIFE_WORDS, lang)
   const people = usePicturePeople()
-  const { year, month, day } = todayYmd()
-  const me = useMemo(() => lifeGraph(chart, { year, month, day }), [chart, year, month, day])
+  const outside = tooEarly(chart, lang)
+  if (outside) return <p>{outside}</p>
+  const me = lifeGraph(chart, todayYmd())
   const name = (i: number) => pick(LIFE_PARTS[i].name, lang)
   const says = (i: number) => pick(LIFE_PARTS[i][levelOf(me.numbers[i])], lang)
   const list = (parts: readonly number[], tone: string) => (

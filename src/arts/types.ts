@@ -97,12 +97,12 @@ export interface ArtModule extends ArtBase {
   /** The day's lucky direction, for an art whose own rules give one for a day (src/lucky/direction.ts). */
   dayDirection?: (date: YMD, p: GdPerson | null) => DayDirection | null
   /**
-   * Year ahead: the art's word on one month and its turning dates between two times (Thai's
-   * months are still read in yearAhead.ts, which works out its triggers once per window).
-   * The page reads them in ORDER.yearAhead. `mid` is noon on the month's 15th, Bangkok time.
+   * Year ahead: the art's word on one month and its turning dates between two times.
+   * The page reads them in ORDER.yearAhead. `mid` is noon on the month's 15th, Bangkok time;
+   * `from` and `to` are the whole window, for an art that works it out once.
    */
   yearAhead?: {
-    month?: (p: GdPerson, ym: { year: number; month: number; mid: number }, w: YaWords) => ArtMonth | null
+    month?: (p: GdPerson, ym: { year: number; month: number; mid: number; from: number; to: number }, w: YaWords) => ArtMonth | null
     keyDates?: (p: GdPerson, from: number, to: number, w: YaWords) => YaEvent[]
     /** The art has no months for a birth whose time isn't known. */
     needsTime?: true

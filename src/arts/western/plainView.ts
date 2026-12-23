@@ -23,7 +23,10 @@ export interface WesternViewWords {
   dignity: Record<Dignity, string>
   ordinary: string
   retro: Labelled
-  wheel: { label: string; rising: string }
+  birthChartWheel: string
+  wheelRising: string
+  risingSignAscendantHow: string
+  yourReading: string
 }
 
 const EN: WesternViewWords = {
@@ -49,7 +52,10 @@ const EN: WesternViewWords = {
   dignity: { domicile: 'strong, at home', exaltation: 'at its best', detriment: 'uneasy', fall: 'at its weakest' },
   ordinary: 'ordinary',
   retro: ['seems to move backwards', 'retrograde ℞'],
-  wheel: { label: 'Birth chart wheel', rising: 'Rising' },
+  birthChartWheel: 'Birth chart wheel',
+  wheelRising: 'Rising',
+  risingSignAscendantHow: 'Rising sign (Ascendant): how you come across',
+  yourReading: 'Your reading',
 }
 
 const TH: WesternViewWords = {
@@ -74,7 +80,10 @@ const TH: WesternViewWords = {
   dignity: { domicile: 'ส่งผลมาก (อยู่ราศีของตัวเอง)', exaltation: 'ส่งผลมากที่สุด', detriment: 'ส่งผลไม่เต็มที่', fall: 'ส่งผลน้อยที่สุด' },
   ordinary: 'ปกติ',
   retro: ['ดูเหมือนเดินถอยหลัง', 'พักร์ ℞'],
-  wheel: { label: 'วงดวงกำเนิด', rising: 'ลัคนา' },
+  birthChartWheel: 'วงดวงกำเนิด',
+  wheelRising: 'ลัคนา',
+  risingSignAscendantHow: 'ลัคนา คนอื่นมองคุณแบบไหน',
+  yourReading: 'คำทำนายดวงกำเนิด',
 }
 
 export const WESTERN_VIEW: Record<Lang, WesternViewWords> = { en: EN, th: TH }

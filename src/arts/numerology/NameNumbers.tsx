@@ -1,10 +1,10 @@
+import { PLAIN_NU_VIEW } from './plainView.ts'
 import { pick } from '../../i18n/lang.ts'
 import Fact from './Fact.tsx'
 import { isVowelAt, label, pythValue } from './numerology.ts'
 import type { numerologyChart } from './reading.ts'
 import type { NumerologyWords } from './words.ts'
 import type { PlainNumerologyView } from './plainView.ts'
-import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
 
 type NumerologyChart = ReturnType<typeof numerologyChart>
 
@@ -18,7 +18,7 @@ const GRID = [
 export default function NameNumbers({ c, f, w, pv }: { c: NumerologyChart; f: NonNullable<NumerologyChart['full']>; w: NumerologyWords; pv: PlainNumerologyView }) {
   return (
     <>
-      <h3>{pick(W).yourNameInNumbers}</h3>
+      <h3>{pick(PLAIN_NU_VIEW).yourNameInNumbers}</h3>
       <div className="nu-letters">
         {f.parts.map((p, pi) => (
           <div key={pi} className="nu-word">
@@ -31,13 +31,13 @@ export default function NameNumbers({ c, f, w, pv }: { c: NumerologyChart; f: No
               ))}
             </div>
             <span className="small muted">
-              {pv.allLetters} {p.all} → {label(p.allR)} · {pick(W).vowels} {p.vowels} → {label(p.vowelsR)} · {pick(W).consonants} {p.consonants} → {label(p.consonantsR)}
+              {pv.allLetters} {p.all} → {label(p.allR)} · {pick(PLAIN_NU_VIEW).vowels} {p.vowels} → {label(p.vowelsR)} · {pick(PLAIN_NU_VIEW).consonants} {p.consonants} → {label(p.consonantsR)}
             </span>
           </div>
         ))}
       </div>
       <p className="small muted">
-        {pick(W).shadedLettersAreCounted}
+        {pick(PLAIN_NU_VIEW).shadedLettersAreCounted}
       </p>
 
       <div className="nu-row">
@@ -57,7 +57,7 @@ export default function NameNumbers({ c, f, w, pv }: { c: NumerologyChart; f: No
         </div>
         <div className="nu-facts small">
           <Fact label={pv.lessons}>
-            {f.karmicLessons.length ? w.list(f.karmicLessons.map((n) => `${n} (${w.lessonBrief(n)})`)) : pick(W).noLessons}
+            {f.karmicLessons.length ? w.list(f.karmicLessons.map((n) => `${n} (${w.lessonBrief(n)})`)) : pick(PLAIN_NU_VIEW).noLessons}
           </Fact>
           <Fact label={pv.passion}>{w.list(f.hiddenPassion.map((n) => `${n} (${w.theme[n]})`))}</Fact>
           <Fact label={pv.subconscious}>{pv.subconsciousValue(f.subconscious)}</Fact>

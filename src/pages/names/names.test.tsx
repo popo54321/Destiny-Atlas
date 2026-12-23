@@ -69,7 +69,7 @@ describe('Lucky numbers', () => {
     await click(el('.names-ranked button'))
     expect((el('.names-field input') as HTMLInputElement).value).toBe('081 465 6545')
     expect(host.textContent).toContain('The only 8 is in the first digits, which belong to the network.')
-    expect(readJson<Record<string, unknown>>(KEYS.numberLists, {})[id]).toEqual({ phone: '0651654565\n081 465 6545' })
+    expect(readJson<Record<string, unknown>>(KEYS.numberLists, {})[id]).toEqual({ phone: '0651654565\n081 465 6545', updated: expect.any(String) })
   })
 
   it('never keeps a bank account number', async () => {

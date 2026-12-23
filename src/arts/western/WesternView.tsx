@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { KEYS, read, write } from '../../core/store/index.ts'
+import { KEYS, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { POINT_GLYPH, SIGN_GLYPH, type HouseSystem, type Sign } from '../../astro/ephemeris.ts'
 import { westernText } from './text.ts'
@@ -15,11 +15,11 @@ import { WESTERN_VIEW } from './plainView.ts'
 import { plainLed } from '../../systems/plainLed.ts'
 import { Head, Note } from '../../systems/PlainTerm.tsx'
 import { pad2 } from '../../core/time/index.ts'
+import { houseSystem } from './export.ts'
 import './western.css'
-import { WESTERN_VIEW_WORDS as W } from './viewWords.ts'
 
 export default function WesternView({ chart: base, name }: { chart: ChartResult; name?: string }) {
-  const [hs, setHs] = useState<HouseSystem>(() => (read(KEYS.westernHouses) as HouseSystem) || 'placidus')
+  const [hs, setHs] = useState(houseSystem)
   const chart = useMemo(() => westernFromChart(base, hs), [base, hs])
   const [lang] = useLang()
   const w = pickWords(WESTERN_WORDS, lang)
@@ -36,7 +36,7 @@ export default function WesternView({ chart: base, name }: { chart: ChartResult;
       : null
   return (
     <>
-      <ReadingView reading={shown} title={pickWords(W).yourReading} chartBelow />
+      <ReadingView reading={shown} title={pickWords(WESTERN_VIEW).yourReading} chartBelow />
       <ChartPart system="western">
         <section className="card western-chart">
           <div className="western-top">

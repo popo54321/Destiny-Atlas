@@ -258,7 +258,7 @@ export function getLensState(): LensState {
   return cache
 }
 
-const store = createStore(getLensState)
+const store = createStore(getLensState, KEYS.lens, () => { cache = null })
 // An art whose files couldn't be fetched is left out until they come (arts/loadParts.ts): a fresh copy
 // of the same choice makes every page read it again.
 onMissing(() => {

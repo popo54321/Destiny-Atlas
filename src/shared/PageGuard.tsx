@@ -7,14 +7,20 @@ import { PAGE_GUARD_WORDS as W } from './pageGuardWords.ts'
 
 /** The saved choices of how each page looks, by tab: one of them may be what it stumbles over. Never people or what they wrote. */
 const VIEW_KEYS: Record<string, readonly StorageKey[]> = {
-  home: [KEYS.today, KEYS.homeArt],
+  home: [KEYS.today, KEYS.homeArt, KEYS.birthWeekday],
   today: [KEYS.today],
-  read: [KEYS.group, KEYS.system, KEYS.groupOpen, KEYS.readingMode],
+  read: [KEYS.group, KEYS.system, KEYS.groupOpen, KEYS.readingMode, KEYS.vedicStyle, KEYS.westernHouses],
   year: [KEYS.yearAhead],
   match: [KEYS.match],
   gooddays: [KEYS.goodDaysArt],
-  calendar: [KEYS.calendarView, KEYS.calendarArt, KEYS.today],
+  calendar: [
+    KEYS.calendarView, KEYS.calendarArt, KEYS.today, KEYS.calendarSettings, KEYS.thaiCalendar, KEYS.westernCalendar, KEYS.ninestarCalendar, KEYS.sukuyoCalendar,
+    KEYS.burmeseCalendar, KEYS.tibetanCalendar, KEYS.javaBaliCalendar, KEYS.sajuCalendar, KEYS.numerologyCalendar, KEYS.flyingstarsCalendar, KEYS.ziweiCalendar,
+    KEYS.vedicCalendar, KEYS.vedicCalendarPlace,
+  ],
   export: [KEYS.calendarExport, KEYS.today],
+  chants: [KEYS.chantSize],
+  learn: [KEYS.learn],
 }
 
 interface Props {

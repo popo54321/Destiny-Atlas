@@ -1,6 +1,7 @@
 // The names of the days in Java and Bali, for the art, the month grid and Export (ROADMAP J61). Kept apart from
 // words.ts so the month grid, which everyone loads, doesn't bring the art's own words with it. The Thai spellings
 // are the app's own (docs/world-2026/arts/javabali/culture.md 2): โปน and เลกี mean or sound like something else.
+import { DAYS_EN, SHORT_DAYS_EN } from '../../i18n/dates.ts'
 import { marketOf, pairOf, weekOf } from '../../core/javabali/cycle.ts'
 import type { BaliMoon } from '../../core/javabali/moon.ts'
 import type { YMD } from '../../core/time/date.ts'
@@ -13,12 +14,12 @@ export const MARKET: Record<Lang, Record<Island, readonly string[]>> = {
   th: { java: ['ปาฮิง', 'ป็อน', 'วาเก', 'กลีวอน', 'เลอกี'], bali: ['ปาอิง', 'ป็อน', 'วาเก', 'กลีวอน', 'อูมานิส'] },
 }
 const WEEKDAY: Record<Lang, readonly string[]> = {
-  en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+  en: DAYS_EN,
   th: ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์'],
 }
 /** Over the columns of a calendar. */
 export const WEEKDAY_SHORT: Record<Lang, readonly string[]> = {
-  en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  en: SHORT_DAYS_EN,
   th: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'],
 }
 /** The 30 weeks by their Balinese names. The Javanese ones differ a little and aren't shown. */

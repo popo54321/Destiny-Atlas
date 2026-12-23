@@ -5,7 +5,7 @@ import MonthStep from '../../calendar/MonthStep.tsx'
 import Tech from '../../calendar/Tech.tsx'
 import { inTibetanRange, tibetanDate, tibetanDay, yearOn, type TibetanDay } from '../../core/tibetan/calendar.ts'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
-import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
+import { daysInMonth, isoOf, type YMD, weekdayOf } from '../../core/time/index.ts'
 import { todayIso } from '../../core/time/today.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { isUnfilled } from '../../people/people.ts'
@@ -57,7 +57,7 @@ export default function TibetanCalendar({ day: hook }: { day?: CalendarDayHook }
       return { date, iso: isoOf(date), tibetan: tibetanDay(date), pair: dayPair(date) }
     })
   }, [ym])
-  const first = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
+  const first = weekdayOf({ ...ym, day: 1 })
   const months = lang === 'th' ? MONTHS_TH : MONTHS_EN
   const now = todayIso()
   const sel = selected ? days[selected - 1] : undefined

@@ -158,13 +158,18 @@ export function houseOf(lon: number, cusps: number[]): number {
   return 1
 }
 
+/** Whole-sign house (1 to 12) of a sign counted from another, itself the first; signs 0 to 11. */
+export const houseFrom = (from: number, sign: number): number => ((sign - from + 12) % 12) + 1
+
 /** Moon phase angle (0 new, 180 full) and its name. */
-export function moonPhase(d: Date): { angle: number; name: string; illumination: number } {
+export function moonPhase(d: Date): { angle: number; name: PhaseName; illumination: number } {
   const angle = A.MoonPhase(d)
-  const names = ['New Moon', 'Waxing Crescent', 'First Quarter', 'Waxing Gibbous', 'Full Moon', 'Waning Gibbous', 'Last Quarter', 'Waning Crescent']
-  const name = names[Math.floor(norm(angle + 22.5) / 45) % 8]
-  return { angle, name, illumination: Math.round(((1 - Math.cos(angle * rad)) / 2) * 100) }
+  return { angle, ...phaseAt(angle) }
 }
+const PHASES = ['New Moon', 'Waxing Crescent', 'First Quarter', 'Waxing Gibbous', 'Full Moon', 'Waning Gibbous', 'Last Quarter', 'Waning Crescent'] as const
+export type PhaseName = (typeof PHASES)[number]
+/** The phase's name at an angle, and how much of the Moon is lit in percent. */
+export const phaseAt = (angle: number): { name: PhaseName; illumination: number } => ({ name: PHASES[Math.floor(norm(angle + 22.5) / 45) % 8], illumination: Math.round(((1 - Math.cos(angle * rad)) / 2) * 100) })
 
 export function sunTimes(d: Date, latitude: number, longitude: number): { rise: Date | null; set: Date | null } {
   const obs = new A.Observer(latitude, longitude, 0)

@@ -11,3 +11,12 @@ export function nowIn(timeZone: string, at: Date = new Date()): { date: YMD; iso
   const date = { year: get('year'), month: get('month'), day: get('day') }
   return { date, iso: isoOf(date), weekday: weekdayOf(date), minute: get('hour') * 60 + get('minute') }
 }
+
+/** One clock per time zone, because making one is slow. */
+const clocks = new Map<string, Intl.DateTimeFormat>()
+/** What the clock says in a time zone: "07:05". */
+export function fmtTime(ms: number, timeZone = 'UTC'): string {
+  let clock = clocks.get(timeZone)
+  if (!clock) clocks.set(timeZone, (clock = new Intl.DateTimeFormat('en-GB', { timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })))
+  return clock.format(new Date(ms))
+}

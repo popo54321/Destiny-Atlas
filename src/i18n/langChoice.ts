@@ -18,11 +18,13 @@ export function getLang(): Lang {
   return saved === 'th' || saved === 'en' ? saved : DEFAULT_LANG
 }
 
-const store = createStore(getLang)
+/** Tells the page itself, for the browser and screen readers. */
+const showLang = () => { if (globalThis.document) document.documentElement.lang = getLang() }
+const store = createStore(getLang, KEYS.lang, showLang)
 
 export function setLang(l: Lang): void {
   write(KEYS.lang, l) // if storage is blocked, the choice holds until reload
-  if (globalThis.document) document.documentElement.lang = l
+  showLang()
   store.notify()
 }
 

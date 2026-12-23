@@ -1,6 +1,7 @@
 // Everyday-English wording for the Western reading's plain mode: no astrology
 // terms beyond the star-sign names everyone knows.
-import type { Point, Sign } from '../../astro/ephemeris.ts'
+import type { PhaseName, Point, Sign } from '../../astro/ephemeris.ts'
+import type { AspectName, ElementW, Modality, SlowPoint } from './western.ts'
 
 type Key = Point | 'Ascendant' | 'Midheaven'
 
@@ -38,20 +39,20 @@ export const PLAIN_MOON_NEED: Record<Sign, string> = {
   Pisces: 'you need quiet, kindness and time to dream',
 }
 
-export const PLAIN_ELEMENT: Record<string, { high: string; low: string; streak: string }> = {
+export const PLAIN_ELEMENT: Record<ElementW, { high: string; low: string; streak: string }> = {
   Fire: { streak: 'get-up-and-go', high: 'You have plenty of get-up-and-go: enthusiasm, courage and the urge to act.', low: 'Natural spark is in shorter supply, so build confidence on purpose and let others light the fire sometimes.' },
   Earth: { streak: 'practical good sense', high: 'You are very down to earth: practical, grounded and focused on real results.', low: 'Practical things like routines, budgets and rest need deliberate attention.' },
   Air: { streak: 'ideas and conversation', high: 'You live a lot in your head: ideas, conversation and bringing people together.', low: 'Stepping back to see the big picture, and putting feelings into words, takes conscious effort.' },
   Water: { streak: 'deep feeling', high: 'You feel things deeply: intuition and empathy run strong in you.', low: 'Feelings can be hard to read, so make time to feel things rather than fix them.' },
 }
 
-export const PLAIN_MODE: Record<string, string> = {
+export const PLAIN_MODE: Record<Modality, string> = {
   Cardinal: 'You like to start things and take the lead.',
   Fixed: 'You stick with things, see them through and hold your ground.',
   Mutable: 'You adapt easily and change course when you need to.',
 }
 
-export const PLAIN_PHASE: Record<string, string> = {
+export const PLAIN_PHASE: Record<PhaseName, string> = {
   'New Moon': 'You were born at a new moon, linked with people who start things on instinct.',
   'Waxing Crescent': 'You were born as the moon was growing, linked with people who push past the old to build something new.',
   'First Quarter': 'You were born at a half moon, linked with builders who do well with challenges and decisions.',
@@ -63,7 +64,7 @@ export const PLAIN_PHASE: Record<string, string> = {
 }
 
 /** How two sides of a person get along, by the angle between them. */
-export const PLAIN_LINK: Record<string, string> = {
+export const PLAIN_LINK: Record<AspectName, string> = {
   Conjunction: 'act together as one strong force',
   Opposition: 'pull in opposite directions, so you balance them through awareness and other people',
   Trine: 'flow together easily, a natural talent you may take for granted',
@@ -73,7 +74,7 @@ export const PLAIN_LINK: Record<string, string> = {
 }
 
 /** The slow planets as passing seasons of life. */
-export const PLAIN_FORCE: Record<string, string> = {
+export const PLAIN_FORCE: Record<SlowPoint, string> = {
   Jupiter: 'A time of growth and luck',
   Saturn: 'A time of hard work and responsibility',
   Uranus: 'A wave of sudden change',

@@ -4,9 +4,12 @@
 // is นักษัตร and the planet ruling a house เจ้าของภพ. Sanskrit terms are written in Thai script
 // (ลัคนา, ทศา, โยค, โทษ, ดิถี); the Devanagari stays in the section headings.
 // Plain mode is everyday Thai and never names Rahu or Ketu. Years are พ.ศ.
+import { norm } from '../../astro/ephemeris.ts'
+import { SHORT_MONTHS_TH, MONTHS_TH } from '../../i18n/dates.ts'
 import { NAKSHATRA_TH, SIGN_TH } from 'suriyayatra'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
-import { SIGN_LORD, fmtDm, fmtTime, type Dignity, type Graha } from './vedic.ts'
+import { fmtTime } from '../../core/time/index.ts'
+import { SIGN_LORD, fmtDm, type Dignity, type Graha } from './vedic.ts'
 import {
   BODY_DETAIL_TH,
   CAREER_BRIEF_TH,
@@ -24,7 +27,6 @@ import {
   PLACEMENT_TONE_TH,
   SADE_SATI_TEXT_TH,
   SIGN_TEXT_TH,
-  SPECIAL_TH,
   TITHI_GROUP_TEXT_TH,
   TITHI_GROUP_TH,
   VARA_TEXT_TH,
@@ -47,22 +49,21 @@ import {
   SIGN_PLAIN_TH,
   TITHI_PLAIN_TH,
 } from './plainTexts.th.ts'
+import type { MahaPlanet } from './yogas.types.ts'
 import type { Weight } from './ashtakavarga.ts'
 import type { FromPoint, PatternSay, Strength, VedicWords } from './words.types.ts'
 
 const list = thaiList
-const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
-const MONTH_FULL = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
 const parts = (ms: number, timeZone: string) =>
   Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone, year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date(ms)).map((x) => [x.type, x.value]))
 /** "1 ส.ค. 2487": Thai month, พ.ศ. */
 const date = (ms: number, tz: string) => {
   const p = parts(ms, tz)
-  return `${Number(p.day)} ${MONTH_SHORT[Number(p.month) - 1]} ${thaiYear(Number(p.year))}`
+  return `${Number(p.day)} ${SHORT_MONTHS_TH[Number(p.month) - 1]} ${thaiYear(Number(p.year))}`
 }
 const monthYear = (ms: number, tz: string) => {
   const p = parts(ms, tz)
-  return `${MONTH_FULL[Number(p.month) - 1]} ${thaiYear(Number(p.year))}`
+  return `${MONTHS_TH[Number(p.month) - 1]} ${thaiYear(Number(p.year))}`
 }
 
 const GRAHA_TH: Record<Graha, string> = { Sun: 'อาทิตย์', Moon: 'จันทร์', Mars: 'อังคาร', Mercury: 'พุธ', Jupiter: 'พฤหัสบดี', Venus: 'ศุกร์', Saturn: 'เสาร์', Rahu: 'ราหู', Ketu: 'เกตุ' }
@@ -72,7 +73,6 @@ const grahas = (ps: Graha[]) => list(ps.map(graha))
 /** The library's names, but for Gemini: it writes มิถุน, and the app writes เมถุน everywhere. */
 export const sign = (s: number) => `ราศี${s === 2 ? 'เมถุน' : SIGN_TH[s]}`
 const nak = (n: number) => `นักษัตร${NAKSHATRA_TH[n]}`
-const norm = (x: number) => ((x % 360) + 360) % 360
 const pos = (lon: number) => `${fmtDm(norm(lon) % 30)} ${sign(Math.floor(norm(lon) / 30))}`
 const houseName = (h: number) => `ภพที่ ${h} (${HOUSE_TEXT_TH[h - 1].sa})`
 const dig = (d: Dignity) => DIGNITY_TH[d]
@@ -99,19 +99,12 @@ const BORDER_NAME = { rising: 'ลัคนา', star: 'นักษัตรข
 const SADE_PART: Record<number, string> = { 12: 'ช่วงต้น', 1: 'ช่วงกลาง', 2: 'ช่วงท้าย' }
 
 export const TH: VedicWords = {
-  list,
   cap: (x) => x,
   date,
-  monthYear,
   graha,
   signName: sign,
-  rashi: sign,
-  signEn: sign,
   nak,
-  pos,
-  houseName,
   nakBrief: (n) => firstChunks(NAK_TEXT_TH[n].text, 2),
-  themeBrief: (h) => firstChunks(HOUSE_TEXT_TH[h - 1].themes, 1),
   weekday: (d) => WEEKDAY_TH[d],
   vara: (d) => VARA_TH[d],
   tithiName: tithiNameTh,
@@ -119,38 +112,18 @@ export const TH: VedicWords = {
   karanaName: (k) => KARANA_NAME_TH[k] ?? k,
   flag: { retro: 'เป็นพักร์ (วักรี เดินถอยหลัง)', combust: 'เป็นอัสตังคต (อยู่ใกล้ดวงอาทิตย์จนมองไม่เห็น)', vargottama: 'เป็นวรโคตมะ (อยู่ราศีเดียวกันในนวางศ์ จึงมีกำลังขึ้น)' },
 
-  signText: SIGN_TEXT_TH,
-  nakText: NAK_TEXT_TH,
-  gana: GANA_TH,
-  grahaText: GRAHA_TEXT_TH,
-  houseText: HOUSE_TEXT_TH,
-  placementTone: PLACEMENT_TONE_TH,
-  partnerStyle: PARTNER_STYLE_TH,
-  dignity: DIGNITY_TH,
-  tithiGroup: TITHI_GROUP_TH,
-  tithiGroupText: TITHI_GROUP_TEXT_TH,
   varaText: VARA_TEXT_TH,
   yogaGloss: YOGA_GLOSS_TH,
   karanaGloss: KARANA_GLOSS_TH,
-  sadeSatiText: SADE_SATI_TEXT_TH,
-  special: SPECIAL_TH,
-  career: CAREER_TH,
-  careerBrief: (p) => CAREER_BRIEF_TH[p],
-  bodyDetail: BODY_DETAIL_TH,
 
   signPlain: SIGN_PLAIN_TH,
-  nakPlain: NAK_PLAIN_TH,
   planetPlain: PLANET_PLAIN_TH,
   areaPlain: AREA_PLAIN_TH,
   areaShort: AREA_SHORT_TH,
-  bodyPlain: BODY_PLAIN_TH,
-  mahapurushaPlain: MAHAPURUSHA_PLAIN_TH,
   doshaPlain: DOSHA_PLAIN_TH,
   careerFields: CAREER_FIELDS_TH,
   tithiPlain: TITHI_PLAIN_TH,
   karanaPlain: KARANA_PLAIN_TH,
-  colourChoice: (p) => GRAHA_TEXT_TH[p].colour.replace(' และ', ' หรือ'),
-  heartJoin: (s) => SIGN_PLAIN_TH[s].heartShort.replace(' ', 'และ'),
 
   lordSentence: (o) => `เจ้าของภพนี้คือ${graha(o.lord)} ${PLACEMENT_TONE_TH[o.house - 1]} ${graha(o.lord)}${dig(o.dignity)}${o.flags.length ? ` และ${list(o.flags)}` : ''}`,
   periodMeaning: (o) => {
@@ -453,7 +426,7 @@ export const TH: VedicWords = {
       meaning: (id) => {
         if (id === 'gajakesari') return 'ชื่อเสียงดีที่ช่วยคุ้มครองคุณ'
         if (id === 'budhaditya') return 'ความคิดที่เฉียบแหลม'
-        if (id.startsWith('mahapurusha-')) return MAHAPURUSHA_PLAIN_TH[id.slice(12) as Graha] ?? 'พรสวรรค์ที่โดดเด่น'
+        if (id.startsWith('mahapurusha-')) return MAHAPURUSHA_PLAIN_TH[id.slice(12) as MahaPlanet]
         if (id.startsWith('raja-')) return 'ตำแหน่งที่สูงขึ้น'
         if (id.startsWith('dhana-')) return 'การสร้างฐานะ'
         if (id.startsWith('neecha-')) return 'การทำจุดอ่อนให้เป็นจุดแข็ง'
@@ -570,8 +543,6 @@ export const TH: VedicWords = {
     },
     yogakaraka: {
       line: (formedBy, note) => `โยคการกะของคุณ (ดาวที่ช่วยลัคนานี้มากที่สุด) คือ${formedBy} ${note}`,
-      name: 'โยคการกะ',
-      gloss: 'ดาวดวงเดียวที่เป็นเจ้าของทั้งภพเกณฑ์และภพตรีโกณ ถือเป็นดาวที่ดีที่สุดสำหรับลัคนานี้',
       formedBy: (p, hs) => `${graha(p)} เจ้าของภพที่ ${nums(hs)}`,
       reduced: (ns) => `ผลลดลงเพราะ${list(ns)}`,
       good: (p, h) => `${graha(p)}อยู่ในตำแหน่งดีในภพที่ ${h} จึงให้ผลเต็มที่ โดยเฉพาะในทศาของตัวเอง`,

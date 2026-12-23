@@ -1,6 +1,7 @@
 // Yogas (planetary combinations), doshas and Sade Sati, by the Parashari rules
 // most Indian astrologers use today. A yoga is listed only when its conditions
 // are fully met; doshas are always reported with their status.
+import { bisect } from '../../astro/bisect.ts'
 import {
   EXALT,
   SEVEN,
@@ -282,7 +283,6 @@ export function kaalSarp(c: VedicChart, w: VedicWords = EN): KaalSarp {
       ...base,
       status: 'present',
       type,
-      direction: ahead.length === 7 ? 'rahu-first' : 'ketu-first',
       detail: K.present({ rahuFirst: ahead.length === 7, type }),
       cancellations: [],
     }
@@ -302,14 +302,7 @@ function saturnIngresses(from: number, to: number): { at: number; sign: number }
   for (let t = from + step; t <= to + step; t += step) {
     const s = sign(t)
     if (s !== prev) {
-      let lo = t - step
-      let hi = t
-      while (hi - lo > 3600000) {
-        const mid = (lo + hi) / 2
-        if (sign(mid) === prev) lo = mid
-        else hi = mid
-      }
-      out.push({ at: hi, sign: s })
+      out.push({ at: bisect(t - step, t, sign, 3_600_000), sign: s })
       prev = s
     }
   }

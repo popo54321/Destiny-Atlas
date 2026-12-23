@@ -1,7 +1,7 @@
 // How rare each special pattern (yoga) is, and which years of life it belongs to
 // (docs/world-2026/core/vedic.md, 5.7). Most people have several, so the reading leads with the
 // clear ones that few people share and leaves the softened ones to the details.
-import type { VedicChart, Graha } from './vedic.ts'
+import { YEAR_MS, type Graha, type VedicChart } from './vedic.ts'
 import type { Yoga } from './yogas.types.ts'
 
 /**
@@ -45,12 +45,11 @@ export interface Chapter {
   end: number
   when: 'past' | 'now' | 'ahead'
 }
-const YEAR = 365.25 * 86_400_000
 
 /** The long chapters of a pattern's planets, from birth to 80. */
 export function chaptersOf(c: VedicChart, planets: Graha[], at: number): Chapter[] {
   return c.dasha.mahas
-    .filter((m) => planets.includes(m.lord) && m.end > c.utcMillis && m.start < c.utcMillis + 80 * YEAR)
+    .filter((m) => planets.includes(m.lord) && m.end > c.utcMillis && m.start < c.utcMillis + 80 * YEAR_MS)
     .map((m) => ({ lord: m.lord, start: Math.max(m.start, c.utcMillis), end: m.end, when: m.end <= at ? ('past' as const) : m.start > at ? ('ahead' as const) : ('now' as const) }))
 }
 /** The chapter worth naming: the one running, else the next, else the last. */

@@ -1,16 +1,16 @@
 // ดาวเสวยอายุ and ดาวแทรก for one person (ROADMAP J78): the planet that rules this stretch of life, the
 // one that runs a shorter stretch inside it, and what each stands for in the person's own ทักษา.
 // The แทรก planet's place sets the tone (docs/world-2026/core/thai.md, part 6 rule 7).
-import type { TaksaPlace } from 'suriyayatra'
+import { taksaPlace, type TaksaPlace } from 'suriyayatra'
 import { isoOf, type YMD } from '../../core/time/index.ts'
 import type { DayPlanet, ThaiChart } from './thai.ts'
+import { placeFeel } from './thaiDays.ts'
 
 /** Easy for ศรี เดช มนตรี, hard for กาลกิณี, ordinary for the other four. The Year ahead months use the same rule. */
 export type ChapterTone = 'good' | 'mixed' | 'hard'
-const HELPS = ['ศรี', 'เดช', 'มนตรี']
-export const periodTone = (place: TaksaPlace): ChapterTone => (place === 'กาลกิณี' ? 'hard' : HELPS.includes(place) ? 'good' : 'mixed')
+export const periodTone = (place: TaksaPlace): ChapterTone => ({ good: 'good', bad: 'hard', neutral: 'mixed' } as const)[placeFeel(place)]
 /** Where a planet stands in the ทักษา of the person's birth. */
-export const placeOf = (c: Pick<ThaiChart, 'taksa'>, planet: DayPlanet) => (Object.keys(c.taksa) as TaksaPlace[]).find((k) => c.taksa[k] === planet)!
+export const placeOf = (c: Pick<ThaiChart, 'weekday'>, planet: DayPlanet): TaksaPlace => taksaPlace(c.weekday.planet, planet)
 
 /** กำลังดาว: how many years each planet rules, and how many times people say its chant. */
 export const STRENGTH: Record<DayPlanet, number> = { 1: 6, 2: 15, 3: 8, 4: 17, 5: 19, 6: 21, 7: 10, 8: 12 }
