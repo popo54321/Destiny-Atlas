@@ -22,20 +22,23 @@ import { PLAIN_CHART } from '../bazi/plainChart.ts'
 import './saju.css'
 import { SAJU_VIEW_WORDS as W } from './viewWords.ts'
 import { AskPart } from '../../shared/askai/AskPart.tsx'
+import { termLang } from '../../i18n/termLang.ts'
 
 const EL_CLASS: Record<Element, string> = { Wood: 'wood', Fire: 'fire', Earth: 'earth', Metal: 'metal', Water: 'water' }
 
 /** A grey note after the plain words: the Korean term. */
 function Term({ children }: { children: React.ReactNode }) {
-  return <span className="small muted term-note">{children}</span>
+  const [lang] = useLang()
+  return <span className="small muted term-note" lang={termLang(children, lang, 'ko')}>{children}</span>
 }
 
 /** A row heading: plain words, with the Korean term under them. */
 function Head({ row }: { row: [string, string] }) {
+  const [lang] = useLang()
   return (
     <th>
       {row[0]}
-      <span className="saju-term">{row[1]}</span>
+      <span className="saju-term" lang={termLang(row[1], lang, 'ko')}>{row[1]}</span>
     </th>
   )
 }
@@ -72,7 +75,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         <table className="saju-table">
           <thead>
             <tr>
-              <th />
+              <td />
               {cols.map((p) => (
                 <th key={p.key}>
                   {w.pillarName[p.key]}

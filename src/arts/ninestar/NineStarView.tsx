@@ -17,7 +17,9 @@ import TripPlanner, { TRIP_ID } from './trip/TripPlanner.tsx'
 import { TRIP_WORDS } from './trip/words.ts'
 import { shortDate } from '../../i18n/dates.ts'
 import { NINESTAR_VIEW_WORDS as W } from './viewWords.ts'
+import { goTo } from '../../core/ui/goTo.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { termLang } from '../../i18n/termLang.ts'
 
 export default function NineStarView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const chart = useMemo(() => nineStarChart(base), [base])
@@ -36,7 +38,7 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
       <p data-no-ask>
         <a href={`#${TRIP_ID}`} onClick={(e) => {
           e.preventDefault()
-          document.getElementById(TRIP_ID)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+          goTo(TRIP_ID)
         }}>
           🧳 {pick(TRIP_WORDS, lang).jump}
         </a>
@@ -106,7 +108,8 @@ function Fact({ label, children }: { label: [string, string]; children: ReactNod
 }
 
 function Term({ children }: { children: ReactNode }) {
-  return <span className="ns-term">{children}</span>
+  const [lang] = useLang()
+  return <span className="ns-term" lang={termLang(children, lang, 'ja')}>{children}</span>
 }
 
 /** What lands on your own star on a board, and when it lifts. */
@@ -164,7 +167,7 @@ export function NineYearStrip({ chart, solarYear }: { chart: NineStarChart; sola
           <li key={y.solarYear} className={`ns-year ${y.kind}${y.now ? ' now' : ''}`} title={`${w.periodPlain[y.palace].short} · ${PALACE_JA[y.palace]} ${CYCLE_JA[y.palace]}`}>
             <span className="ns-year-n">{yearIn(y.solarYear, lang)}</span>
             <b>{v.kind[y.kind]}</b>
-            <span className="ns-sr">{v.step(i + 1)}</span>
+            <span className="said-only">{v.step(i + 1)}</span>
           </li>
         ))}
       </ol>

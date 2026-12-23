@@ -58,7 +58,7 @@ function Panel({ card, people = [], titled, name }: Props) {
           <p className="small muted">{w.noNames}</p>
         </fieldset>
       )}
-      <PictureBox make={make} name={`${name}.png`} />
+      <PictureBox make={make} name={`${name}.png`} alt={`${w.alt}: ${shown.title}`} />
     </>
   )
 }

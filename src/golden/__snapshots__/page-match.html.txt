@@ -15,7 +15,7 @@
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>⟦miQ8JAU⟧
 </h3>
 <p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>⟦YImP_OM⟧
-<div class="mt-bars" aria-label="Score in each art">⟦9K_7nyR⟧
+<div class="mt-bars" role="group" aria-label="Score in each art">⟦CeOlDfz⟧
 <div class="mt-bar-row" data-ask-as="line">⟦uBaV8Py⟧
 <span class="small">Bazi</span>⟦0TT_V3I⟧
 <span class="mt-bar">
@@ -226,7 +226,7 @@
 </ul>
 </div>
 <div class="card mt-art mt-good" data-ask="true">⟦IHe8Wqk⟧
-<h3>Bazi<!-- --> <span class="muted">合婚</span> <span class="mt-tone good">Good</span>⟦Q1f_UUp⟧
+<h3>Bazi<!-- --> <span class="muted" lang="zh">合婚</span> <span class="mt-tone good">Good</span>⟦OtdkB8C⟧
 <span class="mt-score small muted"> <!-- -->62 of 100</span>⟦ZWp-JJi⟧
 </h3>
 <p class="mt-headline">
@@ -236,22 +236,22 @@
 <h4 class="mt-sub">What goes well</h4>⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>⟦exeUKfc⟧
+<span class="mt-mark" role="img" aria-label="helps" data-ask-say="helps:">+</span>⟦UHebJiP⟧
 <span class="small">You are naturally drawn to each other: your core elements fit together.<span class="muted mt-term">day masters 辛 + 丙: 天干五合, making Water</span>⟦N3cOLhj⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">year branches 戌 + 卯: 六合</span>⟦rDcJORA⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>⟦fG81X1Z⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>⟦uT4Q04M⟧
 </span>
 </li>
@@ -265,12 +265,12 @@
 <p class="small mt-rub-title">Feeling crowded or drained</p>⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>⟦6sBQzNQ⟧
+<span class="mt-mark" role="img" aria-label="strains" data-ask-say="strains:">−</span>⟦eOvrKgd⟧
 <span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>⟦orNYVkk⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>⟦GqgmEUE⟧
 </span>
 </li>
@@ -430,12 +430,12 @@
 <h4 class="mt-sub">Good to know</h4>⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>⟦Qz7NQmQ⟧
+<span class="mt-mark" role="img" aria-label="note" data-ask-say="note:">·</span>⟦Tvr0MXY⟧
 <span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>⟦9463xOw⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">You may have noticed each other quickly.<span class="muted mt-term">One’s birth day or year is the other’s Peach Blossom (桃花).</span>⟦nsPvOAu⟧
 </span>
 </li>
@@ -461,7 +461,7 @@
 </div>
 </div>
 <div class="card mt-art mt-mixed" data-ask="true">⟦4wU-0r8⟧
-<h3>Zi Wei<!-- --> <span class="muted">合盤</span> <span class="mt-tone mixed">Mixed</span>⟦wsrQkqf⟧
+<h3>Zi Wei<!-- --> <span class="muted" lang="zh">合盤</span> <span class="mt-tone mixed">Mixed</span>⟦FToRFWI⟧
 <span class="mt-score small muted"> <!-- -->57 of 100</span>⟦idANJse⟧
 </h3>
 <p class="mt-headline">
@@ -471,17 +471,17 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>⟦CwLrcJl⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>⟦dc4zEVp⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>⟦mvKSWM_⟧
 </span>
 </li>
@@ -495,12 +495,12 @@
 <p class="small mt-rub-title">A source of worry</p>⟦82VYUw1⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>⟦ZVYLtbL⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>⟦QjHD2np⟧
 </span>
 </li>
@@ -551,7 +551,7 @@
 </div>
 </div>
 ⟦IHe8Wqk⟧
-<h3>Feng shui<!-- --> <span class="muted">八宅</span> <span class="mt-tone good">Good</span>⟦LHoNjj5⟧
+<h3>Feng shui<!-- --> <span class="muted" lang="zh">八宅</span> <span class="mt-tone good">Good</span>⟦pOKqbNw⟧
 <span class="mt-score small muted"> <!-- -->74 of 100</span>⟦ZJZnohS⟧
 </h3>
 <p class="mt-headline">
@@ -561,12 +561,12 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.<span class="muted mt-term">Gua 6 + 2: 延年 Long Life, 八宅</span>⟦EZaW3ev⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">The same directions suit you both, so a shared home or desk is easy to set up.<span class="muted mt-term">both West group, 西四命</span>⟦FmeCgt5⟧
 </span>
 </li>
@@ -582,7 +582,7 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</span>⟦MgEmcnl⟧
 </li>
 </ul>
@@ -602,7 +602,7 @@
 </div>
 </div>
 ⟦4wU-0r8⟧
-<h3>Nine Star Ki<!-- --> <span class="muted">相性</span> <span class="mt-tone mixed">Mixed</span>⟦YUiL0e4⟧
+<h3>Nine Star Ki<!-- --> <span class="muted" lang="zh">相性</span> <span class="mt-tone mixed">Mixed</span>⟦l4oldUS⟧
 <span class="mt-score small muted"> <!-- -->47 of 100</span>⟦_MwUHgg⟧
 </h3>
 <p class="mt-headline">
@@ -612,7 +612,7 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>⟦EM9mcWV⟧
 </span>
 </li>
@@ -626,7 +626,7 @@
 <p class="small mt-rub-title">Pressure and control</p>⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>⟦WwI0n56⟧
 </span>
 </li>
@@ -670,7 +670,7 @@
 </div>
 </div>
 ⟦IHe8Wqk⟧
-<h3>Korean<!-- --> <span class="muted">궁합</span> <span class="mt-tone good">Good</span>⟦vXNfqyo⟧
+<h3>Korean<!-- --> <span class="muted" lang="ko">궁합</span> <span class="mt-tone good">Good</span>⟦2AZqG-v⟧
 <span class="mt-score small muted"> <!-- -->64 of 100</span>⟦OG2snaA⟧
 </h3>
 <p class="mt-headline">
@@ -680,12 +680,12 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Deep down you are naturally close: your core elements fit together.<span class="muted mt-term">속궁합 (inner match): day stems 신(辛) + 병(丙), 천간합 (天干合)</span>⟦4IQYQbt⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">겉궁합 (outer match): 술(戌) 개띠 + 묘(卯) 토끼띠, 육합(六合)</span>⟦2kutD6E⟧
 </span>
 </li>
@@ -699,12 +699,12 @@
 ⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>⟦X52vXg1⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>⟦rWP2ER4⟧
 </span>
 </li>
@@ -718,22 +718,22 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">With other people around you, your birth years carry the same element, Fire: you are alike here.<span class="muted mt-term">겉궁합 (outer match), 납음 of the year pillars</span>⟦Zrq4YP5⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">When it is just the two of you, your birth days carry the same element, Earth: you are alike here.<span class="muted mt-term">속궁합 (inner match), 납음 of the day pillars</span>⟦ZF_4_ni⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>⟦UyH5uK8⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>⟦ljUiXd6⟧
 </span>
 </li>
@@ -759,7 +759,7 @@
 </div>
 </div>
 ⟦IHe8Wqk⟧
-<h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>⟦55jLQYn⟧
+<h3>Thai<!-- --> <span class="muted" lang="th">ดวงคู่</span> <span class="mt-tone good">Good</span>⟦Ikx19fR⟧
 <span class="mt-score small muted"> <!-- -->83 of 100</span>⟦v_-tGX7⟧
 </h3>
 <p class="mt-headline">
@@ -769,22 +769,22 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Your birth days make a friendly pair: you help each other.<span class="muted mt-term">คู่มิตร: Friday ศุกร์, Tuesday อังคาร</span>⟦MdYIaqP⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>⟦WTXkFuD⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>⟦iXcEvY2⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>⟦IIVA-ap⟧
 </span>
 </li>
@@ -825,7 +825,7 @@
 </div>
 </div>
 ⟦4wU-0r8⟧
-<h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>⟦Ui1YMtl⟧
+<h3>Indian<!-- --> <span class="muted" lang="sa">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>⟦Wa76oPm⟧
 <span class="mt-score small muted"> <!-- -->53 of 100</span>⟦JuPtUSX⟧
 </h3>
 <p class="mt-headline">
@@ -836,17 +836,17 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Physical and instinctive match: good (3 of 4).<span class="muted mt-term">Yoni 3/4: Serpent + Elephant</span>⟦WaUppOU⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Temperament: good (6 of 6).<span class="muted mt-term">Gana 6/6: Manushya + Deva</span>⟦AbIrJwt⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Family life and money together: good (7 of 7).<span class="muted mt-term">Bhakoot 7/7: Moon signs 3/11 apart</span>⟦_B1LSTR⟧
 </span>
 </li>
@@ -860,12 +860,12 @@
 <p class="small mt-rub-title">Health and children</p>⟦kIFEceu⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.<span class="muted mt-term">Nadi dosha</span>⟦xXkeJDt⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>⟦ssp3bNM⟧
 </span>
 </li>
@@ -878,7 +878,7 @@
 ⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>⟦WR1c9i4⟧
 </span>
 </li>
@@ -891,7 +891,7 @@
 <p class="small mt-rub-title">How you talk to each other</p>⟦GHErzfa⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>⟦DgpODI7⟧
 </span>
 </li>
@@ -905,22 +905,22 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>⟦sf-_Hxn⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>⟦sZhCKWe⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>⟦m3qjLmH⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.<span class="muted mt-term">Mangal dosha</span>⟦2Xz-9Yx⟧
 </span>
 </li>
@@ -959,47 +959,47 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>⟦Dv1T1D_⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>⟦rPev2Vl⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>⟦Alb1-61⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>⟦dY_exac⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>⟦JK3sC4_⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>⟦lVghAHo⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>⟦nfcPaV-⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>⟦hFRvS5_⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Your emotional needs suit each other.<span class="muted mt-term">Moon signs: Air and Fire</span>⟦uRbe8_O⟧
 </span>
 </li>
@@ -1012,7 +1012,7 @@
 <div class="mt-rub">
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 <span class="small">9 smaller links between your charts, mostly tense.<span class="muted mt-term">minor aspects</span>⟦SUFWg3b⟧
 </span>
 </li>
@@ -1023,12 +1023,12 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>⟦GHz_v29⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>⟦xrvvecp⟧
 </span>
 </li>
@@ -1068,12 +1068,12 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Your paths in life: a natural fit.<span class="muted mt-term">Life Path 15/6 + 21/3, 3-6-9 family</span>⟦AsHsA0c⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 <span class="small">Your birthdays: a natural fit.<span class="muted mt-term">Birthday number 15/6 + 3, 3-6-9 family</span>⟦yNsniLm⟧
 </span>
 </li>
@@ -1089,11 +1089,11 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>⟦PbD6rCZ⟧
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 <span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>⟦aM9fU5N⟧
 </span>
 </li>
@@ -1151,7 +1151,7 @@
 ⟦miQ8JAU⟧
 </h3>
 ⟦YImP_OM⟧
-⟦9K_7nyR⟧
+⟦CeOlDfz⟧
 ⟦uBaV8Py⟧
 ⟦0TT_V3I⟧
 <span class="mt-bar">
@@ -1362,7 +1362,7 @@
 </ul>
 </div>
 ⟦IHe8Wqk⟧
-⟦Q1f_UUp⟧
+⟦OtdkB8C⟧
 ⟦ZWp-JJi⟧
 </h3>
 <p class="mt-headline">
@@ -1372,22 +1372,22 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦N3cOLhj⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦rDcJORA⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦fG81X1Z⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦uT4Q04M⟧
 </span>
 </li>
@@ -1401,12 +1401,12 @@
 ⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦orNYVkk⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦GqgmEUE⟧
 </span>
 </li>
@@ -1566,12 +1566,12 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦9463xOw⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦nsPvOAu⟧
 </span>
 </li>
@@ -1597,7 +1597,7 @@
 </div>
 </div>
 ⟦4wU-0r8⟧
-⟦wsrQkqf⟧
+⟦FToRFWI⟧
 ⟦idANJse⟧
 </h3>
 <p class="mt-headline">
@@ -1607,17 +1607,17 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦CwLrcJl⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦dc4zEVp⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦mvKSWM_⟧
 </span>
 </li>
@@ -1631,12 +1631,12 @@
 ⟦82VYUw1⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦ZVYLtbL⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦QjHD2np⟧
 </span>
 </li>
@@ -1687,7 +1687,7 @@
 </div>
 </div>
 ⟦IHe8Wqk⟧
-⟦LHoNjj5⟧
+⟦pOKqbNw⟧
 ⟦ZJZnohS⟧
 </h3>
 <p class="mt-headline">
@@ -1697,12 +1697,12 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦EZaW3ev⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦FmeCgt5⟧
 </span>
 </li>
@@ -1718,7 +1718,7 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦MgEmcnl⟧
 </li>
 </ul>
@@ -1738,7 +1738,7 @@
 </div>
 </div>
 ⟦4wU-0r8⟧
-⟦YUiL0e4⟧
+⟦l4oldUS⟧
 ⟦_MwUHgg⟧
 </h3>
 <p class="mt-headline">
@@ -1748,7 +1748,7 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦EM9mcWV⟧
 </span>
 </li>
@@ -1762,7 +1762,7 @@
 ⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦WwI0n56⟧
 </span>
 </li>
@@ -1806,7 +1806,7 @@
 </div>
 </div>
 ⟦IHe8Wqk⟧
-⟦vXNfqyo⟧
+⟦2AZqG-v⟧
 ⟦OG2snaA⟧
 </h3>
 <p class="mt-headline">
@@ -1816,12 +1816,12 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦4IQYQbt⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦2kutD6E⟧
 </span>
 </li>
@@ -1835,12 +1835,12 @@
 ⟦DMyWvIN⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦X52vXg1⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦rWP2ER4⟧
 </span>
 </li>
@@ -1854,22 +1854,22 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦Zrq4YP5⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦ZF_4_ni⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦UyH5uK8⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦ljUiXd6⟧
 </span>
 </li>
@@ -1895,7 +1895,7 @@
 </div>
 </div>
 ⟦IHe8Wqk⟧
-⟦55jLQYn⟧
+⟦Ikx19fR⟧
 ⟦v_-tGX7⟧
 </h3>
 <p class="mt-headline">
@@ -1905,22 +1905,22 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦MdYIaqP⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦WTXkFuD⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦iXcEvY2⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦IIVA-ap⟧
 </span>
 </li>
@@ -1961,7 +1961,7 @@
 </div>
 </div>
 ⟦4wU-0r8⟧
-⟦Ui1YMtl⟧
+⟦Wa76oPm⟧
 ⟦JuPtUSX⟧
 </h3>
 <p class="mt-headline">
@@ -1972,17 +1972,17 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦WaUppOU⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦AbIrJwt⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦_B1LSTR⟧
 </span>
 </li>
@@ -1996,12 +1996,12 @@
 ⟦kIFEceu⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦xXkeJDt⟧
 </span>
 </li>
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦ssp3bNM⟧
 </span>
 </li>
@@ -2014,7 +2014,7 @@
 ⟦7fRmdpD⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦WR1c9i4⟧
 </span>
 </li>
@@ -2027,7 +2027,7 @@
 ⟦GHErzfa⟧
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦DgpODI7⟧
 </span>
 </li>
@@ -2041,22 +2041,22 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦sf-_Hxn⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦sZhCKWe⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦m3qjLmH⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦2Xz-9Yx⟧
 </span>
 </li>
@@ -2095,47 +2095,47 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦Dv1T1D_⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦rPev2Vl⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦Alb1-61⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦dY_exac⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦JK3sC4_⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦lVghAHo⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦nfcPaV-⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦hFRvS5_⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦uRbe8_O⟧
 </span>
 </li>
@@ -2148,7 +2148,7 @@
 <div class="mt-rub">
 <ul class="mt-points">
 <li class="hard">
-⟦6sBQzNQ⟧
+⟦eOvrKgd⟧
 ⟦SUFWg3b⟧
 </span>
 </li>
@@ -2159,12 +2159,12 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦GHz_v29⟧
 </span>
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦xrvvecp⟧
 </span>
 </li>
@@ -2204,12 +2204,12 @@
 ⟦3cjA4CC⟧
 <ul class="mt-points">
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦AsHsA0c⟧
 </span>
 </li>
 <li class="good">
-⟦exeUKfc⟧
+⟦UHebJiP⟧
 ⟦yNsniLm⟧
 </span>
 </li>
@@ -2225,11 +2225,11 @@
 ⟦FkF-dOA⟧
 <ul class="mt-points">
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦PbD6rCZ⟧
 </li>
 <li class="note">
-⟦Qz7NQmQ⟧
+⟦Tvr0MXY⟧
 ⟦aM9fU5N⟧
 </span>
 </li>

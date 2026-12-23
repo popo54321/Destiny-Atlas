@@ -5,6 +5,7 @@
 import { useEffect, useState } from 'react'
 import { pick, useLang } from '../i18n/lang.ts'
 import { APP_WORDS } from '../app/words.ts'
+import { scrollWay } from '../core/ui/goTo.ts'
 import { farDown } from './farDown.ts'
 
 /** How long the page is still before the button leaves the text alone. */
@@ -38,10 +39,7 @@ export default function BackToTop() {
       className="to-top"
       aria-label={label}
       title={label}
-      onClick={() => {
-        const smooth = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-        window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' })
-      }}
+      onClick={() => window.scrollTo({ top: 0, behavior: scrollWay() })}
     >
       <span aria-hidden="true">↑</span>
     </button>

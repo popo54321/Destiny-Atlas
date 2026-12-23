@@ -82,7 +82,7 @@ describe('Readings, answer first', () => {
     const links = [...box.querySelectorAll<HTMLButtonElement>('.read-jump button')]
     expect(links.map((b) => b.textContent)).toEqual(['Chinese', 'Japanese', 'Korean', 'Thai', 'Indian', 'Western', 'More about you'])
     act(() => links[4].click())
-    expect(document.activeElement).toBe(box.querySelector('#group-indian'))
+    expect(document.activeElement).toBe(box.querySelector('#group-indian h2'))
     expect(box.querySelector('#together-chinese')!.nextElementSibling!.className).toContain('read-elements')
     expect(box.querySelectorAll('.read-elements')).toHaveLength(1)
   })

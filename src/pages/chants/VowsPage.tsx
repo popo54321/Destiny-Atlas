@@ -1,7 +1,7 @@
 // A private list of vows (บนไว้ / แก้บน, ROADMAP J35) for the person chosen in the header. Kept in
 // this browser (src/people/vows.ts) and in the people file. The words stay calm: a late vow is
 // still welcome, and nothing here says bad luck follows.
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { todayIso } from '../../core/time/index.ts'
 import { useWords } from '../../core/text/t.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
@@ -21,6 +21,7 @@ import { Lines, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { clearVowAsk, openChant, peekVowAsk } from './handoff.ts'
 import { dueLine } from './vowText.ts'
 import { VOW_WORDS } from './words.ts'
+import { focusOn } from '../../core/ui/goTo.ts'
 import DateField from '../../core/ui/DateField.tsx'
 import './chants.css'
 
@@ -42,6 +43,10 @@ function VowEditor({ id, start, title, onSave, onClose }: { id: string; start: V
     then()
   }
   const [short, setShort] = useState(false)
+  const heading = useRef<HTMLHeadingElement>(null)
+  const first = useRef<HTMLInputElement>(null)
+  // The button that opened the form is gone: a screen reader carries on from here.
+  useEffect(() => focusOn(heading.current!), [])
   const set = (k: keyof VowForm) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
   return (
     <form
@@ -49,13 +54,16 @@ function VowEditor({ id, start, title, onSave, onClose }: { id: string; start: V
       onSubmit={(e) => {
         e.preventDefault()
         if (f.to.trim() || f.promised.trim()) close(() => onSave(f))
-        else setShort(true)
+        else {
+          setShort(true)
+          first.current?.focus()
+        }
       }}
     >
-      <h3>{title}</h3>
+      <h3 ref={heading}>{title}</h3>
       <label>
         {w.to}
-        <input type="text" value={f.to} placeholder={w.toHint} maxLength={120} onChange={set('to')} />
+        <input ref={first} type="text" aria-invalid={short || undefined} aria-describedby={short ? 'vow-short' : undefined} value={f.to} placeholder={w.toHint} maxLength={120} onChange={set('to')} />
       </label>
       <label>
         {w.where}
@@ -73,7 +81,7 @@ function VowEditor({ id, start, title, onSave, onClose }: { id: string; start: V
       <DateField label={w.due} value={f.due} min="1900-01-01" onChange={(due) => setF({ ...f, due })} />
       <p className="small muted">{w.dueNote}</p>
       {short && (
-        <p className="small" role="alert">
+        <p id="vow-short" className="small" role="alert">
           {w.needOne}
         </p>
       )}

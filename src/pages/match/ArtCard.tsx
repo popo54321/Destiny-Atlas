@@ -23,7 +23,7 @@ function Points({ points, lang }: { points: MatchPoint[]; lang: Lang }) {
     <ul className="mt-points">
       {points.map((p, k) => (
         <li key={k} className={p.tone}>
-          <span className="mt-mark" aria-label={mark(p)} data-ask-say={`${mark(p)}:`}>
+          <span className="mt-mark" role="img" aria-label={mark(p)} data-ask-say={`${mark(p)}:`}>
             {p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'}
           </span>
           <span className="small">

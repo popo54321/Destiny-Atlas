@@ -20,6 +20,9 @@ export interface CalendarPageWords {
   dotsAll: string
   clashMark: string
   legendClash: string
+  /** The names of the two lists that go to a month, for a screen reader. */
+  month: string
+  year: string
   today: string
   datesTitle: string
   festivalsTitle: string

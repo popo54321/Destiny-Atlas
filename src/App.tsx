@@ -6,10 +6,11 @@ import { useSyncMe } from './people/useSyncMe.ts'
 import LensSwitch, { LensWelcome } from './shared/lens/LensSwitch.tsx'
 import { lensArts, useLens } from './shared/lens/lens.ts'
 import ArtsReady from './shared/arts/ArtsReady.tsx'
-import { useLang, pick } from './i18n/lang.ts'
+import { useLang, pick, tr } from './i18n/lang.ts'
 import { useYears } from './i18n/years.ts'
 import { HOME, TABS, tabOf } from './app/tabs.tsx'
 import { APP_WORDS as UI_WORDS } from './app/words.ts'
+import Arrived from './app/Arrived.tsx'
 import BottomBar from './app/BottomBar.tsx'
 import SubTabs from './app/SubTabs.tsx'
 import PersonAvatar from './app/PersonAvatar.tsx'
@@ -27,6 +28,9 @@ import { CowFace } from './mascot/Cow.tsx'
 // J17). On a computer (1024 px and wider) a sidebar holds the same places instead
 // (src/app/SideBar.tsx, src/app/layout.ts, ROADMAP J21). Each page loads when its tab
 // is first opened (src/core/ui/lazyPage.ts).
+
+/** The pages that show no heading of their own: a screen reader gets one. */
+const UNNAMED = ['read', 'people', 'calendar']
 
 const fromHash = () => tabOf(location.hash).id
 
@@ -123,13 +127,20 @@ export default function App() {
   }, [])
 
   const w = pick(UI_WORDS, lang)
+  const title = tab === HOME ? w.homeTitle : `${tr(current.label, lang)} · Holy Moo`
+  useEffect(() => {
+    document.title = title
+  }, [title])
   const layout = useLayout()
   const mainRef = useRef<HTMLElement>(null)
+  const begun = useRef(false)
   const page = (
     <PageGuard key={tab} page={tab}>
       <Suspense fallback={<Loading />}>
         <ArtsReady arts={chosen}>
+          {UNNAMED.includes(tab) && <h2 className="said-only">{tr(current.label, lang)}</h2>}
           <current.Page go={choose} tabs={TABS} />
+          <Arrived begunRef={begun} />
         </ArtsReady>
       </Suspense>
     </PageGuard>

@@ -471,11 +471,11 @@
 <h3>Each art through the day</h3>⟦YvDBzyw⟧
 <p class="small muted" data-no-ask="true">The bars rate each art’s hours for “Any important matter”. Tap Adjust at the top to rate them for something else. Each hour says what it is good for and why it got its rating.</p>⟦XU-TGFn⟧
 <div class="gd-culture">⟦T4cr-Xb⟧
-<h4 class="gd-culture-name">East Asian<!-- --> <span class="today-term">中 · 한 · 日</span>⟦QhGoQe_⟧
+<h4 class="gd-culture-name">East Asian<!-- --> <span class="today-term" lang="ko">中 · 한 · 日</span>⟦3oI1qDj⟧
 </h4>
 <div class="gd-art" data-ask="true">⟦ytM-cD1⟧
 <div class="gd-art-head">⟦AzwNcq1⟧
-<b>Almanac and Bazi</b> <span class="today-term">擇日</span> <span class="grade fair">Mixed</span>
+<b>Almanac and Bazi</b> <span class="today-term" lang="zh">擇日</span> <span class="grade fair">Mixed</span>
 </div>
 <div class="small">An ordinary day for “Any important matter”: fine for everyday things.</div>⟦Vwt9rBn⟧
 <div class="small">Best time:<!-- --> <!-- -->21:00–23:00, 23:00–24:00, 19:00–21:00<span class="today-term">a lucky hour, its water element is good for you · a lucky hour · 癸亥 hour · 黃道 天德 · 甲子 hour · 黃道 金匮 · 壬戌 hour · 黃道 金匮</span>
@@ -636,7 +636,7 @@
 </p>
 <ul>
 <li class="harmony">
-<span class="ask-lead">Good<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>⟦dfAe8tH⟧
+<span class="ask-lead">Good<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term" lang="zh">二十八宿 尾</span>⟦4bPsa1c⟧
 </li>
 <li class="harmony">
 <span class="ask-lead">Good<!-- -->: </span>Today suits your birth chart: the day&#x27;s water element helps you, the day&#x27;s water element helps you.<span class="gd-term">day stem · day branch</span>
@@ -652,7 +652,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Japanese</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">Very good</span>⟦-zOu4zu⟧
+<b>Japanese</b> <span class="today-term" lang="ja">六曜 九星</span> <span class="grade excellent">Very good</span>⟦tg0oE87⟧
 </div>
 <div class="small">A very good day for “Any important matter”.</div>⟦VsEafFv⟧
 <div class="small">Best time:<!-- --> <!-- -->Any time of day<span class="today-term">大安 Great peace</span>⟦2M4lZQ-⟧
@@ -699,7 +699,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">A lucky window: good for weddings, openings, moving and other starts.</span>⟦oiJLd7-⟧
 <span class="today-term">Rat hour, from 23:00 the night before · 子の刻</span>⟦vxyrr4G⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->Good all day<span class="gd-term">大安</span>⟦ECi5ImZ⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->Good all day<span class="gd-term" lang="zh">大安</span>⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -707,7 +707,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Ox hour · 丑の刻</span>⟦LskWY2v⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -715,7 +715,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Tiger hour · 寅の刻</span>⟦3efIPAn⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -723,7 +723,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Rabbit hour · 卯の刻</span>⟦rJ9sTJV⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -731,7 +731,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Dragon hour · 辰の刻</span>⟦GX_715p⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -739,7 +739,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Snake hour · 巳の刻</span>⟦X_l9hdr⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good now">
@@ -748,7 +748,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">Now<!-- --> </b>A lucky window: good for weddings, openings, moving and other starts.</span>⟦7LqSqM6⟧
 ⟦Jt6zy_n⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -756,7 +756,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Goat hour · 未の刻</span>⟦x960Kd1⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -764,7 +764,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Monkey hour · 申の刻</span>⟦b8CaOvx⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -772,7 +772,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Rooster hour · 酉の刻</span>⟦eFS5p81⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -780,7 +780,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Dog hour · 戌の刻</span>⟦4__pS0z⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -788,7 +788,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Pig hour · 亥の刻</span>⟦TKnzxLP⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -796,7 +796,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 <span class="today-term">Rat hour, on to 01:00 · 子の刻</span>⟦0f2FPhb⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 </ul>
@@ -823,7 +823,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Korean</b> <span class="today-term">택일</span> <span class="grade fair">Mixed</span>⟦yUqKVxF⟧
+<b>Korean</b> <span class="today-term" lang="ko">택일</span> <span class="grade fair">Mixed</span>⟦13HtxJA⟧
 </div>
 ⟦Vwt9rBn⟧
 <div class="gd-slots">
@@ -989,7 +989,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Feng shui</b> <span class="today-term">玄空飛星</span> <span class="grade fair">Mixed</span>⟦LOF5qBU⟧
+<b>Feng shui</b> <span class="today-term" lang="zh">玄空飛星</span> <span class="grade fair">Mixed</span>⟦V19wYer⟧
 </div>
 ⟦Vwt9rBn⟧
 <div class="gd-slots">
@@ -1158,7 +1158,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Zi Wei</b> <span class="today-term">紫微</span> <span class="grade good">Good</span>
+<b>Zi Wei</b> <span class="today-term" lang="zh">紫微</span> <span class="grade good">Good</span>
 </div>
 <div class="small">A good day for “Any important matter”.</div>⟦DvwE7rL⟧
 <div class="small">Best time:<!-- --> <!-- -->03:00–05:00<span class="today-term">brings gain · 甲寅 hour · 廉貞 化祿</span>
@@ -1205,7 +1205,7 @@
 ⟦W1KCXHY⟧
 <span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>⟦wp0Se2c⟧
 <span class="today-term">Rat hour, early part, on peace of mind · 福德宮 · 壬子</span>⟦yIYlnQZ⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->nothing in this hour touches this matter<span class="gd-term">四化</span>⟦c4aHjNQ⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->nothing in this hour touches this matter<span class="gd-term" lang="zh">四化</span>⟦FHGFa8N⟧
 </span>
 </li>
 <li class="poor">
@@ -1213,7 +1213,7 @@
 ⟦bmGqTsW⟧
 <span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>⟦lrRRI_n⟧
 <span class="today-term">Ox hour, on home and property · 田宅宮 · 癸丑 · 化忌</span>⟦YisyRvH⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->an obstacle for travel and life away from home<span class="gd-term">貪狼 化忌</span>⟦jgtH_sy⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->an obstacle for travel and life away from home<span class="gd-term" lang="zh">貪狼 化忌</span>⟦LM9yeJW⟧
 </span>
 </li>
 <li class="good">
@@ -1221,7 +1221,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>⟦RcCFnEi⟧
 <span class="today-term">Tiger hour, on work and career · 官祿宮 · 甲寅</span>⟦X9vF3Rz⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->brings gain<span class="gd-term">廉貞 化祿</span>⟦GdHMAQa⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->brings gain<span class="gd-term" lang="zh">廉貞 化祿</span>⟦VPei6wf⟧
 </span>
 </li>
 <li class="fair">
@@ -1229,7 +1229,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 <span class="today-term">Rabbit hour, on friends and helpers · 交友宮 · 乙卯</span>⟦UB7PMzl⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 <li class="poor">
@@ -1237,7 +1237,7 @@
 ⟦bmGqTsW⟧
 ⟦lrRRI_n⟧
 <span class="today-term">Dragon hour, on travel and life away from home · 遷移宮 · 丙辰 · 化忌</span>⟦uL1S1xO⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->an obstacle for travel and life away from home<span class="gd-term">廉貞 化忌</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->an obstacle for travel and life away from home<span class="gd-term" lang="zh">廉貞 化忌</span>
 </span>
 </li>
 <li class="fair">
@@ -1245,7 +1245,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 <span class="today-term">Snake hour, on health · 疾厄宮 · 丁巳</span>⟦IajxACk⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 <li class="good now">
@@ -1254,7 +1254,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">Now<!-- --> </b>The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 ⟦b9uKau1⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->brings gain<span class="gd-term">貪狼 化祿</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->brings gain<span class="gd-term" lang="zh">貪狼 化祿</span>
 </span>
 </li>
 <li class="fair">
@@ -1262,7 +1262,7 @@
 ⟦W1KCXHY⟧
 <span class="gd-slot-label">The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.</span>⟦vM46U8j⟧
 <span class="today-term">Goat hour, on children · 子女宮 · 己未</span>⟦FAW8m1h⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->brings power<span class="gd-term">貪狼 化權</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->brings power<span class="gd-term" lang="zh">貪狼 化權</span>
 </span>
 </li>
 <li class="fair">
@@ -1270,7 +1270,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 <span class="today-term">Monkey hour, on love and marriage · 夫妻宮 · 庚申</span>⟦lGIr-KZ⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 <li class="poor">
@@ -1278,7 +1278,7 @@
 ⟦bmGqTsW⟧
 ⟦lrRRI_n⟧
 <span class="today-term">Rooster hour, on brothers, sisters and peers · 兄弟宮 · 辛酉 · 化忌</span>⟦7S0qBOK⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->a snag nearby, in travel and life away from home<span class="gd-term">文昌 化忌, 三方四正</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->a snag nearby, in travel and life away from home<span class="gd-term" lang="zh">文昌 化忌, 三方四正</span>
 </span>
 </li>
 <li class="good">
@@ -1286,7 +1286,7 @@
 ⟦omtY5HZ⟧
 ⟦RcCFnEi⟧
 <span class="today-term">Dog hour, on self · 命宮 · 壬戌</span>⟦l788__B⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->the hour falls on self<span class="gd-term">命宮</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->the hour falls on self<span class="gd-term" lang="zh">命宮</span>
 </span>
 </li>
 <li class="poor">
@@ -1294,7 +1294,7 @@
 ⟦bmGqTsW⟧
 ⟦lrRRI_n⟧
 <span class="today-term">Pig hour, on parents · 父母宮 · 癸亥 · 化忌</span>⟦Vlu0t25⟧
-⟦jgtH_sy⟧
+⟦LM9yeJW⟧
 </span>
 </li>
 <li class="good">
@@ -1302,7 +1302,7 @@
 ⟦omtY5HZ⟧
 ⟦RcCFnEi⟧
 <span class="today-term">Rat hour, late part, the next day&#x27;s first hour, on home and property · 田宅宮 · 甲子</span>⟦LSXvA61⟧
-⟦GdHMAQa⟧
+⟦VPei6wf⟧
 </span>
 </li>
 </ul>
@@ -1315,7 +1315,7 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-<p>The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the self part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.<span class="gd-term">流時, 化祿 化權 化科 化忌 · 命宮</span>⟦myqg-pS⟧
+<p>The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the self part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.<span class="gd-term" lang="zh">流時, 化祿 化權 化科 化忌 · 命宮</span>⟦nkPgYCZ⟧
 </p>
 <ul>
 <li class="harmony">
@@ -1330,7 +1330,7 @@
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Thai</b> <span class="today-term">ฤกษ์</span> <span class="grade good">Good</span>
+<b>Thai</b> <span class="today-term" lang="th">ฤกษ์</span> <span class="grade good">Good</span>
 </div>
 ⟦DvwE7rL⟧
 <div class="small">Best time:<!-- --> <!-- -->12:00–13:30<span class="today-term">its planet is good for you (power), the Moon brings charm · ยามอัฐกาล, day watch 5, จันทร์ Moon · ดาวเดช · เทวีฤกษ์</span>
@@ -1383,7 +1383,7 @@
 ⟦W1KCXHY⟧
 <span class="gd-slot-label">Mercury watch: good for talking, trade, letters and contracts.</span>⟦tKDx1Ql⟧
 <span class="today-term">Night block 5, Monday night · ยามกลางคืน, พุธ Mercury</span>⟦R5fBVpm⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->the Moon brings distant places<span class="gd-term">เทศาตรีฤกษ์</span>⟦XJjsx81⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->the Moon brings distant places<span class="gd-term" lang="th">เทศาตรีฤกษ์</span>⟦rS_xfcQ⟧
 </span>
 </li>
 <li class="fair">
@@ -1391,7 +1391,7 @@
 ⟦W1KCXHY⟧
 <span class="gd-slot-label">Sun watch: good for dealing with bosses and officials, and matters of rank.</span>⟦jCqIgUd⟧
 <span class="today-term">Night block 6, Monday night · ยามกลางคืน, อาทิตย์ Sun</span>⟦HCv_j23⟧
-⟦XJjsx81⟧
+⟦rS_xfcQ⟧
 </span>
 </li>
 <li class="good">
@@ -1399,7 +1399,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">Jupiter watch: good for study, ceremonies and asking teachers and elders.</span>⟦M_XtZic⟧
 <span class="today-term">Night block 7, Monday night · ยามกลางคืน, พฤหัสบดี Jupiter</span>⟦WPQSRzw⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (support), the Moon brings distant places<span class="gd-term">ดาวมนตรี · เทศาตรีฤกษ์</span>⟦qb-a8a8⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (support), the Moon brings distant places<span class="gd-term" lang="th">ดาวมนตรี · เทศาตรีฤกษ์</span>⟦XyOkKim⟧
 </span>
 </li>
 <li class="good">
@@ -1407,7 +1407,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">Moon watch: good for gentle requests, love and family.</span>
 <span class="today-term">Night block 8, Monday night · ยามกลางคืน, จันทร์ Moon</span>⟦LVyBRK6⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (power), the Moon brings distant places<span class="gd-term">ดาวเดช · เทศาตรีฤกษ์</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (power), the Moon brings distant places<span class="gd-term" lang="th">ดาวเดช · เทศาตรีฤกษ์</span>
 </span>
 </li>
 <li class="good">
@@ -1415,7 +1415,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">Mars watch: good for bold action, sport and competing; poor for making peace.</span>⟦1mYdR74⟧
 <span class="today-term">Day block 1 · ยามกลางวัน, อังคาร Mars</span>⟦7ObBISk⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (fortune), the Moon brings charm<span class="gd-term">ดาวศรี · เทวีฤกษ์</span>⟦heVAEws⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (fortune), the Moon brings charm<span class="gd-term" lang="th">ดาวศรี · เทวีฤกษ์</span>⟦pyHs-4L⟧
 </span>
 </li>
 <li class="good">
@@ -1423,7 +1423,7 @@
 ⟦omtY5HZ⟧
 ⟦jCqIgUd⟧
 <span class="today-term">Day block 2 · ยามกลางวัน, อาทิตย์ Sun</span>⟦6UmOQfa⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->the Moon brings charm<span class="gd-term">เทวีฤกษ์</span>⟦-rY4vM2⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->the Moon brings charm<span class="gd-term" lang="th">เทวีฤกษ์</span>⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -1431,7 +1431,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">Venus watch: good for love, art, beauty, money and buying nice things.</span>⟦WHHACDs⟧
 <span class="today-term">Day block 3 · ยามกลางวัน, ศุกร์ Venus</span>⟦1xJI3zd⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -1439,7 +1439,7 @@
 ⟦omtY5HZ⟧
 ⟦tKDx1Ql⟧
 <span class="today-term">Day block 4 · ยามกลางวัน, พุธ Mercury</span>⟦da3Q3zu⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good now">
@@ -1448,7 +1448,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">Now<!-- --> </b>Moon watch: good for gentle requests, love and family.</span>
 ⟦zA4IFvo⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (power), the Moon brings charm<span class="gd-term">ดาวเดช · เทวีฤกษ์</span>⟦4wdfo77⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (power), the Moon brings charm<span class="gd-term" lang="th">ดาวเดช · เทวีฤกษ์</span>⟦cfn6PaM⟧
 </span>
 </li>
 <li class="good">
@@ -1456,7 +1456,7 @@
 ⟦omtY5HZ⟧
 <span class="gd-slot-label">Saturn watch: good for hard, slow work and finishing things; poor for celebrations.</span>⟦7UknF00⟧
 <span class="today-term">Day block 6 · ยามกลางวัน, เสาร์ Saturn</span>⟦-F1ZtF0⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -1464,7 +1464,7 @@
 ⟦omtY5HZ⟧
 ⟦M_XtZic⟧
 <span class="today-term">Day block 7 · ยามกลางวัน, พฤหัสบดี Jupiter</span>⟦SRisRtO⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (support), the Moon brings charm<span class="gd-term">ดาวมนตรี · เทวีฤกษ์</span>⟦96WLliv⟧
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (support), the Moon brings charm<span class="gd-term" lang="th">ดาวมนตรี · เทวีฤกษ์</span>⟦x3meVqP⟧
 </span>
 </li>
 <li class="good">
@@ -1472,7 +1472,7 @@
 ⟦omtY5HZ⟧
 ⟦1mYdR74⟧
 <span class="today-term">Day block 8 · ยามกลางวัน, อังคาร Mars</span>⟦5Nv0DTa⟧
-⟦heVAEws⟧
+⟦pyHs-4L⟧
 </span>
 </li>
 <li class="good">
@@ -1480,7 +1480,7 @@
 ⟦omtY5HZ⟧
 ⟦1mYdR74⟧
 <span class="today-term">Night block 1 · ยามกลางคืน, อังคาร Mars</span>⟦ry0vbiW⟧
-⟦heVAEws⟧
+⟦pyHs-4L⟧
 </span>
 </li>
 <li class="good">
@@ -1488,7 +1488,7 @@
 ⟦omtY5HZ⟧
 ⟦7UknF00⟧
 <span class="today-term">Night block 2 · ยามกลางคืน, เสาร์ Saturn</span>⟦PNGlVvq⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -1496,7 +1496,7 @@
 ⟦omtY5HZ⟧
 ⟦tKDx1Ql⟧
 <span class="today-term">Night block 3 · ยามกลางคืน, พุธ Mercury</span>⟦OyswD27⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -1504,7 +1504,7 @@
 ⟦omtY5HZ⟧
 ⟦jCqIgUd⟧
 <span class="today-term">Night block 4 · ยามกลางคืน, อาทิตย์ Sun</span>⟦cEQtnzQ⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 </ul>
@@ -1517,24 +1517,24 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-<p>The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it.<span class="gd-term">ยามอัฐกาล, ทักษา, ฤกษ์</span>⟦J-eJOL9⟧
+<p>The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it.<span class="gd-term" lang="th">ยามอัฐกาล, ทักษา, ฤกษ์</span>⟦YomxwXf⟧
 </p>
 <ul>
 <li class="harmony">
-<span class="ask-lead">Good<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term">วันศรี, ทักษา</span>
+<span class="ask-lead">Good<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term" lang="th">วันศรี, ทักษา</span>
 </li>
 <li class="harmony">
-<span class="ask-lead">Good<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>⟦YxR284R⟧
+<span class="ask-lead">Good<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term" lang="th">เทวีฤกษ์</span>⟦lXQYpTO⟧
 </li>
 <li class="tension">
-<span class="ask-lead">Needs care<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>⟦ebWQtrX⟧
+<span class="ask-lead">Needs care<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term" lang="th">ดิถี วินาศ</span>⟦ztQL9tI⟧
 </li>
 </ul>
 </div>
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Indian</b> <span class="today-term">मुहूर्त</span> <span class="grade good">Good</span>
+<b>Indian</b> <span class="today-term" lang="sa">मुहूर्त</span> <span class="grade good">Good</span>
 </div>
 ⟦DvwE7rL⟧
 <div class="small">Best time:<!-- --> <!-- -->10:48–12:12<span class="today-term">taking in the lucky midday stretch, clear of the unlucky stretch 15:02–16:27 · Abhijit muhurta · Rahu Kalam</span>⟦Q0bMZ5i⟧
@@ -3010,11 +3010,11 @@
 <h3>แต่ละศาสตร์ทั้งวัน</h3>⟦Q5X5UpO⟧
 <p class="small muted" data-no-ask="true">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>⟦cNpd2Tu⟧
 ⟦T4cr-Xb⟧
-<h4 class="gd-culture-name">เอเชียตะวันออก<!-- --> <span class="today-term">中 · 한 · 日</span>⟦14-u0UV⟧
+<h4 class="gd-culture-name">เอเชียตะวันออก<!-- --> <span class="today-term" lang="ko">中 · 한 · 日</span>⟦l88DRBt⟧
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>ปฏิทินจีนและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade fair">กลางๆ</span>
+<b>ปฏิทินจีนและดวงจีน</b> <span class="today-term" lang="zh">擇日</span> <span class="grade fair">กลางๆ</span>
 </div>
 <div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>⟦QvXaG_Y⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->21:00–23:00, 23:00–24:00, 19:00–21:00<span class="today-term">a lucky hour, its water element is good for you · a lucky hour · 癸亥 hour · 黃道 天德 · 甲子 hour · 黃道 金匮 · 壬戌 hour · 黃道 金匮</span>
@@ -3175,7 +3175,7 @@
 </p>
 <ul>
 <li class="harmony">
-<span class="ask-lead">ดี<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>⟦fdtpv0F⟧
+<span class="ask-lead">ดี<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term" lang="zh">二十八宿 尾</span>⟦eczaMC2⟧
 </li>
 <li class="harmony">
 <span class="ask-lead">ดี<!-- -->: </span>Today suits your birth chart: the day&#x27;s water element helps you, the day&#x27;s water element helps you.<span class="gd-term">day stem · day branch</span>
@@ -3191,7 +3191,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>ญี่ปุ่น</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">ดีมาก</span>⟦DN96aMH⟧
+<b>ญี่ปุ่น</b> <span class="today-term" lang="ja">六曜 九星</span> <span class="grade excellent">ดีมาก</span>⟦WiHP4ub⟧
 </div>
 <div class="small">วันนี้ดีมากสำหรับเรื่องสำคัญ</div>⟦btNLS9X⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->Any time of day<span class="today-term">大安 Great peace</span>⟦XxEVXdV⟧
@@ -3238,7 +3238,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>⟦0GZMbQp⟧
 ⟦vxyrr4G⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->Good all day<span class="gd-term">大安</span>⟦TnEzT46⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->Good all day<span class="gd-term" lang="zh">大安</span>⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3246,7 +3246,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦LskWY2v⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3254,7 +3254,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦3efIPAn⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3262,7 +3262,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦rJ9sTJV⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3270,7 +3270,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦GX_715p⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3278,7 +3278,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦X_l9hdr⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good now">
@@ -3287,7 +3287,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>⟦K3IxfmW⟧
 ⟦Jt6zy_n⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3295,7 +3295,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦x960Kd1⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3303,7 +3303,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦b8CaOvx⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3311,7 +3311,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦eFS5p81⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3319,7 +3319,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦4__pS0z⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3327,7 +3327,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦TKnzxLP⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -3335,7 +3335,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦0f2FPhb⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 </ul>
@@ -3362,7 +3362,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>เกาหลี</b> <span class="today-term">택일</span> <span class="grade fair">กลางๆ</span>⟦TcIZadp⟧
+<b>เกาหลี</b> <span class="today-term" lang="ko">택일</span> <span class="grade fair">กลางๆ</span>⟦VgAN8mX⟧
 </div>
 ⟦QvXaG_Y⟧
 <div class="gd-slots">
@@ -3528,7 +3528,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>ฮวงจุ้ย</b> <span class="today-term">玄空飛星</span> <span class="grade fair">กลางๆ</span>⟦SUyXams⟧
+<b>ฮวงจุ้ย</b> <span class="today-term" lang="zh">玄空飛星</span> <span class="grade fair">กลางๆ</span>⟦WIKgpca⟧
 </div>
 ⟦QvXaG_Y⟧
 <div class="gd-slots">
@@ -3697,7 +3697,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade good">ดี</span>
+<b>จื่อเวย</b> <span class="today-term" lang="zh">紫微</span> <span class="grade good">ดี</span>
 </div>
 <div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>⟦WMdGjGE⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->03:00–05:00<span class="today-term">brings gain · 甲寅 hour · 廉貞 化祿</span>
@@ -3744,7 +3744,7 @@
 ⟦cPZ9CCD⟧
 <span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>⟦OUsuZVu⟧
 ⟦yIYlnQZ⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->nothing in this hour touches this matter<span class="gd-term">四化</span>⟦iaTOB7F⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->nothing in this hour touches this matter<span class="gd-term" lang="zh">四化</span>⟦t5M8xz8⟧
 </span>
 </li>
 <li class="poor">
@@ -3752,7 +3752,7 @@
 ⟦h8vKB5i⟧
 <span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>⟦76DT9VM⟧
 ⟦YisyRvH⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->an obstacle for travel and life away from home<span class="gd-term">貪狼 化忌</span>⟦WfmEaF9⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->an obstacle for travel and life away from home<span class="gd-term" lang="zh">貪狼 化忌</span>⟦VcsbcVV⟧
 </span>
 </li>
 <li class="good">
@@ -3760,7 +3760,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>⟦-8nn34P⟧
 ⟦X9vF3Rz⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->brings gain<span class="gd-term">廉貞 化祿</span>⟦D2B_Z4Q⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->brings gain<span class="gd-term" lang="zh">廉貞 化祿</span>⟦vorxIs4⟧
 </span>
 </li>
 <li class="fair">
@@ -3768,7 +3768,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦UB7PMzl⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 <li class="poor">
@@ -3776,7 +3776,7 @@
 ⟦h8vKB5i⟧
 ⟦76DT9VM⟧
 ⟦uL1S1xO⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->an obstacle for travel and life away from home<span class="gd-term">廉貞 化忌</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->an obstacle for travel and life away from home<span class="gd-term" lang="zh">廉貞 化忌</span>
 </span>
 </li>
 <li class="fair">
@@ -3784,7 +3784,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦IajxACk⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 <li class="good now">
@@ -3793,7 +3793,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 ⟦b9uKau1⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->brings gain<span class="gd-term">貪狼 化祿</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->brings gain<span class="gd-term" lang="zh">貪狼 化祿</span>
 </span>
 </li>
 <li class="fair">
@@ -3801,7 +3801,7 @@
 ⟦cPZ9CCD⟧
 <span class="gd-slot-label">ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้</span>⟦UCn534L⟧
 ⟦FAW8m1h⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->brings power<span class="gd-term">貪狼 化權</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->brings power<span class="gd-term" lang="zh">貪狼 化權</span>
 </span>
 </li>
 <li class="fair">
@@ -3809,7 +3809,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦lGIr-KZ⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 <li class="poor">
@@ -3817,7 +3817,7 @@
 ⟦h8vKB5i⟧
 ⟦76DT9VM⟧
 ⟦7S0qBOK⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->a snag nearby, in travel and life away from home<span class="gd-term">文昌 化忌, 三方四正</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->a snag nearby, in travel and life away from home<span class="gd-term" lang="zh">文昌 化忌, 三方四正</span>
 </span>
 </li>
 <li class="good">
@@ -3825,7 +3825,7 @@
 ⟦mu_uYtA⟧
 ⟦-8nn34P⟧
 ⟦l788__B⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->the hour falls on self<span class="gd-term">命宮</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->the hour falls on self<span class="gd-term" lang="zh">命宮</span>
 </span>
 </li>
 <li class="poor">
@@ -3833,7 +3833,7 @@
 ⟦h8vKB5i⟧
 ⟦76DT9VM⟧
 ⟦Vlu0t25⟧
-⟦WfmEaF9⟧
+⟦VcsbcVV⟧
 </span>
 </li>
 <li class="good">
@@ -3841,7 +3841,7 @@
 ⟦mu_uYtA⟧
 ⟦-8nn34P⟧
 ⟦LSXvA61⟧
-⟦D2B_Z4Q⟧
+⟦vorxIs4⟧
 </span>
 </li>
 </ul>
@@ -3854,7 +3854,7 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-⟦myqg-pS⟧
+⟦nkPgYCZ⟧
 </p>
 <ul>
 <li class="harmony">
@@ -3869,7 +3869,7 @@
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade good">ดี</span>
+<b>ไทย</b> <span class="today-term" lang="th">ฤกษ์</span> <span class="grade good">ดี</span>
 </div>
 ⟦WMdGjGE⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->12:00–13:30<span class="today-term">its planet is good for you (power), the Moon brings charm · ยามอัฐกาล, day watch 5, จันทร์ Moon · ดาวเดช · เทวีฤกษ์</span>
@@ -3922,7 +3922,7 @@
 ⟦cPZ9CCD⟧
 <span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>⟦b4wKMbB⟧
 ⟦R5fBVpm⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->the Moon brings distant places<span class="gd-term">เทศาตรีฤกษ์</span>⟦qi3_QFd⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->the Moon brings distant places<span class="gd-term" lang="th">เทศาตรีฤกษ์</span>⟦OjmA8dl⟧
 </span>
 </li>
 <li class="fair">
@@ -3930,7 +3930,7 @@
 ⟦cPZ9CCD⟧
 <span class="gd-slot-label">ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง</span>⟦c2_7_cE⟧
 ⟦HCv_j23⟧
-⟦qi3_QFd⟧
+⟦OjmA8dl⟧
 </span>
 </li>
 <li class="good">
@@ -3938,7 +3938,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ยามพฤหัสบดี: เหมาะกับการเรียน ทำพิธี และขอพรครูบาอาจารย์หรือผู้ใหญ่</span>⟦4TC5nnK⟧
 ⟦WPQSRzw⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (support), the Moon brings distant places<span class="gd-term">ดาวมนตรี · เทศาตรีฤกษ์</span>⟦J9pjKs_⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (support), the Moon brings distant places<span class="gd-term" lang="th">ดาวมนตรี · เทศาตรีฤกษ์</span>⟦lHUryFJ⟧
 </span>
 </li>
 <li class="good">
@@ -3946,7 +3946,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว</span>
 ⟦LVyBRK6⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (power), the Moon brings distant places<span class="gd-term">ดาวเดช · เทศาตรีฤกษ์</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (power), the Moon brings distant places<span class="gd-term" lang="th">ดาวเดช · เทศาตรีฤกษ์</span>
 </span>
 </li>
 <li class="good">
@@ -3954,7 +3954,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>⟦ZxwVKL0⟧
 ⟦7ObBISk⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (fortune), the Moon brings charm<span class="gd-term">ดาวศรี · เทวีฤกษ์</span>⟦6eqJsl1⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (fortune), the Moon brings charm<span class="gd-term" lang="th">ดาวศรี · เทวีฤกษ์</span>⟦AVEtrEq⟧
 </span>
 </li>
 <li class="good">
@@ -3962,7 +3962,7 @@
 ⟦mu_uYtA⟧
 ⟦c2_7_cE⟧
 ⟦6UmOQfa⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->the Moon brings charm<span class="gd-term">เทวีฤกษ์</span>⟦-HzHu94⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->the Moon brings charm<span class="gd-term" lang="th">เทวีฤกษ์</span>⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -3970,7 +3970,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ยามศุกร์: เหมาะกับความรัก ศิลปะ ความงาม เรื่องเงิน และซื้อของดี</span>⟦J3DSYlr⟧
 ⟦1xJI3zd⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -3978,7 +3978,7 @@
 ⟦mu_uYtA⟧
 ⟦b4wKMbB⟧
 ⟦da3Q3zu⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good now">
@@ -3987,7 +3987,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว</span>
 ⟦zA4IFvo⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (power), the Moon brings charm<span class="gd-term">ดาวเดช · เทวีฤกษ์</span>⟦YphddT7⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (power), the Moon brings charm<span class="gd-term" lang="th">ดาวเดช · เทวีฤกษ์</span>⟦UwdbOB7⟧
 </span>
 </li>
 <li class="good">
@@ -3995,7 +3995,7 @@
 ⟦mu_uYtA⟧
 <span class="gd-slot-label">ยามเสาร์: เหมาะกับงานหนักที่ต้องอดทนและงานปิดท้าย ไม่เหมาะกับงานฉลอง</span>⟦7caYUCl⟧
 ⟦-F1ZtF0⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -4003,7 +4003,7 @@
 ⟦mu_uYtA⟧
 ⟦4TC5nnK⟧
 ⟦SRisRtO⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (support), the Moon brings charm<span class="gd-term">ดาวมนตรี · เทวีฤกษ์</span>⟦BkfBiSX⟧
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (support), the Moon brings charm<span class="gd-term" lang="th">ดาวมนตรี · เทวีฤกษ์</span>⟦QVFAyd6⟧
 </span>
 </li>
 <li class="good">
@@ -4011,7 +4011,7 @@
 ⟦mu_uYtA⟧
 ⟦ZxwVKL0⟧
 ⟦5Nv0DTa⟧
-⟦6eqJsl1⟧
+⟦AVEtrEq⟧
 </span>
 </li>
 <li class="good">
@@ -4019,7 +4019,7 @@
 ⟦mu_uYtA⟧
 ⟦ZxwVKL0⟧
 ⟦ry0vbiW⟧
-⟦6eqJsl1⟧
+⟦AVEtrEq⟧
 </span>
 </li>
 <li class="good">
@@ -4027,7 +4027,7 @@
 ⟦mu_uYtA⟧
 ⟦7caYUCl⟧
 ⟦PNGlVvq⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -4035,7 +4035,7 @@
 ⟦mu_uYtA⟧
 ⟦b4wKMbB⟧
 ⟦OyswD27⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -4043,7 +4043,7 @@
 ⟦mu_uYtA⟧
 ⟦c2_7_cE⟧
 ⟦cEQtnzQ⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 </ul>
@@ -4056,24 +4056,24 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-⟦J-eJOL9⟧
+⟦YomxwXf⟧
 </p>
 <ul>
 <li class="harmony">
-<span class="ask-lead">ดี<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term">วันศรี, ทักษา</span>
+<span class="ask-lead">ดี<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term" lang="th">วันศรี, ทักษา</span>
 </li>
 <li class="harmony">
-<span class="ask-lead">ดี<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>⟦S1xwHm7⟧
+<span class="ask-lead">ดี<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term" lang="th">เทวีฤกษ์</span>⟦bf0WsEr⟧
 </li>
 <li class="tension">
-<span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>⟦HYYECxc⟧
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term" lang="th">ดิถี วินาศ</span>⟦ea1tJpq⟧
 </li>
 </ul>
 </div>
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade good">ดี</span>
+<b>อินเดีย</b> <span class="today-term" lang="sa">मुहूर्त</span> <span class="grade good">ดี</span>
 </div>
 ⟦WMdGjGE⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">taking in the lucky midday stretch, clear of the unlucky stretch 15:02–16:27 · Abhijit muhurta · Rahu Kalam</span>⟦0-CfJRq⟧
@@ -5585,11 +5585,11 @@
 ⟦YvDBzyw⟧
 ⟦XU-TGFn⟧
 ⟦T4cr-Xb⟧
-⟦QhGoQe_⟧
+⟦3oI1qDj⟧
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Almanac and Bazi</b> <span class="today-term">擇日</span> <span class="grade avoid">Needs care</span>
+<b>Almanac and Bazi</b> <span class="today-term" lang="zh">擇日</span> <span class="grade avoid">Needs care</span>
 </div>
 <div class="small">Not a day for “Any important matter”. Put it off if you can.</div>
 <div class="small">Best time:<!-- --> <!-- -->11:00–13:00, 07:00–09:00, 23:00–24:00<span class="today-term">a lucky hour, its fire element is good for you · a lucky hour · 戊午 hour · 黃道 青龙 · 丙辰 hour · 黃道 司命 · 甲子 hour · 黃道 金匮</span>
@@ -5750,7 +5750,7 @@
 </p>
 <ul>
 <li class="harmony">
-⟦dfAe8tH⟧
+⟦4bPsa1c⟧
 </li>
 <li class="tension">
 ⟦NjSf-IT⟧
@@ -5766,7 +5766,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-⟦-zOu4zu⟧
+⟦tg0oE87⟧
 </div>
 ⟦VsEafFv⟧
 ⟦2M4lZQ-⟧
@@ -5813,7 +5813,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦vxyrr4G⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5821,7 +5821,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦LskWY2v⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5829,7 +5829,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦3efIPAn⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5837,7 +5837,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦rJ9sTJV⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5845,7 +5845,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦GX_715p⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5853,7 +5853,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦X_l9hdr⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good now">
@@ -5862,7 +5862,7 @@
 ⟦rw3ag4G⟧
 ⟦7LqSqM6⟧
 ⟦Jt6zy_n⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5870,7 +5870,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦x960Kd1⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5878,7 +5878,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦b8CaOvx⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5886,7 +5886,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦eFS5p81⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5894,7 +5894,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦4__pS0z⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5902,7 +5902,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦TKnzxLP⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 <li class="good">
@@ -5910,7 +5910,7 @@
 ⟦omtY5HZ⟧
 ⟦oiJLd7-⟧
 ⟦0f2FPhb⟧
-⟦ECi5ImZ⟧
+⟦t6x91wx⟧
 </span>
 </li>
 </ul>
@@ -5940,7 +5940,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-⟦yUqKVxF⟧
+⟦13HtxJA⟧
 </div>
 ⟦Vwt9rBn⟧
 <div class="gd-slots">
@@ -6102,14 +6102,14 @@
 ⟦gSTyq4m⟧
 </li>
 <li class="tension">
-<span class="ask-lead">Needs care<!-- -->: </span>You are in your three careful years: keep big starts modest and well prepared.<span class="gd-term">삼재, 눌삼재</span>
+<span class="ask-lead">Needs care<!-- -->: </span>You are in your three careful years: keep big starts modest and well prepared.<span class="gd-term" lang="ko">삼재, 눌삼재</span>
 </li>
 </ul>
 </div>
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-⟦LOF5qBU⟧
+⟦V19wYer⟧
 </div>
 ⟦Vwt9rBn⟧
 <div class="gd-slots">
@@ -6278,7 +6278,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Zi Wei</b> <span class="today-term">紫微</span> <span class="grade fair">Mixed</span>
+<b>Zi Wei</b> <span class="today-term" lang="zh">紫微</span> <span class="grade fair">Mixed</span>
 </div>
 ⟦Vwt9rBn⟧
 <div class="small">Best time:<!-- --> <!-- -->07:00–09:00<span class="today-term">brings gain, brings recognition · 丙辰 hour · 天同 化祿 · 文昌 化科</span>
@@ -6325,7 +6325,7 @@
 ⟦omtY5HZ⟧
 ⟦RcCFnEi⟧
 ⟦yIYlnQZ⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in travel and life away from home<span class="gd-term">天梁 化祿, 三方四正</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in travel and life away from home<span class="gd-term" lang="zh">天梁 化祿, 三方四正</span>
 </span>
 </li>
 <li class="fair">
@@ -6333,7 +6333,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 <span class="today-term">Ox hour, on home and property · 田宅宮 · 癸丑</span>⟦bdJxIDC⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 <li class="fair">
@@ -6341,7 +6341,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 ⟦X9vF3Rz⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 <li class="good">
@@ -6349,7 +6349,7 @@
 ⟦omtY5HZ⟧
 ⟦RcCFnEi⟧
 ⟦UB7PMzl⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in work and career<span class="gd-term">天機 化祿, 三方四正</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in work and career<span class="gd-term" lang="zh">天機 化祿, 三方四正</span>
 </span>
 </li>
 <li class="good">
@@ -6357,7 +6357,7 @@
 ⟦omtY5HZ⟧
 ⟦RcCFnEi⟧
 <span class="today-term">Dragon hour, on travel and life away from home · 遷移宮 · 丙辰</span>⟦QfI3fe0⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->brings gain; brings recognition<span class="gd-term">天同 化祿 · 文昌 化科</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->brings gain; brings recognition<span class="gd-term" lang="zh">天同 化祿 · 文昌 化科</span>
 </span>
 </li>
 <li class="fair">
@@ -6365,7 +6365,7 @@
 ⟦W1KCXHY⟧
 ⟦vM46U8j⟧
 ⟦IajxACk⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->brings power; a snag nearby, in work and career<span class="gd-term">天同 化權 · 巨門 化忌, 三方四正</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->brings power; a snag nearby, in work and career<span class="gd-term" lang="zh">天同 化權 · 巨門 化忌, 三方四正</span>
 </span>
 </li>
 <li class="poor now">
@@ -6374,7 +6374,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">Now<!-- --> </b>The hour brings trouble and delay to this matter: don’t start it now.</span>
 ⟦cKmp2OG⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->a snag nearby, in work and career<span class="gd-term">天機 化忌, 三方四正</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->a snag nearby, in work and career<span class="gd-term" lang="zh">天機 化忌, 三方四正</span>
 </span>
 </li>
 <li class="poor">
@@ -6382,7 +6382,7 @@
 ⟦bmGqTsW⟧
 ⟦lrRRI_n⟧
 <span class="today-term">Goat hour, on children · 子女宮 · 己未 · 化忌</span>⟦26024FO⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->a snag nearby, in work and career<span class="gd-term">文曲 化忌, 三方四正</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->a snag nearby, in work and career<span class="gd-term" lang="zh">文曲 化忌, 三方四正</span>
 </span>
 </li>
 <li class="poor">
@@ -6390,7 +6390,7 @@
 ⟦bmGqTsW⟧
 ⟦lrRRI_n⟧
 <span class="today-term">Monkey hour, on love and marriage · 夫妻宮 · 庚申 · 化忌</span>⟦CMvwz21⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->an obstacle for self<span class="gd-term">天同 化忌</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->an obstacle for self<span class="gd-term" lang="zh">天同 化忌</span>
 </span>
 </li>
 <li class="poor">
@@ -6398,7 +6398,7 @@
 ⟦bmGqTsW⟧
 ⟦lrRRI_n⟧
 ⟦7S0qBOK⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in work and career; an obstacle for self<span class="gd-term">巨門 化祿, 三方四正 · 文昌 化忌</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in work and career; an obstacle for self<span class="gd-term" lang="zh">巨門 化祿, 三方四正 · 文昌 化忌</span>
 </span>
 </li>
 <li class="good">
@@ -6406,7 +6406,7 @@
 ⟦omtY5HZ⟧
 ⟦RcCFnEi⟧
 ⟦l788__B⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in travel and life away from home; the hour falls on self<span class="gd-term">天梁 化祿, 三方四正 · 命宮</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->gain nearby, in travel and life away from home; the hour falls on self<span class="gd-term" lang="zh">天梁 化祿, 三方四正 · 命宮</span>
 </span>
 </li>
 <li class="fair">
@@ -6414,7 +6414,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 <span class="today-term">Pig hour, on parents · 父母宮 · 癸亥</span>⟦Egfy0Sa⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 <li class="fair">
@@ -6422,7 +6422,7 @@
 ⟦W1KCXHY⟧
 ⟦wp0Se2c⟧
 ⟦LSXvA61⟧
-⟦c4aHjNQ⟧
+⟦FHGFa8N⟧
 </span>
 </li>
 </ul>
@@ -6435,7 +6435,7 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-⟦myqg-pS⟧
+⟦nkPgYCZ⟧
 </p>
 <ul>
 <li class="harmony">
@@ -6450,7 +6450,7 @@
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Thai</b> <span class="today-term">ฤกษ์</span> <span class="grade fair">Mixed</span>
+<b>Thai</b> <span class="today-term" lang="th">ฤกษ์</span> <span class="grade fair">Mixed</span>
 </div>
 ⟦Vwt9rBn⟧
 <div class="small">Best time:<!-- --> <!-- -->07:30–09:00<span class="today-term">its planet is good for you (support), the Moon brings charm · ยามอัฐกาล, day watch 2, อาทิตย์ Sun · ดาวมนตรี · เทวีฤกษ์</span>
@@ -6503,7 +6503,7 @@
 ⟦W1KCXHY⟧
 ⟦tKDx1Ql⟧
 ⟦R5fBVpm⟧
-⟦XJjsx81⟧
+⟦rS_xfcQ⟧
 </span>
 </li>
 <li class="good">
@@ -6511,7 +6511,7 @@
 ⟦omtY5HZ⟧
 ⟦jCqIgUd⟧
 ⟦HCv_j23⟧
-⟦qb-a8a8⟧
+⟦XyOkKim⟧
 </span>
 </li>
 <li class="good">
@@ -6519,7 +6519,7 @@
 ⟦omtY5HZ⟧
 ⟦M_XtZic⟧
 ⟦WPQSRzw⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (fortune), the Moon brings distant places<span class="gd-term">ดาวศรี · เทศาตรีฤกษ์</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is good for you (fortune), the Moon brings distant places<span class="gd-term" lang="th">ดาวศรี · เทศาตรีฤกษ์</span>
 </span>
 </li>
 <li class="poor">
@@ -6527,7 +6527,7 @@
 ⟦bmGqTsW⟧
 <span class="gd-slot-label">This planet is the unlucky one for your birth day: avoid anything important.</span>
 <span class="today-term">Night block 8, Monday night · ยามกลางคืน, จันทร์ Moon · กาลกิณี</span>⟦iw-v_PO⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is your unlucky one, the Moon brings distant places<span class="gd-term">ดาวกาลกิณี · เทศาตรีฤกษ์</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is your unlucky one, the Moon brings distant places<span class="gd-term" lang="th">ดาวกาลกิณี · เทศาตรีฤกษ์</span>
 </span>
 </li>
 <li class="good">
@@ -6535,7 +6535,7 @@
 ⟦omtY5HZ⟧
 ⟦1mYdR74⟧
 ⟦7ObBISk⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -6543,7 +6543,7 @@
 ⟦omtY5HZ⟧
 ⟦jCqIgUd⟧
 ⟦6UmOQfa⟧
-⟦96WLliv⟧
+⟦x3meVqP⟧
 </span>
 </li>
 <li class="good">
@@ -6551,7 +6551,7 @@
 ⟦omtY5HZ⟧
 ⟦WHHACDs⟧
 ⟦1xJI3zd⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -6559,7 +6559,7 @@
 ⟦omtY5HZ⟧
 ⟦tKDx1Ql⟧
 ⟦da3Q3zu⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="poor now">
@@ -6568,7 +6568,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">Now<!-- --> </b>This planet is the unlucky one for your birth day: avoid anything important.</span>
 ⟦zMEd-wn⟧
-<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is your unlucky one, the Moon brings charm<span class="gd-term">ดาวกาลกิณี · เทวีฤกษ์</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->its planet is your unlucky one, the Moon brings charm<span class="gd-term" lang="th">ดาวกาลกิณี · เทวีฤกษ์</span>
 </span>
 </li>
 <li class="good">
@@ -6576,7 +6576,7 @@
 ⟦omtY5HZ⟧
 ⟦7UknF00⟧
 ⟦-F1ZtF0⟧
-⟦4wdfo77⟧
+⟦cfn6PaM⟧
 </span>
 </li>
 <li class="good">
@@ -6584,7 +6584,7 @@
 ⟦omtY5HZ⟧
 ⟦M_XtZic⟧
 ⟦SRisRtO⟧
-⟦heVAEws⟧
+⟦pyHs-4L⟧
 </span>
 </li>
 <li class="good">
@@ -6592,7 +6592,7 @@
 ⟦omtY5HZ⟧
 ⟦1mYdR74⟧
 ⟦5Nv0DTa⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -6600,7 +6600,7 @@
 ⟦omtY5HZ⟧
 ⟦1mYdR74⟧
 ⟦ry0vbiW⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -6608,7 +6608,7 @@
 ⟦omtY5HZ⟧
 ⟦7UknF00⟧
 ⟦PNGlVvq⟧
-⟦4wdfo77⟧
+⟦cfn6PaM⟧
 </span>
 </li>
 <li class="good">
@@ -6616,7 +6616,7 @@
 ⟦omtY5HZ⟧
 ⟦tKDx1Ql⟧
 ⟦OyswD27⟧
-⟦-rY4vM2⟧
+⟦donJso0⟧
 </span>
 </li>
 <li class="good">
@@ -6624,7 +6624,7 @@
 ⟦omtY5HZ⟧
 ⟦jCqIgUd⟧
 ⟦cEQtnzQ⟧
-⟦96WLliv⟧
+⟦x3meVqP⟧
 </span>
 </li>
 </ul>
@@ -6637,21 +6637,21 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-⟦J-eJOL9⟧
+⟦YomxwXf⟧
 </p>
 <ul>
 <li class="harmony">
-⟦YxR284R⟧
+⟦lXQYpTO⟧
 </li>
 <li class="tension">
-⟦ebWQtrX⟧
+⟦ztQL9tI⟧
 </li>
 </ul>
 </div>
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>Indian</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">Mixed</span>
+<b>Indian</b> <span class="today-term" lang="sa">मुहूर्त</span> <span class="grade fair">Mixed</span>
 </div>
 ⟦Vwt9rBn⟧
 ⟦Q0bMZ5i⟧
@@ -8140,11 +8140,11 @@
 ⟦Q5X5UpO⟧
 ⟦cNpd2Tu⟧
 ⟦T4cr-Xb⟧
-⟦14-u0UV⟧
+⟦l88DRBt⟧
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>ปฏิทินจีนและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade avoid">ต้องระวัง</span>
+<b>ปฏิทินจีนและดวงจีน</b> <span class="today-term" lang="zh">擇日</span> <span class="grade avoid">ต้องระวัง</span>
 </div>
 <div class="small">วันนี้ไม่เหมาะกับเรื่องสำคัญ ถ้าเลื่อนได้ควรเลื่อน</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->11:00–13:00, 07:00–09:00, 23:00–24:00<span class="today-term">a lucky hour, its fire element is good for you · a lucky hour · 戊午 hour · 黃道 青龙 · 丙辰 hour · 黃道 司命 · 甲子 hour · 黃道 金匮</span>
@@ -8305,7 +8305,7 @@
 </p>
 <ul>
 <li class="harmony">
-⟦fdtpv0F⟧
+⟦eczaMC2⟧
 </li>
 <li class="tension">
 ⟦0j6TDEj⟧
@@ -8321,7 +8321,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-⟦DN96aMH⟧
+⟦WiHP4ub⟧
 </div>
 ⟦btNLS9X⟧
 ⟦XxEVXdV⟧
@@ -8368,7 +8368,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦vxyrr4G⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8376,7 +8376,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦LskWY2v⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8384,7 +8384,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦3efIPAn⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8392,7 +8392,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦rJ9sTJV⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8400,7 +8400,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦GX_715p⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8408,7 +8408,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦X_l9hdr⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good now">
@@ -8417,7 +8417,7 @@
 ⟦rw3ag4G⟧
 ⟦K3IxfmW⟧
 ⟦Jt6zy_n⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8425,7 +8425,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦x960Kd1⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8433,7 +8433,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦b8CaOvx⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8441,7 +8441,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦eFS5p81⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8449,7 +8449,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦4__pS0z⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8457,7 +8457,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦TKnzxLP⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 <li class="good">
@@ -8465,7 +8465,7 @@
 ⟦mu_uYtA⟧
 ⟦0GZMbQp⟧
 ⟦0f2FPhb⟧
-⟦TnEzT46⟧
+⟦q7-f8dt⟧
 </span>
 </li>
 </ul>
@@ -8495,7 +8495,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-⟦TcIZadp⟧
+⟦VgAN8mX⟧
 </div>
 ⟦QvXaG_Y⟧
 <div class="gd-slots">
@@ -8657,14 +8657,14 @@
 ⟦1J7h8zz⟧
 </li>
 <li class="tension">
-<span class="ask-lead">ต้องระวัง<!-- -->: </span>You are in your three careful years: keep big starts modest and well prepared.<span class="gd-term">삼재, 눌삼재</span>
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>You are in your three careful years: keep big starts modest and well prepared.<span class="gd-term" lang="ko">삼재, 눌삼재</span>
 </li>
 </ul>
 </div>
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-⟦SUyXams⟧
+⟦WIKgpca⟧
 </div>
 ⟦QvXaG_Y⟧
 <div class="gd-slots">
@@ -8833,7 +8833,7 @@
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade fair">กลางๆ</span>
+<b>จื่อเวย</b> <span class="today-term" lang="zh">紫微</span> <span class="grade fair">กลางๆ</span>
 </div>
 ⟦QvXaG_Y⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->07:00–09:00<span class="today-term">brings gain, brings recognition · 丙辰 hour · 天同 化祿 · 文昌 化科</span>
@@ -8880,7 +8880,7 @@
 ⟦mu_uYtA⟧
 ⟦-8nn34P⟧
 ⟦yIYlnQZ⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in travel and life away from home<span class="gd-term">天梁 化祿, 三方四正</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in travel and life away from home<span class="gd-term" lang="zh">天梁 化祿, 三方四正</span>
 </span>
 </li>
 <li class="fair">
@@ -8888,7 +8888,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦bdJxIDC⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 <li class="fair">
@@ -8896,7 +8896,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦X9vF3Rz⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 <li class="good">
@@ -8904,7 +8904,7 @@
 ⟦mu_uYtA⟧
 ⟦-8nn34P⟧
 ⟦UB7PMzl⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in work and career<span class="gd-term">天機 化祿, 三方四正</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in work and career<span class="gd-term" lang="zh">天機 化祿, 三方四正</span>
 </span>
 </li>
 <li class="good">
@@ -8912,7 +8912,7 @@
 ⟦mu_uYtA⟧
 ⟦-8nn34P⟧
 ⟦QfI3fe0⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->brings gain; brings recognition<span class="gd-term">天同 化祿 · 文昌 化科</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->brings gain; brings recognition<span class="gd-term" lang="zh">天同 化祿 · 文昌 化科</span>
 </span>
 </li>
 <li class="fair">
@@ -8920,7 +8920,7 @@
 ⟦cPZ9CCD⟧
 ⟦UCn534L⟧
 ⟦IajxACk⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->brings power; a snag nearby, in work and career<span class="gd-term">天同 化權 · 巨門 化忌, 三方四正</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->brings power; a snag nearby, in work and career<span class="gd-term" lang="zh">天同 化權 · 巨門 化忌, 三方四正</span>
 </span>
 </li>
 <li class="poor now">
@@ -8929,7 +8929,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 ⟦cKmp2OG⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->a snag nearby, in work and career<span class="gd-term">天機 化忌, 三方四正</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->a snag nearby, in work and career<span class="gd-term" lang="zh">天機 化忌, 三方四正</span>
 </span>
 </li>
 <li class="poor">
@@ -8937,7 +8937,7 @@
 ⟦h8vKB5i⟧
 ⟦76DT9VM⟧
 ⟦26024FO⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->a snag nearby, in work and career<span class="gd-term">文曲 化忌, 三方四正</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->a snag nearby, in work and career<span class="gd-term" lang="zh">文曲 化忌, 三方四正</span>
 </span>
 </li>
 <li class="poor">
@@ -8945,7 +8945,7 @@
 ⟦h8vKB5i⟧
 ⟦76DT9VM⟧
 ⟦CMvwz21⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->an obstacle for self<span class="gd-term">天同 化忌</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->an obstacle for self<span class="gd-term" lang="zh">天同 化忌</span>
 </span>
 </li>
 <li class="poor">
@@ -8953,7 +8953,7 @@
 ⟦h8vKB5i⟧
 ⟦76DT9VM⟧
 ⟦7S0qBOK⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in work and career; an obstacle for self<span class="gd-term">巨門 化祿, 三方四正 · 文昌 化忌</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in work and career; an obstacle for self<span class="gd-term" lang="zh">巨門 化祿, 三方四正 · 文昌 化忌</span>
 </span>
 </li>
 <li class="good">
@@ -8961,7 +8961,7 @@
 ⟦mu_uYtA⟧
 ⟦-8nn34P⟧
 ⟦l788__B⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in travel and life away from home; the hour falls on self<span class="gd-term">天梁 化祿, 三方四正 · 命宮</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->gain nearby, in travel and life away from home; the hour falls on self<span class="gd-term" lang="zh">天梁 化祿, 三方四正 · 命宮</span>
 </span>
 </li>
 <li class="fair">
@@ -8969,7 +8969,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦Egfy0Sa⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 <li class="fair">
@@ -8977,7 +8977,7 @@
 ⟦cPZ9CCD⟧
 ⟦OUsuZVu⟧
 ⟦LSXvA61⟧
-⟦iaTOB7F⟧
+⟦t5M8xz8⟧
 </span>
 </li>
 </ul>
@@ -8990,7 +8990,7 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-⟦myqg-pS⟧
+⟦nkPgYCZ⟧
 </p>
 <ul>
 <li class="harmony">
@@ -9005,7 +9005,7 @@
 </h4>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade fair">กลางๆ</span>
+<b>ไทย</b> <span class="today-term" lang="th">ฤกษ์</span> <span class="grade fair">กลางๆ</span>
 </div>
 ⟦QvXaG_Y⟧
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->07:30–09:00<span class="today-term">its planet is good for you (support), the Moon brings charm · ยามอัฐกาล, day watch 2, อาทิตย์ Sun · ดาวมนตรี · เทวีฤกษ์</span>
@@ -9058,7 +9058,7 @@
 ⟦cPZ9CCD⟧
 ⟦b4wKMbB⟧
 ⟦R5fBVpm⟧
-⟦qi3_QFd⟧
+⟦OjmA8dl⟧
 </span>
 </li>
 <li class="good">
@@ -9066,7 +9066,7 @@
 ⟦mu_uYtA⟧
 ⟦c2_7_cE⟧
 ⟦HCv_j23⟧
-⟦J9pjKs_⟧
+⟦lHUryFJ⟧
 </span>
 </li>
 <li class="good">
@@ -9074,7 +9074,7 @@
 ⟦mu_uYtA⟧
 ⟦4TC5nnK⟧
 ⟦WPQSRzw⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (fortune), the Moon brings distant places<span class="gd-term">ดาวศรี · เทศาตรีฤกษ์</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is good for you (fortune), the Moon brings distant places<span class="gd-term" lang="th">ดาวศรี · เทศาตรีฤกษ์</span>
 </span>
 </li>
 <li class="poor">
@@ -9082,7 +9082,7 @@
 ⟦h8vKB5i⟧
 <span class="gd-slot-label">ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน</span>
 ⟦iw-v_PO⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is your unlucky one, the Moon brings distant places<span class="gd-term">ดาวกาลกิณี · เทศาตรีฤกษ์</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is your unlucky one, the Moon brings distant places<span class="gd-term" lang="th">ดาวกาลกิณี · เทศาตรีฤกษ์</span>
 </span>
 </li>
 <li class="good">
@@ -9090,7 +9090,7 @@
 ⟦mu_uYtA⟧
 ⟦ZxwVKL0⟧
 ⟦7ObBISk⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -9098,7 +9098,7 @@
 ⟦mu_uYtA⟧
 ⟦c2_7_cE⟧
 ⟦6UmOQfa⟧
-⟦BkfBiSX⟧
+⟦QVFAyd6⟧
 </span>
 </li>
 <li class="good">
@@ -9106,7 +9106,7 @@
 ⟦mu_uYtA⟧
 ⟦J3DSYlr⟧
 ⟦1xJI3zd⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -9114,7 +9114,7 @@
 ⟦mu_uYtA⟧
 ⟦b4wKMbB⟧
 ⟦da3Q3zu⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="poor now">
@@ -9123,7 +9123,7 @@
 ⟦rw3ag4G⟧
 <b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน</span>
 ⟦zMEd-wn⟧
-<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is your unlucky one, the Moon brings charm<span class="gd-term">ดาวกาลกิณี · เทวีฤกษ์</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->its planet is your unlucky one, the Moon brings charm<span class="gd-term" lang="th">ดาวกาลกิณี · เทวีฤกษ์</span>
 </span>
 </li>
 <li class="good">
@@ -9131,7 +9131,7 @@
 ⟦mu_uYtA⟧
 ⟦7caYUCl⟧
 ⟦-F1ZtF0⟧
-⟦YphddT7⟧
+⟦UwdbOB7⟧
 </span>
 </li>
 <li class="good">
@@ -9139,7 +9139,7 @@
 ⟦mu_uYtA⟧
 ⟦4TC5nnK⟧
 ⟦SRisRtO⟧
-⟦6eqJsl1⟧
+⟦AVEtrEq⟧
 </span>
 </li>
 <li class="good">
@@ -9147,7 +9147,7 @@
 ⟦mu_uYtA⟧
 ⟦ZxwVKL0⟧
 ⟦5Nv0DTa⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -9155,7 +9155,7 @@
 ⟦mu_uYtA⟧
 ⟦ZxwVKL0⟧
 ⟦ry0vbiW⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -9163,7 +9163,7 @@
 ⟦mu_uYtA⟧
 ⟦7caYUCl⟧
 ⟦PNGlVvq⟧
-⟦YphddT7⟧
+⟦UwdbOB7⟧
 </span>
 </li>
 <li class="good">
@@ -9171,7 +9171,7 @@
 ⟦mu_uYtA⟧
 ⟦b4wKMbB⟧
 ⟦OyswD27⟧
-⟦-HzHu94⟧
+⟦C6ZFd2I⟧
 </span>
 </li>
 <li class="good">
@@ -9179,7 +9179,7 @@
 ⟦mu_uYtA⟧
 ⟦c2_7_cE⟧
 ⟦cEQtnzQ⟧
-⟦BkfBiSX⟧
+⟦QVFAyd6⟧
 </span>
 </li>
 </ul>
@@ -9192,21 +9192,21 @@
 </div>
 </div>
 ⟦4WhRxG-⟧
-⟦J-eJOL9⟧
+⟦YomxwXf⟧
 </p>
 <ul>
 <li class="harmony">
-⟦S1xwHm7⟧
+⟦bf0WsEr⟧
 </li>
 <li class="tension">
-⟦HYYECxc⟧
+⟦ea1tJpq⟧
 </li>
 </ul>
 </div>
 </div>
 ⟦ytM-cD1⟧
 ⟦AzwNcq1⟧
-<b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">กลางๆ</span>
+<b>อินเดีย</b> <span class="today-term" lang="sa">मुहूर्त</span> <span class="grade fair">กลางๆ</span>
 </div>
 ⟦QvXaG_Y⟧
 ⟦0-CfJRq⟧

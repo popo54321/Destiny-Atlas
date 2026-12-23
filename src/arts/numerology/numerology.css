@@ -48,7 +48,7 @@
 .nu-cal .nu-ud { font-size: 0.7rem; color: var(--muted); }
 .nu-cal .day.feel-mine { background: #f8efd2; box-shadow: inset 0 0 0 2px var(--gold); }
 .nu-cal .day.feel-good { border-left: 4px solid var(--wood); }
-.nu-cal .day.feel-test { border-left: 4px solid var(--fire); }
+.nu-cal .day.feel-test { border-left: 4px dashed var(--fire); }
 /* The day of their own number has a gold ring too, so today's goes round the outside of it. */
 .nu-cal .day.today.feel-mine { outline-offset: 0; }
 .nu-term { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 400; }

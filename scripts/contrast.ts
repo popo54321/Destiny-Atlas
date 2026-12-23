@@ -219,6 +219,9 @@ function measure(where: string): Offender[] {
 async function settle(page: Page) {
   await page.waitForLoadState('networkidle')
   await page.waitForTimeout(150)
+  // Later arts load on their own, and long work is done in steps: until both are over, the page isn't all there.
+  await page.waitForFunction(() => !document.querySelector('.moo-loading'))
+  for (let was = -1, now = 0; was !== now; await page.waitForTimeout(150)) [was, now] = [now, await page.evaluate(() => document.body.innerHTML.length)]
 }
 
 /** Opens every closed toggle: <details>, closed art sections, "Details for … readers" buttons (not the buttons that open a panel over the page). */
@@ -265,8 +268,8 @@ async function main() {
           localStorage.setItem('bazi.people.v1', people)
           localStorage.setItem('bazi.lang.v1', lang)
           localStorage.setItem('bazi.readingMode.v1', mode)
-          // Everything, combined, so every art and every combined verdict is checked (ROADMAP J16).
-          localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
+          // All thirteen arts, combined, so every art and every combined verdict is checked (ROADMAP J16, J118).
+          localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'world', combine: true, chosen: true }))
         }, [JSON.stringify(PEOPLE), lang, mode])
         const audit = async (where: string) => {
           await openAll(page)
@@ -458,14 +461,10 @@ async function main() {
           found.push(...(await page.evaluate(measure, `${lang}/${mode} today, an opened topic row and a split badge`)))
           pages++
           // An art switched off in the Today and Year ahead filters, which sit in the Adjust panel (ROADMAP J18).
-          for (const [tab, chips, adjust] of [['today', '.today-filter', '.today-adjust'], ['year', '.ya-filter', '.ya-adjust']]) {
+          for (const tab of ['today', 'year']) {
             await go(tab)
-            if (await page.locator(adjust).count()) {
-              await page.locator(adjust).first().click()
-              await settle(page)
-              await audit(`${tab}, Adjust panel`)
-            }
-            const chip = page.locator(`${chips} button.person-chip.active`).first()
+            if (await adjust()) await audit(`${tab}, Adjust panel`)
+            const chip = page.locator('.art-filter button.person-chip.active').first()
             if (await chip.count()) {
               await chip.click()
               await settle(page)
@@ -507,19 +506,28 @@ async function main() {
             await page.keyboard.press('Escape')
             await settle(page)
           }
+          // Each art's own calendar, behind the second button.
+          await page.locator('.plan-view-switch button').last().click()
+          await settle(page)
+          // Tap the 20th so the day's own notes and the "Your day" reading are measured too.
+          const day20 = async (where: string) => {
+            const day = page.locator('.grid button.day').nth(19)
+            if (!(await day.count())) return
+            await day.click()
+            await settle(page)
+            await audit(`${where}, day 20`)
+          }
           await each('.cal-groups button.person-chip', async (g) => {
             await audit(`calendar ${g}`)
+            // A family with one art has no second row.
+            if (!(await page.locator('.cal-arts button.person-chip').count())) return day20(`calendar ${g}`)
             await each('.cal-arts button.person-chip', async (a) => {
               await audit(`calendar ${g} / ${a}`)
-              // Tap the 20th so the day's own notes and the "Your day" reading are measured too.
-              const day = page.locator('.grid button.day').nth(19)
-              if (await day.count()) {
-                await day.click()
-                await settle(page)
-                await audit(`calendar ${g} / ${a}, day 20`)
-              }
+              await day20(`calendar ${g} / ${a}`)
             })
           })
+          await page.locator('.plan-view-switch button').first().click()
+          await settle(page)
         }
         if (mode === 'plain') {
           // The window above is 1280 px wide, so everything so far is the computer layout (ROADMAP

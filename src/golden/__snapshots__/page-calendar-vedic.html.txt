@@ -7,7 +7,7 @@
 </div>
 <div class="cal-groups">⟦U68aNld⟧
 <span class="small muted">Calendar of:</span>⟦cOT4m9M⟧
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>⟦Aq0xT_K⟧
+<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small" lang="ko">中 · 한 · 日</span>⟦bWQfTJt⟧
 </button>
 <button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>⟦PYUlZlq⟧
 </button>
@@ -15,9 +15,9 @@
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian<!-- --> <span class="small">पञ्चाङ्ग</span>⟦jn2ESil⟧
+<button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian<!-- --> <span class="small" lang="sa">पञ्चाङ्ग</span>⟦WVB5rPT⟧
 </button>
-<button class="person-chip" style="--accent:#1e5b3a;--gold:#a07a17;--accent3:#a07a17;--bg:#f3f0e2;--card:#fcfbf3;--border:#d4cdab;--heading:#184a2f;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif Thai&#x27;, &#x27;Sukhumvit Set&#x27;, &#x27;Leelawadee UI&#x27;, &#x27;Thonburi&#x27;, &#x27;Tahoma&#x27;, serif">Thai<!-- --> <span class="small">ปฏิทินไทย</span>⟦8bQyyNP⟧
+<button class="person-chip" style="--accent:#1e5b3a;--gold:#a07a17;--accent3:#a07a17;--bg:#f3f0e2;--card:#fcfbf3;--border:#d4cdab;--heading:#184a2f;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif Thai&#x27;, &#x27;Sukhumvit Set&#x27;, &#x27;Leelawadee UI&#x27;, &#x27;Thonburi&#x27;, &#x27;Tahoma&#x27;, serif">Thai<!-- --> <span class="small" lang="th">ปฏิทินไทย</span>⟦D7BHgAU⟧
 </button>
 </div>
 <div class="art-theme cal-theme" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif" data-art="vedic">⟦PYmFcNG⟧
@@ -314,7 +314,7 @@
 </div>
 ⟦U68aNld⟧
 ⟦cOT4m9M⟧
-⟦Aq0xT_K⟧
+⟦bWQfTJt⟧
 </button>
 ⟦PYUlZlq⟧
 </button>
@@ -322,9 +322,9 @@
 </button>
 </div>
 <div class="cal-arts">
-⟦jn2ESil⟧
+⟦WVB5rPT⟧
 </button>
-⟦8bQyyNP⟧
+⟦D7BHgAU⟧
 </button>
 </div>
 ⟦PYmFcNG⟧

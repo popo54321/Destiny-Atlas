@@ -49,7 +49,7 @@ export function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one:
             <b>{p.hardestMonths}</b>{' '}
             {names(ya.hardest)}
           </p>}
-          {rated && <div className="ya-strip" aria-label={p.monthByMonth}>
+          {rated && <div className="ya-strip" role="img" aria-label={`${p.monthByMonth}: ${ya.months.map((m) => `${m.label}: ${monthWord(m, lang)}`).join(', ')}`}>
             {ya.months.map((m) => (
               <span key={m.label} className={`ya-cell ${m.tone}`} data-ask-as="line" data-ask-say={`${m.label}: ${monthWord(m, lang)}`} title={`${m.label}: ${monthWord(m, lang)}`}>
                 {STRIP[lang][m.month - 1]}

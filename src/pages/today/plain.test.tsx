@@ -70,7 +70,7 @@ describe('Today in plain words', () => {
     savePeople([PEOPLE[0]])
     for (const lang of ['th', 'en'] as const) {
       const html = inLang(lang, () => renderToString(<TodayPage />))
-      const why = [...html.matchAll(/<span class="gd-slot-why muted">(.*?)<\/span><\/li>/g)].map((m) => m[1].replace(/<span class="gd-term">.*/, ''))
+      const why = [...html.matchAll(/<span class="gd-slot-why muted">(.*?)<\/span><\/li>/g)].map((m) => m[1].replace(/<span class="gd-term"[^>]*>.*/, ''))
       expect(why.length).toBeGreaterThan(50)
       expect(why.filter((t) => SCRIPT.test(t))).toEqual([])
     }

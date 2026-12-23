@@ -57,7 +57,7 @@ describe('Year ahead in plain words', () => {
     const shown = html
       // Only "How each art reads the year" may hold the arts' terms; the months fold up but are still checked.
       .replace(/<details class="small muted ya-how">[\s\S]*?<\/details>/g, '')
-      .replace(/<span class="(muted ya-term|small muted plain-term)">[^<]*<\/span>/g, '')
+      .replace(/<span class="(muted ya-term|small muted plain-term)"(?: lang="[a-z]+")?>[^<]*<\/span>/g, '')
       .replace(/<[^>]+>/g, ' ')
     expect(shown).not.toMatch(SCRIPT)
   })

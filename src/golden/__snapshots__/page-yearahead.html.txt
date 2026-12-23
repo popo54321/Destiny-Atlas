@@ -2,7 +2,7 @@
 ==================== en ====================
 
 <div class="calendar year-ahead" data-ask="true">⟦8Wwtagq⟧
-<h2>Year ahead<span class="small muted plain-term">流年</span>
+<h2>Year ahead<span class="small muted plain-term" lang="zh">流年</span>
 </h2>
 <div class="adjust-row">⟦DUE3i2d⟧
 <span class="small adjust-summary">12 months for Po, from December 2026</span>
@@ -13,7 +13,7 @@
 <b>Best months:</b> <!-- -->February 2027, March 2027, May 2027.</p>⟦O48Wr3P⟧
 <p>
 <b>Months that need the most care:</b> <!-- -->January 2027, July 2027, October 2027.</p>⟦tsmV0kf⟧
-<div class="ya-strip" aria-label="Month by month">⟦2psK_ig⟧
+<div class="ya-strip" role="img" aria-label="Month by month: December 2026: Good, January 2027: Needs care, February 2027: Very good, March 2027: Very good, April 2027: Very good, May 2027: Very good, June 2027: Mixed, July 2027: Needs care, August 2027: Split, September 2027: Split, October 2027: Needs care, November 2027: Very good">⟦H3iB5s2⟧
 <span class="ya-cell good" data-ask-as="line" data-ask-say="December 2026: Good" title="December 2026: Good">Dec</span>⟦YyA8K_c⟧
 <span class="ya-cell hard" data-ask-as="line" data-ask-say="January 2027: Needs care" title="January 2027: Needs care">Jan</span>⟦SGlnKhY⟧
 <span class="ya-cell good" data-ask-as="line" data-ask-say="February 2027: Very good" title="February 2027: Very good">Feb</span>⟦ViNZHMy⟧
@@ -2450,7 +2450,7 @@
 ==================== th ====================
 
 ⟦8Wwtagq⟧
-<h2>ดวง 12 เดือนข้างหน้า<span class="small muted plain-term">流年</span>
+<h2>ดวง 12 เดือนข้างหน้า<span class="small muted plain-term" lang="zh">流年</span>
 </h2>
 ⟦DUE3i2d⟧
 <span class="small adjust-summary">12 เดือนของ Po เริ่มตั้งแต่December 2026</span>
@@ -2461,7 +2461,7 @@
 ⟦O48Wr3P⟧
 <p>
 ⟦tsmV0kf⟧
-⟦2psK_ig⟧
+⟦H3iB5s2⟧
 ⟦YyA8K_c⟧
 ⟦SGlnKhY⟧
 ⟦ViNZHMy⟧

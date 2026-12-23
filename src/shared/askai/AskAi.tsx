@@ -46,7 +46,7 @@ function Panel({ title, body, within, people }: { title: string; body: string; w
       <SendText text={text} />
       <details>
         <summary>{w.see}</summary>
-        <pre className="ask-ai-text">{text}</pre>
+        <pre className="ask-ai-text" tabIndex={0}>{text}</pre>
       </details>
     </div>
   )

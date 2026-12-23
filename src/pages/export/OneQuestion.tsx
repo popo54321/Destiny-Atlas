@@ -93,7 +93,7 @@ function Maker({ who }: { who: PersonView }) {
         <>
           <details open>
             <summary>{w.see(text.length.toLocaleString('en-GB'))}</summary>
-            <pre className="ask-ai-text">{text}</pre>
+            <pre className="ask-ai-text" tabIndex={0}>{text}</pre>
           </details>
           <SendText text={text} />
         </>

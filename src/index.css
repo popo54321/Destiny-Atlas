@@ -39,12 +39,16 @@
   --serif: 'Noto Serif', 'Noto Serif Thai', Georgia, serif;
   /* The shell's friendly heading font. Mitr has Thai and Latin letters. */
   --display: 'Mitr', 'Noto Sans Thai', system-ui, sans-serif;
-  font: 16px/1.55 var(--sans);
+  font: 100%/1.55 var(--sans); /* the browser's own text size, 16px unless a person changed it */
   color: var(--text);
   background: var(--bg);
   color-scheme: light;
 }
 * { box-sizing: border-box; }
+/* What has tabindex -1 gets the focus from the app alone, never from Tab, so it needs no ring. */
+[tabindex='-1']:focus { outline: none; }
+/* Words for a screen reader alone. */
+.said-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 body {
   margin: 0;
   min-height: 100vh;
@@ -63,11 +67,11 @@ h2 { color: var(--heading, var(--accent)); font-size: 1.3rem; }
 
 /* Header (ROADMAP J17): one slim line with the cow's face and the name, the person's
    avatar and the "What to see" pill. The page tabs moved to the bottom bar (app/shell.css). */
-.app-header { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.35rem 0.6rem; margin-bottom: 0.9rem; background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 20px; box-shadow: 0 4px 0 -1px var(--moo-pink), 0 10px 24px -18px rgb(120 40 70 / 0.45); }
-.app-header h1 { display: flex; align-items: center; flex: 1 0 auto; margin: 0; font-size: 1.2rem; color: var(--text); }
+.app-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.35rem 0.6rem; margin-bottom: 0.9rem; background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 20px; box-shadow: 0 4px 0 -1px var(--moo-pink), 0 10px 24px -18px rgb(120 40 70 / 0.45); }
+.app-header h1 { display: flex; align-items: center; flex: 0 0 auto; margin: 0; font-size: 1.2rem; color: var(--text); }
 
-/* Short of room, the "What to see" button gives way, so nothing covers the name. */
-.header-tools { display: flex; flex-wrap: nowrap; align-items: center; gap: 0.4rem; margin-left: auto; flex: 0 1 auto; min-width: 0; }
+/* Short of room, the "What to see" button gives way, so nothing covers the name; with large text it goes to a line of its own. */
+.header-tools { display: flex; flex-wrap: nowrap; align-items: center; justify-content: flex-end; gap: 0.4rem; flex: 1 1 9rem; min-width: 0; }
 .header-tools > .avatar-switch { flex: 0 0 auto; }
 .header-tools > .lens-switch { min-width: 0; }
 .header-tools .lens-pill { min-height: 2.75rem; }
@@ -195,7 +199,7 @@ fieldset { min-width: 0; }
   cursor: pointer;
 }
 .to-top:focus-visible {
-  outline: 3px solid var(--moo-gold);
+  outline: 3px solid var(--gold);
   outline-offset: 2px;
 }
 @media (max-width: 900px) {

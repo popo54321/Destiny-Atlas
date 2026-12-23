@@ -5,4 +5,4 @@
 .sk-next b { display: block; }
 .sk-cal .day.sk-spell { border-style: dashed; }
 .sk-cal .day.sk-good { border-left: 3px solid var(--wood); }
-.sk-cal .day.sk-care { border-left: 3px solid var(--fire); }
+.sk-cal .day.sk-care { border-left: 3px dashed var(--fire); }

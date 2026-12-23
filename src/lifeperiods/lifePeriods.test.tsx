@@ -64,7 +64,7 @@ describe('life periods', () => {
     const items = en.split('<li class="lp-item').slice(1)
     expect(items).toHaveLength(8)
     for (const li of items) {
-      const bare = li.replace(/^[^>]*>/, '').replace(/<span class="small muted">.*?<\/span>/g, '').replace(/<[^>]*>/g, ' ')
+      const bare = li.replace(/^[^>]*>/, '').replace(/<span class="small muted"[^>]*>.*?<\/span>/g, '').replace(/<[^>]*>/g, ' ')
       expect(bare).not.toMatch(/[぀-ヿ㐀-鿿가-힯]/)
     }
   })
@@ -76,7 +76,7 @@ describe('life periods', () => {
     expect(th).toContain('ตอนนี้: บ้านและความรู้สึก ปี 2564 ถึง 2579')
     const items = th.split('<li class="lp-item').slice(1)
     for (const li of items) {
-      const bare = li.replace(/^[^>]*>/, '').replace(/<span class="small muted">.*?<\/span>/g, '').replace(/<[^>]*>/g, ' ')
+      const bare = li.replace(/^[^>]*>/, '').replace(/<span class="small muted"[^>]*>.*?<\/span>/g, '').replace(/<[^>]*>/g, ' ')
       expect(bare).not.toMatch(/[A-Za-z]{3,}/)
       expect(bare).not.toMatch(/[぀-ヿ㐀-鿿가-힯]/)
     }

@@ -163,12 +163,12 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         <button className="btn secondary" onClick={() => setYm(shift(ym, -1))} aria-label={w.prevMonth}>
           ‹ {w.prevMonth}
         </button>
-        <select value={ym.month} onChange={(e) => setYm({ ...ym, month: Number(e.target.value) })} aria-label={w.months[ym.month - 1]}>
+        <select value={ym.month} onChange={(e) => setYm({ ...ym, month: Number(e.target.value) })} aria-label={dw.month}>
           {w.months.map((m, k) => (
             <option key={m} value={k + 1}>{m}</option>
           ))}
         </select>
-        <select value={ym.year} onChange={(e) => setYm({ ...ym, year: Number(e.target.value) })} aria-label={String(ym.year)}>
+        <select value={ym.year} onChange={(e) => setYm({ ...ym, year: Number(e.target.value) })} aria-label={dw.year}>
           {(years.includes(ym.year) ? years : [...years, ym.year].sort((a, b) => a - b)).map((y) => (
             <option key={y} value={y}>{yearIn(y, lang)}</option>
           ))}
@@ -336,8 +336,10 @@ function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, said, lan
   return (
     <button className={cls} data-iso={iso} onClick={onOpen} aria-label={said.join(', ')} title={said.slice(1).join(' · ')}>
       {clash && <span className="mg-clash" aria-hidden="true" />}
-      {dot && <span className={`mg-dot ${dot}`} aria-hidden="true" />}
-      <span className="mg-num">{day}</span>
+      <span className="mg-top">
+        <span className="mg-num">{day}</span>
+        {dot && <span className={`mg-dot ${dot}`} aria-hidden="true" />}
+      </span>
       {trad && <span className="mg-trad">{trad.short}</span>}
       {trad?.word && <span className="mg-word">{trad.word}</span>}
       {label && (

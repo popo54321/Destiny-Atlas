@@ -3,6 +3,8 @@ import type { AppWords } from './words.types.ts'
 
 export const TH: AppWords = {
   backHome: 'Holy Moo: กลับหน้าแรก',
+  // The same as in index.html, where search engines read it.
+  homeTitle: 'Holy Moo ดูดวงฟรี ดวงวันนี้ สีมงคล หาฤกษ์',
   toTop: 'กลับขึ้นด้านบน',
   tagline: 'รวมทุกเรื่องมู จากทั่วโลก',
   loading: 'กำลังโหลด…',

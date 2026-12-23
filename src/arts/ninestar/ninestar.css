@@ -20,7 +20,7 @@
 .ns-mark.more { color: var(--muted); }
 .ns-mark.bad { background: #ecd0cb; color: #6d1f14; }
 .ns-cal .day.feel-good { border-left: 4px solid var(--wood); }
-.ns-cal .day.feel-bad { border-left: 4px solid var(--fire); }
+.ns-cal .day.feel-bad { border-left: 4px dashed var(--fire); }
 .ns-month { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 0.8rem; }
 .ns-month p { flex: 1; min-width: 220px; }
 .ns-grid.plain .ns-big { font-size: 1.2rem; line-height: 1.1; }
@@ -45,7 +45,6 @@
 .ns-key.good b { background: #e3f1df; }
 .ns-key.rest b { background: #e4e8ef; }
 .ns-key.care b { background: #f6ecd6; }
-.ns-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .ns-trip .ns-trip-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.6rem 1rem; align-items: end; margin: 0.6rem 0; }
 .ns-trip-controls label { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
 .ns-trip-controls select { width: 100%; min-width: 0; }

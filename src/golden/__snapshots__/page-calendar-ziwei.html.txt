@@ -7,7 +7,7 @@
 </div>
 <div class="cal-groups">⟦U68aNld⟧
 <span class="small muted">Calendar of:</span>⟦cOT4m9M⟧
-<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small">中 · 한 · 日</span>⟦MFJKPsm⟧
+<button class="person-chip active" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">East Asian<!-- --> <span class="small" lang="ko">中 · 한 · 日</span>⟦ImOpk1g⟧
 </button>
 <button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian and Thai<!-- --> <span class="small">भा · ไทย</span>⟦eCxmEJV⟧
 </button>
@@ -15,15 +15,15 @@
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small">萬年曆</span>⟦g23HNiQ⟧
+<button class="person-chip" style="--accent:#a8281e;--gold:#a87a1f;--accent3:#a87a1f;--bg:#f4ecdc;--card:#fbf6ec;--border:#d9c9a8;--heading:#a8281e;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif SC&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti SC&#x27;, &#x27;SimSun&#x27;, serif">Chinese almanac<!-- --> <span class="small" lang="zh">萬年曆</span>⟦YSBZ8YS⟧
 </button>
-<button class="person-chip active" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small">紫微</span>⟦pEPs-V7⟧
+<button class="person-chip active" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif">Zi Wei<!-- --> <span class="small" lang="zh">紫微</span>⟦io7ftWO⟧
 </button>
-<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small">玄空飛星</span>⟦yyXPQp8⟧
+<button class="person-chip" style="--accent:#1f6b52;--gold:#8a682c;--accent3:#8a682c;--bg:#edf2ea;--card:#fafcf7;--border:#c2d2bd;--heading:#195843;--heading-font:&#x27;Hoefler Text&#x27;, Georgia, &#x27;Kaiti TC&#x27;, &#x27;STKaiti&#x27;, &#x27;KaiTi&#x27;, &#x27;BiauKai&#x27;, &#x27;Noto Serif TC&#x27;, serif">Feng shui<!-- --> <span class="small" lang="zh">玄空飛星</span>⟦dKjUZ0j⟧
 </button>
-<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small">만세력</span>⟦aYyGgwI⟧
+<button class="person-chip" style="--accent:#1f4e8c;--gold:#b3261e;--accent3:#b08300;--bg:#f9f7f1;--card:#fffefa;--border:#dcd5c4;--heading:#1f4e8c;--heading-font:Georgia, &#x27;Nanum Myeongjo&#x27;, &#x27;AppleMyungjo&#x27;, &#x27;Batang&#x27;, &#x27;Noto Serif KR&#x27;, serif">Korean<!-- --> <span class="small" lang="ko">만세력</span>⟦H1Edcmn⟧
 </button>
-<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small">九星 六曜</span>⟦Q89KrCt⟧
+<button class="person-chip" style="--accent:#2b3a6b;--gold:#c0442a;--accent3:#c0442a;--bg:#f4f1e8;--card:#fdfbf6;--border:#d4cdbc;--heading:#24315c;--heading-font:&#x27;Iowan Old Style&#x27;, Georgia, &#x27;Hiragino Mincho ProN&#x27;, &#x27;Yu Mincho&#x27;, &#x27;YuMincho&#x27;, &#x27;Noto Serif JP&#x27;, &#x27;MS PMincho&#x27;, serif">Japanese<!-- --> <span class="small" lang="ja">九星 六曜</span>⟦l1F1bjQ⟧
 </button>
 </div>
 <div class="art-theme cal-theme" style="--accent:#5b2a86;--gold:#9a7419;--accent3:#9a7419;--bg:#f4eff6;--card:#fcfafd;--border:#d6c8df;--heading:#4a1f70;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif TC&#x27;, &#x27;Songti TC&#x27;, &#x27;PMingLiU&#x27;, &#x27;MingLiU&#x27;, serif" data-art="ziwei">⟦nE4mRJC⟧
@@ -248,7 +248,7 @@
 </div>
 ⟦U68aNld⟧
 ⟦cOT4m9M⟧
-⟦MFJKPsm⟧
+⟦ImOpk1g⟧
 </button>
 ⟦eCxmEJV⟧
 </button>
@@ -256,15 +256,15 @@
 </button>
 </div>
 <div class="cal-arts">
-⟦g23HNiQ⟧
+⟦YSBZ8YS⟧
 </button>
-⟦pEPs-V7⟧
+⟦io7ftWO⟧
 </button>
-⟦yyXPQp8⟧
+⟦dKjUZ0j⟧
 </button>
-⟦aYyGgwI⟧
+⟦H1Edcmn⟧
 </button>
-⟦Q89KrCt⟧
+⟦l1F1bjQ⟧
 </button>
 </div>
 ⟦nE4mRJC⟧

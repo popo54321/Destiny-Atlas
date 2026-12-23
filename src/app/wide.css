@@ -17,7 +17,6 @@
   padding: 1rem 1.5rem;
 }
 .layout-computer .app-main { min-width: 0; }
-.layout-computer main:focus { outline: none; }
 
 /* For keyboard users: the first Tab shows a button that jumps past the sidebar to the page. */
 .skip-link {

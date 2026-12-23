@@ -62,6 +62,8 @@ export function matchPanels(): void {
       moving = true
       history.go(more)
     }
+    // Back from a panel the page stays where it is: the browser would put it where it was when the panel opened.
+    if (more > 0) history.scrollRestoration = 'manual'
     for (let i = 0; i < more; i++) history.pushState({ ...history.state, panels: panelsIn(history.state) + 1 }, '')
   })
 }
@@ -69,6 +71,7 @@ export function matchPanels(): void {
 /** After the browser's Back or Forward: closes the panels this entry no longer has. */
 export function panelsMoved(): void {
   moving = false
+  history.scrollRestoration = 'auto'
   for (const { close } of opened.slice(panelsIn(history.state)).reverse()) close()
   matchPanels()
 }

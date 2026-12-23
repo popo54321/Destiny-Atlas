@@ -2434,3 +2434,25 @@ Already in HANDOVER.md, "How to run and work": the test set-up, trying another d
 **Merging J118.** Git stops in two files, as its lines have moved. Take this branch's version of both, then put in again:
 - `match/ArtCard.tsx`, `Points`: `role="img"` on `.mt-mark`. `match/Answer.tsx`: `role="group"` on `.mt-bars`.
 - `yearahead/MonthCard.tsx`: `lang={termLang(term, lang)}` on both `.ya-term` in `Said`, with its import; `said-only` for `ya-sr`. `yearahead/YearCard.tsx`: `role="img"` and the longer `aria-label` on `.ya-strip`.
+
+## J118 (added 23 December 2026)
+
+**A new page tells itself.** `document.title` is "<page> · Holy Moo" in the reader's language (App.tsx); Home has `homeTitle`, in Thai the same as `<title>` in `index.html` (tested). `src/app/Arrived.tsx`, drawn beside the page inside its Suspense, gives the focus to the page's first `h2` once the page is there. It leaves the focus alone on the first page of a visit, when a panel holds it, and when the page has already placed it. A page without a heading of its own goes in `UNNAMED` in App.tsx (Readings, Birth details, Calendar): a screen reader gets one, nobody sees it.
+
+**Moving to a part of a page:** `goTo(id)` in `src/core/ui/goTo.ts` scrolls there, still for "reduce motion", and gives the focus to its heading. `focusOn(el)` gives the focus without scrolling. `scrollWay()` is the only place that asks about motion. Don't write `scrollIntoView({ behavior: 'smooth' })` by hand. `[tabindex='-1']:focus` has no ring, for the whole app, as only code puts the focus there.
+
+**Entries in a list** (`ShelfDetail`): the focus goes to the entry's heading, and on Back to the card with the same title, which also brings the list back to where it was. So a card and its entry must have the same title. `back.ts` turns off the browser's own scrolling back for that step (`history.scrollRestoration`); it used to put the list at its top.
+
+**Red and green.** What needs care always has a second sign: a square dot (month, Year ahead, Bazi's calendar), a broken line (ten-year periods, life periods, the calendars of Nine Star Ki, numerology, moon stations and India), an underline (the year's strip), or a word. New marks must keep to this; `src/app/looks.test.ts` holds the ones there are.
+
+**Terms in their own script** carry `lang`, from `termLang(text, page, han)` in `src/i18n/termLang.ts`, which goes by the letters. `Native`, `Note` and `Head` (`PlainTerm.tsx`), `TermText`, the `Term` of Bazi, Saju and Nine Star Ki, the calendar's day panel, the reading's headings, Year ahead and About the arts use it. Tests that strip these spans must allow a `lang` on them.
+
+**Large text.** The root is `font: 100%`. In the header "What to see" goes to a second line when there is no room, names in the bottom bar wrap, and in a phone's month the dot goes under the date.
+
+**`.said-only`** (index.css) is the one class for words for a screen reader alone.
+
+**`npm run contrast`** now uses the choice `world`, waits until a page has loaded and its slow parts are in, and opens the arts' own calendars. Since J19 it had missed those, as they sit behind the Calendar's second button. It takes longer (about 8 minutes here on a busy machine), and the pull request's build runs it.
+
+**Now wrong in HANDOVER:** the line that says each art on Calendar was always checked by `npm run contrast` (590; true again now); `.ya-sr` and `.ns-sr`; the month's "red dot"; `ReadPage`'s own `goTo`.
+
+**When joining J123:** App.tsx: keep J123's `mainRef` place and add `begun` beside it. While the app is locked the title should be `homeTitle` (`locked || tab === HOME`). On the first page after the welcome screen J123 gives the focus to `main`; `Arrived` leaves the first page alone, so that stays. J123's `DateField` already ties its message to its boxes (Y12) and `LangButtons` marks its languages (Y8).

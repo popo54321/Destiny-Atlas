@@ -5,6 +5,8 @@
 /* The room the bottom bar takes, plus the iPhone home bar or Android gesture bar under it. */
 :root { --bar-room: calc(4.25rem + env(safe-area-inset-bottom, 0px)); }
 .app { padding-bottom: calc(var(--bar-room) + 1rem); }
+/* What Tab reaches comes to rest over the bar, never behind it. */
+html:has(.bottom-bar) { scroll-padding-bottom: calc(var(--bar-room) + 0.5rem); }
 
 .bottom-bar {
   position: fixed;
@@ -37,7 +39,7 @@
   line-height: 1.2;
 }
 /* Thai stacks marks above the letters (วันนี้, เพิ่มเติม): a tight line would cut them off. */
-.bottom-bar button > span:last-child { max-width: 100%; line-height: 1.7; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bottom-bar button > span:last-child { max-width: 100%; line-height: 1.7; overflow-wrap: anywhere; hyphens: auto; }
 .bottom-bar-icon { font-size: 1.3rem; line-height: 1; }
 .bottom-bar button:hover { background: #fff5f8; }
 .bottom-bar button[aria-current='page'] { background: var(--moo-pink); color: var(--accent); }

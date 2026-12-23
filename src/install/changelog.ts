@@ -12,6 +12,27 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Easier to see and to find your way',
+      notes: [
+        'In the Calendar, days that need care now have a small red square, and good days keep the green dot.',
+        'Go back from a dream, a charm or a festival and the list is where you left it.',
+        'With large text on your phone, the dates in the month and the buttons at the top are no longer cut off.',
+        'Screen readers now say which page or entry has opened.',
+      ],
+    },
+    th: {
+      title: 'ดูง่ายขึ้น หาที่เดิมเจอ',
+      notes: [
+        'ในปฏิทิน วันที่ต้องระวังเป็นสี่เหลี่ยมเล็กๆ สีแดง ส่วนวันดียังเป็นจุดกลมสีเขียวเหมือนเดิม',
+        'อ่านความฝัน เครื่องราง หรือเทศกาลแล้วกดย้อนกลับ รายการจะอยู่ตรงที่ดูค้างไว้',
+        'ตั้งตัวหนังสือใหญ่ในมือถือ วันที่ในปฏิทินกับปุ่มด้านบนก็ไม่โดนตัดแล้ว',
+        'โปรแกรมอ่านหน้าจอบอกแล้วว่าเปิดหน้าไหนหรือเรื่องไหนอยู่',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Saved good days match the screen',
       notes: ['The calendar file you save in English from Good days for one person now counts the tradition you follow. Before, a few days in it could have a different grade from the screen.'],
     },

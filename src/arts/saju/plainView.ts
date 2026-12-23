@@ -99,7 +99,7 @@ const EN: SajuViewWords = {
   daeunTitle: 'Your life in ten-year periods',
   age: (n) => `age ${n}`,
   daeunNote:
-    'Tap a box to see each of its ten years, and tap it again to go back to the next five. Each box starts at the age shown; the grey age is the Korean count, one or two years higher. The top word is what the first five years are about, the bottom word the last five. A green top edge means a helpful stretch, gold a mix and red one that needs care.',
+    'Tap a box to see each of its ten years, and tap it again to go back to the next five. Each box starts at the age shown; the grey age is the Korean count, one or two years higher. The top word is what the first five years are about, the bottom word the last five. A green top edge means a helpful stretch, gold a mix, and a broken red edge one that needs care.',
   now: 'now',
   showYears: 'See each of these ten years',
   yearByYear: (a, b) => `Year by year, ${a}–${b}`,
@@ -162,7 +162,7 @@ const TH: SajuViewWords = {
   daeunTitle: 'ชีวิตคุณทีละสิบปี',
   age: (n) => `อายุ ${n}`,
   daeunNote:
-    'กดช่องไหนก็ได้เพื่อดูทีละปีในช่วงนั้น กดซ้ำเพื่อกลับมาดูห้าปีข้างหน้า คำบนคือห้าปีแรก คำล่างคือห้าปีหลัง ขอบบนสีเขียวคือช่วงดี สีทองคือมีทั้งดีและไม่ดี สีแดงคือช่วงที่ต้องระวัง เลขสีเทาคืออายุแบบเกาหลี ซึ่งมากกว่าหนึ่งหรือสองปี',
+    'กดช่องไหนก็ได้เพื่อดูทีละปีในช่วงนั้น กดซ้ำเพื่อกลับมาดูห้าปีข้างหน้า คำบนคือห้าปีแรก คำล่างคือห้าปีหลัง ขอบบนสีเขียวคือช่วงดี สีทองคือมีทั้งดีและไม่ดี เส้นประสีแดงคือช่วงที่ต้องระวัง เลขสีเทาคืออายุแบบเกาหลี ซึ่งมากกว่าหนึ่งหรือสองปี',
   now: 'ตอนนี้',
   showYears: 'ดูทีละปีในสิบปีนี้',
   yearByYear: (a, b) => `ทีละปี ${a}–${b}`,

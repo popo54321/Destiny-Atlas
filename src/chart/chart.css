@@ -33,7 +33,7 @@ button.link { border: 0; background: none; padding: 0; text-align: start; color:
 .period .period-note { font-size: 0.7rem; }
 .period.now { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); background: var(--card); }
 .period.v-favourable { border-top-color: var(--wood); }
-.period.v-challenging { border-top-color: var(--fire); }
+.period.v-challenging { border-top-color: var(--fire); border-top-style: dashed; }
 .period .now-tag { position: absolute; top: -0.75rem; left: 50%; transform: translateX(-50%); padding: 0 0.6rem; border-radius: 999px; background: var(--accent); color: #fbf3e4; font-size: 0.75rem; white-space: nowrap; }
 /* A real gold in every art: the Korean reading's own second colour is red, which here means hard. */
 .period.v-mixed { border-top-color: #a87a1f; }

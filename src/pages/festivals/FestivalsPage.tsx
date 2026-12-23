@@ -188,11 +188,11 @@ function YearSwitch({ year, onChange }: { year: number; onChange: (y: number) =>
   const w = useWords(FESTIVAL_WORDS)
   return (
     <div className="festival-year" role="group" aria-label={w.year}>
-      <button className="btn" onClick={() => onChange(year - 1)} disabled={year <= FESTIVAL_YEARS.from} aria-label={w.prevYear}>
+      <button className="btn" onClick={() => onChange(year - 1)} disabled={year <= FESTIVAL_YEARS.from} aria-label={`${w.prevYear}: ${w.yearName(year - 1)}`}>
         ‹ {w.yearName(year - 1)}
       </button>
       <strong className="festival-year-now">{w.yearName(year)}</strong>
-      <button className="btn" onClick={() => onChange(year + 1)} disabled={year >= FESTIVAL_YEARS.to} aria-label={w.nextYear}>
+      <button className="btn" onClick={() => onChange(year + 1)} disabled={year >= FESTIVAL_YEARS.to} aria-label={`${w.nextYear}: ${w.yearName(year + 1)}`}>
         {w.yearName(year + 1)} ›
       </button>
     </div>
