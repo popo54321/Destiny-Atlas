@@ -13,7 +13,13 @@ export interface CustomsWords {
   sixNote: string
   /** The other peoples' entries on the clash-year page: ages they mark, and no clash. */
   ages: string
-  /** The bar over the list: how many are ticked, and the button that takes them all off or brings them back. */
+  /** Under a people whose art is chosen: why it is ticked. */
+  comesWith: (name: string) => string
+  /** After a tap on it: why it stays, and how to take it off. */
+  locked: (name: string) => string
+  /** The same with everything chosen. */
+  lockedAll: string
+  /** The bar over the list: how many are ticked by hand, and the button that takes them all off or brings them back. */
   ticked: (n: number) => string
   takeAllOff: string
   takenOff: (n: number) => string

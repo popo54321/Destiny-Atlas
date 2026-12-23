@@ -12,11 +12,9 @@ import type { BirthCustom, Born } from '../../sections/birth/customTypes.ts'
 import { BIRTH_WORLD } from '../../sections/birth/handle.ts'
 import { SMALL_ARTS } from '../../sections/small/registry.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
-import { useFollowed } from '../../shared/lens/customs.ts'
-import { isWide, shownOrigins, useLens } from '../../shared/lens/lens.ts'
+import { shownOrigins, useLens } from '../../shared/lens/lens.ts'
 import { cultureName } from '../../shared/lens/lensLabel.ts'
-import { useWorld } from '../../shared/lens/useWorld.ts'
-import { shownWith } from '../../systems/regions.ts'
+import { useSplit, useWorld } from '../../shared/lens/useWorld.ts'
 import { Sources } from '../shelf/Shelf.tsx'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
@@ -26,14 +24,7 @@ import { CUSTOM_WORDS } from './customWords.ts'
 
 type Go = (tab: string) => void
 
-/** Splits a list by the choice in "What to see": with everything chosen, only the followed peoples' stand out, as in the other topics. */
-function useShown(list: readonly BirthCustom[]): { shown: BirthCustom[]; rest: BirthCustom[] } {
-  const { lens } = useLens()
-  const followed = useFollowed()
-  const mine = isWide(lens) ? followed : shownOrigins(lens)
-  const has = (x: BirthCustom) => shownWith(x).some((o) => mine.includes(o))
-  return { shown: list.filter(has), rest: list.filter((x) => !has(x)) }
-}
+const originsOf = (x: BirthCustom) => x.origins
 
 /** `named` prints whose it is; the ages have it in their titles. */
 function Custom({ x, born, go, named }: { x: BirthCustom; born: Born | null; go: Go; named?: boolean }) {
@@ -84,7 +75,7 @@ function Custom({ x, born, go, named }: { x: BirthCustom; born: Born | null; go:
 function Rest({ list, born, go, id }: { list: BirthCustom[]; born: Born | null; go: Go; id: 'birthday' | 'ages' }) {
   const folds = useFolds()
   return (
-    <WorldFold entries={list} peopleOf={(x) => x.origins} folds={folds} id={id}>
+    <WorldFold entries={list} peopleOf={originsOf} folds={folds} id={id}>
       {(entries) => entries.map((x) => <Custom key={x.id} x={x} born={born} go={go} named={id === 'birthday'} />)}
     </WorldFold>
   )
@@ -93,12 +84,12 @@ function Rest({ list, born, go, id }: { list: BirthCustom[]; born: Born | null; 
 /** On Your birthday: what goes with the same day or month elsewhere. */
 export function BirthdayElsewhere({ born, go }: { born: Born | null; go: Go }) {
   const w = useWords(CUSTOM_WORDS)
-  const { shown, rest } = useShown([...BIRTHDAY_CUSTOMS, ...useWorld(BIRTH_WORLD).birthday])
+  const { near, rest } = useSplit([...BIRTHDAY_CUSTOMS, ...useWorld(BIRTH_WORLD).birthday], originsOf)
   return (
     <section className="card birth-elsewhere">
       <h3>{w.birthdayTitle}</h3>
       <p className="small muted">{w.birthdayIntro}</p>
-      {shown.map((x) => (
+      {near.map((x) => (
         <Custom key={x.id} x={x} born={born} go={go} named />
       ))}
       <Rest list={rest} born={born} go={go} id="birthday" />
@@ -110,12 +101,12 @@ export function BirthdayElsewhere({ born, go }: { born: Born | null; go: Go }) {
 export function AgesElsewhere({ born, go }: { born: Born | null; go: Go }) {
   const w = useWords(CUSTOM_WORDS)
   const { lens } = useLens()
-  const { shown, rest } = useShown([...CAREFUL_AGES, ...useWorld(BIRTH_WORLD).ages])
-  const indian = !isWide(lens) && shownOrigins(lens).includes('indian')
+  const { near, rest } = useSplit([...CAREFUL_AGES, ...useWorld(BIRTH_WORLD).ages], originsOf)
+  const indian = shownOrigins(lens).includes('indian')
   return (
     <section className="card birth-elsewhere">
       <h3>{w.agesRest}</h3>
-      {shown.map((x) => (
+      {near.map((x) => (
         <Custom key={x.id} x={x} born={born} go={go} />
       ))}
       {indian && (
@@ -136,14 +127,14 @@ export function AgesElsewhere({ born, go }: { born: Born | null; go: Go }) {
 export function HappyAges({ born, go }: { born: Born | null; go: Go }) {
   const [lang] = useLang()
   const w = useWords(CUSTOM_WORDS)
-  const { shown, rest } = useShown([...HAPPY_AGES, ...useWorld(BIRTH_WORLD).happy])
+  const { near, rest } = useSplit([...HAPPY_AGES, ...useWorld(BIRTH_WORLD).happy], originsOf)
   const next = born && nextAge(born.birth, todayYmd(), LONG_LIFE_AGES)
   return (
     <Fold title={w.happyTitle} note={w.happyNote} className="happy-ages">
       <div className="card birth-elsewhere">
         {next && <p className="birth-lead">{next.now ? w.isNow(next.age) : w.turns(next.age, shortDate(next.on, lang))}</p>}
         <p>{w.happyIntro}</p>
-        {[...shown, ...rest].map((x) => (
+        {[...near, ...rest].map((x) => (
           <Custom key={x.id} x={x} born={born} go={go} />
         ))}
       </div>

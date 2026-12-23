@@ -4,7 +4,7 @@
 //
 // To add entries, write `src/sections/<topic>/world/<name>.ts` with a default export of the lists it
 // fills (their names are in the topic's world.ts). Nothing else needs an edit: every file in the folder is
-// found by itself, and the page, the filters, the "rest of the world" fold and "Customs only" in "What to
+// found by itself, and the page, the filters, the "rest of the world" fold and the customs in "What to
 // see" follow. sections/world.test.ts checks every entry.
 import { FIRST_SIX, type OriginId } from '../systems/regions.ts'
 import type { WorldCharms } from './charms/world.ts'

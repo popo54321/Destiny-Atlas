@@ -8,6 +8,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
 import { SMALL_ARTS } from '../../sections/small/registry.ts'
+import { setFollowed } from '../../shared/lens/customs.ts'
 import ShortPage from './ShortPage.tsx'
 
 let root: Root | null = null
@@ -39,6 +40,7 @@ function draw(page: ReactElement) {
 /** One card of the page, opened. */
 async function card(id: string): Promise<HTMLElement> {
   close()
+  act(() => setFollowed(SMALL_ARTS.map((a) => a.origin))) // so that it stands in the page, not in the closed line
   draw(<ShortPage go={() => {}} list={SMALL_ARTS.filter((a) => a.id === id)} />)
   const fold = box.querySelector<HTMLDetailsElement>('.short-part > details')!
   act(() => {

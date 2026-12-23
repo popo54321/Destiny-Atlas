@@ -15,7 +15,7 @@ import { getLang, type Lang } from '../../i18n/lang.ts'
 import { FAMILIES, GROUPS, familyInfo, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
 import { getFollowed } from './customs.ts'
 import { answerNewArts } from './newArts.ts'
-import { OLD_FAMILIES, ORIGINS, type OriginId, type RegionId } from '../../systems/regions.ts'
+import { OLD_FAMILIES, ORIGINS, shownWith, toldWith, type OriginId, type Owned, type RegionId } from '../../systems/regions.ts'
 
 /**
  * One part of a mix: a whole culture, or one art of a culture that has several. The arts carry
@@ -137,6 +137,24 @@ export function lensCultures(lens: Lens): CultureId[] {
  */
 export function shownOrigins(lens: Lens = getLensState().lens): OriginId[] {
   return [...new Set<OriginId>([...lensCultures(lens), ...getFollowed()])]
+}
+
+/**
+ * The chosen culture that brings a people's customs along, so that they can't be taken off (J124): its own, or
+ * for the Javanese and Balinese the culture that holds their art. Null for a people whose customs are followed freely.
+ */
+export const broughtBy = (o: OriginId, lens: Lens = getLensState().lens): CultureId | null => lensCultures(lens).find((c) => toldWith({ origins: [o] }).includes(c)) ?? null
+
+/** Whether a people's customs are the person's own: brought by a chosen culture, or followed. */
+export const isMine = (o: OriginId, lens: Lens = getLensState().lens): boolean => broughtBy(o, lens) !== null || getFollowed().includes(o)
+
+/**
+ * Whether an entry always shows, with the person's own. A chosen culture brings the peoples under it too (Irish charms
+ * with Western), but not with everything chosen, when Western would bring half of Europe into every list.
+ */
+export function isOwn(e: Owned, lens: Lens = getLensState().lens): boolean {
+  const mine = shownOrigins(lens)
+  return isWide(lens) ? e.origins.some((o) => isMine(o, lens)) : shownWith(e).some((o) => mine.includes(o))
 }
 
 /** The arts a choice holds, in the culture-by-culture order. */
@@ -327,7 +345,7 @@ export type CultureFilter<T extends string> = T | 'mine' | null
 export function startFilter<T extends string>(options: readonly T[], lens: Lens = getLensState().lens): CultureFilter<T> {
   if (isWide(lens)) return null
   const cultures: readonly string[] = lensCultures(lens)
-  const direct = options.filter((o) => cultures.includes(o))
+  const direct = options.filter((o) => broughtBy(o as string as OriginId, lens))
   // A page with nothing Western itself can still have something Latvian, which Western shows too.
   const own = direct.length ? direct : options.filter((o) => ORIGINS[o as string as OriginId]?.withCultures.some((c) => cultures.includes(c)))
   if (!own.length) return null

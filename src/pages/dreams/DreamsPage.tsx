@@ -13,7 +13,7 @@ import { THAI_UNDO, SANOOK_UNDO } from '../../sections/dreams/after.ts'
 import { DREAM_CHOICES } from '../../sections/dreams/choices/index.ts'
 import { COUNTRY_READINGS } from '../../sections/dreams/countries.ts'
 import { COMMON_DREAMS, DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
-import { DREAM_THEMES, type Dream, type DreamNote, type DreamTheme } from '../../sections/dreams/types.ts'
+import { DREAM_THEMES, type Dream, type DreamNote, type DreamTheme, type WorldDream } from '../../sections/dreams/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
@@ -30,6 +30,7 @@ import { WhatHappened } from './WhatHappened.tsx'
 import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { DREAMS_WORLD } from '../../sections/world.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
+import { isMine } from '../../shared/lens/lens.ts'
 import { useWorld } from '../../shared/lens/useWorld.ts'
 import { DREAMS_WORDS } from './words.ts'
 import './dreams.css'
@@ -84,9 +85,9 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
   const more = world.readings.filter((r) => r.dream === d.id)
   const own = world.dreams.find((x) => x.id === d.id)?.readings ?? []
   const shared = world.shared.find((x) => x.dream === d.id)
-  const followed = useFollowed()
-  /** The rest of the world's pages stay in the fold with its readings; those of a followed people join the dream's own. */
-  const away = [...new Set([...more.filter((r) => !followed.includes(r.tradition)), ...(shared ? [shared] : [])].flatMap((r) => r.sources))]
+  useFollowed()
+  /** The rest of the world's pages stay in the fold with its readings; those of a people chosen or followed join the dream's own. */
+  const away = [...new Set([...more.filter((r) => !isMine(r.tradition)), ...(shared ? [shared] : [])].flatMap((r) => r.sources))]
   for (const c of [...(COUNTRY_READINGS[d.id] ?? []), ...own, ...more]) {
     const where = c.where && <span className="small muted">{t(c.where)}</span>
     books.push({
@@ -120,7 +121,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
           <button type="button" className="btn secondary" onClick={onAfter}>🌤️ {w.after.title}</button>
         </div>
       </Part>
-      <Sources sources={allSources(d, more.filter((r) => followed.includes(r.tradition)))} />
+      <Sources sources={allSources(d, more.filter((r) => isMine(r.tradition)))} />
     </ShelfDetail>
   )
 }
@@ -233,12 +234,17 @@ export default function DreamsPage() {
     )
 
   const { found: all, meant, near, care } = searchDreams(DREAMS, query)
-  // A dream only the rest of the world reads (J104): in the fold, open when a search finds nothing else.
-  const away = (care ? [] : searchDreams(elsewhere, query).found).filter((d) => !theme || d.theme === theme)
+  // A dream only other peoples read (J104): in the list when one of them is the person's own, else in the fold, open when a search finds nothing else.
+  const others = (care ? [] : searchDreams(elsewhere, query).found).filter((d) => !theme || d.theme === theme)
+  const own = (d: WorldDream) => d.readings.some((r) => isMine(r.tradition))
+  const away = others.filter((d) => !own(d))
   const inTheme = all.filter((d) => !theme || d.theme === theme)
   // A group left on must not hide the one dream someone typed the name of.
-  const outside = !inTheme.length && all.length > 0
+  const outside = !inTheme.length && !others.some(own) && all.length > 0
+  const mine = outside ? [] : others.filter(own)
   const found = outside ? all : inTheme
+  const shown = mine.length + found.length
+  const otherCard = (d: WorldDream) => <ShelfCard key={d.id} title={`${d.icon} ${t(d.names)}`} sub={w.themes[d.theme]} text={t(d.calm)} tags={d.readings.map((r) => w.countries[r.tradition])} onOpen={() => show(d.id)} />
   const reset = () => { setQuery(''); setTheme(null) }
   const offers = (near.length ? near : COMMON_DREAMS.slice(0, 8).flatMap((id) => DREAMS.filter((d) => d.id === id))).map((d) => ({ id: d.id, label: `${d.icon} ${t(d.names)}` }))
   return (
@@ -254,14 +260,15 @@ export default function DreamsPage() {
         <button type="button" className="btn secondary" onClick={() => go({ page: 'after' })}>🌤️ {w.after.title}</button>
       </div>
       {/* The kind of dream sits behind Adjust (ROADMAP J20); the search box stays in view. */}
-      <ShelfAdjust shown={found.length} total={DREAMS.length} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
+      <ShelfAdjust shown={shown} total={Math.max(DREAMS.length, shown)} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
         <Picker label={w.theme} options={DREAM_THEMES.map((id) => ({ id, label: w.themes[id] }))} value={theme} onChange={setTheme} />
       </ShelfAdjust>
       {meant && <ShelfNote>{shelf.didYouMean(meant.join(' '))}</ShelfNote>}
       {outside && <ShelfNote>{shelf.outsideFilter}</ShelfNote>}
       {care && <Care />}
-      {!care && !found.length && !away.length && query.trim() && <ShelfNotFound query={query} near={near.length > 0} offers={offers} onOpen={show} onReset={reset} />}
-      {found.length > 0 && <ShelfList pose="dream" total={DREAMS.length} shown={found.length} onReset={reset}>
+      {!care && !shown && !away.length && query.trim() && <ShelfNotFound query={query} near={near.length > 0} offers={offers} onOpen={show} onReset={reset} />}
+      {shown > 0 && <ShelfList pose="dream" total={DREAMS.length} shown={shown} onReset={reset}>
+        {mine.map(otherCard)}
         {found.map((d) => (
           <ShelfCard
             key={d.id}
@@ -273,14 +280,8 @@ export default function DreamsPage() {
           />
         ))}
       </ShelfList>}
-      <WorldFold entries={away} peopleOf={(d) => originsIn(d.readings.map((r) => r.tradition))} folds={folds} startOpen={!!query.trim() && !found.length}>
-        {(l) => (
-          <div className="shelf-cards">
-            {l.map((d) => (
-              <ShelfCard key={d.id} title={`${d.icon} ${t(d.names)}`} sub={w.themes[d.theme]} text={t(d.calm)} tags={d.readings.map((r) => w.countries[r.tradition])} onOpen={() => show(d.id)} />
-            ))}
-          </div>
-        )}
+      <WorldFold entries={away} peopleOf={(d) => originsIn(d.readings.map((r) => r.tradition))} folds={folds} startOpen={!!query.trim() && !shown}>
+        {(l) => <div className="shelf-cards">{l.map(otherCard)}</div>}
       </WorldFold>
       <About />
     </div>

@@ -6,7 +6,7 @@
 // A card shows the first line of why people go; a place's page has the rest.
 // The data is in src/sections/pray/data.ts.
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import type { CultureFilter } from '../../shared/lens/lens.ts'
+import { isOwn, type CultureFilter } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
@@ -189,7 +189,7 @@ export default function PrayPage({ go }: Partial<TabProps>) {
   // Starts on the tradition chosen in the header, in whatever country its places stand (ROADMAP J22).
   // The rest of the world's places come once the page has drawn (J100).
   const { places: world } = useWorld(PRAY_WORLD)
-  const followed = useFollowed()
+  useFollowed()
   const folds = useFolds()
   const every = world.length ? [...PLACES, ...world] : PLACES
   const origins = originsIn([...PRAY_ORIGINS, ...world.flatMap((p) => p.origins)])
@@ -267,7 +267,7 @@ export default function PrayPage({ go }: Partial<TabProps>) {
   // A filter left on must not hide the one place someone typed the name of.
   const outside = !matching.length && all.length > 0 && !!query.trim()
   const places = outside ? all : matching
-  const counts = wishCounts(tradition || country ? every : [...PLACES, ...world.filter((p) => p.origins.some((o) => followed.includes(o)))], country, tradition, deity)
+  const counts = wishCounts(tradition || country ? every : [...PLACES, ...world.filter((p) => isOwn({ origins: p.origins }))], country, tradition, deity)
   const deityCounts = DEITY_IDS.map((id) => ({ id, n: every.filter((p) => deitiesOf(p.id).includes(id)).length }))
   const on = [filterLabel(tradition, names, lang), deity && t(DEITIES[deity].names), wish && `${WISH_ICON[wish]} ${w.wish[wish]}`, country && w.countries[country]].filter((x): x is string => !!x)
   const card = (p: Place) => (

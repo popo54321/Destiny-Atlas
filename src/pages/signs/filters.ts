@@ -3,9 +3,8 @@ import { search, searchIndex, type SearchIndex, type SearchOptions } from '../..
 import { SIGN_WORDS } from '../../sections/signs/searchWords.ts'
 import { showsPeople } from '../../shared/lens/useWorld.ts'
 import type { WorldSigns } from '../../sections/signs/world.ts'
-import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
+import { getLensState, inFilter, isMine, isWide, type CultureFilter } from '../../shared/lens/lens.ts'
 import { SIGN_TOPICS, type Sign, type SignTopic } from '../../sections/signs/types.ts'
-import { getFollowed } from '../../shared/lens/customs.ts'
 import { FIRST_SIX, originRank, shownWith, originsIn, type OriginId } from '../../systems/regions.ts'
 
 /** Every phrase a sign answers to: its names, its local names and its search words. */
@@ -33,8 +32,8 @@ export function withReadings(list: readonly Sign[], more: WorldSigns['readings']
   })
 }
 
-/** Whether a reading stands open on a sign's page and as a tag on its card: the first six's as always, another people's when the filter or the followed peoples bring it. */
-export const readingShows = (t: OriginId, first: CultureFilter<OriginId>): boolean => FIRST_SIX.includes(t) || getFollowed().includes(t) || (!!first && showsPeople(first, t))
+/** Whether a reading stands open on a sign's page and as a tag on its card: the first six's as always, another people's when the filter, the choice or the followed peoples bring it. */
+export const readingShows = (t: OriginId, first: CultureFilter<OriginId>): boolean => FIRST_SIX.includes(t) || isMine(t) || (!!first && showsPeople(first, t))
 
 /** The signs that match the filters (null means any), in the list's order. */
 export function filterSigns(list: readonly Sign[], topic: SignTopic | null, tradition: CultureFilter<OriginId>): Sign[] {
@@ -53,8 +52,9 @@ export function signTraditions(list: readonly Sign[]): OriginId[] {
   return originsIn(list.flatMap((s) => s.readings.map((r) => r.tradition)))
 }
 
-/** A sign's readings, the chosen tradition first, then the rest in the order of the table of peoples. */
+/** A sign's readings, the filter's first or, with none, the person's own, then the rest in the order of the table of peoples. */
 export function orderedReadings(s: Sign, first: CultureFilter<OriginId>): Sign['readings'] {
-  const rank = (t: OriginId) => (first && showsPeople(first, t) ? -1 : originRank(t))
+  const lead = first ?? (isWide(getLensState().lens) ? null : 'mine')
+  const rank = (t: OriginId) => (lead && showsPeople(lead, t) ? -1 : originRank(t))
   return s.readings.map((r, i) => ({ r, i })).sort((a, b) => rank(a.r.tradition) - rank(b.r.tradition) || a.i - b.i).map((x) => x.r)
 }

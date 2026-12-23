@@ -31,6 +31,7 @@ import { FESTIVAL_WORDS } from './words.ts'
 import './festivals.css'
 import { FESTIVALS_WORLD } from '../../sections/world.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
+import { isOwn } from '../../shared/lens/lens.ts'
 import { restOf, useWorld } from '../../shared/lens/useWorld.ts'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
@@ -212,7 +213,7 @@ export default function FestivalsPage({ go }: TabProps) {
   // Starts on the culture chosen in the header (ROADMAP J16).
   // The rest of the world's come once the page has drawn (J100).
   const { festivals: world } = useWorld(FESTIVALS_WORLD)
-  const followed = useFollowed()
+  useFollowed()
   const folds = useFolds()
   const origins = originsIn([...FESTIVAL_ORIGINS, ...world.flatMap((f) => f.origins)])
   const [culture, setCulture] = useCultureFilter(origins)
@@ -235,8 +236,8 @@ export default function FestivalsPage({ go }: TabProps) {
 
   // This year reads as the 12 months from today; any other year as its own calendar year.
   const thisYear = year === today.year
-  // Without a filter the list is the app's own six calendars and the peoples followed; the rest of the world is in the fold.
-  const all = [...FESTIVALS, ...(culture ? world : world.filter((f) => f.origins.some((o) => followed.includes(o))))]
+  // Without a filter the list is the app's own six calendars and the peoples chosen or followed; the rest of the world is in the fold.
+  const all = [...FESTIVALS, ...(culture ? world : world.filter((f) => isOwn(f)))]
   const inYear = (l: readonly Festival[], by: { culture?: typeof culture; kind: Kind | null }) => (thisYear ? yearAhead(l, today, by) : festivalsOf(l, year, by))
   const list = inYear(all, { culture, kind })
   const rest = inYear(restOf(FESTIVALS, world, list.map((x) => x.f), (l) => [...l], (f) => f.origins), { kind })

@@ -2310,3 +2310,17 @@ Names, a person's numbers and each home now carry `updated`; the later copy wins
 **Edits outside the job's folders:** `core/text` (safe, ordinal; case.ts and list.ts are J111's, letter for letter), `core/time/zone.ts`, `astro/`, `testSetup.ts`, `calendar/gooddays/{sun,agree,person}.ts` and three tests there, `yearahead/`, `match/advice.ts`, `systems/{context,together}.ts`, `arts/{types,planetMoves}.ts`, `sections/birth/chong.ts`, `sections/small/{yearWeekdays,sevenNumbers,lifeGraph}.ts`, `pages/moves`, `pages/small/{SevenNumbers,LifeGraph}.tsx`, `pages/calendar/plainCalendar.test.tsx`.
 
 `clean` (with J110, J111, J113 and J117) is merged in.
+
+## J124 (added 23 December 2026)
+
+**Customs that come with a tradition (J124).** All rules are in `src/shared/lens/lens.ts`; pages must not compare `getFollowed()` or `lensCultures()` with an entry's peoples themselves.
+- `broughtBy(people, lens)`: the chosen culture that brings a people, or null when it is free. It comes from `GROUPS` and `ORIGINS`, so a culture added later is locked by itself. The Javanese and Balinese come with Java and Bali, as in `toldWith`. The Irish, Greeks and others under Western stay free.
+- `isMine(people)`: brought or followed. `isOwn(entry)`: whether an entry belongs in the list and not in the fold. A choice with Western brings Irish entries into look-up lists as before; Everything doesn't.
+- `sortWorld` with no filter: the person's own first, then the page's others. With everything chosen: followed peoples first, the page's list as it was, then entries of the later cultures (Burmese, Tibetan, Java and Bali), which used to fall in the fold. `useSplit` does the same for pages without a filter, and now serves the birth pages and Short readings.
+- Storage is untouched: `bazi.customs.v1` holds only what was ticked by hand. A tick under a lock stays, "Untick all" keeps it, and it shows again when the art goes. The bar counts only ticks that can come off.
+- `LockedRow` in `CustomsOnly.tsx`: `aria-disabled`, the reason by `aria-describedby`, and a `role="status"` line after a tap. Playwright needs `click({ force: true })` on it.
+- Short readings: own arts under their questions, the rest in `WorldFold` by region (this took the place of the menu by part of the world). With nothing of the choice (Chinese alone), the line is open under a note. Card files are still all fetched ahead (`src/pages/small/cards.ts`).
+- Lucky home: the single Korean tip shows beside Thai (it was hidden for Thai with Korean); Korean alone still opens on Thai and feng shui with that tip on top.
+- Dreams: a dream only a chosen people reads stands in the list. Chants with Everything: other chosen peoples' prayers come after the Thai groups.
+
+Old HANDOVER lines now wrong: J98 "filter by region is worth adding"; J100 "With none, everything shows as before and only followed peoples' entries join it" and the name "Customs only" (now "Customs"); J108 "The page. `smallRegions` … `yoursFirst`" (both gone); J103's `thinFirst` is `ownFirst`, and `tipFor` is gone.

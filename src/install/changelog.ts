@@ -9,6 +9,7 @@ export interface ChangeEntry {
 }
 
 export const CHANGELOG: ChangeEntry[] = [
+  { date: '2026-12-23', en: { title: 'Choose a tradition and its customs come with it', notes: ['Choose Thai under “What to see”, and Thai festivals, charms, signs and prayers are ticked for you and stay on. It works the same for every tradition with fortune telling in the app, even if you choose only one of its arts.', 'Peoples without fortune telling in the app, such as Turkish or Irish, are still yours to tick and untick. Nothing you ticked before is lost.', 'On the pages under More, your own traditions come first. Short readings does this too, with the rest of the world in one line at the end.'] }, th: { title: 'เลือกตำราไหน ความเชื่อของชาตินั้นมาด้วย', notes: ['เลือกไทยใน “ดูดวงแบบไหน” แล้ว เทศกาล เครื่องราง ลางบอกเหตุ และบทสวดของไทยจะเลือกให้เองและแสดงเสมอ ตำราอื่นที่มีในแอปก็เหมือนกัน ถึงจะเลือกแค่ศาสตร์เดียว', 'ชาติที่ยังไม่มีดวงในแอป เช่น ตุรกีหรือไอร์แลนด์ ยังเลือกและเอาออกเองได้ ที่เคยเลือกไว้ไม่หายไปไหน', 'หน้าต่างๆ ในเมนูเพิ่มเติมแสดงของตำราที่เลือกไว้ก่อน หน้าคำทำนายสั้นๆ ก็เหมือนกัน ส่วนของที่อื่นในโลกรวมอยู่บรรทัดเดียวท้ายหน้า'] } },
   {
     date: '2026-12-23',
     en: {

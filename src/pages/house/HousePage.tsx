@@ -3,7 +3,7 @@
 // can be narrowed by whose belief and which part of the home. The data is in
 // src/sections/house/data.ts.
 import { useState } from 'react'
-import { isWide, shownOrigins, useLens } from '../../shared/lens/lens.ts'
+import { isOwn, isWide, shownOrigins, useLens } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
@@ -18,7 +18,7 @@ import { Lines, OriginPicker, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail,
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
 import { openNames } from '../names/handoff.ts'
-import { filterTips, shownTraditions, startTraditions, thinFirst, tipFor, tipTopics } from './filters.ts'
+import { filterTips, shownTraditions, startTraditions, ownFirst, tipTopics } from './filters.ts'
 import { HOUSE_WORLD } from '../../sections/world.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { restOf, useWorld } from '../../shared/lens/useWorld.ts'
@@ -72,14 +72,13 @@ export default function HousePage({ go }: TabProps) {
   // Starts on the culture chosen in the header (ROADMAP J16).
   const { lens } = useLens()
   // India and Japan show only when "What to see" includes them (J42).
-  const followed = useFollowed()
+  useFollowed()
   const { tips: world } = useWorld(HOUSE_WORLD)
   const folds = useFolds()
-  // With everything chosen, the rest of the world waits in the fold but for the peoples followed (J100).
-  const mine = world.filter((x) => tipFor(x, isWide(lens) ? followed : shownOrigins(lens)))
+  const mine = world.filter((x) => isOwn({ origins: [x.tradition] }, lens))
   const traditions = originsIn([...shownTraditions(shownOrigins(lens)), ...mine.map((x) => x.tradition)])
   const [tradition, setTradition] = useCultureFilter<OriginId>(startTraditions(traditions))
-  const all = thinFirst([...TIPS, ...mine].filter((x) => traditions.includes(x.tradition)), isWide(lens) ? [] : shownOrigins(lens))
+  const all = ownFirst([...TIPS, ...mine].filter((x) => traditions.includes(x.tradition)), isWide(lens) ? [] : shownOrigins(lens))
   const [topic, setTopic] = useState<HouseTopic | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {

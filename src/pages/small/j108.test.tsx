@@ -7,7 +7,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
 import { SMALL_ARTS } from '../../sections/small/registry.ts'
-import { _resetFollowed, toggleFollow } from '../../shared/lens/customs.ts'
+import { _resetFollowed, setFollowed, toggleFollow } from '../../shared/lens/customs.ts'
 import { setLens } from '../../shared/lens/lens.ts'
 import ShortPage from './ShortPage.tsx'
 
@@ -44,6 +44,7 @@ function show(ids?: string[]) {
 }
 const titles = () => [...box.querySelectorAll('.short-part > details .fold-title')].map((t) => t.textContent)
 async function card(id: string): Promise<HTMLElement> {
+  act(() => setFollowed(SMALL_ARTS.map((a) => a.origin))) // so that it stands in the page, not in the closed line
   show([id])
   const fold = box.querySelector<HTMLDetailsElement>('.short-part > details')!
   act(() => {
@@ -62,25 +63,38 @@ function choose(select: HTMLSelectElement, value: string) {
 const born = (date: string, time?: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date, time: time ?? '12:00', timeUnknown: !time }))
 const on = (iso: string) => vi.setSystemTime(new Date(`${iso}T05:00:00Z`))
 
-describe('the filter by part of the world', () => {
-  it('cuts the page down to one part, and back', () => {
+describe('the rest of the world', () => {
+  const line = () => box.querySelector<HTMLDetailsElement>('.world-fold')
+  const open = (d: HTMLDetailsElement) =>
+    act(() => {
+      d.open = true
+      d.dispatchEvent(new Event('toggle'))
+    })
+  it('waits in one closed line, by part of the world (J124)', () => {
     show()
-    const select = box.querySelector<HTMLSelectElement>('.short-filter select')!
-    expect(select.options[0].textContent).toBe(`All (${SMALL_ARTS.length})`)
-    expect([...select.options].slice(1).reduce((n, o) => n + Number(/\((\d+)\)$/.exec(o.textContent!)![1]), 0)).toBe(SMALL_ARTS.length)
-    choose(select, 'east')
-    expect(titles()).toEqual(['Korea’s New Year fortune book', 'Korea’s three careful years'])
-    choose(select, '')
-    expect(titles()).toHaveLength(SMALL_ARTS.length)
+    expect(line()!.open).toBe(false)
+    open(line()!)
+    const rows = [...line()!.querySelectorAll<HTMLDetailsElement>('.fold-body > details')]
+    expect(rows.map((r) => r.querySelector('.fold-title')!.textContent)).toEqual(['Tibet, Mongolia and Central Asia (3)', 'The Middle East and Africa (7)', 'The West (5)', 'The Americas and the Pacific (5)'])
+    open(rows[0])
+    expect(rows[0].textContent).toContain('The Turkic animal year')
   })
-  it('isn’t there when everything is from one part', () => {
+  it('is open, under a line that says why, when nothing here belongs to the choice', () => {
+    setLens('culture:chinese')
+    show()
+    expect(box.querySelector('.lens-only')!.textContent).toContain('nothing here from the Chinese tradition')
+    expect(line()!.open).toBe(true)
+  })
+  it('isn’t there when everything is the person’s own', () => {
+    act(() => toggleFollow('maya'))
     show(['maya', 'maya-year'])
-    expect(box.querySelector('.short-filter')).toBeNull()
+    expect(line()).toBeNull()
+    expect(titles()).toHaveLength(2)
   })
-  it('puts the person’s own cultures first, and the peoples they follow', () => {
+  it('leaves the person’s own cultures and the peoples they follow in the page', () => {
     setLens('culture:western')
     show()
-    expect(titles().slice(0, 3)).toEqual(['The medieval moon book', 'The Moon when you were born', 'Thai seven numbers'])
+    expect(titles().slice(0, -1)).toEqual(['The medieval moon book', 'The Moon when you were born', 'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates'])
     setLens('all')
     act(() => toggleFollow('maya'))
     show()

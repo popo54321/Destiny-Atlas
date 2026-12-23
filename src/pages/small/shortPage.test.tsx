@@ -8,6 +8,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
 import { SMALL_ARTS, type SmallArt } from '../../sections/small/registry.ts'
+import { _resetFollowed, setFollowed } from '../../shared/lens/customs.ts'
 import { setLens } from '../../shared/lens/lens.ts'
 import ReadPage from '../readings/ReadPage.tsx'
 import YearAheadPage from '../yearahead/YearAheadPage.tsx'
@@ -24,6 +25,7 @@ beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-12-22T05:00:00Z') })
   localStorage.clear()
   _resetPeopleCache()
+  _resetFollowed()
   go.mockClear()
 })
 afterEach(() => {
@@ -43,6 +45,8 @@ function draw(page: ReactElement) {
 }
 const show = (list?: readonly SmallArt[]) => draw(<ShortPage go={go} list={list} />)
 const folds = () => [...box.querySelectorAll<HTMLDetailsElement>('.short-part > details')]
+/** Follows every people with a small art, so that all of them stand in the page. */
+const everybody = () => act(() => setFollowed(SMALL_ARTS.map((a) => a.origin)))
 const wait = async (ok: () => boolean) => {
   for (let i = 0; i < 100 && !ok(); i++) await act(() => new Promise((r) => setTimeout(r, 20)))
 }
@@ -58,24 +62,32 @@ async function open(i: number): Promise<string> {
 const headings = () => [...box.querySelectorAll('h3')].map((h) => h.textContent)
 
 describe('the Short readings page', () => {
-  it.each(['culture:thai', 'culture:chinese', 'all'] as const)('has every small art with %s chosen', (lens) => {
+  const graph = 'Thai life graph'
+  const weekdays = 'The Thai year’s lucky and unlucky weekdays'
+  it.each([
+    ['culture:thai', ['Thai seven numbers', graph, weekdays]],
+    ['culture:chinese', []],
+    ['art:saju', ['Korea’s New Year fortune book', 'Korea’s three careful years']],
+    ['all', ['Thai seven numbers', graph, 'Korea’s New Year fortune book', 'Korea’s three careful years', weekdays]],
+  ] as const)('with %s shows the person’s own, and the rest in the line at the end (J124)', (lens, own) => {
     nid()
     setLens(lens)
     show()
-    // Every small art, in the order of the page: birth, today, then the year.
-    // The person's own cultures come first under each heading.
-    const thai = lens === 'culture:thai'
-    const graph = 'Thai life graph'
-    const weekdays = 'The Thai year’s lucky and unlucky weekdays'
+    expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([...own, `From the rest of the world (${SMALL_ARTS.length - own.length})`])
+  })
+  it('has every small art for someone who follows all their peoples, in the order of the questions', () => {
+    nid()
+    everybody()
+    show()
     expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([
-      'Thai seven numbers', ...(thai ? [graph] : []), 'Maya day count (Cholq’ij)', ...(thai ? [] : [graph]), 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday', 'Your day in the Aztec day count',
+      'Thai seven numbers', 'Maya day count (Cholq’ij)', graph, 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday', 'Your day in the Aztec day count',
       'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count', 'Today’s name in the Zoroastrian calendar', 'First sight of the new moon', 'The nine-day count of Bénin', 'The nights of the moon in Hawaiʻi', 'The old Chechen and Ingush week', 'The ancient Egyptian book of days', 'Babylonian lucky days', 'The Eight Stars',
-      ...(thai ? [weekdays] : []), 'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years', ...(thai ? [] : [weekdays]), 'The eight Mongolian seats',
+      'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years', weekdays, 'The eight Mongolian seats',
     ])
-    expect(folds()).toHaveLength(SMALL_ARTS.length)
     expect(headings()).toEqual(['Your birth', 'Today', 'Your year'])
   })
   it('says whose art each is before the reading', async () => {
+    everybody()
     nid()
     show()
     expect(await open(0)).toMatch(/Thai tradition\. Uses your birth date\..*What helps you/)
@@ -83,6 +95,7 @@ describe('the Short readings page', () => {
     expect(await open(folds().findIndex((f) => f.textContent!.includes('Korea’s New Year fortune book')))).toMatch(/Korean tradition\. Uses your birth date\..*Your verse for 2027/)
   })
   it('reads in Thai', async () => {
+    everybody()
     nid()
     setLang('th')
     show()
@@ -90,6 +103,7 @@ describe('the Short readings page', () => {
     expect(await open(1)).toMatch(/ที่มา: ชาวมายา · ดูจากวันเกิด.*วันของคุณ/)
   })
   it('asks a newcomer for the birth date, and still names every reading', async () => {
+    everybody()
     show()
     expect(folds()).toHaveLength(SMALL_ARTS.length)
     expect(await open(1)).toContain('This one needs your birth date.')
@@ -102,6 +116,7 @@ describe('the Short readings page', () => {
     expect(await open(0)).toMatch(/No birth details needed\.A calm night/)
   })
   it('asks for the time only where a card needs it', async () => {
+    everybody()
     nid({ timeUnknown: true })
     show([SMALL_ARTS[0], { ...SMALL_ARTS[1], needs: ['date', 'time'] }])
     expect(await open(0)).toContain('What helps you')
