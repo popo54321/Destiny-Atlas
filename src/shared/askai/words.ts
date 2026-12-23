@@ -22,7 +22,7 @@ const EN: AskAiWords = {
   copiedOn: (day) => `Copied on ${day}`,
   within: (places) => `Part of: ${places}`,
   born: (name, date, time, place, gender) => `${name}: born ${date} (AD), ${time}${place ? `, ${place}` : ''}, ${gender}`,
-  bornDateOnly: (name, date) => `${name}: born ${date} (AD). Birth time, birthplace and sex not given; the app counted Bangkok and male.`,
+  assumed: { both: 'Birthplace and sex not given; the app counted Bangkok and male.', place: 'Birthplace not given; the app counted Bangkok.', sex: 'Sex not given; the app counted male.' },
   timeUnknown: 'birth time unknown',
   yearsNote: 'Years from 2400 to 2599, or marked BE, are Thai Buddhist years: take away 543 for AD.',
 }

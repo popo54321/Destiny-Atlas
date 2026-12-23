@@ -7,7 +7,7 @@ import type { PersonView } from '../../people/usePerson.ts'
 import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
 import { Sheet } from '../../shared/sheet/Sheet.tsx'
 import { PurposeOptions } from '../gooddays/PurposeOptions.tsx'
-import { artName, type Saved } from './dayParts.ts'
+import { artName, placeName, type Saved } from './dayParts.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 
 interface Props {
@@ -62,7 +62,7 @@ function DayChoices({ purpose, saved, set, who, allArts, toggle }: Props) {
           onChange={(v) => set({ place: v as Saved['place'] })}
           options={[
             { value: 'bangkok', text: pick(W).bangkok },
-            { value: 'birth', text: `${pick(W).birthPlace}${who?.birthPlace ? ` (${who.birthPlace.name})` : ''}`, disabled: !who?.birthPlace },
+            { value: 'birth', text: `${pick(W).birthPlace}${who?.birthPlace ? ` (${placeName(who.birthPlace)})` : ''}`, disabled: !who?.birthPlace },
           ]}
         />
         <label className="today-check">

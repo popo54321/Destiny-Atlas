@@ -79,7 +79,7 @@ function birthLine(p: ExportPerson): string {
     `- Name: ${p.name}`,
     `- Born: ${isoOf(i.date)} ${t}, ${i.timeZone} (${offsetLabel(i.timeZone, p.chart.utcMillis)})${place ? `, ${place}` : ''}`,
     `- Gender: ${i.gender}`,
-    ...(p.dateOnly ? ['- Only the birth date was given. The birthplace and gender above were assumed, so treat anything that depends on them as unsure.'] : []),
+    ...(p.dateOnly ? [`- The ${p.dateOnly === true ? 'birthplace and gender' : p.dateOnly === 'sex' ? 'gender' : 'birthplace'} above ${p.dateOnly === true ? 'were' : 'was'} not given but assumed, so treat anything that depends on ${p.dateOnly === true ? 'them' : 'it'} as unsure.`] : []),
     `- Birth moment (UTC): ${new Date(p.chart.utcMillis).toISOString().slice(0, 16).replace('T', ' ')}`,
     `- Bazi pillars: ${pillars}; ${rules.join('; ')}`,
   ].join('\n')

@@ -2181,3 +2181,26 @@ Everything of the art is in `src/arts/javabali/`: `birth.ts` (which day a birth 
 **Old HANDOVER lines now wrong:** 42 (shared/settings.ts), 108 (build:next, contrast --next), 136 to 166 (test version), 477 and 568 (Good days words files), 1382 (`todayIso` is in core/time), 1965 (channel.test.ts is gone; the key count is in `store.test.ts` only). `CLAUDE.md` "Only main" still holds.
 
 **Edits outside the job's folders:** `App.tsx`, `app/SideBar.tsx`, `app/words*`, `index.css`, `app/wide.css` (the badge); `reminders/notify.ts`; `shared/agree/memo.ts`; `people/thaiNames.ts`; `i18n/dates.ts`; import lines in `pages/` (calendar, today/dayParts, gooddays, monthdays, dreams/Diary, reminders) and in `arts/bazi` (BaziCalendar, DayPage, calendarSettings); `arts/vedic/words.th.ts` and `yearAheadWords.th.ts` (Gemini only); `tsconfig.node.json` (vite/client types, which channel.ts used to bring). J112 also edits `run` in agree.ts and `artDay` in finder.ts: keep its `safeOr` in `run`, and `artDay` stays deleted.
+
+## J117 (added 23 December 2026)
+
+**Is there a real person yet (J123 asks this).** `isUnfilled(person)` in `src/people/people.ts` is the one place: no birth date, a birth date still to come, or the old untouched example (nameless man, 1 January 1990, noon, Bangkok). A new person now opens with `NEW_FORM` (`chart/formState.ts`): empty date, no time. `DEFAULT_FORM` only recognises the old example. Anyone saved with 1 January 1990 and anything else filled in is real and isn't asked. `updatePerson` sets `confirmed` when real details equal the old example.
+
+**The birth form's pieces.** `src/chart/BirthFields.tsx`: `BirthDate`, `BirthTime`, `BirthSex`, `BirthPlace`, each with its own messages. `ChartForm` and Home's `QuickStart` use them; another screen can too. `BirthDate` takes 1900 to today. 1900 is the one earliest year, because Mahabote and the Tibetan calendar start there. Pass `keep` where the date is saved as it is typed: only whole dates come out, so the last whole one stays. Leave it out where a button sends the date.
+
+**`DateField`** says what is wrong for every date box: short year (a quiet hint while typing), impossible year, too early, not come yet (`past`), no such day, half filled in. It uses the browser's own form check, so a form with a submit button can't be sent with half a date. Thai digits work.
+
+**`dateOnly` on a person** is now `true` (place and sex both assumed), `'place'` or `'sex'` (that one still assumed). A birth time no longer clears it, nor does a guessed time. `updatePerson(id, form, given)` takes what the person has just said, even if it equals what was there (tapping Male when it is ticked, picking Bangkok). `timeGuess.dateOnly` is only read from older data.
+
+**A time box left empty** with "I don't know" unticked is read as an unknown time, not as an error.
+
+**Town search** (`src/chart/engine/places.ts`). The letters typed decide the language asked (the service finds Thai letters only with `language=th`); each town's name in the other language comes from a second request by its number. A place keeps `name` in English and may have `th`; show it with `placeNameIn(place, lang)` or `placeLabel`. Known towns: `BUILT_IN_PLACES`, `thaiTowns.ts` (77 provinces and holiday towns, moved from the Nine Star Ki trip planner, which shares it, with short names such as โคราช) and `worldTowns.ts` (654 towns, 16.5 KB zipped, its own file, loaded when the box is first touched). They answer alone when the service can't be reached or takes over 8 seconds, and the box says so. The service gets the letters typed or a town's number, a language, a count and a format: no birth details, name, saved place, cookie or referrer. `places.test.ts` holds this.
+
+**Back** (`src/app/back.ts`). Each open panel has its own history entry (`{ moo: n, panels: 1 }`). `useBackCloses(open, close)` is unchanged for callers; for screens opened one over the other pass how many are open, as `DreamsPage` does. A page that uses the hook gets both the browser's Back and Android's.
+
+**Now wrong in HANDOVER:** in J76, "the mark goes when the time, place or sex changes" and "for the untouched example … is confirmed when they type 12:00"; in J82, that taking a guess back "puts `dateOnly` back"; in J93, `homeTown/towns.ts` is gone; in J17, Back and panels only spoke of Android.
+
+**When joining:**
+- `PlaceSearch.tsx` and `placeSearch.test.tsx`: J113's fix is in here as its own commit (997e9a4), so take this branch's version. `searchPlaces` now returns `{ places, offline }`.
+- `HomePage.tsx`, `people.ts` (`personLabel`), `firstMinute.test.tsx`: J110 changes nearby lines; keep both.
+- The web app keeps only files it has already fetched for offline use (`public/sw.js`), so `worldTowns` is there offline only once the box was used online. The Android app has every file. The offline job needs to include it.

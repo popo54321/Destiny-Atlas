@@ -15,7 +15,7 @@ import SubTabs from './app/SubTabs.tsx'
 import PersonAvatar from './app/PersonAvatar.tsx'
 import SideBar from './app/SideBar.tsx'
 import { useLayout } from './app/layout.ts'
-import { backStep, closeNewestPanel, depthOf, depthState, openPanels } from './app/back.ts'
+import { backStep, closeNewestPanel, depthOf, depthState, matchPanels, openPanels, panelsIn, panelsMoved } from './app/back.ts'
 import { isNative } from './install/native.ts'
 import { Cow, CowFace } from './mascot/Cow.tsx'
 
@@ -58,6 +58,8 @@ export default function App() {
     const known = depthOf(history.state)
     if (known === null) history.replaceState(depthState(0), '')
     depth.current = known ?? 0
+    // The page was loaded again on a panel's entry: the panel is gone.
+    matchPanels()
     // The browser's Back and Forward buttons, and links such as <a href="#today">.
     const onMove = () => {
       const n = depthOf(history.state)
@@ -66,6 +68,7 @@ export default function App() {
         depth.current += 1
         history.replaceState(depthState(depth.current), '')
       } else depth.current = n
+      panelsMoved()
       const next = fromHash()
       if (next !== tabNow.current) {
         tabNow.current = next
@@ -84,7 +87,8 @@ export default function App() {
     if (!TABS.some((t) => t.id === id)) return
     if (id !== tabNow.current) {
       depth.current += 1
-      history.pushState(depthState(depth.current), '', `#${id}`)
+      // From an open panel, the new screen takes the place of the panel's entry.
+      history[panelsIn(history.state) ? 'replaceState' : 'pushState'](depthState(depth.current), '', `#${id}`)
       tabNow.current = id
       setTab(id)
     }

@@ -2,9 +2,9 @@
 // button, or a weekday button for the day's Thai colours alone. Time, place and sex wait for the
 // pages that need them.
 import { Suspense, lazy, useState, type ReactNode } from 'react'
-import DateField from '../../core/ui/DateField.tsx'
-import { nowIn } from '../../core/time/index.ts'
+import { BirthDate } from '../../chart/BirthFields.tsx'
 import { KEYS, readJson, remove, writeJson } from '../../core/store/index.ts'
+import type { FormState } from '../../chart/formState.ts'
 import { useWords } from '../../core/text/t.ts'
 import { startWithDate } from '../../people/people.ts'
 import type { BirthDay } from '../../sections/birth/birthday.ts'
@@ -27,12 +27,8 @@ const savedDay = (): BirthDay | null => {
 export default function QuickStart({ onDone, children }: { onDone: () => void; children: ReactNode }) {
   const w = useWords(QUICK_WORDS)
   const lens = useLens()
-  const [date, setDate] = useState('')
-  // The old Thai year question (J68) has been answered for this date.
-  const [yearChecked, setYearChecked] = useState(false)
+  const [birth, setBirth] = useState<Pick<FormState, 'date' | 'thaiYearChecked'>>({ date: '' })
   const [day, setDay] = useState(savedDay)
-  // Nobody is born after today, wherever on the map today is latest.
-  const [latest] = useState(() => nowIn('Pacific/Kiritimati').iso)
   const pickDay = (d: BirthDay | null) => {
     setDay(d)
     if (d) writeJson(KEYS.birthWeekday, d)
@@ -46,30 +42,14 @@ export default function QuickStart({ onDone, children }: { onDone: () => void; c
           className="quick-date"
           onSubmit={(e) => {
             e.preventDefault()
-            if (!date) return
-            startWithDate(date, yearChecked)
+            if (!birth.date) return
+            startWithDate(birth.date, birth.thaiYearChecked)
             onDone()
           }}
         >
           <h3>{w.title}</h3>
-          <DateField
-            label={w.birthDate}
-            value={date}
-            onChange={(d) => {
-              if (d.slice(0, 4) !== date.slice(0, 4)) setYearChecked(false)
-              setDate(d)
-            }}
-            max={latest}
-            onOldYear={
-              yearChecked
-                ? undefined
-                : (d) => {
-                    setDate(d)
-                    setYearChecked(true)
-                  }
-            }
-          />
-          <button type="submit" className="btn" disabled={!date}>
+          <BirthDate label={w.birthDate} value={birth} onChange={setBirth} />
+          <button type="submit" className="btn" disabled={!birth.date}>
             {w.see}
           </button>
           <p className="small muted">{w.later}</p>

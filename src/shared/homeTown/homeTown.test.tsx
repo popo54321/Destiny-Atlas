@@ -9,8 +9,8 @@ import { timesPlace } from '../../pages/gooddays/timesPlace.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { BANGKOK } from '../../core/time/index.ts'
 import { PlaceChoice } from './PlaceChoice.tsx'
-import { homePlace, parseHome, placeNameIn, savedHome, setHome, switchHome } from './homeTown.ts'
-import { TOWNS, townName } from './towns.ts'
+import { homePlace, parseHome, savedHome, setHome, switchHome } from './homeTown.ts'
+import { BUILT_IN_PLACES as TOWNS, placeNameIn, townName } from '../../chart/engine/places.ts'
 
 const g = globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }
 g.IS_REACT_ACT_ENVIRONMENT = true
@@ -52,7 +52,7 @@ describe('the saved town', () => {
   it('has a Thai name for every built-in town', () => {
     for (const p of TOWNS) expect(townName(p.name, 'th'), p.name).toMatch(/^[ก-๙ฯ]+$/)
     expect(placeNameIn(BANGKOK, 'th')).toBe('กรุงเทพฯ')
-    expect(placeNameIn(UBON, 'th')).toBe('Ubon Ratchathani')
+    expect(placeNameIn(UBON, 'th')).toBe('อุบลราชธานี')
   })
 })
 

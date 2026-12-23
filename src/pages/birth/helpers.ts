@@ -5,7 +5,6 @@ import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
 import { THAI_DAY_START } from '../../arts/thaiRules.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
-import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { ANIMAL_TH } from '../../people/thaiNames.ts'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
@@ -13,11 +12,11 @@ import { PLACES } from '../../sections/pray/data.ts'
 import type { Place } from '../../sections/pray/types.ts'
 import { BIRTH_WORDS } from './words.ts'
 
-/** The chosen person, or null when nobody's birth details are in yet (the app's first form is an example date). */
+/** The chosen person, or null when nobody's birth details are in yet. */
 export function useBirthPerson() {
   const [lang] = useLang()
   const { view, index } = usePersonChart()
-  if (!view || JSON.stringify(view.person.form) === JSON.stringify(DEFAULT_FORM)) return null
+  if (!view) return null
   const [year, month, day] = view.person.form.date.split('-').map(Number)
   const birth: YMD = { year, month, day }
   // The Thai day starts at 06:00: a birth before that belongs to the day before, as on the Thai chart.

@@ -62,6 +62,12 @@ const set = (el: HTMLInputElement | HTMLSelectElement, v: string) =>
     Object.getOwnPropertyDescriptor(Object.getPrototypeOf(el), 'value')!.set!.call(el, v)
     el.dispatchEvent(new Event(el.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true }))
   })
+const typeDate = (d: string, m: string, y: string) => {
+  const [day, month] = box.querySelectorAll('select')
+  set(day, d)
+  set(month, m)
+  set(box.querySelector<HTMLInputElement>('.date-field input')!, y)
+}
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!
 
 describe('the short way in', () => {
@@ -127,6 +133,37 @@ describe('the short way in', () => {
 })
 
 describe('people already saved', () => {
+  it('without a birth date that can be read, no name stands over the reading for everyone', async () => {
+    const nameless = async (form: object, words: string) => {
+      draw('home', { people: [{ ...ANN, form: { ...ANN.form, ...form } }] })
+      await wait(() => !!box.querySelector('.your-day'))
+      expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck')
+      expect(box.querySelector('.moo-hero')!.textContent).not.toContain('Ann')
+      expect(box.querySelector('.moo-hero')!.textContent).toContain(words)
+      act(() => root!.unmount())
+      box.remove()
+    }
+    await nameless({ date: '' }, 'Your birth date')
+    await nameless({ date: '2037-04-15' }, 'Your birth date')
+    await nameless({ place: null, manualZone: '' }, 'reading for everyone')
+  })
+  it('someone with no name has a number in the heading once there are two', async () => {
+    const nameless = { ...ANN, form: { ...ANN.form, name: '' } }
+    draw('home', { people: [nameless] })
+    expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck')
+    act(() => root!.unmount())
+    box.remove()
+    draw('home', { people: [{ ...ANN, id: 'p1' }, nameless] })
+    expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck for Person 2')
+  })
+  it('keep their name when Home’s short form fills in their missing date', () => {
+    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ ...ANN, form: { ...ANN.form, date: '' } }], activeId: 'p0', meId: 'p0' }))
+    _resetPeopleCache()
+    startWithDate('1994-04-15')
+    expect(getPeople().people).toHaveLength(1)
+    expect(activePerson().form).toEqual(ANN.form)
+    expect(activePerson().dateOnly).toBe('place')
+  })
   it('see their own day as before, with no form and no note', async () => {
     draw('home', { people: [ANN] })
     const before = localStorage.getItem('bazi.people.v1')
@@ -148,7 +185,7 @@ describe('people already saved', () => {
 })
 
 describe('what a date alone rests on', () => {
-  it('is said until the time, place or sex is given, and survives a saved file', () => {
+  it('is said until the place and the sex are both given, and survives a saved file', () => {
     startWithDate('1997-02-14')
     const id = activePerson().id
     updatePerson(id, { ...activePerson().form, name: 'Bee' })
@@ -156,7 +193,14 @@ describe('what a date alone rests on', () => {
     const file = exportPeople()
     expect(exportPerson(personFor(getPeople(), activePerson()), { birth: '', current: '' } as never).person!.dateOnly).toBe(true)
     expect(birthLine(activePerson(), 0, 'en')).toContain('not given')
+    // A birth time says nothing about the place or the sex (J117).
+    updatePerson(id, { ...activePerson().form, time: '09:31', timeUnknown: false })
+    expect(birthLine(activePerson(), 0, 'en')).toBe('Bee: born 1997-02-14 (AD), 09:31, Bangkok, male. Birthplace and sex not given; the app counted Bangkok and male.')
     updatePerson(id, { ...activePerson().form, gender: 'female' })
+    expect(activePerson().dateOnly).toBe('place')
+    expect(birthLine(activePerson(), 0, 'en')).toBe('Bee: born 1997-02-14 (AD), 09:31, Bangkok, female. Birthplace not given; the app counted Bangkok.')
+    // Bangkok, when the person picks it themselves, is given too.
+    updatePerson(id, activePerson().form, 'place')
     expect(activePerson().dateOnly).toBeFalsy()
     importPeople(file, 'replace')
     expect(activePerson().dateOnly).toBe(true)
@@ -164,23 +208,97 @@ describe('what a date alone rests on', () => {
     expect(activePerson().dateOnly).toBeFalsy()
     expect(birthLine(activePerson(), 0, 'en')).toContain('male')
   })
-  it('on Birth details the example’s noon never passes for a real time, and typing one unticks “I don’t know”', () => {
+  it('on Birth details nothing is filled in beforehand, and typing a time unticks “I don’t know”', () => {
     draw('profile')
     const time = () => box.querySelector<HTMLInputElement>('input[type=time]')!
     const unknown = () => box.querySelector<HTMLInputElement>('.time-field input[type=checkbox]')!
     expect(time().value).toBe('')
     expect(unknown().checked).toBe(true)
-    set(box.querySelector<HTMLInputElement>('.date-field input')!, '1994')
-    expect(activePerson().form).toMatchObject({ date: '1994-01-01', timeUnknown: true })
+    typeDate('15', '04', '1994')
+    expect(activePerson().form).toMatchObject({ date: '1994-04-15', timeUnknown: true })
     set(time(), '09:31')
     expect(unknown().checked).toBe(false)
     expect(activePerson().form).toMatchObject({ time: '09:31', timeUnknown: false })
   })
-  it('someone really born at the example’s date and time is read once they type the time', () => {
+  it('one box touched never makes the old example a person: not a name, the sex, a time, or half a date', () => {
+    draw('profile', { people: [{ ...ANN, form: DEFAULT_FORM }] })
+    const nobody = () => {
+      expect(isUnfilled(activePerson())).toBe(true)
+      expect(personFor(getPeople(), activePerson()).view).toBeNull()
+      expect([...box.querySelectorAll('select'), box.querySelector('.date-field input')!].map((x) => (x as HTMLInputElement).value).join('')).not.toContain('1990')
+    }
+    nobody()
+    set(box.querySelector<HTMLInputElement>('input')!, 'แนน')
+    expect(activePerson().form.name).toBe('แนน')
+    nobody()
+    act(() => box.querySelectorAll<HTMLInputElement>('input[type=radio]')[1].click())
+    expect(activePerson().form.gender).toBe('female')
+    nobody()
+    set(box.querySelector<HTMLInputElement>('input[type=time]')!, '09:31')
+    nobody()
+    set(box.querySelectorAll('select')[0], '14')
+    expect(activePerson().form.date).toBe('')
+    nobody()
+    set(box.querySelectorAll('select')[1], '02')
+    set(box.querySelector<HTMLInputElement>('.date-field input')!, '1997')
+    expect(isUnfilled(activePerson())).toBe(false)
+    expect(activePerson().form).toMatchObject({ name: 'แนน', gender: 'female', date: '1997-02-14', time: '09:31' })
+  })
+  it('someone really born at the old example’s date and time is read, now and after the app opens again', () => {
     draw('profile')
+    typeDate('01', '01', '1990')
     set(box.querySelector<HTMLInputElement>('input[type=time]')!, '12:00')
     expect(isUnfilled(activePerson())).toBe(false)
     expect(activePerson().form).toMatchObject({ date: '1990-01-01', time: '12:00', timeUnknown: false })
+    _resetPeopleCache()
+    expect(isUnfilled(activePerson())).toBe(false)
+  })
+  it('people saved with a real 1 January 1990 are never asked again', () => {
+    const saved = [
+      { ...ANN, form: { ...DEFAULT_FORM, name: 'Nan' } },
+      { ...ANN, form: { ...DEFAULT_FORM, time: '', timeUnknown: true } },
+      { ...ANN, form: { ...DEFAULT_FORM, gender: 'female' as const } },
+      { ...ANN, form: DEFAULT_FORM, confirmed: true },
+    ]
+    for (const p of saved) expect(isUnfilled(p)).toBe(false)
+  })
+  it('a tap on “Male” when it is ticked already says so', () => {
+    startWithDate('1997-02-14')
+    const kept = getPeople().people
+    draw('profile', { people: [{ ...kept[0], id: 'p0' }] })
+    expect(box.querySelector('.date-only')!.textContent).toContain('uses Bangkok and male')
+    act(() => box.querySelectorAll<HTMLInputElement>('input[type=radio]')[0].click())
+    expect(activePerson()).toMatchObject({ dateOnly: 'place', form: { gender: 'male' } })
+    expect(box.querySelector('.date-only')!.textContent).toContain('uses Bangkok.')
+    act(() => button('Bangkok is right').click())
+    expect(box.querySelector('.date-only')).toBeNull()
+  })
+  it('half a year typed over a saved date changes nothing, and says so', () => {
+    draw('profile', { lang: 'th', people: [ANN] })
+    const year = box.querySelector<HTMLInputElement>('.date-field input')!
+    act(() => year.focus())
+    set(year, '25')
+    act(() => year.blur())
+    expect(activePerson().form.date).toBe('1994-04-15')
+    expect(box.querySelector('.date-field [role=alert]')!.textContent).toBe('ใส่ปีให้ครบ 4 ตัว เช่น 2537 ตอนนี้แอปยังใช้ 15 เม.ย. 2537 อยู่')
+    set(year, '2580')
+    expect(activePerson().form.date).toBe('1994-04-15')
+    expect(box.querySelector('.date-field [role=alert]')!.textContent).toContain('วันนั้นยังมาไม่ถึง')
+    set(year, '2538')
+    expect(activePerson().form.date).toBe('1995-04-15')
+    expect(box.querySelector('.date-field [role=alert]')).toBeNull()
+  })
+  it('unticking “I don’t know the time” leaves the reading as it was until a time is typed', () => {
+    draw('profile', { people: [{ ...ANN, form: { ...ANN.form, time: '', timeUnknown: true } }] })
+    const tick = box.querySelector<HTMLInputElement>('.time-field input[type=checkbox]')!
+    act(() => tick.click())
+    expect(tick.checked).toBe(false)
+    expect(box.querySelector('.time-field')!.textContent).toContain('Put in the time')
+    const r = personFor(getPeople(), activePerson())
+    expect(r.error).toBeUndefined()
+    expect(r.chart!.input.time).toBeNull()
+    set(box.querySelector<HTMLInputElement>('input[type=time]')!, '09:31')
+    expect(personFor(getPeople(), activePerson()).chart!.input.time).toEqual({ hour: 9, minute: 31 })
   })
 })
 

@@ -3,9 +3,9 @@
 // J17): it closes an open panel first, then goes back one screen, then to the home page,
 // and only closes the app from the home page with nothing left to go back to.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
-import { act } from 'react'
+import { act, useState } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
-import { backStep, depthOf, depthState } from './back.ts'
+import { backStep, depthOf, depthState, panelsIn, panelsMoved, useBackCloses } from './back.ts'
 import { initialOf } from './initial.ts'
 import { MORE_ORDER, moreTabs, placeOf } from './places.ts'
 
@@ -55,7 +55,7 @@ describe('the avatar letter', () => {
   })
 })
 
-describe('in the Android app', () => {
+describe('in the app', () => {
   let root: Root | null = null
   let box: HTMLDivElement
   beforeAll(() => {
@@ -77,7 +77,7 @@ describe('in the Android app', () => {
       })
   }
 
-  it('steps back through screens and panels before it closes the app', async () => {
+  it('on Android, steps back through screens and panels before it closes the app', async () => {
     native.on = true
     localStorage.setItem('bazi.lang.v1', 'en')
     history.replaceState(null, '', '#calendar')
@@ -114,5 +114,75 @@ describe('in the Android app', () => {
     act(() => native.back!())
     await settle()
     expect(native.exit).toHaveBeenCalledTimes(1)
+  })
+
+  it('in the browser, Back closes what is open before it leaves the page (J117)', async () => {
+    localStorage.setItem('bazi.lang.v1', 'en')
+    history.replaceState(null, '', '#calendar')
+    const { default: App } = await import('../App.tsx')
+    box = document.createElement('div')
+    document.body.append(box)
+    root = createRoot(box)
+    act(() => root!.render(<App />))
+    await settle()
+    const press = (selector: string) => act(() => box.querySelector<HTMLButtonElement>(selector)!.click())
+    const goBack = async () => {
+      act(() => history.back())
+      await settle()
+    }
+    const at = () => [location.hash, panelsIn(history.state), (history.state as { moo: number }).moo]
+    act(() => box.querySelectorAll<HTMLButtonElement>('nav.bottom-bar button')[3].click())
+    await settle()
+    press('.lens-pill')
+    await settle()
+    expect(at()).toEqual(['#match', 1, 1])
+    await goBack()
+    expect(box.querySelector('.lens-panel')).toBeNull()
+    expect(at()).toEqual(['#match', 0, 1])
+    // Closed with its own button, a panel leaves no step behind.
+    press('.avatar-button')
+    await settle()
+    press('.moo-sheet-backdrop')
+    await settle()
+    expect(at()).toEqual(['#match', 0, 1])
+    // Going on from a panel: Back returns to the page without it.
+    press('.avatar-button')
+    await settle()
+    press('.moo-sheet .btn.secondary')
+    await settle()
+    expect(at()).toEqual(['#people', 0, 2])
+    await goBack()
+    expect(at()).toEqual(['#match', 0, 1])
+    expect(box.querySelector('.moo-sheet')).toBeNull()
+    await goBack()
+    expect(location.hash).toBe('#calendar')
+  })
+
+  it('screens opened one over the other close one at a time', async () => {
+    const closed: number[] = []
+    let open = 0
+    const Pages = () => {
+      const [n, setN] = useState(0)
+      useBackCloses(n, () => (closed.push(n), setN(n - 1)))
+      open = n
+      return <button onClick={() => setN(n + 1)} />
+    }
+    window.addEventListener('popstate', panelsMoved)
+    box = document.createElement('div')
+    document.body.append(box)
+    root = createRoot(box)
+    act(() => root!.render(<Pages />))
+    for (let i = 0; i < 2; i++) {
+      act(() => box.querySelector('button')!.click())
+      await settle()
+    }
+    expect(panelsIn(history.state)).toBe(2)
+    for (const left of [1, 0]) {
+      act(() => history.back())
+      await settle()
+      expect([open, panelsIn(history.state)]).toEqual([left, left])
+    }
+    expect(closed).toEqual([2, 1])
+    window.removeEventListener('popstate', panelsMoved)
   })
 })

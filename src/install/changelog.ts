@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Birth details that catch mistakes',
+      notes: [
+        'Type your birth town in Thai or English. Every Thai province and big cities around the world are found without internet too.',
+        'If a year is too short or a town isn’t found, the app says so beside the box. Half a date never replaces the one you saved.',
+        'Back closes what you opened before it leaves the page.',
+      ],
+    },
+    th: {
+      title: 'กรอกข้อมูลเกิดผิด แอปบอกให้',
+      notes: [
+        'พิมพ์ชื่อเมืองเกิดเป็นภาษาไทยหรืออังกฤษก็ได้ ถึงไม่มีเน็ตก็ค้นเจอทุกจังหวัดในไทยและเมืองใหญ่ทั่วโลก',
+        'ใส่ปีไม่ครบหรือหาเมืองไม่เจอ แอปบอกตรงช่องนั้นเลย และวันเกิดเดิมจะไม่หายถ้ายังแก้ไม่เสร็จ',
+        'กดย้อนกลับแล้วปิดหน้าต่างที่เปิดอยู่ก่อน ไม่ออกจากหน้านั้นทันที',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Small fixes: town search, Life periods and years',
       notes: [
         'The town search no longer opens its list again after you clear the box or pick a town.',

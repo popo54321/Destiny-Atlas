@@ -34,7 +34,7 @@ describe('people store', () => {
     const s = getPeople()
     expect(s.people.map((p) => p.form.name)).toContain('Qiqi')
     expect(s.meId).toBe(first)
-    expect(() => importPeople('{"kind":"other"}')).toThrow()
+    for (const wrong of ['{"kind":"other"}', 'สวัสดี', '']) expect(() => importPeople(wrong)).toThrow('This is not a people file from this app.')
   })
 })
 

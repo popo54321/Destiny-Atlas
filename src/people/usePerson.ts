@@ -59,13 +59,14 @@ export function personResult(s: PeopleState, p: Person, result: { chart?: ChartR
   const isMe = p.id === s.meId
   const { chart, error } = result
   if (!chart) return { people: s, person: p, index, name, isMe, error, view: null }
+  const place = birthPlace(chart)
   const view: PersonView = {
     person: p,
     index,
     name,
     isMe,
     chart,
-    birthPlace: birthPlace(chart),
+    birthPlace: place && { ...place, ...(p.form.place?.th ? { th: p.form.place.th } : {}) },
     birth: `${p.form.date}${chart.input.time ? ` ${p.form.time}` : ''}`,
     get views() {
       return viewsOf(chart, name)

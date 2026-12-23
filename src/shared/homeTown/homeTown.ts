@@ -1,13 +1,11 @@
 // "Where I live now" (ROADMAP J93): one town, saved on the device, for the hours on Today, the Indian calendar
 // and Good days. The birth chart keeps using the birth place. Nothing changes for anyone who hasn't picked a
 // town. `on` is false once someone goes back to Bangkok or the birth place; the town stays in the list then.
-import { BANGKOK } from '../../core/time/index.ts'
 import type { Place } from '../../core/time/index.ts'
 import { createStore } from '../../core/store/createStore.ts'
 import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import { read, write } from '../../core/store/storage.ts'
-import { townName } from './towns.ts'
 
 export interface HomeTown extends Place {
   country: string
@@ -29,7 +27,7 @@ export function parseHome(raw: string | null): HomeTown | null {
   try {
     const v = JSON.parse(raw) as Partial<HomeTown> | null
     if (!v || typeof v.name !== 'string' || !v.name || !num(v.latitude, 90) || !num(v.longitude, 180) || !zoneOk(v.timeZone)) return null
-    return { name: v.name, country: typeof v.country === 'string' ? v.country : '', latitude: v.latitude, longitude: v.longitude, timeZone: v.timeZone, on: v.on !== false }
+    return { name: v.name, country: typeof v.country === 'string' ? v.country : '', latitude: v.latitude, longitude: v.longitude, timeZone: v.timeZone, on: v.on !== false, ...(typeof v.th === 'string' && v.th ? { th: v.th } : {}) }
   } catch {
     return null
   }
@@ -57,7 +55,7 @@ function save(h: HomeTown) {
   held = read(KEYS.homeTown) === raw ? null : raw
   store.notify()
 }
-export const setHome = (p: Place & { country?: string }): void => save({ name: p.name, country: p.country ?? '', latitude: p.latitude, longitude: p.longitude, timeZone: p.timeZone, on: true })
+export const setHome = (p: Place & { country?: string }): void => save({ name: p.name, country: p.country ?? '', latitude: p.latitude, longitude: p.longitude, timeZone: p.timeZone, on: true, th: p.th })
 /** Use the saved town, or go back to what each page was set to before. */
 export function switchHome(on: boolean): void {
   const h = savedHome()
@@ -65,5 +63,4 @@ export function switchHome(on: boolean): void {
 }
 export const useHomeTown = (): HomeTown | null => useStore(store, () => null)
 
-/** A place's name in the language shown: Thai for the towns the app knows, as written otherwise. */
-export const placeNameIn = (p: Place, lang: 'en' | 'th'): string => (lang === 'th' && p === BANGKOK ? 'กรุงเทพฯ' : townName(p.name, lang))
+export { placeNameIn } from '../../chart/engine/places.ts'

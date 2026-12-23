@@ -6,6 +6,8 @@ export interface Place {
   latitude: number
   longitude: number
   timeZone: string
+  /** The name in Thai, for a town found by the search that the app has no Thai name of its own for. */
+  th?: string
 }
 
 /** The app's default place (Today, Good days, Export, the Vedic calendar). */

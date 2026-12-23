@@ -11,6 +11,8 @@ export interface FormWords {
   timeUnknown: string
   /** Under the tick, once it is on. */
   timeUnknownHelp: string
+  /** The tick is off and the box still empty. */
+  timeMissing: string
   gender: string
   male: string
   female: string

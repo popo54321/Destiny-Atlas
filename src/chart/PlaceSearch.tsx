@@ -1,24 +1,28 @@
 // The town search box: type two letters or more, pick a town from the list.
 // Birth details and Good days share it. It looks towns up with searchPlaces
-// (Open-Meteo, with the built-in list when offline), so each town comes with its time zone.
+// (Open-Meteo, or the towns the app knows when there is no internet), so each town comes with its time zone.
 import { useEffect, useState, type ReactNode } from 'react'
-import { searchPlaces, type Place } from './engine/places.ts'
+import { knownTowns, placeLabel, placeNameIn, searchPlaces, type Place, type PlacesFound } from './engine/places.ts'
 import { useWords } from '../core/text/index.ts'
+import { useLang } from '../i18n/lang.ts'
 import './placeSearch.css'
-
-const W = { en: { searching: 'Searching…' }, th: { searching: 'กำลังค้นหา…' } }
+import { PLACE_WORDS as W } from './placeWords.ts'
 
 interface Props {
   /** The words above the box. */
   label: ReactNode
   placeholder: string
+  /** The town in use until another is picked, for the line that says a town wasn't found. */
+  using?: Place | null
   onPick: (p: Place) => void
 }
 
-export default function PlaceSearch({ label, placeholder, onPick }: Props) {
+export default function PlaceSearch({ label, placeholder, using, onPick }: Props) {
   const w = useWords(W)
   const [query, setQuery] = useState('')
-  const [results, setResults] = useState<Place[]>([])
+  const [lang] = useLang()
+  /** What was found; null while nothing has been looked up. */
+  const [results, setResults] = useState<PlacesFound | null>(null)
   const [searching, setSearching] = useState(false)
 
   useEffect(() => {
@@ -27,7 +31,7 @@ export default function PlaceSearch({ label, placeholder, onPick }: Props) {
     const ac = new AbortController()
     const timer = setTimeout(() => {
       setSearching(true)
-      searchPlaces(query, ac.signal)
+      searchPlaces(query, ac.signal, lang)
         .then((found) => !ac.signal.aborted && setResults(found))
         .catch(() => {})
         .finally(() => !ac.signal.aborted && setSearching(false))
@@ -37,7 +41,7 @@ export default function PlaceSearch({ label, placeholder, onPick }: Props) {
       clearTimeout(timer)
       setSearching(false)
     }
-  }, [query])
+  }, [query, lang])
 
   return (
     <>
@@ -47,25 +51,36 @@ export default function PlaceSearch({ label, placeholder, onPick }: Props) {
           value={query}
           onChange={(e) => {
             setQuery(e.target.value)
-            if (e.target.value.trim().length < 2) setResults([])
+            if (e.target.value.trim().length < 2) setResults(null)
           }}
+          onFocus={() => void knownTowns()}
           placeholder={placeholder}
         />
       </label>
       {searching && <div className="muted small">{w.searching}</div>}
-      {results.length > 0 && (
+      {results?.offline && !searching && (
+        <div className="small muted" role="status">
+          {w.offline}
+        </div>
+      )}
+      {results?.places.length === 0 && !searching && (
+        <div className="small place-none" role="status">
+          {w.notFound} {using && w.stillUsing(placeNameIn(using, lang))}
+        </div>
+      )}
+      {!!results?.places.length && (
         <ul className="place-results">
-          {results.map((p, i) => (
+          {results.places.map((p, i) => (
             <li key={i}>
               <button
                 type="button"
                 onClick={() => {
                   onPick(p)
                   setQuery('')
-                  setResults([])
+                  setResults(null)
                 }}
               >
-                {p.name}, {p.country} <span className="muted small">{p.timeZone}</span>
+                {placeLabel(p, lang)} <span className="muted small">{p.timeZone}</span>
               </button>
             </li>
           ))}

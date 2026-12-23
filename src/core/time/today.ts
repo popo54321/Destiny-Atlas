@@ -17,6 +17,9 @@ export function thisMonth(): YearMonth {
   return { year, month }
 }
 
+/** The date where it is latest in the world (UTC+14), as "2026-12-24": nobody is born after it. */
+export const latestIso = (): string => nowIn('Pacific/Kiritimati').iso
+
 /**
  * Today with the clock of the place its hours are for. `minute` is null while that place is on
  * another date than the reader (Bangkok, from noon on in New York): none of today's hours there is

@@ -112,7 +112,8 @@ describe('on the page', () => {
     const p = activePerson()
     expect(p.form.time).toBe('08:00')
     expect(guessedTime(p.form)).toBe('08:00')
-    expect(p.dateOnly).toBeUndefined()
+    // Nobody gave the place or sex with it, so that is still said (J117).
+    expect(p.dateOnly).toBe(true)
     expect(box.textContent).toContain('Your birth time is a guess')
     expect(box.textContent).toContain('Bangkok and male')
     press('Take the guess back')
