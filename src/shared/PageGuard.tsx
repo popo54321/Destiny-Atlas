@@ -8,7 +8,7 @@ import { PAGE_GUARD_WORDS as W } from './pageGuardWords.ts'
 
 /** The saved choices of how each page looks, by tab: one of them may be what it stumbles over. Never people or what they wrote. */
 const VIEW_KEYS: Record<string, readonly StorageKey[]> = {
-  home: [KEYS.today, KEYS.homeArt, KEYS.birthWeekday],
+  home: [KEYS.today, KEYS.homeArt],
   today: [KEYS.today],
   read: [KEYS.group, KEYS.system, KEYS.groupOpen, KEYS.readingMode, KEYS.vedicStyle, KEYS.westernHouses],
   year: [KEYS.yearAhead],

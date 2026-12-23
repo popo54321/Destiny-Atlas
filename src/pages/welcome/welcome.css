@@ -1,0 +1,22 @@
+/* The welcome screen (J123): one column, the same on a phone and a computer. */
+.app.welcoming { max-width: 38rem; padding-bottom: 1rem; }
+.welcome { display: grid; gap: 0.9rem; overflow-wrap: anywhere; }
+.welcome > *, .welcome p, .welcome h1, .welcome h2 { margin: 0; min-width: 0; }
+.welcome > h2 { font-family: inherit; }
+.welcome > h2 + div { margin-top: -0.6rem; }
+.welcome-hello { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+.welcome-hello h1 { flex: 1 1 9rem; min-width: 0; font-size: 1.6rem; color: var(--heading); }
+.welcome > section { display: grid; justify-items: start; gap: 0.6rem; }
+.welcome > section h2 { font-size: 1.15rem; }
+.welcome > form { display: grid; gap: 1rem; border: 2px solid var(--moo-pink-mid); }
+.welcome > form > * { min-width: 0; }
+.welcome-rest { padding-top: 0.9rem; border-top: 2px dashed var(--moo-pink-mid); }
+/* The button stays in sight above the boxes that can wait, and the box being filled in stays clear of it. */
+.welcome-go { position: sticky; bottom: 0; z-index: 2; margin: 0 -0.4rem -0.4rem; padding: 0.6rem 0.4rem calc(0.6rem + env(safe-area-inset-bottom, 0px)); background: var(--card); }
+.welcome-go .btn { width: 100%; min-height: 3rem; font-size: 1.1rem; }
+.welcome :is(input, select, button, summary) { scroll-margin-block: 1rem 7rem; }
+@media (max-width: 560px) {
+  .welcome > form { padding-inline: 0.8rem; }
+  .welcome .date-boxes { gap: 0.3rem; }
+  .welcome .date-year input { width: 4.2em; } /* so day, month and year stand in one row on a phone */
+}

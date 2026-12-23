@@ -12,6 +12,29 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'A welcome screen to start with',
+      notes: [
+        'The app now opens with a welcome screen until one person’s birth date is in. The time, name, sex and place can wait.',
+        'Changed phones? Open your saved file there and your people and choices come back.',
+        'Beside the birth time, the app says that you can leave it out, and that your birth date and time stay on your phone.',
+        'You can now remove the last person as well. The welcome screen then comes back.',
+        'On Android, your data is no longer copied to your Google account. Install version 2.2.0 yourself, once, over the app you have: your people and settings stay. From now on, save your people to a file as a backup.',
+      ],
+    },
+    th: {
+      title: 'หน้าต้อนรับสำหรับคนเริ่มใช้',
+      notes: [
+        'เปิดแอปครั้งแรกจะเจอหน้าต้อนรับ ใส่วันเกิดของใครสักคนก่อนแล้วเริ่มดูได้เลย เวลา ชื่อ เพศ และที่เกิดค่อยใส่ทีหลังได้',
+        'ถ้าเปลี่ยนมือถือ เปิดไฟล์ที่บันทึกไว้จากหน้านี้ รายชื่อและการตั้งค่าเดิมจะกลับมา',
+        'ข้างช่องเวลาเกิดมีบอกไว้ว่าไม่ใส่เวลาก็ได้ และวันเกิดกับเวลาเกิดเก็บไว้ในมือถือเท่านั้น',
+        'ลบคนสุดท้ายออกได้แล้ว ลบแล้วจะกลับมาที่หน้าต้อนรับ',
+        'แอปบน Android ไม่เก็บสำเนาข้อมูลไว้ในบัญชี Google แล้ว ต้องติดตั้งเวอร์ชัน 2.2.0 ทับแอปเดิมเองครั้งเดียว รายชื่อและการตั้งค่ายังอยู่ครบ หลังจากนี้ให้บันทึกรายชื่อเป็นไฟล์สำรองไว้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Easier to see and to find your way',
       notes: [
         'In the Calendar, days that need care now have a small red square, and good days keep the green dot.',

@@ -88,6 +88,9 @@ tr.this-year { background: color-mix(in srgb, var(--accent) 7%, transparent); }
 /* The line under the birth details that says each art's time is worked out for you. */
 .time-auto { display: grid; gap: 0.3rem; }
 .time-auto p, .time-auto ul { margin: 0.2rem 0; }
+/* Beside the birth time: it can be left out, and it stays on the phone (J123). */
+.time-kept { display: grid; gap: 0.3rem; max-width: 34rem; }
+.time-kept p { margin: 0; }
 
 /* Shared by the arts' chart cards: the picture beside its text, the table of planets, and good and bad words. */
 .western-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }

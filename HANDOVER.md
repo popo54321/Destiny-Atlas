@@ -2456,3 +2456,28 @@ Already in HANDOVER.md, "How to run and work": the test set-up, trying another d
 **Now wrong in HANDOVER:** the line that says each art on Calendar was always checked by `npm run contrast` (590; true again now); `.ya-sr` and `.ns-sr`; the month's "red dot"; `ReadPage`'s own `goTo`.
 
 **When joining J123:** App.tsx: keep J123's `mainRef` place and add `begun` beside it. While the app is locked the title should be `homeTitle` (`locked || tab === HOME`). On the first page after the welcome screen J123 gives the focus to `main`; `Arrived` leaves the first page alone, so that stays. J123's `DateField` already ties its message to its boxes (Y12) and `LangButtons` marks its languages (Y8).
+
+## J123 (added 23 December 2026)
+
+**What the branch holds.** `work/j123` (3871837) = `clean` + J123 + J122's second part (`work/j122b`: Android 2.2.0 and the privacy note). It goes out last, as one batch, after the card for old Android apps has been live long enough to reach 2.1.0 phones. `minNativeVersion` 2.2.0 keeps it off 2.1.0, where Google's copy would make the note untrue. The merge publishes APK 2.2.0: compare the certificate's fingerprint (see J122's notes).
+
+**Android 2.2.0.** `allowBackup="false"` and `dataExtractionRules` stop the copy to Google's cloud; a test fails if either changes. Everybody with the Android app installs 2.2.0 by hand once, over the old app; their people and settings stay. Until then 2.1.0 works on as it is, without updates, and Home says what to do. After it the people file is the only backup. Don't promise that copies Google already has are gone.
+
+- Checked on a debug APK built from this branch: package `io.github.popo54321.destinyatlas`, version 2.2.0, code 20200 (2.1.0 has 20100), `allowBackup=false` and the rules file in it. Up to Android 11 `allowBackup="false"` alone stops cloud and phone-to-phone copies, so `fullBackupContent` has nothing left to say; from Android 12 the rules leave everything out of the cloud, and a direct move between phones stays possible.
+- Audit L8 is done: Capacitor's two sample tests, `activity_main.xml` and the four test lines in `app/build.gradle` are gone. Nothing named them, and the APK builds without them. The test versions in `variables.gradle` stay, as Capacitor's plugins read them.
+
+**The privacy note** (`people/privacyNote.ts`) is said in one way in two places: beside the birth time (welcome screen and Birth details) and at the foot of Birth details. `privacyNote.test.ts` fails if any text claims more.
+
+**The card for an old Android app** (`NewApkCard`) stands at the top of the welcome screen as well as of Home. Phones on 2.1.0 don't get the welcome screen before 2.2.0, so there it is for later versions that need a new APK.
+
+**The lock (`src/App.tsx`).** `noOneYet(people)` in `people.ts` is `isUnfilled` for everyone. While it is true, App draws `SavedNotes` and `src/pages/welcome/WelcomePage.tsx` in place of the header, bars and page. The address is left alone and nothing is added to the history, so the page the link asked for opens next and Back never meets the screen. The tab's title is the app's own while it is locked. Focus goes to `main`, also on the first page after it; from then on `Arrived` (J118) takes over. When the last person is removed, the address becomes #home. Android's back button closes the app from the screen. A new page needs nothing for this; tests that draw `<App />` must save a person first (`startWith({ ...NEW_FORM, date })`).
+
+**The form.** It holds what is typed until the button is pressed, then calls `startWith(form, given)` (it replaces `startWithDate`): the empty person's own record is filled, so promises, diary and "me" stay under the same id. `given` says whether sex and place were chosen; what wasn't becomes `dateOnly`, as in J117. Neither sex is ticked until one is chosen (`BirthSex unsaid`). `startForm()` opens it with whatever was typed before, such as a name with no date. The button stays in sight at the bottom, as the optional boxes make the form long.
+
+**Shared pieces.** `BirthName` is in `BirthFields.tsx`. `BirthTime` carries the note (`timeCanWait` in formWords, then `PRIVACY_NOTE`), so Birth details has it too; it took the place of `timeUnknownHelp`. `BirthPlace problem` says why a typed time zone fails. `DateField required` stops a form with no date; every date box now ties its message to its boxes and goes to the first empty one; the year follows if the language changes. `people/OpenPeopleFile.tsx` (button and message) and `app/LangButtons.tsx` are used by the welcome screen and by Birth details and Settings.
+
+**An empty person beside a real one** (after "Add person") still gives pages their "enter birth details" or general state. Those words and `isUnfilled` checks stay.
+
+**Birth details:** "Remove" is now there for the only person too.
+
+**HANDOVER lines now wrong:** in "The first minute" (J76): "Short way in", "Weekday colours", and `startWithDate` under "Today's date"; under J117, "Home's `QuickStart`"; in the card for a new art, that a Thai reader needs a birth date (always true now, `hasPerson` is gone). `bazi.birthWeekday.v1` stays listed in `keys.ts`; nothing reads it.

@@ -6,7 +6,7 @@ const EN: ExportPageWords = {
   enterBothDates: 'Enter both dates.',
   copyFailed: 'Copying failed. Select the text below and copy it by hand, or download the file.',
   exportForClaude: 'Ask AI about your charts',
-  intro: 'The app writes the charts and the calendar you tick into one file. Paste it into an AI chat such as Claude, or attach the file, and ask what you want to know. The file is made on this device, and nothing is sent anywhere until you share it.',
+  intro: 'The app writes the charts and the calendar you tick into one file. Paste it into an AI chat such as Claude, or attach the file, and ask what you want to know. The file is made on this device and leaves it only when you share it.',
   makeItAgain: 'Make the file again',
   makeTheExport: 'Make the file',
   stop: 'Cancel',

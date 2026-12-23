@@ -6,6 +6,8 @@ import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { box, clear, draw } from '../testing/page.tsx'
 import App from '../App.tsx'
+import { NEW_FORM } from '../chart/formState.ts'
+import { _resetPeopleCache, startWith } from '../people/people.ts'
 import { COMPUTER_MIN, TABLET_MIN, currentLayout, layoutFor } from './layout.ts'
 import { MORE_ORDER } from './places.ts'
 import { ZOOM_CLASS } from '../install/phoneFix.ts'
@@ -53,6 +55,8 @@ describe('the shell on a computer', () => {
   function show(hash: string, width: number, lang: 'en' | 'th' = 'en') {
     resize(width)
     localStorage.setItem('bazi.lang.v1', lang)
+    _resetPeopleCache()
+    startWith({ ...NEW_FORM, date: '1994-04-15' })
     history.replaceState(null, '', hash ? `#${hash}` : '#')
     draw(<App />)
   }

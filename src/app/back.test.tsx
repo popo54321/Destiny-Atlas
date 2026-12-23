@@ -2,11 +2,13 @@
 // Android's back button steps back through screens instead of closing the app (ROADMAP
 // J17): it closes an open panel first, then goes back one screen, then to the home page,
 // and only closes the app from the home page with nothing left to go back to.
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act, useState } from 'react'
 import { box, draw } from '../testing/page.tsx'
 import { backStep, depthOf, depthState, panelsIn, panelsMoved, useBackCloses } from './back.ts'
 import { initialOf } from './initial.ts'
+import { NEW_FORM } from '../chart/formState.ts'
+import { _resetPeopleCache, startWith } from '../people/people.ts'
 import { MORE_ORDER, moreTabs, placeOf } from './places.ts'
 
 const native = vi.hoisted(() => ({ on: false, back: null as null | (() => void), exit: vi.fn() }))
@@ -58,6 +60,10 @@ describe('the avatar letter', () => {
 describe('in the app', () => {
   beforeAll(() => {
     window.scrollTo = () => {}
+  })
+  beforeEach(() => {
+    _resetPeopleCache()
+    startWith({ ...NEW_FORM, date: '1994-04-15' })
   })
   afterEach(() => {
     localStorage.clear()

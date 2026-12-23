@@ -10,7 +10,8 @@ export interface FormWords {
   asOnTheClock: string
   timeUnknown: string
   /** Under the tick, once it is on. */
-  timeUnknownHelp: string
+  /** Beside the birth time: it can be left out, and what it adds. The privacy note follows. */
+  timeCanWait: string
   /** The tick is off and the box still empty. */
   timeMissing: string
   gender: string

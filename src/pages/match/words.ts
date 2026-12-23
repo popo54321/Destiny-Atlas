@@ -47,7 +47,6 @@ const EN: MatchPageWords = {
   scoreScale: 'Scores are out of 100: 60 or more is good, 40 or less needs care.',
   compatibility: 'Compatibility',
   twoSavedPeopleCompared: 'Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.',
-  addTwoPeople: 'Compatibility needs two people, and nobody’s birth details are in yet. Add both people first.',
   compatibilityNeedsTwoPeople: 'Compatibility needs two people. Add the second person’s birth details first.',
   firstPerson: 'First person:',
   changeAtTheTop: '(change at the top of the page)',

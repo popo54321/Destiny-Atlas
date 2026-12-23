@@ -14,13 +14,12 @@ import { NEW_ART_WORDS } from './newArtWords.ts'
 /** How many lines of what an art is good at the card shows. */
 const LINES = 3
 
-export default function NewArtCard({ hasPerson }: { hasPerson: boolean }) {
+export default function NewArtCard() {
   const [lang] = useLang()
   const art = useNewArt()
   const { chosen, lens, combine, arts } = useLens()
-  // A first visit has a question of its own to answer, and nothing is new yet. A Thai reader is not
-  // asked, so a birth date shows that they use the app.
-  if (!art || !(chosen || (lang === 'th' && hasPerson))) return null
+  // The first question comes first. A Thai reader is not asked.
+  if (!art || !(chosen || lang === 'th')) return null
   const w = pick(NEW_ART_WORDS, lang)
   const info = systemText(art, lang)
   const culture = cultureName(groupOfArt(art), lang)

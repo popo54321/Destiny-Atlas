@@ -9,7 +9,7 @@ export const TH: AppWords = {
   tagline: 'รวมทุกเรื่องมู จากทั่วโลก',
   loading: 'กำลังโหลด…',
   entertainmentOnly: 'เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ',
-  allInBrowser: 'คำนวณในเครื่องคุณ ไม่ส่งข้อมูลไปไหน',
+  allInBrowser: 'ทุกอย่างคำนวณในเครื่องของคุณ',
   home: 'หน้าแรก',
   homeNote: 'ดวงวันนี้ และทุกหมวด',
   aboutTheArts: 'ที่มาของแต่ละศาสตร์',

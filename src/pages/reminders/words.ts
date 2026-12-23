@@ -5,7 +5,7 @@ const EN: RemindersWords = {
   title: 'Reminders',
   intro: 'Holy Moo can tell you about the days that matter to you. Everything is off until you turn it on.',
   way: {
-    app: 'Your phone plans the reminders itself, so they work without the internet and nothing is sent anywhere.',
+    app: 'Your phone plans the reminders itself, so they work without the internet.',
     'old-app': 'This version of the app can’t send reminders yet. Install the newest one over it, and your people and settings stay. Until then, you can use a calendar file below.',
     web: 'A website can’t send reminders, but your phone’s calendar can. Turn on what you want below, save the calendar file and open it on your phone. The Android app can remind you directly.',
   },

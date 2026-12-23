@@ -61,7 +61,7 @@ function show(el: React.ReactElement, saved: { lens: string; combine?: boolean; 
   return box.textContent!
 }
 const press = (label: string) => act(() => [...box.querySelectorAll('button')].find((b) => (b.querySelector('b') ?? b).textContent === label)!.click())
-const card = (lens: string, more: object = {}, lang = 'en') => show(<NewArtCard hasPerson />, { lens, ...more }, lang)
+const card = (lens: string, more: object = {}, lang = 'en') => show(<NewArtCard />, { lens, ...more }, lang)
 
 describe('a choice saved before the new art came', () => {
   it.each(['all', 'culture:japanese', 'culture:thai', 'art:ninestar', 'mix:thai+japanese', 'family:east'])('%s holds what it held, and is offered the new art', (lens) => {
@@ -74,7 +74,7 @@ describe('a choice saved before the new art came', () => {
     expect(box.textContent).toBe('')
     forget()
     clear()
-    expect(show(<NewArtCard hasPerson />, null)).toBe('')
+    expect(show(<NewArtCard />, null)).toBe('')
   })
   it('“Not now” changes nothing and is remembered', () => {
     card('culture:japanese')
@@ -105,12 +105,10 @@ describe('the card', () => {
     clear()
     expect(card('culture:thai', { combine: true }, 'th')).toMatch(/มีศาสตร์ใหม่: ศาสตร์สมมติ.*ตำราญี่ปุ่น.*คำตอบรวมของบางวันจะเปลี่ยน/)
   })
-  it('waits for the first-launch question, and in Thai for a birth date', () => {
-    expect(show(<NewArtCard hasPerson />, null)).toBe('')
+  it('waits for the first-launch question, which a Thai reader is not asked', () => {
+    expect(show(<NewArtCard />, null)).toBe('')
     clear()
-    expect(show(<NewArtCard hasPerson={false} />, null, 'th')).toBe('')
-    clear()
-    expect(show(<NewArtCard hasPerson />, null, 'th')).toContain('มีศาสตร์ใหม่')
+    expect(show(<NewArtCard />, null, 'th')).toContain('มีศาสตร์ใหม่')
   })
   it('tells someone on every art that it is on, and can leave it out', () => {
     expect(card('world')).toContain('so it’s on already')
@@ -121,7 +119,7 @@ describe('the card', () => {
   it('isn’t shown for an art the person ticked for themselves, or for Everything chosen since', () => {
     for (const lens of ['mix:thai+art.pretend', 'world'] as Lens[]) {
       act(() => setLens(lens))
-      expect(show(<NewArtCard hasPerson />, null)).toBe('')
+      expect(show(<NewArtCard />, null)).toBe('')
       clear()
       localStorage.clear()
       forget()

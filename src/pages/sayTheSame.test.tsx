@@ -109,11 +109,6 @@ describe('words that must match what is shown', () => {
     expect(box.querySelector('.mt-summary')!.className).toBe('card mt-summary')
   })
 
-  it('Compatibility asks for both people when nobody is saved', () => {
-    show(<MatchPage />, 'en', { people: [] })
-    expect(box.textContent).toContain('Add both people first')
-  })
-
   it('Home’s heading follows Today, Tomorrow and 7 days', async () => {
     show(<HomePage sections={[]} more={[]} onGo={noop} />, 'en', { lens: 'art:thai' })
     await wait(() => !!button('Tomorrow'))

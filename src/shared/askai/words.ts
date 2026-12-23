@@ -9,7 +9,7 @@ const EN: AskAiWords = {
   close: 'Close',
   intro: (title) => `This takes only this part of the page: “${title}”. Copy it, paste it into the AI you use, such as Claude, ChatGPT or Gemini, and send it.`,
   addPeople: (many) => (many ? 'Add both people’s names and birth details' : 'Add the name and birth details'),
-  addPeopleNote: 'Nothing leaves this device until you paste or share it yourself. The reading may still mention a name.',
+  addPeopleNote: 'This text stays on this device until you paste or share it yourself. The reading may still mention a name.',
   question: 'Your question',
   usualQuestion: 'Explain this in simple words, and tell me what I should do about it.',
   copy: 'Copy',

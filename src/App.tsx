@@ -2,6 +2,8 @@ import { Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { applyAtlas } from './systems/themes.ts'
 import PageGuard from './shared/PageGuard.tsx'
 import BackToTop from './shared/BackToTop.tsx'
+import { FileNote, type FileAnswer } from './people/OpenPeopleFile.tsx'
+import { noOneYet, usePeople } from './people/people.ts'
 import { useSyncMe } from './people/useSyncMe.ts'
 import LensSwitch, { LensWelcome } from './shared/lens/LensSwitch.tsx'
 import { lensArts, useLens } from './shared/lens/lens.ts'
@@ -21,6 +23,9 @@ import { useLayout } from './app/layout.ts'
 import { backStep, closeNewestPanel, depthOf, depthState, matchPanels, openPanels, panelsIn, panelsMoved } from './app/back.ts'
 import { isNative } from './install/native.ts'
 import { CowFace } from './mascot/Cow.tsx'
+import { lazyPage } from './core/ui/lazyPage.ts'
+
+const WelcomePage = lazyPage(() => import('./pages/welcome/WelcomePage.tsx'))
 
 // The tabs, their pages and their looks all come from the registry: the shell's own tabs
 // in src/app/tabs.tsx and each section's in src/sections/ (see HANDOVER "How to add a
@@ -36,6 +41,12 @@ const fromHash = () => tabOf(location.hash).id
 
 export default function App() {
   const [tab, setTab] = useState<string>(fromHash)
+  // Until somebody's birth date is saved, the welcome screen stands in for every page (J123). The
+  // address stays, so the page a link asked for opens after it, and no history entry is added.
+  const people = usePeople()
+  const locked = noOneYet(people)
+  // What came of a people file opened on the welcome screen, said again above the first page after it.
+  const [answer, setAnswer] = useState<FileAnswer | null>(null)
   useSyncMe()
   const [lang] = useLang()
   // A new choice of what to see opens each page afresh, so its own filters start from it (ROADMAP J16).
@@ -75,6 +86,7 @@ export default function App() {
       if (next !== tabNow.current) {
         tabNow.current = next
         setTab(next)
+        setAnswer(null)
         window.scrollTo({ top: 0 })
       }
     }
@@ -93,14 +105,29 @@ export default function App() {
       history[panelsIn(history.state) ? 'replaceState' : 'pushState'](depthState(depth.current), '', `#${id}`)
       tabNow.current = id
       setTab(id)
+      setAnswer(null)
     }
     window.scrollTo({ top: 0 })
   }
+  const mainRef = useRef<HTMLElement>(null)
+  const begun = useRef(false)
+  const wasLocked = useRef(locked)
+  useEffect(() => {
+    if (wasLocked.current === locked) return
+    wasLocked.current = locked
+    // The last person has been removed: whoever comes next starts at Home, not on the page left behind.
+    if (locked) {
+      history.replaceState(depthState(depth.current), '', `#${HOME}`)
+      window.dispatchEvent(new Event('hashchange'))
+    }
+    window.scrollTo({ top: 0 })
+    mainRef.current?.focus({ preventScroll: true })
+  }, [locked])
   // Android's back button: close a panel, go back a screen, then the home page, then close the app.
   const back = useRef(() => {})
   useEffect(() => {
     back.current = () => {
-      const step = backStep({ panels: openPanels(), depth: depth.current, tab: tabNow.current, home: HOME })
+      const step = backStep({ panels: openPanels(), depth: locked ? 0 : depth.current, tab: locked ? HOME : tabNow.current, home: HOME })
       if (step === 'close') closeNewestPanel()
       else if (step === 'back') history.back()
       else if (step === 'home') {
@@ -127,13 +154,11 @@ export default function App() {
   }, [])
 
   const w = pick(UI_WORDS, lang)
-  const title = tab === HOME ? w.homeTitle : `${tr(current.label, lang)} · Holy Moo`
+  const title = locked || tab === HOME ? w.homeTitle : `${tr(current.label, lang)} · Holy Moo`
   useEffect(() => {
     document.title = title
   }, [title])
   const layout = useLayout()
-  const mainRef = useRef<HTMLElement>(null)
-  const begun = useRef(false)
   const page = (
     <PageGuard key={tab} page={tab}>
       <Suspense fallback={<Loading />}>
@@ -151,6 +176,27 @@ export default function App() {
       {w.allInBrowser}
     </footer>
   )
+  const notes = (
+    <>
+      <SavedNotes tab={locked ? 'people' : tab} />
+      {!locked && answer && <FileNote answer={answer} />}
+    </>
+  )
+  if (locked)
+    return (
+      <div className="app welcoming">
+        <main ref={mainRef} tabIndex={-1}>
+          {notes}
+          <PageGuard page="welcome">
+            <Suspense fallback={<Loading />}>
+              {/* A file can bring someone with a name and no date: the form then opens with theirs. */}
+              <WelcomePage key={people.activeId} answer={answer} onAnswer={setAnswer} />
+            </Suspense>
+          </PageGuard>
+        </main>
+        {footer}
+      </div>
+    )
   if (layout === 'computer') {
     // The computer layout (ROADMAP J21): the sidebar on the left, the page on the right. The page
     // sits in .page-body inside main.page-<tab>, which src/app/wide.css uses for the wide pages.
@@ -164,7 +210,7 @@ export default function App() {
           <main key={mainKey} ref={mainRef} tabIndex={-1} className={`page-${tab}`}>
             <LensWelcome />
             <SubTabs tab={tab} tabs={TABS} go={choose} />
-            <SavedNotes tab={tab} />
+            {notes}
             <div className="page-body">{page}</div>
           </main>
           {footer}
@@ -189,10 +235,10 @@ export default function App() {
           <LensSwitch />
         </div>
       </header>
-      <main key={mainKey} className={`page-${tab}`}>
+      <main key={mainKey} ref={mainRef} tabIndex={-1} className={`page-${tab}`}>
         <LensWelcome />
         <SubTabs tab={tab} tabs={TABS} go={choose} />
-        <SavedNotes tab={tab} />
+        {notes}
         {page}
       </main>
       {footer}

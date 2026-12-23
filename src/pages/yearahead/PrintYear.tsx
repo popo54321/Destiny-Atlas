@@ -1,7 +1,7 @@
 // "Print my year" (ROADMAP J15): the twelve months of Year ahead as one page to print or save as a
 // PDF, like a printed personal planner. The year at a glance (all traditions, month by month), how to
 // use your elements, then each month as a page: the month's all-traditions outlook and the plain
-// day-by-day grid. The browser's own print window makes the PDF, so nothing leaves the device.
+// day-by-day grid. The browser's own print window makes the PDF, on the device.
 // The day grids use the Chinese reading only: the all-traditions verdict for every day of a year
 // takes minutes (about 9 seconds a month), so each month gets its all-traditions outlook instead.
 import { personLabel } from '../../people/people.ts'

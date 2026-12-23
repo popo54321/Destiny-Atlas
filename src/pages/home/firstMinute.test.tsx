@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// The first minute (ROADMAP J76): Home's short way in, what it says it rests on, and the season card.
+// The first minute (ROADMAP J76): what a reading says it rests on, and the season card.
 import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
@@ -7,10 +7,9 @@ vi.hoisted(() => {
 })
 import { act } from 'react'
 import { box, choose, clear, draw, reset } from '../../testing/page.tsx'
-import { DEFAULT_FORM } from '../../chart/formState.ts'
+import { DEFAULT_FORM, NEW_FORM } from '../../chart/formState.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/index.ts'
-import { dayLuck } from '../../lucky/forPerson.ts'
-import { _resetPeopleCache, activePerson, exportPeople, getPeople, importPeople, removePerson, isUnfilled, startWithDate, updatePerson, confirmPerson } from '../../people/people.ts'
+import { _resetPeopleCache, activePerson, exportPeople, getPeople, importPeople, removePerson, isUnfilled, startForm, startWith, updatePerson, confirmPerson } from '../../people/people.ts'
 import { personFor } from '../../people/usePerson.ts'
 import ProfilePage from '../../people/ProfilePage.tsx'
 import { chineseNewYear, startYear } from '../../sections/birth/chong.ts'
@@ -23,7 +22,6 @@ import HomePage from './HomePage.tsx'
 import { movesBetween } from '../../arts/planetMoves.ts'
 import { daysBetween } from '../../sections/festivals/upcoming.ts'
 import { seasonOn } from './season.ts'
-import { weekdayColours } from './weekdayRows.ts'
 
 const ANN = { id: 'p0', form: { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31', gender: 'female' as const }, updated: '2026-12-01T00:00:00.000Z' }
 const went: string[] = []
@@ -56,68 +54,6 @@ const typeDate = (d: string, m: string, y: string) => {
 }
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!
 
-describe('the short way in', () => {
-  it('a date and one button give the person’s own day, and it says it rests on the date alone', async () => {
-    open('home')
-    expect(button('See my luck today').disabled).toBe(true)
-    const [day, month] = box.querySelectorAll('select')
-    set(day, '14')
-    set(month, '02')
-    set(box.querySelector<HTMLInputElement>('.quick input')!, '1997')
-    act(() => button('See my luck today').click())
-    await wait(() => !!box.querySelector('.your-day'))
-    expect(box.querySelector('.quick')).toBeNull()
-    expect(box.querySelector('.date-only')!.textContent).toContain('birth date alone (14 Feb 1997)')
-    expect(document.activeElement).toBe(box.querySelector('.moo-hero h2'))
-    const p = activePerson()
-    expect(getPeople().people).toHaveLength(1)
-    expect(p).toMatchObject({ dateOnly: true, form: { date: '1997-02-14', timeUnknown: true, time: '' } })
-    expect(personFor(getPeople(), p, 'en').chart!.input.time).toBeNull()
-  })
-  it('takes no birth date after today', () => {
-    open('home')
-    const [day, month] = box.querySelectorAll('select')
-    set(day, '25')
-    set(month, '12')
-    set(box.querySelector<HTMLInputElement>('.quick input')!, '2026')
-    expect(button('See my luck today').disabled).toBe(true)
-  })
-  it('a weekday gives that weekday’s colours, says so, and is kept for next time', async () => {
-    open('home', { lang: 'th' })
-    act(() => button('วันพุธกลางคืน').click())
-    await wait(() => !!box.querySelector('.quick-colours'))
-    expect(box.querySelector('.quick-colours')!.textContent).toContain('ดูจากวันในสัปดาห์ที่เกิดอย่างเดียว')
-    // The reading for everyone has colours of its own, so it folds away.
-    expect(box.querySelector<HTMLDetailsElement>('.quick-general')!.open).toBe(false)
-    expect(localStorage.getItem('bazi.birthWeekday.v1')).toBe('8')
-    // It saves nobody: Home still asks for the birth date.
-    expect(isUnfilled(activePerson())).toBe(true)
-  })
-  it('the weekday buttons are Thai, so they go when Thai is not among what is shown', () => {
-    open('home', { lens: 'culture:chinese' })
-    expect(box.querySelector('.quick-date')).toBeTruthy()
-    expect(box.querySelector('.quick-week')).toBeNull()
-  })
-  it('gives the same colours as the card of someone born on that weekday', () => {
-    // 1997-02-14, 1975-08-05 and 1962-11-30: Friday, Tuesday, Friday.
-    for (const [date, day] of [['1997-02-14', 6], ['1975-08-05', 3], ['1962-11-30', 6]] as const) {
-      _resetPeopleCache()
-      localStorage.clear()
-      startWithDate(date)
-      const views = personFor(getPeople(), activePerson(), 'en').view!.views
-      expect(views.thaiPlanet).toBe(day)
-      for (let i = 0; i < 7; i++) {
-        const d = addDays({ year: 2026, month: 12, day: 22 }, i)
-        const weekday = (2 + i) % 7
-        const mine = dayLuck(d, weekday, views, ['thai'])[0]
-        const quick = weekdayColours(d, weekday, day)
-        expect(quick.wear).toEqual(mine.rows.filter((r) => !r.avoid))
-        expect(quick.skip).toEqual(mine.rows.filter((r) => r.avoid).at(-1)!.colours)
-      }
-    }
-  })
-})
-
 describe('people already saved', () => {
   it('without a birth date that can be read, no name stands over the reading for everyone', async () => {
     const nameless = async (form: object, words: string) => {
@@ -128,8 +64,8 @@ describe('people already saved', () => {
       expect(box.querySelector('.moo-hero')!.textContent).toContain(words)
       clear()
     }
-    await nameless({ date: '' }, 'Your birth date')
-    await nameless({ date: '2037-04-15' }, 'Your birth date')
+    await nameless({ date: '' }, 'reading for everyone')
+    await nameless({ date: '2037-04-15' }, 'reading for everyone')
     await nameless({ place: null, manualZone: '' }, 'reading for everyone')
   })
   it('someone with no name has a number in the heading once there are two', async () => {
@@ -140,26 +76,26 @@ describe('people already saved', () => {
     open('home', { people: [{ ...ANN, id: 'p1' }, nameless] })
     expect(box.querySelector('.moo-hero h2')!.textContent).toBe('Today’s luck for Person 2')
   })
-  it('keep their name when Home’s short form fills in their missing date', () => {
+  it('keep their name and the rest when the welcome screen fills in their missing date', () => {
     localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ ...ANN, form: { ...ANN.form, date: '' } }], activeId: 'p0', meId: 'p0' }))
     _resetPeopleCache()
-    startWithDate('1994-04-15')
+    startWith({ ...startForm(), date: '1994-04-15' })
     expect(getPeople().people).toHaveLength(1)
     expect(activePerson().form).toEqual(ANN.form)
     expect(activePerson().dateOnly).toBe('place')
   })
-  it('see their own day as before, with no form and no note', async () => {
+  it('see their own day as before, with no note', async () => {
     open('home', { people: [ANN] })
     const before = localStorage.getItem('bazi.people.v1')
     await wait(() => !!box.querySelector('.your-day'))
-    expect(box.querySelector('.quick, .date-only')).toBeNull()
+    expect(box.querySelector('.date-only')).toBeNull()
     expect(localStorage.getItem('bazi.people.v1')).toBe(before)
   })
   it('are never written over: a new date is added beside them, or beside a locked example', () => {
     for (const p of [ANN, { ...ANN, form: DEFAULT_FORM, locked: true }]) {
       localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [p], activeId: 'p0', meId: 'p0' }))
       _resetPeopleCache()
-      startWithDate('2001-05-02')
+      startWith({ ...NEW_FORM, date: '2001-05-02' })
       const s = getPeople()
       expect(s.people[0].form).toEqual(p.form)
       expect(s.people).toHaveLength(2)
@@ -170,7 +106,7 @@ describe('people already saved', () => {
 
 describe('what a date alone rests on', () => {
   it('is said until the place and the sex are both given, and survives a saved file', () => {
-    startWithDate('1997-02-14')
+    startWith({ ...NEW_FORM, date: '1997-02-14' })
     const id = activePerson().id
     updatePerson(id, { ...activePerson().form, name: 'Bee' })
     expect(activePerson().dateOnly).toBe(true)
@@ -248,7 +184,7 @@ describe('what a date alone rests on', () => {
     for (const p of saved) expect(isUnfilled(p)).toBe(false)
   })
   it('a tap on “Male” when it is ticked already says so', () => {
-    startWithDate('1997-02-14')
+    startWith({ ...NEW_FORM, date: '1997-02-14' })
     const kept = getPeople().people
     open('profile', { people: [{ ...kept[0], id: 'p0' }] })
     expect(box.querySelector('.date-only')!.textContent).toContain('uses Bangkok and male')
