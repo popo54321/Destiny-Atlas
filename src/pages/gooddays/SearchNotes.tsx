@@ -2,7 +2,7 @@ import type { ArtId } from '../../arts/types.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import type { PersonView } from '../../people/usePerson.ts'
-import { MAX_ALL, MAX_ONE } from './choices.ts'
+import { MAX_ALL, MAX_ONE } from '../../calendar/gooddays/choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
 

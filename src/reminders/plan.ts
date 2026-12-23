@@ -48,7 +48,7 @@ export interface PlanInput {
 }
 
 /** From this time on, a notice speaks of the next day: at eight in the evening, today's colour is no use. */
-export const EVENING = 17 * 60
+const EVENING = 17 * 60
 /** Days before a festival or a vow's day with a notice, besides the day itself: enough time to buy the offerings. */
 const FESTIVAL_AHEAD = [3, 0]
 /** A god's day gets one notice, the day before: there are too many in a year for two each. */
@@ -68,7 +68,7 @@ function newYearOfLife(day: YMD, { person, arts }: PlanInput): YMD | null {
   return at.year > person.birth.year && isoOf(birthday) === isoOf(at) ? birthday : null
 }
 
-export const minuteOf = (time: string): number => Number(time.slice(0, 2)) * 60 + Number(time.slice(3))
+const minuteOf = (time: string): number => Number(time.slice(0, 2)) * 60 + Number(time.slice(3))
 const weekdayOf = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
 
 /** Every line for one day, by kind; `day` is the day the notice speaks of, `good` the days found for it. */

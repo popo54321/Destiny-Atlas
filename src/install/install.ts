@@ -44,15 +44,17 @@ export function installState(opts: { standalone: boolean; hasPrompt: boolean; us
   return 'manual'
 }
 
+/** Opened from the home screen, not in a browser tab. iPhones say it in their own way. */
+export const isStandalone = (): boolean => window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true
+
 function current(): InstallState {
   if (typeof window === 'undefined') return 'manual'
   if (isNative()) return 'installed'
-  const nav = navigator as Navigator & { standalone?: boolean }
   return installState({
-    standalone: window.matchMedia?.('(display-mode: standalone)').matches || nav.standalone === true,
+    standalone: isStandalone(),
     hasPrompt: !!deferred,
-    userAgent: nav.userAgent,
-    touchMac: /Macintosh/.test(nav.userAgent) && nav.maxTouchPoints > 1,
+    userAgent: navigator.userAgent,
+    touchMac: /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1,
     installed,
   })
 }

@@ -15,7 +15,7 @@ import { WESTERN_WORDS, type Key } from './words.ts'
 import { WESTERN_CAL } from './plainCalendar.ts'
 import Tech from '../../calendar/Tech.tsx'
 import '../../calendar/calendar.css'
-import './western.css'
+import '../../chart/chart.css'
 import type { CalendarDayHook } from '../types.ts'
 
 const hm = (d: Date) => hhmm(d.getHours() * 60 + d.getMinutes())

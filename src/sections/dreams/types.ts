@@ -15,21 +15,21 @@ export interface LuckyNumbers {
 }
 
 /** What the Thai dream books say. */
-export interface ThaiReading {
+interface ThaiReading {
   says: Both
   /** The lucky numbers, one set per page: pages often disagree, so each keeps its own. */
   numbers: LuckyNumbers[]
 }
 
 /** What the Chinese Duke of Zhou's dream book (周公解夢) says. */
-export interface ChineseReading {
+interface ChineseReading {
   says: Both
   /** The book's own lines, word for word, as on Wikisource. */
   lines: string[]
 }
 
 /** What Miller's Ten Thousand Dreams Interpreted (1901) says. */
-export interface WesternReading {
+interface WesternReading {
   says: Both
 }
 

@@ -97,7 +97,7 @@ export const CAREFUL_AGES: readonly BirthCustom[] = [
 // ---------- Ages to celebrate ----------
 
 /** The birthday that completes an age. */
-export const turns = (birth: YMD, age: number): YMD => birthdayIn(birth, birth.year + age)
+const turns = (birth: YMD, age: number): YMD => birthdayIn(birth, birth.year + age)
 
 /** The first of these ages the person hasn't lived through yet, and whether they are that age today. */
 export function nextAge(birth: YMD, today: YMD, ages: readonly number[]): { age: number; now: boolean; on: YMD } | null {

@@ -11,7 +11,7 @@ import { DANGER_DREAMS } from './more/danger.ts'
 import { PEOPLE_DREAMS } from './more/people.ts'
 import { THING_DREAMS } from './more/things.ts'
 import { TRAVEL_DREAMS } from './more/travel.ts'
-import { THAIRATH_15, WONGNAI } from './thaiPages.ts'
+import { AMARIN_30, AMARIN_DREAMS, PPTV, THAIRATH_15, THAIRATH_30, THAIRATH_ANIMALS, THAIRATH_MONKS, WONGNAI, thairath } from './thaiPages.ts'
 
 /** In groups: animals, the body, people, spirits, money, nature and the home. */
 const FIRST_DREAMS: readonly Dream[] = [
@@ -31,7 +31,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning. Miller links snakes with trouble and people who wish you harm, and a bite with being let down. Killing the snake, though, means you come out on top.', th: 'เป็นคำเตือน มิลเลอร์ว่างูหมายถึงปัญหาและคนที่คิดร้าย ถูกงูกัดคือจะมีเรื่องผิดหวัง แต่ถ้าฆ่างูได้ แปลว่าจะเอาชนะได้' } },
     calm: { en: 'Thai books see a partner coming, the Chinese book sees money and children, and Miller sees trouble. Three books, three answers: take the one that cheers you.', th: 'ตำราไทยว่าจะเจอเนื้อคู่ ตำราจีนว่าจะได้เงินและลูก มิลเลอร์ว่ามีปัญหา สามตำราสามคำตอบ เลือกเชื่อแบบที่ทำให้สบายใจ' },
-    sources: [{ title: 'ทำนายฝันเห็นงู แบบไหนคือฝันดี-ไม่ดี พร้อมเลขเด็ด เสี่ยงโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2419662' }, { title: 'ทำนายฝัน ฝันเห็นงู ฝันเห็นคนตาย หมายถึงอะไร ตีเป็นเลขเด็ดงวดนี้', by: 'PPTV', url: 'https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/274315' }, ZHOU, MILLER],
+    sources: [thairath('belief/2419662', 'ทำนายฝันเห็นงู แบบไหนคือฝันดี-ไม่ดี พร้อมเลขเด็ด เสี่ยงโชค'), PPTV, ZHOU, MILLER],
   },
   {
     id: 'naga',
@@ -49,7 +49,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Miller has no naga. His dragon is about temper: you may let strong feelings run away with you, so he advises self-control.', th: 'มิลเลอร์ไม่มีพญานาค ส่วนมังกรในตำราเขาหมายถึงอารมณ์ อาจปล่อยให้อารมณ์พาไป เขาจึงแนะนำให้ใจเย็น' } },
     calm: { en: 'A lucky dream in Thai and Chinese belief: big luck and someone powerful on your side.', th: 'ทั้งไทยและจีนถือเป็นฝันดี จะมีโชคใหญ่และมีผู้มีอำนาจช่วย' },
-    sources: [{ title: 'ฝันเห็นพญานาค ทำนายฝันเห็นพญานาครูปแบบต่างๆ และเลขเด็ด \'หมอลักษณ์\'', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2630461' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [thairath('belief/2630461', 'ฝันเห็นพญานาค ทำนายฝันเห็นพญานาครูปแบบต่างๆ และเลขเด็ด \'หมอลักษณ์\''), AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'elephant',
@@ -67,7 +67,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Very good. Riding an elephant means solid wealth and respect; many elephants mean great success; feeding one means people will look up to you for your kindness.', th: 'ดีมาก ขี่ช้าง ทายว่าจะมีฐานะมั่นคงและคนนับถือ เห็นช้างหลายตัวแปลว่าจะประสบความสำเร็จมาก ให้อาหารช้าง ทายว่าคนจะนับถือเพราะความใจดี' } },
     calm: { en: 'All three books agree this is a good dream: support, respect and steady wealth.', th: 'ทั้งสามตำราว่าดี จะมีคนสนับสนุน คนนับถือ และฐานะมั่นคง' },
-    sources: [{ title: 'ฝันว่าเห็นช้าง ความหมายคืออะไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2236254' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [thairath('belief/2236254', 'ฝันว่าเห็นช้าง ความหมายคืออะไร'), AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'tiger',
@@ -85,7 +85,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mixed. A tiger coming at you means people working against you; chasing it off, or seeing it run away, means you will win through and rise.', th: 'มีทั้งดีและร้าย เสือเดินเข้ามาหา ทายว่ามีคนคิดร้าย ถ้าไล่มันไปได้หรือเห็นมันวิ่งหนี แปลว่าจะผ่านไปได้และก้าวหน้า' } },
     calm: { en: 'Mostly a good dream: luck, a better job, and winning through if you face the tiger.', th: 'ส่วนใหญ่เป็นฝันดี มีโชค งานดีขึ้น และถ้าสู้กับเสือได้ก็จะผ่านไปได้' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'dog',
@@ -103,7 +103,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Depends on the dog. A friendly dog means gain and loyal friends; a fine dog of your own means wealth. A fierce dog, or one that bites, means trouble with someone close.', th: 'ขึ้นอยู่กับหมา หมาเชื่องมาคลอเคลีย ทายว่าจะได้ผลประโยชน์และมีเพื่อนแท้ หมาดีของตัวเองแปลว่าจะมีฐานะ หมาดุหรือหมากัด ทายว่าจะมีเรื่องกับคนใกล้ตัว' } },
     calm: { en: 'It depends on the dog: a friendly one is good news, a biting one is a reminder to be kind and clear with the people close to you.', th: 'ขึ้นอยู่กับหมา หมาเชื่องเป็นข่าวดี หมากัดเป็นการเตือนให้พูดกับคนใกล้ตัวดีๆ และชัดเจน' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'cat',
@@ -121,7 +121,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly a warning about people who are not what they seem; if you drive the cat away, you get past the trouble.', th: 'ส่วนใหญ่เตือนเรื่องคนที่ไม่จริงใจ ถ้าไล่แมวไปได้ ทายว่าจะผ่านเรื่องยุ่งไปได้' } },
     calm: { en: 'The books are a bit wary of cats, but a cat catching a mouse is lucky in China. A good moment to look after your things and choose kind words.', th: 'ตำราไม่ค่อยไว้ใจแมว แต่แมวจับหนูเป็นโชคดีของจีน เป็นจังหวะดีที่จะดูแลข้าวของและเลือกใช้คำพูดดีๆ' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'pig',
@@ -139,7 +139,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A fat, healthy pig means things go reasonably well; pigs in mud mean bad company.', th: 'หมูอ้วนสุขภาพดี ทายว่างานจะไปได้ด้วยดีพอสมควร หมูเกลือกโคลนแปลว่าจะเจอคนไม่ดี' } },
     calm: { en: 'A plain pig is good news for money; the books are less keen on killing one.', th: 'หมูเฉยๆ เป็นข่าวดีเรื่องเงิน ตำราไม่ค่อยชอบฝันว่าฆ่าหมู' },
-    sources: [{ title: 'ฝันว่าเห็นหมู เอ๊ะ หมายถึงอะไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2230977' }, { title: 'ฝันว่าหมูกัด หมูกัดขา หมูกัดแขน หมายถึงอะไร พร้อมความเชื่อเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2814223' }, ZHOU, MILLER],
+    sources: [thairath('belief/2230977', 'ฝันว่าเห็นหมู เอ๊ะ หมายถึงอะไร'), thairath('belief/2814223', 'ฝันว่าหมูกัด หมูกัดขา หมูกัดแขน หมายถึงอะไร พร้อมความเชื่อเลขนำโชค'), ZHOU, MILLER],
   },
   {
     id: 'chicken',
@@ -157,7 +157,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mixed. Young chickens mean plans that work out with hard effort; a brood of chickens means many worries, some of which pay off.', th: 'มีทั้งดีและร้าย ลูกไก่ ทายว่างานจะสำเร็จถ้าตั้งใจทำ ไก่ทั้งเล้าแปลว่าจะมีเรื่องให้กังวลหลายเรื่อง แต่บางเรื่องก็ให้ผลดี' } },
     calm: { en: 'A cheerful dream: money luck and happy news.', th: 'เป็นฝันดี มีโชคเรื่องเงินและเรื่องน่ายินดี' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, ZHOU, MILLER],
   },
   {
     id: 'fish',
@@ -175,7 +175,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. Fish in clear water mean help from people with power; catching fish means wealth you earn yourself. Dead fish mean a loss.', th: 'ส่วนใหญ่ดี ปลาในน้ำใส ทายว่าจะมีผู้มีอำนาจช่วย จับปลาได้แปลว่าจะมีเงินจากความสามารถของตัวเอง ปลาตาย ทายว่าจะเสียของ' } },
     calm: { en: 'A good dream in all three books: good news, help from others and money earned by your own work.', th: 'ทั้งสามตำราว่าดี จะมีข่าวดี มีคนช่วย และได้เงินจากฝีมือตัวเอง' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'bird',
@@ -193,7 +193,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. Birds with beautiful feathers, and birds in flight, mean good times ahead. A hurt bird means sadness.', th: 'ส่วนใหญ่ดี นกขนสวยและนกบิน ทายว่าจะมีเรื่องดีๆ นกบาดเจ็บแปลว่าจะมีเรื่องเศร้า' } },
     calm: { en: 'Mostly good: birds in flight stand for good things coming and news from afar.', th: 'ส่วนใหญ่ดี นกบินหมายถึงเรื่องดีที่กำลังมาและข่าวจากแดนไกล' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, ZHOU, MILLER],
   },
   {
     id: 'crocodile',
@@ -207,7 +207,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning to be careful whom you trust, even among friends.', th: 'เตือนให้ระวังการไว้ใจคน แม้แต่เพื่อน' } },
     calm: { en: 'The books read it as a call to be a little more careful. If you made a promise at a shrine, now is a good time to keep it.', th: 'ตำราถือเป็นการเตือนให้ระวังตัวมากขึ้นอีกนิด ถ้าเคยบนบานไว้ ก็ถึงเวลาดีที่จะแก้บน' },
-    sources: [{ title: '10 ทำนายฝันเห็นจระเข้ตัวใหญ่ โบราณว่าเป็นลางร้าย ต้องแก้บนจริงหรือ', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2848421' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, MILLER],
+    sources: [thairath('belief/2848421', '10 ทำนายฝันเห็นจระเข้ตัวใหญ่ โบราณว่าเป็นลางร้าย ต้องแก้บนจริงหรือ'), AMARIN_DREAMS, MILLER],
   },
   {
     id: 'turtle',
@@ -225,7 +225,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good. Something unexpected will cheer you up and help your work.', th: 'ดี จะมีเรื่องไม่คาดคิดที่ทำให้ดีใจและช่วยเรื่องงาน' } },
     calm: { en: 'A good dream: luck and wealth coming in.', th: 'เป็นฝันดี จะมีโชคและเงินทองเข้ามา' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'frog',
@@ -239,7 +239,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly mild. Frogs in the grass mean a calm, trusted friend; frogs in a marsh mean trouble that others help you through.', th: 'ส่วนใหญ่ไม่หนัก กบในหญ้า ทายว่าจะมีเพื่อนใจเย็นที่ไว้ใจได้ กบในหนองแปลว่าจะมีปัญหา แต่มีคนช่วยให้ผ่านไป' } },
     calm: { en: 'Mostly good: success at work and a friend you can trust.', th: 'ส่วนใหญ่ดี งานจะสำเร็จและมีเพื่อนที่ไว้ใจได้' },
-    sources: [{ title: 'ทำนายฝันเห็นกบ กบตัวใหญ่ กบหลายตัว หมายถึงอะไร?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2168700' }, MILLER],
+    sources: [thairath('belief/2168700', 'ทำนายฝันเห็นกบ กบตัวใหญ่ กบหลายตัว หมายถึงอะไร?'), MILLER],
   },
   {
     id: 'cow-buffalo',
@@ -257,7 +257,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good. Cows waiting to be milked mean your hopes will come true.', th: 'ดี วัวรอรีดนม ทายว่าสิ่งที่หวังไว้จะเป็นจริง' } },
     calm: { en: 'Mostly good: wealth and hopes coming true, with good news at work.', th: 'ส่วนใหญ่ดี ฐานะจะดี สมหวัง และมีข่าวดีเรื่องงาน' },
-    sources: [{ title: 'ฝันเห็นควาย ฝันเห็นวัว หมายถึงอะไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2230942' }, ZHOU, MILLER],
+    sources: [thairath('belief/2230942', 'ฝันเห็นควาย ฝันเห็นวัว หมายถึงอะไร'), ZHOU, MILLER],
   },
   {
     id: 'horse',
@@ -275,7 +275,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. A white horse, or riding past on horses, means comfort and good company; a runaway horse means a friend’s mistake causes you trouble.', th: 'ส่วนใหญ่ดี ม้าขาวหรือขี่ม้าผ่านไป ทายว่าจะสบายและมีเพื่อนดี ม้าพยศวิ่งหนีแปลว่าเพื่อนจะทำพลาดแล้วเดือดร้อนมาถึงเรา' } },
     calm: { en: 'Mostly good: a step up, a long journey and joy.', th: 'ส่วนใหญ่ดี จะก้าวหน้า ได้เดินทางไกล และมีเรื่องน่ายินดี' },
-    sources: [{ title: 'ฝันเห็นม้า 1 ตัว ฝันเห็นม้าวิ่งเข้ามา มีความหมายว่าอย่างไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2697973' }, ZHOU, MILLER],
+    sources: [thairath('belief/2697973', 'ฝันเห็นม้า 1 ตัว ฝันเห็นม้าวิ่งเข้ามา มีความหมายว่าอย่างไร'), ZHOU, MILLER],
   },
   {
     id: 'rat',
@@ -293,7 +293,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning about neighbours or friends who are not honest; catching or killing the rat means you win.', th: 'เตือนเรื่องเพื่อนบ้านหรือเพื่อนที่ไม่ซื่อ ถ้าจับหรือฆ่าหนูได้ ทายว่าจะชนะ' } },
     calm: { en: 'Mixed: a white rat is lucky in the Thai and Chinese books, a plain rat is a nudge to keep the peace at home.', th: 'มีทั้งดีและร้าย หนูขาวถือว่าดีทั้งตำราไทยและจีน หนูธรรมดาเตือนให้รักษาความสงบในบ้าน' },
-    sources: [{ title: 'ฝันเห็นหนู ทำนายฝันแม่นๆ จะได้โชคหรือไม่ ตีความหมายพร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2418622' }, ZHOU, MILLER],
+    sources: [thairath('belief/2418622', 'ฝันเห็นหนู ทำนายฝันแม่นๆ จะได้โชคหรือไม่ ตีความหมายพร้อมเลขเด็ด'), ZHOU, MILLER],
   },
   {
     id: 'monkey',
@@ -311,7 +311,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning about flatterers who want something from you.', th: 'เตือนเรื่องคนประจบที่หวังผลประโยชน์' } },
     calm: { en: 'The books say watch for flattery and look after your relationship. A white monkey is lucky in China.', th: 'ตำราเตือนให้ระวังคำประจบและดูแลความสัมพันธ์ ลิงขาวเป็นโชคดีของจีน' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, ZHOU, MILLER],
+    sources: [THAIRATH_ANIMALS, ZHOU, MILLER],
   },
   {
     id: 'spider',
@@ -325,7 +325,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. A spider means careful, steady work that pays well; a spider spinning its web means a happy, safe home.', th: 'ส่วนใหญ่ดี แมงมุม ทายว่าจะขยันทำงานและได้ผลดี แมงมุมชักใยแปลว่าบ้านจะอบอุ่นปลอดภัย' } },
     calm: { en: 'Mixed: hard work paying off and a safe home, with a reminder to check deals carefully.', th: 'มีทั้งดีและร้าย งานหนักจะได้ผลและบ้านอบอุ่น แต่ให้ดูข้อตกลงต่างๆ ให้รอบคอบ' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, MILLER],
+    sources: [THAIRATH_ANIMALS, MILLER],
   },
   {
     id: 'bees',
@@ -343,7 +343,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good. Bees mean pleasant, rewarding work and more trade; a sting means a small loss through a friend.', th: 'ดี ผึ้ง ทายว่างานจะราบรื่นได้ผลดีและค้าขายดีขึ้น ถูกต่อยแปลว่าจะเสียเล็กน้อยเพราะคนรู้จัก' } },
     calm: { en: 'A busy, sociable dream: people are drawn to you and work goes well.', th: 'เป็นฝันของคนขยันและมีเสน่ห์ คนจะสนใจและงานไปได้ดี' },
-    sources: [{ title: 'ฝันเห็นผึ้ง หมายถึงอะไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2230922' }, ZHOU, MILLER],
+    sources: [thairath('belief/2230922', 'ฝันเห็นผึ้ง หมายถึงอะไร'), ZHOU, MILLER],
   },
   {
     id: 'gecko',
@@ -357,7 +357,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning about people who work against you; killing the lizard means you win back what you lost.', th: 'เตือนเรื่องคนที่คิดร้าย ถ้าฆ่ามันได้ ทายว่าจะได้สิ่งที่เสียไปคืน' } },
     calm: { en: 'Thai books call it lucky; Miller is warier. Enjoy the Thai reading.', th: 'ตำราไทยว่าดี มิลเลอร์ไม่ค่อยไว้ใจ อ่านแบบไทยไว้ให้สบายใจ' },
-    sources: [{ title: '14 ฝันเห็นสัตว์ ทำนายแม่นๆ พร้อมเลขมงคล', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1992575' }, MILLER],
+    sources: [THAIRATH_ANIMALS, MILLER],
   },
   {
     id: 'teeth',
@@ -375,7 +375,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning. Miller reads lost or loose teeth as worries and bad news, and urges you to look after your affairs and your health.', th: 'เป็นคำเตือน มิลเลอร์ว่าฟันหลุดหรือฟันโยกหมายถึงเรื่องกังวลและข่าวไม่ดี ให้ดูแลงานและสุขภาพให้ดี' } },
     calm: { en: 'Many people have this dream and nothing happens afterwards: a dream can’t foretell a death. If it bothers you, call your parents or grandparents. In the Chinese book, teeth growing back mean a growing family.', th: 'คนฝันแบบนี้กันเยอะ ฝันแล้วก็ไม่มีอะไรเกิดขึ้น ความฝันบอกล่วงหน้าไม่ได้ว่าใครจะเป็นอะไร ถ้าไม่สบายใจ โทรหาพ่อแม่ปู่ย่าตายายสักหน่อย ตำราจีนยังบอกว่าฟันงอกใหม่หมายถึงลูกหลานเจริญ' },
-    sources: [{ title: 'ทำนายฝัน ฝันว่าฟันหลุด ฟันแตกหัก ฟันหลุดบนล่างกี่ซี่ หมายถึงอะไร เลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2793889' }, { title: 'ทำนายฝันว่าฟันหลุด ฟันหัก ฟันแตก จะเสียของรักจริงหรือไม่?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2111671' }, THAIRATH_15, ZHOU, MILLER],
+    sources: [thairath('belief/2793889', 'ทำนายฝัน ฝันว่าฟันหลุด ฟันแตกหัก ฟันหลุดบนล่างกี่ซี่ หมายถึงอะไร เลขเด็ด'), thairath('belief/2111671', 'ทำนายฝันว่าฟันหลุด ฟันหัก ฟันแตก จะเสียของรักจริงหรือไม่?'), THAIRATH_15, ZHOU, MILLER],
   },
   {
     id: 'hair',
@@ -393,7 +393,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Depends. Neat, combed hair means things get better; grey hair or thinning hair mean worry.', th: 'ขึ้นอยู่กับผม ผมหวีเรียบร้อย ทายว่าจะดีขึ้น ผมหงอกหรือผมบางแปลว่าจะมีเรื่องกังวล' } },
     calm: { en: 'The books disagree. Thai books say a short haircut makes life better, the Chinese book is wary of losing hair. Miller likes hair that is neat and combed.', th: 'ตำราไม่ตรงกัน ฝั่งไทยว่าตัดผมสั้นชีวิตดีขึ้น ตำราจีนไม่ชอบผมร่วง ส่วนมิลเลอร์ว่าผมหวีเรียบร้อยถึงจะดี' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_30, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'blood',
@@ -411,7 +411,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning to take care of yourself and your affairs, and to be careful with new friends.', th: 'เตือนให้ดูแลตัวเองและงานให้ดี และระวังเพื่อนใหม่' } },
     calm: { en: 'Thai and Chinese books read blood as good news and luck; Miller says take care of yourself.', th: 'ตำราไทยและจีนว่าเลือดเป็นข่าวดีและโชค มิลเลอร์ว่าให้ดูแลตัวเอง' },
-    sources: [{ title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_15, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'naked',
@@ -429,7 +429,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning about gossip and unwise choices; trying to cover up means you want to put something right.', th: 'เตือนเรื่องคำนินทาและการตัดสินใจที่ไม่รอบคอบ ถ้าพยายามปิดตัวไว้ ทายว่าอยากแก้ไขเรื่องบางอย่าง' } },
     calm: { en: 'An awkward dream with a mild meaning: new starts, and a reminder to think before big choices.', th: 'ฝันแล้วเขิน แต่ความหมายไม่ได้ร้ายแรง จะได้เริ่มสิ่งใหม่ และเตือนให้คิดก่อนตัดสินใจเรื่องใหญ่' },
-    sources: [{ title: 'ฝันว่าไม่ได้ใส่เสื้อผ้า ไม่ได้ใส่เสื้อในนอน ทำนายฝันได้อย่างไรพร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2821035' }, ZHOU, MILLER],
+    sources: [thairath('belief/2821035', 'ฝันว่าไม่ได้ใส่เสื้อผ้า ไม่ได้ใส่เสื้อในนอน ทำนายฝันได้อย่างไรพร้อมเลขเด็ด'), ZHOU, MILLER],
   },
   {
     id: 'pregnant',
@@ -447,7 +447,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'If you really are pregnant, it means a safe birth and a quick recovery. For anyone else Miller is gloomy: unhappiness at home, or gossip.', th: 'ถ้าตั้งท้องอยู่จริง ทายว่าจะคลอดปลอดภัยและฟื้นตัวเร็ว ถ้าไม่ได้ท้อง มิลเลอร์ออกไปทางร้าย แปลว่าจะไม่มีความสุขในบ้านหรือโดนนินทา' } },
     calm: { en: 'Thai belief sees luck and new things growing, and Miller’s gloom is a hundred years old. The dream is not a pregnancy test.', th: 'ตำราไทยว่าจะมีคนนำโชคมาให้ คำทำนายแง่ร้ายของมิลเลอร์เขียนไว้เกินร้อยปีแล้ว ฝันแบบนี้ไม่ได้แปลว่าท้องจริง' },
-    sources: [{ title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_15, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'baby',
@@ -465,7 +465,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A bright, clean baby means love returned and good friends; a crying baby means worry and let-downs.', th: 'ทารกหน้าใสสะอาด ทายว่าจะสมหวังในความรักและมีเพื่อนดี ทารกร้องไห้แปลว่าจะมีเรื่องกังวลและผิดหวัง' } },
     calm: { en: 'A happy dream about fresh starts. It doesn’t mean a real baby is on the way.', th: 'เป็นฝันดี ได้เริ่มต้นใหม่ ไม่ได้แปลว่าจะมีลูกจริงๆ' },
-    sources: [{ title: 'ฝันแบบนี้มีลุ้น! 10 คำทำนายฝัน มีเกณฑ์ถูกรางวัลที่ 1 พร้อมเลขนำโชคจากความฝัน', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/dream/2898994' }, WONGNAI, ZHOU, MILLER],
+    sources: [thairath('dream/2898994', 'ฝันแบบนี้มีลุ้น! 10 คำทำนายฝัน มีเกณฑ์ถูกรางวัลที่ 1 พร้อมเลขนำโชคจากความฝัน'), WONGNAI, ZHOU, MILLER],
   },
   {
     id: 'wedding',
@@ -483,7 +483,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly a warning of a let-down. For a young woman a proper, approved marriage means she will rise in others’ eyes.', th: 'ส่วนใหญ่เตือนว่าจะผิดหวัง แต่ถ้าหญิงสาวฝันว่าได้แต่งงานถูกต้องตามประเพณี ทายว่าคนจะยกย่อง' } },
     calm: { en: 'Good for love in Thai belief, with a word of care about money. The Chinese and American books are gloomier, and none of it is about your own wedding.', th: 'ตำราไทยว่าดีเรื่องความรัก แต่ให้ระวังเรื่องเงิน ส่วนตำราจีนและตะวันตกว่าไม่ค่อยดี ทั้งหมดนี้ไม่เกี่ยวกับงานแต่งของเราจริงๆ' },
-    sources: [{ title: 'ฝันว่าแต่งงาน ความหมายและเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2256985' }, ZHOU, MILLER],
+    sources: [thairath('belief/2256985', 'ฝันว่าแต่งงาน ความหมายและเลขเด็ด'), ZHOU, MILLER],
   },
   {
     id: 'crying',
@@ -501,7 +501,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Your own crying means upsets at home; seeing others cry means making up after a falling-out.', th: 'ตัวเองร้องไห้ ทายว่าจะมีเรื่องไม่สบายใจในบ้าน เห็นคนอื่นร้องไห้แปลว่าจะคืนดีกันหลังผิดใจ' } },
     calm: { en: 'Crying in a dream is often read the other way round: troubles leaving and joy coming.', th: 'ร้องไห้ในฝันมักทายกลับกัน คือเรื่องทุกข์จะหมดไปและจะมีเรื่องน่ายินดี' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, ZHOU, MILLER],
+    sources: [THAIRATH_30, THAIRATH_15, ZHOU, MILLER],
   },
   {
     id: 'flying',
@@ -519,7 +519,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mixed. Flying over green trees means a hard patch, then success; flying low or with black wings means a let-down.', th: 'มีทั้งดีและร้าย บินเหนือต้นไม้เขียว ทายว่าจะลำบากสักพักแล้วสำเร็จ บินต่ำหรือมีปีกสีดำแปลว่าจะผิดหวัง' } },
     calm: { en: 'Mostly a happy dream: success and help when you need it.', th: 'ส่วนใหญ่เป็นฝันดี จะสำเร็จและมีคนช่วยเมื่อต้องการ' },
-    sources: [{ title: 'ฝันว่าเหาะได้ บินได้หมายความว่าอย่างไร มีเกณฑ์ได้รับโอกาสดีจริงหรือ', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2808451' }, ZHOU, MILLER],
+    sources: [thairath('belief/2808451', 'ฝันว่าเหาะได้ บินได้หมายความว่าอย่างไร มีเกณฑ์ได้รับโอกาสดีจริงหรือ'), ZHOU, MILLER],
   },
   {
     id: 'falling',
@@ -537,7 +537,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A frightening fall means a hard struggle that ends in success; getting hurt means losses.', th: 'ตกจากที่สูงแล้วตกใจ ทายว่าจะต้องสู้หนักแต่จะสำเร็จ ถ้าบาดเจ็บแปลว่าจะสูญเสีย' } },
     calm: { en: 'A very common dream, often just the body’s jolt as you fall asleep. The books read it as a reminder to be careful, and Miller says a frightening fall ends in success.', th: 'เป็นฝันที่พบบ่อยมาก มักเกิดจากอาการสะดุ้งตอนเพิ่งหลับ ตำราถือเป็นการเตือนให้รอบคอบ และมิลเลอร์ว่าตกแล้วตกใจจะจบด้วยความสำเร็จ' },
-    sources: [{ title: 'เปิดคำทำนายฝันว่าตกจากที่สูง แล้วสะดุ้งตื่น หมายความอย่างไร?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2359027' }, ZHOU, MILLER],
+    sources: [thairath('belief/2359027', 'เปิดคำทำนายฝันว่าตกจากที่สูง แล้วสะดุ้งตื่น หมายความอย่างไร?'), ZHOU, MILLER],
   },
   {
     id: 'dead-person',
@@ -555,7 +555,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Miller treats it as advice: if a parent or relative who has died speaks to you, take care with deals and listen to the advice.', th: 'มิลเลอร์ถือเป็นคำแนะนำ ถ้าพ่อแม่หรือญาติที่ล่วงลับมาพูดด้วย ให้ระวังเรื่องสัญญาและฟังคำแนะนำนั้น' } },
     calm: { en: 'Thai and Chinese books read most dreams of the dead as luck or news, not as a warning. If it was someone you loved, many Thais do a good deed in their name (make merit).', th: 'ตำราไทยและจีนส่วนใหญ่ว่าฝันเห็นคนตายเป็นโชคหรือข่าว ไม่ใช่ลางร้าย ถ้าเป็นคนที่รัก หลายคนก็ทำบุญอุทิศไปให้' },
-    sources: [{ title: 'ทำนายฝัน ฝันเห็นงู ฝันเห็นคนตาย หมายถึงอะไร ตีเป็นเลขเด็ดงวดนี้', by: 'PPTV', url: 'https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/274315' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [PPTV, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'own-death',
@@ -573,7 +573,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Miller says death dreams are confusing and usually not about real death: they often mark the end of one worry or habit and the start of something new.', th: 'มิลเลอร์ว่าฝันเรื่องความตายชวนสับสน และมักไม่ได้หมายถึงความตายจริง ส่วนใหญ่หมายถึงการจบเรื่องกังวลหรือนิสัยเดิม แล้วเริ่มสิ่งใหม่' } },
     calm: { en: 'Not a bad dream at all: Thai and Chinese books read it as bad luck ending and a long life, and even Miller says it is rarely about real death.', th: 'ไม่ใช่ฝันร้ายเลย ตำราไทยและจีนว่าจะหมดเคราะห์และอายุยืน แม้แต่มิลเลอร์ก็ว่าแทบไม่เกี่ยวกับความตายจริง' },
-    sources: [{ title: 'ทำนายฝัน ฝันเห็นงู ฝันเห็นคนตาย หมายถึงอะไร ตีเป็นเลขเด็ดงวดนี้', by: 'PPTV', url: 'https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/274315' }, { title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, ZHOU, MILLER],
+    sources: [PPTV, THAIRATH_15, ZHOU, MILLER],
   },
   {
     id: 'ghost',
@@ -591,7 +591,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning to be careful with new partners and to keep an eye on your own affairs.', th: 'เตือนให้ระวังหุ้นส่วนใหม่และดูแลงานของตัวเองให้ดี' } },
     calm: { en: 'Scary to dream, but Thai and Chinese books read it as bad luck ending and a longer life.', th: 'เป็นฝันที่น่ากลัว แต่ตำราไทยและจีนว่าจะหมดเคราะห์และอายุยืน' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_30, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'monk',
@@ -609,7 +609,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'A warning of family disagreements.', th: 'เตือนว่าจะมีเรื่องขัดใจกันในครอบครัว' } },
     calm: { en: 'A calm dream: a reminder to speak gently and be patient while things change.', th: 'เป็นฝันที่ชวนให้ใจเย็น เตือนให้พูดดีๆ และอดทนในช่วงที่ชีวิตกำลังเปลี่ยน' },
-    sources: [{ title: '"ฝันเห็นพระ" รวม 15 คำทำนายฝันเห็นพระสงฆ์ พระพุทธรูป พระเครื่อง พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/lifestyle/life/2045885' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [THAIRATH_MONKS, AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'temple',
@@ -626,7 +626,7 @@ const FIRST_DREAMS: readonly Dream[] = [
       lines: ['諸佛菩薩大吉利', '拜佛欲動大有財', '佛共人言有福助', '入寺院中生男子', '神佛不成形大凶'],
     },
     calm: { en: 'A good dream in Thai and Chinese belief: blessings, money worries easing and bad luck ending.', th: 'ตำราไทยและจีนว่าดี จะมีบุญช่วย เรื่องเงินคลี่คลาย และหมดเคราะห์' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: '"ฝันเห็นพระ" รวม 15 คำทำนายฝันเห็นพระสงฆ์ พระพุทธรูป พระเครื่อง พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/lifestyle/life/2045885' }, ZHOU],
+    sources: [THAIRATH_30, THAIRATH_MONKS, ZHOU],
   },
   {
     id: 'coffin',
@@ -644,7 +644,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Miller calls it unlucky: worries over money and at home.', th: 'มิลเลอร์ว่าไม่ดี จะมีเรื่องกังวลทั้งเรื่องเงินและเรื่องในบ้าน' } },
     calm: { en: 'Thai and Chinese books read a coffin as luck and peace, not as a bad sign; only Miller is gloomy.', th: 'ตำราไทยและจีนว่าโลงศพหมายถึงโชคและความสงบ ไม่ใช่ลางร้าย มีแต่มิลเลอร์ที่มองในแง่ร้าย' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน รวม 30 ฝันร้าย ที่หลายคุณอาจเคยฝันถึง พร้อมแชร์เลขเด็ด', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66301' }, ZHOU, MILLER],
+    sources: [THAIRATH_30, AMARIN_30, ZHOU, MILLER],
   },
   {
     id: 'gold',
@@ -662,7 +662,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. Holding or finding gold means success; losing it means missing a chance through carelessness.', th: 'ส่วนใหญ่ดี ถือหรือเจอทอง ทายว่าจะประสบความสำเร็จ ทำทองหายแปลว่าจะพลาดโอกาสเพราะประมาท' } },
     calm: { en: 'A good dream in every book: wishes coming true and success.', th: 'ดีทุกตำรา จะสมหวังและประสบความสำเร็จ' },
-    sources: [{ title: 'ทำนายฝันเห็นทอง ฝันว่าได้จับทอง จะมีโชคจริงหรือไม่ พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2163512' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [thairath('belief/2163512', 'ทำนายฝันเห็นทอง ฝันว่าได้จับทอง จะมีโชคจริงหรือไม่ พร้อมเลขนำโชค'), AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'ring',
@@ -680,7 +680,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Wearing rings means new work that goes well; a broken ring means quarrels.', th: 'ใส่แหวน ทายว่างานใหม่จะไปได้ดี แหวนแตกแปลว่าจะทะเลาะกัน' } },
     calm: { en: 'Mostly good: love, a child or new work going well.', th: 'ส่วนใหญ่ดี เรื่องความรัก ลูก หรืองานใหม่จะไปได้ดี' },
-    sources: [{ title: 'ฝันว่าได้แหวนทอง ดีหรือไม่ ตีความหมายทำนายฝันเลขเด็ดแม่นๆ', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2474742' }, ZHOU, MILLER],
+    sources: [thairath('belief/2474742', 'ฝันว่าได้แหวนทอง ดีหรือไม่ ตีความหมายทำนายฝันเลขเด็ดแม่นๆ'), ZHOU, MILLER],
   },
   {
     id: 'lottery',
@@ -694,7 +694,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Not lucky. Holding the winning ticket means a gain that brings worry with it; losing means being used by others.', th: 'ไม่ค่อยดี ถือเลขที่ถูกรางวัล ทายว่าจะได้เงินแต่มีเรื่องกังวลตามมา ถูกกินแปลว่าจะถูกคนอื่นหลอกใช้' } },
     calm: { en: 'Oddly enough, the books don’t call this lucky. Treat it as a hint to be careful with money for now.', th: 'แปลกดีที่ตำรากลับไม่ถือว่าโชคดี ให้ถือเป็นการเตือนให้ระวังเรื่องเงินไปก่อน' },
-    sources: [{ title: 'วันนี้รวย! กับ 15 ความฝันสุดแม่น ทำนายเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/1964380' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, MILLER],
+    sources: [THAIRATH_15, AMARIN_DREAMS, MILLER],
   },
   {
     id: 'excrement',
@@ -712,7 +712,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good. Manure means much good will follow, and a dung heap means money from where you least expect it.', th: 'ดี มูลสัตว์ ทายว่าจะมีเรื่องดีตามมามาก กองมูลสัตว์แปลว่าจะได้เงินจากทางที่ไม่คาดคิด' } },
     calm: { en: 'A famously lucky dream in Thai, Chinese and even Miller’s book: money is coming.', th: 'เป็นฝันโชคดีที่ขึ้นชื่อ ทั้งตำราไทย จีน และมิลเลอร์ ต่างก็ว่าจะได้เงิน' },
-    sources: [{ title: '10 คำทำนายฝันเห็นขี้ โบราณว่าเป็นฝันดี มีเกณฑ์ได้รับโชคจริงหรือ', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2844929' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [thairath('belief/2844929', '10 คำทำนายฝันเห็นขี้ โบราณว่าเป็นฝันดี มีเกณฑ์ได้รับโชคจริงหรือ'), AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'water',
@@ -730,7 +730,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Clear water means good times; muddy water, or water rising in the house, means a hard patch to get through.', th: 'น้ำใส ทายว่าจะมีความสุข น้ำขุ่นหรือน้ำท่วมบ้านแปลว่าจะมีช่วงลำบากที่ต้องผ่านไปให้ได้' } },
     calm: { en: 'Clear water is a good sign; a flood in Thai books means a move that goes well.', th: 'น้ำใสเป็นฝันดี ส่วนน้ำท่วมในตำราไทยว่าจะได้ย้ายที่และไปได้ดี' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: 'ทำนายฝัน รวม 30 ฝันร้าย ที่หลายคุณอาจเคยฝันถึง พร้อมแชร์เลขเด็ด', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66301' }, ZHOU, MILLER],
+    sources: [THAIRATH_30, AMARIN_30, ZHOU, MILLER],
   },
   {
     id: 'fire',
@@ -748,7 +748,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good, as long as you are not burnt. Your home on fire means a loving family; a shop on fire means a rush of business.', th: 'ดี ถ้าไม่โดนไฟลวก บ้านไฟไหม้ ทายว่าครอบครัวจะรักใคร่กัน ร้านไฟไหม้แปลว่าการค้าจะคึกคัก' } },
     calm: { en: 'Not the bad dream it seems: the Chinese book and Miller both read a fire as things thriving, and Thai books see change and a fresh start.', th: 'ไม่ได้ร้ายอย่างที่คิด ทั้งตำราจีนและมิลเลอร์ว่าไฟหมายถึงความรุ่งเรือง ตำราไทยว่าชีวิตจะเปลี่ยนไปและได้เริ่มต้นใหม่' },
-    sources: [{ title: 'ทำนายฝันว่าไฟไหม้บ้าน ไฟไหม้บ้านตัวเอง จะโชคร้ายจริงหรือไม่?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2228110' }, { title: 'ทำนายฝัน ฉบับรวม 30 คำทำนายฝันที่คนชอบฝัน และตีเลขเด็ด ไปเสี่ยงโชค!', by: 'Amarin TV (อมรินทร์ทีวี)', url: 'https://www.amarintv.com/horoscope/dream/66146' }, ZHOU, MILLER],
+    sources: [thairath('belief/2228110', 'ทำนายฝันว่าไฟไหม้บ้าน ไฟไหม้บ้านตัวเอง จะโชคร้ายจริงหรือไม่?'), AMARIN_DREAMS, ZHOU, MILLER],
   },
   {
     id: 'rain',
@@ -766,7 +766,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. A clear shower means happy times and money; rain on the roof means a happy home. Rain from dark clouds means worry.', th: 'ส่วนใหญ่ดี ฝนตกโปรยปราย ทายว่าจะมีความสุขและได้เงิน ฟังเสียงฝนบนหลังคาแปลว่าบ้านจะอบอุ่น ฝนจากเมฆดำ ทายว่าจะมีเรื่องกังวล' } },
     calm: { en: 'Mostly good: worries washing away and luck coming in.', th: 'ส่วนใหญ่ดี ความกังวลจะหมดไปและโชคจะเข้ามา' },
-    sources: [{ title: 'ทำนายฝันว่าฝนตก ฝนตกหนัก ฝนตกน้ำท่วม สื่อถึงอะไร?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2225137' }, ZHOU, MILLER],
+    sources: [thairath('belief/2225137', 'ทำนายฝันว่าฝนตก ฝนตกหนัก ฝนตกน้ำท่วม สื่อถึงอะไร?'), ZHOU, MILLER],
   },
   {
     id: 'sun-moon',
@@ -784,7 +784,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good. A clear moon means success in love and work, a new moon means more money, and a bright sunrise means happy news.', th: 'ดี พระจันทร์สว่าง ทายว่าจะสำเร็จทั้งเรื่องรักและงาน จันทร์เสี้ยวข้างขึ้นแปลว่าเงินจะเพิ่ม พระอาทิตย์ขึ้นสดใส ทายว่าจะมีข่าวดี' } },
     calm: { en: 'A bright dream in every book: luck, success and good news.', th: 'เป็นฝันดีทุกตำรา จะมีโชค ความสำเร็จ และข่าวดี' },
-    sources: [{ title: 'ฝันเห็นพระจันทร์หมายความว่าอย่างไร จะได้รับข่าวดีเรื่องบุตรจริงหรือ', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2769925' }, ZHOU, MILLER],
+    sources: [thairath('belief/2769925', 'ฝันเห็นพระจันทร์หมายความว่าอย่างไร จะได้รับข่าวดีเรื่องบุตรจริงหรือ'), ZHOU, MILLER],
   },
   {
     id: 'boat',
@@ -802,7 +802,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good on calm, clear water; rough water means worries.', th: 'ดีถ้าน้ำใสเรียบ น้ำเชี่ยว ทายว่าจะมีเรื่องกังวล' } },
     calm: { en: 'A good dream on calm water: plans working out and moving forward.', th: 'ถ้าน้ำเรียบเป็นฝันดี แผนจะสำเร็จและก้าวหน้า' },
-    sources: [{ title: 'ทำนายฝันว่านั่งเรือ นั่งเรือใหญ่ นั่งเรือข้ามฟาก สื่อความหมายอย่างไร?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2233076' }, ZHOU, MILLER],
+    sources: [thairath('belief/2233076', 'ทำนายฝันว่านั่งเรือ นั่งเรือใหญ่ นั่งเรือข้ามฟาก สื่อความหมายอย่างไร?'), ZHOU, MILLER],
   },
   {
     id: 'tree',
@@ -820,7 +820,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Trees in new leaf mean hopes come true, and climbing one means a quick rise. Dead trees mean sadness.', th: 'ต้นไม้แตกใบใหม่ ทายว่าจะสมหวัง ปีนต้นไม้แปลว่าจะก้าวหน้าเร็ว ต้นไม้ตาย ทายว่าจะมีเรื่องเศร้า' } },
     calm: { en: 'A good dream in every book: support, growth and rising up.', th: 'ดีทุกตำรา จะมีคนคอยช่วยและก้าวหน้าขึ้น' },
-    sources: [{ title: 'เปิดตำราทำนาย "ฝันเห็นต้นไม้ใหญ่" หมายความว่าอย่างไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2482240' }, ZHOU, MILLER],
+    sources: [thairath('belief/2482240', 'เปิดตำราทำนาย "ฝันเห็นต้นไม้ใหญ่" หมายความว่าอย่างไร'), ZHOU, MILLER],
   },
   {
     id: 'flowers',
@@ -838,7 +838,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Bright, fresh flowers mean joy and gain; withered flowers mean a let-down.', th: 'ดอกไม้สดสีสวย ทายว่าจะมีความสุขและได้ผลดี ดอกไม้เหี่ยวแปลว่าจะผิดหวัง' } },
     calm: { en: 'Bright, fresh flowers mean love and happy news.', th: 'ดอกไม้สดสีสวยหมายถึงความรักและข่าวดี' },
-    sources: [{ title: 'รวมคำทำนาย "ฝันเห็นดอกไม้" แต่ละชนิด สื่อถึงอะไรได้บ้าง?', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2628375' }, ZHOU, MILLER],
+    sources: [thairath('belief/2628375', 'รวมคำทำนาย "ฝันเห็นดอกไม้" แต่ละชนิด สื่อถึงอะไรได้บ้าง?'), ZHOU, MILLER],
   },
   {
     id: 'mountain',
@@ -856,7 +856,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Climbing a green, easy mountain means a quick rise; failing to reach the top of a rough one means setbacks to work on.', th: 'ปีนภูเขาเขียวขจีที่ทางไม่ยาก ทายว่าจะก้าวหน้าเร็ว ปีนเขาขรุขระแล้วไปไม่ถึงยอดแปลว่าจะมีอุปสรรคที่ต้องแก้' } },
     calm: { en: 'Mostly good: a calm life and rising up, as long as the climb goes well.', th: 'ส่วนใหญ่ดี ชีวิตสงบและก้าวหน้า ถ้าขึ้นเขาได้ราบรื่น' },
-    sources: [{ title: 'ทำนายฝันแม่นๆ "ฝันเห็นภูเขา" พร้อมความหมาย และเลขเด็ดนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2473982' }, ZHOU, MILLER],
+    sources: [thairath('belief/2473982', 'ทำนายฝันแม่นๆ "ฝันเห็นภูเขา" พร้อมความหมาย และเลขเด็ดนำโชค'), ZHOU, MILLER],
   },
   {
     id: 'house',
@@ -874,7 +874,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Building a house means wise changes, and a fine house means a move to a better home. An old, run-down house means things slowing down.', th: 'สร้างบ้าน ทายว่าจะเปลี่ยนอะไรอย่างรอบคอบ บ้านสวยแปลว่าจะย้ายไปอยู่ที่ดีกว่า บ้านเก่าโทรม ทายว่างานจะชะลอ' } },
     calm: { en: 'The books disagree. A gentle reminder to keep the peace at home, with good changes ahead if the house is new or being built.', th: 'ตำราไม่ตรงกัน ถือเป็นการเตือนเบาๆ ให้รักษาความสงบในบ้าน ถ้าเป็นบ้านใหม่หรือกำลังสร้าง จะมีเรื่องเปลี่ยนไปในทางดี' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, ZHOU, MILLER],
+    sources: [THAIRATH_30, ZHOU, MILLER],
   },
   {
     id: 'eggs',
@@ -892,7 +892,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly good. A nest of eggs means wealth and a happy family; fresh broken eggs mean good luck. Rotten eggs mean a loss.', th: 'ส่วนใหญ่ดี เจอรังไข่ ทายว่าจะมีฐานะและครอบครัวมีความสุข ไข่สดแตกถือว่าโชคดี ไข่เน่าแปลว่าจะเสียของ' } },
     calm: { en: 'A good dream: small luck, a happy family and new things on the way.', th: 'เป็นฝันดี มีโชคเล็กๆ ครอบครัวมีความสุข และมีสิ่งใหม่กำลังมา' },
-    sources: [{ title: 'ทำนายฝันเห็นไข่ไก่ ไข่เป็ด ดีหรือไม่ หมายความว่าอย่างไรบ้าง', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2775308' }, ZHOU, MILLER],
+    sources: [thairath('belief/2775308', 'ทำนายฝันเห็นไข่ไก่ ไข่เป็ด ดีหรือไม่ หมายความว่าอย่างไรบ้าง'), ZHOU, MILLER],
   },
   {
     id: 'shoes',
@@ -910,7 +910,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'New shoes mean good changes; losing them means a split.', th: 'รองเท้าใหม่ ทายว่าจะเปลี่ยนไปในทางดี รองเท้าหายแปลว่าจะแยกทางกัน' } },
     calm: { en: 'Mostly good: help from others, good changes and love.', th: 'ส่วนใหญ่ดี จะมีคนช่วย มีเรื่องเปลี่ยนไปในทางดี และดีเรื่องความรัก' },
-    sources: [{ title: 'ฝันเห็นรองเท้า ความหมายความฝันและเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2230860' }, ZHOU, MILLER],
+    sources: [thairath('belief/2230860', 'ฝันเห็นรองเท้า ความหมายความฝันและเลขเด็ด'), ZHOU, MILLER],
   },
   {
     id: 'rice',
@@ -928,7 +928,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Good. Rice means success and warm friendships, and eating it means a happy home.', th: 'ดี ข้าว ทายว่าจะสำเร็จและมีมิตรภาพอบอุ่น กินข้าวแปลว่าบ้านจะมีความสุข' } },
     calm: { en: 'A good dream in every book: plenty, success and a happy home.', th: 'ดีทุกตำรา จะอิ่มสุข ประสบความสำเร็จ และบ้านมีความสุข' },
-    sources: [{ title: 'ฝันว่ากินข้าว ฝันว่ากินข้าวไม่หมด หมายถึงอะไร', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2236222' }, ZHOU, MILLER],
+    sources: [thairath('belief/2236222', 'ฝันว่ากินข้าว ฝันว่ากินข้าวไม่หมด หมายถึงอะไร'), ZHOU, MILLER],
   },
   {
     id: 'mirror',
@@ -946,7 +946,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     },
     western: { says: { en: 'Mostly a warning: seeing yourself in a mirror means worries, and others in it mean someone acting unfairly.', th: 'ส่วนใหญ่เป็นคำเตือน เห็นตัวเองในกระจกว่าจะมีเรื่องกังวล เห็นคนอื่นในกระจกว่าจะมีคนเอาเปรียบ' } },
     calm: { en: 'A clear mirror is good; a broken one is a nudge to be patient with family and careful with money.', th: 'กระจกใสถือว่าดี กระจกแตกเตือนให้ใจเย็นกับคนในบ้านและระวังเรื่องเงิน' },
-    sources: [{ title: 'เปิดคำทำนาย "ฝันว่ากระจกรถแตก" ความหมายดีหรือร้าย พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2792296' }, ZHOU, MILLER],
+    sources: [thairath('belief/2792296', 'เปิดคำทำนาย "ฝันว่ากระจกรถแตก" ความหมายดีหรือร้าย พร้อมเลขนำโชค'), ZHOU, MILLER],
   },
 ]
 

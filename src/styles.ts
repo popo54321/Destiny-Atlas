@@ -1,8 +1,8 @@
-// Every style sheet, loaded before the app starts, in the order the app used
-// when it was one bundle. The pages load lazily (App.tsx), but their styles stay
-// here, so a rule never depends on which tab was opened first. Each page and art
-// also imports its own sheets; Vite keeps one copy, in this order.
-// A new style sheet can go here too; one left out loads with its page instead.
+// The style sheets that are there before the app starts, in the order that decides which rule wins.
+// Everything that several pages draw is here: the shell, the arts and the shared parts. The other pages'
+// sheets load with their page, so they always come after these, whichever page was opened first. A part
+// drawn on several pages whose rules can meet another sheet's on the same element belongs here too: left
+// out, it would come before or after the page's own sheet by chance.
 import './index.css'
 import './app/shell.css'
 import './app/wide.css'
@@ -34,3 +34,13 @@ import './pages/match/match.css'
 import './pages/shelf/shelf.css'
 import './pages/pray/pray.css'
 import './pages/learn/learn.css'
+// The shared parts, last: their rules win over the sheets above.
+import './shared/answer/answer.css'
+import './shared/agree/agree.css'
+import './shared/askai/askai.css'
+import './shared/homeTown/homeTown.css'
+import './shared/lens/lens.css'
+import './shared/numbers/numbers.css'
+import './shared/picture/picture.css'
+import './shared/seat/seat.css'
+import './shared/sheet/sheet.css'

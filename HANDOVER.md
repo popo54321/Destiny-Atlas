@@ -46,7 +46,7 @@ Other parts:
 
 **Folder map** (after the step 12 rebuild, December 2026). Who may import whom is checked by `src/structure.test.ts` and by oxlint's `import/no-cycle` rule:
 
-- `src/main.tsx`, `src/App.tsx`, `src/styles.ts` (every style sheet, in one fixed order) and `src/app/` (the shell's tabs and words).
+- `src/main.tsx`, `src/App.tsx`, `src/styles.ts` (the style sheets several pages share, in one fixed order; the other pages' sheets load with their page and always come after) and `src/app/` (the shell's tabs and words).
 - `src/core/`: shared building blocks with no art, page or section code in them: `almanac/` (the Chinese almanac, also run by the command-line calendar), `ganzhi/` (stems, branches and their relations), `luoshu/` (the Lo Shu board), `store/` (every `localStorage` key and the store helpers), `text/`, `time/`, `tone/` (good-or-bad words), `agree/` (how the arts are combined), `channel/` (left over from the test version, unused) and `ui/`.
 - `src/arts/`: one folder per art (`bazi`, `western`, `thai`, `vedic`, `ninestar`, `saju`, `ziwei`, `flyingstars`, `numerology`). Each folder's `index.ts` is the art's registry entry. The files at the top of `src/arts/` are the doors the rest of the app uses: `ids.ts` and `types.ts` (names and shapes), `base.ts` (names, cultures, colours, page order), `registry.ts` (`ARTS`, with no React), `views.ts` and `calendars.ts` (the React parts) and `personData.ts` (what an art keeps about a person beyond the birth details: numerology's names and Flying Stars' homes).
 - `src/sections/`: the sections above the arts (`charts/`, `charms/`, `pray/`, `dreams/`, `festivals/`, `signs/`, `names/`, `house/`) and `registry.ts`.
@@ -65,7 +65,7 @@ Libraries: Vite 8, React 19, TypeScript, Vitest, oxlint, `lunar-typescript` (Chi
 - Verified (sources in `saju.test.ts`): 설날 2027 (kholidayz.com), 지장간 days and the 12운성 장생 row (Daum cafe 2040 table), 12신살 겁살 per group and order and 삼재 groups (tools.devcomma.com), 조후 cells (窮通寶鑑 table excerpt), 윤2월 2023, 윤6월 2025, 추석 2026, 한식 2025 and 2026, 12직 against lunar-typescript for December 2026.
 - Po: 신미 일주, 신강 (득령 and 득지, not 득세), 용신 목 by 억부 (조후 壬甲 agrees), 희신 수, 기신 금; 대운 forward, 대운수 7, now 辛未 대운 (2021 to 2030, 복음 with the day pillar); 삼재 2028 to 2030; 신살 백호살 (月), 현침살, 귀문관살 and 원진살 (戌巳), yin-stem 양인; 공망 戌亥 hits the year branch.
 - School choices: mainstream 자평 school; 12신살 shown from both year and day branch; 양인 for yin stems shown with a caution; 괴강 = 경진 경술 임진 임술 무술 on the day pillar; 현침 counted when in the day pillar or twice; 천을귀인 from the day stem, with the year stem as a secondary base; 삼재 counted from 입춘.
-- Known limits: Korea used UTC+8:30 for its calendar in 1954 to 1961; the almanac uses UTC+9 throughout, so lunar dates in those years may differ by a day from KASI's. Substitute holidays (대체공휴일) and one-off holidays are not listed. The 대운 verdicts are a rule-of-thumb score, not a master's judgement of every combination.
+- Known limits: Korea used UTC+8:30 for its calendar in 1954 to 1961; the almanac uses UTC+9 throughout, so lunar dates in those years may differ by a day from KASI's. Substitute holidays (대체공휴일) are worked out from 2026 on (`substitutes` in `almanac.ts`, by article 3 of 관공서의 공휴일에 관한 규정); those of earlier years, election days and one-off holidays are not listed. The 대운 verdicts are a rule-of-thumb score, not a master's judgement of every combination.
 
 ## Groups and themes (Readings and Calendar tabs)
 
@@ -439,7 +439,7 @@ Every article has an "In Holy Moo" section ("ใน Holy Moo" in Thai). When a f
 
 ## Calendar files (.ics) (added 15 December 2026)
 
-`src/pages/gooddays/ics.ts` writes iCalendar files by hand (no library): `toIcs` with CRLF line ends, text escaping and folding at 75 bytes (Thai text is several bytes a letter, so folding counts bytes, not letters). Timed events are written in UTC: `zonedTime` turns a local date and minute at an IANA zone into a moment, checking the offset twice so a clock-change day comes out right. All-day events use `VALUE=DATE` and are marked free time (`TRANSP:TRANSPARENT`).
+`src/calendar/ics.ts` writes iCalendar files by hand (no library): `toIcs` with CRLF line ends, text escaping and folding at 75 bytes (Thai text is several bytes a letter, so folding counts bytes, not letters). Timed events are written in UTC: `zonedTime` turns a local date and minute at an IANA zone into a moment, checking the offset twice so a clock-change day comes out right. All-day events use `VALUE=DATE` and are marked free time (`TRANSP:TRANSPARENT`).
 
 `src/pages/gooddays/calendarFile.ts` turns results into events. `dayEvents` (Good days): one event per ticked day, at the day's longest good stretch (across the arts with `combinedSlots`, or the one art's own slots; cut to 07:00–21:00 when waking hours are on) or all day when the user chooses it or no stretch is good. `todayEvents` (Today): one event per good stretch still ahead. Each event's notes list every art's grade, best time and first reasons. Each event has a fixed UID made from the date, purpose and art choice, so opening a file again updates the events rather than doubling them. Tests: `src/pages/gooddays/ics.test.ts`.
 
@@ -1049,7 +1049,7 @@ A 10-year export with every art and Good days used to run in the page, one step 
 
 **Thai.** Between latitudes 5.5 and 20.5 N the rising sign comes from the book table, as before. Elsewhere the count still starts at sunrise, but the time each sign takes to rise is worked out for the birth latitude, and the reading says so. Near the poles, where some signs never rise, no rising sign is given. A birth close to a border gets the other sign's description too. The yearly ทักษา centre for Jupiter and the ฤกษ์ number are corrected, and ตนุเศษ means the inner self (sources: maau.app/learn/tanuset, sana-anong5.blogspot.com 2015/11). `thaiList` joins a pair with no space ("งานและเงิน"), and keeps the space when an item already holds และ.
 
-**Saju.** `src/arts/saju/chart.ts`: 억부 (strength) decides. 조후 (climate) leads only in the winter months (Fire) or summer months (Water), when 궁통보감 lists that element and the chart holds under one full character's weight of it (`CLIMATE_LACK`). If the element that feeds the useful one is already 30% or more, it counts as harmful and the second strength element helps instead. Year texts name the element that makes a year hard. Holidays: 노동절 from 2026, 제헌절 public before 2008 and from 2026 (weekly.khan.co.kr 202604281408001). Substitute holidays are still not shown.
+**Saju.** `src/arts/saju/chart.ts`: 억부 (strength) decides. 조후 (climate) leads only in the winter months (Fire) or summer months (Water), when 궁통보감 lists that element and the chart holds under one full character's weight of it (`CLIMATE_LACK`). If the element that feeds the useful one is already 30% or more, it counts as harmful and the second strength element helps instead. Year texts name the element that makes a year hard. Holidays: 노동절 from 2026, 제헌절 public before 2008 and from 2026 (weekly.khan.co.kr 202604281408001). Substitute holidays: from 2026 on, see the known limits above.
 
 **Bazi.** `luckNow.ts` finds the ten-year stretch by its start date; use it, never the year alone. Labels run "2021 to 2031". `pattern.ts` has the blade pattern for yang stems only (戊 己 in 巳 午 stay Resource, a school choice). Kui Gang is 庚辰 庚戌 壬辰 戊戌, without 壬戌. Golden God is a 甲 day with the hours 乙丑 己巳 癸酉. Combinations count by the element they build, so one that builds a harmful element lowers the score. `lucky.ts` `against()` gives the true reason for each replaced element. Very strong and very weak charts say in plain mode that another school reads them the other way (follow charts).
 
@@ -1267,7 +1267,7 @@ A 10-year export with every art and Good days used to run in the page, one step 
 
 ## Places to pray, fuller (J43, added 22 December 2026)
 
-- **Data:** 172 places in 19 countries (103 in Thailand). `southAsia.ts` is India, Nepal, Sri Lanka and Bhutan; `asiaNew.ts` is new places in Myanmar, Japan, Korea and others. `more.ts` holds hours, fee, getting there and what not to do for the places people ask about most, joined by id over the place's own fields, with sources in `sourcesMore.ts` (pages opened on 22 December 2026). Where sources disagree on hours, the entry says so.
+- **Data:** 172 places in 19 countries (103 in Thailand). `southAsia.ts` is India, Nepal, Sri Lanka and Bhutan; `asiaNew.ts` is new places in Myanmar, Japan, Korea and others. Each place holds everything about it: hours, fee, getting there and what not to do too, with those pages in `sourcesMore.ts` (opened on 22 December 2026). Sentences many places share (dress, manners, the usual offerings) are in `common.ts`, each once. Where sources disagree on hours, the entry says so.
 - **Giving thanks:** `thanksOf(place)` in `thanks.ts` gives the place's own custom, or the common one for that kind of place, marked as such.
 - **Gods:** `deities.ts`, 24 gods and holy figures with every name people use, and the places for each. A place's page links to the other places with the same god.
 - **Search:** `pages/pray/search.ts` on the shared search (`core/text/search.ts`). It reads whole sentences, Thai or English, and splits them into what to ask for, the god, the country or area and the kind of place; a place must fit each part named. If nothing fits all of them, the nearest show, with a line saying so.
@@ -1284,7 +1284,7 @@ A 10-year export with every art and Good days used to run in the page, one step 
 - `notify.ts` is the Android side, with `@capacitor/local-notifications` 8.3.2. It plans 14 days ahead when the app starts, when it is put away or comes back, and after each change of choice. A notice's id is its date (20261224), and the old plan is taken away before the new one goes in, so notices can't double. The last one asks the reader to open the app. After two weeks without opening the app they stop. Unread notices from earlier days are cleared at the next opening. If nobody opens the app or clears them, at most 14 can stand in the notification list.
 - Permission is asked only when a reminder is turned on. Always check permission before `schedule()`: the plugin asks by itself otherwise. Keep `isExactNotification: false`, or it opens Android's exact alarm settings.
 - `vows.ts` reads the days set on the Vows page (J35) that are not kept yet. A notice never says what the vow is. If a vow is added while the app is open, it is planned when the app is put away. The tap opens the Vows page.
-- `calendar.ts` makes the calendar file (30, 90 or 365 days) with an alert in each event. `IcsEvent` in `src/pages/gooddays/ics.ts` has a new optional `alert`. An event's id is its date, so a newer file updates the same event in calendars that follow ids. Events already in a calendar stay until they are deleted there.
+- `calendar.ts` makes the calendar file (30, 90 or 365 days) with an alert in each event. `IcsEvent` in `src/calendar/ics.ts` has a new optional `alert`. An event's id is its date, so a newer file updates the same event in calendars that follow ids. Events already in a calendar stay until they are deleted there.
 
 **Android:** version and `minNativeVersion` are 2.1.0, so everyone installs a new APK once. The manifest gains `POST_NOTIFICATIONS` and `RECEIVE_BOOT_COMPLETED` from the plugin; `SCHEDULE_EXACT_ALARM` and `WAKE_LOCK` are removed with `tools:node="remove"`. The status bar icon is `drawable/ic_stat_moo.xml`. An app without the plugin shows "install the newest one" and the calendar file.
 **Not tested on a phone:** there was no Android SDK on the build computer, so the APK was never built. Check on a real phone: the permission question, a notice arriving, the icon, a restart, and that the manifest merge drops the two permissions. Without `WAKE_LOCK`, watch that a notice still arrives while the phone sleeps.
@@ -2324,3 +2324,19 @@ Names, a person's numbers and each home now carry `updated`; the later copy wins
 - Dreams: a dream only a chosen people reads stands in the list. Chants with Everything: other chosen peoples' prayers come after the Thai groups.
 
 Old HANDOVER lines now wrong: J98 "filter by region is worth adding"; J100 "With none, everything shows as before and only followed peoples' entries join it" and the name "Customs only" (now "Customs"); J108 "The page. `smallRegions` … `yoursFirst`" (both gone); J103's `thinFirst` is `ownFirst`, and `tipFor` is gone.
+
+## J116 (added 23 December 2026)
+
+**Style sheets.** `src/styles.ts` holds the sheets several pages share, in the order that decides which rule wins: the shell, the arts, the eager pages, and last the nine sheets of `src/shared/`. The sheets of the other pages load with their page, so they always come after these. A new part drawn on several pages goes into `styles.ts`; a page's own sheet doesn't need to. Good and bad words, the table of planets and `details.tech` are in `chart/chart.css` (they were in the Western art's file). Phone rules that go with the phone layout stop at 699 px, because the tablet layout starts at 700. In `app/wide.css` the two-column rules list each level of wrapper once per rule.
+
+**Places to pray.** `pray/more.ts` is gone: hours, fee, way there and "what not to do" stand in each place's own entry. `pray/common.ts` has the sentences many places share.
+
+**Dreams.** A page cited by several dreams has one name in `dreams/thaiPages.ts`.
+
+**Calendar files.** `src/calendar/ics.ts` (was in `pages/gooddays/`), `src/calendar/gooddays/choices.ts` (the same), and `pages/gooddays/stretches.ts` for the good stretches of a day. `structure.test.ts` now also fails when calendar, reminders, match, export and the other engines import from `pages/`.
+
+**Korean holidays.** `substitutes(year)` in `arts/saju/almanac.ts`: article 3 of 관공서의 공휴일에 관한 규정, as in force since 1 May 2026 (Korean and English text: https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=74319). A test holds 2027 to KASI's own file and 2026 and 2028 to 2030 to kholidayz.com. There are none before 2026, when other rules held. Election days and one-off holidays are still not listed.
+
+**Sunset at a place.** `sections/small/sunset.ts` is used by the first new moon and the moon book, and counts the date line through `meanSolarOffsetMinutes`.
+
+`HANDOVER.md` is already changed for the lines these make wrong (49, 68, 442, 1052, 1270, 1287).

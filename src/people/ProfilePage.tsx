@@ -95,8 +95,8 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
             {c.pillars.map((p) => (
               <div key={p.key} className="mini-pillar">
                 <span className="muted small">{lang === 'th' ? PILLAR_TH[p.key] : p.key}</span>
-                <span className={`cjk el-${STEM_INFO[p.stem].element.toLowerCase()}`}>{p.stem}</span>
-                <span className={`cjk el-${BRANCH_INFO[p.branch].element.toLowerCase()}`}>{p.branch}</span>
+                <span className={`cn el-${STEM_INFO[p.stem].element.toLowerCase()}`}>{p.stem}</span>
+                <span className={`cn el-${BRANCH_INFO[p.branch].element.toLowerCase()}`}>{p.branch}</span>
                 <span className="small mini-plain">
                   {lang === 'th'
                     ? `${ELEMENT_TH[STEM_INFO[p.stem].element]} · ${ANIMAL_TH[p.branch]}`

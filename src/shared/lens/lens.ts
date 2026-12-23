@@ -30,10 +30,8 @@ type MixPart = CultureId | `art.${ArtId}`
  */
 export type Lens = 'all' | 'world' | `mix:${string}` | `culture:${CultureId}` | `art:${ArtId}`
 
-/** Whether the app has an art beyond the first nine, so that 'all' and 'world' differ. */
-export const HAS_LATER_ARTS = ORDER.culture.length > FIRST_NINE.length
-/** What the "Everything" buttons save. Until a tenth art is out it stays 'all', so nobody is signed up for arts they haven't heard of. */
-export const EVERYTHING: Lens = HAS_LATER_ARTS ? 'world' : 'all'
+/** What the "Everything" buttons save. */
+export const EVERYTHING: Lens = 'world'
 /** Everything is chosen, with or without the later arts: the pages then show all they have and offer their own filters. */
 export const isWide = (lens: Lens): boolean => lens === 'all' || lens === 'world'
 

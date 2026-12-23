@@ -98,33 +98,33 @@
     gap: 0 1.25rem;
     align-items: start;
   }
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) {
-    display: contents;
-  }
+  /* The wrappers, one line for each level: any plain <div> right in the page, then those that hold cards. */
+  .layout-computer :is(main.page-read, main.page-match) :is(
+    .page-body > div:not(.card):not([role]),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section))
+  ) { display: contents; }
   /* Every grid item takes the whole width... */
-  .layout-computer :is(main.page-read, main.page-match) .page-body > *,
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > *,
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > *,
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > *,
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > * {
-    grid-column: 1 / -1;
-  }
+  .layout-computer :is(main.page-read, main.page-match) :is(
+    .page-body,
+    .page-body > div:not(.card):not([role]),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section))
+  ) > * { grid-column: 1 / -1; }
   /* ...but a card or an art's section next to another one takes one column. */
-  .layout-computer :is(main.page-read, main.page-match) .page-body > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
-  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))) {
-    grid-column: auto;
-  }
+  .layout-computer :is(main.page-read, main.page-match) :is(
+    .page-body,
+    .page-body > div:not(.card):not([role]),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+    .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section))
+  ) > :is(
+    :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))
+      ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
+    :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)))
+  ) { grid-column: auto; }
   /* An art that is open is long: beside a closed one it would leave half the page empty, so it takes
      the whole width. The last of an odd number does too. */
   .layout-computer main.page-read .art-section:not(.closed),

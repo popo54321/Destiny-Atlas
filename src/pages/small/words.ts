@@ -1,4 +1,5 @@
 // The English words of the small arts on the Readings page (ROADMAP J44). The Thai is in words.th.ts.
+import { LIFE_WORDS } from '../../sections/small/lifeGraphText.ts'
 import type { SmallWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
@@ -25,15 +26,15 @@ const EN: SmallWords = {
     sumsNote: 'A bigger total isn’t a better one.',
     late: { eight: 'Row 8', nine: 'Row 9' },
     share: 'Share the nine rows',
-    pictureOver: 'Thai · from the birth day, month and year',
+    pictureOver: LIFE_WORDS.en.pictureOver,
     shareGood: 'These help each other: ',
     gridNote: 'The art’s own names stand beside each meaning. มรณะ means “death” as a word, but here it stands for things that come to an end. Books differ on the order of the last two places in the year row; both mean people who help you.',
     born: (weekday, month, animal) => `Set from ${weekday}, ${month}, Year of the ${animal}.`,
     weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     month: (m, second) => `Thai lunar month ${m}${second ? ' (the second one that year)' : ''}`,
     animals: ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'],
-    dayBefore: 'You were born before the Thai day begins, so the day before is counted.',
-    noTime: 'With no birth time, the calendar day is used. If you were born before 6 in the morning, it should be the day before.',
+    dayBefore: LIFE_WORDS.en.dayBefore,
+    noTime: LIFE_WORDS.en.noTime,
     ending: 'In this art the animal year changes on the first day of the fifth Thai lunar month, around March or April.',
   },
   maya: {

@@ -3,7 +3,7 @@ import type { OriginId } from '../../systems/regions.ts'
 import type { Both, Source } from '../content.types.ts'
 
 /** Where a typed number meets an entry. Always exact: a 13 somewhere inside a phone number is no 13. */
-export interface NumberMatch {
+interface NumberMatch {
   /** The whole number on one side of the slash: 13 and 13/5, never 113. */
   house?: readonly string[]
   /** All the digits after a plate's letters. */

@@ -2,6 +2,7 @@
 // opened on 22 December 2026 (sourcesMore.ts). What people ask for is written as belief.
 // Left out on purpose: temples that let in only Hindus or that centre on animal sacrifice.
 import type { Place } from './types.ts'
+import { FREE } from './common.ts'
 import { b } from './sources.ts'
 import { MORE_SRC as S } from './sourcesMore.ts'
 
@@ -10,7 +11,6 @@ const RIGHT_HAND = b('Give and take offerings with your right hand.', 'ยื่
 const NO_MEAT = b('Don’t bring meat, eggs, alcohol or leather goods.', 'ไม่นำเนื้อสัตว์ ไข่ เหล้า หรือเครื่องหนังเข้าไป')
 const NO_PHONE = b('Don’t bring a phone or camera to the shrine. Leave them at your hotel or at the counter outside.', 'ไม่นำโทรศัพท์หรือกล้องเข้าไป ฝากไว้ที่โรงแรมหรือเคาน์เตอร์ด้านนอก')
 const CLOCKWISE = b('Walk round it clockwise, with your right side to the shrine.', 'เดินเวียนขวารอบองค์เจดีย์หรือวิหาร')
-const FREE = b('Free.', 'ไม่เสียค่าเข้า')
 const hindi = (text: string) => [{ lang: b('Hindi', 'ฮินดี'), text }]
 const marathi = (text: string) => [{ lang: b('Marathi', 'มราฐี'), text }]
 const nepali = (text: string) => [{ lang: b('Nepali', 'เนปาล'), text }]

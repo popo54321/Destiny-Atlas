@@ -4,18 +4,13 @@
 // Wongnai give.
 import type { Source } from '../content.types.ts'
 import type { Place } from './types.ts'
+import { INCENSE_AND_FLOWERS, LIGHT_INCENSE, QUIET, RELIC_PRAYER, TEMPLE_DRESS } from './common.ts'
 import { b, SRC } from './sources.ts'
 
 const wiki = (title: string): Source => ({ title, by: 'วิกิพีเดีย', url: `https://th.wikipedia.org/wiki/${title}` })
 const KTC: Source = { title: 'พระธาตุประจำปีเกิด 12 ราศี', by: 'KTC', url: 'https://www.ktc.co.th/article/travel-stories/thailand/th/phra-that-of-12-star' }
 const PPTV_CHONG: Source = { title: 'ปีชง 2570 และวัดที่คนนิยมไปแก้ชง', by: 'PPTV HD 36', url: 'https://www.pptvhd36.com/news/ไลฟ์สไตล์/287008' }
 
-const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งตัวสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร')
-const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
-const LIGHT = b('Light incense and a candle, and offer flowers.', 'จุดธูปเทียน แล้วถวายดอกไม้')
-const BIRTH_YEAR = b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”). Add the prayer for the relic if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุถ้าสวดได้ แล้วอธิษฐาน')
-const BASIC_SET = b('Incense, candles and flowers.', 'ธูป เทียน และดอกไม้')
-const hours = (en: string, th: string) => b(`Open about ${en}.`, `เปิดราว ${th} น.`)
 
 const CLASH_STEPS = [
   b('Ask the staff for the clash-year set, and write your name and birth date on the slip.', 'บอกเจ้าหน้าที่ว่ามาแก้ชง แล้วเขียนชื่อกับวันเดือนปีเกิดลงในใบที่ได้มา'),
@@ -39,10 +34,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'It is the birth-year relic tower (chedi) for people born in the Year of the Rat, and there are rat figures around the temple. Two villagers began building it in 1995 BE (1452). It is about 58 km from Chiang Mai city.',
       'เป็นพระธาตุประจำปีเกิดของคนปีชวด ในวัดเลยมีรูปหนูอยู่หลายจุด พ่อสร้อยกับแม่เม็งสองสามีภรรยาเริ่มสร้างวัดเมื่อ พ.ศ. 1995 อยู่ห่างตัวเมืองเชียงใหม่ราว 58 กม.',
     ),
-    howToPray: [LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET],
+    howToPray: [LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('8:00 to 17:00', '08:00–17:00'),
+    hours: b('About 8:00 to 17:00.', 'ราว 08:00–17:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุศรีจอมทองวรวิหาร')],
   },
   {
@@ -58,10 +53,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'It is the birth-year relic tower (chedi) for people born in the Year of the Tiger. It stands on a low hill about 9 km from Phrae town, and people like to offer it fine satin cloth.',
       'เป็นพระธาตุประจำปีเกิดของคนปีขาล อยู่บนเนินเตี้ยๆ ห่างตัวเมืองแพร่ราว 9 กม. คนนิยมเอาผ้าแพรมาถวาย',
     ),
-    howToPray: [LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET, b('Satin cloth for the chedi, if you would like to give one.', 'ผ้าแพรถวายพระธาตุ ถ้าอยากถวาย')],
+    howToPray: [LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS, b('Satin cloth for the chedi, if you would like to give one.', 'ผ้าแพรถวายพระธาตุ ถ้าอยากถวาย')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6:30 to 19:00', '06:30–19:00'),
+    hours: b('About 6:30 to 19:00.', 'ราว 06:30–19:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุช่อแฮ')],
   },
   {
@@ -77,10 +72,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'It is the birth-year relic tower (chedi) for people born in the Year of the Rabbit. It is more than 600 years old and recalls the friendship between Nan and Sukhothai. It is on a low hill about 3 km from Nan town, and you can see it from far away.',
       'เป็นพระธาตุประจำปีเกิดของคนปีเถาะ อายุกว่า 600 ปี เป็นที่ระลึกว่าเมืองน่านกับสุโขทัยเคยเป็นไมตรีกัน อยู่บนเนินห่างตัวเมืองน่านราว 3 กม. มองเห็นได้แต่ไกล',
     ),
-    howToPray: [LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET],
+    howToPray: [LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('7:00 to 18:00', '07:00–18:00'),
+    hours: b('About 7:00 to 18:00.', 'ราว 07:00–18:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุแช่แห้ง')],
   },
   {
@@ -96,10 +91,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'Its chedi is the birth-year relic tower for people born in the Year of the Dragon. King Phayu of Chiang Mai built it in 1888 BE (1345) for his father’s ashes. The temple is inside the old city of Chiang Mai.',
       'พระธาตุที่นี่เป็นพระธาตุประจำปีเกิดของคนปีมะโรง พญาผายูทรงสร้างเมื่อ พ.ศ. 1888 เพื่อบรรจุพระอัฐิของพระราชบิดา วัดอยู่ในเขตคูเมืองเชียงใหม่',
     ),
-    howToPray: [b('Pay respect to Phra Singh in the hall, then go to the chedi.', 'ไหว้พระสิงห์ในวิหารก่อน แล้วค่อยไปที่พระธาตุ'), LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET],
+    howToPray: [b('Pay respect to Phra Singh in the hall, then go to the chedi.', 'ไหว้พระสิงห์ในวิหารก่อน แล้วค่อยไปที่พระธาตุ'), LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6:00 to 17:00', '06:00–17:00'),
+    hours: b('About 6:00 to 17:00.', 'ราว 06:00–17:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระสิงห์วรมหาวิหาร')],
   },
   {
@@ -115,10 +110,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'It is the birth-year relic tower (chedi) for people born in the Year of the Rooster. It stands in the middle of Lamphun town, and King Tilokarat of Chiang Mai restored it to its present shape more than 500 years ago.',
       'เป็นพระธาตุประจำปีเกิดของคนปีระกา อยู่กลางเมืองลำพูน พระเจ้าติโลกราชทรงบูรณะจนเป็นทรงที่เห็นทุกวันนี้เมื่อกว่า 500 ปีก่อน',
     ),
-    howToPray: [LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET],
+    howToPray: [LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6:00 to 18:00', '06:00–18:00'),
+    hours: b('About 6:00 to 18:00.', 'ราว 06:00–18:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, wiki('วัดพระธาตุหริภุญชัย')],
   },
   {
@@ -134,10 +129,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'The birth-year relic tower (chedi) of people born in the Year of the Dog is said to be in Tavatimsa heaven, where nobody can visit. So they come to this temple by the Ping River, built in 1971 BE (1428). It also has a small museum of old things and photographs.',
       'พระธาตุประจำปีเกิดของคนปีจอเชื่อกันว่าอยู่บนสวรรค์ชั้นดาวดึงส์ ไปไหว้เองไม่ได้ คนปีจอเลยมาไหว้ที่วัดนี้แทน วัดอยู่ริมแม่น้ำปิง สร้างเมื่อ พ.ศ. 1971 มีพิพิธภัณฑ์เก็บของเก่ากับรูปเก่าๆ ด้วย',
     ),
-    howToPray: [LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET],
+    howToPray: [LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('6:00 to 18:00', '06:00–18:00'),
+    hours: b('About 6:00 to 18:00.', 'ราว 06:00–18:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, { title: 'Wat Ket Karam', by: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wat_Ket_Karam' }],
   },
   {
@@ -153,10 +148,10 @@ export const BIRTH_YEAR_PLACES: Place[] = [
       'It is the birth-year relic tower (chedi) for people born in the Year of the Pig. It is up on Doi Tung, about 46 km from Chiang Rai town.',
       'เป็นพระธาตุประจำปีเกิดของคนปีกุน อยู่บนดอยตุง ห่างตัวเมืองเชียงรายราว 46 กม.',
     ),
-    howToPray: [LIGHT, BIRTH_YEAR],
-    offerings: [BASIC_SET],
+    howToPray: [LIGHT_INCENSE, RELIC_PRAYER],
+    offerings: [INCENSE_AND_FLOWERS],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: hours('8:00 to 18:00', '08:00–18:00'),
+    hours: b('About 8:00 to 18:00.', 'ราว 08:00–18:00 น.'),
     sources: [SRC.wongnaiRelics, KTC, wiki('พระธาตุดอยตุง')],
   },
   // Clash years

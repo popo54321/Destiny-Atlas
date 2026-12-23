@@ -1,6 +1,5 @@
 /* Signs and everyday beliefs: the readings with their tone tags, the tables, and the ways to undo bad luck. */
 .sign-chosen { padding: 0.5rem 0.8rem; border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; }
-.signs-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .sign-readings { display: grid; gap: 0.5rem; padding: 0; list-style: none; }
 .sign-reading { padding: 0.45rem 0.7rem; border-left: 4px solid var(--moo-pink-mid); border-radius: 8px; background: var(--card); }
 .sign-reading.tone-good { border-left-color: #3f9a5c; }

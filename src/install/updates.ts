@@ -4,6 +4,7 @@
 // always gives the newest build on the site. The page itself is fetched fresh when online
 // (public/sw.js), so updating is a reload.
 import { ANDROID_PACKAGE } from './android.ts'
+import { isStandalone } from './install.ts'
 import { isNative } from './native.ts'
 import { dateAtOffset } from '../core/time/index.ts'
 import { monthYear } from '../i18n/dates.ts'
@@ -63,7 +64,6 @@ export function appKind(opts: { referrer: string; standalone: boolean; seenAndro
 export function currentAppKind(): AppKind {
   if (typeof window === 'undefined') return 'website'
   if (isNative()) return 'android'
-  const nav = navigator as Navigator & { standalone?: boolean }
   let seenAndroid = false
   try {
     seenAndroid = sessionStorage.getItem(ANDROID_SEEN) === '1'
@@ -72,7 +72,7 @@ export function currentAppKind(): AppKind {
   }
   const kind = appKind({
     referrer: document.referrer,
-    standalone: window.matchMedia?.('(display-mode: standalone)').matches || nav.standalone === true,
+    standalone: isStandalone(),
     seenAndroid,
   })
   if (kind === 'android') {

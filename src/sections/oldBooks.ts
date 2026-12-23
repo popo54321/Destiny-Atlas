@@ -4,14 +4,14 @@
 // Only the world files import this, so it is fetched with them.
 import type { Both, Source } from './content.types.ts'
 
-export interface OldBook {
+interface OldBook {
   source: Source
   /** Place and time: "Kentucky, 1920". */
   where?: Both
 }
 const book = (title: string, by: string, url: string, en?: string, th?: string, year?: number): OldBook => ({ source: { title, by, url, ...(year ? { year } : {}) }, ...(en && th ? { where: { en, th } } : {}) })
 
-export const BOOKS = {
+const BOOKS = {
   artemidorus: book('Oneirocritica (The Interpretation of Dreams)', 'Artemidorus of Daldis, Greek text from First1KGreek', 'https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg0553', '2nd century AD', 'ราว 1,800 ปีก่อน'),
   assyria: book('The Interpretation of Dreams in the Ancient Near East', 'A. Leo Oppenheim', 'https://archive.org/details/Oppenheim1956AssyrianDreamBook', 'Assyrian clay tablets, 7th century BC', 'แผ่นดินเหนียวของชาวอัสซีเรีย ราว 2,600 ปีก่อน', 1956),
   jena: book('Demotic dream book, Papyrus Jena 1209', 'G. Vittmann (translator), Attalus', 'https://www.attalus.org/egypt/dreambook.html', '4th or 3rd century BC', 'ราว 2,300 ปีก่อน'),
@@ -27,7 +27,6 @@ export const BOOKS = {
   russia: book('Russian traditions and superstitions', 'Wikipedia', 'https://en.wikipedia.org/wiki/Russian_traditions_and_superstitions', 'today', 'ปัจจุบัน'),
   paris: book('La clef des songes (The key to dreams)', 'Ebbark', 'https://archive.org/details/laclefdessongeso00ebba', 'a Paris booklet, 1867', 'หนังสือเล่มเล็กจากปารีส ค.ศ. 1867', 1867),
   wilde: book('Ancient Legends, Mystic Charms, and Superstitions of Ireland', 'Lady Wilde', 'https://archive.org/details/ancientlegendsmy00wild', '19th century', 'ศตวรรษที่ 19'),
-  wales: book('Cambrian Superstitions', 'William Howells', 'https://archive.org/details/b33292048', '1831', 'ค.ศ. 1831', 1831),
   boston: book('The Mystic Oracle', 'Boston', 'https://archive.org/details/mysticoracle00bost', 'Boston, 1894', 'บอสตัน ค.ศ. 1894', 1894),
   bergen: book('Current Superstitions, Collected from the Oral Tradition of English Speaking Folk', 'Fanny D. Bergen', 'https://www.gutenberg.org/ebooks/18992', 'North America, 1896', 'อเมริกาเหนือ ค.ศ. 1896', 1896),
   kentucky: book('Kentucky Superstitions', 'D. L. Thomas and L. B. Thomas', 'https://archive.org/details/kentuckysupersti00thomuoft', 'Kentucky, 1920', 'รัฐเคนทักกี ค.ศ. 1920', 1920),

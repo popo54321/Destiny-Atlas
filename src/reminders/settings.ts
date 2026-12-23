@@ -16,7 +16,7 @@ export interface ReminderSettings {
   followed?: boolean
 }
 
-export const DEFAULTS: ReminderSettings = { on: [], time: '07:00', purpose: 'any' }
+const DEFAULTS: ReminderSettings = { on: [], time: '07:00', purpose: 'any' }
 
 function clean(v: unknown): ReminderSettings {
   const o = v && typeof v === 'object' ? (v as Partial<Record<keyof ReminderSettings, unknown>>) : {}

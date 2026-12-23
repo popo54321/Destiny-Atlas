@@ -6,12 +6,12 @@ import type { CountryReading } from './types.ts'
 import type { OriginId } from '../../systems/regions.ts'
 
 export const AGNI: Source = { title: 'Agni Purana, chapter 229: Good and bad dreams', by: 'N. Gangadharan (translator), Wisdom Library', year: 1954, url: 'https://www.wisdomlib.org/hinduism/book/the-agni-purana/d/doc1083458.html' }
-export const TAEMONG: Source = { title: '태몽 (胎夢), dreams about a baby on the way', by: 'Encyclopedia of Korean Culture, Academy of Korean Studies', url: 'https://encykorea.aks.ac.kr/Article/E0058917' }
+const TAEMONG: Source = { title: '태몽 (胎夢), dreams about a baby on the way', by: 'Encyclopedia of Korean Culture, Academy of Korean Studies', url: 'https://encykorea.aks.ac.kr/Article/E0058917' }
 export const KOREA_HERALD: Source = { title: 'Good dreams, bad dreams and baby omens', by: 'The Korea Herald', year: 2015, url: 'https://www.koreaherald.com/article/414191' }
 export const JOONGANG: Source = { title: 'Sweet dreams ― and sour ones', by: 'Korea JoongAng Daily', url: 'https://www.koreajoongangdaily.com/lifestyle/sweet-dreams-and-sour-ones/11602241' }
 export const KHAN_PIG: Source = { title: '돼지꿈은 길몽? 맹신은 금물!', by: '스포츠경향 (Sports Kyunghyang)', year: 2007, url: 'https://sports.khan.co.kr/article/200711192147313' }
 export const KHAN_FIRE: Source = { title: '불+분뇨+은어 연속 꿈꾼 뒤 “심봤다”', by: '스포츠경향 (Sports Kyunghyang)', year: 2009, url: 'https://sports.khan.co.kr/article/200902172124566' }
-export const HATSUYUME: Source = { title: '初夢 (Hatsuyume, the first dream of the year)', by: 'Wikipedia (Japanese)', url: 'https://ja.wikipedia.org/wiki/%E5%88%9D%E5%A4%A2' }
+const HATSUYUME: Source = { title: '初夢 (Hatsuyume, the first dream of the year)', by: 'Wikipedia (Japanese)', url: 'https://ja.wikipedia.org/wiki/%E5%88%9D%E5%A4%A2' }
 
 const say = (tradition: OriginId, from: Source | Source[], en: string, th: string): CountryReading => ({ tradition, says: { en, th }, sources: Array.isArray(from) ? from : [from] })
 const korea = (source: Source | Source[], en: string, th: string) => say('korean', source, en, th)

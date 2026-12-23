@@ -14,7 +14,8 @@ import { daysInMonth, hhmm } from '../../core/time/index.ts'
 
 export { dayPillar, type LunarDate } from '../../core/lunisolar/index.ts'
 
-const DAY = 86_400_000
+/** 0 Sunday to 6 Saturday. */
+const weekdayOf = (dayNum: number): number => new Date(dayNum * 86_400_000).getUTCDay()
 const KST = 9 * 3_600_000
 
 const kstClock = (utcMs: number): string => {
@@ -170,6 +171,50 @@ const SOLAR_HOLIDAYS: { m: number; d: number; h: Holiday; shown?: (y: number) =>
   { m: 12, d: 25, h: { ko: '공휴일', en: 'Winter holiday', publicHoliday: true, traditional: false } },
 ]
 
+/** 섣달그믐: the last day of the year (the eve of 설날), part of the 설날 holiday. */
+const EVE: Holiday = { ko: '섣달그믐', en: 'Lunar New Year’s Eve (holiday)', publicHoliday: true, traditional: true }
+
+/** Whether a holiday is public in a year, or null in years the calendar doesn't show it at all. */
+const publicIn = (x: (typeof SOLAR_HOLIDAYS)[number], year: number): boolean | null => (x.shown && !x.shown(year) ? null : !x.off || x.off(year))
+
+const substituteCache = new Map<number, Set<number>>()
+/**
+ * 대체공휴일, the working day given back when a public holiday is lost, as Korean day numbers. The rule is
+ * article 3 of 관공서의 공휴일에 관한 규정 as it stands since 1 May 2026 (elaw.klri.re.kr, hseq 74319): a holiday
+ * on a Saturday or Sunday (설날 and 추석, three days each: a Sunday only), or one that meets another holiday on
+ * a weekday, gives the next day that is no holiday and no Saturday. New Year's Day and 현충일 give none.
+ * Years before had other rules, so there are none here before 2026.
+ */
+function substitutes(year: number): Set<number> {
+  const hit = substituteCache.get(year)
+  if (hit) return hit
+  const holidays: { day: number; weekend: 'both' | 'sunday' | 'none' }[] = []
+  if (year >= 2026) {
+    for (const x of SOLAR_HOLIDAYS) if (publicIn(x, year)) holidays.push({ day: dayNumber(year, x.m, x.d), weekend: x.h.ko === '신정' || x.h.ko === '현충일' ? 'none' : 'both' })
+    for (const { m, d, h } of LUNAR_HOLIDAYS) {
+      const s = h.publicHoliday && solarOfLunar(year, m, d)
+      if (!s) continue
+      const day = dayNumber(s.year, s.month, s.day)
+      holidays.push({ day, weekend: m === 4 ? 'both' : 'sunday' })
+      if (m === 1 && d === 1) holidays.push({ day: day - 1, weekend: 'sunday' })
+    }
+  }
+  const free = new Set(holidays.map((h) => h.day))
+  const out = new Set<number>()
+  for (const day of [...free].sort((a, b) => a - b)) {
+    const here = holidays.filter((h) => h.day === day && h.weekend !== 'none')
+    const weekday = weekdayOf(day)
+    const lost = weekday === 0 ? here.length > 0 : weekday === 6 ? here.some((h) => h.weekend === 'both') : here.length > 1
+    if (!lost) continue
+    let n = day + 1
+    while (free.has(n) || out.has(n) || weekdayOf(n) % 6 === 0) n++
+    out.add(n)
+  }
+  substituteCache.set(year, out)
+  return out
+}
+const SUBSTITUTE: Holiday = { ko: '대체공휴일', hanja: '代替公休日', en: 'Extra day off for a missed holiday', publicHoliday: true, traditional: false }
+
 // ---------- One day of the almanac ----------
 
 export interface KoreanDay {
@@ -202,16 +247,19 @@ export function koreanMonth(year: number, month: number): KoreanDay[] {
     const mb = monthBranchOn(n, terms)
     const holidays: Holiday[] = []
     if (!lunar.leap) for (const x of LUNAR_HOLIDAYS) if (x.m === lunar.month && x.d === lunar.day) holidays.push(x.h)
-    // 섣달그믐: the last day of the year (the eve of 설날), part of the 설날 holiday.
     const next = months[months.indexOf(lm) + 1]
-    if (next && next.month === 1 && !next.leap && n === lm.end - 1) holidays.push({ ko: '섣달그믐', en: 'Lunar New Year’s Eve (holiday)', publicHoliday: true, traditional: true })
-    for (const x of SOLAR_HOLIDAYS) if (x.m === month && x.d === d && (x.shown?.(year) ?? true)) holidays.push(x.off && !x.off(year) ? { ...x.h, publicHoliday: false } : x.h)
+    if (next && next.month === 1 && !next.leap && n === lm.end - 1) holidays.push(EVE)
+    for (const x of SOLAR_HOLIDAYS) {
+      const pub = x.m === month && x.d === d ? publicIn(x, year) : null
+      if (pub !== null) holidays.push(pub ? x.h : { ...x.h, publicHoliday: false })
+    }
+    if (substitutes(year).has(n)) holidays.push(SUBSTITUTE)
     const todays = terms.filter((t) => t.day === n)
     if (todays.some((t) => t.hanja === '冬至')) holidays.push({ ko: '동지', hanja: '冬至', en: 'Winter solstice (red bean porridge day)', publicHoliday: false, traditional: true })
     if (n === hansik) holidays.push({ ko: '한식', hanja: '寒食', en: 'Hansik (cold food day, tomb visits)', publicHoliday: false, traditional: true })
     days.push({
       date: { year, month, day: d },
-      weekday: new Date(n * DAY).getUTCDay(),
+      weekday: weekdayOf(n),
       ilJin,
       lunar,
       terms: todays,

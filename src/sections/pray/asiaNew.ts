@@ -1,15 +1,12 @@
 // More places to pray in South-East and East Asia (ROADMAP J43), each from pages opened on
 // 22 December 2026 (sourcesMore.ts). What people ask for is written as belief.
 import type { Place } from './types.ts'
+import { FREE, SHINTO_BOW, SHINTO_WASH, TEMPLE_DRESS_ABROAD } from './common.ts'
 import { b } from './sources.ts'
 import { MORE_SRC as S } from './sourcesMore.ts'
 
-const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes where people do.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าตรงที่คนอื่นถอด')
-const SHINTO_WASH = b('Rinse your hands and mouth at the water basin (temizuya) by the entrance.', 'ล้างมือและบ้วนปากที่อ่างน้ำ (เทมิซึยะ) ตรงทางเข้า')
-const SHINTO_BOW = b('At the main hall: drop a coin in the box, bow twice, clap twice, make your wish, then bow once more.', 'ที่หน้าศาลหลัก หยอดเหรียญลงกล่อง โค้ง 2 ครั้ง ตบมือ 2 ครั้ง อธิษฐาน แล้วโค้งอีก 1 ครั้ง')
 const EMA = b('Coins for the box, and a wooden plaque (ema) to write your wish on, sold at the shrine office.', 'เหรียญสำหรับหยอดกล่อง และแผ่นไม้ (เอมะ) สำหรับเขียนคำขอ มีขายที่สำนักงานศาลเจ้า')
 const QUIET_CLOTHES = b('Everyday clothes are fine. Keep your voice down near the main hall.', 'แต่งกายสุภาพตามปกติได้ พูดเบาๆ เมื่ออยู่ใกล้ศาลหลัก')
-const FREE = b('Free.', 'ไม่เสียค่าเข้า')
 const MYANMAR = b('Look up the travel advice for Myanmar first.', 'ดูประกาศเรื่องการเดินทางไปเมียนมาก่อน')
 const MEN_ONLY = b('Only men may go up to the image or rock and press on gold leaf. Women pray from the area outside.', 'เฉพาะผู้ชายเข้าไปปิดทองได้ ผู้หญิงไหว้จากบริเวณด้านนอก')
 const ja = (text: string) => [{ lang: b('Japanese', 'ญี่ปุ่น'), text }]
@@ -29,7 +26,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     why: b('People believe that walking up from Kinpun camp three times in one year brings wealth and recognition.', 'คนเชื่อว่าถ้าเดินขึ้นเขาจากคินปุนแคมป์มาไหว้ครบสามครั้งในหนึ่งปี จะร่ำรวยและมีคนนับถือ'),
     howToPray: [b('Take off your shoes at the platform and pray facing the rock.', 'ถอดรองเท้าก่อนขึ้นลาน แล้วไหว้โดยหันหน้าไปทางพระธาตุ'), b('Light candles or offer food and flowers at the places set aside.', 'จุดเทียน หรือถวายอาหารและดอกไม้ตรงจุดที่จัดไว้')],
     offerings: [b('Gold leaf (put on by men only), candles, flowers and fruit.', 'ทองคำเปลว (เฉพาะผู้ชายเข้าไปปิด) เทียน ดอกไม้ และผลไม้')],
-    etiquette: [TEMPLE_DRESS, MEN_ONLY],
+    etiquette: [TEMPLE_DRESS_ABROAD, MEN_ONLY],
     getThere: b('From Kinpun camp, trucks with bench seats climb most of the way up the mountain. You can also walk.', 'จากคินปุนแคมป์มีรถบรรทุกติดที่นั่งพาขึ้นเขาไปเกือบถึงยอด หรือจะเดินขึ้นก็ได้'),
     visitNote: MYANMAR,
     sources: [S.kyaiktiyo],
@@ -45,7 +42,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     why: b('One of the holiest images in Myanmar. Every morning before dawn monks wash its face, and people come to watch and pay their respects.', 'พระพุทธรูปที่ศักดิ์สิทธิ์ที่สุดองค์หนึ่งของเมียนมา ทุกเช้ามืดมีพิธีล้างพระพักตร์ คนมากราบและร่วมพิธี'),
     howToPray: [b('For the face washing, come before 4:00 and sit quietly behind the rail.', 'ถ้าจะร่วมพิธีล้างพระพักตร์ ให้มาก่อน 04:00 น. แล้วนั่งอย่างสงบหลังแนวกั้น'), b('Bow three times and pray.', 'กราบสามครั้ง แล้วอธิษฐาน')],
     offerings: [b('Flowers, food on a tray, and gold leaf (put on by men only).', 'ดอกไม้ อาหารจัดใส่ถาด และทองคำเปลว (เฉพาะผู้ชายเข้าไปปิด)')],
-    etiquette: [TEMPLE_DRESS, MEN_ONLY],
+    etiquette: [TEMPLE_DRESS_ABROAD, MEN_ONLY],
     visitNote: MYANMAR,
     sources: [S.mahamuni],
   },
@@ -61,7 +58,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     why: b('A six-storey temple built by families from Hainan. People pray to Yue Lao for a partner and a good marriage, and to Mazu for a safe journey.', 'วัดหกชั้นที่ชาวไหหลำร่วมกันสร้าง คนมาไหว้เทพเย่ว์เหล่าขอคู่และขอให้ได้แต่งงาน และไหว้เจ้าแม่ทับทิมขอให้เดินทางปลอดภัย'),
     howToPray: [b('Light incense and pray at the main altar to Mazu first, then the two goddesses beside her.', 'จุดธูปไหว้เจ้าแม่ทับทิมที่แท่นกลางก่อน แล้วไหว้เทพีอีกสององค์ข้างกัน'), b('For love, go to Yue Lao, say your name and describe the partner you hope for.', 'ถ้าขอเรื่องความรัก ไปไหว้เทพเย่ว์เหล่า บอกชื่อและบอกว่าอยากได้คู่แบบไหน')],
     offerings: [b('Incense, flowers and fruit.', 'ธูป ดอกไม้ และผลไม้')],
-    etiquette: [TEMPLE_DRESS],
+    etiquette: [TEMPLE_DRESS_ABROAD],
     fee: FREE,
     getThere: b('On a hill in Seputeh, best reached by taxi or ride app.', 'อยู่บนเนินในย่านเซอปูเตะ ไปแท็กซี่หรือเรียกรถผ่านแอปสะดวกที่สุด'),
     sources: [S.theanHou, S.theanHouGuide],
@@ -77,7 +74,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     why: b('People in business come here because Guan Yu stands for keeping your word.', 'คนทำธุรกิจมาไหว้ เพราะเทพเจ้ากวนอูเป็นตัวแทนของการรักษาคำพูด'),
     howToPray: [b('Stand facing the hall with your hands together. No incense is used.', 'ยืนพนมมือหันหน้าไปทางวิหาร ที่นี่ไม่ใช้ธูป'), b('Say your name, birthday and address, then ask for one thing.', 'บอกชื่อ วันเกิด และที่อยู่ แล้วขอเรื่องเดียว')],
     offerings: [b('Nothing is needed. The temple has no donation box, burns no paper and in 2014 was the first in Taiwan to stop incense.', 'ไม่ต้องเตรียมอะไรไป วัดไม่มีตู้บริจาค ไม่เผากระดาษ และเป็นวัดแรกในไต้หวันที่เลิกใช้ธูปตั้งแต่ พ.ศ. 2557')],
-    etiquette: [TEMPLE_DRESS],
+    etiquette: [TEMPLE_DRESS_ABROAD],
     thanks: [b('Come back and say thank you. The temple takes no gifts, so a kind act for someone else is a good way to give thanks.', 'กลับมาไหว้ขอบคุณ วัดไม่รับของ จะทำความดีให้คนอื่นแทนก็ได้')],
     hours: b('Every day, about 4:00 to 22:00.', 'ทุกวัน ราว 04:00–22:00 น.'),
     fee: FREE,
@@ -149,7 +146,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     why: b('People say the temple grants one wish to anyone who prays with their whole heart. Along the path are smaller statues for passing exams and for having a son.', 'เล่ากันว่าถ้าตั้งใจอธิษฐาน จะสมหวังหนึ่งเรื่อง ตามทางเดินมีรูปเคารพองค์เล็กสำหรับขอให้สอบผ่านและขอลูกชาย'),
     howToPray: [b('Walk down the 108 steps, which stand for the 108 troubles of the mind.', 'เดินลงบันได 108 ขั้น ซึ่งแทนกิเลส 108 อย่าง'), b('Bow in the main hall, then climb to the big Guanyin facing the sea and ask for one thing.', 'ไหว้ในวิหารหลัก แล้วขึ้นไปหาเจ้าแม่กวนอิมองค์ใหญ่ที่หันหน้าออกทะเล ขอเรื่องเดียว')],
     offerings: [b('Coins or a small donation at the statues.', 'เหรียญหรือเงินทำบุญเล็กน้อยที่รูปเคารพแต่ละองค์')],
-    etiquette: [TEMPLE_DRESS],
+    etiquette: [TEMPLE_DRESS_ABROAD],
     hours: b('About 5:00 until sunset.', 'ราว 05:00 น. จนพระอาทิตย์ตก'),
     fee: FREE,
     getThere: b('From Haeundae Station, exit 7, take bus 181 for about 40 minutes, then walk 10 to 15 minutes.', 'จากสถานีแฮอุนแด ทางออก 7 นั่งรถเมล์สาย 181 ราว 40 นาที แล้วเดินอีก 10–15 นาที'),
@@ -168,7 +165,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     why: b('The head temple of Korea’s largest Buddhist order. Parents come to pray in the hundred days before the national university entrance exam and hang up their wishes.', 'วัดหลักของนิกายพุทธที่ใหญ่ที่สุดในเกาหลี พ่อแม่มาสวดมนต์ช่วงร้อยวันก่อนสอบเข้ามหาวิทยาลัย และแขวนกระดาษเขียนคำขอไว้'),
     howToPray: [b('Take off your shoes before the main hall, then bow to the three Buddhas.', 'ถอดรองเท้าก่อนเข้าวิหารหลัก แล้วกราบพระพุทธรูปทั้งสามองค์'), b('Write your wish on a paper or a lantern tag and hang it in the courtyard.', 'เขียนคำขอบนกระดาษหรือป้ายโคม แล้วแขวนที่ลานวัด')],
     offerings: [b('A wish paper or a lantern, or a donation.', 'กระดาษเขียนคำขอหรือโคม หรือเงินทำบุญ')],
-    etiquette: [TEMPLE_DRESS, b('Don’t walk in front of people who are bowing.', 'ไม่เดินตัดหน้าคนที่กำลังกราบ')],
+    etiquette: [TEMPLE_DRESS_ABROAD, b('Don’t walk in front of people who are bowing.', 'ไม่เดินตัดหน้าคนที่กำลังกราบ')],
     hours: b('The grounds are always open.', 'บริเวณวัดเข้าได้ตลอดเวลา'),
     fee: FREE,
     getThere: b('A few minutes on foot from Jonggak Station, exit 2.', 'เดินจากสถานีจงกัก ทางออก 2 ไม่กี่นาที'),

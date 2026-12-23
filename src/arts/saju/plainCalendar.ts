@@ -72,5 +72,9 @@ const TH: SajuCalendarWords = {
 
 export const SAJU_CAL: Record<Lang, SajuCalendarWords> = { en: EN, th: TH }
 
-/** Thai for the seasonal days the Korean almanac adds that HOLIDAY_TH does not name (kept here so Good days reasons stay as they are). */
-export const EXTRA_HOLIDAY_TH: Record<string, string> = { 동지: 'เหมายัน (วันกินโจ๊กถั่วแดง)' }
+/** Thai for the seasonal days the Korean almanac adds that HOLIDAY_TH does not name. */
+export const EXTRA_HOLIDAY_TH: Record<string, string> = {
+  섣달그믐: 'วันสิ้นปีตามจันทรคติ',
+  동지: 'วันเหมายัน (กินโจ๊กถั่วแดง)',
+  한식: 'วันฮันชิก (กินอาหารเย็น ไปไหว้หลุมศพ)',
+}

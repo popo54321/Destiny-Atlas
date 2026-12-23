@@ -40,7 +40,7 @@ export const AZTEC_SIGNS: readonly AztecSign[] = [
 export const MIQUIZTLI = 5
 
 /** Lucky, better to wait, either way, the two versions of the book disagree, or the book is silent. */
-export type AztecLuck = 'good' | 'wait' | 'mixed' | 'disputed' | 'silent'
+type AztecLuck = 'good' | 'wait' | 'mixed' | 'disputed' | 'silent'
 
 interface Group {
   /** Where its first day stands in AZTEC_SIGNS. */

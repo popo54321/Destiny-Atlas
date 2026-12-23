@@ -1,4 +1,4 @@
-/* The list sections (charms, places to pray, signs) and the planned sections. */
+/* The list sections (charms, places to pray, signs). */
 .shelf-page { display: grid; gap: 1rem; }
 .shelf-page > * { min-width: 0; margin: 0; }
 .shelf-intro { display: flex; align-items: center; gap: 1rem; border: 2px solid var(--moo-pink-mid); background: linear-gradient(135deg, var(--card) 40%, var(--moo-green-soft) 100%); }
@@ -6,7 +6,6 @@
 .shelf-intro p { margin: 0.3rem 0 0; }
 .shelf-cow { flex: 0 0 auto; }
 .shelf-notice { padding: 0.4rem 0.7rem; border-left: 4px solid var(--moo-gold); background: var(--moo-gold-soft); border-radius: 8px; }
-@media (max-width: 560px) { .shelf-intro { flex-direction: column; text-align: center; } .shelf-notice { text-align: left; } }
 
 /* On a phone two by two; one left over takes the whole row, so there is no hole. */
 @media (max-width: 560px) { .btn-row.shelf-switch { grid-template-columns: 1fr 1fr; } .shelf-switch > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
@@ -54,11 +53,6 @@
 p .source-link { display: inline; }
 .source-by { display: block; margin-bottom: 0.5rem; }
 
-.planned-card { display: grid; gap: 0.5rem; border: 2px dashed var(--moo-pink-mid); }
-.planned-card h3 { margin: 0; }
-.planned-card p { margin: 0; }
-.planned-tag { justify-self: start; padding: 0.1rem 0.7rem; border-radius: 999px; background: var(--moo-gold-soft); color: #5a4100; font-weight: 600; }
-
 /* Answer first (ROADMAP J20): a smaller intro that stays in one row on a phone, the filters behind
    Adjust, and cards that are easy to tap. */
 .shelf-intro { padding: 0.8rem 1rem; }
@@ -90,3 +84,5 @@ p .source-link { display: inline; }
 /* The rest of the world, folded at the end of a list (J100). The regions stand a little in from its edge. */
 .world-fold .fold { margin: 0 0 0.6rem 0.6rem; }
 .world-fold .fold-body > .sign-readings { padding: 0; }
+/* On these pages a card's text stops after three lines. */
+:is(.signs-page, .dreams-page, .house-page, .festivals-page) .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }

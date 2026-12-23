@@ -4,7 +4,7 @@ import type { Purpose } from '../../calendar/purposes.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, tr, type Lang } from '../../i18n/lang.ts'
 import type { ShareCard } from '../../shared/picture/card.ts'
-import { bestOf, gradeWord } from './choices.ts'
+import { bestOf, gradeWord } from '../../calendar/gooddays/choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
 /** Null when the search found no good day: there is nothing to share. */

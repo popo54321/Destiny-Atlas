@@ -4,7 +4,7 @@ import { getLensState, lensArts, setLens, withArt } from '../../shared/lens/lens
 import { groupOfArt } from '../../systems/groups.ts'
 import { askReading } from '../readings/handoff.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
-import { today } from '../gooddays/choices.ts'
+import { today } from '../../calendar/gooddays/choices.ts'
 
 /** Opens Readings with the house chart open. Readings shows only what is in "What to see", so feng shui joins it first. */
 export function openHouseChart(go: (tab: string) => void): void {

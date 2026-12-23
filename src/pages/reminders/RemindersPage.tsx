@@ -12,13 +12,12 @@ import { AHEAD, allowed, askPermission, planReminders, planStart, reminderWay } 
 import type { Notice } from '../../reminders/plan.ts'
 import { makeNotices } from '../../reminders/run.ts'
 import { KINDS, setReminders, useReminders, type ReminderKind } from '../../reminders/settings.ts'
-import { VOWS } from '../../reminders/vows.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { ORIGIN_NAMES } from '../../systems/regions.ts'
 import { addDays } from '../../core/time/index.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { broughtBy, useLens } from '../../shared/lens/lens.ts'
-import { downloadIcs } from '../gooddays/ics.ts'
+import { downloadIcs } from '../../calendar/ics.ts'
 import { REMINDERS_WORDS } from './words.ts'
 import './reminders.css'
 
@@ -47,7 +46,6 @@ export default function RemindersPage() {
     here.current = true
     return () => { here.current = false }
   }, [])
-  const kinds = KINDS.filter((k) => k !== 'vow' || VOWS)
   const anyOn = s.on.length > 0
 
   // Someone may have blocked the notices in the phone's settings since.
@@ -121,7 +119,7 @@ export default function RemindersPage() {
       <section className="card" aria-labelledby="rem-choose">
         <h3 id="rem-choose">{w.choose}</h3>
         <p className="small muted">{w.chooseHelp}</p>
-        {kinds.map((k) => {
+        {KINDS.map((k) => {
           const on = s.on.includes(k)
           return (
             <div key={k} className="rem-kind">

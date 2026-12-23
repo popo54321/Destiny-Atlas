@@ -47,7 +47,6 @@ export interface FlyingStarsGdWords {
   kuaClear: (kua: number, dirs: { p: Palace; m: FsMansion }[]) => string
   kuaNone: (kua: number) => string
   slotsNote: string
-  hourWhy: Record<FsStarWhy, string>
   hourStar: (s: Star, why: FsStarWhy) => string
   hourBreaker: (b: string) => string
   hourClashBirth: (b: string) => string
@@ -95,7 +94,6 @@ export const FLYINGSTARS_GD_EN: FlyingStarsGdWords = {
   kuaNone: (kua) => `All your good Ming Gua ${kua} directions are afflicted this month.`,
   slotsNote:
     'The day\'s twelve double hours (clock time) with their hourly flying star (時家紫白, rising after the winter solstice and falling after the summer one), rated by that star for this purpose, by the hour breaker (the hour that clashes the day branch) and by any clash with your birth year. There is no reliable hourly officer, so none is used.',
-  hourWhy: HOUR_WHY,
   hourStar: (s, why) => `${STAR_FS[s].zh.slice(0, 2)} ${HOUR_WHY[why]}`,
   hourBreaker: (b) => `hour breaker, clashes the day ${b}`,
   hourClashBirth: (b) => `clashes your birth year ${b}`,
@@ -153,7 +151,6 @@ export const FLYINGSTARS_GD_PLAIN_EN: FlyingStarsGdWords = {
     'The day in two-hour blocks, each with its own star. Each block is rated by what its star means for this, by whether the hour clashes with the day and by any clash with your birth year.',
     '時家紫白 hourly flying stars',
   ),
-  hourWhy: FS_WHY,
   hourStar: (s, why) => withTerm(FS_WHY[why], `star ${STAR_FS[s].zh.slice(0, 2)}`),
   hourBreaker: (b) => withTerm('clashes with the day', `hour breaker, ${b}`),
   hourClashBirth: (b) => withTerm('clashes with your birth year', `冲 ${b}`),

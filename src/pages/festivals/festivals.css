@@ -6,7 +6,6 @@
 .festival-next:hover, .festival-next:focus-visible { border-color: var(--accent); }
 .festival-goodday-list { list-style: none; padding: 0; }
 .festival-goodday-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem; padding: 0.35rem 0; border-top: 1px dashed var(--moo-pink-mid); }
-.festivals-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .festival-next { min-height: 2.75rem; }
 .festival-year .btn { min-height: 2.75rem; }
 .festival-goodday-list .btn { min-height: 2.75rem; }

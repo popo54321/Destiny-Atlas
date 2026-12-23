@@ -206,6 +206,13 @@ describe('what the year text and the calendar say', () => {
     expect(h(2025, 7, 17)).toContain('제헌절:false')
     expect(h(2007, 7, 17)).toContain('제헌절:true')
   })
+  it('gives back a public holiday lost to a weekend or to another holiday', () => {
+    // 2027 from KASI's own file (astro.kasi.re.kr/file/1785891930084_1.txt); the others from kholidayz.com/year/2026 to /2030.
+    const days = (y: number) => Array.from({ length: 12 }, (_, i) => koreanMonth(y, i + 1)).flat().filter((d) => d.holidays.some((x) => x.ko === '대체공휴일')).map((d) => `${d.date.month}/${d.date.day}`)
+    expect([2025, 2026, 2027, 2028, 2029, 2030].map(days)).toEqual([
+      [], ['3/2', '5/25', '8/17', '10/5'], ['2/9', '5/3', '7/19', '8/16', '10/4', '10/11', '12/27'], ['10/5'], ['5/7', '5/21', '9/24'], ['2/5', '5/6'],
+    ])
+  })
 })
 
 describe('the balance of good and hard years (audit E2)', () => {

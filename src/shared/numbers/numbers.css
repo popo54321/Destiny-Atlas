@@ -13,7 +13,6 @@
 .names-v.good { background: #dcefd9; color: #1f5a33; }
 .names-v.mixed { background: #f4e2a6; color: #5a4300; }
 .names-v.bad { background: #ecd0cb; color: #6d1f14; }
-.names-term { display: inline-block; margin-left: 0.35rem; color: var(--muted); }
 
 .names-pairs { list-style: none; padding: 0; }
 .names-pairs b { display: inline-block; min-width: 1.8rem; }

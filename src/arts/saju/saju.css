@@ -27,8 +27,6 @@
 .saju-cal .day.selected { outline: 2px solid var(--accent); }
 .saju-cal .day.holiday .date { color: var(--fire); }
 .saju-cal .day.sun .date { color: var(--fire); }
-.saju-cal .day .iljin { font-family: var(--cjk); font-size: 0.95rem; }
-.saju-cal .day .ko-small { font-size: 0.68rem; color: var(--muted); }
 .saju-cal .tag { display: inline-block; font-size: 0.66rem; padding: 0 0.25rem; border-radius: 3px; margin: 1px 0; }
 .saju-cal .tag.term { background: var(--accent); color: #fbf3e4; }
 .saju-cal .tag.hol { background: #f3e3dd; color: var(--fire); }

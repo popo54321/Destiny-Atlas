@@ -6,6 +6,7 @@ import { pick, useLang } from '../i18n/lang.ts'
 import { ANDROID_RELEASES_PAGE, LIVE_WEB_APP, ANDROID_APK_URL, showAndroidDownload } from './android.ts'
 import { CHANGELOG } from './changelog.ts'
 import { applyUpdate, BUILD, buildDate, checkForUpdate, currentAppKind, type AppKind, type UpdateCheck } from './updates.ts'
+import { isStandalone } from './install.ts'
 import { INSTALL_WORDS as W } from './words.ts'
 import { isNative } from './native.ts'
 import type { NativeUpdateState } from './androidUpdate.ts'
@@ -15,10 +16,9 @@ export const APP_CARD_ID = 'app-and-updates'
 
 function onAndroidBrowser(): boolean {
   if (typeof window === 'undefined') return false
-  const nav = navigator as Navigator & { standalone?: boolean }
   return showAndroidDownload({
-    userAgent: nav.userAgent,
-    standalone: window.matchMedia?.('(display-mode: standalone)').matches || nav.standalone === true,
+    userAgent: navigator.userAgent,
+    standalone: isStandalone(),
     referrer: document.referrer,
   })
 }

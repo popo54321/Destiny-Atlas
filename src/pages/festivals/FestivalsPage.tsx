@@ -15,7 +15,7 @@ import { FESTIVAL_YEARS, datesOf, type FestivalDate } from '../../sections/festi
 import { firstTimeOf } from '../../sections/festivals/firstTime.ts'
 import { KINDS, type Festival, type GoodDaysLink, type Kind } from '../../sections/festivals/types.ts'
 import { kindOf } from '../../sections/festivals/upcoming.ts'
-import { downloadIcs, toIcs } from '../gooddays/ics.ts'
+import { downloadIcs, toIcs } from '../../calendar/ics.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { addDays, todayYmd } from '../../core/time/index.ts'
 import { Lines, OriginPicker, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'

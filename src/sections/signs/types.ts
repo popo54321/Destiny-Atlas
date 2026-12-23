@@ -27,7 +27,7 @@ export interface SignReading {
 }
 
 /** A way a tradition undoes a bad sign. */
-export interface SignUndo {
+interface SignUndo {
   tradition: OriginId
   text: Both
 }

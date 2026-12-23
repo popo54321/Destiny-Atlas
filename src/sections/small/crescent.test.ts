@@ -13,6 +13,10 @@ describe('the first sight of the new moon', () => {
     // New moon 7 January 2027 at 20:24 UT.
     expect(from(2026, 12, 11)).toBe('2027-01-09')
   })
+  it('keeps to the place’s own date in Samoa, across the date line', () => {
+    // On 9 December 2026 the Sun sets in Apia at 05:43 UT, five hours after the new moon; on the 10th, 29 hours after it.
+    expect(from(2026, 12, 9, { name: 'Apia', latitude: -13.83, longitude: -171.77, timeZone: 'Pacific/Apia' })).toBe('2026-12-10')
+  })
   it('works with no place, by the clock of the device', () => {
     expect(['2027-01-08', '2027-01-09']).toContain(from(2026, 12, 22, null))
   })

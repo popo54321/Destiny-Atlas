@@ -34,14 +34,6 @@ export interface Stone extends Entry, Partial<Owned> {
   search?: readonly string[]
 }
 
-/** A way to make a lucky bracelet or charm, from stones in the list. */
-export interface CharmRecipe extends Entry {
-  wish: CharmWish
-  /** The stones, by Stone id, and how many beads of each. */
-  stones: { stone: string; beads: number }[]
-  steps: Both[]
-}
-
 /** What the bracelet maker asks: what the bracelet is for and the colours liked. */
 export interface BraceletChoice {
   wish: CharmWish | null

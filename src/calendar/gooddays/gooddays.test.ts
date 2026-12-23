@@ -56,6 +56,13 @@ describe('Chinese', () => {
   })
 })
 
+describe('Korean holidays', () => {
+  it('says that offices are closed on a substitute holiday, as on the holiday itself', () => {
+    for (const iso of ['2027-02-08', '2027-02-09', '2027-07-19', '2027-12-27']) expect(text(day('saju', iso, 'contract'))).toContain('offices are closed')
+    expect(text(day('saju', '2027-02-10', 'contract'))).not.toContain('offices are closed')
+  })
+})
+
 describe('Thai', () => {
   // กาลโยค 2569 (from 16 April 2026): ธงชัย Monday, อธิบดี Saturday (ennxo.com/horoscope/thai-auspicious-days-2026),
   // อุบาทว์ Sunday, โลกาวินาศ Monday (ennxo.com/horoscope/thai-inauspicious-days-2026).

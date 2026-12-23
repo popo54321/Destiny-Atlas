@@ -6,7 +6,7 @@ import type { Both, Source } from '../content.types.ts'
 import type { StoneColour } from './types.ts'
 import { b, SRC } from './sources.ts'
 
-export const RULE_SRC = {
+const RULE_SRC = {
   standIns: { title: 'Upratans of Navratans: The Substitutes of Nine Vedic Gems', by: 'Navratan (a gem seller)', url: 'https://www.navratan.com/blog/upratans-of-navratans-the-substitutes-of-nine-vedic-gems' },
   pairs: { title: 'Can you wear two gemstones together? Know which combinations to avoid', by: 'The Daily Jagran', url: 'https://www.thedailyjagran.com/spiritual/can-you-wear-two-gemstones-together-know-which-combinations-to-avoid-10327387' },
   lazadaDays: { title: 'อัญมณีประจำวันเกิด เสริมดวงชะตาได้ทุกวัน', by: 'Lazada Blog', url: 'https://www.lazada.co.th/blog/woman-birthstones/' },
@@ -52,10 +52,10 @@ export const SOFT: Readonly<Record<string, readonly string[]>> = {
 /** Whether a stone can go on a string of mixed beads. */
 export const beadStone = (id: string): boolean => !(id in PRECIOUS) && !(id in SOFT)
 
-export type GemPlanet = 'sun' | 'moon' | 'mars' | 'mercury' | 'jupiter' | 'venus' | 'saturn' | 'rahu' | 'ketu'
+type GemPlanet = 'sun' | 'moon' | 'mars' | 'mercury' | 'jupiter' | 'venus' | 'saturn' | 'rahu' | 'ketu'
 
 /** The planet Indian astrology gives a stone, the gem itself or the one worn in its place. Garnet is the Sun's in red and Rahu's in orange. */
-export function gemPlanet(id: string, colour: StoneColour): GemPlanet | null {
+function gemPlanet(id: string, colour: StoneColour): GemPlanet | null {
   if (id === 'garnet') return colour === 'orange' ? 'rahu' : 'sun'
   return GEM_PLANET[id] ?? null
 }

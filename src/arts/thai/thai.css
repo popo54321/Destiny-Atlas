@@ -10,8 +10,6 @@
 .thai-day.feel-bad { border-left: 4px solid var(--fire); }
 .term.good { background: var(--wood); border-color: var(--wood); color: #fbf3e4; font-family: var(--sans); }
 .term.bad { background: #f3e3dd; border-color: var(--fire); color: var(--fire); font-family: var(--sans); }
-.good-text { color: var(--wood); }
-.bad-text { color: var(--fire); }
 .hours span.feel-good b { color: var(--wood); }
 .hours span.feel-bad b { color: var(--fire); }
 .personal.feel-good b { color: var(--wood); }

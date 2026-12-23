@@ -9,7 +9,7 @@
 import { addDays, type YMD } from '../../core/time/date.ts'
 import { birthdayIn, runningAge } from '../../core/time/age.ts'
 
-export { birthdayIn, runningAge }
+export { runningAge }
 
 export const BENJAPHET_AGES = [13, 25, 37, 49, 61] as const
 
@@ -45,7 +45,7 @@ export const YAKUDOSHI: Record<Sex, readonly { age: number; great?: boolean; som
   male: [{ age: 25 }, { age: 42, great: true }, { age: 61 }],
   female: [{ age: 19 }, { age: 33, great: true }, { age: 37 }, { age: 61, some: true }],
 }
-export type YakuPart = 'before' | 'main' | 'after'
+type YakuPart = 'before' | 'main' | 'after'
 
 /** 数え年: one at birth, and a year older every 1 January. */
 export const countedAge = (birth: YMD, year: number): number => year - birth.year + 1

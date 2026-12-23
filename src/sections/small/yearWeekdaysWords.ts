@@ -3,7 +3,7 @@ import { yearIn } from '../../i18n/dates.ts'
 import type { Source } from '../content.types.ts'
 import type { YearDay } from './yearWeekdays.ts'
 
-export interface YearWeekdaysWords {
+interface YearWeekdaysWords {
   title: string
   note: string
   intro: string

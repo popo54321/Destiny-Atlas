@@ -2,7 +2,7 @@
 // saved, and where the pages' own filters start.
 import { afterEach, describe, expect, it } from 'vitest'
 import { FIRST_NINE, ORDER, firstNine } from '../../arts/base.ts'
-import { chosenArts, loadArt, pageChoice } from '../../pages/gooddays/choices.ts'
+import { chosenArts, loadArt, pageChoice } from '../../calendar/gooddays/choices.ts'
 import { _resetLensCache, getLensState, inFilter, isLens, isWide, lensArts, lensCulture, lensCultures, lensFamily, lensOf, lensView, readLens, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, wholeFamily, THAI_CHINESE, type Lens } from './lens.ts'
 import { lensLabel, shortLensLabel } from './lensLabel.ts'
 

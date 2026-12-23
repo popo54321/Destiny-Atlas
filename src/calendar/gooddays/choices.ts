@@ -1,8 +1,8 @@
 // The Good days page's art choices (all arts, one culture or one art) and the
 // small helpers its parts share.
 import type { ArtId, CultureId } from '../../arts/ids.ts'
-import { ART_ORDER, artNameIn } from '../../calendar/gooddays/types.ts'
-import type { DayResult } from '../../calendar/gooddays/finder.ts'
+import { ART_ORDER, artNameIn } from './types.ts'
+import type { DayResult } from './finder.ts'
 import { FAMILIES, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { NAME_IN_GROUP, GRADE_WORD, type Grade } from '../../core/tone/index.ts'

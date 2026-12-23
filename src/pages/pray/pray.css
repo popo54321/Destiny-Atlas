@@ -29,7 +29,7 @@
 .pray-page > .shelf-topics-box .shelf-topics { display: flex; flex-wrap: wrap; }
 .pray-page > .shelf-topics-box .shelf-topic { flex: 1 1 auto; }
 .pray-page > .shelf-topics-box .shelf-topic-all { min-width: 6rem; text-align: center; }
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 699px) {
   .pray-page > .shelf-topics-box .shelf-topics {
     display: grid; grid-auto-flow: column; grid-template: repeat(2, minmax(3.4rem, auto)) / none; grid-auto-columns: min(38vw, 11rem);
     margin-inline: -1rem; padding: 0.2rem 1rem 0.5rem; scroll-padding-inline: 1rem;

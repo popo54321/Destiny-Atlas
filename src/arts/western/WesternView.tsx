@@ -16,6 +16,7 @@ import { plainLed } from '../../systems/plainLed.ts'
 import { Head, Note } from '../../systems/PlainTerm.tsx'
 import { pad2 } from '../../core/time/index.ts'
 import { houseSystem } from './export.ts'
+import '../../chart/chart.css'
 import './western.css'
 
 export default function WesternView({ chart: base, name }: { chart: ChartResult; name?: string }) {
