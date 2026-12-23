@@ -17,7 +17,7 @@ export const COMBINE_EN: Article = {
       ],
     },
     {
-      heading: 'The arts are grouped into five traditions',
+      heading: 'The arts are grouped into traditions',
       paras: ['Arts from the same tradition often share their roots, so they are averaged together first. The three Chinese arts count as one voice, the same as the two Western ones or the single Korean one.'],
       list: [
         { lead: 'Chinese', term: '中華', text: 'Bazi with the Chinese almanac, Zi Wei Dou Shu and feng shui.' },
@@ -25,6 +25,8 @@ export const COMBINE_EN: Article = {
         { lead: 'Korean', term: '한국', text: 'Saju.' },
         { lead: 'Thai and Indian', term: 'ไทย · भारत', text: 'Thai astrology and Indian astrology.' },
         { lead: 'Western', text: 'Western astrology and numerology.' },
+        { lead: 'Burmese', term: 'မြန်မာ', text: 'For those who add it. Its good and slow days are the same for every kind of start, so it has half a voice. Two of its rules are Thai rules too, most of the pairs of birth days and the days northern Thailand keeps free of celebrations, and those count once, on the Thai side.' },
+        { lead: 'Tibetan', term: 'བོད', text: 'For those who add it. Only its day rules join the answer. Its yearly results, its directions and its match of two people stand on their own, and it gives no view on health or study.' },
       ],
     },
     {

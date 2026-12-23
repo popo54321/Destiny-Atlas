@@ -23,6 +23,12 @@
 .lens-row.on .lens-tick { background: var(--accent); color: #fff; }
 .lens-mine { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
 .lens-mine .person-chip { min-height: 2.75rem; }
+.lens-mine .link { min-height: 2.75rem; padding: 0 0.4rem; }
+/* How many customs are ticked, and one tap to take them off. In the panel it stays in view down the long list. */
+.lens-clear { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin: 0.6rem 0 0; padding: 0.3rem 0; background: var(--card); }
+.lens-clear .btn { min-height: 2.75rem; }
+/* Up against the bar: the list's own padding would let a strip of the row behind show. */
+.lens-panel .lens-clear { position: sticky; top: -0.7rem; z-index: 1; padding: 0.5rem 0; }
 .lens-region { border: 1px solid var(--border); border-radius: 14px; }
 .lens-region h4 { margin: 0; }
 .lens-region-head { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 0.6rem; width: 100%; min-height: 3rem; padding: 0.35rem 0.7rem; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }

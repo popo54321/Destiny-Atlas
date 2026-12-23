@@ -4,6 +4,7 @@
 // day-by-day grid. The browser's own print window makes the PDF, so nothing leaves the device.
 // The day grids use the Chinese reading only: the all-traditions verdict for every day of a year
 // takes minutes (about 9 seconds a month), so each month gets its all-traditions outlook instead.
+import { personLabel } from '../../people/people.ts'
 import { useEffect, useState } from 'react'
 import { shortDate } from '../../i18n/dates.ts'
 import type { PersonView } from '../../people/usePerson.ts'
@@ -77,7 +78,7 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
       </div>
 
       <section className="print-section print-cover">
-        <h2>{w.printTitle(who.name)}</h2>
+        <h2>{w.printTitle(personLabel(who.person, who.index, lang))}</h2>
         <p className="muted">{w.printFor(first.label, last.label, `${shortDate(who.person.form.date, lang)}${!who.person.form.timeUnknown ? ` ${who.person.form.time}` : ''}`)}</p>
         <p className="small">
           <b>{pick(APP_WORDS, lang).entertainmentOnly}</b>
@@ -97,7 +98,7 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
           </p>
         )}
         <ul className="print-glance">
-          {ya.months.map((m) => (
+          {ya.months.filter((m) => m.arts.length).map((m) => (
             <li key={m.label}>
               <b>{m.label}</b> <span className={`ya-tone ${m.tone}`}>{tr(YEAR_TONE_WORD[m.tone], lang)}</span> {monthLine(m, lang)}
             </li>

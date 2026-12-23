@@ -5,6 +5,7 @@
 // Everything follows the app-wide choice of what to see (J16). On a computer (ROADMAP J21) the
 // day's panel sits beside the month instead of over it, today's day opens there at the start, and
 // the arrow keys move from day to day (Esc closes the day). The arrow keys work on any screen.
+import { personLabel } from '../../people/people.ts'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { ART_BASE } from '../../arts/base.ts'
@@ -83,7 +84,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const key = gridKey(culture, trad, lang)
   const now = thisMonth()
   const years = Array.from({ length: 11 }, (_, k) => now.year - 1 + k)
-  const forWhom = who?.name ?? dw.everyone
+  const forWhom = who ? personLabel(who.person, who.index, lang) : dw.everyone
   const n = daysInMonth(ym.year, ym.month)
   const isos = Array.from({ length: n }, (_, k) => isoOf({ year: ym.year, month: ym.month, day: k + 1 }))
   const lead = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()

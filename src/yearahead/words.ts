@@ -53,6 +53,8 @@ export const EN: YaWords = {
     numerology: { name: 'Numerology', how: 'works out a number for each month from your birth date (Personal Month)' },
     thai: { name: 'Thai', how: 'splits each year of your life into eight periods, one for each planet (อนุทักษา), and looks for days when the planets in the sky now set off your birth chart (ดาวจร)' },
     saju: { name: 'Korean', how: 'compares each month and year with what balances your birth chart (월운, 세운), and marks the three careful years that come round every twelve (삼재)' },
+    mahabote: { name: 'Burmese', how: 'names one house for each Burmese year, from April to April, by the weekday you were born on. It puts no mark on single months' },
+    tibetan: { name: 'Tibetan', how: 'compares the five elements of your birth year with those of each Tibetan year, from one Tibetan New Year to the next. It puts no mark on single months' },
     flyingstars: { name: 'Feng shui', how: 'follows nine stars that change places in a home each month and each year (玄空飛星). It says which part of your home to use more and which to leave alone, for any home' },
   },
 

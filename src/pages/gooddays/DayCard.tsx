@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import { splitTopics, withTopics } from '../../calendar/gooddays/agree.ts'
-import type { DayCtx } from '../../calendar/gooddays/types.ts'
+import { dayWord, type DayCtx } from '../../calendar/gooddays/types.ts'
 import { AGREE_WORDS, type TraditionId } from '../../core/agree/index.ts'
 import { AgreeHeadline, AgreeRows, VerdictBadge } from '../../shared/agree/AgreeBlock.tsx'
 import { dayRows, daySentence } from '../../shared/agree/rows.ts'
@@ -41,7 +41,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
         <span className="gd-date">
           {longDate(d.iso, lang)}
         </span>
-        {ag ? <VerdictBadge v={ag.head.verdict} lang={lang} /> : <span className={`grade ${d.grade.toLowerCase()}`}>{gradeWord(d.grade, lang)}</span>}
+        {ag ? <VerdictBadge v={ag.head.verdict} lang={lang} /> : <span className={`grade ${d.grade.toLowerCase()}`}>{d.arts.length === 1 ? dayWord(d.arts[0], lang) : gradeWord(d.grade, lang)}</span>}
         {ag ? (
           <span className="small muted">
             {ag.head.total > 0 && ag.head.verdict !== 'split' ? aw.agreeCount(ag.head.agree, ag.head.total) : ''}
@@ -80,7 +80,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
               <span key={g.id} className="gd-chip-group">
                 {arts.length > 1 && <span className="gd-chip-culture small muted">{tr(g.name, lang)}</span>}
                 {arts.map((a) => (
-                  <span key={a.art} className={`gd-chip ${a.grade.toLowerCase()}`} title={`${artName(a.art, lang)}: ${gradeWord(a.grade, lang)}`}>
+                  <span key={a.art} className={`gd-chip ${a.grade.toLowerCase()}`} title={`${artName(a.art, lang)}: ${dayWord(a, lang)}`}>
                     {arts.length > 1 ? artInGroup(a.art, lang) : tr(g.name, lang)} <b>{MARK[a.grade]}</b>
                   </span>
                 ))}

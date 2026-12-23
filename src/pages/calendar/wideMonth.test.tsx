@@ -167,3 +167,14 @@ describe('the month on a phone', () => {
     expect(box.querySelector('.mg-sheet-wrap')).not.toBeNull()
   })
 })
+
+it('in Thai, a person without a name is not called "Person 1"', async () => {
+  localStorage.setItem('bazi.lang.v1', 'th')
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...FORM, name: '' }, updated: '2026-12-01T00:00:00.000Z', confirmed: true }], activeId: 'a', meId: 'a' }))
+  _resetPeopleCache()
+  box = document.body.appendChild(document.createElement('div'))
+  root = createRoot(box)
+  await act(async () => root!.render(<CalendarPage />))
+  expect(box.textContent).toContain('คนที่ 1')
+  expect(box.textContent).not.toContain('Person 1')
+})

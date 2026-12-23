@@ -19,6 +19,8 @@ const EN: MonthGridWords = {
     korean: 'the Korean lunar date (month.day, so 11.5 is day 5 of the 11th month)',
     indian: 'the Indian lunar day: waxing while the Moon grows, waning while it shrinks',
     western: 'the Moon’s shape that night',
+    burmese: 'the Burmese lunar date: waxing while the Moon grows, waning while it shrinks',
+    tibetan: 'the date of the Tibetan month; a number can stand twice or be left out',
   },
 
   thaiShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,
@@ -55,6 +57,12 @@ const EN: MonthGridWords = {
 
   moonPhase: ['New moon', 'Waxing crescent', 'First quarter', 'Waxing gibbous', 'Full moon', 'Waning gibbous', 'Last quarter', 'Waning crescent'],
   moonFull: (p, lit) => `${p}, ${lit}% lit`,
+
+  buMoon: { full: 'Full moon', new: 'New moon' },
+  buNew: 'Burmese New Year’s Day.',
+  buExpected: 'Expected: the Burmese calendar for that year isn’t out yet.',
+
+  tiMonth: (m) => `Month ${m}`,
 
   chineseTitle: 'The Chinese almanac for you',
 }

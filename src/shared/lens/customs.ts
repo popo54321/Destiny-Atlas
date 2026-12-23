@@ -30,6 +30,13 @@ export function toggleFollow(id: OriginId): void {
   store.notify()
 }
 
+/** Follows exactly these peoples: none for "take them all off", the old list for bringing them back. */
+export function setFollowed(ids: readonly OriginId[]): void {
+  cache = ids.length ? [...ids] : NONE
+  writeJson(KEYS.customs, cache)
+  store.notify()
+}
+
 /** The followed peoples in a component. None while drawn to a string. */
 export const useFollowed = (): readonly OriginId[] => useStore(store, () => NONE)
 

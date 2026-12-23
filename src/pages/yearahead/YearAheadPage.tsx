@@ -2,10 +2,11 @@
 // cycle, with the dates in the window when something bigger turns over. Answer first (ROADMAP J18):
 // the year in one card, then twelve months closed to a line each, to tap open; the choices sit
 // behind "Adjust".
+import { personLabel } from '../../people/people.ts'
 import { isWide, lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
-import { hasSlot, noneHas } from '../../arts/registry.ts'
+import { ARTS, hasSlot, noneHas } from '../../arts/registry.ts'
 import { useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
@@ -60,6 +61,9 @@ const STRIP: Record<Lang, string[]> = {
   en: YA_WORDS.en.months.map((m) => m.slice(0, 3)),
   th: ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'],
 }
+
+/** An art that reads its own years whole and has no word on single months (Mahabote). Thai's months are read in yearAhead.ts. */
+const yearOnly = (a: ArtId) => a !== 'thai' && !ARTS[a].yearAhead?.month
 
 /** This month, and the twelve after it, as start choices. */
 function startChoices(lang: Lang, now = new Date()) {
@@ -249,12 +253,14 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
   const lens = useLens()
   /** Some month has a mark. Numerology and feng shui say what each month is about without rating it. */
   const rated = ya.months.some((m) => m.tone !== 'neutral')
+  /** Only arts that name the year: their own card, above this one, is the answer. */
+  const whole = arts.every(yearOnly)
   const next = ya.events.find((e) => Date.UTC(e.date.year, e.date.month - 1, e.date.day) >= todayKey)
   return (
     <div className="card ya-year">
       {one ? (
         <>
-          {!rated && <p>{p.notRated}</p>}
+          {!rated && !whole && <p>{p.notRated}</p>}
           {rated && !ya.best.length && !ya.hardest.length && <p>{p.noneStandsOut}</p>}
           {ya.best.length > 0 && <p>
             <b>{p.bestMonths}</b>{' '}
@@ -297,7 +303,9 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
                 <li key={art}>
                   <b>{w.art[art]?.name ?? art}</b>{' '}
                   <span className="small">
-                    {!rated ? (
+                    {yearOnly(art) ? (
+                      p.wholeYear
+                    ) : !rated ? (
                       p.notRated
                     ) : good.length || hard.length ? (
                       <>
@@ -385,7 +393,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
   /** Chosen arts with no months to show, and why (ROADMAP J22): with J36 every art has months, so this is a missing birth time. */
-  const silent = lens.arts.filter((a) => hasSlot(a, 'yearAhead') && !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
+  const silent = lens.arts.filter((a) => hasSlot(a, 'yearAhead') && !hidden.includes(a) && !yearOnly(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
   const runs = useMemo(() => repeats(ya?.months ?? []), [ya])
   const hasMonths = !!ya?.months.some((m) => m.arts.length)
   const shownArts = allArts.filter((a) => !hidden.includes(a))
@@ -415,6 +423,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
 
   if (printing) return <PrintYear who={who} ya={ya} lang={lang} onBack={() => setPrinting(false)} />
 
+  const artYears = <ArtYearFold ya={ya} alone={lensCultures(lens.lens).length === 1} thai={shownArts.includes('thai')} lang={lang} />
   const shown = Object.entries(w.art).filter(([id]) => lens.has(id as ArtId)).filter(([id]) => id !== 'ziwei' || (person.timeKnown && person.ziwei))
   return (
     <div className="calendar year-ahead" data-ask>
@@ -423,7 +432,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       {/* Answer first (ROADMAP J18): the choices behind one button. */}
       <div className="ya-adjust-row">
         <span className="small">
-          {pick(W).yearFor(who.name, start.name)}
+          {pick(W).yearFor(personLabel(who.person, who.index, lang), start.name)}
           {hiddenCount > 0 && <span className="muted"> · {pick(W).artsHidden(hiddenCount)}</span>}
         </span>
         <button type="button" className="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded={adjusting} onClick={() => setAdjusting(true)}>
@@ -467,8 +476,10 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       {noneHas(lens.arts, 'yearAhead') ? <NoSlot arts={lens.arts} slot="yearAhead" lang={lang} /> : shownCount === 0 && silent.length === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
+      {/* An art that names the year whole and marks no month: its card is the answer, so it comes first. */}
+      {shownCount > 0 && shownArts.every(yearOnly) && artYears}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
-      <ArtYearFold ya={ya} alone={lensCultures(lens.lens).length === 1} thai={shownArts.includes('thai')} lang={lang} />
+      {!shownArts.every(yearOnly) && artYears}
       <SmallArtsOfTheYear chart={who.chart} />
       <ClashYearLink go={go} />
 

@@ -120,7 +120,8 @@ describe('ticking and unticking', () => {
   it('takes the simplest name for a family or for everything', () => {
     expect(tap('culture:chinese', 'culture:japanese', 'culture:korean', 'art:sukuyo')).toBe(EAST)
     expect(tap(EAST, 'culture:korean')).toBe('mix:chinese+japanese')
-    expect(tap(EAST, 'region:southseasia', 'culture:western')).toBe('all')
+    // The region's tap ticks Burmese too, a later culture that 'all' leaves out.
+    expect(tap(EAST, 'region:southseasia', 'culture:western', 'culture:burmese')).toBe('all')
     // Ticking every art by hand never signs anyone up for arts still to come.
     expect(tap(EAST, 'art:sukuyo', 'region:southseasia', 'culture:western')).toMatch(/^mix:/)
   })

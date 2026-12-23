@@ -1,6 +1,5 @@
-import type { ArtDay } from '../../calendar/gooddays/types.ts'
+import { dayWord, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { tr, pick } from '../../i18n/lang.ts'
-import { GRADE_WORD } from '../../core/tone/index.ts'
 import { slotWords } from './plainToday.ts'
 import { slotAt } from './today.ts'
 import { WORD, artName } from './dayParts.ts'
@@ -28,7 +27,7 @@ export default function RightNowList({ arts, nowMinute }: { arts: ArtDay[]; nowM
                   </>
                 ) : (
                   <>
-                    <span className={`grade ${a.grade.toLowerCase()}`}>{tr(GRADE_WORD[a.grade])}</span>
+                    <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a)}</span>
                     <span className="small muted">{pick(W).forTheWholeDay}</span>
                   </>
                 )}

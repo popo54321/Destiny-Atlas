@@ -6,10 +6,37 @@ import { SECTIONS } from '../../sections/registry.ts'
 import { FIRST_SIX, originsIn, regionsWith, type OriginId } from '../../systems/regions.ts'
 import { Fold } from '../answer/Fold.tsx'
 import { customsOf } from './customsOf.ts'
-import { toggleFollow, useFollowed } from './customs.ts'
+import { setFollowed, toggleFollow, useFollowed } from './customs.ts'
 import { CUSTOMS_WORDS } from './customsWords.ts'
 import { lensCultures, useLens } from './lens.ts'
 import { cultureName } from './lensLabel.ts'
+
+/** How many are ticked, and one tap to take them all off (Po, 23 December 2026). A slip can be undone until something else is ticked. */
+function TakeAllOff({ lang, shown }: { lang: Lang; /** The ticked peoples on the list. */ shown: number }) {
+  const w = pick(CUSTOMS_WORDS, lang)
+  const followed = useFollowed()
+  const [before, setBefore] = useState<{ list: readonly OriginId[]; shown: number } | null>(null)
+  const undo = !followed.length && before
+  if (!shown && !undo) return null
+  return (
+    <div className="lens-clear">
+      <span className="small" role="status">
+        {undo ? w.takenOff(before.shown) : w.ticked(shown)}
+      </span>
+      <button
+        type="button"
+        className="btn secondary"
+        onClick={() => {
+          if (undo) return setFollowed(before.list)
+          setBefore({ list: followed, shown })
+          setFollowed([])
+        }}
+      >
+        {undo ? w.bringBack : w.takeAllOff}
+      </button>
+    </div>
+  )
+}
 
 function Peoples({ lang }: { lang: Lang }) {
   const w = pick(CUSTOMS_WORDS, lang)
@@ -34,6 +61,7 @@ function Peoples({ lang }: { lang: Lang }) {
   return (
     <>
       <p className="small muted">{w.help}</p>
+      <TakeAllOff lang={lang} shown={offered.filter((o) => followed.includes(o)).length} />
       {regionsWith(offered).map(({ region, origins }) => (
         <div key={region.id} className="lens-customs" role="group" aria-label={tr(region.name, lang)}>
           <h5>{tr(region.name, lang)}</h5>

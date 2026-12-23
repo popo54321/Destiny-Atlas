@@ -92,7 +92,7 @@ export function activePerson(s: PeopleState = load()): Person {
 /** The person's name, or "Person 2" when none was given. English by default, so the text for an AI chat stays English. */
 export function personLabel(p: Person, i?: number, lang: Lang = 'en'): string {
   const n = i !== undefined ? ` ${i + 1}` : ''
-  return p.form.name.trim() || (lang === 'th' ? (n ? `คนที่ ${n}` : 'ไม่มีชื่อ') : `Person${n}`)
+  return p.form.name.trim() || (lang === 'th' ? (n ? `คนที่${n}` : 'ไม่มีชื่อ') : `Person${n}`)
 }
 
 /**

@@ -2074,3 +2074,65 @@ Research: `docs/world-2026/arts/egypt/`, `aztec/`, `babylon/` and `eightstars/`,
 | `eight-stars` (today) | `eightStars.ts` | An imagined star, one direction a day. Never "don't travel": the card always gives another way to set off. Days 9 and 10 of the round have no direction but keep their own advice (no digging or planting; no climbing or building). Day 1 is the new moon's own day only if it falls before midday by the device's clock |
 
 `abrahamic.test.ts` reads source titles too: Christian Leitz had to be written "C. Leitz".
+
+## Mahabote, the eleventh art, and the Burmese culture (J59, added 22 December 2026)
+
+Everything of the art is in `src/arts/mahabote/`: `mahabote.ts` (the sums), `words.ts` and `words.th.ts` (every word), `calendarWords.ts` (Burmese dates; the month grid loads it for everyone, so keep the art's words out of it). The Burmese calendar is `src/core/burmese/calendar.ts`; Mahabote, the month grid, the Burmese festivals and the birthday page (`burmeseBirthDays`) all count from it.
+
+- **Each November:** compare Myanmar's new holiday list with `core/burmese/calendar.test.ts`, add a correction in `leapWaso` if it differs, and raise `CONFIRMED_TO` (2027 now). Later dates say they are expected.
+- **Counting.** The year changes at midnight on Burmese New Year's Day (16 to 18 April). Wednesday splits at noon, unlike the Thai one at 18:00. A second house is offered in a fold to people born on the festival's last day, or after midnight and before sunrise. Births from 1900 to 2100.
+- **What a reading may say.** Only what at least two teachers share (`sources.md` 5). Lines only Nyein Aye Lu gives stand under his name in the detail, two for every house. A house's old name shows only in the detail and always with the same note. Never add lines on death, illness, children or poverty, nor the Burmese memory words for the pairs (one is also an insult). `pages.test.ts` holds this.
+- **Days.** Good and slow weekdays where two of three sources agree. `STARTS` in `goodDays.ts` lists the matters it speaks to, by their own ids: our choice, and so are the points. Everything else has `noView`. No bans.
+- **Left empty, for want of a rule:** colours, numbers, direction, life periods, months, and every subject but Work.
+
+**New in shared code** (each does nothing for an art that leaves it out):
+- `ArtTopics.voice`: how much a tradition counts (0.5 here). `'mood'` only halves an art inside its tradition, so it does nothing for one that stands alone. `weightOf` in `core/agree/engine.ts`.
+- `ArtDay.word`: the art's own word in place of the grade's ("Nothing marked", "No rule for this"). Pages print it with `dayWord(a, lang)`; use that, not `GRADE_WORD[a.grade]`, for one art's day.
+- `ArtDay.sharedWith`: the rule behind this day is another art's too. With that art in the choice this one has no view. Used for slow days that are also northern Thai วันเสีย, when the north is chosen and the matter is in `NORTH_COUNTS`.
+- `ArtMatch.noMark` (a sentence and no badge), `uncounted` (shown, not combined) and `sharedWith` (counted once, for the other art). `countedArts(m)` gives the arts that count. Beside Thai, Mahabote never counts in a match.
+- Year ahead: an art with `yearAhead.year` and no `month` is `yearOnly`. Alone, its card comes first and there are no months.
+- The tradition picker offers a later tradition only to people who have its art.
+- `tsconfig.node.json` has `jsx`, so scripts can import the registry.
+
+**A new culture, step by step (point 11 of the list under Sukuyō, for J60):** `CultureId` and `TraditionId`; `TRADITIONS`, last; `tradition` and `traditionNative` in `core/agree/words*.ts`; a group and a family of its own in `systems/groups.ts` and `groups.th.ts`; `GROUP_THEME`; `native` in `ORIGINS`; `cultureTells`; `DATE_CULTURES` and `MAKERS` in `calendar/month/dates.ts` with `smallDate`; both combine articles. New cultures go last in `ORDER.culture` and `GROUPS`, which must keep the same order. An art in `ORDER.yearAhead` needs a line in `art` in `yearahead/words*.ts`.
+
+**What it does to combined answers.** `node scripts/new-art-effect.ts <art>` (three people, every day of 2027, about four minutes). Share of days whose headline changes when Mahabote is added:
+
+| Chosen before | Any matter | Wedding | Moving | Business | Travel | New job |
+|---|---|---|---|---|---|---|
+| First nine | 14% | 5% | 6% | 8% | 13% | 10% |
+| Thai and Bazi | 14% | 5% | 9% | 8% | 15% | 15% |
+| Thai | 26% | 26% | 27% | 31% | 26% | 27% |
+| Western and numerology | 36% | 33% | 36% | 36% | 38% | 36% |
+
+Split days for any matter go from 17% to 24% with the first nine. The research set one day in four as the point to look at the split rule, so run the script again after Tibetan. A day almost never jumps between good and needs care (0.7% at most).
+
+**Changes to earlier HANDOVER text:** "There are five traditions" is now five for the first nine and one for each later culture. The Burmese part of `festivals/calendars.ts` moved to `core/burmese`.
+
+**What changed in shared files after commit fd96730** (for J60 and J61; not for HANDOVER):
+- `src/pages/yearahead/YearAheadPage.tsx`: `artYears` is one constant, drawn before `YearCard` when every shown art is `yearOnly`, else after it as before.
+- `src/calendar/month/words.th.ts`: `buMoon.new` is shorter.
+- `tsconfig.node.json`: `jsx`.
+- Tests: `gooddays.test.ts` (counts of 11), `purposes.test.ts`, `yearahead/everyArt.test.ts` (`MONTHLY`), `readings/render.test.tsx` (imports `everyArt.ts`), `oneAnswer.test.tsx`.
+- Inside the art: `matchNames.ts`, `reading.ts`, `pages.test.ts`.
+
+## Tibetan elements, the twelfth art, and the Mongolian seat (J60, added 22 December 2026)
+
+The art is in `src/arts/tibetan/`: `tibetan.ts` (every sum and table), `words.ts` and `words.th.ts` (every word), `calendarWords.ts` (Tibetan dates; the month grid loads it for everyone, so keep the art's words out of it). The calendar is `src/core/tibetan/calendar.ts`; the art, the month grid, the Mongolian card and the festivals (Losar, Saga Dawa, Tsagaan Sar) all count from it. J101's own copy of the formulas in `sections/festivals/calendars.ts` is gone: the two gave the same dates for every year from 1900 to 2099.
+
+- **Counting.** The year turns at Losar (Phugpa calendar) for everything, a day begins at 05:00 where the person was born, and births and dates are read from 1900 to 2049. There is no setting for it (J56: nothing for the reader to choose). A birth that another count would put in another year gets one note, from `otherCount` in `reading.ts`: Tsurphu calendar, the astrologers' 11th month, or New Year's Day with no birth time.
+- **What a year may say** (`docs/world-2026/arts/tibetan/culture.md` parts 3 to 6; `pages.test.ts` holds it). The five parts always stand in one order, with no count, total or score. Vitality is never "life" (never พลังชีวิต), and the body is only rest. Drive or rest is never the only thing to go gently with. A year with nothing white (Fire Monkey, born 1956 and 2016, in 2026) gets the short form and no careful card on top. A careful year is told for the present year and the next, never as a list and never in Export. Pebbles stand only in the table under the reading, always with their key.
+- **Harsh names.** The third weekday, the "quiet" pair, the poor pair "burned" and the four other directions have harsh Tibetan names. Never show or translate them.
+- **Days.** The day's pair of elements (weekday and Moon place) is the same for everyone; the birth animal adds a best, a good and a light weekday; moving, trips and weddings also read a handbook's lists. `READS` in `goodDays.ts` lists the matters it speaks to by their own ids; everything else is `noView` (health, study, children, funerals, parting, gambling). The points are ours. No bans. A wedding is never "avoid": at worst the day is Mixed with the word "Less favoured". About half of all days are less favoured or quiet, as in Henning's lists.
+- **The Moon's place** is a calendar value. Never take it from `src/astro` or the Indian art.
+- **Combined answers.** Only the day rules vote, with a voice of its own (`tibetan`). The yearly results, the directions and the match never do (`uncounted`).
+- **Directions** (`SeatCard.tsx`) and the Mongolian card share `core/tibetan/seat.ts` and `shared/seat/` (the two buttons, man's count and woman's count). They open on the count from the birth details, always say which, and the choice isn't saved.
+- **The Mongolian card** is `sections/small/mongolianSeat.ts` and `pages/small/MongolianSeat.tsx`, a small art. It turns at Tsagaan Sar whatever the Tibetan art says. The walking direction is left out (one published case), and so are the Mongolian day animals (they need a Mongolian reader).
+
+**New in shared code** (each does nothing where it is left out):
+- `ArtMatch.tieLine`: an art's own sentence in place of "names the kind of tie you have". When no art of a match is counted (Mahabote beside Tibetan), the page and the copied text give each art's line, with no "0 of 0 arts".
+- `SmallArt.beside`: cultures whose Year ahead or Readings show a small art too. `withCultures` in `regions.ts` would have brought Mongolia's festivals and charms along as well.
+
+**What it does to combined answers** (`node scripts/new-art-effect.ts tibetan`, 2027, three people; changed headlines, and split days before and after): with the first nine arts, any matter 27% (17% to 24%), wedding 5% (17% to 19%), move 17% (16% to 22%). With Thai alone, any matter 39% (0% to 10%), wedding 21%. With Western and numerology, 43%, and 6% to 8% of days go from good to care or back for any matter, a move or business. Only people who add the art see this. Split grows about as much as `app-fit.md` part 3 foresaw for one more voice, so the cut-offs were left alone; look at them again after J61.
+
+**Left empty, for want of a rule:** love, family, colours, numbers, life periods, hours, months. Dropped as the historian asked: the birth-number lines on nature, personal Moon places, the three kinds of animal, points for pebbles, "reputation".

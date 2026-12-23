@@ -27,19 +27,24 @@ export function artWeight(art: ArtId, person: GdPerson | null): { weight: number
 
 /** One art's verdict as a topic score. */
 export function scoreOf(a: ArtDay, person: GdPerson | null): ArtScore {
-  if (a.noView) return { art: a.art, tradition: ART_BASE[a.art].tradition, score: null, ...artWeight(a.art, person) }
+  const { voice } = ARTS[a.art].topics ?? {}
+  const same = { art: a.art, tradition: ART_BASE[a.art].tradition, ...artWeight(a.art, person), ...(voice ? { voice } : {}) }
+  if (a.noView) return { ...same, score: null }
   const banned = isBanned(a)
   const score = banned ? -2 : GRADE_SCORE[a.grade]
   const why = score > 0 ? a.reasons[0] : score < 0 ? (a.bans?.[0] ?? a.warnings[0]) : undefined
   return {
-    art: a.art,
-    tradition: ART_BASE[a.art].tradition,
+    ...same,
     score,
-    ...artWeight(a.art, person),
+    ...(a.word ? { word: a.word } : {}),
     ...(banned ? { firm: a.bans?.length ? a.bans : a.warnings.slice(0, 1) } : {}),
     ...(why ? { why } : {}),
   }
 }
+
+/** The arts' scores for one matter. A rule two of them share counts once, for the art that had it first (ArtDay.sharedWith). */
+const scoresOf = (arts: readonly ArtDay[], person: GdPerson | null): ArtScore[] =>
+  arts.map((a) => scoreOf(a.sharedWith && arts.some((x) => x.art === a.sharedWith) ? { ...a, noView: true } : a, person))
 
 /** What the combine needs beyond the day: the user's own tradition. */
 export interface AgreeOptions {
@@ -86,14 +91,14 @@ export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
  * for the purpose read (`base`); an art that cannot read the day (Zi Wei with no birth time) has no view.
  */
 export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], base: readonly ArtDay[], opts: AgreeOptions = {}): RowResult {
-  const scores: ArtScore[] = []
+  const read: ArtDay[] = []
   for (const id of arts) {
     const map = ARTS[id].topics?.day
     if (!map) continue
     const a = map === 'mood' ? base.find((x) => x.art === id) : run(id, ctx, purposeById(map[topic]) ?? ctx.purpose)
-    if (a) scores.push(scoreOf(a, ctx.person))
+    if (a) read.push(a)
   }
-  return combineRow(scores, { own: opts.own, solo: arts.length === 1 })
+  return combineRow(scoresOf(read, ctx.person), { own: opts.own, solo: arts.length === 1 })
 }
 
 /**
@@ -117,7 +122,7 @@ export function* readInSteps(ctx: DayCtx, arts: readonly ArtId[], topics = !hasP
 /** The purpose's row: every art's verdict for the purpose, the traditions known for it counting double. */
 export function purposeRow(arts: readonly ArtDay[], purpose: Purpose, person: GdPerson | null, opts: AgreeOptions = {}): RowResult {
   return combineRow(
-    arts.map((a) => scoreOf(a, person)),
+    scoresOf(arts, person),
     { own: opts.own, boost: purposeBoost(purpose), solo: arts.length === 1 },
   )
 }
@@ -136,7 +141,7 @@ export function dayAgree(ctx: DayCtx, arts: readonly ArtDay[], opts: AgreeOption
     // The headline result is every art's general reading of the day ("Any important matter"); the
     // sentence comes from the topics. Averaging seven topics squeezes every day towards the middle,
     // so the topics alone would almost never give Good. A mostly split day stays Split.
-    const general = combineRow(arts.map((a) => scoreOf(a, ctx.person)), { own: opts.own, solo: arts.length === 1 })
+    const general = combineRow(scoresOf(arts, ctx.person), { own: opts.own, solo: arts.length === 1 })
     const head = o.result.raw === 'split' ? o.result : general
     return { purpose: null, purposeRow: null, purposeTopics: [], topics, overall: { ...o, result: head }, head }
   }

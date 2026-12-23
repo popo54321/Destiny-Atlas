@@ -20,6 +20,8 @@ export interface LensWords {
   /** Over the chosen cultures, each with a button that takes it off. */
   yourChoice: string
   takeOff: (name: string) => string
+  /** With many chosen: the quick way back to one. */
+  keepOnly: (name: string) => string
   /** Beside a region: how many of its cultures are chosen. */
   onOf: (on: number, total: number) => string
   /** The row that picks a whole region. */

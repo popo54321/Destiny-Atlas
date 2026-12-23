@@ -6,14 +6,14 @@ import { OLD_FAMILIES, ORIGINS, ORIGIN_NAMES, REGIONS, originRank, originsIn, re
 const IDS = Object.keys(ORIGINS) as OriginId[]
 
 describe('peoples and regions', () => {
-  it('names the six cultures as the rest of the app does', () => {
+  it('names the cultures with an art as the rest of the app does', () => {
     for (const g of GROUPS) expect(ORIGINS[g.id]).toMatchObject({ name: { en: g.name, th: GROUPS_TH[g.id].name }, native: g.native })
   })
   it('finds every people under one region, and leaves an empty region out', () => {
     const shown = regionsWith(IDS)
     expect(shown.flatMap((r) => r.origins).sort()).toEqual([...IDS].sort())
     expect(shown.map((r) => r.region.id)).toEqual(['east', 'southseasia', 'highasia', 'mideastafrica', 'west', 'americaspacific'])
-    expect(regionsWith(GROUPS.map((g) => g.id)).map((r) => r.region.id)).toEqual(['east', 'southseasia', 'west'])
+    expect(regionsWith(GROUPS.map((g) => g.id)).map((r) => r.region.id)).toEqual(['east', 'southseasia', 'highasia', 'west'])
     expect(new Set(REGIONS.map((r) => r.id)).size).toBe(6)
   })
   it('lists the peoples of a page once each, the first six before any other', () => {

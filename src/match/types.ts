@@ -67,6 +67,14 @@ export interface ArtMatch {
    * score, with the art's own headline above it. Its score is only for combining the arts.
    */
   tie?: string
+  /** For an art with a `tie` that names no tie: its own sentence in place of "names the kind of tie you have" (the Tibetan art). */
+  tieLine?: string
+  /** The art gives a sentence and no mark at all: no "Good match" or "Needs care" is shown for it (Mahabote). It has a `tie` too. */
+  noMark?: true
+  /** The art has no answer for this pair, or the answer is counted elsewhere: shown, and left out when the arts are combined. */
+  uncounted?: true
+  /** The rules behind the answer are another art's too: with that art in the choice this one isn't counted, and `why` says so. */
+  sharedWith?: { art: ArtId; why: string }
   /** Thai, for a couple only: what the old books say of the two birth years (ROADMAP J66). Words only: it is not a point, so no score, topic or advice ever sees it. */
   years?: { pair: string; line: string; others: string[]; chinese: 'clash' | 'harmony' | null }
   /** What the year, or the years ahead, hold for the two of them (Nine Star Ki, ROADMAP J91; Bazi, J83). Words only, like `years`: nothing here moves the score. */

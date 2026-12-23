@@ -6,6 +6,7 @@ import { ALL_KEYS, KEYS, createStore, read, readJson, remove, write, writeJson }
 const TODAY = [
   'bazi-calendar-settings',
   'bazi.birthWeekday.v1',
+  'bazi.burmeseCalendar',
   'bazi.calendarArt',
   'bazi.calendarExport.v1',
   'bazi.calendarView.v1',
@@ -44,6 +45,7 @@ const TODAY = [
   'bazi.system.v1',
   'bazi.thaiCalendar',
   'bazi.thaiRegion.v1',
+  'bazi.tibetanCalendar',
   'bazi.today.v1',
   'bazi.tradition.v1',
   'bazi.vedicCalendar',

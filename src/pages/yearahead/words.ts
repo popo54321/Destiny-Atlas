@@ -21,6 +21,7 @@ const EN: YearaheadPageWords = {
     needsTime: (art) => `${art} needs your birth time to read the year. If you can find it, add it to your birth details. In Thailand it is on the birth certificate.`,
     other: (art) => `${art} has nothing to mark for these twelve months.`,
   },
+  wholeYear: 'Reads the year as a whole, so it has no marks on single months.',
   toReading: 'Open your reading',
   starting: 'Starting',
   artsToShow: 'Arts to show',

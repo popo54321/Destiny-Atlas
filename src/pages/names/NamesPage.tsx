@@ -2,9 +2,11 @@
 // house numbers and bank accounts read the common Thai ways, with the bad-luck digit of the birth
 // day. Everything is worked out in the browser (check.ts). Checking and finding names was taken out
 // on 22 December 2026 (Po: names are too subjective and personal).
+import { personLabel } from '../../people/people.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { useEffect, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
+import { useLang } from '../../i18n/lang.ts'
 import { ThaiWay } from '../../shared/lens/LensNote.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { usePerson } from '../../people/usePerson.ts'
@@ -29,6 +31,7 @@ const PURPOSE: Partial<Record<PartId, string>> = { phone: 'newphone', plate: 'ne
 export default function NamesPage({ go }: TabProps) {
   usePageArt(null)
   const w = useWords(NAMES_WORDS)
+  const [lang] = useLang()
   const n = useWords(NUMBER_WORDS)
   const who = usePerson()
   const personDay = (who?.views.thaiPlanet ?? null) as DayPlanet | null
@@ -60,12 +63,12 @@ export default function NamesPage({ go }: TabProps) {
         ))}
       </div>
       {/* The birth day sits behind Adjust (ROADMAP J20); it starts on the person chosen in the header. */}
-      <AdjustRow className="shelf-adjust" title={w.birthDay} summary={birth ? `${w.bornOn(day)}${choice === 'person' && who ? ` · ${who.name}` : ''}` : w.pickDay}>
+      <AdjustRow className="shelf-adjust" title={w.birthDay} summary={birth ? `${w.bornOn(day)}${choice === 'person' && who ? ` · ${personLabel(who.person, who.index, lang)}` : ''}` : w.pickDay}>
         <label className="names-field">
           <span className="small muted">{w.birthDay}</span>
           <select value={choice ?? ''} onChange={(e) => setPick(e.target.value === 'person' ? 'person' : e.target.value === '' ? null : (Number(e.target.value) as DayPlanet))}>
             {!personDay && <option value="">…</option>}
-            {who && personDay && <option value="person">{w.fromPerson(who.name, n.day[personDay])}</option>}
+            {who && personDay && <option value="person">{w.fromPerson(personLabel(who.person, who.index, lang), n.day[personDay])}</option>}
             {BIRTH_DAYS.map((d) => (
               <option key={d} value={d}>
                 {n.day[d]}

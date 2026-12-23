@@ -1,0 +1,18 @@
+/* Pebbles are white with an outline or dark, in every theme: a white one must never turn dark. */
+.tb-pebble { display: inline-block; width: 13px; height: 13px; margin: 0 2px; border: 1.5px solid #2b2f33; border-radius: 50%; background: #fff; vertical-align: -1px; }
+.tb-pebble.black { background: #2b2f33; }
+.tb-table { width: 100%; border-collapse: collapse; }
+.tb-table th, .tb-table td { padding: 8px 4px; border-bottom: 1px dashed var(--border); text-align: left; vertical-align: middle; font-weight: normal; }
+.tb-table thead th { color: var(--muted); font-size: 0.85rem; }
+.tb-table td:last-child { white-space: nowrap; }
+.tb-el { display: inline-block; padding: 1px 7px; border: 1px solid transparent; font-size: 0.9rem; white-space: nowrap; }
+.tb-wood { color: #1f5c34; background: #dcebdc; } .tb-fire { color: #8e2a1e; background: #f7dcd6; } .tb-earth { color: #6b4d00; background: #f6e8bd; }
+.tb-iron { color: #3b4148; background: #fff; border-color: #3b4148; } .tb-water { color: #1d4a78; background: #d8e6f3; }
+.tb-table + h4 { margin-top: 1rem; }
+.tb-key { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.tb-key li { display: grid; grid-template-columns: 58px 1fr; gap: 8px; padding: 6px 0; }
+.tb-dirs { margin: 0; }
+.tb-dirs div { padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.tb-dirs dt { font-weight: 600; } .tb-dirs dd { margin: 0; }
+.tb-cal .day.tb-good { border-left: 3px solid var(--wood); }
+.tb-cal .day.tb-quiet { border-left: 3px solid var(--border); }

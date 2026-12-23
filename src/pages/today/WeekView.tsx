@@ -3,7 +3,7 @@
 // date (dayAnswer.ts, daily.ts). The days are read one after another, a little at a time.
 import { useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
-import { hm, wakingSlots } from '../../calendar/gooddays/types.ts'
+import { dayWord, hm, wakingSlots } from '../../calendar/gooddays/types.ts'
 import { AGREE_WORDS, type TraditionId } from '../../core/agree/index.ts'
 import { addDays, isoOf } from '../../core/time/index.ts'
 import { GRADE_WORD } from '../../core/tone/index.ts'
@@ -90,7 +90,7 @@ function WeekRow({ whole, iso, date, index, own, ask, onOpen }: { whole: DayAnsw
       <details className="week-day">
         <summary>
           {date}
-          <span className={`week-grade ${grade.toLowerCase()}`}>{ag.head.solo || !ag.head.verdict ? tr(GRADE_WORD[grade], lang) : pick(AGREE_WORDS, lang).verdict[ag.head.verdict]}</span>
+          <span className={`week-grade ${grade.toLowerCase()}`}>{ag.head.solo || !ag.head.verdict ? answer.arts.length === 1 ? dayWord(answer.arts[0], lang) : tr(GRADE_WORD[grade], lang) : pick(AGREE_WORDS, lang).verdict[ag.head.verdict]}</span>
           <span className="week-bits">
             {colours.length > 0 && (
               <span>

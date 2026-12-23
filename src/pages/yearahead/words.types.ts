@@ -19,6 +19,8 @@ export interface YearaheadPageWords {
   /** Chosen arts with no months: the card's title, and the true reason for each. */
   notHereYet: string
   why: Record<'needsTime' | 'other', (art: string) => string>
+  /** For an art that names the year and has nothing on single months. */
+  wholeYear: string
   toReading: string
   starting: string
   artsToShow: string

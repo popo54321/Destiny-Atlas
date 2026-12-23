@@ -11,6 +11,8 @@ import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import TodayPage from '../../pages/today/TodayPage.tsx'
 import LensSwitch, { LensWelcome } from './LensSwitch.tsx'
+import { _resetFollowed, getFollowed } from './customs.ts'
+import { LensChoices } from './LensPanel.tsx'
 import { _resetLensCache, getLensState } from './lens.ts'
 
 let root: Root | null = null
@@ -24,6 +26,7 @@ afterEach(() => {
   box?.remove()
   localStorage.clear()
   _resetLensCache()
+  _resetFollowed()
 })
 
 function show(ui: React.ReactNode, lens?: object) {
@@ -84,7 +87,7 @@ describe('the header button', () => {
     act(() => pill.click())
     expect(box.querySelector('[role="dialog"]')).not.toBeNull()
     expect(box.querySelectorAll('.lens-region ul')).toHaveLength(0)
-    expect([...box.querySelectorAll('.lens-region-head b')].map((b) => b.textContent)).toEqual(['East Asia', 'South and South-East Asia', 'The West'])
+    expect([...box.querySelectorAll('.lens-region-head b')].map((b) => b.textContent)).toEqual(['East Asia', 'South and South-East Asia', 'Tibet, Mongolia and Central Asia', 'The West'])
     act(() => button('East Asia').click())
     act(() => row('Korean').click())
     expect(getLensState()).toEqual({ lens: 'culture:korean', combine: false, chosen: true })
@@ -115,7 +118,7 @@ describe('the header button', () => {
   it('opens on what is chosen, and a culture’s arts are behind its arrow', () => {
     show(<LensSwitch />, { lens: 'mix:thai+art.numerology', combine: false, chosen: true })
     act(() => box.querySelector<HTMLButtonElement>('.lens-pill')!.click())
-    expect([...box.querySelectorAll('.lens-region-head')].map((b) => b.getAttribute('aria-expanded'))).toEqual(['false', 'true', 'true'])
+    expect([...box.querySelectorAll('.lens-region-head')].map((b) => b.getAttribute('aria-expanded'))).toEqual(['false', 'true', 'false', 'true'])
     // One art of two: the culture is half ticked and its arts are open.
     expect(row('Western').getAttribute('aria-pressed')).toBe('mixed')
     expect(row('Numerology').getAttribute('aria-pressed')).toBe('true')
@@ -125,6 +128,41 @@ describe('the header button', () => {
     expect(getLensState().lens).toBe('mix:thai+western')
     act(() => row('Numerology').click())
     expect(getLensState().lens).toBe('mix:thai+art.numerology')
+  })
+  it('unticks every people followed for its customs at once, and can undo it (Po, 23 December 2026)', async () => {
+    localStorage.setItem('bazi.customs.v1', JSON.stringify(['japanese', 'korean', 'indian']))
+    _resetFollowed()
+    show(<LensChoices lang="en" />, { lens: 'culture:thai', combine: false, chosen: true })
+    await act(async () => {
+      const fold = box.querySelector<HTMLDetailsElement>('.lens-customs-fold')!
+      fold.open = true
+      fold.dispatchEvent(new Event('toggle'))
+    })
+    const bar = () => box.querySelector('.lens-clear')
+    expect(bar()!.textContent).toBe('3 tickedUntick all')
+    act(() => button('Untick all').click())
+    expect(getFollowed()).toEqual([])
+    expect(JSON.parse(localStorage.getItem('bazi.customs.v1')!)).toEqual([])
+    expect(row('Japanese').getAttribute('aria-pressed')).toBe('false')
+    // The fortune choice is not touched.
+    expect(getLensState().lens).toBe('culture:thai')
+    act(() => button('Undo').click())
+    expect(getFollowed()).toEqual(['japanese', 'korean', 'indian'])
+    // Ticking something after clearing starts a new list.
+    act(() => button('Untick all').click())
+    act(() => row('Korean').click())
+    expect(bar()!.textContent).toBe('1 tickedUntick all')
+  })
+  it('goes from many traditions back to one with a tap', () => {
+    show(<LensChoices lang="en" />, { lens: 'mix:chinese+thai+western', combine: false, chosen: true })
+    act(() => button('Keep only Chinese').click())
+    expect(getLensState().lens).toBe('culture:chinese')
+    expect(box.querySelector('.lens-mine')).toBeNull()
+    act(() => root!.unmount())
+    root = null
+    show(<LensChoices lang="th" />, { lens: 'mix:chinese+thai+western', combine: false, chosen: true })
+    act(() => button('เหลือแค่ไทย').click())
+    expect(getLensState().lens).toBe('culture:thai')
   })
   it('asks once on first launch, in English', () => {
     show(<><LensSwitch /><LensWelcome /></>)

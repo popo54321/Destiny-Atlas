@@ -17,4 +17,6 @@ export type LateArt = Exclude<ArtId, FirstArt>
 
 export const LATE_ARTS: Record<LateArt, () => Promise<ArtModule>> = {
   sukuyo: () => import('./sukuyo/index.ts').then((m) => m.sukuyo),
+  mahabote: () => import('./mahabote/index.ts').then((m) => m.mahabote),
+  tibetan: () => import('./tibetan/index.ts').then((m) => m.tibetan),
 }

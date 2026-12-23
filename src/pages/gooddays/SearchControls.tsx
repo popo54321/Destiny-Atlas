@@ -1,3 +1,4 @@
+import { personLabel } from '../../people/people.ts'
 import type { ReactNode } from 'react'
 import type { Place } from '../../chart/engine/places.ts'
 import type { Place as TimesPlace } from '../../core/time/index.ts'
@@ -135,7 +136,7 @@ export default function SearchControls(p: Props) {
       </label>
       <label className="check">
         <input type="checkbox" checked={useChart} disabled={!who} onChange={(e) => setUseChart(e.target.checked)} /> {w.useMyChart}
-        {who ? w.born(who.name, who.birth) : ''}
+        {who ? w.born(personLabel(who.person, who.index, lang), who.birth) : ''}
       </label>
       {second}
     </div>

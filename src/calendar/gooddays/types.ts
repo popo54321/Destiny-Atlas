@@ -1,12 +1,12 @@
 // Shared types for the Good days finder across every art.
-import { getLang, type Lang, type Tr } from '../../i18n/lang.ts'
+import { getLang, tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import type { Purpose } from '../purposes.ts'
 import type { Almanac } from '../../core/almanac/almanac.ts'
 import type { GdPerson } from './person.ts'
 import { WAKING, pad2, type Place, type YMD } from '../../core/time/index.ts'
 import { ART_BASE, ORDER } from '../../arts/base.ts'
 import type { ArtId } from '../../arts/ids.ts'
-import type { Grade, SlotRating } from '../../core/tone/index.ts'
+import { GRADE_WORD, type Grade, type SlotRating } from '../../core/tone/index.ts'
 
 export type { Place, YMD } from '../../core/time/index.ts'
 
@@ -34,7 +34,7 @@ export interface TimeSlot {
  */
 export interface DayNote {
   /** 'cremation' belongs to the Good days page alone: Today and calendar files leave it out (ROADMAP J57). */
-  kind: 'setout' | 'isan' | 'north' | 'cremation' | 'weekday' | 'ryohan'
+  kind: 'setout' | 'isan' | 'north' | 'cremation' | 'weekday' | 'ryohan' | 'burmese' | 'tibetan'
   /** The line itself, the same for everyone. */
   text: string
   /** One more sentence that depends on the person. */
@@ -76,6 +76,10 @@ export interface ArtDay {
   almanac?: Almanac
   /** The art has no rule for this matter: the day is shown as Mixed with a line that says so, and is left out when the arts are combined. */
   noView?: true
+  /** The art's own word for the day in place of the grade's ("Nothing marked"), where "Mixed" would say more than the art does. */
+  word?: Tr
+  /** The rule behind this day is another art's too: with that art in the choice this one has no view, so the rule counts once. */
+  sharedWith?: ArtId
 }
 
 export interface DayCtx {
@@ -107,6 +111,9 @@ export const artNameIn = (a: ArtId, lang: Lang = getLang()): string => (lang ===
 
 /** The arts that choose days, in the page's order. */
 export const ART_ORDER: ArtId[] = [...ORDER.goodDays]
+
+/** The word for an art's day: its own where it has one, else the grade's. */
+export const dayWord = (a: Pick<ArtDay, 'grade' | 'word'>, lang: Lang = getLang()): string => tr(a.word ?? GRADE_WORD[a.grade], lang)
 
 export const GRADE_POINTS: Record<Grade, number> = { Excellent: 3, Good: 2, Fair: 1, Avoid: -2 }
 

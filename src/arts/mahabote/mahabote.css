@@ -1,0 +1,13 @@
+/* The seven houses: Adipati above, then two rows of three. Your own box is thanaka yellow. */
+.mb-chart { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; max-width: 420px; margin: 0.6rem auto; grid-template-areas: '. a .' 't k y' 'm b p'; }
+.mb-adipati { grid-area: a; } .mb-ahtun { grid-area: t; } .mb-thike { grid-area: k; } .mb-yaza { grid-area: y; }
+.mb-marana { grid-area: m; } .mb-binga { grid-area: b; } .mb-puti { grid-area: p; }
+.mb-box { min-height: 76px; padding: 6px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--text); font: inherit; font-size: 14px; line-height: 1.25; text-align: center; overflow-wrap: anywhere; }
+.mb-box.mine { background: #f6e3a1; border: 3px solid var(--accent); padding: 4px 0; }
+.mb-box[aria-pressed='true'] { outline: 2px solid var(--accent); outline-offset: 1px; }
+.mb-you { margin-left: 4px; padding: 0 5px; border-radius: 6px; background: var(--accent); color: #fffdf2; font-size: 12px; }
+.mb-open { text-align: center; margin: 0.4rem 0 0; }
+.mb-open b, .mb-open span { display: block; }
+@media (max-width: 345px) { .mb-box { font-size: 12px; } }
+.mb-cal .day.mb-good { border-left: 3px solid var(--wood); }
+.mb-cal .day.mb-slow { border-left: 3px solid var(--fire); }

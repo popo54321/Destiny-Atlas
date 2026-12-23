@@ -39,6 +39,10 @@ export function onSide(verdict: Verdict, score: number): boolean {
 /** A firm don't keeps a result at Mixed or below: Very good, Good and Split become Mixed. */
 export const capped = (v: Verdict): Verdict => (VERDICT_RANK[v] > VERDICT_RANK.mixed ? 'mixed' : v)
 
+/** How much a tradition counts beside the others: double for the purpose and for the user's own, less for one with a small voice. */
+const weightOf = (t: TraditionId, arts: readonly ArtScore[], opts: CombineOptions) =>
+  (opts.boost?.includes(t) ? WEIGHT.purpose : 1) * (opts.own === t ? WEIGHT.own : 1) * Math.max(...arts.map((a) => a.voice ?? 1))
+
 /** The traditions' views of one topic: each the weighted average of its arts with a view, in TRADITIONS order. */
 export function traditionViews(arts: ArtScore[], opts: CombineOptions = {}): TraditionView[] {
   const out: TraditionView[] = []
@@ -47,7 +51,7 @@ export function traditionViews(arts: ArtScore[], opts: CombineOptions = {}): Tra
     if (!mine.length) continue
     const w = mine.reduce((s, a) => s + a.weight, 0)
     const score = clamp(mine.reduce((s, a) => s + a.weight * (a.score as number), 0) / w)
-    const weight = (opts.boost?.includes(t) ? WEIGHT.purpose : 1) * (opts.own === t ? WEIGHT.own : 1)
+    const weight = weightOf(t, mine, opts)
     const neutral = mine.every((a) => a.score === 0)
     out.push({ tradition: t, score: round2(score), weight, arts: mine, ...(neutral ? { neutral } : {}) })
   }
@@ -147,7 +151,7 @@ export function overall<K extends string>(rows: Partial<Record<K, RowResult>>, k
   for (const t of TRADITIONS) {
     const own = seen.map((k) => rows[k]!.traditions.find((v) => v.tradition === t)).filter((v): v is TraditionView => !!v)
     if (!own.length) continue
-    const weight = (opts.boost?.includes(t) ? WEIGHT.purpose : 1) * (opts.own === t ? WEIGHT.own : 1)
+    const weight = weightOf(t, own.flatMap((v) => v.arts), opts)
     const neutral = own.every((v) => v.neutral)
     views.push({ tradition: t, score: round2(own.reduce((s, v) => s + v.score, 0) / own.length), weight, arts: own.flatMap((v) => v.arts), ...(neutral ? { neutral } : {}) })
   }
