@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// An art that loads on its own (J97, HANDOVER "Arts that load on their own"), with a pretend tenth
+// An art that loads on its own (J97, HANDOVER "How to add an art"), with a pretend tenth
 // art: its files are fetched only for someone who chose it, the page waits with the loading cow and
 // is never drawn half-empty, a file that can't be fetched leaves the other arts working, and the
 // export and the reminders fetch it in their worker.

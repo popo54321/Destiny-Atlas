@@ -3,7 +3,7 @@
 // families keep clear of for a wedding (歲破, 四離, 四絕, 三娘煞, and since J82 往亡, 歸忌 and the day's
 // mansion), which are warnings and not bans.
 // Sources: 欽定協紀辨方書 卷10 for 月破 and 四離/四絕, 卷6 for how 四離/四絕 are counted; HANDOVER
-// "Good days you can rely on" lists the rest. J82 (docs/world-2026/core/bazi.md, job 5): 往亡 and 歸忌
+// "Sources and checks" lists the rest. J82 (docs/world-2026/core/bazi.md, job 5): 往亡 and 歸忌
 // from 協紀辨方書 卷6, the mansions' marriage lines from 玉匣記 (both on zh.wikisource.org).
 // Left out on purpose: 楊公忌, in which 協紀辨方書 卷36 finds no reason. 大利月 is told as family custom
 // on the Good days page (brideMonths.ts) and counts for nothing.

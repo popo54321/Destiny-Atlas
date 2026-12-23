@@ -1,4 +1,4 @@
-// The messages between the Export page and its workers (HANDOVER "Export 匯出 for Claude",
+// The messages between the Export page and its workers (HANDOVER "The big export",
 // "Faster long exports (J10)"). Each worker lives for one export and is closed after it.
 //
 // Page to worker:

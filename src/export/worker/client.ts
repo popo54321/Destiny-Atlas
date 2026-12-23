@@ -1,4 +1,4 @@
-// The page's side of the export (HANDOVER "Faster long exports (J10)"). The steps from
+// The page's side of the export (HANDOVER "The big export"). The steps from
 // exportTasks are shared out between a few workers, so a long export is made faster and the
 // page never stops; the text comes back step by step and is put together in the same order as
 // buildExport, so the document is the same to the byte. If no worker can start, the steps run

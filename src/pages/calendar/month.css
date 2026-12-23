@@ -52,7 +52,7 @@
 .mg-legend { margin: 0.4rem 0 0.8rem; }
 .mg-link { padding: 0.35rem 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
 /* Bigger screens get roomier days; phones (and phones asking for the desktop site, through
-   html.phone-fix, HANDOVER "Back to the top") the compact ones above. */
+   html.phone-fix, HANDOVER "The web app") the compact ones above. */
 .mg-grid { gap: 5px; }
 .mg-day, .mg-blank { min-height: 5rem; }
 .mg-day { padding: 0.4rem 0.3rem; }

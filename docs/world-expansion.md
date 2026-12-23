@@ -1,5 +1,7 @@
 # World expansion: arts from the rest of the world
 
+> **Done, kept as a record.** The research and the building were finished on 22 December 2026 (jobs J50 to J109). Po's words and decisions below still hold.
+
 Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. The research was done the same day; nothing has been built yet.
 
 **To carry on, say this in a new Claude Code chat with this repository attached:** "Read ROADMAP.md, HANDOVER.md and docs/world-expansion.md, then carry on with the world expansion from the first stage that isn't done."
