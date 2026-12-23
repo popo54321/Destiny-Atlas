@@ -1,5 +1,4 @@
-// The shapes of the words in words.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// The shape of a Good days word set (wordSet.ts), as a type only.
 import type { ThaiGdWords } from '../../arts/thai/goodDaysWords.ts'
 import type { NineStarGdWords } from '../../arts/ninestar/goodDaysWords.ts'
 import type { FlyingStarsGdWords } from '../../arts/flyingstars/goodDaysWords.ts'
@@ -17,20 +16,12 @@ export interface GoodDaysWords {
   semi: (xs: string[]) => string
 
   chinese: BaziGdWords
-
   thai: ThaiGdWords
-
   western: WesternGdWords
-
   japanese: NineStarGdWords
-
   korean: SajuGdWords
-
   numerology: NumerologyGdWords
-
   flyingstars: FlyingStarsGdWords
-
   ziwei: ZiweiGdWords
-
   vedic: VedicGdWords
 }

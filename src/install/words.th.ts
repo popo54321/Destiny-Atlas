@@ -7,7 +7,6 @@ export const TH: InstallWords = {
   installTheApp: 'ติดตั้งแอป',
   itOpensFullScreen: 'เปิดจากหน้าจอหลักได้แบบเต็มจอ และไม่มีเน็ตก็ใช้ได้',
   downloadForAndroid: 'ดาวน์โหลดแอป Android',
-  testVersionForNow: 'ตอนนี้ยังเป็นเวอร์ชันทดลอง ก่อนลงเวอร์ชันจริงให้ลบตัวนี้ออกก่อน',
   appAndUpdates: 'แอปและการอัปเดต',
   youHave: (date, kind) => `ตอนนี้ใช้ Holy Moo เวอร์ชันวันที่ ${date} (${kind})`,
   kindAndroid: 'แอป Android',

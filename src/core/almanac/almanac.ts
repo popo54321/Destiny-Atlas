@@ -4,6 +4,7 @@
 import { Solar } from 'lunar-typescript'
 import type { Branch, Stem } from '../ganzhi/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
+import { isoOf } from '../time/date.ts'
 
 /** English for the almanac's activity words (simplified Chinese, as the library returns them). */
 export const ACTIVITY_EN: Record<string, string> = {
@@ -150,7 +151,7 @@ export function almanacFor(year: number, month: number, day: number): Almanac {
   const hours = times.slice(0, 12).map((t, i) => hour(t, i === 0 ? '00:00–01:00' : HOUR_RANGES[t.getZhi() as Branch]))
   const dir = (s: string) => DIR_EN[s] ?? s
   return {
-    date: `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`,
+    date: isoOf({ year, month, day }),
     yi: l.getDayYi(),
     ji: l.getDayJi(),
     officer: off,

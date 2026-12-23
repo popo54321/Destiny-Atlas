@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { PURPOSES, PURPOSE_GROUPS } from '../../calendar/purposes.ts'
 import { useWords } from '../../core/text/t.ts'
 import { tr, useLang } from '../../i18n/lang.ts'
-import { androidApkUrl } from '../../install/android.ts'
+import { ANDROID_APK_URL } from '../../install/android.ts'
 import { isUnfilled, personLabel, usePeople } from '../../people/people.ts'
 import { reminderEvents, reminderFile } from '../../reminders/calendar.ts'
 import { planInput, reminderPerson } from '../../reminders/input.ts'
@@ -115,7 +115,7 @@ export default function RemindersPage() {
       <p>{w.intro}</p>
       <section className="card">
         <p>{w.way[way]}</p>
-        {way === 'old-app' && <a className="btn" href={androidApkUrl()}>{w.getApp}</a>}
+        {way === 'old-app' && <a className="btn" href={ANDROID_APK_URL}>{w.getApp}</a>}
       </section>
 
       <section className="card" aria-labelledby="rem-choose">

@@ -1,9 +1,9 @@
 import { Solar } from 'lunar-typescript'
-import { BRANCHES, STEMS, type Pillar, type Stem, parsePillar, stemIndex } from '../ganzhi/index.ts'
+import { type Pillar, parsePillar } from '../ganzhi/index.ts'
 import { getSolarTermsSpan, type SolarTermMoment } from './solarTerms.ts'
-import type { ZiHourRule } from '../../shared/settings.ts'
 import { LIBRARY_UTC_OFFSET, type LocalDateTime, addMinutes, daysInMonth, formatDate, shiftOffset } from './time.ts'
 import { pad2 } from '../time/date.ts'
+import { SHORT_DAYS_EN } from '../../i18n/dates.ts'
 
 export const MIN_YEAR = 1583 // first full Gregorian year; earlier dates mix Julian/Gregorian rules
 export const MAX_YEAR = 9999
@@ -13,14 +13,6 @@ export interface CalendarOptions {
   utcOffset?: number
   /** Limit to one month (1–12). */
   month?: number
-}
-
-export interface HourPillar {
-  /** Local clock range, e.g. "01:00–03:00". */
-  range: string
-  pillar: Pillar
-  /** Set on 23:00–24:00 when the day rule counts it as the next day. */
-  nextDay?: boolean
 }
 
 export interface CalendarDay {
@@ -43,30 +35,10 @@ export interface CalendarDay {
   naYin: string
 }
 
-const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-
 function pillarsAt(local: LocalDateTime, utcOffset: number): { month: Pillar; year: Pillar } {
   const bj = shiftOffset(local, utcOffset, LIBRARY_UTC_OFFSET)
   const lunar = Solar.fromYmdHms(bj.year, bj.month, bj.day, bj.hour, bj.minute, bj.second).getLunar()
   return { month: parsePillar(lunar.getMonthInGanZhiExact()), year: parsePillar(lunar.getYearInGanZhiExact()) }
-}
-
-/**
- * Twelve double-hour pillars for a day, using local clock time (no true-solar-time correction).
- * 00:00–01:00 is early Zi using this day's stem; 23:00–24:00 is Zi using the next day's stem
- * cycle. Under the 'next-day' rule (the default, shared with the chart) 23:00–24:00 also takes
- * the next day's day pillar; under 'same-day' it stays on this day ("late Zi").
- */
-export function hourPillars(dayStem: Stem, rule: ZiHourRule = 'next-day'): HourPillar[] {
-  const base = (stemIndex(dayStem) % 5) * 2 // Five Rats rule
-  const out: HourPillar[] = []
-  out.push({ range: '00:00–01:00', pillar: { stem: STEMS[base % 10], branch: '子' } })
-  for (let b = 1; b < 12; b++) {
-    const start = b * 2 - 1
-    out.push({ range: `${pad2(start)}:00–${pad2(start + 2)}:00`, pillar: { stem: STEMS[(base + b) % 10], branch: BRANCHES[b] } })
-  }
-  out.push({ range: '23:00–24:00', pillar: { stem: STEMS[(base + 12) % 10], branch: '子' }, ...(rule === 'next-day' ? { nextDay: true } : {}) })
-  return out
 }
 
 function checkYear(year: number): void {
@@ -99,7 +71,7 @@ export function getCalendar(year: number, opts: CalendarOptions = {}): CalendarD
       const jie = todays.find((t) => t.kind === 'jie')
           const entry: CalendarDay = {
         date,
-        weekday: WEEKDAYS[solar.getWeek()],
+        weekday: SHORT_DAYS_EN[solar.getWeek()],
         day: parsePillar(lunar.getDayInGanZhi()),
         month: start.month,
         year: start.year,

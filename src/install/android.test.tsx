@@ -1,7 +1,7 @@
 import { renderToString } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import AppCard from './AppCard.tsx'
-import { ANDROID_PACKAGE, ANDROID_RELEASES_PAGE, androidApkUrl, LIVE_WEB_APP, showAndroidDownload } from './android.ts'
+import { ANDROID_PACKAGE, ANDROID_RELEASES_PAGE, ANDROID_APK_URL, LIVE_WEB_APP, showAndroidDownload } from './android.ts'
 import capText from '../../capacitor.config.ts?raw'
 import gradleText from '../../android/app/build.gradle?raw'
 import stringsText from '../../android/app/src/main/res/values/strings.xml?raw'
@@ -21,22 +21,12 @@ describe('Download for Android', () => {
     expect(showAndroidDownload({ userAgent: desktop, standalone: false, referrer: '' })).toBe(false)
   })
 
-  it('is never the main button in the test version, because the Android app opens the live site', () => {
-    expect(showAndroidDownload({ userAgent: android, standalone: false, referrer: '', channel: 'live' })).toBe(true)
-    expect(showAndroidDownload({ userAgent: android, standalone: false, referrer: '', channel: 'next' })).toBe(false)
-  })
-
-  it('links to the test build until the real one is released', () => {
-    expect(androidApkUrl(false)).toBe('https://github.com/popo54321/Destiny-Atlas/releases/download/android-test/destiny-atlas-test.apk')
-    expect(androidApkUrl(true)).toBe('https://github.com/popo54321/Destiny-Atlas/releases/latest/download/destiny-atlas.apk')
-  })
-
   it('the App and updates card shows every download on every device, with the steps', () => {
     for (const kind of ['android', 'homeScreen', 'website'] as const) {
       const html = renderToString(<AppCard kind={kind} androidBrowser={false} />)
       expect(html).toContain('App and updates')
       expect(html).toContain('Download for Android')
-      expect(html).toContain(androidApkUrl())
+      expect(html).toContain(ANDROID_APK_URL)
       expect(html).toContain(ANDROID_RELEASES_PAGE)
       expect(html).toContain(LIVE_WEB_APP)
       expect(html).toContain('install unknown apps')

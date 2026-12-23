@@ -77,7 +77,7 @@ const USE: Record<Element, Omit<ElementUse, 'element' | 'name' | 'colours'>> = {
   },
 }
 
-export const elementUse = (element: Element): ElementUse => ({ element, name: ELEMENT_NAME[element], colours: ELEMENT_COLOURS[element], ...USE[element] })
+const elementUse = (element: Element): ElementUse => ({ element, name: ELEMENT_NAME[element], colours: ELEMENT_COLOURS[element], ...USE[element] })
 
 /** What each good Eight Mansions direction is for, in everyday words. */
 const MANSION_USE: Record<'shengQi' | 'tianYi' | 'yanNian' | 'fuWei', Tr> = {
@@ -89,7 +89,7 @@ const MANSION_USE: Record<'shengQi' | 'tianYi' | 'yanNian' | 'fuWei', Tr> = {
 const GOOD = Object.keys(MANSION_USE) as (keyof typeof MANSION_USE & MansionStar)[]
 const MANSION_TERM: Record<keyof typeof MANSION_USE, string> = { shengQi: '生氣', tianYi: '天醫', yanNian: '延年', fuWei: '伏位' }
 
-export interface GoodDirection {
+interface GoodDirection {
   use: Tr
   direction: Tr
   term: string

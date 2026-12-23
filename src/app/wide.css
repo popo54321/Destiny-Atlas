@@ -42,7 +42,6 @@
 .side-brand .moo-face { flex: 0 0 auto; width: 2.6rem; height: auto; filter: drop-shadow(0 2px 0 var(--moo-pink)); }
 .side-brand .brand-name { display: grid; font-family: var(--display); font-weight: 600; font-size: 1.3rem; line-height: 1.15; }
 .side-brand .brand-name small { font-family: var(--sans); font-weight: 400; font-size: 0.8rem; line-height: 1.3; color: var(--muted); }
-.side-brand .test-badge { justify-self: start; padding: 0.1rem 0.5rem; border-radius: 999px; background: #a8281e; color: #fff; font-family: var(--sans); font-size: 0.75rem; font-weight: 600; }
 
 /* The person and "What to see". */
 .side-who { display: grid; gap: 0.5rem; padding-bottom: 0.8rem; border-bottom: 2px dashed var(--moo-pink-mid); }

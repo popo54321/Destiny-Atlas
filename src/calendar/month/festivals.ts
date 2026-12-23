@@ -5,7 +5,7 @@ import type { Festival } from '../../sections/festivals/types.ts'
 import { kindOf, toldFestivals } from '../../sections/festivals/upcoming.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { CultureId } from '../../arts/ids.ts'
-import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
+import { daysInMonth, isoOf, ymdNumber, type YMD } from '../../core/time/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { toldWith, type OriginId } from '../../systems/regions.ts'
 
@@ -20,8 +20,6 @@ export interface DayFestival {
   end?: YMD
 }
 
-const n = (d: YMD) => d.year * 10000 + d.month * 100 + d.day
-
 /**
  * The festivals of the cultures given on each day of a month, by YYYY-MM-DD, in the order of
  * `cultures` (the culture whose dates the grid shows first), with the gods' days after the
@@ -31,19 +29,19 @@ const n = (d: YMD) => d.year * 10000 + d.month * 100 + d.day
  */
 export function monthFestivals(year: number, month: number, cultures: readonly OriginId[], festivals: readonly Festival[] = toldFestivals()): Map<string, DayFestival[]> {
   const out = new Map<string, DayFestival[]>()
-  const first = n({ year, month, day: 1 })
-  const last = n({ year, month, day: daysInMonth(year, month) })
+  const first = ymdNumber({ year, month, day: 1 })
+  const last = ymdNumber({ year, month, day: daysInMonth(year, month) })
   for (const kind of ['festival', 'shrine'] as const)
     for (const c of cultures)
       for (const f of festivals)
         if (toldWith(f).includes(c) && kindOf(f) === kind)
           for (const d of [year - 1, year].flatMap((y) => datesOf(f, y))) {
-            const s = n(d.start)
-            const e = d.end ? n(d.end) : s
+            const s = ymdNumber(d.start)
+            const e = d.end ? ymdNumber(d.end) : s
             if (e < first || s > last) continue
             let place = d.days && s < first ? Math.round((Date.UTC(year, month - 1, 1) - Date.UTC(d.start.year, d.start.month - 1, d.start.day)) / 86_400_000) : 0
             for (let day = 1; day <= daysInMonth(year, month); day++) {
-              const k = n({ year, month, day })
+              const k = ymdNumber({ year, month, day })
               if (k < s || k > e) continue
               const iso = isoOf({ year, month, day })
               const list = out.get(iso) ?? []

@@ -7,7 +7,6 @@ import {
   combineRow,
   followChoices,
   isSplit,
-  nearestAgreed,
   overall,
   purposeBoost,
   purposeTopics,
@@ -232,8 +231,8 @@ describe('agreement and the nearest agreed day', () => {
   })
 
   it('finds the first such day', () => {
-    expect(nearestAgreed([split, partly, null, firm, yes, yes])).toBe(4)
-    expect(nearestAgreed([split, partly])).toBe(-1)
+    expect([split, partly, null, firm, yes, yes].findIndex(allAgree)).toBe(4)
+    expect([split, partly].findIndex(allAgree)).toBe(-1)
   })
 })
 

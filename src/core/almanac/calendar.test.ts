@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { getCalendar, getSolarTerms, hourPillars, interact, parseChart, parsePillar, pillarText, tenGod, toCsv, toMarkdown, formatDateTime } from './index.ts'
+import { getCalendar, getSolarTerms, interact, parseChart, parsePillar, pillarText, tenGod, toCsv, toMarkdown, formatDateTime } from './index.ts'
 
 const dayOf = (y: number, m: number, d: number) => pillarText(getCalendar(y, { month: m }).find((x) => x.date.endsWith(`-${String(d).padStart(2, '0')}`))!.day)
 
@@ -66,16 +66,6 @@ describe('month and year pillars', () => {
   })
 })
 
-describe('hour pillars', () => {
-  it('follows the Five Rats rule', () => {
-    const h = hourPillars('甲')
-    expect(pillarText(h[0].pillar)).toBe('甲子')
-    expect(pillarText(h[1].pillar)).toBe('乙丑')
-    expect(pillarText(h[12].pillar)).toBe('丙子')
-    expect(pillarText(hourPillars('戊')[0].pillar)).toBe('壬子')
-  })
-})
-
 describe('interactions', () => {
   it('computes Ten Gods for a Jia Day Master', () => {
     expect(tenGod('甲', '甲')).toBe('比肩')
@@ -124,12 +114,5 @@ describe('export', () => {
 
   it('rejects years outside the supported range', () => {
     expect(() => getCalendar(1500)).toThrow(/1583/)
-  })
-})
-
-describe('shared 23:00 rule', () => {
-  it('marks 23:00–24:00 as the next day only under the next-day rule', () => {
-    expect(hourPillars('甲', 'next-day')[12].nextDay).toBe(true)
-    expect(hourPillars('甲', 'same-day')[12].nextDay).toBeUndefined()
   })
 })

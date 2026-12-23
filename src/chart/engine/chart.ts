@@ -2,6 +2,7 @@ import { LunarUtil, Solar } from 'lunar-typescript'
 import { analyseChart, type ChartAnalysis } from '../../arts/bazi/analysis.ts'
 import { palaces as palacesOf, type Palace } from '../../arts/bazi/palaces.ts'
 import {
+  BRANCHES,
   BRANCH_INFO,
   ELEMENTS,
   STEM_INFO,
@@ -11,6 +12,7 @@ import {
   type Element,
   type Stem,
   type TenGod,
+  type ZiHourRule,
 } from '../../core/ganzhi/index.ts'
 import {
   localToUtc,
@@ -26,9 +28,6 @@ export type Gender = 'male' | 'female'
 
 /** Reads a stored or imported gender. Anything other than 'female' (old 'unspecified', missing, junk) becomes 'male'. */
 export const normaliseGender = (g: unknown): Gender => (g === 'female' ? 'female' : 'male')
-
-import type { ZiHourRule } from '../../shared/settings.ts'
-export type { ZiHourRule } from '../../shared/settings.ts'
 
 export interface ChartInput {
   date: { year: number; month: number; day: number }
@@ -245,7 +244,7 @@ export function computeChart(given: ChartInput): ChartResult {
 }
 
 function scoreElements(pillars: Pillar[], analysis: ChartAnalysis): ElementScore[] {
-  // Visible count: the stems and branches you can see. Weighted: the 10-point scheme in shared/analysis.
+  // Visible count: the stems and branches you can see. Weighted: the 10-point scheme in arts/bazi/analysis.ts.
   const count = Object.fromEntries(ELEMENTS.map((e) => [e, 0])) as Record<Element, number>
   for (const p of pillars) {
     count[p.stemElement] += 1
@@ -268,11 +267,10 @@ const CHANG_SHENG: Record<Stem, Branch> = {
   壬: '申',
   癸: '卯',
 }
-const BRANCH_ORDER: Branch[] = ['子', '丑', '寅', '卯', '辰', '巳', '午', '未', '申', '酉', '戌', '亥']
 
 export function lifeStage(dm: Stem, branch: Branch): string {
-  const start = BRANCH_ORDER.indexOf(CHANG_SHENG[dm])
-  const at = BRANCH_ORDER.indexOf(branch)
+  const start = BRANCHES.indexOf(CHANG_SHENG[dm])
+  const at = BRANCHES.indexOf(branch)
   const yang = STEM_INFO[dm].polarity === 'Yang'
   const steps = yang ? (at - start + 12) % 12 : (start - at + 12) % 12
   return LIFE_STAGES[steps]

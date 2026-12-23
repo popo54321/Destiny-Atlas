@@ -2,14 +2,12 @@
 // ศัพท์ของแต่ละศาสตร์อยู่ในหมายเหตุสีเทา
 import type { LpWords } from './words.types.ts'
 import { DAY_PLANET_TH } from '../arts/thai/thai.ts'
+import { SIGNS } from '../astro/ephemeris.ts'
+import { SIGN_TH } from '../core/text/index.ts'
 import { yearIn } from '../i18n/dates.ts'
 
 const be = (y: number) => yearIn(y, 'th')
 
-const SIGN_TH: Record<string, string> = {
-  Aries: 'เมษ', Taurus: 'พฤษภ', Gemini: 'เมถุน', Cancer: 'กรกฎ', Leo: 'สิงห์', Virgo: 'กันย์',
-  Libra: 'ตุลย์', Scorpio: 'พิจิก', Sagittarius: 'ธนู', Capricorn: 'มังกร', Aquarius: 'กุมภ์', Pisces: 'มีน',
-}
 const GRAHA_TH: Record<string, string> = {
   Sun: 'ดาวอาทิตย์', Moon: 'ดาวจันทร์', Mars: 'ดาวอังคาร', Mercury: 'ดาวพุธ', Jupiter: 'ดาวพฤหัสบดี',
   Venus: 'ดาวศุกร์', Saturn: 'ดาวเสาร์', Rahu: 'ราหู', Ketu: 'เกตุ',
@@ -56,7 +54,7 @@ export const TH: LpWords = {
     ziwei: (p) => `大限 ${p}`,
     vedic: (lord) => `มหาทศา${GRAHA_TH[lord] ?? lord}`,
     numerology: (i, n) => `ช่วงที่ ${i} เลข ${n}`,
-    western: (s) => `ดาวอาทิตย์โปรเกรสอยู่ราศี${SIGN_TH[s]}`,
+    western: (s) => `ดาวอาทิตย์โปรเกรสอยู่ราศี${SIGN_TH[SIGNS.indexOf(s)]}`,
     thai: (p) => `ดาวเสวย ดาว${DAY_PLANET_TH[p]}`,
     ninestar: (palace, luck) => `${palace} ${luck}`,
   },

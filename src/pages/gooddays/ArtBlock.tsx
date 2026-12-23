@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ART_NAMES, dayWord, hm, wakingSlots, type ArtDay, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { type Lang, pick } from '../../i18n/lang.ts'
-import { todayIso } from '../../calendar/monthShift.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import AlmanacDetails from './AlmanacDetails.tsx'
 import ClashLine from '../../calendar/ClashLine.tsx'

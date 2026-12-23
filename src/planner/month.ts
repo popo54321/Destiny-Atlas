@@ -17,14 +17,12 @@ import type { GdPerson } from '../calendar/gooddays/person.ts'
 import type { Verdict } from '../arts/bazi/flow.ts'
 import { personDay } from '../arts/bazi/dayPage.ts'
 import { baziDay } from '../arts/bazi/lucky.ts'
+import { deviceOffset } from '../core/time/index.ts'
+import { SHORT_DAYS_EN } from '../i18n/dates.ts'
 import type { Swatch } from '../lucky/lucky.ts'
 
-/** The day officers in order, in the spelling the almanac library gives. */
-export const OFFICER_ORDER = '建除满平定执破危成收开闭'
-export type Officer = (typeof OFFICER_ORDER)[number]
-
 /** A link between the day and the person's birth year or birth day. */
-export interface PlanLink {
+interface PlanLink {
   kind: 'clash' | 'friend'
   /** Which of the person's pillars: the birth year (the zodiac animal) or the birth day (the self). */
   with: 'year' | 'day'
@@ -53,11 +51,7 @@ export interface PlanDay {
   terms: string[]
 }
 
-const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 const FRIENDLY = new Set(['six-combine', 'three-harmony', 'half-three-harmony'])
-
-/** The device's offset from UTC in hours, in the middle of a month (daylight saving included). */
-export const deviceOffset = (year: number, month: number) => -new Date(year, month - 1, 15).getTimezoneOffset() / 60
 
 function linksOf(rels: { type: string; with: string[] }[]): PlanLink[] {
   const out: PlanLink[] = []
@@ -68,7 +62,7 @@ function linksOf(rels: { type: string; with: string[] }[]): PlanLink[] {
 }
 
 /** One day for the person. */
-export function planDay(d: CalendarDay, person: GdPerson): PlanDay {
+function planDay(d: CalendarDay, person: GdPerson): PlanDay {
   const [year, month, day] = d.date.split('-').map(Number)
   const { flow: f, verdict } = personDay(d.day, person)
   const a = almanacFor(year, month, day)
@@ -76,7 +70,7 @@ export function planDay(d: CalendarDay, person: GdPerson): PlanDay {
   return {
     iso: d.date,
     day,
-    weekday: WEEK.indexOf(d.weekday),
+    weekday: SHORT_DAYS_EN.indexOf(d.weekday),
     officer: d.officer,
     god: f.stemTenGod,
     verdict,
@@ -88,8 +82,8 @@ export function planDay(d: CalendarDay, person: GdPerson): PlanDay {
   }
 }
 
-/** Every day of a month for the person, in the time zone given (hours from UTC; the device's by default). */
-export function monthPlan(year: number, month: number, person: GdPerson, utcOffset = deviceOffset(year, month)): PlanDay[] {
+/** Every day of a month for the person, in the time zone given (hours from UTC; the device's in mid-month by default). */
+export function monthPlan(year: number, month: number, person: GdPerson, utcOffset = deviceOffset(new Date(year, month - 1, 15))): PlanDay[] {
   return getCalendar(year, { utcOffset, month }).map((d) => planDay(d, person))
 }
 

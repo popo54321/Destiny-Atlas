@@ -5,7 +5,6 @@ export const TH: AppWords = {
   backHome: 'Holy Moo: กลับหน้าแรก',
   toTop: 'กลับขึ้นด้านบน',
   tagline: 'รวมทุกเรื่องมู จากทั่วโลก',
-  testVersion: 'เวอร์ชันทดลอง',
   loading: 'กำลังโหลด…',
   entertainmentOnly: 'เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ',
   allInBrowser: 'คำนวณในเครื่องคุณ ไม่ส่งข้อมูลไปไหน',

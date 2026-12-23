@@ -9,18 +9,17 @@ import { thaiWindow, thaiYaMonth, type ThaiWindow } from '../arts/thai/yearAhead
 import { pick, type Lang } from '../i18n/lang.ts'
 import { YA_WORDS } from './words.ts'
 import type { YaWords } from './words.types.ts'
+import { shiftMonth, type YearMonth } from '../core/time/index.ts'
 import { safeOr } from '../core/text/index.ts'
 import { msOf } from './dates.ts'
 import type { Tone } from '../core/tone/index.ts'
-import { combineRow, DAY_TOPICS, overall, VERDICT_RANK, type ArtScore, type DayTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
+import { combineRow, DAY_TOPICS, overall, VERDICT_RANK, WEIGHT, type ArtScore, type DayTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
 import { ARTS, ART_BASE, ORDER, firstNine } from '../arts/registry.ts'
 import type { ArtId } from '../arts/ids.ts'
 
 import type { ArtMonth, ArtYear, MonthTogether, YaEvent, YaMonth, YearAhead } from './types.ts'
 
 export type { ArtMonth, YaMonth, YearAhead } from './types.ts'
-
-const addMonths = (y: number, m: number, k: number) => ({ year: y + Math.floor((m - 1 + k) / 12), month: ((m - 1 + k) % 12) + 1 })
 
 // ---------- Together ----------
 
@@ -38,7 +37,7 @@ const TONE_OF: Record<Verdict, Tone> = { veryGood: 'good', good: 'good', split: 
 const VERDICT_OF: Record<Tone, Verdict | null> = { good: 'good', mixed: 'mixed', hard: 'avoid', neutral: null }
 
 /** The month read topic by topic from each art's topic scores, and combined by tradition (core/agree). */
-export function monthTogether(arts: ArtMonth[], opts: YaOptions = {}): MonthTogether {
+function monthTogether(arts: ArtMonth[], opts: YaOptions = {}): MonthTogether {
   const topics: Partial<Record<DayTopic, RowResult>> = {}
   for (const t of DAY_TOPICS) {
     const scores: ArtScore[] = []
@@ -46,7 +45,7 @@ export function monthTogether(arts: ArtMonth[], opts: YaOptions = {}): MonthToge
       const v = a.topics?.[t]
       if (v == null) continue
       const half = ARTS[a.art].topics?.hour && opts.timeKnown === false
-      scores.push({ art: a.art, tradition: ART_BASE[a.art].tradition, score: v, weight: half ? 0.5 : 1, ...(half ? { half: 'hour' as const } : {}), why: a.title })
+      scores.push({ art: a.art, tradition: ART_BASE[a.art].tradition, score: v, weight: half ? WEIGHT.half : 1, ...(half ? { half: 'hour' as const } : {}), why: a.title })
     }
     topics[t] = combineRow(scores, { own: opts.own, solo: arts.length === 1 })
   }
@@ -102,17 +101,17 @@ function yearsOf(id: ArtId, c: YaCtx): ArtYear[] {
 }
 
 /** The twelve months read by the arts given (the choice of what to see), or by the first nine. */
-export function yearAhead(p: GdPerson, start: { year: number; month: number }, count = 12, lang: Lang = 'en', own: TraditionId | null = null, only: readonly ArtId[] = firstNine(ORDER.yearAhead)): YearAhead {
+export function yearAhead(p: GdPerson, start: YearMonth, count = 12, lang: Lang = 'en', own: TraditionId | null = null, only: readonly ArtId[] = firstNine(ORDER.yearAhead)): YearAhead {
   const order = ORDER.yearAhead.filter((id) => only.includes(id))
   const w = pick(YA_WORDS, lang)
   const from = msOf({ ...start, day: 1 }, 0)
-  const endYm = addMonths(start.year, start.month, count)
+  const endYm = shiftMonth(start, count)
   const to = msOf({ ...endYm, day: 1 }, 0)
   const thai = safeOr(() => thaiWindow(p, from, to), null)
   const c: YaCtx = { p, w, from, to, thai, opts: { own, timeKnown: p.timeKnown } }
   const months: YaMonth[] = []
   for (let k = 0; k < count; k++) {
-    const { year, month } = addMonths(start.year, start.month, k)
+    const { year, month } = shiftMonth(start, k)
     const mid = msOf({ year, month, day: 15 })
     const arts = order.map((id) => monthOf(id, c, year, month, mid)).filter((x): x is ArtMonth => !!x)
     months.push({ year, month, label: w.monthLabel(year, month), arts, ...monthTone(arts, c.opts) })

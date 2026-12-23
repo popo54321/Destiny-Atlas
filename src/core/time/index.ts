@@ -1,6 +1,6 @@
-// Dates, time zones and places shared across the app. One copy of each (docs/architecture.md, PR 2).
+// Dates, time zones and places shared across the app. One copy of each.
 // Imports end in .ts so the plain-Node calendar script can load these files.
-export { HOUR_MS, addDays, dateAtOffset, daysInMonth, hhmm, isoOf, pad2, type YMD } from './date.ts'
+export { HOUR_MS, addDays, dateAtOffset, daysInMonth, hhmm, isoOf, mod, pad2, shiftMonth, weekdayOf, ymdNumber, type YMD, type YearMonth } from './date.ts'
 export { BANGKOK, WAKING, type Place } from './place.ts'
-export { todayAt, todayIso, todayYmd } from './today.ts'
-export { nowIn } from './zone.ts'
+export { thisMonth, todayAt, todayIso, todayYmd } from './today.ts'
+export { deviceOffset, nowIn } from './zone.ts'

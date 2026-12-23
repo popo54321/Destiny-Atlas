@@ -5,7 +5,8 @@ import { computeChart } from '../../chart/engine/chart.ts'
 import { PURPOSES } from '../purposes.ts'
 import { BANGKOK } from '../../arts/vedic/panchang.ts'
 import { gdPerson, type GdPerson } from './person.ts'
-import { artDay, findDays } from './finder.ts'
+import { run } from './agree.ts'
+import { findDays } from './finder.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { type ArtDay, type Place, type TimeSlot } from './types.ts'
 import type { ArtId } from '../../arts/types.ts'
@@ -19,7 +20,7 @@ const DELHI: Place = { name: 'New Delhi', latitude: 28.61, longitude: 77.21, tim
 
 function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK, daytimeOnly = true): ArtDay {
   const [y, m, d] = iso.split('-').map(Number)
-  const r = artDay(art, { date: { year: y, month: m, day: d }, iso: `${y}-${pad2(m)}-${pad2(d)}`, weekday: new Date(Date.UTC(y, m - 1, d)).getUTCDay(), purpose: PURPOSES.find((p) => p.id === purpose)!, person, place, daytimeOnly })
+  const r = run(art, { date: { year: y, month: m, day: d }, iso: `${y}-${pad2(m)}-${pad2(d)}`, weekday: new Date(Date.UTC(y, m - 1, d)).getUTCDay(), purpose: PURPOSES.find((p) => p.id === purpose)!, person, place, daytimeOnly })
   if (!r) throw new Error(`${art} gave no verdict for ${iso}`)
   return r
 }

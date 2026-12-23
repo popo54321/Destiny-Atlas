@@ -111,6 +111,3 @@ export function purposeBoost(p: PurposeLike | null | undefined): TraditionId[] {
   if (!hasPurpose(p)) return []
   return BOOST_ID[p.id] ?? BOOST_GROUP[p.group] ?? []
 }
-
-/** The tables, for the HANDOVER and the About the arts article checks. */
-export const PURPOSE_TABLES = { BY_GROUP, BY_ID, BOOST_GROUP, BOOST_ID } as const

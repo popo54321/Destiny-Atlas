@@ -6,7 +6,7 @@ import { oneSided, rankPairs, type PairDay, type PairWhy, type Stretch } from '.
 import type { DayNote } from '../../calendar/gooddays/types.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { todayIso } from '../../calendar/monthShift.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import ArtBlock from './ArtBlock.tsx'
 import { DayNotes } from './DayNotes.tsx'

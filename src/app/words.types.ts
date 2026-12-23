@@ -6,8 +6,6 @@ export interface AppWords {
   /** The round button that scrolls back to the top on a phone. */
   toTop: string
   tagline: string
-  /** The badge in the header of the test version only (HANDOVER "Test version (next)"). */
-  testVersion: string
   loading: string
   entertainmentOnly: string
   allInBrowser: string

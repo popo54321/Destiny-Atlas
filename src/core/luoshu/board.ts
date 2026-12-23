@@ -1,6 +1,5 @@
 // The Lo Shu board: the nine stars, the nine squares (palaces) and how the stars fly
-// through them, with the year and month stars. Shared by Nine Star Ki and Flying Stars
-// (docs/architecture.md, PR 12). No React.
+// through them, with the year and month stars. Shared by Nine Star Ki and Flying Stars. No React.
 
 export type Star = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 export type Palace = 'C' | 'NW' | 'W' | 'NE' | 'S' | 'N' | 'SW' | 'E' | 'SE'

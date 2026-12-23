@@ -5,7 +5,7 @@ import { ART_ORDER, artNameIn, hm, type Place } from '../../calendar/gooddays/ty
 import { placeNameIn } from '../../shared/homeTown/homeTown.ts'
 import { getLang, tr, type Tr } from '../../i18n/lang.ts'
 import { KEYS, readJson } from '../../core/store/index.ts'
-import { SLOT_WORD, TODAY_IN_GROUP } from '../../core/tone/index.ts'
+import { NAME_IN_GROUP, SLOT_WORD } from '../../core/tone/index.ts'
 
 export const WEEK: Tr[] = [
   { en: 'Sunday', th: 'วันอาทิตย์' },
@@ -17,7 +17,7 @@ export const WEEK: Tr[] = [
   { en: 'Saturday', th: 'วันเสาร์' },
 ]
 export const WORD = SLOT_WORD
-const IN_GROUP: Partial<Record<ArtId, Tr>> = TODAY_IN_GROUP
+const IN_GROUP: Partial<Record<ArtId, Tr>> = NAME_IN_GROUP
 export const end = (m: number) => (m >= 1440 ? '24:00' : hm(m))
 
 export interface Saved {
@@ -46,7 +46,7 @@ export const artName = (a: ArtId) => (IN_GROUP[a] ? tr(IN_GROUP[a]) : artNameIn(
 export const placeName = (p: Place) => placeNameIn(p, getLang())
 
 /** The weekday (0 = Sunday) of an ISO date. */
-export const weekdayOf = (d: { year: number; month: number; day: number }) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
+export { weekdayOf } from '../../core/time/index.ts'
 
 /** An ISO date as year, month and day. */
 export const ymdOfIso = (iso: string) => {

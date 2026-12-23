@@ -1,6 +1,7 @@
 // English words for "Your month in plain words" and "Print my year" (ROADMAP J15). Thai: words.th.ts.
 import type { PlannerWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { MONTHS_EN, SHORT_DAYS_EN } from '../i18n/dates.ts'
 import { yearIn } from '../i18n/years.ts'
 
 const EN: PlannerWords = {
@@ -28,8 +29,6 @@ const EN: PlannerWords = {
   viewPlain: 'For you, in plain words',
   viewArts: 'Each art’s calendar',
   title: (m, y) => `Your month: ${m} ${yearIn(y, 'en')}`,
-  intro: (n) =>
-    `Every day of the month for ${n}: what kind of day it is, what it is about for you and what to do. Green days suit you and red days need care. The badge shows what all the traditions say about the day once it has been worked out.`,
   noPerson: 'The dots are the same for everyone. A month of your own needs your birth details first.',
   enterBirthDetails: 'Enter birth details',
   prevMonth: 'Previous month',
@@ -38,7 +37,6 @@ const EN: PlannerWords = {
   best: 'Best days this month',
   noBest: 'No day this month is good for you without a clash or a no-new-starts day. Pick from the green days above.',
   key: 'Green: good for you. Red: needs care. “Clashes” marks a day at odds with your birth year or birth day: go easy and leave big decisions for another day.',
-  keyBadge: 'The badge is every tradition together, worked out as on the Today page. To see why, open the day in Each art’s calendar and tap it.',
   howTitle: 'Where this comes from',
   how: [
     'The kind of day and its tip come from the twelve day officers of the Chinese almanac (建除十二神).',
@@ -58,8 +56,8 @@ const EN: PlannerWords = {
   printHowTo: 'In the print window, choose “Save as PDF” as the printer to keep a file. Landscape pages fit the month grids best.',
   yearAtAGlance: 'The year at a glance',
   monthOutlook: 'The month for you, all traditions together:',
-  months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-  weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  months: MONTHS_EN,
+  weekdays: SHORT_DAYS_EN,
 }
 
 export const PLANNER_WORDS = { en: EN, th: TH }

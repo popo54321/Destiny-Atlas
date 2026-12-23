@@ -125,8 +125,6 @@ export function noViewLine(arts: readonly ArtDay[], day = true): string | null {
   return arts.flatMap((a) => [...(day ? (a.notes ?? []).filter((n) => n.kind === a.art).map((n) => n.text) : []), a.slotsNote!]).join(' ')
 }
 
-export const GRADE_POINTS: Record<Grade, number> = { Excellent: 3, Good: 2, Fair: 1, Avoid: -2 }
-
 /** A grade from a score: blocked days are Avoid whatever the score. */
 function gradeOf(score: number, blocked: boolean, cut: [number, number, number]): Grade {
   if (blocked) return 'Avoid'

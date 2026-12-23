@@ -1,9 +1,8 @@
 // Hindu astrology's Year ahead words in Thai (see yearAheadWords.ts).
 import { shortDate } from '../../i18n/dates.ts'
 import type { YMD } from '../../core/time/index.ts'
-import { SIGN_TH } from 'suriyayatra'
 import type { Graha } from './vedic.ts'
-import { TH as VEDIC_TH } from './words.th.ts'
+import { sign, TH as VEDIC_TH } from './words.th.ts'
 import type { Strength, TestKind, VedicYaWords } from './yearAheadWords.ts'
 import type { Weight } from './ashtakavarga.ts'
 
@@ -64,7 +63,7 @@ export const VEDIC_YA_TH: VedicYaWords = {
   resumeTerm: (k) => `${KIND_TH[k]} ดาวเสาร์กลับมาแล้ว`,
   nodesTitle: 'ราหูและเกตุย้ายราศี (นับแบบอินเดีย)',
   nodesText: 'ย้ายทุกราวปีครึ่ง บอกไว้ให้รู้วันเฉยๆ ไม่ได้ดีหรือไม่ดี วันอาจไม่ตรงกับดวงไทย เพราะคำนวณคนละแบบ',
-  nodesTerm: (r, k) => `ราหูเข้าราศี${SIGN_TH[r]} เกตุเข้าราศี${SIGN_TH[k]} (ตำแหน่งเฉลี่ย อยนางศ์ลาหิรี)`,
+  nodesTerm: (r, k) => `ราหูเข้า${sign(r)} เกตุเข้า${sign(k)} (ตำแหน่งเฉลี่ย อยนางศ์ลาหิรี)`,
   jupiterTitle: (h, say) => (say === 'helps' ? `ดาวพฤหัสบดีเริ่มช่วยเรื่อง${JUPITER[h]}` : say === 'even' ? `ดาวพฤหัสบดีย้ายมาที่เรื่อง${JUPITER[h]}` : 'ดาวพฤหัสบดีย้ายไป โชคเบาลงหน่อย'),
   jupiterText: (h, say) => (say === 'helps' ? 'ดาวพฤหัสบดีเป็นดาวโชคลาภ ถ้ามีโอกาสเรื่องนี้เข้ามาก็รับไว้' : say === 'even' ? 'ดาวพฤหัสบดีเป็นดาวโชคลาภ เรื่องนี้จะสำคัญขึ้น ไม่ได้ง่ายหรือยากเป็นพิเศษ แบ่งเวลาให้หน่อย' : `ช่วงนี้พึ่งตัวเองมากกว่าโชค และดูแลเรื่อง${JUPITER[h]}ให้ดี`),
   jupiterTerm: (h) => `ดาวพฤหัสบดีจรเข้าราศีที่ ${h} จากดวงจันทร์ของคุณ (โคจร)`,

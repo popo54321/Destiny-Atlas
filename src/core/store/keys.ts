@@ -1,4 +1,4 @@
-// Every localStorage key the app uses, in one place (docs/architecture.md, PR 4).
+// Every localStorage key the app uses, in one place.
 // NEVER rename one or change what is stored under it: people's saved data lives
 // there. All start with `bazi.` except the Bazi calendar's `bazi-calendar-settings`.
 // No React here, and no imports: the plain-Node calendar script may load this file.

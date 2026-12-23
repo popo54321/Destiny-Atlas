@@ -2,6 +2,7 @@ import { describe, expect, it, vi } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../chart/engine/chart.ts'
 import { lifePeriods } from './lifePeriods.ts'
+import { decMs, decYmd } from './scale.ts'
 import LifePeriodsView from './LifePeriodsView.tsx'
 
 let lang: 'en' | 'th' = 'en'
@@ -80,4 +81,18 @@ describe('life periods', () => {
       expect(bare).not.toMatch(/[぀-ヿ㐀-鿿가-힯]/)
     }
   })
+})
+
+it('counts a moment and a date on one scale, so "now" never sits in the wrong stretch', () => {
+  for (let year = 1940; year < 2100; year++) {
+    expect(Math.floor(decMs(Date.UTC(year, 0, 1)))).toBe(year)
+    for (const month of [3, 8, 12]) expect(decMs(Date.UTC(year, month - 1, 28, 5))).toBe(decYmd({ year, month, day: 28 }))
+  }
+  // Po's Bazi stretch changes on this day: the day before is still the old one.
+  const row = (at: Date) => lifePeriods(po, at, 'en', 90, ['bazi']).rows[0]
+  const next = row(today).next!
+  const start = po.luck.pillars.find((p) => p.startYear === Math.floor(next.from))!
+  const { month, day } = po.luck.startDate
+  expect(row(new Date(start.startYear, month - 1, day, 12)).now?.term).toBe(next.term)
+  expect(row(new Date(start.startYear, month - 1, day - 1, 12)).now?.term).toBe(row(today).now?.term)
 })

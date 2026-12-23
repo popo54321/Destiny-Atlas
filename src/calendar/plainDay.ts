@@ -63,9 +63,7 @@ export interface ChineseDayWords {
   goodFor: string
   avoid: string
   none: string
-  clashWho: (animal: string) => string
   directions: (o: { joy: string; wealth: string; nobleman: string }) => string
-  badDirection: (dir: string) => string
   you: Record<Verdict, string>
   /** A sentence on the day's theme for the person, with how it goes for them. */
   theme: (theme: string, tone: 'good' | 'bad' | null) => string
@@ -75,8 +73,6 @@ export interface ChineseDayWords {
   noRel: string
   hours: string
   hoursHelp: string
-  goodHour: string
-  weakHour: string
   nextDay: string
   /** Labels inside "Details". */
   tech: {
@@ -101,9 +97,7 @@ const CN_EN: ChineseDayWords = {
   goodFor: 'Good for:',
   avoid: 'Avoid:',
   none: 'nothing listed',
-  clashWho: (a) => `People born in the year of the ${a} should take it easy today.`,
   directions: (o) => `Good directions to face or travel: ${o.joy} for happy events, ${o.wealth} for money, ${o.nobleman} for help from others.`,
-  badDirection: (d) => `Avoid facing or digging towards the ${d}.`,
   you: { favourable: 'For you: a good day.', mixed: 'For you: a mixed day.', challenging: 'For you: a day that needs care.' },
   theme: (t, tone) => `It brings ${t}${tone === 'good' ? ', and that goes your way' : tone === 'bad' ? '; take care with it' : ''}.`,
   season: (n, t, m) => `Season marker: ${n} at ${t}${m ? '. A new month starts in Chinese astrology' : ''}.`,
@@ -116,8 +110,6 @@ const CN_EN: ChineseDayWords = {
   noRel: 'It neither helps nor clashes with your chart directly.',
   hours: 'Good hours and hours that need care (local clock)',
   hoursHelp: 'Start important things in a good hour. Hold the pointer on an hour to see what it suits.',
-  goodHour: 'good',
-  weakHour: 'needs care',
   nextDay: ' (counts as the next day)',
   tech: {
     pillars: 'Pillars',
@@ -141,9 +133,7 @@ const CN_TH: ChineseDayWords = {
   goodFor: 'เหมาะกับ:',
   avoid: 'ควรเลี่ยง:',
   none: 'ไม่ได้ระบุ',
-  clashWho: (a) => `คนเกิดปี${a} วันนี้อย่าเพิ่งทำเรื่องหนักๆ`,
   directions: (o) => `ทิศดีสำหรับหันหน้าหรือเดินทาง: ทิศ${o.joy}สำหรับเรื่องมงคล ทิศ${o.wealth}สำหรับเรื่องเงิน ทิศ${o.nobleman}สำหรับขอความช่วยเหลือ`,
-  badDirection: (d) => `อย่าหันหน้าหรือขุดดินไปทางทิศ${d}`,
   you: { favourable: 'สำหรับคุณ: วันดี', mixed: 'สำหรับคุณ: วันกลางๆ', challenging: 'สำหรับคุณ: วันที่ต้องระวัง' },
   theme: (t, tone) => `วันนี้เด่นเรื่อง${t}${tone === 'good' ? ' และไปได้ดีกับคุณ' : tone === 'bad' ? ' แต่ต้องระวัง' : ''}`,
   season: (n, t, m) => `เปลี่ยนฤดู: ${n} เวลา ${t}${m ? ' เริ่มเดือนใหม่ของดวงจีน' : ''}`,
@@ -156,8 +146,6 @@ const CN_TH: ChineseDayWords = {
   noRel: 'วันนี้ไม่หนุนและไม่ขัดกับดวงของคุณโดยตรง',
   hours: 'ยามดีและยามที่ต้องระวัง (ตามเวลาท้องถิ่น)',
   hoursHelp: 'เรื่องสำคัญให้เริ่มในยามดี กดที่ยามเพื่อดูว่าเหมาะกับอะไร',
-  goodHour: 'ดี',
-  weakHour: 'ต้องระวัง',
   nextDay: ' (นับเป็นวันถัดไป)',
   tech: {
     pillars: 'เสา',

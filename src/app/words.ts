@@ -6,7 +6,6 @@ const EN: AppWords = {
   backHome: 'Holy Moo: back to the home page',
   toTop: 'Back to the top',
   tagline: 'Good fortune from every tradition',
-  testVersion: 'Test version',
   loading: 'Loading…',
   entertainmentOnly: 'For entertainment only. This app cannot predict the future.',
   allInBrowser: 'Everything is calculated in your browser.',

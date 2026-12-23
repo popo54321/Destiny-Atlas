@@ -9,7 +9,7 @@ import { TH } from './words.th.ts'
 import type { LpWords } from './words.types.ts'
 import { yearIn } from '../i18n/years.ts'
 
-export type { LpTone, LpWords } from './words.types.ts'
+export type { LpWords } from './words.types.ts'
 
 const THAI_PLANET: Record<DayPlanet, [string, string]> = {
   1: ['อาทิตย์', 'Sun'], 2: ['จันทร์', 'Moon'], 3: ['อังคาร', 'Mars'], 4: ['พุธ', 'Mercury'],

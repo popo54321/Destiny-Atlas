@@ -5,23 +5,24 @@
 // purpose's topics are not read again; the other topics are read by their own purposes.
 import { ARTS, ART_BASE } from '../../arts/registry.ts'
 import type { ArtId } from '../../arts/ids.ts'
-import { allAgree, combineRow, DAY_TOPICS, hasPurpose, overall, purposeBoost, purposeTopics, type ArtScore, type DayTopic, type Overall, type RowResult, type TraditionId } from '../../core/agree/index.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { allAgree, combineRow, DAY_TOPICS, hasPurpose, overall, purposeBoost, purposeTopics, type ArtScore, type DayTopic, type Overall, type RowResult, type TraditionId, WEIGHT } from '../../core/agree/index.ts'
+import { addDays, isoOf, weekdayOf } from '../../core/time/index.ts'
 import { purposeById, type Purpose } from '../purposes.ts'
 import type { GdPerson } from './person.ts'
+import { getYears } from '../../i18n/years.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import type { ArtDay, DayCtx, Grade } from './types.ts'
 
 /** An art's grade on the −2 to +2 scale. A ban is −2 and a firm don't. */
 const GRADE_SCORE: Record<Grade, number> = { Excellent: 2, Good: 1, Fair: 0, Avoid: -1 }
 
-export const isBanned = (a: ArtDay) => a.score <= -99 || !!a.bans?.length
+const isBanned = (a: ArtDay) => a.score <= -99 || !!a.bans?.length
 
 /** How much an art counts: half for a one-mood art, half when it leans on an unknown birth hour. */
 export function artWeight(art: ArtId, person: GdPerson | null): { weight: number; half?: 'mood' | 'hour' } {
   const t = ARTS[art].topics
-  if (t?.day === 'mood') return { weight: 0.5, half: 'mood' }
-  if (t?.hour && person && !person.timeKnown) return { weight: 0.5, half: 'hour' }
+  if (t?.day === 'mood') return { weight: WEIGHT.half, half: 'mood' }
+  if (t?.hour && person && !person.timeKnown) return { weight: WEIGHT.half, half: 'hour' }
   return { weight: 1 }
 }
 
@@ -70,15 +71,17 @@ export interface DayAgree {
   head: RowResult
 }
 
-// Topic runs are kept per person, so the same day is not read twice for one topic.
+// Readings are kept per person, so no art reads the same day twice for one purpose. The key holds
+// all a reading rests on, and at most 6,000 stay (about 35 MB): enough for every topic of a month.
 const NOBODY = {}
 const runs = new WeakMap<object, Map<string, ArtDay | null>>()
-export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
+/** One art's verdict on a day, or null where it has none. Shared by everyone who asks: never change it. */
+export function run(art: ArtId, ctx: DayCtx, purpose: Purpose = ctx.purpose): ArtDay | null {
   let m = runs.get(ctx.person ?? NOBODY)
   if (!m) runs.set(ctx.person ?? NOBODY, (m = new Map()))
-  const key = `${art}|${ctx.iso}|${purpose.id}|${ctx.place.timeZone}|${ctx.place.latitude}|${ctx.daytimeOnly}|${ctx.lang ?? 'en'}|${!!ctx.plain}|${getThaiRegion()}`
+  const key = `${art}|${ctx.iso}|${purpose.id}|${ctx.place.timeZone}|${ctx.place.latitude}|${ctx.place.longitude}|${ctx.daytimeOnly}|${ctx.lang ?? 'en'}|${!!ctx.plain}|${getThaiRegion()}|${getYears(ctx.lang ?? 'en')}`
   if (m.has(key)) return m.get(key)!
-  if (m.size > 20_000) m.clear()
+  if (m.size > 6_000) m.clear()
   let out: ArtDay | null
   try {
     out = ARTS[art].goodDays?.({ ...ctx, purpose }) ?? null
@@ -93,7 +96,7 @@ export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
  * One topic for one day: each art read by the topic's purpose. A one-mood art keeps its verdict
  * for the purpose read (`base`); an art that cannot read the day (Zi Wei with no birth time) has no view.
  */
-export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], base: readonly ArtDay[], opts: AgreeOptions = {}): RowResult {
+function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], base: readonly ArtDay[], opts: AgreeOptions = {}): RowResult {
   const read: ArtDay[] = []
   for (const id of arts) {
     const map = ARTS[id].topics?.day
@@ -112,7 +115,7 @@ export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], b
  */
 export function* readInSteps(ctx: DayCtx, arts: readonly ArtId[], topics = !hasPurpose(ctx.purpose)): Generator<void, void> {
   for (const id of arts) {
-    run(id, ctx, ctx.purpose)
+    run(id, ctx)
     yield
     const map = ARTS[id].topics?.day
     if (!topics || !map || map === 'mood') continue
@@ -124,7 +127,7 @@ export function* readInSteps(ctx: DayCtx, arts: readonly ArtId[], topics = !hasP
 }
 
 /** The purpose's row: every art's verdict for the purpose, the traditions known for it counting double. */
-export function purposeRow(arts: readonly ArtDay[], purpose: Purpose, person: GdPerson | null, opts: AgreeOptions = {}): RowResult {
+function purposeRow(arts: readonly ArtDay[], purpose: Purpose, person: GdPerson | null, opts: AgreeOptions = {}): RowResult {
   const scores = scoresOf(arts, person)
   return combineRow(scores, { own: opts.own, boost: purposeBoost(purpose), solo: speaksAlone(scores) })
 }
@@ -170,30 +173,28 @@ export const splitTopics = (ag: DayAgree): DayTopic[] => DAY_TOPICS.filter((t) =
 export type RowKey = 'purpose' | DayTopic
 
 /** One row of one day, read on its own (for the nearest agreed day). */
-export function rowOn(key: RowKey, ctx: DayCtx, arts: readonly ArtId[], opts: AgreeOptions = {}): RowResult | null {
+function rowOn(key: RowKey, ctx: DayCtx, arts: readonly ArtId[], opts: AgreeOptions = {}): RowResult | null {
   if (key === 'purpose') {
-    if (!hasPurpose(ctx.purpose)) return dayAgree(ctx, arts.map((id) => run(id, ctx, ctx.purpose)).filter((a): a is ArtDay => !!a), opts).head
-    const read = arts.map((id) => run(id, ctx, ctx.purpose)).filter((a): a is ArtDay => !!a)
+    if (!hasPurpose(ctx.purpose)) return dayAgree(ctx, arts.map((id) => run(id, ctx)).filter((a): a is ArtDay => !!a), opts).head
+    const read = arts.map((id) => run(id, ctx)).filter((a): a is ArtDay => !!a)
     return read.length ? purposeRow(read, ctx.purpose, ctx.person, opts) : null
   }
-  const base = arts.map((id) => (ARTS[id].topics?.day === 'mood' ? run(id, ctx, ctx.purpose) : null)).filter((a): a is ArtDay => !!a)
+  const base = arts.map((id) => (ARTS[id].topics?.day === 'mood' ? run(id, ctx) : null)).filter((a): a is ArtDay => !!a)
   return topicRow(key, ctx, arts, base, opts)
 }
 
 /** How far ahead the nearest agreed day is looked for. */
-export const NEAREST_DAYS = 60
+const NEAREST_DAYS = 60
 
 /**
  * The nearest day after `ctx`'s day, within `days`, on which every tradition says yes for a row
  * (core/agree allAgree): the ISO date, or null.
  */
 export function nearestAgreedDay(key: RowKey, ctx: DayCtx, arts: readonly ArtId[], opts: AgreeOptions = {}, days = NEAREST_DAYS): string | null {
-  const t0 = Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day)
   for (let i = 1; i <= days; i++) {
-    const t = new Date(t0 + i * 86_400_000)
-    const date = { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() }
+    const date = addDays(ctx.date, i)
     const iso = isoOf(date)
-    if (allAgree(rowOn(key, { ...ctx, date, iso, weekday: t.getUTCDay() }, arts, opts))) return iso
+    if (allAgree(rowOn(key, { ...ctx, date, iso, weekday: weekdayOf(date) }, arts, opts))) return iso
   }
   return null
 }

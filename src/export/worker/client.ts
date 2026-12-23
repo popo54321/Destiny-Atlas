@@ -28,12 +28,12 @@ export interface Progress {
 }
 
 /** One piece of the document, with its art for the preview's colours (the page's Part). */
-export interface ExportPart {
+interface ExportPart {
   art?: ArtId
   text: string
 }
 
-export interface ExportResultParts {
+interface ExportResultParts {
   parts: ExportPart[]
   /** Where it was made: in workers, or in the page because no worker could start. */
   where: 'workers' | 'page'

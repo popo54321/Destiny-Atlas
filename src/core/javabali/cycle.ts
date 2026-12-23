@@ -3,9 +3,8 @@
 // grid reads it too. Which day a birth belongs to is the art's own matter (arts/javabali/birth.ts), and the
 // names are in arts/javabali/calendarWords.ts.
 import { dayNumber } from '../lunisolar/index.ts'
-import { addDays, type YMD } from '../time/date.ts'
+import { addDays, mod, type YMD } from '../time/date.ts'
 
-const mod = (a: number, b: number) => ((a % b) + b) % b
 
 /** The day of the 210, from 1. Day 1 is Sunday Pahing, the first day of the week Sinta. */
 export const cycleDay = (d: YMD): number => mod(dayNumber(d.year, d.month, d.day) + 2440588 - 146, 210) + 1

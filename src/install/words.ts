@@ -8,7 +8,6 @@ const EN: InstallWords = {
   installTheApp: 'Install the app',
   itOpensFullScreen: 'It opens full screen from your home screen and works with no connection.',
   downloadForAndroid: 'Download for Android',
-  testVersionForNow: 'For now this is a test version. Remove it before installing the final one.',
   appAndUpdates: 'App and updates',
   youHave: (date, kind) => `You have the Holy Moo version from ${date}, as ${kind}.`,
   kindAndroid: 'the Android app',

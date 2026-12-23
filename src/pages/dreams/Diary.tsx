@@ -2,7 +2,7 @@
 // (src/people/dreamDiary.ts). Nothing here sends or studies the text; the dreams it offers to link
 // come from the page's own search, on the device.
 import { useMemo, useState } from 'react'
-import { todayIso } from '../../calendar/monthShift.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { useWords } from '../../core/text/t.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { deleteEntry, diaryOf, draftOf, dropDraft, keepDraft, saveEntry, useDiary, useDraft, type DiaryDraft } from '../../people/dreamDiary.ts'

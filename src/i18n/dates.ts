@@ -4,16 +4,19 @@
 // saved dates keep the ISO form.
 import { getLang, type Lang } from './langChoice.ts'
 import { yearIn } from './years.ts'
+import { weekdayOf, type YMD } from '../core/time/date.ts'
 
 export { yearIn } from './years.ts'
-
-type YMD = { year: number; month: number; day: number }
 
 export const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] as const
 export const MONTHS_TH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'] as const
 export const SHORT_MONTHS_TH = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'] as const
-const DAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
-const DAYS_TH = ['อาทิตย์', 'จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์']
+export const SHORT_MONTHS_EN = MONTHS_EN.map((m) => m.slice(0, 3))
+/** Sunday first, as Date.getDay() counts. */
+export const DAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+export const DAYS_TH = ['อาทิตย์', 'จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์']
+export const SHORT_DAYS_EN = DAYS_EN.map((d) => d.slice(0, 3))
+export const SHORT_DAYS_TH = ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.']
 
 const ymd = (d: string | YMD): YMD => {
   if (typeof d !== 'string') return d
@@ -24,7 +27,7 @@ const ymd = (d: string | YMD): YMD => {
 /** "Tuesday 22 December 2026", "วันอังคารที่ 22 ธันวาคม 2569". */
 export function longDate(date: string | YMD, lang: Lang = getLang()): string {
   const { year, month, day } = ymd(date)
-  const wd = new Date(Date.UTC(year, month - 1, day)).getUTCDay()
+  const wd = weekdayOf({ year, month, day })
   return lang === 'th' ? `วัน${DAYS_TH[wd]}ที่ ${day} ${MONTHS_TH[month - 1]} ${yearIn(year, lang)}` : `${DAYS_EN[wd]} ${day} ${MONTHS_EN[month - 1]} ${yearIn(year, lang)}`
 }
 
@@ -32,7 +35,7 @@ export function longDate(date: string | YMD, lang: Lang = getLang()): string {
 export function shortDate(date: string | YMD, lang: Lang = getLang()): string {
   const { year, month, day } = ymd(date)
   if (!year || !month || !day) return typeof date === 'string' ? date : ''
-  return lang === 'th' ? `${day} ${SHORT_MONTHS_TH[month - 1]} ${yearIn(year, lang)}` : `${day} ${MONTHS_EN[month - 1].slice(0, 3)} ${yearIn(year, lang)}`
+  return lang === 'th' ? `${day} ${SHORT_MONTHS_TH[month - 1]} ${yearIn(year, lang)}` : `${day} ${SHORT_MONTHS_EN[month - 1]} ${yearIn(year, lang)}`
 }
 
 /** "December 2026", "ธันวาคม 2569". */

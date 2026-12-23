@@ -10,6 +10,7 @@ import { findDays } from '../calendar/gooddays/finder.ts'
 import { ART_NAMES } from '../calendar/gooddays/types.ts'
 import { purposeById } from '../calendar/purposes.ts'
 import { BANGKOK, addDays } from '../core/time/index.ts'
+import { setYears } from '../i18n/years.ts'
 import { lensArts, type Lens } from '../shared/lens/lens.ts'
 import { goodDayArts } from './input.ts'
 import { reminderEvents, reminderFile } from './calendar.ts'
@@ -316,6 +317,14 @@ describe('in the Android app', () => {
     await m.planReminders()
     // Only ours: number 5 is someone else's.
     expect([...phone.pending.keys()]).toEqual([5])
+  })
+  it('plans again when the years change between พ.ศ. and ค.ศ., as the notices hold dates', async () => {
+    const m = await load()
+    setReminders({ on: ['colour'] })
+    await m.planReminders()
+    setYears('be')
+    await m.planReminders()
+    expect(phone.log).toEqual(['schedule', 'cancel', 'schedule'])
   })
   it('clears notices from days gone by', async () => {
     const m = await load()

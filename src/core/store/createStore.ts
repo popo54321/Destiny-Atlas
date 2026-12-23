@@ -1,4 +1,4 @@
-// The small store behind each saved setting (docs/architecture.md, PR 4):
+// The small store behind each saved setting:
 // a getter plus listeners, so every component using it re-renders together.
 // No React here; `useStore` in hooks.ts connects a store to components.
 export interface Store<T> {

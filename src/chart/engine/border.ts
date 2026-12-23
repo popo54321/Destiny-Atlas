@@ -9,7 +9,7 @@ import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
 export type { BorderPick } from './borderPick.ts'
 
 /** How near an odd hour (01:00, 03:00 …) counts as near. The app's own setting. */
-export const NEAR_MINUTES = 15
+const NEAR_MINUTES = 15
 
 /** The two-hour slot of a time. */
 export const slotOf = (t: { hour: number }): Branch => BRANCHES[Math.floor((t.hour + 1) / 2) % 12]

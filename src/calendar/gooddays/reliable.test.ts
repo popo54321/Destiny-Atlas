@@ -14,7 +14,7 @@ import { computeChart } from '../../chart/engine/chart.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { purposeById } from '../purposes.ts'
 import { YA_WORDS } from '../../yearahead/words.ts'
-import { artDay } from './finder.ts'
+import { run } from './agree.ts'
 import { gdPerson, type GdPerson } from './person.ts'
 import type { ArtDay } from './types.ts'
 
@@ -25,7 +25,7 @@ const PEOPLE = [friday, born(1990, 1, 7, 10, 0, 'female'), born(1970, 6, 22, 3, 
 
 function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = friday, opts: { plain?: boolean; lang?: 'en' | 'th' } = {}): ArtDay {
   const [year, month, d] = iso.split('-').map(Number)
-  return artDay(art, { date: { year, month, day: d }, iso, weekday: new Date(Date.UTC(year, month - 1, d)).getUTCDay(), purpose: purposeById(purpose)!, person, place: BANGKOK, daytimeOnly: true, plain: true, ...opts })!
+  return run(art, { date: { year, month, day: d }, iso, weekday: new Date(Date.UTC(year, month - 1, d)).getUTCDay(), purpose: purposeById(purpose)!, person, place: BANGKOK, daytimeOnly: true, plain: true, ...opts })!
 }
 /** Every `step`th day of 2027. */
 const year2027 = (step = 1) =>
@@ -329,7 +329,7 @@ describe('the best time, the hour table and the advice agree', () => {
   it('names the early Rat hour as 00:00 to 01:00 and never the 23:00 half with it', () => {
     for (const iso of year2027(3)) {
       const [y, m, d] = iso.split('-').map(Number)
-      const r = artDay('bazi', { date: { year: y, month: m, day: d }, iso, weekday: 0, purpose: purposeById('contract')!, person: friday, place: BANGKOK, daytimeOnly: false })!
+      const r = run('bazi', { date: { year: y, month: m, day: d }, iso, weekday: 0, purpose: purposeById('contract')!, person: friday, place: BANGKOK, daytimeOnly: false })!
       expect(r.best ?? '').not.toContain('23:00–01:00')
       for (const [from, to] of ranges(r.best)) for (const s of r.slots!.filter((x) => x.from < to && x.to > from)) expect(s.rating, `${iso} ${r.best}`).toBe('good')
     }

@@ -7,8 +7,8 @@ import { gdPerson } from './person.ts'
 import { findDays } from './finder.ts'
 import { rokuyoSlots } from '../../arts/ninestar/goodDays.ts'
 import { ART_ORDER, type ArtDay, type Place } from './types.ts'
-import { EN } from './words.ts'
-import { ACTIVITY_TH, TH } from './words.th.ts'
+import { ACTIVITY_TH } from '../../core/almanac/almanac.ts'
+import { gdWords } from './wordSet.ts'
 
 const birth = (year: number, month: number, day: number, hour: number, minute: number, gender: 'male' | 'female') =>
   computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
@@ -33,7 +33,7 @@ describe('Good days in Thai', () => {
   })
 
   it('has a Thai note for every rokuyo stretch', () => {
-    for (const r of ROKUYO) expect(TH.japanese.rokuyoHours[r].length).toBe(EN.japanese.rokuyoHours[r].length)
+    for (const r of ROKUYO) expect(gdWords('th').japanese.rokuyoHours[r].length).toBe(gdWords().japanese.rokuyoHours[r].length)
   })
 
   it('keeps rokuyo slot times the same in both languages', () => {

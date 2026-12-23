@@ -1,10 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import {
-  GOOD_DAYS_IN_GROUP,
+  NAME_IN_GROUP,
   GRADE_WORD,
   SLOT_WORD,
   MATCH_TONE_WORD,
-  TODAY_IN_GROUP,
   YEAR_TONE_WORD,
   wordsIn,
 } from '.'
@@ -31,10 +30,8 @@ describe('tone words', () => {
     expect(agree('good')).toEqual(GRADE_WORD.Good)
   })
 
-  it('keeps the pages whose words differ apart', () => {
-    expect(GOOD_DAYS_IN_GROUP.bazi.th).toBe('ปฏิทินจีนและดวงจีน')
-    expect(TODAY_IN_GROUP.bazi.th).toBe('ปฏิทินจีนและดวงจีน')
-    expect(GOOD_DAYS_IN_GROUP.bazi.en).toBe(TODAY_IN_GROUP.bazi.en)
+  it('names the Chinese row for a group of arts', () => {
+    expect(NAME_IN_GROUP.bazi).toEqual({ en: 'Almanac and Bazi', th: 'ปฏิทินจีนและดวงจีน' })
   })
 
   it('gives one language of a table', () => {

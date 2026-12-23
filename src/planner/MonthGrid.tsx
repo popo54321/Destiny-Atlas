@@ -14,6 +14,26 @@ import './planner.css'
 /** The all-traditions result for a day: undefined while it is still being worked out. */
 export type HeadOf = (iso: string) => RowResult | null | undefined
 
+/** What the day brings the person, how it sits with them, and its links to their birth year and day. */
+export function DayBrings({ d, lang }: { d: PlanDay; lang: Lang }) {
+  const w = pick(PLANNER_WORDS, lang)
+  return (
+    <>
+      <p className="plan-brings">
+        {w.brings(PLAIN_LUCK[lang].godShort[d.god])}
+        {d.verdict !== 'mixed' && <b className={d.verdict === 'favourable' ? 'good' : 'bad'}> · {d.verdict === 'favourable' ? w.you.good : w.you.bad}</b>}
+      </p>
+      {d.links.length > 0 && (
+        <p className="plan-links">
+          {d.links.map((l) => (
+            <span key={l.kind + l.with} className={`plan-link ${l.kind}`}>{w[l.kind][l.with]}</span>
+          ))}
+        </p>
+      )}
+    </>
+  )
+}
+
 function Cell({ d, lang, head }: { d: PlanDay; lang: Lang; head?: HeadOf }) {
   const w = pick(PLANNER_WORDS, lang)
   const tone = officerTone(d.officer)
@@ -27,17 +47,7 @@ function Cell({ d, lang, head }: { d: PlanDay; lang: Lang; head?: HeadOf }) {
         <span className={`plan-kind ${tone ?? ''}`}>{officerWord(d.officer, lang)}</span>
         {v && <span className={`agree-badge plan-grade ${h?.raw === 'split' && !h.settledBy ? 'split' : v}`} title={w.together}>{pick(AGREE_WORDS, lang).verdict[v]}</span>}
       </header>
-      <p className="plan-brings">
-        {w.brings(PLAIN_LUCK[lang].godShort[d.god])}
-        {d.verdict !== 'mixed' && <b className={d.verdict === 'favourable' ? 'good' : 'bad'}> · {d.verdict === 'favourable' ? w.you.good : w.you.bad}</b>}
-      </p>
-      {d.links.length > 0 && (
-        <p className="plan-links">
-          {d.links.map((l) => (
-            <span key={l.kind + l.with} className={`plan-link ${l.kind}`}>{w[l.kind][l.with]}</span>
-          ))}
-        </p>
-      )}
+      <DayBrings d={d} lang={lang} />
       <p className="plan-tip">{w.tip[d.officer]}</p>
       <p className="plan-foot">
         <span>{w.direction(directionWord(d.direction, lang))}</span>

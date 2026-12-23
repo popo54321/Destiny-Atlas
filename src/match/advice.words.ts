@@ -8,7 +8,6 @@ export interface AdviceWords {
   watch: string
   roles: string
   whatToDo: string
-  seenIn: string
   topic: Record<Topic, string>
   tip: Record<Topic, Record<Bond, string>>
   /** How to use what goes well, by what it is about; 'all' when an art gives one overall mood. */
@@ -27,7 +26,6 @@ const EN: AdviceWords = {
   watch: 'What to watch',
   roles: 'Who does what',
   whatToDo: 'What to do:',
-  seenIn: 'Seen in',
   topic: {
     talk: 'How you talk to each other',
     money: 'Money and credit',
@@ -162,7 +160,6 @@ const TH: AdviceWords = {
   watch: 'เรื่องที่ต้องระวัง',
   roles: 'ใครเหมาะกับหน้าที่ไหน',
   whatToDo: 'ควรทำ',
-  seenIn: 'เห็นใน',
   topic: {
     talk: 'วิธีพูดคุยกัน',
     money: 'เรื่องเงินและผลงาน',

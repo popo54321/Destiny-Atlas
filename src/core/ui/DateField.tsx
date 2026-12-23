@@ -4,6 +4,7 @@
 // A year typed in the other count is understood too (2537 and 1994 never overlap).
 import { useId, useState, type ReactNode } from 'react'
 import { MONTHS_EN, MONTHS_TH } from '../../i18n/dates.ts'
+import { daysInMonth, pad2 } from '../time/index.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { eraName, eraYear, oldThaiYear, typedYear, useYears, yearIn } from '../../i18n/years.ts'
 import './dateField.css'
@@ -14,14 +15,11 @@ interface Parts {
   y: string
 }
 
-const pad = (n: number, len = 2) => String(n).padStart(len, '0')
-const daysIn = (year: number, month: number) => new Date(Date.UTC(year, month, 0)).getUTCDate()
-
 /** The date the boxes hold, or '' while it is not a whole, real one. */
 function isoOf({ d, m, y }: Parts): string {
   const year = typedYear(y)
-  if (!d || !m || !year || Number(d) > daysIn(year, Number(m))) return ''
-  return `${pad(year, 4)}-${m}-${d}`
+  if (!d || !m || !year || Number(d) > daysInMonth(year, Number(m))) return ''
+  return `${year}-${m}-${d}`
 }
 
 const WORDS = {
@@ -100,7 +98,7 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
         <select aria-label={w.day} value={parts.d} disabled={disabled} onChange={(e) => change({ d: e.target.value })}>
           <option value="">{w.day}</option>
           {Array.from({ length: 31 }, (_, i) => (
-            <option key={i} value={pad(i + 1)}>
+            <option key={i} value={pad2(i + 1)}>
               {i + 1}
             </option>
           ))}
@@ -108,7 +106,7 @@ export default function DateField({ label, value, onChange, min = '1800-01-01', 
         <select aria-label={w.month} value={parts.m} disabled={disabled} onChange={(e) => change({ m: e.target.value })}>
           <option value="">{w.month}</option>
           {(lang === 'th' ? MONTHS_TH : MONTHS_EN).map((name, i) => (
-            <option key={name} value={pad(i + 1)}>
+            <option key={name} value={pad2(i + 1)}>
               {name}
             </option>
           ))}

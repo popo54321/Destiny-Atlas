@@ -3,9 +3,10 @@
 import { pick, tr, type Lang } from '../i18n/lang.ts'
 import { MATCH_WORDS } from './words.ts'
 import type { ArtMatch, MatchPerson, MatchPoint, MatchTone, Purpose } from './types.ts'
+import { hhmm, isoOf } from '../core/time/index.ts'
 import { safeOr } from '../core/text/index.ts'
 import { MATCH_TONE_WORD } from '../core/tone/index.ts'
-import { combineRow, MATCH_TOPICS, type ArtScore, type MatchTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
+import { combineRow, MATCH_TOPICS, WEIGHT, type ArtScore, type MatchTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
 import { ARTS, ART_BASE, FIRST_NINE, ORDER } from '../arts/registry.ts'
 import { systemText } from '../systems/systems.ts'
 import { note, overallScore, say } from './types.ts'
@@ -45,7 +46,7 @@ const VERDICT_OF: Record<MatchTone, Verdict> = { good: 'good', mixed: 'mixed', h
  * one-mood art. An art that leans on the birth hour counts half when either hour is unknown.
  * The user's own tradition counts double but does not settle a split.
  */
-export function matchTogether(arts: ArtMatch[], timesKnown = true, own: TraditionId | null = null): Match['together'] {
+function matchTogether(arts: ArtMatch[], timesKnown = true, own: TraditionId | null = null): Match['together'] {
   const out = {} as Match['together']
   const counted = arts.filter((m) => !m.uncounted)
   for (const row of MATCH_ROWS) {
@@ -54,7 +55,7 @@ export function matchTogether(arts: ArtMatch[], timesKnown = true, own: Traditio
       const hour = ARTS[m.art].topics?.hour && !timesKnown
       const mood = row !== 'overall' && m.mood
       const score = row === 'overall' || m.mood ? overallScore(m.score) : (m.topics?.[row] ?? null)
-      return { art: m.art, tradition: ART_BASE[m.art].tradition, score, weight: mood || hour ? 0.5 : 1, ...(mood ? { half: 'mood' as const } : hour ? { half: 'hour' as const } : {}), ...(voice ? { voice } : {}), why: m.headline }
+      return { art: m.art, tradition: ART_BASE[m.art].tradition, score, weight: mood || hour ? WEIGHT.half : 1, ...(mood ? { half: 'mood' as const } : hour ? { half: 'hour' as const } : {}), ...(voice ? { voice } : {}), why: m.headline }
     })
     out[row] = combineRow(scores, { own, settle: false, solo: counted.length === 1 })
   }
@@ -131,7 +132,7 @@ export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: stri
   const born = (p: MatchPerson) => {
     const d = p.birth
     const t = p.chart.input.time
-    return `${d.year}-${String(d.month).padStart(2, '0')}-${String(d.day).padStart(2, '0')}${t ? ` ${String(t.hour).padStart(2, '0')}:${String(t.minute).padStart(2, '0')}` : ' (time unknown)'}, ${p.chart.input.gender}`
+    return `${isoOf(d)}${t ? ` ${hhmm(t.hour * 60 + t.minute)}` : ' (time unknown)'}, ${p.chart.input.gender}`
   }
   const lines = [
     `Compatibility (${PURPOSE_EN[m.purpose]}): ${a.name} and ${b.name}`,

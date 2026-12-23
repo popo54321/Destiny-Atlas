@@ -69,7 +69,8 @@ const GRAHA_TH: Record<Graha, string> = { Sun: 'อาทิตย์', Moon: '�
 const GRAHA_SA_TH: Record<Graha, string> = { Sun: 'สูรยะ', Moon: 'จันทระ', Mars: 'มังคละ', Mercury: 'พุธ', Jupiter: 'คุรุ', Venus: 'ศุกระ', Saturn: 'ศนิ', Rahu: 'ราหู', Ketu: 'เกตุ' }
 const graha = (p: Graha) => `ดาว${GRAHA_TH[p]}`
 const grahas = (ps: Graha[]) => list(ps.map(graha))
-const sign = (s: number) => `ราศี${SIGN_TH[s]}`
+/** The library's names, but for Gemini: it writes มิถุน, and the app writes เมถุน everywhere. */
+export const sign = (s: number) => `ราศี${s === 2 ? 'เมถุน' : SIGN_TH[s]}`
 const nak = (n: number) => `นักษัตร${NAKSHATRA_TH[n]}`
 const norm = (x: number) => ((x % 360) + 360) % 360
 const pos = (lon: number) => `${fmtDm(norm(lon) % 30)} ${sign(Math.floor(norm(lon) / 30))}`
