@@ -6,7 +6,7 @@ import { familyInfo } from '../../systems/groups.ts'
 import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
 import { systemText } from '../../systems/systems.ts'
 import { getFollowed } from './customs.ts'
-import { getLensState, holdsFirstNine, isWide, lensCultures, mixParts, shownOrigins, wholeFamily, type CultureFilter, type Lens } from './lens.ts'
+import { broughtBy, getLensState, holdsFirstNine, isWide, mixParts, shownOrigins, wholeFamily, type CultureFilter, type Lens } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
 
 /** A culture's or any other people's name in the reader's language. */
@@ -44,7 +44,7 @@ export function lensLabel(lens: Lens, lang: Lang): string {
 
 /** What "mine" is called on a page: the choice, with the peoples followed for their customs ("Thai + Turkish", "Thai + 3 more"). */
 export function mineLabel(lang: Lang, lens: Lens = getLensState().lens): string {
-  const more = getFollowed().filter((o) => !(lensCultures(lens) as readonly OriginId[]).includes(o))
+  const more = getFollowed().filter((o) => !broughtBy(o, lens))
   if (!more.length) return lensLabel(lens, lang)
   const names = [lensLabel(lens, lang), ...more.map((o) => cultureName(o, lang))]
   return names.length > 3 ? pick(LENS_WORDS, lang).andMore(names[0], names.length - 1) : names.join(' + ')

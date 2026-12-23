@@ -9,9 +9,9 @@ import { _resetPeopleCache, activePerson, addPerson, setActive } from '../../peo
 import { EMPTY_VOW, _resetVowsCache, addVow, getVows } from '../../people/vows.ts'
 import { CHANTS } from '../../sections/chants/data.ts'
 import { CHANTS_WORLD } from '../../sections/chants/handle.ts'
-import { OTHER_VOWS } from '../../sections/chants/others.ts'
+import { OTHER_CHANTS, OTHER_VOWS } from '../../sections/chants/others.ts'
 import { _resetFollowed } from '../../shared/lens/customs.ts'
-import { _resetLensCache } from '../../shared/lens/lens.ts'
+import { _resetLensCache, isOwn } from '../../shared/lens/lens.ts'
 import BirthdayPage from '../birth/BirthdayPage.tsx'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
 import PrayPage from '../pray/PrayPage.tsx'
@@ -68,7 +68,10 @@ const vowsPage = () => show(<VowsPage go={go} tabs={[]} />)
 describe('the chants page', () => {
   it('lists every chant, and links the birthday prayer and the promises', () => {
     chantsPage()
-    expect(box.querySelectorAll('.shelf-card')).toHaveLength(CHANTS.length + 1)
+    // With everything chosen, the prayers of the other peoples with an art are in the page too (J124).
+    const own = OTHER_CHANTS.filter((c) => isOwn({ origins: c.origins ?? [] }))
+    expect(own.length).toBeGreaterThan(0)
+    expect(box.querySelectorAll('.shelf-card')).toHaveLength(CHANTS.length + own.length + 1)
     card('The prayer of your birth day')
     expect(go).toHaveBeenLastCalledWith('birthday')
     tap('My promises and thanks')

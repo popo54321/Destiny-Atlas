@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { MOLES, MOLE_BOOKS, MOLE_DOCTOR, MOLE_SOURCES, moleById, nearestMole, type MolePlace, type MoleReading } from '../../sections/signs/moles.ts'
-import { inFilter } from '../../shared/lens/lens.ts'
+import { inFilter, isMine } from '../../shared/lens/lens.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { useWorld } from '../../shared/lens/useWorld.ts'
@@ -72,9 +72,9 @@ export function Moles() {
   const [tradition, setTradition] = useCultureFilter(MOLE_BOOKS)
   const place = id ? moleById(id) : undefined
   const shown = MOLE_BOOKS.filter((t) => inFilter(tradition, t))
-  // The rest of the world's readings (J104): open for the peoples a person follows, folded for everybody else.
+  // The rest of the world's readings (J104): open for the peoples a person chose or follows, folded for everybody else.
   const world = useWorld(SIGNS_WORLD).moles
-  const followed = useFollowed()
+  useFollowed()
   const folds = useFolds()
   const more = world.filter((m) => m.place === id)
 
@@ -119,11 +119,11 @@ export function Moles() {
               {shown.map((t) => (
                 <Reading key={t} id={t} title={w[t]} r={place[t]} />
               ))}
-              {more.filter((m) => followed.includes(m.tradition)).map((m) => (
+              {more.filter((m) => isMine(m.tradition)).map((m) => (
                 <Reading key={m.tradition} id={m.tradition} title={words.traditions[m.tradition]} r={m} />
               ))}
             </ul>
-            <WorldFold entries={more.filter((m) => !followed.includes(m.tradition))} peopleOf={(m) => [m.tradition]} folds={folds}>
+            <WorldFold entries={more.filter((m) => !isMine(m.tradition))} peopleOf={(m) => [m.tradition]} folds={folds}>
               {(l) => <ul className="sign-readings">{l.map((m) => <Reading key={m.tradition} id={m.tradition} title={words.traditions[m.tradition]} r={m} />)}</ul>}
             </WorldFold>
           </Part>

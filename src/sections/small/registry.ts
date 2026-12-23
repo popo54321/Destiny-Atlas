@@ -10,7 +10,7 @@ import type { CultureId } from '../../arts/ids.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { SMALL_WORDS } from '../../pages/small/words.ts'
-import { ORIGINS, REGIONS, shownWith, type OriginId, type Region } from '../../systems/regions.ts'
+import { ORIGINS, type OriginId } from '../../systems/regions.ts'
 import { CAREFUL_YEARS_WORDS } from './carefulYearsWords.ts'
 import { LIFE_WORDS } from './lifeGraphText.ts'
 import { YEAR_WEEKDAYS_WORDS } from './yearWeekdaysWords.ts'
@@ -291,16 +291,6 @@ export const SMALL_ARTS: readonly SmallArt[] = [
 
 /** The small arts that answer one question. */
 export const smallArtsOn = (question: SmallQuestion, list: readonly SmallArt[] = SMALL_ARTS): SmallArt[] => list.filter((a) => a.answers === question)
-
-/** The same arts with those of the person's own peoples first, each group in the list's order. */
-export function yoursFirst(list: readonly SmallArt[], own: readonly OriginId[]): SmallArt[] {
-  const yours = (a: SmallArt) => shownWith({ origins: [a.origin] }).some((o) => own.includes(o))
-  return [...list.filter(yours), ...list.filter((a) => !yours(a))]
-}
-
-/** The parts of the world the arts come from, each with its own of them. */
-export const smallRegions = (list: readonly SmallArt[]): { region: Region; arts: SmallArt[] }[] =>
-  REGIONS.map((region) => ({ region, arts: list.filter((a) => ORIGINS[a.origin].region === region.id) })).filter((r) => r.arts.length)
 
 /** How many small arts a page other than Short readings shows. */
 export const SMALL_MOST = 2

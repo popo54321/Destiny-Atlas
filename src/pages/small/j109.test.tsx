@@ -7,7 +7,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
 import { SMALL_ARTS } from '../../sections/small/registry.ts'
-import { _resetFollowed } from '../../shared/lens/customs.ts'
+import { _resetFollowed, setFollowed } from '../../shared/lens/customs.ts'
 import { setLens } from '../../shared/lens/lens.ts'
 import ShortPage from './ShortPage.tsx'
 
@@ -43,6 +43,7 @@ function show(ids?: string[]) {
   act(() => root!.render(<ShortPage go={() => {}} list={ids ? SMALL_ARTS.filter((a) => ids.includes(a.id)) : SMALL_ARTS} />))
 }
 async function card(id: string): Promise<HTMLElement> {
+  act(() => setFollowed(SMALL_ARTS.map((a) => a.origin))) // so that it stands in the page, not in the closed line
   show([id])
   const fold = box.querySelector<HTMLDetailsElement>('.short-part > details')!
   act(() => {

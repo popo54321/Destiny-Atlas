@@ -175,7 +175,7 @@ describe('the ages page', () => {
   })
 })
 
-it('counts the lists for “Customs only”, each under its own tab', async () => {
+it('counts the lists for the customs in “What to see”, each under its own tab', async () => {
   const of = await customsOf()
   expect(of.get('burmese')).toContain('birthday')
   expect(of.get('newar')).toEqual(['chong'])

@@ -17,7 +17,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { ORIGIN_NAMES } from '../../systems/regions.ts'
 import { addDays } from '../../core/time/index.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
-import { lensCultures, useLens } from '../../shared/lens/lens.ts'
+import { broughtBy, useLens } from '../../shared/lens/lens.ts'
 import { downloadIcs } from '../gooddays/ics.ts'
 import { REMINDERS_WORDS } from './words.ts'
 import './reminders.css'
@@ -41,7 +41,7 @@ export default function RemindersPage() {
   const [count, setCount] = useState<number | null>(null)
   const lens = useLens()
   const followed = useFollowed()
-  const others = followed.filter((o) => !lensCultures(lens.lens).some((c) => c === o))
+  const others = followed.filter((o) => !broughtBy(o, lens.lens))
   const here = useRef(true)
   useEffect(() => {
     here.current = true

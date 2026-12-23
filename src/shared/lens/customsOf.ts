@@ -1,4 +1,4 @@
-// Which peoples beyond the first six have customs in the app, for "Customs only" in "What to see" (J100).
+// Which peoples beyond the first six have customs in the app, for the customs in "What to see" (J100).
 import { SECTIONS } from '../../sections/registry.ts'
 import { allWorlds, peopleOf } from '../../sections/world.ts'
 import { FIRST_SIX, type OriginId } from '../../systems/regions.ts'

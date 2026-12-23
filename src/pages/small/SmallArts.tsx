@@ -3,24 +3,17 @@
 import { createElement, useEffect, useState } from 'react'
 import type { CultureId } from '../../arts/ids.ts'
 import { pick } from '../../i18n/lang.ts'
-import { smallArtsBeside, type SmallArt, type SmallCard, type SmallCardProps, type SmallQuestion } from '../../sections/small/registry.ts'
+import { smallArtsBeside, type SmallArt, type SmallCardProps, type SmallQuestion } from '../../sections/small/registry.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { ORIGINS } from '../../systems/regions.ts'
+import { cardOf, fetchCard, preload } from './cards.ts'
 import { SHORT_WORDS } from './shortWords.ts'
 import './small.css'
-
-/** The cards fetched on this visit, so one opens at once the second time. */
-const loaded = new WeakMap<SmallArt['load'], SmallCard>()
-async function fetchCard(load: SmallArt['load']): Promise<SmallCard> {
-  const Card = await load()
-  loaded.set(load, Card)
-  return Card
-}
 
 /** The card itself. If its file can't be fetched, a line says so in its place and the page stays as it is. */
 function Card({ load, me }: { load: SmallArt['load']; me: SmallCardProps | null }) {
   const w = pick(SHORT_WORDS)
-  const [card, setCard] = useState(() => ({ Shown: loaded.get(load) ?? null }))
+  const [card, setCard] = useState(() => ({ Shown: cardOf(load) }))
   const [failed, setFailed] = useState(false)
   const [tries, setTries] = useState(0)
   const waiting = !card.Shown
@@ -63,10 +56,7 @@ export function SmallArtFold({ art, me, className, startOpen }: { art: SmallArt;
   const w = pick(SHORT_WORDS)
   const { load, needs } = art
   const ready = !needs.length || (me && (me.chart.input.time || !needs.includes('time')))
-  // Fetched as soon as the page is up, so the fold opens at once and still opens later with no internet.
-  useEffect(() => {
-    void fetchCard(load).catch(() => {})
-  }, [load])
+  useEffect(() => preload(art), [art])
   return (
     <Fold title={pick(art.name)} note={pick(art.note)} className={className} startOpen={startOpen}>
       <p className="small muted small-from">{w.from(pick(ORIGINS[art.origin].name), needs)}</p>

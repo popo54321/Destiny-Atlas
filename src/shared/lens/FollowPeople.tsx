@@ -4,7 +4,7 @@ import { useLang, pick } from '../../i18n/lang.ts'
 import type { OriginId } from '../../systems/regions.ts'
 import { toggleFollow, useFollowed } from './customs.ts'
 import { CUSTOMS_WORDS } from './customsWords.ts'
-import { lensCultures, useLens } from './lens.ts'
+import { broughtBy, useLens } from './lens.ts'
 import { cultureName } from './lensLabel.ts'
 import './lens.css'
 
@@ -13,8 +13,7 @@ export function FollowPeople({ origins }: { origins: readonly OriginId[] }) {
   const { lens } = useLens()
   const followed = useFollowed()
   const w = pick(CUSTOMS_WORDS, lang)
-  const chosen = lensCultures(lens) as readonly OriginId[]
-  if (!origins.length || origins.some((o) => chosen.includes(o))) return null
+  if (!origins.length || origins.some((o) => broughtBy(o, lens))) return null
   return (
     <div className="lens-follow" data-no-ask>
       <div>

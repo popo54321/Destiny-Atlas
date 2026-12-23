@@ -12,6 +12,7 @@ import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { ThaiWay } from '../../shared/lens/LensNote.tsx'
+import { isWide, useLens } from '../../shared/lens/lens.ts'
 import { useSplit, useWorld } from '../../shared/lens/useWorld.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { PlaceButton } from '../birth/Buttons.tsx'
@@ -140,6 +141,7 @@ export default function ChantsPage({ go }: TabProps) {
   const { chants: world } = useWorld(CHANTS_WORLD)
   const others = [...OTHER_CHANTS, ...world]
   const { near, rest } = useSplit(others, originsOf)
+  const wide = isWide(useLens().lens)
   const chant = open ? [...CHANTS, ...others].find((c) => c.id === open) : undefined
   if (chant)
     return (
@@ -148,18 +150,19 @@ export default function ChantsPage({ go }: TabProps) {
       </div>
     )
   const card = (c: Chant) => <ShelfCard key={c.id} title={`${c.icon} ${t(c.names)}`} text={t(c.about)} tags={[]} onOpen={() => show(c.id)} />
+  const prayers = near.length > 0 && (
+    <section className="chant-group">
+      <h3>{w.group.world}</h3>
+      <div className="shelf-cards">{near.map(card)}</div>
+    </section>
+  )
   return (
     <div className="shelf-page chants-page">
       <ShelfIntro pose="book" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
         <ThaiWay text={w.thaiFirst} />
       </ShelfIntro>
-      {near.length > 0 && (
-        <section className="chant-group">
-          <h3>{w.group.world}</h3>
-          <div className="shelf-cards">{near.map(card)}</div>
-        </section>
-      )}
+      {!wide && prayers}
       {CHANT_GROUPS.map((g) => (
         <section key={g} className="chant-group">
           <h3>{w.group[g]}</h3>
@@ -169,6 +172,8 @@ export default function ChantsPage({ go }: TabProps) {
           </div>
         </section>
       ))}
+      {/* With everything chosen, the page's own Thai chants are as much the person's as these. */}
+      {wide && prayers}
       <WorldFold entries={rest} peopleOf={originsOf} folds={folds}>
         {(l) => <div className="shelf-cards">{l.map(card)}</div>}
       </WorldFold>

@@ -139,7 +139,7 @@ describe('the header button', () => {
       fold.dispatchEvent(new Event('toggle'))
     })
     const bar = () => box.querySelector('.lens-clear')
-    expect(bar()!.textContent).toBe('3 tickedUntick all')
+    expect(bar()!.textContent).toBe('You ticked 3Untick all')
     act(() => button('Untick all').click())
     expect(getFollowed()).toEqual([])
     expect(JSON.parse(localStorage.getItem('bazi.customs.v1')!)).toEqual([])
@@ -151,7 +151,7 @@ describe('the header button', () => {
     // Ticking something after clearing starts a new list.
     act(() => button('Untick all').click())
     act(() => row('Korean').click())
-    expect(bar()!.textContent).toBe('1 tickedUntick all')
+    expect(bar()!.textContent).toBe('You ticked 1Untick all')
   })
   it('goes from many traditions back to one with a tap', () => {
     show(<LensChoices lang="en" />, { lens: 'mix:chinese+thai+western', combine: false, chosen: true })

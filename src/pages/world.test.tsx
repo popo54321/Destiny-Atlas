@@ -336,7 +336,7 @@ describe('a festival of a new people on Today, Home, the Calendar and in reminde
   })
 })
 
-describe('“Customs only” in What to see', () => {
+describe('the customs in What to see', () => {
   it('offers a people only when a topic has something of it, and says where', async () => {
     const has = await customsOf()
     expect(has.get('turkish')).toContain('charms')
@@ -347,18 +347,17 @@ describe('“Customs only” in What to see', () => {
     open(row)
     await act(async () => void (await customsOf()))
     expect([...row.querySelectorAll('.lens-row b')].map((b) => b.textContent)).toEqual(expect.arrayContaining(['Chinese', 'Japanese', 'Turkish', 'Greek', 'Iranian']))
-    expect(row.textContent).not.toContain('Thai')
+    expect(row.querySelector('.lens-locked')!.textContent).toBe('✓ThaiComes with your Thai arts🔒')
     press('Turkish')
     expect(getFollowed()).toEqual(['turkish'])
     expect(row.querySelector('summary')!.textContent).toContain('Turkish')
     expect(getLensState().lens).toBe('culture:thai')
   })
-  it('leaves the first six out with everything chosen, since they are all there', async () => {
+  it('locks each of the first six on with everything chosen, since they are all there', async () => {
     show(<LensChoices lang="en" />, 'all')
     open(box.querySelector<HTMLDetailsElement>('.lens-customs-fold')!)
     await act(async () => void (await customsOf()))
-    const names = [...box.querySelectorAll('.lens-customs b')].map((b) => b.textContent)
-    expect(names).toContain('Turkish')
-    expect(names).not.toContain('Japanese')
+    expect([...box.querySelectorAll('.lens-locked b')].map((b) => b.textContent).sort()).toEqual(['Chinese', 'Indian', 'Japanese', 'Korean', 'Thai', 'Western'])
+    expect([...box.querySelectorAll('.lens-customs b')].map((b) => b.textContent)).toContain('Turkish')
   })
 })

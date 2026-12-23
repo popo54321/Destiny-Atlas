@@ -68,3 +68,6 @@
 .lens-customs { display: grid; gap: 0.35rem; margin: 0.6rem 0 0; }
 .lens-customs h5 { margin: 0; font-size: 0.9rem; }
 .lens-customs-fold p { margin: 0; }
+/* A people that comes with a chosen tradition (J124): ticked, and not to be taken off here. */
+.lens-locked .lens-row { cursor: default; }
+.lens-locked p:not(:empty) { padding: 0.35rem 0.7rem 0; }
