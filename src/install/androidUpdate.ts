@@ -28,6 +28,8 @@ const ROOT = 'web'
 /** In each downloaded folder: every file's fingerprint, so the next update can copy from it. */
 const HASHES = 'files.json'
 const PARALLEL = 6
+/** How long new files may take to draw the app before they are given up. */
+const DRAWN_IN = 20_000
 const EVERY = 30 * 60_000
 
 /** -1, 0 or 1, comparing x.y.z numerically. */
@@ -104,6 +106,15 @@ export function onNativeUpdate(fn: () => void): () => void {
   return () => listeners.delete(fn)
 }
 
+/** The fingerprint version.json gives each file (vite.config.ts), from the file's bytes in base64. */
+async function fingerprint(base64: string): Promise<string> {
+  const text = atob(base64)
+  const bytes = new Uint8Array(text.length)
+  for (let i = 0; i < text.length; i++) bytes[i] = text.charCodeAt(i)
+  const sum = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))
+  return Array.from(sum.slice(0, 8), (b) => b.toString(16).padStart(2, '0')).join('')
+}
+
 // ---------- quiet moments ----------
 
 let background = false
@@ -117,6 +128,17 @@ async function fetchManifest(): Promise<SiteManifest> {
   const res = await fetch(`${LIVE_WEB_APP}version.json?t=${Date.now()}`, { cache: 'no-store' })
   if (!res.ok) throw new Error(`site answered ${res.status}`)
   return (await res.json()) as SiteManifest
+}
+
+/** True once the app has drawn something. The message in index.html for a start that fails (#late) is not the app. */
+async function drawn(): Promise<boolean> {
+  const until = performance.now() + DRAWN_IN
+  do {
+    const first = document.getElementById('root')?.firstElementChild
+    if (first && first.id !== 'late') return true
+    await new Promise((r) => setTimeout(r, 250))
+  } while (performance.now() < until)
+  return false
 }
 
 /** At start-up: keep files that started fine, give up on files that never started, tidy old downloads. */
@@ -134,6 +156,8 @@ async function confirmRunningFiles(): Promise<void> {
       lsSet(KEY_TRIES, null)
     }
   } else if (trying) {
+    // They run but draw nothing: give them up now, before they are kept for the next start.
+    if (!(await drawn())) return repairMissingFiles()
     lsSet(KEY_TRYING, null)
     lsSet(KEY_TRIES, null)
   }
@@ -166,15 +190,22 @@ export async function checkNativeUpdate(force = false): Promise<NativeUpdateStat
     const m = await fetchManifest()
     const verdict = shouldUse(m, BUILD.build ?? '', (await App.getInfo()).version, badBuilds())
     if (verdict !== 'ready') {
+      if (verdict === 'needsApk') lsSet(KEY_CHECKED, null) // said again at the next start, not only every half hour
       setState(verdict)
       return verdict
     }
     setState('downloading')
     const dir = `${ROOT}/${m.build}`
-    // Android's download ignores "recursive", so make every folder first.
-    const folders = new Set([dir, ...m.files.map((f) => `${dir}/${f.path}`.replace(/\/[^/]*$/, ''))])
-    for (const folder of [...folders].sort()) await Filesystem.mkdir({ path: folder, directory: Directory.Data, recursive: true }).catch(() => undefined)
     const prev = folderInUse((await WebView.getServerBasePath()).path)
+    // Downloads of other versions that were never finished: with the storage full, each would leave another one.
+    const { files: folders } = await Filesystem.readdir({ path: ROOT, directory: Directory.Data }).catch(() => ({ files: [] }))
+    for (const { name } of folders) {
+      if (name === m.build || name === prev || (await Filesystem.stat({ path: `${ROOT}/${name}/${HASHES}`, directory: Directory.Data }).catch(() => null))) continue
+      await Filesystem.rmdir({ path: `${ROOT}/${name}`, directory: Directory.Data, recursive: true }).catch(() => undefined)
+    }
+    // Android's download ignores "recursive", so make every folder first.
+    const needed = new Set([dir, ...m.files.map((f) => `${dir}/${f.path}`.replace(/\/[^/]*$/, ''))])
+    for (const folder of [...needed].sort()) await Filesystem.mkdir({ path: folder, directory: Directory.Data, recursive: true }).catch(() => undefined)
     let prevHashes: Record<string, string> = {}
     if (prev) {
       try {
@@ -187,21 +218,24 @@ export async function checkNativeUpdate(force = false): Promise<NativeUpdateStat
     const total = m.files.reduce((s, f) => s + f.size, 0) || 1
     progress = { done: 0, total }
     notify()
+    /** The file is there, whole and the right one. */
+    const isRight = async (f: SiteManifest['files'][number]): Promise<boolean> => {
+      const path = `${dir}/${f.path}`
+      try {
+        if ((await Filesystem.stat({ path, directory: Directory.Data })).size !== f.size) return false
+        return (await fingerprint((await Filesystem.readFile({ path, directory: Directory.Data })).data as string)) === f.hash
+      } catch {
+        return false
+      }
+    }
     const one = async (f: SiteManifest['files'][number]) => {
       const path = `${dir}/${f.path}`
-      const have = await Filesystem.stat({ path, directory: Directory.Data }).catch(() => null)
-      if (!(have && have.size === f.size)) {
-        let copied = false
-        if (prev && prevHashes[f.path] === f.hash) {
-          copied = await Filesystem.copy({ from: `${ROOT}/${prev}/${f.path}`, to: path, directory: Directory.Data, toDirectory: Directory.Data })
-            .then(() => Filesystem.stat({ path, directory: Directory.Data }))
-            .then((s) => s.size === f.size)
-            .catch(() => false)
-        }
-        if (!copied) {
+      if (!(await isRight(f))) {
+        const copy = !!prev && prevHashes[f.path] === f.hash
+        if (copy) await Filesystem.copy({ from: `${ROOT}/${prev}/${f.path}`, to: path, directory: Directory.Data, toDirectory: Directory.Data }).catch(() => undefined)
+        if (!copy || !(await isRight(f))) {
           await Filesystem.downloadFile({ url: `${LIVE_WEB_APP}${f.path}?b=${m.build}`, path, directory: Directory.Data, recursive: true })
-          const got = await Filesystem.stat({ path, directory: Directory.Data })
-          if (got.size !== f.size) throw new Error(`${f.path} did not download fully`)
+          if (!(await isRight(f))) throw new Error(`${f.path} did not arrive whole`)
         }
       }
       progress = { done: (progress?.done ?? 0) + f.size, total }
@@ -258,35 +292,17 @@ export function takeUpdatedNote(): boolean {
   return !!v
 }
 
-/** True for the browser's "could not load that part of the app" errors. */
-export function isMissingFileError(e: unknown): boolean {
-  return /dynamically imported module|Importing a module script failed|ChunkLoadError|Loading chunk/i.test(String((e as Error)?.message ?? e))
-}
-
-/**
- * A part of the app failed to load: in the Android app, go back to the files inside the APK and
- * forget the broken download; on the web, reload once. False if a repair was tried a moment ago.
- */
-export async function repairMissingFiles(): Promise<boolean> {
-  const KEY = 'holy-moo.update.repairedAt'
-  if (Date.now() - Number(ls(KEY) ?? '0') < 60_000) return false
-  lsSet(KEY, String(Date.now()))
-  if (!isNative()) {
-    location.reload()
-    return true
-  }
+/** A part of the app failed to load: go back to the files inside the APK and forget the broken download. */
+export async function repairMissingFiles(): Promise<void> {
   const { WebView } = await import('@capacitor/core')
   const { Filesystem, Directory } = await import('@capacitor/filesystem')
   const inUse = folderInUse((await WebView.getServerBasePath()).path)
-  if (!inUse) {
-    location.reload()
-    return true
-  }
+  if (!inUse) return location.reload()
   lsSet(KEY_BAD, JSON.stringify([...badBuilds(), inUse]))
+  lsSet(KEY_TRYING, null)
   lsSet(KEY_CHECKED, null)
   await Filesystem.rmdir({ path: `${ROOT}/${inUse}`, directory: Directory.Data, recursive: true }).catch(() => undefined)
   await WebView.setServerAssetPath({ path: 'public' })
-  return true
 }
 
 /** Called once from main.tsx in the Android app: confirm the running files, then check now and on every return. */

@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { thaiMethod } from './goodDaysMethod.ts'
 import { thaiMatchNames } from './matchNames.ts'
-import { thai as articleEn } from './article.ts'
-import { thai as articleTh } from './article.th.ts'
 import { thaiBase } from './base.ts'
 import { thaiExport } from './export.ts'
 import { thaiDaily } from './daily.ts'
@@ -29,5 +27,4 @@ export const thai: ArtModule = {
   lucky: thaiLucky,
   yearAhead: { month: yearMonth, keyDates: yearEvents, needsTime: true },
   topics: thaiTopics,
-  article: { en: articleEn, th: articleTh },
 }

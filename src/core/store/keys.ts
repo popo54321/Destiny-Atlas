@@ -96,6 +96,8 @@ export const KEYS = {
   vows: 'bazi.vows.v1',
   /** The size of the letters in the chants (src/pages/chants/chantSize.ts). Added 22 December 2026 (J35). */
   chantSize: 'bazi.chantSize.v1',
+  /** When "Later" was tapped on the card about a new Android app (src/install/NewApkCard.tsx), in milliseconds. Added 23 December 2026 (J122). */
+  newApkLater: 'holy-moo.newApkLater',
 } as const
 
 export type StorageKey = (typeof KEYS)[keyof typeof KEYS]

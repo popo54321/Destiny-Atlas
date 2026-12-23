@@ -91,6 +91,20 @@ describe('the panel', () => {
     await act(async () => button(w.open)!.click())
     expect([...host.querySelectorAll('input')].map((i) => i.checked)).toEqual([false, false])
   })
+  it('takes a picture with a name away at once when the name is unticked, so it can’t be saved', async () => {
+    await open()
+    const name = () => host.querySelector('input')!
+    await act(async () => name().click())
+    await vi.waitFor(() => expect(host.querySelector('.pic-box img')).toBeTruthy())
+    // Straight after the tap, before the new picture is drawn.
+    act(() => name().click())
+    expect(host.querySelector('.pic-box')).toBeNull()
+    await vi.waitFor(async () => {
+      await act(async () => {})
+      expect(host.querySelector('.pic-box img')).toBeTruthy()
+    })
+    expect(JSON.stringify(drawn.cards.at(-1))).not.toContain('Aom')
+  })
   it('offers a share sheet where the browser has one for pictures, and a download everywhere', async () => {
     await open()
     expect(button(w.save)).toBeTruthy()

@@ -3,8 +3,6 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
-import { tibetan as articleEn } from './article.ts'
-import { tibetan as articleTh } from './article.th.ts'
 import { tibetanBase } from './base.ts'
 import { tibetanExport } from './export.ts'
 import { tibetanGoodDay } from './goodDays.ts'
@@ -24,5 +22,4 @@ export const tibetan: ArtModule = {
   exportSize: { perDay: 110, profile: 1800, msPerDay: 0.02 },
   yearAhead: { year: tibetanYears, keyDates: tibetanDates },
   topics: tibetanTopics,
-  article: { en: articleEn, th: articleTh },
 }

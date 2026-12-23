@@ -8,6 +8,7 @@ import type { GdPerson } from '../calendar/gooddays/person.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { YA_WORDS } from './words.ts'
 import type { YaWords } from './words.types.ts'
+import { whole } from '../core/steps.ts'
 import { shiftMonth, type YearMonth } from '../core/time/index.ts'
 import { safeOr } from '../core/text/index.ts'
 import { msOf } from './dates.ts'
@@ -89,8 +90,13 @@ function yearsOf(id: ArtId, c: YaCtx): ArtYear[] {
   return read ? safeOr(() => read(c.p, c.from, c.to, c.w), []) : []
 }
 
+type Asked = [p: GdPerson, start: YearMonth, count?: number, lang?: Lang, own?: TraditionId | null, only?: readonly ArtId[]]
+
 /** The twelve months read by the arts given (the choice of what to see), or by the first nine. */
-export function yearAhead(p: GdPerson, start: YearMonth, count = 12, lang: Lang = 'en', own: TraditionId | null = null, only: readonly ArtId[] = firstNine(ORDER.yearAhead)): YearAhead {
+export const yearAhead = (...asked: Asked): YearAhead => whole(yearAheadInSteps(...asked))
+
+/** The same, stopping after each art's word on a month or a year, for the page (shared/useInSteps.ts). */
+export function* yearAheadInSteps(...[p, start, count = 12, lang = 'en', own = null, only = firstNine(ORDER.yearAhead)]: Asked): Generator<void, YearAhead> {
   const order = ORDER.yearAhead.filter((id) => only.includes(id))
   const w = pick(YA_WORDS, lang)
   const from = msOf({ ...start, day: 1 }, 0)
@@ -101,11 +107,23 @@ export function yearAhead(p: GdPerson, start: YearMonth, count = 12, lang: Lang 
   for (let k = 0; k < count; k++) {
     const { year, month } = shiftMonth(start, k)
     const mid = msOf({ year, month, day: 15 })
-    const arts = order.map((id) => monthOf(id, c, year, month, mid)).filter((x): x is ArtMonth => !!x)
+    const arts: ArtMonth[] = []
+    for (const id of order) {
+      const said = monthOf(id, c, year, month, mid)
+      if (said) arts.push(said)
+      yield
+    }
     months.push({ year, month, label: w.monthLabel(year, month), arts, ...monthTone(arts, c.opts) })
   }
-  const events = order.flatMap((id) => eventsOf(id, c)).sort((a, b) => msOf(a.date) - msOf(b.date))
-  return withRanks(months, events, c.opts, order.flatMap((id) => yearsOf(id, c)))
+  const events: YaEvent[] = []
+  const years: ArtYear[] = []
+  for (const id of order) {
+    events.push(...eventsOf(id, c))
+    yield
+    years.push(...yearsOf(id, c))
+    yield
+  }
+  return withRanks(months, events.sort((a, b) => msOf(a.date) - msOf(b.date)), c.opts, years)
 }
 
 /** A month's place in the ranking: its result first (Split below Good, above Mixed), then its score. */

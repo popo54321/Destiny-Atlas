@@ -1,6 +1,7 @@
 // Catches a crash inside one tab, so the rest of the app stays on screen and the
 // person sees what went wrong instead of a blank page.
 import { Component, type ReactNode } from 'react'
+import { isMissingFileError, repairIfMissing } from '../install/missingFile.ts'
 import { pick } from '../i18n/lang.ts'
 import { KEYS, remove, type StorageKey } from '../core/store/index.ts'
 import { PAGE_GUARD_WORDS as W } from './pageGuardWords.ts'
@@ -42,7 +43,7 @@ export default class PageGuard extends Component<Props, State> {
   componentDidCatch(error: Error, info: { componentStack?: string | null }) {
     console.error(`Page "${this.props.page}" crashed`, error, info.componentStack)
     // A part of the app that failed to load (an update half-arrived): fetch good files instead of showing the error.
-    void import('../install/androidUpdate.ts').then((m) => (m.isMissingFileError(error) ? m.repairMissingFiles() : false))
+    repairIfMissing(error)
   }
 
   private details(): string {
@@ -64,6 +65,17 @@ export default class PageGuard extends Component<Props, State> {
 
   render() {
     if (!this.state.error) return this.props.children
+    // A page's file that didn't load: React keeps the failure until the app itself reloads.
+    if (isMissingFileError(this.state.error))
+      return (
+        <div className="card error page-guard" role="alert">
+          <h2>{pick(W).notLoaded}</h2>
+          <p>{pick(W).connectAndTry}</p>
+          <div className="page-guard-actions">
+            <button onClick={() => location.reload()}>{pick(W).tryAgain}</button>
+          </div>
+        </div>
+      )
     return (
       <div className="card error page-guard" role="alert">
         <h2>{pick(W).pageError}</h2>

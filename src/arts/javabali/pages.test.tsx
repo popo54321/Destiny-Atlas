@@ -1,4 +1,5 @@
 // What Java and Bali say on the pages: the reading, opening days, the person's own count, couples and Export (ROADMAP J61).
+import { ART_ARTICLES } from '../articles.ts'
 import { describe, expect, it } from 'vitest'
 import '../everyArt.ts'
 import { ARTS, FIRST_NINE } from '../registry.ts'
@@ -81,7 +82,7 @@ describe('the reading', () => {
     }
   })
   it.each(LANGS)('says nothing that was left out, and puts the harsh old names only where all of them stand together (%s)', (lang) => {
-    const all = [...strings(JAVABALI_WORDS[lang]), ...strings(ARTS.javabali.article[lang]), ...strings(systemText('javabali', lang))]
+    const all = [...strings(JAVABALI_WORDS[lang]), ...strings(ART_ARTICLES.javabali[lang]), ...strings(systemText('javabali', lang))]
     for (const s of all) {
       expect(s).not.toMatch(SIGNS)
       expect(s).not.toMatch(lang === 'en' ? NEVER : NEVER_TH)

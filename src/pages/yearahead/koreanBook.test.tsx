@@ -14,6 +14,8 @@ import { setLang } from '../../i18n/lang.ts'
 import { setLens, type Lens } from '../../shared/lens/lens.ts'
 import YearAheadPage from './YearAheadPage.tsx'
 
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
+
 let root: Root | null = null
 let box: HTMLDivElement
 beforeAll(async () => {

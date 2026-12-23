@@ -4,12 +4,14 @@
 import { useEffect, useState } from 'react'
 import { pick, useLang } from '../i18n/lang.ts'
 import { ANDROID_RELEASES_PAGE, LIVE_WEB_APP, ANDROID_APK_URL, showAndroidDownload } from './android.ts'
-import { CHANGELOG } from './changelog.ts'
+import type { ChangeEntry } from './changelog.ts'
 import { applyUpdate, BUILD, buildDate, checkForUpdate, currentAppKind, type AppKind, type UpdateCheck } from './updates.ts'
-import { isStandalone } from './install.ts'
 import { INSTALL_WORDS as W } from './words.ts'
-import { isNative } from './native.ts'
-import type { NativeUpdateState } from './androidUpdate.ts'
+import { isNative, isStandalone } from './native.ts'
+import { repairIfMissing } from './missingFile.ts'
+import { downloadPeople } from '../people/people.ts'
+import { savingData, storeApp, useOffline } from './offline.ts'
+import { useNativeUpdate } from './useNativeUpdate.ts'
 
 /** The card's id, for the "Get the app" link near the top of the home page. */
 export const APP_CARD_ID = 'app-and-updates'
@@ -23,29 +25,39 @@ function onAndroidBrowser(): boolean {
   })
 }
 
+/** Whether every page is on this device, or how far that is. Nothing until the offline worker has answered. */
+function OfflineLine() {
+  const [lang] = useLang()
+  const w = pick(W, lang)
+  const s = useOffline()
+  if (isNative() || s?.all) return <p className="small">✅ {w.offlineReady}</p>
+  if (!s) return null
+  const percent = s.percent ?? 0
+  if (!s.resting) return <p className="small" role="status">{w.offlineStoring(percent)}</p>
+  if (!savingData()) return <p className="small">{w.offlinePaused(percent)}</p>
+  return (
+    <p className="small">
+      {w.offlineAsk(s.size ? Math.max(1, Math.round((s.size * (1 - percent / 100)) / 1e6)) : 0)}{' '}
+      <button className="btn secondary" onClick={() => void storeApp(true)}>
+        {w.offlineGet}
+      </button>
+    </p>
+  )
+}
+
 interface Props {
   /** For tests: how the page is running, and whether it is an Android browser. */
   kind?: AppKind
   androidBrowser?: boolean
 }
 
-/** The Android app's update state, for the card. Nothing on the web. */
-function useNativeUpdate(): { state: NativeUpdateState; percent: number; updated: boolean } {
-  const [v, setV] = useState<{ state: NativeUpdateState; percent: number; updated: boolean }>({ state: 'none', percent: 0, updated: false })
+/** Whether the Android app has just updated itself: told once. */
+function useJustUpdated(): boolean {
+  const [updated, setUpdated] = useState(false)
   useEffect(() => {
-    if (!isNative()) return
-    let off = () => {}
-    void import('./androidUpdate.ts').then((m) => {
-      const read = (updated: boolean) => {
-        const { state, progress } = m.nativeUpdateState()
-        setV((old) => ({ state, percent: progress ? Math.round((100 * progress.done) / progress.total) : 0, updated: updated || old.updated }))
-      }
-      read(m.takeUpdatedNote())
-      off = m.onNativeUpdate(() => read(false))
-    })
-    return () => off()
+    if (isNative()) void import('./androidUpdate.ts').then((m) => m.takeUpdatedNote() && setUpdated(true))
   }, [])
-  return v
+  return updated
 }
 
 export default function AppCard({ kind = currentAppKind(), androidBrowser = onAndroidBrowser() }: Props) {
@@ -53,8 +65,10 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
   const w = pick(W, lang)
   const [check, setCheck] = useState<UpdateCheck | 'busy' | null>(null)
   const [history, setHistory] = useState(false)
+  const [changes, setChanges] = useState<ChangeEntry[]>([])
   const kindText = kind === 'android' ? w.kindAndroid : kind === 'homeScreen' ? w.kindHomeScreen : w.kindWebsite
   const native = useNativeUpdate()
+  const justUpdated = useJustUpdated()
   const runCheck = async () => {
     setCheck('busy')
     if (isNative()) {
@@ -66,17 +80,24 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
     setCheck(await checkForUpdate())
   }
 
+  /** The history is long, so it loads when first opened. */
+  const toggleHistory = () => {
+    setHistory(!history)
+    if (!changes.length) import('./changelog.ts').then((m) => setChanges(m.CHANGELOG), repairIfMissing)
+  }
+
   return (
     <section id={APP_CARD_ID} className="card app-card">
       <div>
       <h2>📲 {w.appAndUpdates}</h2>
       <p className="small">{w.youHave(buildDate(BUILD, lang), kindText)}</p>
       <p className="small muted">{w.updatesArriveByThemselves}</p>
+      <OfflineLine />
       <div className="btn-row">
         <button className="btn" onClick={() => void runCheck()} disabled={check === 'busy'}>
           🔍 {check === 'busy' ? w.checking : w.checkForNewVersion}
         </button>
-        <button className="btn secondary" onClick={() => setHistory(!history)} aria-expanded={history}>
+        <button className="btn secondary" onClick={toggleHistory} aria-expanded={history}>
           📜 {history ? w.hideUpdateHistory : w.updateHistory}
         </button>
       </div>
@@ -88,7 +109,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
           </button>
         </p>
       )}
-      {native.updated && <p className="small app-card-status">✨ {w.justUpdated}</p>}
+      {justUpdated && <p className="small app-card-status">✨ {w.justUpdated}</p>}
       {native.state === 'downloading' && (
         <p className="small app-card-status" role="status">
           {w.downloadingUpdate(native.percent)}
@@ -102,12 +123,19 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
           </button>
         </p>
       )}
-      {native.state === 'needsApk' && <p className="small app-card-status">{w.newAndroidAppNeeded}</p>}
+      {native.state === 'needsApk' && (
+        <p className="small app-card-status">
+          {w.newAndroidAppNeeded}{' '}
+          <button className="btn secondary" onClick={downloadPeople}>
+            {w.savePeopleFirst}
+          </button>
+        </p>
+      )}
       {check === 'latest' && <p className="small app-card-status">✅ {w.youHaveTheNewest}</p>}
       {check === 'failed' && <p className="small app-card-status">{w.couldNotCheck}</p>}
       {history && (
         <ol className="app-card-history">
-          {CHANGELOG.map((c, i) => {
+          {changes.map((c, i) => {
             const t = c[lang]
             return (
               <li key={i}>

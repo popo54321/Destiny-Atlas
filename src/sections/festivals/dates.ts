@@ -296,5 +296,15 @@ export function datesOf({ id, dates }: { id: string; dates?: (year: number) => F
   return v
 }
 
+/** Works out these festivals' dates one at a time, stopping after each: some take a phone a while. datesOf then has them at once. */
+export function* datesInSteps(festivals: readonly Parameters<typeof datesOf>[0][], years: readonly number[]): Generator<void, true> {
+  for (const f of festivals)
+    for (const y of years) {
+      datesOf(f, y)
+      yield
+    }
+  return true
+}
+
 /** When a festival (first) falls in a Gregorian year, or null if it has no day that year (or the year is out of range). */
 export const festivalDate = (id: string, year: number): FestivalDate | null => festivalDates(id, year)[0] ?? null

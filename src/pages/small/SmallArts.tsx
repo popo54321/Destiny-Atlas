@@ -2,6 +2,7 @@
 // fetched on its own. SmallArtsBeside is the short row on Readings and Year ahead.
 import { createElement, useEffect, useState } from 'react'
 import type { CultureId } from '../../arts/ids.ts'
+import { repairIfMissing } from '../../install/missingFile.ts'
 import { pick } from '../../i18n/lang.ts'
 import { smallArtsBeside, type SmallArt, type SmallCardProps, type SmallQuestion } from '../../sections/small/registry.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -24,8 +25,7 @@ function Card({ load, me }: { load: SmallArt['load']; me: SmallCardProps | null 
       (Shown) => !gone && setCard({ Shown }),
       (why: unknown) => {
         if (!gone) setFailed(true)
-        // A download that arrived broken: fetch good files, as ArtsReady does. Offline there is nothing to fetch.
-        if (navigator.onLine) void import('../../install/androidUpdate.ts').then((m) => (m.isMissingFileError(why) ? m.repairMissingFiles() : false))
+        repairIfMissing(why) // a download that arrived broken: fetch good files, as ArtsReady does
       },
     )
     return () => {

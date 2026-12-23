@@ -13,16 +13,16 @@ vi.mock('./base.ts', async (load) => {
   const own = (xs: readonly ArtId[]) => real.firstNine(xs)
   const add = (xs: readonly ArtId[]) => [...own(xs), 'pretend' as ArtId]
   const base = { ...real.ART_BASE.ninestar, id: 'pretend', names: { ...real.ART_BASE.ninestar.names, short: { en: 'Pretend', th: 'สมมติ' } } }
-  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles) }
+  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture) }
   return { ...real, ORDER, ART_IDS: ORDER.info, ART_BASE: { ...real.ART_BASE, pretend: base } }
 })
 vi.mock('./lateArts.ts', () => ({ LATE_ARTS: {} }))
 vi.mock('./lateParts.ts', () => ({ LATE_PARTS: {} }))
 vi.mock('./registry.ts', async (load) => {
   const real = await load<typeof import('./registry.ts')>()
-  const { info, article } = real.ARTS.ninestar
+  const { info } = real.ARTS.ninestar
   const { ART_BASE } = await import('./base.ts')
-  return { ...real, ARTS: { ...real.ARTS, pretend: { ...ART_BASE['pretend' as 'ninestar'], info, article } } }
+  return { ...real, ARTS: { ...real.ARTS, pretend: { ...ART_BASE['pretend' as 'ninestar'], info } } }
 })
 vi.mock('./views.ts', async (load) => {
   const real = await load<typeof import('./views.ts')>()
@@ -53,6 +53,8 @@ import ReadPage from '../pages/readings/ReadPage.tsx'
 import CalendarPage from '../pages/calendar/CalendarPage.tsx'
 import GoodDaysView from '../pages/gooddays/GoodDaysView.tsx'
 import ExportPage from '../pages/export/ExportPage.tsx'
+
+vi.mock('../shared/useInSteps.ts', () => import('../shared/atOnce.ts'))
 
 let root: Root | null = null
 let box: HTMLDivElement

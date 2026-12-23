@@ -23,6 +23,8 @@ import CalendarPage from '../pages/calendar/CalendarPage.tsx'
 import ReadPage from '../pages/readings/ReadPage.tsx'
 import YearAheadPage from '../pages/yearahead/YearAheadPage.tsx'
 
+vi.mock('../shared/useInSteps.ts', () => import('../shared/atOnce.ts'))
+
 // Po, as in src/golden/fixtures.ts (which this happy-dom test cannot load: it replaces localStorage).
 const FORM = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
 const po = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Po')

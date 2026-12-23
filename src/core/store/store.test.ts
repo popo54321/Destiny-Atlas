@@ -60,6 +60,7 @@ const TODAY = [
   'bazi.yearahead.v1',
   'bazi.years.v1',
   'bazi.ziweiCalendar',
+  'holy-moo.newApkLater',
 ]
 
 const g = globalThis as { localStorage?: Storage }

@@ -3,7 +3,8 @@
 import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { openPlace } from '../pray/handoff.ts'
-import { animalName, placeById } from './helpers.ts'
+import { animalName } from './helpers.ts'
+import { placeById } from './place.ts'
 import { BIRTH_WORDS } from './words.ts'
 import './birth.css'
 

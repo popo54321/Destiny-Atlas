@@ -9,6 +9,27 @@ export interface ChangeEntry {
 }
 
 export const CHANGELOG: ChangeEntry[] = [
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'The whole app works without the internet',
+      notes: [
+        'After one visit every page is stored on your device, so you can use all of it without the internet. “App and updates” shows when it is ready.',
+        'New versions are much smaller to download, and one that is cut off half way no longer leaves an empty page.',
+        'Year ahead, the Calendar and Festivals open without freezing a slower phone.',
+        'If you untick the name on a picture, it goes at once.',
+      ],
+    },
+    th: {
+      title: 'ใช้ได้ทั้งแอปแม้ไม่มีเน็ต',
+      notes: [
+        'เปิดแอปครั้งเดียว ทุกหน้าจะเก็บลงเครื่องให้เอง ไม่มีเน็ตก็ใช้ได้ครบ ดูว่าพร้อมหรือยังได้ที่ “แอปและการอัปเดต”',
+        'อัปเดตแต่ละครั้งโหลดน้อยลงมาก และถ้าเน็ตหลุดกลางทาง แอปก็ไม่ขึ้นหน้าว่างแล้ว',
+        'ดวง 12 เดือนข้างหน้า ปฏิทิน และเทศกาล เปิดได้โดยเครื่องที่ช้าไม่ค้าง',
+        'ถ้าเอาชื่อออกจากรูปที่จะแชร์ ชื่อจะหายไปทันที',
+      ],
+    },
+  },
   { date: '2026-12-23', en: { title: 'Today is easy to find in every calendar', notes: ['Every art’s calendar now marks today the same way, with a ring round the day and the word “Today” under the month. The Bazi, Thai, Western, Japanese, Burmese, Tibetan and Java and Bali calendars had no mark you could see before.'] }, th: { title: 'หาวันนี้เจอง่ายในทุกปฏิทิน', notes: ['ปฏิทินของทุกศาสตร์บอกวันนี้แบบเดียวกันแล้ว มีกรอบล้อมวันที่ และมีคำว่า “วันนี้” กำกับไว้ใต้ตาราง ก่อนหน้านี้ปฏิทินดวงจีนปาจื้อ ไทย ตะวันตก ญี่ปุ่น พม่า ทิเบต และชวากับบาหลียังไม่มีเครื่องหมายให้เห็น'] } },
   {
     date: '2026-12-23',

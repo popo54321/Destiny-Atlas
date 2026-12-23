@@ -78,3 +78,6 @@ export function setUpNative(): void {
     })
   }
 }
+
+/** Opened from the home screen, not in a browser tab. iPhones say it in their own way. */
+export const isStandalone = (): boolean => window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true

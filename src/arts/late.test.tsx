@@ -15,7 +15,7 @@ vi.mock('./base.ts', async (load) => {
   const own = (xs: readonly ArtId[]) => real.firstNine(xs)
   const add = (xs: readonly ArtId[]) => [...own(xs), 'pretend' as ArtId]
   const base = { ...real.ART_BASE.ninestar, id: 'pretend', names: { ...real.ART_BASE.ninestar.names, short: { en: 'Pretend', th: 'สมมติ' } } }
-  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles), goodDays: add(real.ORDER.goodDays), export: add(real.ORDER.export) }
+  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture), goodDays: add(real.ORDER.goodDays), export: add(real.ORDER.export) }
   return { ...real, ORDER, ART_IDS: ORDER.info, ART_BASE: { ...real.ART_BASE, pretend: base } }
 })
 const fetched = async (what: string) => {
@@ -38,7 +38,6 @@ vi.mock('./lateArts.ts', () => ({
           return d && { ...d, art: 'pretend' }
         },
         export: { ...ninestar.export!, id: 'pretend', title: 'Pretend art' },
-        article: { en: { ...ninestar.article.en, id: 'pretend', name: 'Pretend article' }, th: { ...ninestar.article.th, id: 'pretend' } },
       }
     },
   },
@@ -134,10 +133,11 @@ describe('a page with an art that loads on its own', () => {
     }
     expect(net.asked).toEqual([])
   })
-  it('is fetched for About the arts, which tells of every art', async () => {
+  it('is not fetched for About the arts, whose articles come with the page', async () => {
     save('culture:thai')
     await open('learn')
-    await until(() => main().textContent!.includes('Pretend article'))
+    await until(() => !!main().querySelector('.learn-article'))
+    expect(net.asked).toEqual([])
   })
 })
 

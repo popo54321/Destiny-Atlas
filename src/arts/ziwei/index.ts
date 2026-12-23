@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { ziweiMethod } from './goodDaysMethod.ts'
 import { ziweiMatchNames } from './matchNames.ts'
-import { ziwei as articleEn } from './article.ts'
-import { ziwei as articleTh } from './article.th.ts'
 import { ziweiBase } from './base.ts'
 import { ziweiExport } from './export.ts'
 import { ziweiDay } from './goodDays.ts'
@@ -27,5 +25,4 @@ export const ziwei: ArtModule = {
   exportSize: { perDay: 190, profile: 1200, msPerDay: 0.11 },
   yearAhead: { month: yearMonth, keyDates: yearEvents, needsTime: true },
   topics: ziweiTopics,
-  article: { en: articleEn, th: articleTh },
 }

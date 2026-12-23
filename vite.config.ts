@@ -1,8 +1,9 @@
 /// <reference types="vitest/config" />
 import { execSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
+import { readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join, relative, resolve } from 'node:path'
+import { gzipSync } from 'node:zlib'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 import { phoneFixRules } from './scripts/phoneFixRules.ts'
@@ -37,10 +38,21 @@ function buildStamp(): Stamp {
 }
 
 /**
+ * Puts the stamp in index.html, not in a script: a script's name comes from its content, so a time
+ * inside one gives every file that imports it a new name, and people download them all again.
+ */
+const stampInPage = (stamp: Stamp): Plugin => ({
+  name: 'stamp-in-page',
+  apply: 'build',
+  transformIndexHtml: () => [{ tag: 'script', children: `var __BUILD__=${JSON.stringify(stamp)}`, injectTo: 'head-prepend' }],
+})
+
+/**
  * Writes version.json next to index.html (HANDOVER "App and updates", "Android app"): the build's
- * stamp, the app version, the oldest Android app it runs in, and every file with its size and
- * fingerprint. "Check for a new version" compares the stamp; the Android app downloads the files
- * whose fingerprint changed and copies the rest from the files it already has.
+ * stamp, the app version, the oldest Android app it runs in, about how much a phone downloads for
+ * all of it, and every file with its size and fingerprint. "Check for a new version" compares the
+ * stamp; the Android app and the offline worker (public/sw.js) download the files whose fingerprint
+ * changed and keep the rest.
  */
 function versionFile(stamp: Stamp): Plugin {
   let outDir = 'dist'
@@ -51,6 +63,7 @@ function versionFile(stamp: Stamp): Plugin {
       outDir = resolve(c.root, c.build.outDir)
     },
     closeBundle() {
+      rmSync(join(outDir, 'importmap.json'), { force: true }) // index.html holds it
       const files: string[] = []
       const walk = (dir: string) => {
         for (const name of readdirSync(dir)) {
@@ -61,15 +74,13 @@ function versionFile(stamp: Stamp): Plugin {
       }
       walk(outDir)
       const list = files.filter((f) => f !== 'version.json' && !f.endsWith('.map')).sort()
-      const manifest = {
-        ...stamp,
-        version: pkg.version,
-        minNative: pkg.config.minNativeVersion,
-        files: list.map((f) => {
-          const body = readFileSync(join(outDir, f))
-          return { path: f, size: body.length, hash: createHash('sha256').update(body).digest('hex').slice(0, 16) }
-        }),
-      }
+      let zipped = 0
+      const entries = list.map((f) => {
+        const body = readFileSync(join(outDir, f))
+        zipped += /\.(png|woff2)$/.test(f) ? body.length : gzipSync(body).length
+        return { path: f, size: body.length, hash: createHash('sha256').update(body).digest('hex').slice(0, 16) }
+      })
+      const manifest = { ...stamp, version: pkg.version, minNative: pkg.config.minNativeVersion, zipped, files: entries }
       writeFileSync(join(outDir, 'version.json'), JSON.stringify(manifest) + '\n')
     },
   }
@@ -82,8 +93,15 @@ const stamp = buildStamp()
 // (served from /Destiny-Atlas/) and on any other static host.
 export default defineConfig({
   base: './',
-  define: { __BUILD__: JSON.stringify(stamp) },
-  plugins: [react(), versionFile(stamp)],
+  build: {
+    // A map in index.html says which file each part of the app is, so a changed file gives no new name to
+    // the files that import it. Without it a changed word made people download 200 files again. Browsers
+    // that don't know such maps (Safari before 16.4) couldn't start the app before either.
+    chunkImportMap: true,
+    // The libraries change far less often than the app's own code around them.
+    rolldownOptions: { output: { codeSplitting: { groups: [{ name: 'libs', test: /node_modules[\\/](react-dom|lunar-typescript|astronomy-engine|suriyayatra)[\\/]/ }] } } },
+  },
+  plugins: [react(), stampInPage(stamp), versionFile(stamp)],
   // Workers are modules (they are started as such), so an art that loads on its own is a file of its own there too.
   worker: { format: 'es' },
   css: { postcss: { plugins: [phoneFixRules()] } },

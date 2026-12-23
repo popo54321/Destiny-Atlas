@@ -16,6 +16,8 @@ import { sectionText } from '../../shared/askai/sectionText.ts'
 import SubjectView from '../readings/SubjectView.tsx'
 import YearAheadPage from './YearAheadPage.tsx'
 
+vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
+
 let root: Root | null = null
 let box: HTMLDivElement
 let noTime = ''

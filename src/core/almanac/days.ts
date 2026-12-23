@@ -1,3 +1,4 @@
+import './lunarYears.ts'
 import { Solar } from 'lunar-typescript'
 import { type Pillar, parsePillar } from '../ganzhi/index.ts'
 import { getSolarTermsSpan, type SolarTermMoment } from './solarTerms.ts'

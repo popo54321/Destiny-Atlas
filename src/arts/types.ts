@@ -8,7 +8,6 @@ import type { Purpose as DayPurpose } from '../calendar/purposes.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import type { ArtExport } from '../export/calendar/arts/types.ts'
 import type { Lang, Tr } from '../i18n/lang.ts'
-import type { Article } from '../learn/types.ts'
 import type { ArtLuck } from '../lucky/lucky.ts'
 import type { DayDirection } from '../lucky/direction.ts'
 import type { ArtMatch, MatchPerson } from '../match/types.ts'
@@ -111,8 +110,6 @@ export interface ArtModule extends ArtBase {
   }
   /** How the art reads a day topic by topic when the arts are combined: needed by an art with goodDays, match or yearAhead. */
   topics?: ArtTopics
-  /** About the arts: the article in English and Thai. */
-  article: { en: Article; th: Article }
 }
 
 /** What an art says on Readings beside its full reading (answers.ts); each part may be missing. */

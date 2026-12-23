@@ -43,6 +43,7 @@ export const IN_FILE: Record<keyof typeof KEYS, 'person' | 'choice' | (string & 
   birthWeekday: 'only for someone with no birth date yet',
   helpChange: 'a note already read',
   vedicVsThai: 'a note already closed',
+  newApkLater: 'about the app on this phone',
   learn: 'the article last open',
   system: 'the page last open',
   group: 'the page last open',

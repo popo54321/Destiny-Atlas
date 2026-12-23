@@ -16,7 +16,7 @@ import { usePerson } from '../../people/usePerson.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { filterYear, yearAhead, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
+import { filterYear, yearAheadInSteps, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
 import { repeats, type Repeat } from '../../yearahead/repeats.ts'
 import type { YearAhead } from '../../yearahead/types.ts'
 import { Sheet } from '../../shared/sheet/Sheet.tsx'
@@ -32,6 +32,8 @@ import { YEARAHEAD_PAGE_WORDS as W } from './words.ts'
 import { AGREE_WORDS, allAgree, DAY_TOPICS, type DayTopic } from '../../core/agree/index.ts'
 import { AgreeHeadline, AgreeRows, TraditionPicker, type FindNearest } from '../../shared/agree/AgreeBlock.tsx'
 import { monthRows, overallSentence } from '../../shared/agree/rows.ts'
+import { Loading } from '../../shared/Loading.tsx'
+import { useInSteps } from '../../shared/useInSteps.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { monthWord } from './monthWord.ts'
 import PrintYear from './PrintYear.tsx'
@@ -383,8 +385,17 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const [own] = useTradition()
   const lens = useLens()
   const chosen = lens.arts
-  // About half a second of sums, so only when the person, the start month, the arts or the tradition changes.
-  const full = useMemo(() => (person ? yearsFor(yearAhead(person, { year: start.year, month: start.month }, 12, lang, own, chosen), lang) : null), [person, start.year, start.month, lang, own, chosen])
+  // About half a second of sums on a computer, so in steps, and only when the person, the start month, the arts or the tradition changes.
+  const work = useMemo(
+    () =>
+      person
+        ? function* () {
+            return yearsFor(yield* yearAheadInSteps(person, { year: start.year, month: start.month }, 12, lang, own, chosen), lang)
+          }
+        : null,
+    [person, start.year, start.month, lang, own, chosen],
+  )
+  const full = useInSteps(work, true) ?? null
   const [hidden, setHidden] = useState<ArtId[]>(loadHidden)
   const setHide = (next: ArtId[]) => {
     setHidden(next)
@@ -409,7 +420,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const [printing, setPrinting] = useState(false)
   const [adjusting, setAdjusting] = useState(false)
 
-  if (!who || !person || !ya) {
+  if (!who || !person) {
     return (
       <div className="calendar year-ahead">
         <h2>{title}</h2>
@@ -424,9 +435,9 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
     )
   }
 
-  if (printing) return <PrintYear who={who} ya={ya} lang={lang} onBack={() => setPrinting(false)} />
+  if (printing && ya) return <PrintYear who={who} ya={ya} lang={lang} onBack={() => setPrinting(false)} />
 
-  const artYears = <ArtYearFold ya={ya} alone={lensCultures(lens.lens).length === 1} thai={shownArts.includes('thai')} lang={lang} />
+  const artYears = ya && <ArtYearFold ya={ya} alone={lensCultures(lens.lens).length === 1} thai={shownArts.includes('thai')} lang={lang} />
   const shown = Object.entries(w.art).filter(([id]) => lens.has(id as ArtId)).filter(([id]) => id !== 'ziwei' || (person.timeKnown && person.ziwei))
   return (
     <div className="calendar year-ahead" data-ask>
@@ -476,6 +487,8 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           </div>
         )}
       </Sheet>
+      {!ya ? <Loading /> : (
+        <>
       {noneHas(lens.arts, 'yearAhead') ? <NoSlot arts={lens.arts} slot="yearAhead" lang={lang} /> : shownCount === 0 && silent.length === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
@@ -547,6 +560,8 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           {(lens.has('numerology') || lens.has('flyingstars')) && <li>{pick(W).notRatedArts}</li>}
         </ul>
       </details>
+        </>
+      )}
     </div>
   )
 }

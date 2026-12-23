@@ -3,8 +3,6 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
-import { javabali as articleEn } from './article.ts'
-import { javabali as articleTh } from './article.th.ts'
 import { javabaliBase } from './base.ts'
 import { javabaliDaily } from './daily.ts'
 import { javabaliExport } from './export.ts'
@@ -24,5 +22,4 @@ export const javabali: ArtModule = {
   export: javabaliExport,
   exportSize: { perDay: 150, profile: 1500, msPerDay: 0.02 },
   topics: javabaliTopics,
-  article: { en: articleEn, th: articleTh },
 }

@@ -6,8 +6,6 @@ import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
 import { sajuMethod } from './goodDaysMethod.ts'
 import { sajuMatchNames } from './matchNames.ts'
-import { saju as articleEn } from './article.ts'
-import { saju as articleTh } from './article.th.ts'
 import { sajuBase } from './base.ts'
 import { sajuExport } from './export.ts'
 import { koreanDay } from './goodDays.ts'
@@ -29,5 +27,4 @@ export const saju: ArtModule = {
   exportSize: { perDay: 210, profile: 2200, msPerDay: 0.06 },
   yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: sajuTopics,
-  article: { en: articleEn, th: articleTh },
 }
