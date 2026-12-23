@@ -4,9 +4,11 @@ import { useReadingMode } from './readingMode.ts'
 import { pick, useLang } from '../i18n/lang.ts'
 import { yearsFor } from '../i18n/yearText.ts'
 import { AskAi } from '../shared/askai/AskAi.tsx'
+import { goTo } from '../core/ui/goTo.ts'
 import './reading.css'
 import { chartHeadId } from './headIds.ts'
 import { READING_VIEW_WORDS as W } from './viewWords.ts'
+import { termLang } from '../i18n/termLang.ts'
 
 function Detail({ s }: { s: ReadingSection }) {
   return (
@@ -59,13 +61,13 @@ export default function ReadingView({ reading: said, title, about, chartBelow }:
             {pick(W).everydayWordsFirstTap}
           </p>
         )}
-        <nav className="reading-toc small">
+        <nav className="reading-toc small" aria-label={pick(W).parts}>
           {reading.sections.map((s) => (
             <a key={s.id} href={`#r-${reading.system}-${s.id}`} onClick={(e) => {
               e.preventDefault()
-              const card = document.getElementById(`r-${reading.system}-${s.id}`)
-              card?.querySelector('details.reading-fold')?.setAttribute('open', '')
-              card?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+              const id = `r-${reading.system}-${s.id}`
+              document.querySelector(`#${id} details.reading-fold`)?.setAttribute('open', '')
+              goTo(id)
             }}>
               {titleOf(s)}
             </a>
@@ -73,7 +75,7 @@ export default function ReadingView({ reading: said, title, about, chartBelow }:
           {chartBelow && (
             <a href={`#${chartHeadId(reading.system)}`} className="to-chart" onClick={(e) => {
               e.preventDefault()
-              document.getElementById(chartHeadId(reading.system))?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+              goTo(chartHeadId(reading.system))
             }}>
               {pick(W).toChart}
             </a>
@@ -85,7 +87,7 @@ export default function ReadingView({ reading: said, title, about, chartBelow }:
         const head = (
           <h3>
             {titleOf(s)}
-            {!plain && s.native && <span className="native">{s.native}</span>}
+            {!plain && s.native && <span className="native" lang={termLang(s.native, lang)}>{s.native}</span>}
           </h3>
         )
         const body = (

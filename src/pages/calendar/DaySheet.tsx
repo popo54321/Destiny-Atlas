@@ -21,13 +21,15 @@ import { isoOf, ymdOf } from '../../core/time/index.ts'
 import { useDialog } from '../../shared/sheet/useDialog.ts'
 import { DayReading } from '../today/TodayPage.tsx'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
+import { termLang } from '../../i18n/termLang.ts'
 
 function Line({ s, lead }: { s: Said; lead?: string }) {
+  const [lang] = useLang()
   return (
     <p className="mg-said">
       {lead && <b>{lead}: </b>}
       {s.text}
-      {s.term && <span className="cal-term"> {s.term}</span>}
+      {s.term && <span className="cal-term" lang={termLang(s.term, lang)}> {s.term}</span>}
     </p>
   )
 }

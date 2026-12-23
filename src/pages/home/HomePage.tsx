@@ -10,6 +10,7 @@ import { INSTALL_WORDS } from '../../install/words.ts'
 import '../../install/install.css'
 import { groupInfo, groupText, type GroupId } from '../../systems/groups.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
+import { goTo } from '../../core/ui/goTo.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import { personLabel } from '../../people/people.ts'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
@@ -172,7 +173,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
       <NewArtCard hasPerson={hasPerson} />
       <p className="moo-fun small">{w.entertainmentOnly}</p>
       <InstallButton />
-      <a className="get-app-link small" href={`#${APP_CARD_ID}`} onClick={(e) => (e.preventDefault(), document.getElementById(APP_CARD_ID)?.scrollIntoView({ behavior: 'smooth' }))}>
+      <a className="get-app-link small" href={`#${APP_CARD_ID}`} onClick={(e) => (e.preventDefault(), goTo(APP_CARD_ID))}>
         🤖 {pick(INSTALL_WORDS, lang).jumpToGetTheApp} ↓
       </a>
 

@@ -20,7 +20,7 @@
 .ya-strip { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; margin-top: 0.6rem; }
 .ya-cell { text-align: center; font-size: 0.75rem; padding: 0.3rem 0; border-radius: 4px; background: var(--border); color: var(--text, inherit); }
 .ya-cell.good { background: var(--wood); color: #fff; }
-.ya-cell.hard { background: var(--fire); color: #fff; }
+.ya-cell.hard { background: var(--fire); color: #fff; text-decoration: underline; text-underline-offset: 2px; }
 .ya-cell.mixed { background: color-mix(in srgb, var(--earth) 35%, var(--card)); color: var(--text); }
 .ya-how { margin-top: 1rem; }
 .ya-key p { margin: 0.4rem 0; }
@@ -66,10 +66,9 @@
 .ya-dots { display: flex; flex-wrap: wrap; gap: 0.3rem; }
 .ya-dot { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--muted); }
 .ya-dot.good { background: var(--wood); }
-.ya-dot.hard { background: var(--fire); }
+.ya-dot.hard { border-radius: 1px; background: var(--fire); }
 .ya-dot.mixed { background: var(--earth); }
 .ya-dot.neutral { background: var(--border); border: 1px solid var(--muted); }
-.ya-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .ya-dates > summary, .ya-key > summary, .ya-how > summary { min-height: 2.75rem; padding: 0.6rem 0; cursor: pointer; }
 .ya-dates .ya-events { margin-bottom: 0.4rem; }
 .ya-how { margin-top: 1rem; }

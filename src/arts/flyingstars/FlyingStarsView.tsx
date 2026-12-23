@@ -179,7 +179,7 @@ function KuaBody({ kua }: { kua: KuaProfile }) {
           {BAD_MANSIONS.map((m) => item(m, 'bad-text'))}
         </ul>
       </div>
-      <div className="fs-sgrid fs-kgrid" data-no-ask aria-label={pick(W).yourDirections}>
+      <div className="fs-sgrid fs-kgrid" data-no-ask role="group" aria-label={pick(W).yourDirections}>
         {ROWS.flat().map((p) => {
           const m = at(p)
           const good = m && GOOD_MANSIONS.includes(m)

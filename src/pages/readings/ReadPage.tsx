@@ -36,16 +36,10 @@ import { SmallArtsBeside } from '../small/SmallArts.tsx'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
 import { clearReadingAsk, peekReadingAsk } from './handoff.ts'
+import { goTo } from '../../core/ui/goTo.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const MORE_ID = 'read-more-about'
-
-/** Scrolls to a part of the page and moves the focus there, so Tab carries on from it. */
-function goTo(id: string) {
-  const el = document.getElementById(id)
-  el?.focus({ preventScroll: true })
-  el?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
-}
 
 export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const result = usePersonChart()

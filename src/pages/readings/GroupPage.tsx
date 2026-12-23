@@ -17,6 +17,7 @@ import type { ArtId } from '../../arts/types.ts'
 import '../../systems/themes.css'
 import './readings.css'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import { goTo } from '../../core/ui/goTo.ts'
 import { Native } from '../../shared/Native.tsx'
 
 /** One art's full existing view. */
@@ -87,7 +88,7 @@ export default function GroupPage({
     const id = scrollTo.current
     if (!id) return
     scrollTo.current = null
-    document.getElementById(`art-${id}`)?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
+    goTo(`art-${id}`)
   })
   // Forget the ask once it is shown.
   useEffect(() => {

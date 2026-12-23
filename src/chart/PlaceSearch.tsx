@@ -1,9 +1,10 @@
 // The town search box: type two letters or more, pick a town from the list.
 // Birth details and Good days share it. It looks towns up with searchPlaces
 // (Open-Meteo, or the towns the app knows when there is no internet), so each town comes with its time zone.
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { knownTowns, placeLabel, placeNameIn, searchPlaces, type Place, type PlacesFound } from './engine/places.ts'
 import { useWords } from '../core/text/index.ts'
+import { focusOn } from '../core/ui/goTo.ts'
 import { useLang } from '../i18n/lang.ts'
 import './placeSearch.css'
 import { PLACE_WORDS as W } from './placeWords.ts'
@@ -24,6 +25,9 @@ export default function PlaceSearch({ label, placeholder, using, onPick }: Props
   /** What was found; null while nothing has been looked up. */
   const [results, setResults] = useState<PlacesFound | null>(null)
   const [searching, setSearching] = useState(false)
+  /** The town just picked, until something new is typed. */
+  const [picked, setPicked] = useState('')
+  const status = useRef<HTMLParagraphElement>(null)
 
   useEffect(() => {
     if (query.trim().length < 2) return
@@ -51,13 +55,18 @@ export default function PlaceSearch({ label, placeholder, using, onPick }: Props
           value={query}
           onChange={(e) => {
             setQuery(e.target.value)
+            setPicked('')
             if (e.target.value.trim().length < 2) setResults(null)
           }}
           onFocus={() => void knownTowns()}
           placeholder={placeholder}
         />
       </label>
-      {searching && <div className="muted small">{w.searching}</div>}
+      {/* Always there, as a screen reader misses one that comes with its words in it. */}
+      <p ref={status} className="said-only" role="status">
+        {searching ? w.searching : results?.places.length ? w.found(results.places.length) : picked && w.picked(picked)}
+      </p>
+      {searching && <div className="muted small" aria-hidden="true">{w.searching}</div>}
       {results?.offline && !searching && (
         <div className="small muted" role="status">
           {w.offline}
@@ -78,6 +87,9 @@ export default function PlaceSearch({ label, placeholder, using, onPick }: Props
                   onPick(p)
                   setQuery('')
                   setResults(null)
+                  setPicked(placeLabel(p, lang))
+                  // The button goes away with the list. Not to the box: that opens a phone's keyboard.
+                  if (status.current) focusOn(status.current)
                 }}
               >
                 {placeLabel(p, lang)} <span className="muted small">{p.timeZone}</span>

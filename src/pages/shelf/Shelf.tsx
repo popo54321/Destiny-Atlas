@@ -1,8 +1,9 @@
 // The parts the list sections share (charms, places to pray, signs): the intro
 // with the cow, the filters (topic buttons, pills and drop-downs), the cards, the detail frame
 // and the sources.
-import type { ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import { Chips } from '../../shared/answer/Chips.tsx'
+import { focusOn } from '../../core/ui/goTo.ts'
 import { Cow, type CowPose } from '../../mascot/Cow.tsx'
 import { useWords } from '../../core/text/t.ts'
 import type { Source } from '../../sections/content.types.ts'
@@ -238,18 +239,44 @@ export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; s
   )
 }
 
+/** Back in the list: the focus goes to what opened the entry. A list that is worked out in steps gets a second for its cards to come. */
+function focusCard(title: string, tries = 10) {
+  // Another entry has taken its place, or the focus is somewhere else, such as in a panel.
+  if (document.querySelector('.shelf-detail') || document.activeElement !== document.body) return
+  // A card, an offer and a "next up" line all hold the entry's title.
+  const cards = [...document.querySelectorAll<HTMLElement>('.shelf-page button')]
+  const card = cards.find((b) => (b.querySelector('strong') ?? b).textContent === title) ?? cards.find((b) => b.textContent.includes(title))
+  card?.focus()
+  if (card && document.activeElement === card) return
+  const top = document.querySelector<HTMLElement>('.shelf-page h2')
+  if (!top) return
+  if (tries) setTimeout(() => globalThis.document && focusCard(title, tries - 1), 100)
+  else focusOn(top)
+}
+
+/** The focus goes to the entry's heading when it opens, and back to its card after it, so a list of a hundred is read on from there. */
+function useEntryFocus(title: string) {
+  const heading = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    if (heading.current) focusOn(heading.current)
+    return () => focusCard(title)
+  }, [title])
+  return heading
+}
+
 /** The frame of one entry's page: back, the title and the parts. With `origins`, the end of the page has "Always show … customs" for its peoples (J100). With `ask`, "Ask AI" about the entry, which is about nobody in particular. */
 export function ShelfDetail({ title, sub, back, onBack, ask, origins, stacked, children }: { /** The page counts its open screens itself for Back (Dreams). */ stacked?: boolean; title: string; sub?: string; origins?: readonly OriginId[]; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; ask?: boolean; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
   // Back goes to the list, not to the page before it.
   useBackCloses(!stacked, onBack)
+  const heading = useEntryFocus(title)
   return (
     <article className="shelf-detail" data-ask={ask ? '' : undefined}>
       <button className="btn secondary" onClick={onBack}>
         ← {back ?? w.back}
       </button>
       <header className="card">
-        <h2>{title}</h2>
+        <h2 ref={heading}>{title}</h2>
         {sub && <p className="small muted">{sub}</p>}
         {ask && <AskAi title={title} people={[]} />}
       </header>

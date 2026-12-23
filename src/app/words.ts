@@ -4,6 +4,7 @@ import { TH } from './words.th.ts'
 
 const EN: AppWords = {
   backHome: 'Holy Moo: back to the home page',
+  homeTitle: 'Holy Moo: good fortune from every tradition',
   toTop: 'Back to the top',
   tagline: 'Good fortune from every tradition',
   loading: 'Loading…',

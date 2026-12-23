@@ -5,6 +5,7 @@ export const TH: ReadingViewWords = {
   howToShow: 'อ่านแบบไหน',
   plainEnglish: 'แบบอ่านง่าย',
   fullDetail: 'แบบละเอียด',
+  parts: 'ในหน้านี้',
   yourReading: 'คำทำนายของคุณ',
   everydayWordsFirstTap: 'อยากอ่านแบบตำรา กด “ดูรายละเอียด” ใต้หัวข้อนั้น',
   chartTitle: 'ผังดวงที่ใช้ดู',

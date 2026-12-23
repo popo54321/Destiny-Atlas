@@ -42,7 +42,8 @@ function ThaiFor({ chart, base, name }: { chart: ThaiChart; base: ChartResult; n
   const shown = useMemo(() => plainLed(reading), [reading])
   const svg = useMemo(() => rasiSvg(chart), [chart])
   const wd = w.weekday[chart.weekday.planet]
-  const hex = THAI_COLOUR[chart.weekday.planet].hex
+  /** The weekday's colour, beside its name: as the colour of the name itself some can't be read. */
+  const dot = <span className="luck-dot" style={{ background: THAI_COLOUR[chart.weekday.planet].hex }} aria-hidden="true" />
   const v = THAI_VIEW[lang]
   const deeper = DEEPER_WORDS[lang]
   // With houses the column gives each planet's one conclusion; without a birth time, only how strong it is.
@@ -62,11 +63,11 @@ function ThaiFor({ chart, base, name }: { chart: ThaiChart; base: ChartResult; n
               </h2>
               {th ? (
                 <p>
-                  เกิด<b style={{ color: hex }}>วัน{chart.weekday.dayTh}</b> · {chart.lunar.label} · ปี{chart.animal} · {eraYear(chart.birth.year, 'th')}
+                  เกิด{dot} <b>วัน{chart.weekday.dayTh}</b> · {chart.lunar.label} · ปี{chart.animal} · {eraYear(chart.birth.year, 'th')}
                 </p>
               ) : (
                 <p>
-                  {v.born} <b style={{ color: hex }}>{wd.day}</b> <Note>({chart.weekday.dayTh})</Note> · {v.moonDate}: {lunarEn(chart.lunar)} <Note>({chart.lunar.label})</Note> · {v.animalYear} {chart.animalEn}{' '}
+                  {v.born} {dot} <b>{wd.day}</b> <Note>({chart.weekday.dayTh})</Note> · {v.moonDate}: {lunarEn(chart.lunar)} <Note>({chart.lunar.label})</Note> · {v.animalYear} {chart.animalEn}{' '}
                   <Note>(ปี{chart.animal})</Note> · {v.buddhistYear} {chart.be}
                 </p>
               )}

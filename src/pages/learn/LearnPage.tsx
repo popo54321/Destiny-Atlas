@@ -9,7 +9,10 @@ import { KEYS, read, write } from '../../core/store/index.ts'
 import { LEARN_PAGE_WORDS as W } from './words.ts'
 import { mapText } from '../../i18n/thatDay.ts'
 import { writtenYears } from '../../i18n/yearText.ts'
+import { goTo } from '../../core/ui/goTo.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { Native } from '../../shared/Native.tsx'
+import { termLang } from '../../i18n/termLang.ts'
 
 function savedChoice(): ArticleId {
   const v = read(KEYS.learn)
@@ -21,7 +24,6 @@ const anchor = (a: Article, k: number) => `learn-${a.id}-${k}`
 
 function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
   const w = pick(W, lang)
-  const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   return (
     <article className="learn-article">
       <header className="card learn-head">
@@ -34,21 +36,21 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
           <ol>
             {a.sections.map((s, k) => (
               <li key={k}>
-                <button className="link" onClick={() => jump(anchor(a, k))}>
+                <button className="link" onClick={() => goTo(anchor(a, k))}>
                   {s.heading}
                 </button>
               </li>
             ))}
             {a.terms.length > 0 && (
               <li>
-                <button className="link" onClick={() => jump(anchor(a, -1))}>
+                <button className="link" onClick={() => goTo(anchor(a, -1))}>
                   {w.wordsToKnow}
                 </button>
               </li>
             )}
             {a.sources.length > 0 && (
               <li>
-                <button className="link" onClick={() => jump(anchor(a, -2))}>
+                <button className="link" onClick={() => goTo(anchor(a, -2))}>
                   {w.furtherReading}
                 </button>
               </li>
@@ -61,7 +63,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
         <section key={k} id={anchor(a, k)} className="card learn-section">
           <h3>
             {s.heading}
-            {s.term ? <span className="small muted learn-term learn-head-term">{s.term}</span> : null}
+            {s.term ? <span className="small muted learn-term learn-head-term" lang={termLang(s.term, lang)}>{s.term}</span> : null}
           </h3>
           {s.paras.map((p, j) => (
             <p key={j}>{p}</p>
@@ -75,7 +77,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
                   <li key={j}>
                     <span className="learn-lead">
                       <b>{x.lead}</b>
-                      {x.term ? <span className="small muted learn-term"> {x.term}</span> : null}
+                      {x.term ? <span className="small muted learn-term" lang={termLang(x.term, lang)}> {x.term}</span> : null}
                     </span>
                     {x.text}
                   </li>
@@ -93,7 +95,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
             {a.terms.map((t) => (
               <div key={t.term}>
                 <dt>
-                  {t.plain} <span className="small muted learn-term">{t.term}</span>
+                  {t.plain} <span className="small muted learn-term" lang={termLang(t.term, lang)}>{t.term}</span>
                 </dt>
                 <dd>{t.meaning}</dd>
               </div>
@@ -135,12 +137,8 @@ export default function LearnPage() {
       <p className="muted">
         {w.whereEachArtComes}
       </p>
-      <div className="system-pills learn-pills" role="tablist" aria-label={w.arts}>
-        {list.map((x) => (
-          <button key={x.id} role="tab" aria-selected={x.id === a.id} className={`person-chip${x.id === a.id ? ' active' : ''}`} onClick={() => choose(x.id)}>
-            {x.name}
-          </button>
-        ))}
+      <div className="system-pills learn-pills" role="group" aria-label={w.arts}>
+        <Chips options={list.map((x) => ({ id: x.id, label: x.name }))} value={a.id} onChange={choose} />
       </div>
       <ArticleView key={a.id} a={a} lang={lang} />
       <div className="learn-next">

@@ -88,7 +88,7 @@ describe('Compatibility in plain words', () => {
         const shown = html
           .replace(/<!-- -->/g, '')
           .replace(/<details[\s\S]*?<\/details>/g, ' ')
-          .replace(/<span class="[^"]*muted[^"]*">[^<]*<\/span>/g, ' ')
+          .replace(/<span class="[^"]*muted[^"]*"(?: lang="[a-z]+")?>[^<]*<\/span>/g, ' ')
           .replace(/<option[\s\S]*?<\/option>/g, ' ')
           .replace(/<[^>]+>/g, '\n')
           .replace(/&[a-z#0-9]+;/g, ' ')

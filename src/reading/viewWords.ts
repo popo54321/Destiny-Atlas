@@ -6,6 +6,7 @@ const EN: ReadingViewWords = {
   howToShow: 'How to show the reading',
   plainEnglish: 'Plain English',
   fullDetail: 'Full detail',
+  parts: 'On this page',
   yourReading: 'Your reading',
   everydayWordsFirstTap: 'Everyday words first. Tap “Show the detail” under any part for the full traditional reading.',
   chartTitle: 'The chart behind this reading',

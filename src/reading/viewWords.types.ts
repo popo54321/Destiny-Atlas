@@ -5,6 +5,8 @@ export interface ReadingViewWords {
   howToShow: string
   plainEnglish: string
   fullDetail: string
+  /** The name of the list of parts, for a screen reader. */
+  parts: string
   yourReading: string
   everydayWordsFirstTap: string
   /** The heading over the chart and its tables, after the reading; what they are; the link down to them. */

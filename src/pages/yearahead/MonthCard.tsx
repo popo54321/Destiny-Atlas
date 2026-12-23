@@ -5,6 +5,7 @@ import { YEAR_TONE_WORD, type Tone } from '../../core/tone/index.ts'
 import { pick, tr, type Lang } from '../../i18n/lang.ts'
 import { AgreeHeadline, AgreeRows, type FindNearest } from '../../shared/agree/AgreeBlock.tsx'
 import { monthRows, overallSentence } from '../../shared/agree/rows.ts'
+import { termLang } from '../../i18n/termLang.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import type { Repeat } from '../../yearahead/repeats.ts'
 import type { YaMonth } from '../../yearahead/types.ts'
@@ -25,7 +26,7 @@ export function Said({ title, text, term, lang, run }: { title: string; text: st
         <details className="ya-same">
           <summary>{w.sameSince(run.since.label)}</summary>
           {text}
-          {term ? <span className="muted ya-term">{term}</span> : null}
+          {term ? <span className="muted ya-term" lang={termLang(term, lang)}>{term}</span> : null}
         </details>
       </div>
     )
@@ -37,7 +38,7 @@ export function Said({ title, text, term, lang, run }: { title: string; text: st
       </b>
       {text ? ` ${text}` : ''}
       {run?.until ? ` ${w.sameUntil(run.until.label)}` : ''}
-      {term ? <span className="muted ya-term">{term}</span> : null}
+      {term ? <span className="muted ya-term" lang={termLang(term, lang)}>{term}</span> : null}
     </span>
   )
 }
@@ -101,7 +102,7 @@ export function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: 
             {m.arts.map((a) => (
               <span key={a.art} className={`ya-dot ${a.tone}`} aria-hidden="true" />
             ))}
-            <span className="ya-sr">{marks}</span>
+            <span className="said-only">{marks}</span>
           </span>
         )}
       </summary>

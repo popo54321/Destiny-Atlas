@@ -23,7 +23,7 @@ export function AnswerCard({ m, v, a, b, lang, summary, people }: { m: Match; v:
         {ui.and(a, b)} {summary && countedArts(m).some((x) => !x.noMark) && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
       {summary && <p>{summary}</p>}
-      <div className="mt-bars" aria-label={ui.scoreInEachArt}>
+      <div className="mt-bars" role="group" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
           <div key={x.art} className="mt-bar-row" data-ask-as="line">
             <span className="small">{x.name}</span>

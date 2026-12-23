@@ -3,6 +3,8 @@
 
 export interface AppWords {
   backHome: string
+  /** The browser tab's title on Home; every other page has its own name there. */
+  homeTitle: string
   /** The round button that scrolls back to the top on a phone. */
   toTop: string
   tagline: string

@@ -86,3 +86,15 @@ it('says when there is no internet, and still lists the towns the app knows', as
   await answer(1, [LONDON])
   expect(box.textContent).not.toContain('No internet')
 })
+
+it('tells a screen reader how many towns there are and which was picked, and keeps the focus in the form', async () => {
+  const says = () => box.querySelector('.said-only[role=status]')!.textContent
+  expect(says()).toBe('')
+  type('Lond')
+  expect(says()).toBe('Searching…')
+  await answer(0, [LONDON])
+  expect(says()).toBe('1 town found, in the list below.')
+  act(() => (towns()[0] as HTMLElement).click())
+  expect(says()).toBe('Picked London, United Kingdom.')
+  expect(document.activeElement).toBe(box.querySelector('.said-only'))
+})

@@ -29,10 +29,10 @@ export function PebbleTable({ me, year }: { me: Tibetan; year: number }) {
       <table className="tb-table">
         <thead>
           <tr>
-            <th />
+            <td />
             <th scope="col">{v.yours}</th>
             <th scope="col">{v.years}</th>
-            <th />
+            <td />
           </tr>
         </thead>
         <tbody>

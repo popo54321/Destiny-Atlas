@@ -14,10 +14,12 @@ import { PLAIN_LUCK } from './plainLuck.ts'
 import { PLAIN_ANALYSIS } from './plainAnalysis.ts'
 import { BAZI_VIEW_WORDS as W } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { termLang } from '../../i18n/termLang.ts'
 
 /** A grey note after the plain words: the art's own term. */
 function Term({ children }: { children: React.ReactNode }) {
-  return <span className="small muted term-note">{children}</span>
+  const [lang] = useLang()
+  return <span className="small muted term-note" lang={termLang(children, lang)}>{children}</span>
 }
 
 function ElChip({ e, name, means }: { e: Element; name: string; means: string }) {

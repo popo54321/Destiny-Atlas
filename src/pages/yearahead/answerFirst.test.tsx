@@ -80,7 +80,7 @@ describe('Year ahead, answer first', () => {
     const head = months()[0].querySelector('summary')!
     expect(head.querySelector('.ya-tone')).toBeNull()
     expect(head.querySelectorAll('.ya-dot')).toHaveLength(2)
-    expect(head.querySelector('.ya-sr')!.textContent).toContain('Western')
+    expect(head.querySelector('.said-only')!.textContent).toContain('Western')
   })
 
   it('speaks Thai', () => {

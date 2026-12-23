@@ -22,7 +22,7 @@
 .marks { font-size: 0.75rem; display: flex; align-items: center; gap: 3px; font-family: var(--cjk); }
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 .dot.harmony { background: var(--wood); }
-.dot.tension { background: var(--fire); }
+.dot.tension { border-radius: 1px; background: var(--fire); }
 .detail { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: 10px; background: var(--card); }
 .detail h3 { font-family: var(--cjk); }
 .detail li.tension { color: var(--fire); } .detail li.harmony { color: var(--wood); }

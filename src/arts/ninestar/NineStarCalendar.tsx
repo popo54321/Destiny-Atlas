@@ -63,12 +63,12 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
         {th ? (
           <>
             แต่ละวันบอกดาวประจำวัน (日家九星) 六曜 (รอบโชคหกวันที่คนญี่ปุ่นยังดูกันก่อนจัดงานแต่งและงานศพ) และวันพิเศษที่ดีหรือไม่ดี
-            {me && <> สำหรับ {me.name} ({STARS[me.chart.honmei].ja}) ขอบสีเขียวคือวันที่ดาวประจำวันหนุนดาวของคุณ ขอบสีแดงคือวันที่ดาวประจำวันกดดาวของคุณ</>}
+            {me && <> สำหรับ {me.name} ({STARS[me.chart.honmei].ja}) ขอบสีเขียวคือวันที่ดาวประจำวันหนุนดาวของคุณ เส้นประสีแดงคือวันที่ดาวประจำวันกดดาวของคุณ</>}
           </>
         ) : (
           <>
             Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.
-            {me && <> For {me.name} ({STARS[me.chart.honmei].ja}), a green edge marks days whose star supports yours and a red edge days whose star presses on yours.</>}
+            {me && <> For {me.name} ({STARS[me.chart.honmei].ja}), a green edge marks days whose star supports yours and a broken red edge days whose star presses on yours.</>}
           </>
         )}
       </p>

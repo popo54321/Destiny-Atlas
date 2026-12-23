@@ -13,7 +13,7 @@
 .lp-span span { overflow: hidden; text-overflow: ellipsis; display: block; }
 .lp-span.good { background: #e3f1df; }
 .lp-span.mixed { background: #f6ecd6; }
-.lp-span.hard { background: #f8e1dd; }
+.lp-span.hard { background: #f8e1dd; border-bottom: 2px dashed #b9675b; }
 .lp-span.rest { background: #e4e8ef; }
 .lp-ninestar .lp-span { border-radius: 0; padding: 0; }
 .lp-span.now { border: 2px solid var(--ink); font-weight: 700; z-index: 1; }

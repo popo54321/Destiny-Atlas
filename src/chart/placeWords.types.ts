@@ -2,6 +2,9 @@
 // need not import each other.
 
 export interface PlaceWords {
+  /** For a screen reader: how many towns the list has, and which one was picked. */
+  found: (n: number) => string
+  picked: (town: string) => string
   searching: string
   /** The service could not be reached. */
   offline: string
