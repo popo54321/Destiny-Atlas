@@ -3,14 +3,10 @@
 
 export interface ShelfWords {
   all: string
-  fillingTitle: string
-  fillingText: string
   noMatch: string
   showAll: string
   back: string
   sources: string
-  /** The spoken label of the cow on an empty list. */
-  cowAlt: string
   /** The heading of the Adjust panel that holds a list's filters (ROADMAP J20). */
   filterTitle: string
   /** Search (ROADMAP J31). The results come from a close spelling of what was typed. */

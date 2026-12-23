@@ -1,3 +1,4 @@
+import { DAYS_EN } from '../../i18n/dates.ts'
 import type { WallpaperWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 
@@ -18,7 +19,7 @@ const EN: WallpaperWords = {
   setsLabel: 'Festival or week',
   clash: (colour) => `In the Thai way, ${colour} is a colour for you to skip. This picture follows another people’s custom, so the choice is yours.`,
   day: 'Day',
-  days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+  days: DAYS_EN,
   today: (day) => `${day} (today)`,
   pattern: 'Pattern',
   patterns: { clouds: 'Clouds', waves: 'Waves', flowers: 'Flowers', stars: 'Stars', dots: 'Dots', clovers: 'Four-leaf clovers', swallows: 'Swallows', spots: 'Cow spots' },

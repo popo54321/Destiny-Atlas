@@ -1,6 +1,6 @@
 // The Thai words of the chants page and the vows page. The English is in words.ts.
+import { shortDate } from '../../i18n/dates.ts'
 import type { ChantWords, VowWords } from './words.types.ts'
-import { thaiYear } from '../../i18n/thai.ts'
 
 export const CHANT_TH: ChantWords = {
   title: 'บทสวดมนต์',
@@ -22,7 +22,6 @@ export const CHANT_TH: ChantWords = {
   readAt: (by) => `อ่านที่ ${by}`,
   birthdayTitle: 'บทสวดประจำวันเกิด',
   birthdayText: 'แต่ละวันมีพระประจำวันเกิด บทสวด และจำนวนจบของตัวเอง',
-  birthdayButton: 'ดูบทสวดวันเกิดของฉัน',
   toVows: 'บนไว้ แก้บน',
   before: 'ก่อนสวด',
   when: 'สวดตอนไหน',
@@ -44,8 +43,6 @@ export const CHANT_TH: ChantWords = {
   open: (chant) => `เปิดบทสวด ${chant}`,
   addVowHere: 'จดเรื่องที่บนไว้ที่นี่',
 }
-
-const MONTHS = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
 
 export const VOW_TH: VowWords = {
   title: 'บนไว้ แก้บน',
@@ -72,7 +69,7 @@ export const VOW_TH: VowWords = {
   cancel: 'ยกเลิก',
   needOne: 'ใส่ว่าบนกับใคร หรือจะแก้บนด้วยอะไร',
   noName: 'เรื่องที่บนไว้',
-  date: (iso) => `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]} ${thaiYear(Number(iso.slice(0, 4)))}`,
+  date: (iso) => shortDate(iso, 'th'),
   dueIn: (date, days) => `ตั้งใจแก้บนภายใน ${date} (${days === 1 ? 'พรุ่งนี้' : `อีก ${days} วัน`})`,
   dueToday: 'วันนี้เป็นวันที่ตั้งใจไปแก้บน',
   duePassed: (date) => `ตั้งใจไว้ว่าจะไปภายใน ${date} สะดวกเมื่อไรก็ไปได้เลย`,

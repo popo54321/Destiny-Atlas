@@ -25,7 +25,7 @@ function Row({ title, note, open, onToggle, className, children }: { title: stri
   )
 }
 
-export interface WorldFoldProps<T> {
+interface WorldFoldProps<T> {
   entries: readonly T[]
   peopleOf: (x: T) => readonly OriginId[]
   folds: Folds

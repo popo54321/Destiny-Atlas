@@ -1,5 +1,5 @@
-// The Year ahead page: twelve months for the person marked "me", read by every art with a monthly
-// cycle, with the dates in the window when something bigger turns over. Answer first (ROADMAP J18):
+// The Year ahead page: twelve months for the person chosen in the header, read by every
+// art with a monthly cycle, with the dates in the window when something bigger turns over. Answer first (ROADMAP J18):
 // the year in one card, then twelve months closed to a line each, to tap open; the choices sit
 // behind "Adjust".
 import { personLabel } from '../../people/people.ts'
@@ -15,11 +15,11 @@ import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { filterYear, yearAheadInSteps, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
 import { repeats, type Repeat } from '../../yearahead/repeats.ts'
 import type { YearAhead } from '../../yearahead/types.ts'
-import { Sheet } from '../../shared/sheet/Sheet.tsx'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { ArtFilter } from '../../shared/answer/ArtFilter.tsx'
 import { YA_WORDS } from '../../yearahead/words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
@@ -41,7 +41,7 @@ import { ArtYearFold } from './ArtYears.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { SmallArtsBeside } from '../small/SmallArts.tsx'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { monthYear, shortDate } from '../../i18n/dates.ts'
+import { monthYear, SHORT_MONTHS_EN, SHORT_MONTHS_TH, shortDate } from '../../i18n/dates.ts'
 import { yearsFor } from '../../i18n/yearText.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
@@ -49,21 +49,14 @@ const toneWord = (t: Tone) => tr(YEAR_TONE_WORD[t])
 
 /** Arts switched off with the filter, kept between visits. */
 function loadHidden(): ArtId[] {
-  try {
-    const v = readJson<{ hidden?: unknown }>(KEYS.yearAhead, {})
-    return Array.isArray(v.hidden) ? v.hidden.filter((a): a is ArtId => typeof a === 'string') : []
-  } catch {
-    return []
-  }
+  const hidden = readJson<{ hidden?: unknown } | null>(KEYS.yearAhead, null)?.hidden
+  return Array.isArray(hidden) ? hidden.filter((a): a is ArtId => typeof a === 'string') : []
 }
 function saveHidden(hidden: ArtId[]) {
   writeJson(KEYS.yearAhead, { hidden }) // storage full or blocked: skipped
 }
 /** Short month names for the strip. */
-const STRIP: Record<Lang, string[]> = {
-  en: YA_WORDS.en.months.map((m) => m.slice(0, 3)),
-  th: ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'],
-}
+const STRIP = { en: SHORT_MONTHS_EN, th: SHORT_MONTHS_TH }
 
 /** An art that reads its own years whole and has no word on single months (Mahabote). Thai's months are read in yearAhead.ts. */
 const yearOnly = (a: ArtId) => a !== 'thai' && !ARTS[a].yearAhead?.month
@@ -178,7 +171,7 @@ function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: YaMonth
         )}
       </summary>
       {one && m.tone !== 'neutral' && m.arts.length > 1 && (
-        <p className="small muted ya-count">{pick(W, lang).ofSayGood(m.good, rated, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.hard ? ` ต้องระวัง ${m.hard}` : '')}</p>
+        <p className="small muted ya-count">{pick(W, lang).ofSayGood(m.good, rated, m.hard)}</p>
       )}
       {one && m.arts.length > 1 && (
         <>
@@ -203,27 +196,28 @@ function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: YaMonth
 
 /** What the four marks mean, folded under the months. */
 function ToneKey() {
+  const w = pick(W)
   return (
     <details className="card ya-key small">
       <summary>
-        <b>{pick(W).howToReadMarks}</b>
+        <b>{w.howToReadMarks}</b>
       </summary>
-      <p>{pick(W).eachArtGivesIts}</p>
+      <p>{w.eachArtGivesIts}</p>
       <ul>
         <li>
-          <span className="ya-tone good">{toneWord('good')}</span> {pick(W).favourMeaning}
+          <span className="ya-tone good">{toneWord('good')}</span> {w.favourMeaning}
         </li>
         <li>
-          <span className="ya-tone mixed">{toneWord('mixed')}</span> {pick(W).theArtSeesHelp}
+          <span className="ya-tone mixed">{toneWord('mixed')}</span> {w.theArtSeesHelp}
         </li>
         <li>
-          <span className="ya-tone hard">{toneWord('hard')}</span> {pick(W).warnMeaning}
+          <span className="ya-tone hard">{toneWord('hard')}</span> {w.warnMeaning}
         </li>
         <li>
-          <span className="ya-tone neutral">{toneWord('neutral')}</span> {pick(W).theArtSaysWhat}
+          <span className="ya-tone neutral">{toneWord('neutral')}</span> {w.theArtSaysWhat}
         </li>
       </ul>
-      <p>{pick(W).marksHelp}</p>
+      <p>{w.marksHelp}</p>
     </details>
   )
 }
@@ -374,9 +368,9 @@ function SmallArtsOfTheYear({ chart }: { chart: ChartResult }) {
 }
 
 export default function YearAheadPage({ go }: Partial<TabProps>) {
-  usePageArt(null)
   const who = usePerson()
   const [lang] = useLang()
+  const t = pick(W)
   const w = pick(YA_WORDS, lang)
   const choices = useMemo(() => startChoices(lang), [lang])
   const [startKey, setStartKey] = useState(choices[0].key)
@@ -416,18 +410,17 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   // One answer per month when the person combines the arts, or when one art answers alone.
   const one = lens.combined || shownCount === 1
   const artName = (a: ArtId) => w.art[a]?.name ?? a
-  const title = <Head l={[pick(W).yearAhead, '流年']} />
+  const title = <Head l={[t.yearAhead, '流年']} />
   const [printing, setPrinting] = useState(false)
-  const [adjusting, setAdjusting] = useState(false)
 
   if (!who || !person) {
     return (
       <div className="calendar year-ahead">
         <h2>{title}</h2>
         <div className="card">
-          <p>{pick(W).needsChart}</p>
+          <p>{t.needsChart}</p>
           <a className="btn ya-link" href="#people">
-            {pick(W).enterBirthDetails}
+            {t.enterBirthDetails}
           </a>
         </div>
         <ClashYearLink go={go} />
@@ -444,19 +437,18 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       <h2>{title}</h2>
       <DateOnlyNote />
       {/* Answer first (ROADMAP J18): the choices behind one button. */}
-      <div className="ya-adjust-row">
-        <span className="small">
-          {pick(W).yearFor(personLabel(who.person, who.index, lang), start.name)}
-          {hiddenCount > 0 && <span className="muted"> · {pick(W).artsHidden(hiddenCount)}</span>}
-        </span>
-        <button type="button" className="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded={adjusting} onClick={() => setAdjusting(true)}>
-          {pick(W).adjust}
-        </button>
-      </div>
-      <Sheet open={adjusting} onClose={() => setAdjusting(false)} title={pick(W).adjustTitle} done={pick(W).done} className="ya-sheet">
-        <div className="ya-choices">
+      <AdjustRow
+        title={t.adjustTitle}
+        summary={
+          <>
+            {t.yearFor(personLabel(who.person, who.index, lang), start.name)}
+            {hiddenCount > 0 && <span className="muted"> · {t.artsHidden(hiddenCount)}</span>}
+          </>
+        }
+      >
+        <div className="adjust-together">
           <label>
-            {pick(W).starting}
+            {t.starting}
             <select value={startKey} onChange={(e) => setStartKey(e.target.value)}>
               {choices.map((c) => (
                 <option key={c.key} value={c.key}>
@@ -466,30 +458,19 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
             </select>
           </label>
           {lens.combined && <TraditionPicker lang={lang} compact />}
+          {allArts.length > 1 && (
+            <ArtFilter
+              arts={allArts.map((id) => ({ id, label: artName(id) }))}
+              hidden={hidden}
+              onToggle={(a) => setHide(hidden.includes(a) ? hidden.filter((x) => x !== a) : [...hidden, a])}
+              onAll={(shown) => setHide(shown ? [] : allArts)}
+            />
+          )}
         </div>
-        {allArts.length > 1 && (
-          <div className="ya-filter" role="group" aria-label={pick(W).artsToShow}>
-            <span className="small muted">{pick(W).show}</span>
-            {allArts.map((a) => (
-              <button key={a} type="button" className={`person-chip${hidden.includes(a) ? '' : ' active'}`} aria-pressed={!hidden.includes(a)} onClick={() => setHide(hidden.includes(a) ? hidden.filter((x) => x !== a) : [...hidden, a])}>
-                {artName(a)}
-              </button>
-            ))}
-            {hidden.some((a) => allArts.includes(a)) ? (
-              <button type="button" className="link-btn small" onClick={() => setHide([])}>
-                {pick(W).showAll}
-              </button>
-            ) : (
-              <button type="button" className="link-btn small" onClick={() => setHide([...allArts])}>
-                {pick(W).clearAll}
-              </button>
-            )}
-          </div>
-        )}
-      </Sheet>
+      </AdjustRow>
       {!ya ? <Loading /> : (
         <>
-      {noneHas(lens.arts, 'yearAhead') ? <NoSlot arts={lens.arts} slot="yearAhead" lang={lang} /> : shownCount === 0 && silent.length === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
+      {noneHas(lens.arts, 'yearAhead') ? <NoSlot arts={lens.arts} slot="yearAhead" lang={lang} /> : shownCount === 0 && silent.length === 0 && <p className="card small">{t.noArtIsChosen}</p>}
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {/* An art that names the year whole and marks no month: its card is the answer, so it comes first. */}
@@ -503,9 +484,9 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
 
       {hasMonths && (
         <>
-      <h3>{pick(W).monthByMonth}</h3>
-      <p className="small muted ya-tap" data-no-ask>{pick(W).tapMonth}</p>
-      <div className="ya-months" data-ask-in={pick(W).yearAhead}>
+      <h3>{t.monthByMonth}</h3>
+      <p className="small muted ya-tap" data-no-ask>{t.tapMonth}</p>
+      <div className="ya-months" data-ask-in={t.yearAhead}>
         {ya.months.map((m, k) => (
           <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} runs={runs[k]} />
         ))}
@@ -515,9 +496,9 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       {silent.length > 0 && hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
 
       {ya.events.length > 0 && (
-        <details className="card ya-dates" data-ask data-ask-in={pick(W).yearAhead}>
+        <details className="card ya-dates" data-ask data-ask-in={t.yearAhead}>
           <summary>
-            <b>{pick(W).datesToNote}</b> <span className="small muted">({ya.events.length})</span>
+            <b>{t.datesToNote}</b> <span className="small muted">({ya.events.length})</span>
           </summary>
           <ul className="ya-events">
             {ya.events.map((e, k) => (
@@ -528,13 +509,13 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
               </li>
             ))}
           </ul>
-          <AskAi title={pick(W).datesToNote} />
+          <AskAi title={t.datesToNote} />
         </details>
       )}
       {one && hasMonths && <ToneKey />}
 
       <details className="small muted ya-how">
-        <summary>{pick(W).howEachArtReads}</summary>
+        <summary>{t.howEachArtReads}</summary>
         <ul>
           {shown.map(([id, a]) => (
             <li key={id}>
@@ -544,20 +525,20 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           ))}
           {lens.has('western') && !full?.years?.length && (
             <li>
-              <b>{artName('western')}</b> {pick(W).yearNeedsTime}
+              <b>{artName('western')}</b> {t.yearNeedsTime}
             </li>
           )}
           {lens.has('flyingstars') && (
             <li>
-              <b>{pick(W).fengShui}</b> {pick(W).fengShuiParts}
+              <b>{t.fengShui}</b> {t.fengShuiParts}
             </li>
           )}
           {lens.has('ziwei') && !person.timeKnown && (
             <li>
-              <b>{pick(W).ziWei}</b> {pick(W).isLeftOutBecause}
+              <b>{t.ziWei}</b> {t.isLeftOutBecause}
             </li>
           )}
-          {(lens.has('numerology') || lens.has('flyingstars')) && <li>{pick(W).notRatedArts}</li>}
+          {(lens.has('numerology') || lens.has('flyingstars')) && <li>{t.notRatedArts}</li>}
         </ul>
       </details>
         </>

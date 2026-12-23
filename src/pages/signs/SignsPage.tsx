@@ -7,13 +7,12 @@ import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import { SIGNS, UNDO_WAYS } from '../../sections/signs/data.ts'
 import { SIGN_TOPICS, type Sign, type SignReading, type SignTable, type SignTopic, type UndoWay } from '../../sections/signs/types.ts'
-import type { Both, Source } from '../../sections/content.types.ts'
-import { OriginPicker, Part, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics, type ShelfTag } from '../shelf/Shelf.tsx'
-import { SHELF_WORDS } from '../shelf/words.ts'
+import type { Source } from '../../sections/content.types.ts'
+import { OriginPicker, Part, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfSearch, Sources, Topics, type ShelfTag } from '../shelf/Shelf.tsx'
+import { useOpenEntry } from '../shelf/useOpenEntry.ts'
 import { filterSigns, orderedReadings, readingShows, searchSigns, signTraditions, topicCounts, withReadings } from './filters.ts'
 import { Moles } from './Moles.tsx'
 import { SIGNS_WORDS } from './words.ts'
@@ -23,6 +22,8 @@ import { CUSTOMS_WORDS } from '../../shared/lens/customsWords.ts'
 import { sortWorld, useWorld } from '../../shared/lens/useWorld.ts'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
+import { ShelfResults } from '../shelf/ShelfResults.tsx'
+import { keepTyped } from '../shelf/keepTyped.ts'
 import { fromElsewhere, originsIn, shownWith, type OriginId } from '../../systems/regions.ts'
 
 /** The signs people look up most, offered when a search finds nothing. */
@@ -30,11 +31,6 @@ const COMMON_SIGNS = ['eye-twitch', 'lizard-call', 'black-cat', 'itchy-palm', 'b
 
 /** An icon per topic, on the topic buttons. */
 const TOPIC_ICON: Record<SignTopic, string> = { body: '👁️', animals: '🦎', home: '🪞', taboos: '🚫' }
-
-function useText() {
-  const [lang] = useLang()
-  return (b: Both) => pick(b, lang)
-}
 
 /** The short tag for a reading's tone; a don't that is bad says "bad luck if you do it". */
 function toneLabel(r: SignReading, topic: SignTopic, w: ReturnType<typeof useWords<typeof SIGNS_WORDS.en>>): string {
@@ -59,7 +55,7 @@ function cardTags(all: SignReading[], topic: SignTopic, first: CultureFilter<Ori
 
 function Reading({ r, topic }: { r: SignReading; topic: SignTopic }) {
   const w = useWords(SIGNS_WORDS)
-  const t = useText()
+  const t = useBoth()
   return (
     <li className={`sign-reading tone-${r.tone}`}>
       <div className="sign-reading-head">
@@ -76,7 +72,7 @@ function Reading({ r, topic }: { r: SignReading; topic: SignTopic }) {
 
 function Table({ table }: { table: SignTable }) {
   const w = useWords(SIGNS_WORDS)
-  const t = useText()
+  const t = useBoth()
   return (
     <Part title={`${t(table.title)} (${w.traditions[table.tradition]})`}>
       <div className="sign-table-wrap">
@@ -112,7 +108,7 @@ function Table({ table }: { table: SignTable }) {
 function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<OriginId>; onBack: () => void }) {
   const [lang] = useLang()
   const w = useWords(SIGNS_WORDS)
-  const t = useText()
+  const t = useBoth()
   const other = lang === 'th' ? s.names.en : s.names.th
   const local = s.names.local?.map((n) => n.text) ?? []
   const folds = useFolds()
@@ -141,14 +137,7 @@ function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<Origin
                   <Reading key={i} r={r} topic={s.topic} />
                 ))}
               </ul>
-              <ul className="small sign-undo-sources">
-                {sourcesOf(l).map((x) => (
-                  <li key={x.title}>
-                    <a href={x.url} target="_blank" rel="noreferrer">{x.title}</a>
-                    {x.by && `, ${x.by}`}
-                  </li>
-                ))}
-              </ul>
+              <SmallSources sources={sourcesOf(l)} />
             </>
           )}
         </WorldFold>
@@ -176,10 +165,28 @@ function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<Origin
   )
 }
 
+/** The sources of one way or one group of readings, in small type inside their part. */
+const SmallSources = ({ sources }: { sources: readonly Source[] }) => (
+  <ul className="small sign-undo-sources">
+    {sources.map((s) => (
+      <li key={s.title}>
+        {s.url ? (
+          <a href={s.url} target="_blank" rel="noreferrer">
+            {s.title}
+          </a>
+        ) : (
+          s.title
+        )}
+        {s.by && `, ${s.by}`}
+      </li>
+    ))}
+  </ul>
+)
+
 /** The ways to undo bad luck, tradition by tradition. */
 function UndoWays({ ways }: { ways: readonly UndoWay[] }) {
   const w = useWords(SIGNS_WORDS)
-  const t = useText()
+  const t = useBoth()
   return (
     <>
       {originsIn(ways.map((u) => u.tradition)).map((tr) => {
@@ -204,20 +211,7 @@ function UndoWays({ ways }: { ways: readonly UndoWay[] }) {
                     </ul>
                   </>
                 )}
-                <ul className="small sign-undo-sources">
-                  {u.sources.map((src) => (
-                    <li key={src.title}>
-                      {src.url ? (
-                        <a href={src.url} target="_blank" rel="noreferrer">
-                          {src.title}
-                        </a>
-                      ) : (
-                        src.title
-                      )}
-                      {src.by && `, ${src.by}`}
-                    </li>
-                  ))}
-                </ul>
+                <SmallSources sources={u.sources} />
               </article>
             ))}
           </section>
@@ -229,10 +223,8 @@ function UndoWays({ ways }: { ways: readonly UndoWay[] }) {
 
 export default function SignsPage() {
   const [lang] = useLang()
-  usePageArt(null)
   const w = useWords(SIGNS_WORDS)
-  const t = useText()
-  const sw = useWords(SHELF_WORDS)
+  const t = useBoth()
   const [query, setQuery] = useState('')
   const [shelf, setShelf] = useState<'signs' | 'undoWays' | 'moles'>('signs')
   const [topic, setTopic] = useState<SignTopic | null>(null)
@@ -243,11 +235,7 @@ export default function SignsPage() {
   const own = useMemo(() => withReadings(SIGNS, world.readings), [world])
   const traditions = signTraditions([...own, ...world.signs])
   const [tradition, setTradition] = useCultureFilter(traditions)
-  const [open, setOpen] = useState<string | null>(null)
-  const show = (id: string | null) => {
-    setOpen(id)
-    window.scrollTo({ top: 0 })
-  }
+  const [open, show] = useOpenEntry()
   const sign = open ? [...own, ...world.signs].find((s) => s.id === open) : undefined
   if (sign)
     return (
@@ -260,9 +248,7 @@ export default function SignsPage() {
   const elsewhere = searchSigns(world.signs, query).found
   const peopleOf = (s: Sign) => originsIn(s.readings.map((r) => r.tradition))
   const { shown: matching, rest } = sortWorld(all, elsewhere, tradition, (l, of) => filterSigns(l, topic, of), peopleOf)
-  // A filter left on must not hide the one sign someone typed the name of.
-  const outside = !matching.length && all.length > 0 && !!query.trim()
-  const signs = outside ? all : matching
+  const { shown: signs, outside } = keepTyped(all, matching, query)
   const reset = () => { setQuery(''); setTopic(null); setTradition(null) }
   const counts = topicCounts(sortWorld(own, world.signs, tradition, (l, of) => filterSigns(l, null, of), peopleOf).shown, null)
   const undo = sortWorld(UNDO_WAYS, world.undo, tradition, (l, of) => l.filter((u) => inFilter(of, shownWith({ origins: [u.tradition] }))), (u) => [u.tradition])
@@ -336,23 +322,10 @@ export default function SignsPage() {
               <span className="muted">{w.topicNote[topic]}</span>
             </p>
           )}
-          {meant && <ShelfNote>{sw.didYouMean(meant.join(' '))}</ShelfNote>}
-          {outside && <ShelfNote>{sw.outsideFilter}</ShelfNote>}
-          {!all.length && !matching.length && !rest.length ? (
-            <ShelfNotFound query={query} near={false} offers={COMMON_SIGNS.flatMap((id) => SIGNS.filter((s) => s.id === id)).map((s) => ({ id: s.id, label: t(s.names) }))} onOpen={show} onReset={reset} />
-          ) : (
-            <>
-              {/* A search that found something only in the rest of the world opens the fold and leaves out the empty list. */}
-              {(signs.length > 0 || !rest.length || !query.trim()) && (
-                <ShelfList pose="lizard" total={SIGNS.length} shown={signs.length} onReset={reset}>
-                  {signs.map(card)}
-                </ShelfList>
-              )}
-              <WorldFold entries={rest} peopleOf={peopleOf} folds={folds} startOpen={!!query.trim() && !signs.length}>
-                {(l) => <div className="shelf-cards">{l.map(card)}</div>}
-              </WorldFold>
-            </>
-          )}
+          <ShelfResults
+            query={query} meant={meant} outside={outside} shown={signs} rest={rest} peopleOf={peopleOf} folds={folds} cards={(l, frame) => frame(l.map(card))}
+            offers={COMMON_SIGNS.flatMap((id) => SIGNS.filter((s) => s.id === id)).map((s) => ({ id: s.id, label: t(s.names) }))} onOpen={show} onReset={reset}
+          />
         </>
       )}
     </div>

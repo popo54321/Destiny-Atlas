@@ -85,9 +85,3 @@
 .moo-culture { padding: 0.4rem 0.9rem; border: 2px solid var(--moo-pink-mid); border-radius: 999px; background: var(--moo-pink); color: #5a1d36; font-weight: 600; }
 .moo-culture:hover, .moo-culture:focus-visible { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-.moo-soon { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
-.moo-soon-card { display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0.9rem; font: inherit; color: var(--text); text-align: left; cursor: pointer; border: 2px dashed var(--moo-pink-mid); border-radius: 20px; background: color-mix(in srgb, var(--card) 70%, var(--moo-green-soft)); }
-.moo-soon-card:hover, .moo-soon-card:focus-visible { border-color: var(--accent); }
-.moo-soon-card .moo-soon-tag { width: fit-content; margin-top: 0.25rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: var(--moo-gold-soft); color: #5a4100; font-weight: 600; }
-.moo-soon-card strong { display: block; font-family: var(--display); font-weight: 500; font-size: 1.05rem; color: var(--heading); }
-.moo-soon-card .small { display: block; }

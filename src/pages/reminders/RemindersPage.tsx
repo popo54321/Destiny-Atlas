@@ -12,7 +12,6 @@ import { AHEAD, allowed, askPermission, planReminders, planStart, reminderWay } 
 import type { Notice } from '../../reminders/plan.ts'
 import { makeNotices } from '../../reminders/run.ts'
 import { KINDS, setReminders, useReminders, type ReminderKind } from '../../reminders/settings.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { ORIGIN_NAMES } from '../../systems/regions.ts'
 import { addDays } from '../../core/time/index.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
@@ -25,7 +24,6 @@ const MONTH = 30
 const SPANS = [30, 90, 365] as const
 
 export default function RemindersPage() {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(REMINDERS_WORDS)
   const s = useReminders()

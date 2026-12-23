@@ -32,7 +32,7 @@ function Halo() {
 }
 
 /** The head: horns, ears, face, patch, eyes, cheeks and the pink muzzle. Centred on (100, 95). */
-export function CowHead() {
+function CowHead() {
   return (
     <g>
       {/* horns, drawn first so the head covers their roots */}
@@ -387,12 +387,6 @@ export function Cow({ pose = 'greet', size = 120, title, className }: CowProps) 
     </svg>
   )
 }
-
-export const CowGreeting = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="greet" />
-export const CowBracelet = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="bracelet" />
-export const CowWai = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="wai" />
-export const CowDream = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="dream" />
-export const CowLizard = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="lizard" />
 
 /** The head and halo alone, for the header (the same drawing as the app icon). */
 export function CowFace({ size = 48, title, className }: Omit<CowProps, 'pose'>) {

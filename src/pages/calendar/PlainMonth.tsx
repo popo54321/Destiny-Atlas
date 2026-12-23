@@ -5,6 +5,7 @@
 // Everything follows the app-wide choice of what to see (J16). On a computer (ROADMAP J21) the
 // day's panel sits beside the month instead of over it, today's day opens there at the start, and
 // the arrow keys move from day to day (Esc closes the day). The arrow keys work on any screen.
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { personLabel } from '../../people/people.ts'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
@@ -23,28 +24,26 @@ import { monthPlanInSteps, type PlanDay } from '../../planner/month.ts'
 import { HowItWorks, type HeadOf } from '../../planner/MonthGrid.tsx'
 import { themeOf } from '../../planner/theme.ts'
 import { PLANNER_WORDS } from '../../planner/words.ts'
-import { shiftMonth as shift, thisMonth, todayIso } from '../../core/time/index.ts'
+import { daysInMonth, isoOf, shiftMonth as shift, thisMonth, todayIso, weekdayOf, ymdOf } from '../../core/time/index.ts'
 import { gridKey, tradMonth, type TradDay } from '../../calendar/month/dates.ts'
 import { festivalCultures, monthFestivals, shortName, type DayFestival } from '../../calendar/month/festivals.ts'
 import { dotOf, type Dot } from '../../calendar/month/choice.ts'
 import { MONTH_GRID_WORDS } from '../../calendar/month/words.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
-import { daysInMonth, isoOf } from '../../core/time/index.ts'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
 import DaySheet from './DaySheet.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
-import { dayMonth } from './longDate.ts'
 import { stepDay } from './dayKeys.ts'
 import { currentLayout, useLayout } from '../../app/layout.ts'
 import { openPanels } from '../../app/back.ts'
 import './month.css'
 import { yearIn } from '../../i18n/years.ts'
-import { monthYear } from '../../i18n/dates.ts'
+import { dayMonth, monthYear } from '../../i18n/dates.ts'
 
 /** What a month shows of the days' own words while they are still being worked out. */
 const NOT_YET = { plan: [] as PlanDay[], fests: new Map<string, DayFestival[]>() }
 
-export interface PlainMonthProps {
+interface PlainMonthProps {
   /** Each day's result for the dots: undefined while it is still being worked out. */
   head?: HeadOf
   /** Whose dates are shown, and the cultures the "Dates from" choice offers. */
@@ -105,7 +104,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const forWhom = who ? personLabel(who.person, who.index, lang) : dw.everyone
   const n = daysInMonth(ym.year, ym.month)
   const isos = Array.from({ length: n }, (_, k) => isoOf({ year: ym.year, month: ym.month, day: k + 1 }))
-  const lead = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
+  const lead = weekdayOf({ ...ym, day: 1 })
   const today = todayIso()
   const heads = isos.map((iso) => head?.(iso))
   /** The month's best days: the strongest of the green dots above them, so the two can never disagree (J110). */
@@ -128,14 +127,14 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
     const to = from ? stepDay(from, e.key) : null
     if (!to) return
     e.preventDefault()
-    const [y, m] = to.split('-').map(Number)
     if (beside) setOpen(to)
     const cell = box.current?.querySelector<HTMLElement>(`[data-iso="${to}"]`)
     if (cell) cell.focus()
     else {
       // Another month: it draws first, then its day takes the focus.
       focusDay.current = to
-      setYm({ year: y, month: m })
+      const { year, month } = ymdOf(to)
+      setYm({ year, month })
     }
   }
   /** Closes the day beside the month and puts the focus back on its cell. */
@@ -186,11 +185,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
       {cultures.length > 1 && (
         <div className="mg-from" data-no-ask role="group" aria-label={dw.datesFrom}>
           <span className="small muted">{dw.datesFrom}</span>
-          {cultures.map((c) => (
-            <button key={c} className={`person-chip${c === culture ? ' active' : ''}`} aria-pressed={c === culture} onClick={() => setCulture(c)}>
-              {mw.culture[c]}
-            </button>
-          ))}
+          <Chips options={cultures.map((id) => ({ id, label: mw.culture[id] }))} value={culture} onChange={setCulture} />
         </div>
       )}
       <div className="mg-grid" onKeyDown={onArrow} data-ask-say={isos.map((_, k) => `- ${w.weekdays[(lead + k) % 7]} ${said[k].join(', ')}`).join('\n')}>
@@ -247,7 +242,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
               {goodDays.map(({ iso, plan: p }) => (
                 <li key={iso}>
                   <button className="mg-link" data-ask-keep onClick={() => setOpen(iso)}>
-                    {w.weekdays[new Date(`${iso}T00:00:00Z`).getUTCDay()]} {dayMonth(iso, lang)}
+                    {w.weekdays[weekdayOf(ymdOf(iso))]} {dayMonth(iso, lang)}
                   </button>
                   {p && <span className="small"> {themeOf(p, lang)}{clashes(p) && ` · ${dw.clashMark}`}</span>}
                 </li>

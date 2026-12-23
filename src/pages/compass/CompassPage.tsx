@@ -8,7 +8,6 @@ import { typedYear } from '../../i18n/years.ts'
 import { useId, useMemo, useState } from 'react'
 import { useLang, type Lang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { lensLabel } from '../../shared/lens/lensLabel.ts'
@@ -262,7 +261,6 @@ function Why({ a, w, lang, sections }: { a: HouseAnswer; w: CompassWords; lang: 
 
 /** `win` lets the tests hand in a fake window with a made-up compass. */
 export default function CompassPage({ go, win }: TabProps & { win?: CompassWindow }) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(COMPASS_WORDS)
   const lens = useLens()

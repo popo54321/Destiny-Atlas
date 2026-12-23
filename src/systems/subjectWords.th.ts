@@ -34,7 +34,6 @@ export const TH: SubjectWords = {
   watch: (risk) => `ระวังเรื่อง${risk}`,
   habits: (h) => `ลอง${h}`,
   askDay: (day) => `อยากขอเงินหรือขอให้ใครช่วย ลองเลือก${day}`,
-  dealDay: (day) => `มีเรื่องต้องเจรจา ลองนัด${day}`,
   parents: (e, t) => pillar('พ่อแม่พี่น้อง', e, t),
   children: (e, t) => pillar('ลูก', e, t),
   baziDo: {

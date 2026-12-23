@@ -1,16 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { longDate } from '../../i18n/dates.ts'
+import { weekdayOf, ymdOf, type YMD } from '../../core/time/index.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { ART_BASE, ORDER, noneHas } from '../../arts/registry.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
 import { ART_CALENDARS } from '../../arts/calendars.ts'
 import type { ArtId, CalendarDayHook } from '../../arts/types.ts'
 import type { CultureId } from '../../arts/ids.ts'
-import type { YMD } from '../../core/time/index.ts'
 import { DayReading } from '../today/TodayPage.tsx'
 import { FAMILIES, familyArts, familyOf, groupOfArt } from '../../systems/groups.ts'
-import { tr, useLang, type Lang } from '../../i18n/lang.ts'
+import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { groupThemeStyle, themeStyle } from '../../systems/themes.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { KEYS, read, write } from '../../core/store/index.ts'
 import '../../systems/themes.css'
 import '../../people/people.css'
@@ -20,7 +20,7 @@ import { usePerson } from '../../people/usePerson.ts'
 import { BUSY } from '../../core/steps.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
-import { load as loadToday, weekdayOf, ymdOfIso } from '../today/dayParts.ts'
+import { load as loadToday } from '../today/dayParts.ts'
 import { ART_ORDER, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { dateCultures, dotArts, startCulture } from '../../calendar/month/choice.ts'
 import { dayAgree, readInSteps, run } from '../../calendar/gooddays/agree.ts'
@@ -31,8 +31,6 @@ import { AGREE_WORDS, hasPurpose, type RowResult } from '../../core/agree/index.
 import PlainMonth from './PlainMonth.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { CALENDAR_PAGE_WORDS as W } from './words.ts'
-import { pick as pickWords } from '../../i18n/lang.ts'
-import { longDate } from './longDate.ts'
 import { Native } from '../../shared/Native.tsx'
 
 /** The calendars in the registry's order, each with the Calendar tab's own name for it. */
@@ -53,13 +51,12 @@ export default function CalendarPage() {
     const v = read(KEYS.calendarArt)
     return isArt(v) ? v : 'bazi'
   })
-  const pick = (a: ArtId) => {
+  const choose = (a: ArtId) => {
     setArt(a)
     write(KEYS.calendarArt, a)
   }
   // The calendar shown is one in the app-wide choice of what to see (ROADMAP J16).
   const art = lens.has(savedArt) ? savedArt : (lens.arts.find((a) => ARTS.some((x) => x.id === a)) ?? savedArt)
-  usePageArt(view === 'arts' ? art : null)
   const Calendar = ART_CALENDARS[art]
   const [lang] = useLang()
   const family = familyOf(groupOfArt(art))
@@ -86,7 +83,7 @@ export default function CalendarPage() {
     panel: (iso) => <DayPanel iso={iso} open={!closed} setOpen={(o) => setClosed(!o)} lang={lang} />,
     mark: heads.mark,
   }
-  const pw = pickWords(PLANNER_WORDS, lang)
+  const pw = pick(PLANNER_WORDS, lang)
   const switcher = (
     <div className="plan-view-switch" role="group">
       <button className={`person-chip${view === 'plain' ? ' active' : ''}`} aria-pressed={view === 'plain'} onClick={() => setView('plain')}>
@@ -116,9 +113,9 @@ export default function CalendarPage() {
       {switcher}
       {families.length > 1 && (
         <div className="cal-groups">
-          <span className="small muted">{pickWords(W, lang).calendarOf}</span>
+          <span className="small muted">{pick(W, lang).calendarOf}</span>
           {families.map((f) => (
-            <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && pick(familyArts(f).filter((a) => lens.has(a) && ARTS.some((x) => x.id === a))[0])}>
+            <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && choose(familyArts(f).filter((a) => lens.has(a) && ARTS.some((x) => x.id === a))[0])}>
               {tr(f.name, lang)} <Native of={f.native} name={tr(f.name, lang)} />
             </button>
           ))}
@@ -127,7 +124,7 @@ export default function CalendarPage() {
       {inGroup.length > 1 && (
         <div className="cal-arts">
           {inGroup.map((a) => (
-            <button key={a.id} className={`person-chip${art === a.id ? ' active' : ''}`} style={themeStyle(a.id)} onClick={() => pick(a.id)}>
+            <button key={a.id} className={`person-chip${art === a.id ? ' active' : ''}`} style={themeStyle(a.id)} onClick={() => choose(a.id)}>
               {tr(a.name, lang)} <Native of={a.native} name={tr(a.name, lang)} />
             </button>
           ))}
@@ -136,7 +133,7 @@ export default function CalendarPage() {
       <div className="art-theme cal-theme" style={themeStyle(art)} data-art={art}>
         <Calendar day={day} />
       </div>
-      {lens.combined && <p className="small muted cal-split-key">{pickWords(AGREE_WORDS, lang).calendarKey}</p>}
+      {lens.combined && <p className="small muted cal-split-key">{pick(AGREE_WORDS, lang).calendarKey}</p>}
     </>
   )
 }
@@ -201,7 +198,7 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   const head = (iso: string): RowResult | null | undefined => {
     const k = `${iso}|${context}`
     if (!cache.has(k) && jobs.get(k)?.into !== cache) {
-      jobs.set(k, { of: context, into: cache, work: read(ymdOfIso(iso), iso) })
+      jobs.set(k, { of: context, into: cache, work: read(ymdOf(iso), iso) })
       timer.current ??= setTimeout(step, 50)
     }
     return cache.get(k)
@@ -220,18 +217,18 @@ function DayPanel({ iso, open, setOpen, lang }: { iso: string; open: boolean; se
     return (
       <p className="cal-day-reopen">
         <button className="btn secondary" onClick={() => setOpen(true)}>
-          {pickWords(W, lang).showYourDay(when)}
+          {pick(W, lang).showYourDay(when)}
         </button>
       </p>
     )
   return (
-    <section className="cal-day-reading card" aria-label={pickWords(W, lang).yourDayWhen(when)}>
+    <section className="cal-day-reading card" aria-label={pick(W, lang).yourDayWhen(when)}>
       <div className="cal-day-head">
         <h3>
-          {pickWords(W, lang).yourDay} <span className="cal-day-date">{when}</span>
+          {pick(W, lang).yourDay} <span className="cal-day-date">{when}</span>
         </h3>
         <button className="btn secondary" onClick={() => setOpen(false)}>
-          {pickWords(W, lang).close}
+          {pick(W, lang).close}
         </button>
       </div>
       <p className="small muted">

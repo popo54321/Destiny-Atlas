@@ -2,10 +2,11 @@
 // this browser (src/people/vows.ts) and in the people file. The words stay calm: a late vow is
 // still welcome, and nothing here says bad luck follows.
 import { useEffect, useState } from 'react'
+import { todayIso } from '../../core/time/index.ts'
 import { useWords } from '../../core/text/t.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { activePerson, personLabel, usePeople } from '../../people/people.ts'
-import { EMPTY_VOW, addVow, daysLeft, inOrder, localToday, removeVow, setVowDone, updateVow, useVows, vowsOf, type Vow, type VowForm } from '../../people/vows.ts'
+import { EMPTY_VOW, addVow, daysLeft, inOrder, removeVow, setVowDone, updateVow, useVows, vowsOf, type Vow, type VowForm } from '../../people/vows.ts'
 import { SRC } from '../../sections/chants/sources.ts'
 import { CHANTS_WORLD } from '../../sections/chants/handle.ts'
 import { OTHER_VOWS } from '../../sections/chants/others.ts'
@@ -13,7 +14,6 @@ import type { VowCustom } from '../../sections/chants/types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { useSplit, useWorld } from '../../shared/lens/useWorld.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { PlaceButton } from '../birth/Buttons.tsx'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { CustomFold } from '../shelf/CustomFold.tsx'
@@ -161,13 +161,12 @@ function Elsewhere({ go }: { go: TabProps['go'] }) {
 }
 
 export default function VowsPage({ go }: TabProps) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(VOW_WORDS)
   const { people } = usePeople()
   const person = activePerson()
   const vows = inOrder(vowsOf(person.id, useVows()))
-  const today = localToday()
+  const today = todayIso()
   const draftId = (of: string) => `${person.id} ${of}`
   // A place in Places to pray can begin a vow made there. `edit` is a vow's id, or 'new'.
   const [begun] = useState(() => {

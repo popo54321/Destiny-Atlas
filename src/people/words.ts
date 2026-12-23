@@ -5,7 +5,6 @@ import { TH } from './words.th.ts'
 const EN: PeopleWords = {
   me: 'me',
   locked: 'Locked',
-  meSuffix: ' (me)',
   addOrEditPeople: 'Add or edit people…',
 }
 

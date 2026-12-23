@@ -2,6 +2,7 @@
 // part of the person's life it turns to and what to do, and why another site may print another day.
 // The dates and meanings are in src/arts/thai/moves.ts and movesText.ts.
 import { useMemo, useState } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { useWords } from '../../core/text/t.ts'
 import { longDate, shortDate } from '../../i18n/dates.ts'
 import { useLang } from '../../i18n/lang.ts'
@@ -15,7 +16,6 @@ import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { ThaiWay } from '../../shared/lens/LensNote.tsx'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { useBirthPerson } from '../birth/helpers.ts'
 import { openChant } from '../chants/handoff.ts'
 import { openPlace } from '../pray/handoff.ts'
@@ -33,17 +33,12 @@ function RisingButtons({ value, onPick }: { value: number | null; onPick: (sign:
   const w = useWords(MOVES_WORDS)
   return (
     <div className="moves-signs" role="group" aria-label={w.risingPick}>
-      {w.signs.map((s, i) => (
-        <button key={s} type="button" className={`person-chip${value === i ? ' active' : ''}`} aria-pressed={value === i} onClick={() => onPick(i)}>
-          {s}
-        </button>
-      ))}
+      <Chips options={w.signs.map((label, id) => ({ id, label }))} value={value} onChange={onPick} />
     </div>
   )
 }
 
 export default function MovesPage({ go }: TabProps) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(MOVES_WORDS)
   const person = useBirthPerson()

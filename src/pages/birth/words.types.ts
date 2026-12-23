@@ -5,9 +5,7 @@ export interface BirthWords {
   /** A year as people write it: 2027, or 2570 in Thai. */
   year: (y: number) => string
   weekdays: readonly string[]
-  months: readonly string[]
   /** "Saturday 6 February 2027". */
-  date: (weekday: string, day: number, month: string, year: string) => string
   /** "Year of the Dog", "ปีจอ". */
   animalYear: (animal: string) => string
   adjust: string

@@ -4,13 +4,6 @@ import { TH } from './words.th.ts'
 
 const EN: CalendarPageWords = {
   calendarOf: 'Calendar of:',
-  sunday: 'Sunday',
-  monday: 'Monday',
-  tuesday: 'Tuesday',
-  wednesday: 'Wednesday',
-  thursday: 'Thursday',
-  friday: 'Friday',
-  saturday: 'Saturday',
   showYourDay: (when) => `Show your day: ${when}`,
   yourDayWhen: (when) => `Your day: ${when}`,
   yourDay: 'Your day',

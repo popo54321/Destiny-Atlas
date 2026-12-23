@@ -1144,7 +1144,7 @@
 <div class="adjust-row mt-adjust">
 <span class="small adjust-summary">
 <b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
-<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 <div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">
 <div class="card mt-summary mt-good">

@@ -21,7 +21,7 @@ export interface Tally {
 }
 
 /** Who the hours are combined for: the person (for the half weights), the purpose and the user's tradition. */
-export interface HourOptions {
+interface HourOptions {
   person?: GdPerson | null
   purpose?: PurposeLike | null
   own?: TraditionId | null

@@ -5,7 +5,6 @@
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
-import { renderToStaticMarkup } from 'react-dom/server'
 import CharmsPage from '../charms/CharmsPage.tsx'
 import DreamsPage from '../dreams/DreamsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
@@ -14,10 +13,8 @@ import { filterSigns, orderedReadings, signTraditions, topicCounts } from '../si
 import { SIGNS } from '../../sections/signs/data.ts'
 import { filterStones } from '../charms/filters.ts'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from '../pray/filters.ts'
-import { suggestStones } from '../charms/bracelet.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
-import { EmptyShelf } from './Shelf.tsx'
 import { STONES } from '../../sections/charms/data.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import { _resetDiaryCache } from '../../people/dreamDiary.ts'
@@ -162,11 +159,9 @@ describe('Charms', () => {
     expect(box.querySelectorAll('.bead-ring .bead').length).toBeGreaterThan(0)
     _resetLensCache()
   })
-  it('filters and suggests by wish and colour', () => {
+  it('filters by wish and colour', () => {
     expect(filterStones(STONES, 'love', 'pink').map((s) => s.id)).toEqual(['rose-quartz'])
     expect(filterStones(STONES, 'money', 'green').map((s) => s.id)).toEqual(['emerald', 'jade', 'green-aventurine', 'peridot'])
-    expect(suggestStones(STONES, { wish: null, colours: [] })).toEqual([])
-    expect(suggestStones(STONES, { wish: null, colours: ['pink'] }).map((s) => s.id)).toEqual(['rose-quartz'])
   })
 })
 
@@ -405,13 +400,5 @@ describe('more from a dream (J32)', () => {
     expect(box.querySelector('.dream-links')).toBeNull()
     act(() => box.querySelector<HTMLFormElement>('.dream-form')!.requestSubmit())
     expect(box.querySelector('.dream-entry a[href="tel:1323"]')).toBeTruthy()
-  })
-})
-
-describe('empty pages', () => {
-  it('draws the cow with “being filled in”', () => {
-    const html = renderToStaticMarkup(<EmptyShelf pose="wai" />)
-    expect(html).toContain('data-pose="wai"')
-    expect(html).toContain('Being filled in')
   })
 })

@@ -11,8 +11,6 @@
 .today-art-name { font-weight: 600; }
 @media (max-width: 520px) { .today-arts li { grid-template-columns: 6.6rem 3.6rem minmax(0, 1fr); } }
 .today-ics { margin: 0.4rem 0; }
-.today-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.8rem 0 0; }
-.today-filter .person-chip:not(.active) { border-style: dashed; color: var(--muted); text-decoration: line-through; }
 .today-use { display: block; }
 .today-luck { margin: 1rem 0; }
 .today-luck .pic-open + .ask-row { margin-top: 0.6rem; }
@@ -34,12 +32,6 @@ h2 .today-term, h3 .today-term, .gd-culture-name .today-term, .gd-art-head .toda
 .cal-day-reopen { margin: 1rem 0; }
 
 /* Answer first (ROADMAP J18): the choices behind one button, one answer card, the rest under "Why?". */
-.today-adjust-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; margin: 0 0 0.8rem; }
-.today-adjust-row > span { flex: 1 1 8rem; min-width: 0; overflow-wrap: anywhere; }
-.today-adjust { min-height: 2.75rem; padding: 0.4rem 1.2rem; }
-.today-choices { display: grid; gap: 0.8rem; }
-.today-choices label { display: grid; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
-.today-choices .today-check { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--text); }
 .today-best { font-weight: 600; }
 .today-better { justify-self: start; display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 2.75rem; text-decoration: none; }
 .today-ics .btn { min-height: 2.75rem; }

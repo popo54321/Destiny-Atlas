@@ -9,7 +9,7 @@ import { MOVES_WORDS } from './words.ts'
 
 const RANK: Record<MoveMark, number> = { good: 0, mixed: 1, care: 2 }
 
-export function MarkTag({ mark }: { mark: MoveMark }) {
+function MarkTag({ mark }: { mark: MoveMark }) {
   return <span className={`moves-mark ${mark}`}>{useWords(MOVES_WORDS).mark[mark]}</span>
 }
 

@@ -1,17 +1,16 @@
 // The choices of "What to see" (J16), as a list that folds by region of the world (J99): everything,
 // what is chosen now, then one row per region with its cultures inside. A region is only a heading for
 // finding things: what is saved is cultures and arts (lens.ts), never a region.
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { ORDER } from '../../arts/base.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { SECTIONS } from '../../sections/registry.ts'
-import { groupInfo, readyArts } from '../../systems/groups.ts'
+import { groupInfo } from '../../systems/groups.ts'
 import { REGIONS, type RegionId } from '../../systems/regions.ts'
 import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
-import { useBackCloses } from '../../app/back.ts'
-import { useModal } from '../sheet/useModal.ts'
+import { useDialog } from '../sheet/useDialog.ts'
 import { EVERYTHING, holdsFirstNine, isWide, laterArtsIn, lensArts, lensCultures, regionCultures, setCombine, setLens, toggled, useLens, wholeCultures } from './lens.ts'
 import { CustomsOnly } from './CustomsOnly.tsx'
 import { cultureName, lensLabel } from './lensLabel.ts'
@@ -46,7 +45,7 @@ function CultureRow({ c, lang }: { c: CultureId; lang: Lang }) {
   const wide = isWide(lens)
   const name = cultureName(c, lang)
   const { native } = groupInfo(c)
-  const all = readyArts(groupInfo(c))
+  const all = groupInfo(c).arts
   const whole = !wide && wholeCultures(lens).includes(c)
   const some = !wide && !whole && all.some((a) => arts.includes(a))
   const later = laterArtsIn(c)
@@ -181,17 +180,7 @@ export function LensChoices({ lang, onLeave }: { lang: Lang; /** A row that open
 export function LensPanel({ lang, onClose }: { lang: Lang; onClose: () => void }): ReactNode {
   const w = pick(LENS_WORDS, lang)
   const { lens } = useLens()
-  // Android's back button closes the panel first (ROADMAP J17).
-  useBackCloses(true, onClose)
-  const panel = useRef<HTMLDivElement>(null)
-  useModal(true, panel)
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose()
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  })
+  const panel = useDialog(true, onClose)
   return (
     <>
       <div className="lens-backdrop" onClick={onClose} />

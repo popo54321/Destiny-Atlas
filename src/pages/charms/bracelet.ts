@@ -17,15 +17,7 @@ import type { ArtLuck } from '../../lucky/lucky.ts'
 import type { DayPlanet } from 'suriyayatra'
 import { BIRTH_STONES, beadStone, clash } from '../../sections/charms/braceletRules.ts'
 import { CORD_EXTRA_CM, FITS, WRIST_MAX, WRIST_MIN, type Fit, type WristWay } from '../../sections/charms/braceletGuide.ts'
-import type { BraceletChoice, CharmWish, Stone, StoneColour } from '../../sections/charms/types.ts'
-
-/** The stones that fit a wish and colours chosen by hand. */
-export function suggestStones(stones: readonly Stone[], choice: BraceletChoice): Stone[] {
-  const fitsWish = (s: Stone) => !choice.wish || s.wishes.includes(choice.wish)
-  const fitsColour = (s: Stone) => !choice.colours.length || s.colours.some((c) => choice.colours.includes(c))
-  if (!choice.wish && !choice.colours.length) return []
-  return stones.filter((s) => fitsWish(s) && fitsColour(s))
-}
+import type { CharmWish, Stone, StoneColour } from '../../sections/charms/types.ts'
 
 // ---------- Colours ----------
 
@@ -123,7 +115,7 @@ export function colourScore(p: Palette, c: StoneColour): number {
 }
 
 /** Why a stone is in the bracelet: the birth weekday's own, the purpose's colour, the rest, or the person's own choice. */
-export type PickRole = 'birth' | 'wishColour' | 'other' | 'swapped'
+type PickRole = 'birth' | 'wishColour' | 'other' | 'swapped'
 
 /** One stone of the bracelet, in the colour to buy it in. */
 export interface StonePick {
@@ -138,7 +130,7 @@ export interface StonePick {
   role: PickRole
 }
 
-export interface PickRules {
+interface PickRules {
   /** The Thai birth weekday (1 Sunday to 7 Saturday, 8 Wednesday night) when Thai is in the choice. */
   birth?: DayPlanet | null
   /** Keep the pairs Indian astrology bars apart: on when Indian is in the choice. */

@@ -1,5 +1,5 @@
 // The words of the card that offers a new art (NewArtCard.tsx), in English and Thai.
-export interface NewArtWords {
+interface NewArtWords {
   title: (name: string) => string
   /** The art is off until the person adds it. */
   off: (culture: string) => string

@@ -12,7 +12,6 @@ export interface ReadingsPageWords {
   limits: string
   needs: string
   readWith: (name: string | number) => string
-  comingSoon: string
   agree: string
   differ: string
   note: string
@@ -28,7 +27,6 @@ export interface ReadingsPageWords {
   /** The button that opens one art's full reading. */
   readFull: string
   editDetails: string
-  allSystems: string
   luckyTitle: string
   elementsTitle: string
   elementsNote: string

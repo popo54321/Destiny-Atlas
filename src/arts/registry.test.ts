@@ -4,7 +4,6 @@ import { ART_NAMES, ART_ORDER } from '../calendar/gooddays/types.ts'
 import { EXPORT_ARTS } from '../export/calendar/document.ts'
 import { ARTICLES, ARTICLES_TH } from '../learn/articles/index.ts'
 import { ALL_GROUPED, FAMILIES, GROUPS, groupOfArt } from '../systems/groups.ts'
-import { SEALS } from '../systems/pageTheme.ts'
 import { SYSTEMS } from '../systems/systems.ts'
 import { THEMES } from '../systems/themes.ts'
 import { ARTS, ART_BASE, ART_IDS, FIRST_NINE, ORDER, firstNine, hasSlot } from './registry.ts'
@@ -59,15 +58,13 @@ describe('art registry', () => {
     expect(sorted(FAMILIES.flatMap((f) => f.groups))).toEqual(sorted(GROUPS.map((g) => g.id)))
   })
 
-  it('gives every art an article, a theme, a seal and its page names', () => {
+  it('gives every art an article, a theme and its page names', () => {
     for (const id of ART_IDS) {
       const a = ARTS[id]
       expect(ART_ARTICLES[id].en.id, id).toBe(id)
       expect(ART_ARTICLES[id].th.id, id).toBe(id)
       expect(THEMES[id], id).toBe(a.theme)
       expect(a.theme.accent, id).toMatch(/^#[0-9a-f]{6}$/)
-      expect(SEALS[id], id).toBe(a.names.seal)
-      expect(a.names.seal, id).not.toBe('')
       expect(ART_NAMES[id].name, id).toBe(a.names.short.en)
       for (const s of [a.names.short.en, a.names.short.th, a.names.native, a.names.method, a.names.calendar.name.en, a.names.calendar.name.th, a.names.calendar.native, a.names.exportLabel[0], a.names.exportLabel[1], a.names.exportTh]) {
         expect((s ?? '').trim(), id).not.toBe('')

@@ -6,8 +6,6 @@ export interface SystemInfo {
   id: ArtId
   name: string
   native: string
-  /** Built and usable now. */
-  ready: boolean
   origin: string
   how: string
   goodAt: string[]

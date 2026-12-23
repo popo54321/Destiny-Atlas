@@ -7,13 +7,13 @@ import { gradeOfRow } from '../../calendar/gooddays/finder.ts'
 import { ART_ORDER, type ArtDay, type DayCtx, type Grade, type Place } from '../../calendar/gooddays/types.ts'
 import type { ArtId } from '../../arts/types.ts'
 import type { TraditionId } from '../../core/agree/index.ts'
-import { BANGKOK } from '../../core/time/index.ts'
+import { BANGKOK, weekdayOf, ymdOf } from '../../core/time/index.ts'
 import { homePlace } from '../../shared/homeTown/homeTown.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import type { LensView } from '../../shared/lens/lens.ts'
-import { weekdayOf, ymdOfIso, type Saved } from './dayParts.ts'
+import { type Saved } from './dayParts.ts'
 
 /** Whose hours the saved choice means: the town the person lives in once they picked one, else Bangkok, or the birth place when it is known. */
 export const placeOfSaved = (saved: Saved, who: PersonView | null): Place => homePlace() ?? (saved.place === 'birth' && who?.birthPlace ? who.birthPlace : BANGKOK)
@@ -45,7 +45,7 @@ export interface DayAsk {
 
 /** The reasons are read in the same plain words as Good days, each art's term kept apart (term.ts). */
 const ctxOf = ({ iso, saved, who, lang }: DayAsk): DayCtx => {
-  const date = ymdOfIso(iso)
+  const date = ymdOf(iso)
   return { date, iso, weekday: weekdayOf(date), purpose: purposeOfSaved(saved), person: who?.views ?? null, place: placeOfSaved(saved, who), daytimeOnly: saved.waking, lang, plain: true }
 }
 /** The arts to read: only the ones in the choice of what to see, so a small choice is quick. */

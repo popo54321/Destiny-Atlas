@@ -2389,3 +2389,17 @@ Edits outside the arts and `src/calendar/`: none but the nine golden files.
 **Privacy note:** `src/people/privacyNote.ts`, shown on Home's short form and on Birth details; J123 can use it on its lock screen. `src/outside.test.ts` lets only the town search and the app's own updates ask for an address.
 
 **Now wrong in HANDOVER:** "Install as an app, offline" (what `sw.js` does; Google Fonts); "Android app" ("tried twice and then skipped"; the fingerprint only used for copying); "App and updates" (the stamp built into the page as `__BUILD__` by `define`; "`public/sw.js` never stores `version.json`" stays true); "About the arts" (the articles are no longer in the registry); "Arts that load on their own" (About the arts no longer waits for them; `index.ts` has no `article`).
+
+## J114 (added 23 December 2026)
+
+**Panels over a page** use `useDialog(open, close)` (`src/shared/sheet/useDialog.ts`), which gives the ref for the panel: `role="dialog"`, `aria-modal="true"`, `tabIndex={-1}`. It takes the focus, keeps Tab inside, gives the focus back, and stops the page behind from scrolling, also when one panel opens over another. `Sheet`, "What to see", the person panel and the Calendar's day panel use it. There is one stack of open things, in `src/app/back.ts`: `useBackCloses(open, close, dialog)`. Escape closes the newest one only when it is a panel; an opened charm or dream stays open on Escape, as before. On a computer the day beside the month is part of the page, so `PlainMonth` keeps its own Escape.
+
+**Choices.** `AdjustRow` is the only Adjust row (Today and Year ahead too). `ArtFilter` is the row "Show: Thai, Western …" inside it. `Chips` (`shared/answer/Chips.tsx`) draws plain buttons to choose one from; the row around them, with its class and name, stays the page's own.
+
+**Pages with a list** (`src/pages/shelf/`): `ShelfResults` draws the notes, the list, the rest-of-the-world fold and "nothing found"; `keepTyped` shows everything found when a filter would hide it all; `useOpenEntry` keeps the opened entry; `SourceLink` draws one source. Charms keeps its own opened entry, as it goes back to where the list was. Dreams counts its own screens.
+
+**Small helpers.** `useBoth()` for a text with both languages, `makeAsk<T>()` (`shared/makeAsk.ts`) for what a page asks the next one to open with, `useProgress` beside `useInSteps` for long work that shows how far it is, `ymdOf` and `weekdayOf` in `core/time`, `dayMonth`, `WEEKDAYS_TH` and the other name lists in `i18n/dates.ts`, `gradeText` in `today/dayCard.ts`, `SlotBar` for the bar of hours, `newId` in `people/id.ts`.
+
+**Words.** A language gets numbers and lists and makes its own sentence (`ofSayGood(good, rated, hard)`); don't pass pieces of English and Thai side by side. Compatibility's words are tables: `purpose.love`, `overall.good.love`.
+
+**Now wrong in HANDOVER:** `usePageArt`, `PageArtContext`, `SEALS`, `rootVars` and each art's `seal` (line 515, step 13); `placeholder: true` and `ready` on sections and tabs, `EmptyShelf` and "Coming later" (lines 550, 635); `now` on `SlotTimeline` (276); the five cow wrappers such as `CowGreeting` (609); `closeTopSheet` and `sheetStack.ts` (740); `useModal` (2237); `inSlices` in `usePairDays.ts` (1213); `localToday`, and `today` in `choices.ts` (1382). `docs/architecture.md` still lists `SEALS`; it is the old plan.

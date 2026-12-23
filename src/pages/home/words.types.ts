@@ -17,10 +17,6 @@ export interface HomePageWords {
   byCulture: string
   /** A culture button's spoken label. */
   cultureReadings: (name: string) => string
-  comingLater: string
-  laterNote: string
-  /** The tag on a planned section's tile. */
-  placeholder: string
   more: string
   cowHello: string
 }

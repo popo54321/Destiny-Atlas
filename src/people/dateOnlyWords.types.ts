@@ -1,7 +1,7 @@
 // The shape of the words in dateOnlyWords.ts and dateOnlyWords.th.ts, as a type only.
 
 /** What nobody has given yet, so the app uses its own: Bangkok, a man, or both. */
-export type Assumed = 'both' | 'place' | 'sex'
+type Assumed = 'both' | 'place' | 'sex'
 
 export interface DateOnlyWords {
   /** With no birth time: what the reading rests on, with the birth date. */

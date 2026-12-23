@@ -10,7 +10,6 @@ export const flyingstarsBase: ArtBase = {
     short: { en: 'Feng shui', th: 'ฮวงจุ้ย' },
     native: '玄空飛星',
     method: 'daily Flying Star, officer and afflicted directions',
-    seal: '飛星',
     calendar: { name: { en: 'Feng shui', th: 'ฮวงจุ้ย' }, native: '玄空飛星' },
     exportLabel: ['Feng shui', '飛星'],
     exportTh: 'ฮวงจุ้ย',

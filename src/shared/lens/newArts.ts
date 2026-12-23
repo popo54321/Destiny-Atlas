@@ -9,11 +9,11 @@ import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import { readJson, writeJson } from '../../core/store/storage.ts'
 
-export type NewArtAnswer = 'added' | 'left'
+type NewArtAnswer = 'added' | 'left'
 type Answers = Partial<Record<ArtId, NewArtAnswer>>
 
 /** Every art after the first nine, in reading order. */
-export const laterArts = (): ArtId[] => ORDER.culture.filter((a) => !(FIRST_NINE as readonly ArtId[]).includes(a))
+const laterArts = (): ArtId[] => ORDER.culture.filter((a) => !(FIRST_NINE as readonly ArtId[]).includes(a))
 
 const NONE: Answers = {}
 let cache: Answers | null = null

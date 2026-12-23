@@ -55,8 +55,8 @@ describe('Today on a computer', () => {
     expect(why.open).toBe(true)
     expect(why.textContent).toContain('All arts together through the day')
     // The choices still sit behind "Adjust", above the two columns.
-    expect(box.querySelector('.today-cols .today-adjust')).toBeNull()
-    expect(box.querySelector('.today-adjust')).not.toBeNull()
+    expect(box.querySelector('.today-cols .adjust-btn')).toBeNull()
+    expect(box.querySelector('.adjust-btn')).not.toBeNull()
   })
   it('puts each art\'s own answer on the left when the arts are not combined', () => {
     show(1280, { lens: 'culture:chinese', combine: false, chosen: true })

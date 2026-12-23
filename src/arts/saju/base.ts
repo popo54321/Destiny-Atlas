@@ -10,7 +10,6 @@ export const sajuBase: ArtBase = {
     short: { en: 'Korean', th: 'เกาหลี' },
     native: '택일',
     method: 'Korean almanac and your Saju',
-    seal: '사주',
     calendar: { name: { en: 'Korean', th: 'เกาหลี' }, native: '만세력' },
     exportLabel: ['Saju', '사주'],
     exportTh: 'ซาจู',

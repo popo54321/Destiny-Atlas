@@ -8,8 +8,7 @@ import type { ArtId } from '../../arts/types.ts'
 import type { TraditionId } from '../../core/agree/index.ts'
 import type { Purpose } from '../../calendar/purposes.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
-import { addDays, isoOf, type YMD } from '../../core/time/index.ts'
-import { weekdayOf } from './dayParts.ts'
+import { addDays, isoOf, weekdayOf, type YMD } from '../../core/time/index.ts'
 
 /** How far ahead to look: the same month the button to Good days asks for. */
 export const NEXT_DAYS = 30

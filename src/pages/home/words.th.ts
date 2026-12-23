@@ -15,9 +15,6 @@ export const TH: HomePageWords = {
   pickTopic: 'อยากดูเรื่องไหนดี',
   byCulture: 'ดูดวงตามตำราของแต่ละชาติ',
   cultureReadings: (name) => `ดูดวงแบบ${name}`,
-  comingLater: 'เร็วๆ นี้',
-  laterNote: 'หมวดที่กำลังจะเพิ่ม ตอนนี้ยังเปิดดูไม่ได้',
-  placeholder: 'เร็วๆ นี้',
   more: 'เพิ่มเติม',
   cowHello: 'น้องวัว Holy Moo มีวงทองลอยเหนือหัว กำลังโบกมือทักทาย',
 }

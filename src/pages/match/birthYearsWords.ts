@@ -1,6 +1,6 @@
 // The words around a couple's two birth years (BirthYears.tsx), in both languages. The 21 lines
 // themselves are in src/arts/thai/birthYears.ts.
-export interface BirthYearsWords {
+interface BirthYearsWords {
   title: string
   old: string
   details: string

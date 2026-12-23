@@ -3,43 +3,24 @@
 // is good for in plain words; the art's own name for the hour (戊午 Horse hour,
 // Abhijit muhurta and the like) sits in small grey type, and the
 // reason for its rating is in the plain words Good days uses.
-import { tr, type Tr, pick } from '../../i18n/lang.ts'
-import { WAKING } from '../../core/time/index.ts'
-import { hm, wakingSlots, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import { tr, pick } from '../../i18n/lang.ts'
+import { hm, wakingSlots, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import { SlotBar } from '../gooddays/SlotBar.tsx'
+import { SLOT_WORD, slotEnd } from '../gooddays/slots.ts'
 import TermText from '../gooddays/TermText.tsx'
 import { slotWords } from './plainToday.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
 import '../../shared/agree/agree.css'
 
-const WORD: Record<SlotRating, Tr> = { good: { en: W.en.good, th: W.th.good }, fair: { en: W.en.fair, th: W.th.fair }, poor: { en: W.en.poor, th: W.th.poor } }
-const end = (m: number) => (m >= 1440 ? '24:00' : hm(m))
-
 /** `plainLabel` marks slots whose labels are already everyday words. */
 export default function TodayTimeline({ slots, note, waking, now, plainLabel = false }: { slots?: TimeSlot[]; note?: string; waking: boolean; now?: number; plainLabel?: boolean }) {
-  if (!slots || !slots.length) return note ? <p className="small muted gd-noslots">{note}</p> : null
+  if (!slots?.length) return note ? <p className="small muted gd-noslots">{note}</p> : null
   const shown = waking ? wakingSlots(slots) : slots
-  const start = waking ? WAKING.from : 0
-  const span = (waking ? WAKING.to : 1440) - start
   return (
     <div className="gd-slots">
       {note && <p className="small muted">{note}</p>}
-      <div className="gd-bar" aria-hidden="true">
-        {shown.map((s, i) => (
-          <span
-            key={i}
-            className={`gd-seg ${s.rating}${s.split ? ' split' : ''}`}
-            style={{ left: `${((s.from - start) / span) * 100}%`, width: `${((s.to - s.from) / span) * 100}%` }}
-            title={`${hm(s.from)}–${end(s.to)} ${tr(WORD[s.rating])}: ${slotWords(s, plainLabel).lead}`}
-          />
-        ))}
-        {now != null && now >= start && now <= start + span && <span className="gd-now" style={{ left: `${((now - start) / span) * 100}%` }} />}
-      </div>
-      <div className="gd-bar-scale small muted" aria-hidden="true">
-        <span>{hm(start)}</span>
-        <span>{hm(start + span / 2)}</span>
-        <span>{waking ? hm(WAKING.to) : '24:00'}</span>
-      </div>
+      <SlotBar slots={shown} waking={waking} now={now} hint={(s) => `${tr(SLOT_WORD[s.rating])}: ${slotWords(s, plainLabel).lead}`} />
       <ul className="gd-slot-list small">
         {shown.map((s, i) => {
           const isNow = now != null && now >= s.from && now < s.to
@@ -47,9 +28,9 @@ export default function TodayTimeline({ slots, note, waking, now, plainLabel = f
           return (
             <li key={i} className={`${s.rating}${isNow ? ' now' : ''}${s.split ? ' split' : ''}`}>
               <span className="gd-slot-time">
-                {hm(s.from)}–{end(s.to)}
+                {hm(s.from)}–{slotEnd(s.to)}
               </span>
-              <span className={`gd-slot-rate ${s.rating}`}>{tr(WORD[s.rating])}</span>
+              <span className={`gd-slot-rate ${s.rating}`}>{tr(SLOT_WORD[s.rating])}</span>
               <span className="gd-slot-label">
                 {isNow && <b className="gd-now-tag">{pick(W).now} </b>}
                 {w.lead}

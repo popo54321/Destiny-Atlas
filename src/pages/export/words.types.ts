@@ -22,7 +22,7 @@ export interface ExportPageWords {
   from: string
   toLabel: string
   to: string
-  maxDays: (x: string | number, MAX_YEARS: string | number, x2: string | number) => string
+  maxDays: (days: number, max: number) => string
   timesOnTheCalendar: string
   theBirthPlace: string
   bangkok: string
@@ -46,7 +46,7 @@ export interface ExportPageWords {
   theChoicesHaveChanged: string
   promptHint: string
   arts: string
-  tickOnlyTheArts: (tr: string | number, tr2: string | number) => string
+  tickOnlyTheArts: (name: string) => string
   all: string
   noArts: string
 }

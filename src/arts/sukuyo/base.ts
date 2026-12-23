@@ -11,7 +11,6 @@ export const sukuyoBase: ArtBase = {
     short: { en: 'Sukuyō', th: 'ซูกูโย' },
     native: '宿曜',
     method: 'Japanese moon stations',
-    seal: '宿',
     calendar: { name: { en: 'Moon stations', th: 'ดาว 27 กลุ่ม' }, native: '宿曜' },
     exportLabel: ['Sukuyō moon stations', '宿曜'],
     exportTh: 'ซูกูโย ดาว 27 กลุ่ม',

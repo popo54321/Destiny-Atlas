@@ -2,9 +2,8 @@ import { personLabel, type Person } from '../../people/people.ts'
 import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import PersonSelect from '../../people/PersonSelect.tsx'
 import { shortDate } from '../../i18n/dates.ts'
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 
 /** Whose calendar it is, and an optional second person for compatibility. */
 export default function PersonFieldset({ mainP, mainIndex, secondP, setSecondId, lang }: { mainP: Person; mainIndex: number; secondP: Person | undefined; setSecondId: (id: string) => void; lang: Lang }) {

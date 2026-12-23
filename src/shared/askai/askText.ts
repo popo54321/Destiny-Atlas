@@ -1,10 +1,9 @@
 // The text "Ask AI" copies: what it is, who it is about, what the section says, and the question.
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Person } from '../../people/people.ts'
 import { isUnfilled, personLabel } from '../../people/people.ts'
 import { placeNameIn } from '../../chart/engine/places.ts'
 import { ASK_AI_WORDS } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 
 /** Birth details in one line. The date stays as saved (YYYY-MM-DD, AD), whatever count of years the app shows. `called` stands in for the name. */
 export function birthLine(p: Person, index: number, lang: Lang, called?: string): string | null {
@@ -18,7 +17,7 @@ export function birthLine(p: Person, index: number, lang: Lang, called?: string)
   return `${born}${lang === 'th' ? ' ' : '. '}${w.assumed[p.dateOnly === true ? 'both' : p.dateOnly]}`
 }
 
-export interface AskParts {
+interface AskParts {
   title: string
   /** What the section shows, from sectionText(). */
   body: string

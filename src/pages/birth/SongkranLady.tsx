@@ -1,12 +1,12 @@
 // The Songkran lady (ROADMAP J66): on the Songkran page for the year shown, and on Your birthday for the
 // year someone was born. She has a weekday of her own, so Your birthday says first that it isn't theirs.
 import { useId, useState } from 'react'
+import { longDate } from '../../i18n/dates.ts'
+import { todayYmd, type YMD } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { typedYear, yearIn } from '../../i18n/years.ts'
-import type { YMD } from '../../core/time/date.ts'
 import { ladiesAtBirth, songkranLady, type SongkranLady } from '../../sections/festivals/songkranLady.ts'
 import { Part } from '../shelf/Shelf.tsx'
-import { longDate, todayYmd } from './helpers.ts'
 import { ladyName, namesOf } from './lady.ts'
 import { LADY_WORDS } from './ladyWords.ts'
 import { BIRTH_WORDS } from './words.ts'

@@ -18,7 +18,7 @@ import type { GdPerson } from '../calendar/gooddays/person.ts'
 import type { Verdict } from '../arts/bazi/flow.ts'
 import { personDay } from '../arts/bazi/dayPage.ts'
 import { baziDay } from '../arts/bazi/lucky.ts'
-import { deviceOffset } from '../core/time/index.ts'
+import { deviceOffset, ymdOf } from '../core/time/index.ts'
 import { SHORT_DAYS_EN } from '../i18n/dates.ts'
 import type { Swatch } from '../lucky/lucky.ts'
 
@@ -64,7 +64,7 @@ function linksOf(rels: { type: string; with: string[] }[]): PlanLink[] {
 
 /** One day for the person. */
 function planDay(d: CalendarDay, person: GdPerson): PlanDay {
-  const [year, month, day] = d.date.split('-').map(Number)
+  const { year, month, day } = ymdOf(d.date)
   const { flow: f, verdict } = personDay(d.day, person)
   const a = almanacFor(year, month, day)
   const colours = baziDay({ year, month, day }, 0, person)?.rows[0]?.colours ?? []

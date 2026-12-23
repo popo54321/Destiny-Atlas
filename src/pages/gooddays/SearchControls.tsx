@@ -7,14 +7,13 @@ import { placeLabel, placeNameIn, type Place } from '../../chart/engine/places.t
 import { HOME_TOWN_WORDS } from '../../shared/homeTown/words.ts'
 import PlaceSearch from '../../chart/PlaceSearch.tsx'
 import { BANGKOK } from '../../core/time/index.ts'
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { Note } from '../../systems/PlainTerm.tsx'
 import type { SortBy, When } from '../../calendar/gooddays/choices.ts'
 import { PurposeOptions } from './PurposeOptions.tsx'
 import type { TimesChoice } from './timesPlace.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 import DateField from '../../core/ui/DateField.tsx'
 
 interface Props {

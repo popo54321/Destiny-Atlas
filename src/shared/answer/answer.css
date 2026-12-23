@@ -11,6 +11,9 @@
 .adjust-sheet label { display: grid; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
 .adjust-sheet label.check { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--text); }
 .adjust-sheet .btn { min-height: 2.75rem; }
+.adjust-together { display: grid; gap: 0.8rem; }
+.art-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.art-filter .person-chip:not(.active) { border-style: dashed; color: var(--muted); text-decoration: line-through; }
 
 .fold { margin: 0 0 0.8rem; min-width: 0; }
 .fold > summary { list-style: none; cursor: pointer; }

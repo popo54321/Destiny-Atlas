@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { AKAN_DAYS } from './akan.ts'
-import { weekdayOf } from './weekday.ts'
+import { weekdayOf } from '../../core/time/date.ts'
 
 describe('the Akan birth weekday', () => {
   it('takes the day of the week from the date', () => {

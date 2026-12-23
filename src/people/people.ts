@@ -7,6 +7,7 @@ import { tr, type Lang } from '../i18n/lang.ts'
 import { download } from '../core/text/index.ts'
 import { latestIso, todayIso } from '../core/time/index.ts'
 import { KEYS, createSaved, isRecord, readJson, remove, useStore } from '../core/store/index.ts'
+import { newId } from './id.ts'
 import { cleanForm, cleanPerson, type Person } from './cleanPerson.ts'
 import { draftOf, getDiary, importDiary, removeDiaryOf } from './dreamDiary.ts'
 import { choicesHere, takeChoices } from './fileParts.ts'
@@ -22,7 +23,6 @@ export interface PeopleState {
   meId: string | null
 }
 
-const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4)
 const now = () => new Date().toISOString()
 
 /** The people as saved. Whoever can be read is kept, each with an id of their own; `was` is what this window showed before another one saved. */

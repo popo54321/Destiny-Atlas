@@ -2,6 +2,7 @@
 // what was promised, a day to give thanks by, and whether it is done. Kept in this browser only,
 // each vow under the person who made it, and carried in the same file as the people (people.ts).
 import { KEYS, createSaved, useStore } from '../core/store/index.ts'
+import { newId } from './id.ts'
 
 export interface Vow {
   id: string
@@ -26,7 +27,6 @@ export interface Vow {
 export type VowForm = Pick<Vow, 'to' | 'where' | 'asked' | 'promised' | 'made' | 'due'>
 export const EMPTY_VOW: VowForm = { to: '', where: '', asked: '', promised: '', made: '', due: '' }
 
-const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4)
 const now = () => new Date().toISOString()
 const str = (v: unknown): string => (typeof v === 'string' ? v : '')
 const day = (v: unknown): string => (/^\d{4}-\d{2}-\d{2}$/.test(str(v)) && !Number.isNaN(Date.parse(str(v))) ? str(v) : '')
@@ -87,7 +87,6 @@ export function mergeVows(incoming: Vow[], personIds: readonly string[]): boolea
 
 // ---------- Days ----------
 
-export { todayIso as localToday } from '../core/time/index.ts'
 /** Whole days from today to the day of thanks; below zero once it has passed. Null with no date. */
 export const daysLeft = (v: Pick<Vow, 'due'>, today: string): number | null => (v.due ? Math.round((Date.parse(v.due) - Date.parse(today)) / 86_400_000) : null)
 

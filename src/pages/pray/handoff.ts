@@ -1,22 +1,12 @@
-// A place another page asks Places to pray to open with (the ปีชง and birthday pages' links).
-// Held in memory until Places to pray opens, then cleared, so it never sticks.
-let pending: string | null = null
+// A place another page asks Places to pray to open with (the ปีชง and birthday pages' links): an id
+// from src/sections/pray/data.ts.
+import { makeAsk } from '../../shared/makeAsk.ts'
 
-/** Ask Places to pray to open with this place (an id from src/sections/pray/data.ts) the next time it opens. */
-export function askPlace(id: string): void {
-  pending = id
-}
-
-/** The waiting place, if any. Read during render (twice in React's strict mode), so it is not cleared here. */
-export const peekPlaceAsk = (): string | null => pending
-
-/** Forget the waiting place, once the page has opened with it. */
-export function clearPlaceAsk(): void {
-  pending = null
-}
+const { ask, peek: peekPlaceAsk, clear: clearPlaceAsk } = makeAsk<string>()
+export { ask as askPlace, peekPlaceAsk, clearPlaceAsk }
 
 /** Opens Places to pray on one place. */
 export function openPlace(go: (tab: string) => void, id: string): void {
-  askPlace(id)
+  ask(id)
   go('pray')
 }

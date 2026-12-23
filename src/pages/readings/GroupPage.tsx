@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { ART_VIEWS } from '../../arts/views.ts'
 import { isLate } from '../../arts/load.ts'
-import { groupText, readyArts, type GroupInfo } from '../../systems/groups.ts'
+import { groupText, type GroupInfo } from '../../systems/groups.ts'
 import { useLang, pick } from '../../i18n/lang.ts'
 import { useNameEntry } from '../../arts/personData.ts'
 import { systemText } from '../../systems/systems.ts'
@@ -34,7 +34,6 @@ export default function GroupPage({
   onFocused,
   only,
   extra,
-  bare,
   elements,
 }: {
   group: GroupInfo
@@ -48,17 +47,16 @@ export default function GroupPage({
   only?: readonly ArtId[]
   /** Arts read in this culture's way too, though they sit with another (numerology under Thai). */
   extra?: readonly ArtId[]
-  /** Leave out the culture's header and the card of main results. */
-  bare?: boolean
   /** What to do with your elements: under the card that names them, for the culture that has Bazi. */
   elements?: ReactNode
 }) {
   const [lang] = useLang()
+  const w = pick(W)
   const g = groupText(group, lang)
   const onlyKey = only?.join(',')
   const extraKey = extra?.join(',') ?? ''
   const arts = useMemo(() => {
-    const own = readyArts(group).filter((a) => !onlyKey || onlyKey.split(',').includes(a))
+    const own = group.arts.filter((a) => !onlyKey || onlyKey.split(',').includes(a))
     return [...own, ...(extraKey ? (extraKey.split(',') as ArtId[]).filter((a) => !own.includes(a)) : [])]
   }, [group, onlyKey, extraKey])
   const [today] = useState(() => new Date())
@@ -67,8 +65,8 @@ export default function GroupPage({
   const birthName = entry.birth ?? name
   const { current, thai, y } = entry
   const together = useMemo(
-    () => (bare ? null : readTogether(group.id, arts, chart, { today, personId, names: { birth: birthName, current, thai, y } }, lang)),
-    [bare, group.id, arts, chart, today, personId, birthName, current, thai, y, lang],
+    () => readTogether(group.id, arts, chart, { today, personId, names: { birth: birthName, current, thai, y } }, lang),
+    [group.id, arts, chart, today, personId, birthName, current, thai, y, lang],
   )
 
   // Every art starts closed; the one asked for (from the All systems page) starts open.
@@ -103,23 +101,21 @@ export default function GroupPage({
 
   return (
     <div className="group-page">
-      {!bare && (
-        <header id={groupHeadId(group.id)} tabIndex={-1} className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
-          <h2>
-            {pick(W).tradition(g.name)} <Native of={group.native} name={g.name} className="native" />
-          </h2>
-          <details className="read-origin small">
-            <summary>{pick(W).whereFrom}</summary>
-            {/* The culture's text is about its first arts; an art that came later brings its own. */}
-            {!arts.every(isLate) && <p>{g.origin}</p>}
-            {arts.filter(isLate).map((id) => (
-              <p key={id}>{systemText(id, lang).origin}</p>
-            ))}
-          </details>
-        </header>
-      )}
+      <header id={groupHeadId(group.id)} tabIndex={-1} className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
+        <h2>
+          {w.tradition(g.name)} <Native of={group.native} name={g.name} className="native" />
+        </h2>
+        <details className="read-origin small">
+          <summary>{w.whereFrom}</summary>
+          {/* The culture's text is about its first arts; an art that came later brings its own. */}
+          {!arts.every(isLate) && <p>{g.origin}</p>}
+          {arts.filter(isLate).map((id) => (
+            <p key={id}>{systemText(id, lang).origin}</p>
+          ))}
+        </details>
+      </header>
 
-      {together && together.arts.length > 0 && <TogetherCard group={g} together={notes ? together : { ...together, notes: [] }} onJump={(id) => jump(id as ArtId)} />}
+      {together.arts.length > 0 && <TogetherCard group={g} together={notes ? together : { ...together, notes: [] }} onJump={(id) => jump(id as ArtId)} />}
       {arts.includes('bazi') && elements}
 
       {arts.map((id) => {
@@ -132,7 +128,7 @@ export default function GroupPage({
                 {s.name} <Native of={s.native.split(' · ')[0]} name={s.name} className="native" />
               </h2>
               <button className="btn secondary art-toggle" aria-expanded={open} aria-controls={`art-body-${id}`} onClick={() => setOpen(id, !open)}>
-                {open ? pick(W).hide : pick(W).readFull}
+                {open ? w.hide : w.readFull}
               </button>
             </div>
             {open && (

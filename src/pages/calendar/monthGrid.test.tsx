@@ -118,8 +118,10 @@ describe('Calendar month grid', () => {
 
   it('opens a day: the date in plain words in each calendar, the festival, and the day’s reading', () => {
     show('en', 'all', true)
+    cell(22).focus()
     act(() => cell(22).click())
     const s = sheet()!
+    expect(document.activeElement).toBe(s)
     expect(s.getAttribute('role')).toBe('dialog')
     expect(s.querySelector('h3')!.textContent).toBe('Tuesday 22 December 2026')
     expect(cell(22).classList.contains('selected')).toBe(true)
@@ -131,8 +133,9 @@ describe('Calendar month grid', () => {
     expect(s.textContent).toContain('Winter Solstice Festival')
     expect(s.textContent).toContain('The Chinese almanac for you')
     expect(s.textContent).toContain('The day overall')
-    act(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })))
+    act(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })))
     expect(sheet()).toBeNull()
+    expect(document.activeElement).toBe(cell(22))
     // Android's back button closes the open day before it steps back a screen (J17).
     act(() => cell(22).click())
     expect(openPanels()).toBe(1)

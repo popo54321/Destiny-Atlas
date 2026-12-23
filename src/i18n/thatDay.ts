@@ -23,7 +23,7 @@ export function mapText<T>(x: T, f: (s: string) => string): T {
 export const thatDay = <T>(x: T): T => mapText(x, say)
 
 /** What `x` says of today, said of tomorrow (ROADMAP J75). */
-export const tomorrowDay = <T>(x: T): T =>
+const tomorrowDay = <T>(x: T): T =>
   mapText(x, (s) => s.replace(/\bToday\b/g, 'Tomorrow').replace(/\btoday\b/g, 'tomorrow').replaceAll('วันนี้', 'พรุ่งนี้'))
 
 /** Which day a page speaks of, and how to turn words about today into words about it. */

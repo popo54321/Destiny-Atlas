@@ -1,6 +1,7 @@
 // "Ask AI one question", the first card on the Export page (ROADMAP J96): a subject, a time, and a
 // short text to paste into an AI chat, shown in full before it is copied. oneQuestion.ts writes it.
 import { useId, useMemo, useState } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { useNameEntry } from '../../arts/personData.ts'
 import { useWords } from '../../core/text/index.ts'
 import { useLang } from '../../i18n/lang.ts'
@@ -37,16 +38,12 @@ export default function OneQuestion({ who }: { who: PersonResult }) {
   )
 }
 
-function Chips<T extends string>({ label, ids, on, names, pick }: { label: string; ids: readonly T[]; on: T; names: Record<T, string>; pick: (id: T) => void }) {
+function Choices<T extends string>({ label, ids, on, names, pick }: { label: string; ids: readonly T[]; on: T; names: Record<T, string>; pick: (id: T) => void }) {
   return (
     <div>
       <b>{label}</b>
       <div className="adjust-options" role="group" aria-label={label}>
-        {ids.map((id) => (
-          <button key={id} type="button" className={`person-chip${id === on ? ' active' : ''}`} aria-pressed={id === on} onClick={() => pick(id)}>
-            {names[id]}
-          </button>
-        ))}
+        <Chips options={ids.map((id) => ({ id, label: names[id] }))} value={on} onChange={pick} />
       </div>
     </div>
   )
@@ -79,8 +76,8 @@ function Maker({ who }: { who: PersonView }) {
   return (
     <div className="ask-ai-panel">
       <p className="small muted">{w.intro}</p>
-      <Chips label={w.subject} ids={SUBJECTS} on={subject} names={subjects.name} pick={setSubject} />
-      <Chips label={w.when} ids={TIMES} on={time} names={w.time} pick={setTime} />
+      <Choices label={w.subject} ids={SUBJECTS} on={subject} names={subjects.name} pick={setSubject} />
+      <Choices label={w.when} ids={TIMES} on={time} names={w.time} pick={setTime} />
       <label htmlFor={id}>{ask.question}</label>
       <textarea id={id} rows={3} maxLength={QUESTION_MAX} value={question} placeholder={w.usual[time](subjects.name[subject])} onChange={(e) => setQuestion(e.target.value)} />
       <div>

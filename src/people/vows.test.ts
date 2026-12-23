@@ -1,8 +1,9 @@
 // The vows (ROADMAP J35): kept per person, carried in the people file, and never lost by loading one.
 import { beforeEach, describe, expect, it } from 'vitest'
+import { todayIso } from '../core/time/index.ts'
 import { DEFAULT_FORM } from '../chart/formState.ts'
 import { _resetPeopleCache, addPerson, exportPeople, getPeople, importPeople, removePerson } from './people.ts'
-import { EMPTY_VOW, _resetVowsCache, addVow, daysLeft, getVows, inOrder, localToday, removeVow, setVowDone, updateVow, vowsDue, vowsOf, type Vow } from './vows.ts'
+import { EMPTY_VOW, _resetVowsCache, addVow, daysLeft, getVows, inOrder, removeVow, setVowDone, updateVow, vowsDue, vowsOf, type Vow } from './vows.ts'
 
 const store: Record<string, string> = {}
 beforeEach(() => {
@@ -84,7 +85,7 @@ describe('the days', () => {
     expect(daysLeft(vow({ due: '2026-12-22' }), '2026-12-22')).toBe(0)
     expect(daysLeft(vow({ due: '2026-12-20' }), '2026-12-22')).toBe(-2)
     expect(daysLeft(vow({}), '2026-12-22')).toBeNull()
-    expect(localToday(new Date(2026, 0, 5, 23, 30))).toBe('2026-01-05')
+    expect(todayIso(new Date(2026, 0, 5, 23, 30))).toBe('2026-01-05')
   })
   const list = [vow({ id: 'none' }), vow({ id: 'far', due: '2027-03-01' }), vow({ id: 'week', due: '2026-12-29' }), vow({ id: 'late', due: '2026-12-01' }), vow({ id: 'kept', due: '2026-12-23', done: '2026-12-10' })]
   it('shows on Today what is due within a week or has passed, not the rest', () => {

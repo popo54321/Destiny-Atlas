@@ -4,3 +4,4 @@ import { useMemo } from 'react'
 import { whole } from '../core/steps.ts'
 
 export const useInSteps = <T>(work: (() => Generator<unknown, T>) | null): T | undefined => useMemo(() => (work ? whole(work()) : undefined), [work])
+export const useProgress = <T>(work: (() => Generator<unknown, T>) | null): { value?: T } => ({ value: useInSteps(work) })

@@ -13,7 +13,6 @@ import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import { setLang } from '../../i18n/lang.ts'
 import GoodDaysView from './GoodDaysView.tsx'
 import { askGoodDays, clearGoodDaysAsk } from './handoff.ts'
-import { inSlices } from './usePairDays.ts'
 
 const place = { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
 const who = (id: string, name: string, date: string, gender: string) => ({ id, form: { name, date, time: '09:00', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: '2026-12-01T00:00:00.000Z' })
@@ -51,24 +50,6 @@ const finish = async () => {
   expect(box.querySelector('progress')).toBeNull()
 }
 const click = (text: string) => act(() => [...box.querySelectorAll<HTMLElement>('button, summary')].find((b) => b.textContent?.includes(text))!.click())
-
-describe('reading days in slices', () => {
-  it('stops for the page after each slice, runs every step in order, and stops when told', async () => {
-    let now = 0
-    const steps: number[] = []
-    const slices: number[] = []
-    await new Promise<void>((done) => {
-      inSlices(5, (i) => { steps.push(i); now += 8 }, (n) => { slices.push(n); if (n === 5) done() }, () => now)
-      expect(steps).toEqual([]) // nothing runs inside the render itself
-    })
-    expect(steps).toEqual([0, 1, 2, 3, 4])
-    expect(slices).toEqual([2, 4, 5])
-    let ran = 0
-    inSlices(3, () => void ran++, () => {})()
-    await new Promise((r) => setTimeout(r, 20))
-    expect(ran).toBe(0)
-  })
-})
 
 describe('Good days for two', () => {
   it('says it is working, then gives the best days for both', async () => {

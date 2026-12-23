@@ -22,7 +22,7 @@ export const SHELL_TABS: readonly TabEntry[] = [
         default: function HomeTab({ go }: TabProps) {
           const [lang] = useLang()
           const link = ({ id, label, note, icon }: TabEntry) => ({ id, label: tr(label, lang), note: tr(note, lang), icon })
-          const sections = SECTIONS.map((s) => ({ id: s.id, name: tr(s.name, lang), note: tr(s.note, lang), placeholder: s.placeholder, links: s.tabs.filter((t) => t.ready !== false).map(link) }))
+          const sections = SECTIONS.map((s) => ({ id: s.id, name: tr(s.name, lang), note: tr(s.note, lang), links: s.tabs.map(link) }))
           const more = SHELL_TABS.filter((t) => t.onHome !== false).map(link)
           return <HomePage sections={sections} more={more} onGo={go} />
         },
@@ -56,7 +56,7 @@ export interface Tab extends TabEntry {
   look: PageLook
 }
 
-/** Every ready tab, the shell's and the sections', in TAB_ORDER; tabs not listed there go last, section by section. */
+/** Every tab, the shell's and the sections', in TAB_ORDER; tabs not listed there go last, section by section. */
 export function buildTabs(sections: readonly SectionModule[] = SECTIONS): Tab[] {
   const all: Tab[] = [
     ...SHELL_TABS.map((t) => ({ ...t, look: ATLAS_LOOK })),
@@ -66,7 +66,7 @@ export function buildTabs(sections: readonly SectionModule[] = SECTIONS): Tab[] 
     const i = TAB_ORDER.indexOf(id)
     return i < 0 ? TAB_ORDER.length : i
   }
-  return all.filter((t) => t.ready !== false).sort((a, b) => rank(a.id) - rank(b.id))
+  return all.sort((a, b) => rank(a.id) - rank(b.id))
 }
 
 export const TABS: readonly Tab[] = buildTabs()

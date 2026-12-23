@@ -2,6 +2,7 @@
 // button, or a weekday button for the day's Thai colours alone. Time, place and sex wait for the
 // pages that need them.
 import { Suspense, lazy, useState, type ReactNode } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { BirthDate } from '../../chart/BirthFields.tsx'
 import { KEYS, readJson, remove, writeJson } from '../../core/store/index.ts'
 import type { FormState } from '../../chart/formState.ts'
@@ -59,11 +60,7 @@ export default function QuickStart({ onDone, children }: { onDone: () => void; c
           <div className="quick-week">
             <p id="quick-week">{w.orWeekday}</p>
             <div className="quick-days" role="group" aria-labelledby="quick-week">
-              {BIRTH_DAYS.map((d) => (
-                <button key={d} type="button" className={`person-chip${d === day ? ' active' : ''}`} aria-pressed={d === day} onClick={() => pickDay(d === day ? null : d)}>
-                  {w.day[d]}
-                </button>
-              ))}
+              <Chips options={BIRTH_DAYS.map((id) => ({ id, label: w.day[id] }))} value={day} onChange={(d) => pickDay(d === day ? null : d)} />
             </div>
             <p className="small muted">{w.dayStarts}</p>
             {day && (

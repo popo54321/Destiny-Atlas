@@ -11,19 +11,18 @@ import { isUnfilled, personLabel, type Person } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
 import { personFor, usePersonChart, type PersonView } from '../../people/usePerson.ts'
 import { useNameEntry } from '../../arts/personData.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import CopyText from '../../systems/CopyText.tsx'
 import { tr, useLang, type Lang, pick } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { compare, countedArts, MATCH_ROWS, matchText, type Match } from '../../match/match.ts'
 import { adviceText, matchAdvice, type Advice } from '../../match/advice.ts'
 import { artCard, tipsTold } from '../../match/card.ts'
-import { today } from '../../calendar/gooddays/choices.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { ADVICE_WORDS } from '../../match/advice.words.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
-import { bondOf, isPurpose, PURPOSES, type ArtMatch, type MatchNow, type MatchPerson, type MatchPoint, type MatchTone, type Purpose, type Topic } from '../../match/types.ts'
+import { bondOf, isPurpose, PURPOSES, type ArtMatch, type MatchNow, type MatchPerson, type MatchPoint, type Purpose, type Topic } from '../../match/types.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { MATCH_TONE_WORD } from '../../core/tone/index.ts'
 import { MATCH_PAGE_WORDS as W } from './words.ts'
@@ -40,15 +39,6 @@ import { matchCard } from './shareCard.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { Native } from '../../shared/Native.tsx'
-
-const PURPOSE_LABEL: Record<Purpose, { en: string; th: string }> = {
-  love: { en: W.en.partnerOrMarriage, th: W.th.partnerOrMarriage },
-  business: { en: W.en.businessPartners, th: W.th.businessPartners },
-  coworker: { en: W.en.coworkerOrBoss, th: W.th.coworkerOrBoss },
-  friend: { en: W.en.friends, th: W.th.friends },
-  parent: { en: W.en.parentAndChild, th: W.th.parentAndChild },
-  siblings: { en: W.en.brothersAndSisters, th: W.th.brothersAndSisters },
-}
 
 type DayLink = { purpose: string; days: number; label: 'findWedding' | 'findMove' | 'findSign' | 'findOpen' | 'findStart' | 'findTrip' }
 const TRIP: DayLink[] = [{ purpose: 'travel', days: 60, label: 'findTrip' }]
@@ -74,33 +64,6 @@ interface Saved {
 }
 const loadSaved = (): Saved => {
   return readJson<Saved | null>(KEYS.match, {}) ?? {}
-}
-
-const OVERALL: Record<MatchTone, Record<Purpose, { en: string; th: string }>> = {
-  good: {
-    love: { en: W.en.goodLove, th: W.th.goodLove },
-    business: { en: W.en.goodBusiness, th: W.th.goodBusiness },
-    coworker: { en: W.en.goodCoworker, th: W.th.goodCoworker },
-    friend: { en: W.en.goodFriend, th: W.th.goodFriend },
-    parent: { en: W.en.goodParent, th: W.th.goodParent },
-    siblings: { en: W.en.goodSiblings, th: W.th.goodSiblings },
-  },
-  mixed: {
-    love: { en: W.en.mixedLove, th: W.th.mixedLove },
-    business: { en: W.en.mixedBusiness, th: W.th.mixedBusiness },
-    coworker: { en: W.en.mixedCoworker, th: W.th.mixedCoworker },
-    friend: { en: W.en.mixedFriend, th: W.th.mixedFriend },
-    parent: { en: W.en.mixedParent, th: W.th.mixedParent },
-    siblings: { en: W.en.mixedSiblings, th: W.th.mixedSiblings },
-  },
-  hard: {
-    love: { en: W.en.hardLove, th: W.th.hardLove },
-    business: { en: W.en.hardBusiness, th: W.th.hardBusiness },
-    coworker: { en: W.en.hardCoworker, th: W.th.hardCoworker },
-    friend: { en: W.en.hardFriend, th: W.th.hardFriend },
-    parent: { en: W.en.hardParent, th: W.th.hardParent },
-    siblings: { en: W.en.hardSiblings, th: W.th.hardSiblings },
-  },
 }
 
 function toMatchPerson(v: PersonView | null | undefined, names: MatchPerson['names']): MatchPerson | null {
@@ -134,13 +97,13 @@ function Points({ points, lang }: { points: MatchPoint[]; lang: Lang }) {
  */
 function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose: Purpose; lang: Lang; tipAbove: ReadonlySet<Topic>; people: readonly Person[] }) {
   const c = artCard(m)
-  const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
-  const pw = MATCH_PLAIN[lang === 'th' ? 'th' : 'en']
+  const aw = ADVICE_WORDS[lang]
+  const pw = MATCH_PLAIN[lang]
   const ui = pick(W, lang)
   // Everyday words first: the usual verdict for this bond, and what the art looks at. The art's own
   // headline (the Hindu "15 of 36 gunas") and method follow in small grey type and under Details.
   // An art that names a kind of tie (Sukuyō) leads with it and has no score.
-  const head = m.tie ? m.headline : MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[m.tone][purpose]
+  const head = m.tie ? m.headline : MATCH_WORDS[lang].headline[m.tone][purpose]
   const bond = bondOf(purpose)
   const names = ARTS[m.art].match!.names
   return (
@@ -255,7 +218,7 @@ function NowPart({ now }: { now: MatchNow }) {
 }
 
 function AdviceBlock({ v, lang, full }: { v: Advice; lang: Lang; full: boolean }) {
-  const w = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
+  const w = ADVICE_WORDS[lang]
   const roles = v.roles.flatMap((r) => r.roles.map((x) => ({ name: r.name, ...x })))
   return (
     <>
@@ -315,14 +278,14 @@ function summaryOf(m: Match, lang: Lang): string {
   // Nothing here is counted: each art's own line, with no count and no average.
   if (!counted.length && m.arts.length) return m.arts.map((x) => `${x.name}: ${x.headline}`).join(' · ')
   return solo
-    ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}`
-    : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, counted.length, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.score, m.hard ? ` บอกว่าต้องระวัง ${m.hard} ศาสตร์` : '')}`
+    ? `${MATCH_WORDS[lang].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}`
+    : `${ui.overall[m.tone][m.purpose]} ${ui.ofArtsSayGood(m.good, counted.length, m.hard, m.score)}`
 }
 
 /** The answer card: the overall verdict (when there is one answer), each art's score and the first thing to do. */
 function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean; people: readonly Person[] }) {
   const ui = pick(W, lang)
-  const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
+  const aw = ADVICE_WORDS[lang]
   const first = v.watch[0]
   return (
     <div className={`card mt-summary${one ? ` mt-${m.tone}` : ''}`}>
@@ -392,7 +355,7 @@ function WhyBlock({ m, v, lang, one }: { m: Match; v: Advice; lang: Lang; one: b
 /** Links to Good days with this pair already chosen: the days the two of them would look for, by bond. */
 function FindDays({ purpose, withId, lang }: { purpose: Purpose; withId: string; lang: Lang }) {
   const ui = pick(W, lang)
-  const from = today()
+  const from = todayIso()
   return (
     <div className="btn-row mt-days" data-no-ask>
       {DAYS_FOR[purpose].map((d) => (
@@ -417,7 +380,6 @@ function NeedsDetails({ text, button }: { text: string; button: string }) {
 }
 
 export default function MatchPage() {
-  usePageArt(null)
   const [lang] = useLang()
   const ui = pick(W, lang)
   const who = usePersonChart()
@@ -477,7 +439,7 @@ export default function MatchPage() {
             title={ui.adjustTitle}
             summary={
               <>
-                <b>{ui.pair(personLabel(pa, people.indexOf(pa), lang), personLabel(pb, people.indexOf(pb), lang))}</b> · {tr(PURPOSE_LABEL[purpose], lang)}
+                <b>{ui.pair(personLabel(pa, people.indexOf(pa), lang), personLabel(pb, people.indexOf(pb), lang))}</b> · {ui.purpose[purpose]}
               </>
             }
           >
@@ -492,7 +454,7 @@ export default function MatchPage() {
               <select value={purpose} onChange={(e) => update({ purpose: e.target.value as Purpose })}>
                 {PURPOSES.map((p) => (
                   <option key={p} value={p}>
-                    {tr(PURPOSE_LABEL[p], lang)}
+                    {ui.purpose[p]}
                   </option>
                 ))}
               </select>
@@ -503,11 +465,11 @@ export default function MatchPage() {
           ) : (
             <>
               {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
-              <div data-ask data-ask-in={`${ui.pair(result.a.name, result.b.name)} · ${tr(PURPOSE_LABEL[purpose], lang)}`}>
+              <div data-ask data-ask-in={`${ui.pair(result.a.name, result.b.name)} · ${ui.purpose[purpose]}`}>
                 <AnswerCard m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={one} people={[pa, pb]} />
                 <SharePicture
                   name="holy-moo-match"
-                  card={() => matchCard(result.m, PURPOSE_LABEL[purpose], one ? summaryOf(result.m, lang) : null, lang)}
+                  card={() => matchCard(result.m, one ? summaryOf(result.m, lang) : null, lang)}
                   people={[pa, pb].map((p) => cardPerson(p, people.indexOf(p), lang))}
                   titled={([a, b]) => ui.pair(a, b)}
                 />

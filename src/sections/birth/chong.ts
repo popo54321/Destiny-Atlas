@@ -57,12 +57,14 @@ export const songkranYearOf = (d: YMD): number => (before(d, songkranDay(d.year)
 /** The animal year a day falls in, changing on the day of 立春. */
 export const springYearOf = (d: YMD): number => (before(d, startOfSpring(d.year)) ? d.year - 1 : d.year)
 
-/** The year the page opens on: the running animal year, or the next one once it is 60 days away or less. */
+/** The page turns to the coming year this many days before Chinese New Year. */
+export const CHONG_LEAD = 60
+/** The year the page opens on: the running animal year, or the next one once it is that close. */
 export function startYear(today: YMD): number {
   const y = chineseYearOf(today)
   const next = chineseNewYear(y + 1)
   const days = (Date.UTC(next.year, next.month - 1, next.day) - Date.UTC(today.year, today.month - 1, today.day)) / 86_400_000
-  return days <= 60 ? y + 1 : y
+  return days <= CHONG_LEAD ? y + 1 : y
 }
 
 // ---------- The two lists ----------

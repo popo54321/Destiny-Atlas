@@ -1,8 +1,9 @@
 // The English words of the Charms page. The Thai is in words.th.ts.
+import { DAYS_EN } from '../../i18n/dates.ts'
 import type { CharmsWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 
-const EN_DAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Wednesday night']
+const EN_DAY = [...DAYS_EN, 'Wednesday night']
 
 const EN: CharmsWords = {
   title: 'Charms and lucky stones',
@@ -55,7 +56,6 @@ const EN: CharmsWords = {
   mm: (n) => `${n} mm`,
   fitLabel: 'How it sits',
   fit: { close: 'Close (wrist + 1 cm)', loose: 'Loose (wrist + 2 cm)' },
-  anyWish: 'Anything',
   makerSummary: (wish, wrist, mm) => `${wish ? `For ${wish.toLowerCase()}` : 'For anything'} · ${wrist} cm wrist · ${mm} mm beads`,
   braceletFor: (name) => `A bracelet for ${name}`,
   fromArts: (t) => `Picked from the lucky colours ${t} belief gives your chart.`,
@@ -95,7 +95,6 @@ const EN: CharmsWords = {
   whenHead: 'When',
   whyTitle: 'Why these stones',
   whyIntro: 'What each tradition gives your chart, and what the colour is for. A colour any of them says to avoid is left out.',
-  luckyColours: 'Lucky',
   avoidColours: 'Leave out',
   stonesLeftOut: 'Stones left out because of their colour',
   notUsed: 'Stones we leave out of every bracelet',

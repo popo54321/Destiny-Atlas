@@ -21,7 +21,7 @@ export function useWorld<T extends object>(world: World<T>, wanted = true): T {
   return world.now()
 }
 
-export interface Sorted<T> {
+interface Sorted<T> {
   /** What the list shows. */
   shown: T[]
   /** Entries of peoples beyond the first six that the list doesn't show, for the fold. */

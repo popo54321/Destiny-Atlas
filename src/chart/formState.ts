@@ -1,3 +1,4 @@
+import { ymdOf } from '../core/time/index.ts'
 import { BIRTH_TIME } from './engine/artTime.ts'
 import { bornAt, type BorderPick } from './engine/border.ts'
 import type { ChartInput, Gender } from './engine/chart.ts'
@@ -41,7 +42,7 @@ export const DEFAULT_FORM: FormState = {
 export const NEW_FORM: FormState = { ...DEFAULT_FORM, date: '', time: '', timeUnknown: true }
 
 export function formToInput(f: FormState): ChartInput {
-  const [year, month, day] = f.date.split('-').map(Number)
+  const { year, month, day } = ymdOf(f.date)
   if (!year || !month || !day) throw new Error(tr({ en: 'Enter a birth date.', th: 'ใส่วันเกิด' }))
   let time: ChartInput['time'] = null
   // With the tick off and the box still empty, the time is as unknown as before.

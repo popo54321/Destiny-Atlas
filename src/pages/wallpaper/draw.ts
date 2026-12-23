@@ -24,7 +24,7 @@ export function wallpaperSize(screen: { width: number; height: number }, ratio: 
 }
 
 /** Numbers that look random but come out the same for the same seed (mulberry32). */
-export function randomFrom(seed: number): () => number {
+function randomFrom(seed: number): () => number {
   let a = seed >>> 0
   return () => {
     a = (a + 0x6d2b79f5) >>> 0
@@ -175,7 +175,7 @@ function waves(ctx: Ctx, size: Size, inks: string[], seed: number) {
   }
 }
 
-export interface WallpaperOptions {
+interface WallpaperOptions {
   size: Size
   paint: Paint
   pattern: Pattern

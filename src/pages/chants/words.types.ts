@@ -15,7 +15,6 @@ export interface ChantWords {
   readAt: (by: string) => string
   birthdayTitle: string
   birthdayText: string
-  birthdayButton: string
   toVows: string
   before: string
   when: string

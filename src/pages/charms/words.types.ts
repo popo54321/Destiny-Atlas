@@ -58,7 +58,6 @@ export interface CharmsWords {
   mm: (n: number) => string
   fitLabel: string
   fit: Record<Fit, string>
-  anyWish: string
   /** The line beside Adjust: "For love · 16 cm wrist · 8 mm beads". */
   makerSummary: (wish: string | null, wristCm: number, beadMm: number) => string
   /** The card. */
@@ -96,7 +95,6 @@ export interface CharmsWords {
   whenHead: string
   whyTitle: string
   whyIntro: string
-  luckyColours: string
   avoidColours: string
   stonesLeftOut: string
   notUsed: string

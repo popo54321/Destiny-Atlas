@@ -6,6 +6,7 @@
 import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
 import type { CultureId } from '../../arts/ids.ts'
 import { MOVE_AFTER, MOVE_LEAD, movesNear, type Move } from '../../arts/planetMoves.ts'
+import { CHONG_LEAD } from '../../sections/birth/chong.ts'
 import { festivalDate, type FestivalDate } from '../../sections/festivals/dates.ts'
 import { daysBetween, lastDay, mainDay } from '../../sections/festivals/upcoming.ts'
 
@@ -24,9 +25,6 @@ export interface Season {
   /** The planet that moves, for a season of that kind. */
   move?: Move
 }
-
-/** The clash-year page turns to the coming year this many days before Chinese New Year (sections/birth/chong.ts). */
-export const CHONG_LEAD = 60
 
 const CULTURES: Record<Season['id'], readonly CultureId[] | null> = {
   // Everyone's.

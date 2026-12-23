@@ -2,13 +2,13 @@
 // how many times to say it, the day's colour, and the chedi of the birth year. Works from a birth
 // date alone. The data is in src/sections/birth/birthday.ts and chedis.ts.
 import { useState } from 'react'
-import type { YMD } from '../../core/time/date.ts'
+import { longDate } from '../../i18n/dates.ts'
+import { weekdayOf, type YMD } from '../../core/time/index.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import type { TabProps } from '../../sections/types.ts'
-import type { Both } from '../../sections/content.types.ts'
 import { BIRTH_DAYS, DAY_BUDDHAS, type BirthDay } from '../../sections/birth/birthday.ts'
 import { BIRTH_CHEDIS } from '../../sections/birth/chedis.ts'
 import { animalOfYear, certificateYearOf, chineseYearOf, songkranYearOf, thaiYearOf } from '../../sections/birth/chong.ts'
@@ -20,7 +20,7 @@ import { openChant } from '../chants/handoff.ts'
 import { NAMO } from '../../sections/chants/everyday.ts'
 import { Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
-import { animalName, longDate, useBirthPerson, weekdayOf } from './helpers.ts'
+import { animalName, useBirthPerson } from './helpers.ts'
 import { placeById } from './place.ts'
 import { BIRTH_WORDS } from './words.ts'
 import { LADY_SOURCES } from '../../sections/festivals/songkranLady.ts'
@@ -59,11 +59,10 @@ function OtherAnimals({ birth, thaiDay }: { birth: YMD; thaiDay: YMD }) {
 }
 
 export default function BirthdayPage({ go }: TabProps) {
-  usePageArt(null)
   const [lang] = useLang()
   const words = useWords(BIRTH_WORDS)
   const w = words.day
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   const person = useBirthPerson()
   const { lens } = useLens()
   const [pickedDay, setPickedDay] = useState<BirthDay | null>(null)
@@ -88,11 +87,7 @@ export default function BirthdayPage({ go }: TabProps) {
   )
   const dayButtons = (
     <div className="birth-choices" role="group" aria-label={w.dayPick}>
-      {BIRTH_DAYS.map((d) => (
-        <button key={d} type="button" className={`person-chip${pickedDay === d ? ' active' : ''}`} aria-pressed={pickedDay === d} onClick={() => setPickedDay(d)}>
-          {t(DAY_BUDDHAS[d].name)}
-        </button>
-      ))}
+      <Chips options={BIRTH_DAYS.map((id) => ({ id, label: t(DAY_BUDDHAS[id].name) }))} value={pickedDay} onChange={setPickedDay} />
     </div>
   )
 

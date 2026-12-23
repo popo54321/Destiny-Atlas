@@ -1,6 +1,6 @@
 // The words around other peoples' birthdays and ages (Customs.tsx, ROADMAP J105), in both languages. What
 // each custom says is in src/sections/birth/customs.ts and src/sections/birth/world/.
-export interface CustomWords {
+interface CustomWords {
   birthdayTitle: string
   birthdayIntro: string
   /** At the top, for somebody who didn't choose Thailand. */

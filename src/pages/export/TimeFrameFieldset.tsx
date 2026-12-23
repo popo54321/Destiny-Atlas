@@ -1,10 +1,10 @@
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { shortDate } from '../../i18n/dates.ts'
 import { isoOf, type YMD } from '../../core/time/index.ts'
 import { MAX_YEARS, PRESETS } from '../../export/calendar/range.ts'
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import { PRESET_TH, type Options } from './options.ts'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 import DateField from '../../core/ui/DateField.tsx'
 
 /** The time frame: a preset or two dates, and whose clock the calendar uses. */
@@ -14,18 +14,11 @@ export default function TimeFrameFieldset({ opts, update, range, days, noBirthPl
     <fieldset className="export-fs">
       <legend>{w.timeFrame}</legend>
       <div className="export-shortcuts">
-        {PRESETS.map((p) => (
-          <button key={p.id} type="button" className={`person-chip${opts.preset === p.id ? ' active' : ''}`} onClick={() => update({ preset: p.id })}>
-            {lang === 'th' ? PRESET_TH[p.id] : p.label}
-          </button>
-        ))}
-        <button
-          type="button"
-          className={`person-chip${opts.preset === 'custom' ? ' active' : ''}`}
-          onClick={() => update({ preset: 'custom', ...(range ? { from: isoOf(range.from), to: isoOf(range.to) } : {}) })}
-        >
-          {w.custom}
-        </button>
+        <Chips<Options['preset']>
+          options={[...PRESETS.map((p) => ({ id: p.id, label: lang === 'th' ? PRESET_TH[p.id] : p.label })), { id: 'custom', label: w.custom }]}
+          value={opts.preset}
+          onChange={(preset) => update({ preset, ...(preset === 'custom' && range ? { from: isoOf(range.from), to: isoOf(range.to) } : {}) })}
+        />
       </div>
       {opts.preset === 'custom' ? (
         <div className="export-dates">
@@ -40,7 +33,7 @@ export default function TimeFrameFieldset({ opts, update, range, days, noBirthPl
         )
       )}
       <p className="small muted">
-        {w.maxDays(days > 0 ? `${days} day${days === 1 ? '' : 's'}. ` : '', MAX_YEARS, days > 0 ? `${days} วัน ` : '')}
+        {w.maxDays(days, MAX_YEARS)}
       </p>
       <div className="small">
         <div>{w.timesOnTheCalendar}</div>

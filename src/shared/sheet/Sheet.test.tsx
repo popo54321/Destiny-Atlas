@@ -5,7 +5,6 @@ import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act, useState } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { Sheet } from './Sheet.tsx'
-import { closeTopSheet } from './sheetStack.ts'
 import { closeNewestPanel, openPanels } from '../../app/back.ts'
 
 let root: Root | null = null
@@ -81,15 +80,51 @@ describe('the bottom panel', () => {
     expect(sheet()).toBeNull()
   })
 
-  it('lets the back button close it first', () => {
+  it('takes the focus, keeps Tab inside, and gives the focus back', () => {
     show()
-    let closed = false
-    act(() => {
-      closed = closeTopSheet()
-    })
-    expect(closed).toBe(true)
-    expect(sheet()).toBeNull()
-    expect(closeTopSheet()).toBe(false)
+    const [open, done] = [box.querySelector('button')!, box.querySelector<HTMLElement>('.sheet-done')!]
+    act(() => done.click())
+    open.focus()
+    act(() => open.click())
+    expect(document.activeElement).toBe(sheet())
+    const tab = (shiftKey = false) => {
+      const e = new KeyboardEvent('keydown', { key: 'Tab', shiftKey, bubbles: true, cancelable: true })
+      document.activeElement!.dispatchEvent(e)
+      return e.defaultPrevented
+    }
+    // From the panel itself Tab goes on by itself; Shift and Tab would leave it, so it goes to the end.
+    expect(tab()).toBe(false)
+    expect(tab(true)).toBe(true)
+    expect(document.activeElement!.textContent).toBe('Done')
+    // The only button is the last and the first.
+    expect(tab()).toBe(true)
+    expect(document.activeElement!.textContent).toBe('Done')
+    act(() => box.querySelector<HTMLElement>('.sheet-done')!.click())
+    expect(document.activeElement).toBe(open)
+  })
+
+  it('opens over another: Escape closes the newest, and the page stays still until both are closed', () => {
+    function Two() {
+      const [n, setN] = useState(2)
+      return [1, 2].map((k) => <Sheet key={k} open={n >= k} onClose={() => setN(k - 1)} title={`Sheet ${k}`} done="Done">{null}</Sheet>)
+    }
+    box = document.createElement('div')
+    document.body.append(box)
+    root = createRoot(box)
+    act(() => root!.render(<Two />))
+    const escape = () => act(() => void window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })))
+    const titles = () => [...box.querySelectorAll('.sheet')].map((x) => x.getAttribute('aria-label'))
+    escape()
+    expect(titles()).toEqual(['Sheet 1'])
+    expect(document.body.style.overflow).toBe('hidden')
+    escape()
+    expect(titles()).toEqual([])
+    expect(document.body.style.overflow).toBe('')
+    // Both gone at once, as when the page is left.
+    act(() => root!.render(<Two key="again" />))
+    expect(document.body.style.overflow).toBe('hidden')
+    act(() => root!.render(null))
+    expect(document.body.style.overflow).toBe('')
   })
 
   it("is closed by the app's Android back button before it steps back a screen", () => {

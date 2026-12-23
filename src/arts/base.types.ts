@@ -34,8 +34,6 @@ interface ArtNames {
   native: string
   /** Good days: the method in a few words, English (the Export and the .ics file use it). */
   method: string
-  /** The seal for the art's pages. */
-  seal: string
   /** The Calendar tab's button: name and native name. */
   calendar: { name: Tr; native: string }
   /** The Export tab's tick: English label and native name ("Saju", "사주"). */

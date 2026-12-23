@@ -1,37 +1,19 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
 
+import type { MatchTone, Purpose } from '../../match/types.ts'
+
 export interface MatchPageWords {
-  partnerOrMarriage: string
-  businessPartners: string
-  coworkerOrBoss: string
-  friends: string
-  parentAndChild: string
-  brothersAndSisters: string
-  goodLove: string
-  goodBusiness: string
-  goodCoworker: string
-  goodFriend: string
-  goodParent: string
-  goodSiblings: string
-  mixedLove: string
-  mixedBusiness: string
-  mixedCoworker: string
-  mixedFriend: string
-  mixedParent: string
-  mixedSiblings: string
-  hardLove: string
-  hardBusiness: string
-  hardCoworker: string
-  hardFriend: string
-  hardParent: string
-  hardSiblings: string
+  /** What the two are to each other. */
+  purpose: Record<Purpose, string>
+  /** The answer of all the arts together, for each kind of bond. */
+  overall: Record<MatchTone, Record<Purpose, string>>
   of100: (score: string | number) => string
   helps: string
   strains: string
   note: string
   and: (a: string | number, b: string | number) => string
-  ofArtsSayGood: (good: string | number, length: string | number, x: string | number, score: string | number, x2: string | number) => string
+  ofArtsSayGood: (good: number, arts: number, hard: number, score: number) => string
   scoreInEachArt: string
   scoreScale: string
   compatibility: string

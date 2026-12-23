@@ -38,7 +38,7 @@ function show(ui: React.ReactNode, lens?: object) {
   root = createRoot(box)
   act(() => root!.render(ui))
 }
-const chips = () => [...box.querySelectorAll('.today-filter .person-chip')].map((b) => b.textContent)
+const chips = () => [...box.querySelectorAll('.art-filter .person-chip')].map((b) => b.textContent)
 const row = (label: string) => [...box.querySelectorAll<HTMLButtonElement>('button.lens-row')].find((b) => b.querySelector('b')!.textContent === label)!
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent?.includes(text))!
 
@@ -54,7 +54,7 @@ describe('Today follows the choice of what to see', () => {
   it('gives Thai readers one answer, from Thai astrology', () => {
     show(<TodayPage />, { lens: 'culture:thai', combine: false, chosen: true })
     act(() => button('Adjust').click())
-    expect(box.querySelector('.today-filter')).toBeNull()
+    expect(box.querySelector('.art-filter')).toBeNull()
     expect(box.querySelector('.today-now')).not.toBeNull()
   })
   it('gives no combined answer for several arts until the person combines them', () => {
@@ -71,7 +71,7 @@ describe('Today follows the choice of what to see', () => {
   })
   it('gives one art’s own answer, with no filter, when one art is chosen', () => {
     show(<TodayPage />, { lens: 'art:vedic', combine: false, chosen: true })
-    expect(box.querySelector('.today-filter')).toBeNull()
+    expect(box.querySelector('.art-filter')).toBeNull()
     expect(box.querySelector('.today-now')).not.toBeNull()
   })
 })

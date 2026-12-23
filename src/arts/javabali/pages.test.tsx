@@ -198,7 +198,7 @@ describe('two people', () => {
       const lines = art.points.map((p) => p.plain)
       for (const line of w.fixed) {
         expect(lines).toContain(line)
-        expect(matchCard(m, { en: 'Love' }, 'x', lang).lines).toContain(line)
+        expect(matchCard(m, 'x', lang).lines).toContain(line)
       }
       if (lang === 'en') for (const line of w.fixed) expect(matchText(m, a, b)).toContain(line)
     }))

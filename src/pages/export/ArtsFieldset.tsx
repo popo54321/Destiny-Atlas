@@ -17,7 +17,7 @@ export default function ArtsFieldset({ arts, allowed = ALL_ARTS, pickOnly, toggl
       <legend>{w.arts}</legend>
       <div className="export-shortcuts">
         {families.length > 1 && families.map((f) => (
-          <button key={f.id} type="button" className="person-chip" style={groupThemeStyle(f.groups[0])} onClick={() => pickOnly(familyArts(f).filter((a) => allowed.includes(a)))} title={w.tickOnlyTheArts(tr(f.name, 'en'), tr(f.name, 'th'))}>
+          <button key={f.id} type="button" className="person-chip" style={groupThemeStyle(f.groups[0])} onClick={() => pickOnly(familyArts(f).filter((a) => allowed.includes(a)))} title={w.tickOnlyTheArts(tr(f.name, lang))}>
             {tr(f.name)} <Native of={f.native} name={tr(f.name)} />
           </button>
         ))}

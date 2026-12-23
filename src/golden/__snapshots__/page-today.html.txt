@@ -12,9 +12,9 @@
 <p class="today-when">
 <b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for Po</span>
 </p>
-<div class="today-adjust-row">
-<span class="small">What for: Any important matter</span>
-<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
+<div class="adjust-row">
+<span class="small adjust-summary">What for: Any important matter</span>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
 <div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
@@ -2551,9 +2551,9 @@
 <p class="today-when">
 <b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ Po</span>
 </p>
-<div class="today-adjust-row">
-<span class="small">ดูวันสำหรับ: เรื่องสำคัญ</span>
-<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
+<div class="adjust-row">
+<span class="small adjust-summary">ดูวันสำหรับ: เรื่องสำคัญ</span>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 <div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
@@ -5090,9 +5090,9 @@
 <p class="today-when">
 <b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for London 1987</span>
 </p>
-<div class="today-adjust-row">
-<span class="small">What for: Any important matter</span>
-<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
+<div class="adjust-row">
+<span class="small adjust-summary">What for: Any important matter</span>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
 <div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
@@ -7645,9 +7645,9 @@
 <p class="today-when">
 <b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ London 1987</span>
 </p>
-<div class="today-adjust-row">
-<span class="small">ดูวันสำหรับ: เรื่องสำคัญ</span>
-<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
+<div class="adjust-row">
+<span class="small adjust-summary">ดูวันสำหรับ: เรื่องสำคัญ</span>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 <div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">

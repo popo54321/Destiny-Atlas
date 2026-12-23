@@ -10,7 +10,6 @@ import { INSTALL_WORDS } from '../../install/words.ts'
 import '../../install/install.css'
 import { groupInfo, groupText, type GroupId } from '../../systems/groups.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import { personLabel } from '../../people/people.ts'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
@@ -30,7 +29,7 @@ const YourDay = lazy(() => import('../today/YourDay.tsx'))
 const SeasonCard = lazy(() => import('./SeasonCard.tsx'))
 
 /** A link to one tab, in the reader's language. */
-export interface HomeLink {
+interface HomeLink {
   id: string
   label: string
   note: string
@@ -43,8 +42,6 @@ export interface HomeSection {
   name: string
   note: string
   links: HomeLink[]
-  /** A planned section, not started yet: a small tile under "Coming later". */
-  placeholder?: boolean
 }
 
 interface Props {
@@ -73,7 +70,6 @@ function Links({ links, onGo }: { links: HomeLink[]; onGo: (tab: string) => void
 }
 
 export default function HomePage({ sections, more, onGo }: Props) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = pick(W, lang)
   const { people, person, index, unfilled, view } = usePersonChart()
@@ -83,12 +79,10 @@ export default function HomePage({ sections, more, onGo }: Props) {
   const head = useRef<HTMLHeadingElement>(null)
   // Never over the reading for everyone, which is what shows when the details give no chart.
   const name = view ? person.form.name.trim() : ''
-  const ready = sections.filter((s) => !s.placeholder)
   // A section with one page is one card to tap: a link inside it would only repeat its name.
-  const wide = ready.filter((s) => s.id === 'charts')
-  const single = ready.filter((s) => s.id !== 'charts' && s.links.length === 1)
-  const several = ready.filter((s) => s.id !== 'charts' && s.links.length > 1)
-  const planned = sections.filter((s) => s.placeholder)
+  const wide = sections.filter((s) => s.id === 'charts')
+  const single = sections.filter((s) => s.id !== 'charts' && s.links.length === 1)
+  const several = sections.filter((s) => s.id !== 'charts' && s.links.length > 1)
   const openGroup = (g: GroupId) => {
     askReading({ culture: g })
     onGo('read')
@@ -198,27 +192,6 @@ export default function HomePage({ sections, more, onGo }: Props) {
         </div>
       )}
       {several.length > 0 && <div className="moo-sections">{several.map(tile)}</div>}
-
-      {planned.length > 0 && (
-        <>
-          <h2 className="moo-h">{w.comingLater}</h2>
-          <p className="small muted">{w.laterNote}</p>
-          <div className="moo-soon">
-            {planned.map((s) => (
-              <button key={s.id} className={`moo-soon-card moo-planned-${s.id}`} onClick={() => onGo(s.links[0]?.id ?? s.id)}>
-                <span className="moo-link-icon" aria-hidden="true">
-                  {s.links[0]?.icon}
-                </span>
-                <span>
-                  <strong>{s.name}</strong>
-                  <span className="small muted">{s.note}</span>
-                  <span className="moo-soon-tag small">{w.placeholder}</span>
-                </span>
-              </button>
-            ))}
-          </div>
-        </>
-      )}
 
       {more.length > 0 && (
         <>

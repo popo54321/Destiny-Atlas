@@ -1,16 +1,17 @@
 // The Akan birth weekday (ROADMAP J108): traits only, no names (Po's rule).
+import { DAYS_EN, DAYS_TH } from '../../i18n/dates.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { AKAN_DAYS, AKAN_SOURCES } from '../../sections/small/akan.ts'
 import type { SmallCardProps } from '../../sections/small/registry.ts'
-import { weekdayOf } from '../../sections/small/weekday.ts'
+import { weekdayOf } from '../../core/time/index.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { SmallAbout } from './SmallAbout.tsx'
 import './small.css'
 
 const WORDS = {
   en: {
-    days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    days: DAYS_EN,
     born: (d: string) => `You were born on a ${d}.`,
     test: 'Something to watch',
     nzema: 'Writers don’t agree on every day. The Nzema, who live nearby, say no birthday is luckier than another.',
@@ -22,7 +23,7 @@ const WORDS = {
     ],
   },
   th: {
-    days: ['อาทิตย์', 'จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์'],
+    days: DAYS_TH,
     born: (d: string) => `คุณเกิดวัน${d}`,
     test: 'ข้อที่ต้องระวัง',
     nzema: 'บางวันคนเขียนตำราพูดไม่ตรงกัน ส่วนชาวเอ็นเซมาที่อยู่ใกล้กันบอกว่าไม่มีวันเกิดไหนโชคดีกว่าวันไหน',

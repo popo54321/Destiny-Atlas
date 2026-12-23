@@ -1,4 +1,5 @@
 // The English words of the Lucky numbers page. The Thai is in words.th.ts.
+import { DAYS_EN } from '../../i18n/dates.ts'
 import type { NamesWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 
@@ -38,7 +39,7 @@ const EN: NamesWords = {
   elsewhereSame: 'This doesn’t change the Thai result above.',
   weekTitle: 'Colours of the week elsewhere',
   weekIntro: 'How two other peoples colour the days. These aren’t your lucky colours; those come from your birth details.',
-  weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+  weekdays: DAYS_EN,
 }
 
 export const NAMES_WORDS = { en: EN, th: TH }

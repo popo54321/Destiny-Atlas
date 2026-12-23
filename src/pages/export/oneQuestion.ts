@@ -30,7 +30,7 @@ export const QUESTION_MAX = 400
 export type { TimeId } from './oneQuestionWords.types.ts'
 export const TIMES: readonly TimeId[] = ['today', 'month', 'year']
 
-export interface OneAsk {
+interface OneAsk {
   who: PersonView
   subject: SubjectId
   time: TimeId
@@ -44,7 +44,7 @@ export interface OneAsk {
   now: Date
 }
 
-export interface OneFacts {
+interface OneFacts {
   subject: SubjectId
   time: TimeId
   /** The day, the month, or the first and last of the twelve months. */
@@ -140,7 +140,7 @@ export function* oneQuestionSteps(q: OneAsk): Generator<void, OneFacts> {
   }
 }
 
-export interface OneTextOptions {
+interface OneTextOptions {
   lang: Lang
   question: string
   /** Lines about the person, as the reader chose. */

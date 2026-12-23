@@ -9,7 +9,6 @@ const SECTIONS: HomeSection[] = [
   { id: 'charms', name: 'Charms', note: 'Stones', links: [{ id: 'charms', label: 'Charms', note: 'x', icon: '📿' }] },
   { id: 'pray', name: 'Places to pray', note: 'Temples', links: [{ id: 'pray', label: 'Places to pray', note: 'x', icon: '🙏' }] },
   { id: 'chants', name: 'Chants and vows', note: 'Prayers', links: [{ id: 'chants', label: 'Chants', note: 'x', icon: '📿' }, { id: 'vows', label: 'My vows', note: 'x', icon: '📝' }] },
-  { id: 'dreams', name: 'Dream meanings', note: 'Dreams', placeholder: true, links: [{ id: 'dreams', label: 'Dream meanings', note: 'Planned', icon: '💭' }] },
 ]
 
 describe('Home page', () => {
@@ -32,11 +31,5 @@ describe('Home page', () => {
   })
   it('gives the charms and prayer tiles their cow', () => {
     for (const pose of ['bracelet', 'wai']) expect(html).toContain(`data-pose="${pose}"`)
-  })
-  it('puts a planned section under “Coming later”, marked as a placeholder', () => {
-    expect(html).toContain('Coming later')
-    expect(html).toContain('moo-planned-dreams')
-    expect(html).toContain('Placeholder, not started')
-    expect(html).not.toContain('moo-tile moo-tile-dreams')
   })
 })

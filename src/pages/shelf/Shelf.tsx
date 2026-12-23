@@ -1,7 +1,8 @@
 // The parts the list sections share (charms, places to pray, signs): the intro
-// with the cow, the filters (topic buttons, pills and drop-downs), the cards, the empty state, the detail frame
+// with the cow, the filters (topic buttons, pills and drop-downs), the cards, the detail frame
 // and the sources.
 import type { ReactNode } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { Cow, type CowPose } from '../../mascot/Cow.tsx'
 import { useWords } from '../../core/text/t.ts'
 import type { Source } from '../../sections/content.types.ts'
@@ -34,7 +35,7 @@ export function ShelfIntro({ pose, cowAlt, title, children, notice }: { pose: Co
 
 const NOBODY: readonly Person[] = []
 
-export interface PillOption<T extends string> {
+interface PillOption<T extends string> {
   id: T
   label: string
 }
@@ -46,20 +47,13 @@ export function Pills<T extends string>({ label, options, value, onChange }: { l
     <div className="shelf-filter">
       <span className="small muted">{label}</span>
       <div className="system-pills" role="group" aria-label={label}>
-        <button className={`person-chip${value === null ? ' active' : ''}`} aria-pressed={value === null} onClick={() => onChange(null)}>
-          {w.all}
-        </button>
-        {options.map((o) => (
-          <button key={o.id} className={`person-chip${value === o.id ? ' active' : ''}`} aria-pressed={value === o.id} onClick={() => onChange(o.id)}>
-            {o.label}
-          </button>
-        ))}
+        <Chips<T | null> options={[{ id: null, label: w.all }, ...options]} value={value} onChange={onChange} />
       </div>
     </div>
   )
 }
 
-export interface TopicOption<T extends string> {
+interface TopicOption<T extends string> {
   id: T
   icon: string
   label: string
@@ -141,20 +135,6 @@ export function OriginPicker({ label, options, names, value, onChange, pills, ic
   )
 }
 
-/** The cow and "being filled in", for a list with nothing in it yet. */
-export function EmptyShelf({ pose }: { pose: CowPose }) {
-  const w = useWords(SHELF_WORDS)
-  return (
-    <div className="shelf-empty card">
-      <Cow pose={pose} size={96} title={w.cowAlt} />
-      <div>
-        <h3>{w.fillingTitle}</h3>
-        <p>{w.fillingText}</p>
-      </div>
-    </div>
-  )
-}
-
 /**
  * A list's filters behind one "Adjust" button (ROADMAP J20): the line beside it says how many
  * entries show and which filters are on; the panel holds the filters and a button to clear them.
@@ -216,10 +196,9 @@ export function ShelfNotFound({ query, near, tip, offers, onOpen, onReset }: { q
   )
 }
 
-/** A list of cards, or the empty state, or "nothing matches" with a way back to everything. */
-export function ShelfList({ pose, total, shown, onReset, children }: { pose: CowPose; total: number; shown: number; onReset: () => void; children: ReactNode }) {
+/** A list of cards, or "nothing matches" with a way back to everything. */
+export function ShelfList({ shown, onReset, children }: { shown: number; onReset: () => void; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
-  if (!total) return <EmptyShelf pose={pose} />
   // How many there are is said once, on the Adjust line over the list.
   return shown ? (
     <div className="shelf-cards">{children}</div>
@@ -306,6 +285,16 @@ export const Lines = ({ items }: { items: string[] }) =>
     </ul>
   )
 
+/** A source's title, as a link when it is on the web. */
+export const SourceLink = ({ source: { title, url } }: { source: Source }) =>
+  url ? (
+    <a className="source-link" href={url} target="_blank" rel="noreferrer">
+      {title}
+    </a>
+  ) : (
+    title
+  )
+
 /** The sources of an entry. */
 export function Sources({ sources }: { sources: readonly Source[] }) {
   const w = useWords(SHELF_WORDS)
@@ -314,13 +303,7 @@ export function Sources({ sources }: { sources: readonly Source[] }) {
       <ul className="small">
         {sources.map((s) => (
           <li key={s.title + (s.by ?? '')}>
-            {s.url ? (
-              <a className="source-link" href={s.url} target="_blank" rel="noreferrer">
-                {s.title}
-              </a>
-            ) : (
-              s.title
-            )}
+            <SourceLink source={s} />
             {(s.by || s.year) && <span className="source-by">{[s.by, s.year && `(${s.year})`].filter(Boolean).join(' ')}</span>}
           </li>
         ))}

@@ -2,6 +2,7 @@
 // year and the next are to their birth animal, with their own chart's word under each. The twelve
 // animals, the sides of a home and the old customs are folded underneath.
 import { useMemo } from 'react'
+import { todayYmd } from '../../core/time/index.ts'
 import { animalYear, carefulYears, lunarDate, sajuChart, sajuYearOf, seun, sidesToLeave, solarOfLunar, yearSign } from '../../arts/koreanRules.ts'
 import { BRANCHES } from '../../core/ganzhi/index.ts'
 import { dayNumber } from '../../core/lunisolar/index.ts'
@@ -12,7 +13,6 @@ import { CAREFUL_YEARS_SOURCES, CAREFUL_YEARS_WORDS } from '../../sections/small
 import type { SmallCardProps } from '../../sections/small/registry.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
-import { todayYmd } from '../birth/helpers.ts'
 import { Lines, Sources } from '../shelf/Shelf.tsx'
 import './small.css'
 

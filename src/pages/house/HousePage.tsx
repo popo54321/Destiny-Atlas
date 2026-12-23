@@ -7,14 +7,13 @@ import { isOwn, isWide, shownOrigins, useLens } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
-import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
+import { useLang } from '../../i18n/lang.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import { TIPS } from '../../sections/house/data.ts'
 import { type HouseTip, type HouseTopic } from '../../sections/house/types.ts'
-import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { Lines, OriginPicker, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { useOpenEntry } from '../shelf/useOpenEntry.ts'
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
 import { openNames } from '../names/handoff.ts'
@@ -29,9 +28,8 @@ import { HOUSE_WORDS } from './words.ts'
 import './house.css'
 
 function TipDetail({ tip, onBack, go }: { tip: HouseTip; onBack: () => void; go: (tab: string) => void }) {
-  const [lang] = useLang()
   const w = useWords(HOUSE_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   const sub = [w.traditions[tip.tradition], w.topics[tip.topic], tip.terms].filter(Boolean).join(' · ')
   return (
     <ShelfDetail title={t(tip.names)} sub={sub} onBack={onBack} ask origins={[tip.tradition]}>
@@ -65,10 +63,9 @@ function TipDetail({ tip, onBack, go }: { tip: HouseTip; onBack: () => void; go:
 }
 
 export default function HousePage({ go }: TabProps) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(HOUSE_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   // Starts on the culture chosen in the header (ROADMAP J16).
   const { lens } = useLens()
   // India and Japan show only when "What to see" includes them (J42).
@@ -80,11 +77,7 @@ export default function HousePage({ go }: TabProps) {
   const [tradition, setTradition] = useCultureFilter<OriginId>(startTraditions(traditions))
   const all = ownFirst([...TIPS, ...mine].filter((x) => traditions.includes(x.tradition)), isWide(lens) ? [] : shownOrigins(lens))
   const [topic, setTopic] = useState<HouseTopic | null>(null)
-  const [open, setOpen] = useState<string | null>(null)
-  const show = (id: string | null) => {
-    setOpen(id)
-    window.scrollTo({ top: 0 })
-  }
+  const [open, show] = useOpenEntry()
   const tip = open ? [...TIPS, ...world].find((x) => x.id === open) : undefined
   if (tip)
     return (
@@ -125,7 +118,7 @@ export default function HousePage({ go }: TabProps) {
       </ShelfAdjust>
       {/* Only when there is nothing for the choice: whose tips show is on the line above. */}
       {!tradition && <LensNote options={traditions} filter={tradition} names={w.traditions} onAll={() => setTradition(null)} none={w.noneYet} lang={lang} />}
-      <ShelfList pose="house" total={all.length} shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
+      <ShelfList shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
         {tips.map(card)}
       </ShelfList>
       <WorldFold entries={rest} peopleOf={(x) => [x.tradition]} folds={folds}>

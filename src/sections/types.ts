@@ -34,8 +34,6 @@ export interface TabEntry {
   aliases?: readonly string[]
   /** False for a tab that is not a link of its own (the home page itself). */
   onHome?: boolean
-  /** False while the page is still being built: the tab stays hidden. */
-  ready?: boolean
 }
 
 /** One section in the registry. */
@@ -51,6 +49,4 @@ export interface SectionModule {
   tabs: readonly TabEntry[]
   /** The look its tabs wear; the arts inside keep their own. Every section today wears the app's own look. */
   look: PageLook
-  /** True for a planned section with no content yet: its home tile is drawn as a placeholder. */
-  placeholder?: boolean
 }

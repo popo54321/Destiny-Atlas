@@ -6,7 +6,7 @@ import type { Tr } from '../../i18n/lang.ts'
 import { personLuck } from '../../lucky/forPerson.ts'
 import type { Swatch } from '../../lucky/lucky.ts'
 
-export interface ColourChoice {
+interface ColourChoice {
   id: string
   art: ArtId
   /** What these colours are for: money, work, love. */

@@ -2,7 +2,7 @@
 // in the same shape as GROUPS. The native names stay as they are.
 import type { CultureId as GroupId } from '../arts/ids.ts'
 
-export interface GroupText {
+interface GroupText {
   name: string
   origin: string
 }

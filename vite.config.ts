@@ -99,7 +99,8 @@ export default defineConfig({
     // that don't know such maps (Safari before 16.4) couldn't start the app before either.
     chunkImportMap: true,
     // The libraries change far less often than the app's own code around them.
-    rolldownOptions: { output: { codeSplitting: { groups: [{ name: 'libs', test: /node_modules[\\/](react-dom|lunar-typescript|astronomy-engine|suriyayatra)[\\/]/ }] } } },
+    // The styles are one sheet, in the order of src/styles.ts: split, a shared part's sheet came before index.css and lost to it.
+    rolldownOptions: { output: { codeSplitting: { groups: [{ name: 'styles', test: /\.css$/ }, { name: 'libs', test: /node_modules[\\/](react-dom|lunar-typescript|astronomy-engine|suriyayatra)[\\/]/ }] } } },
   },
   plugins: [react(), stampInPage(stamp), versionFile(stamp)],
   // Workers are modules (they are started as such), so an art that loads on its own is a file of its own there too.

@@ -1,13 +1,12 @@
 // The Thai words of the clash-year page (ปีชง) and Your birthday.
+import { WEEKDAYS_TH } from '../../i18n/dates.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import type { BirthWords } from './words.types.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 
 export const TH: BirthWords = {
   year: (y) => String(thaiYear(y)),
-  weekdays: ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์'],
-  months: ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'],
-  date: (weekday, day, month, year) => `${weekday}ที่ ${day} ${month} ${year}`,
+  weekdays: WEEKDAYS_TH,
   animalYear: (animal) => `ปี${animal}`,
   adjust: 'ดูของใคร ปีเกิดอะไร',
   animalPick: 'ปีเกิด',

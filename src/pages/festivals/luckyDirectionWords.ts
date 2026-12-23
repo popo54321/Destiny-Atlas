@@ -1,5 +1,5 @@
 // The words around the arrow for the year's lucky direction (LuckyDirection.tsx), in both languages.
-export interface LuckyDirectionWords {
+interface LuckyDirectionWords {
   title: (year: string) => string
   term: (local: string, degrees: number) => string
   how: string

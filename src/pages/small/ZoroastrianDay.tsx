@@ -1,10 +1,9 @@
 // The name of today in the Zoroastrian calendar, and of any date someone looks up (ROADMAP J108).
 // It names a day and gives no birth reading.
 import { useId, useState } from 'react'
+import { todayYmd, ymdOf, type YMD } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
-import type { YMD } from '../../core/time/date.ts'
-import { todayYmd } from '../../core/time/today.ts'
 import DateField from '../../core/ui/DateField.tsx'
 import type { Person } from '../../people/people.ts'
 import { ZORO_CALENDARS, ZORO_DAYS, ZORO_SOURCES, zoroDay, type ZoroCalendar } from '../../sections/small/zoroastrian.ts'
@@ -88,7 +87,7 @@ export function ZoroastrianDay() {
   const id = useId()
   const [calendar, setCalendar] = useState(chosen)
   const [other, setOther] = useState('')
-  const [year, month, day] = other.split('-').map(Number)
+  const { year, month, day } = ymdOf(other)
   return (
     <div className="small-art" data-ask>
       <Day date={todayYmd()} calendar={calendar} />

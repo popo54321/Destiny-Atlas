@@ -10,7 +10,6 @@ export const tibetanBase: ArtBase = {
     short: { en: 'Tibetan', th: 'ทิเบต' },
     native: 'འབྱུང་རྩིས',
     method: 'Tibetan weekdays and the day’s elements',
-    seal: '五',
     calendar: { name: { en: 'Tibetan calendar', th: 'ปฏิทินทิเบต' }, native: 'ལོ་ཐོ' },
     exportLabel: ['Tibetan elements', 'འབྱུང་རྩིས'],
     exportTh: 'ธาตุแบบทิเบต',

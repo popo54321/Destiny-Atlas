@@ -1,25 +1,19 @@
 // A part of Readings another page asks for: a culture (Home's buttons), or an art to open (the house
-// chart from Lucky home and the compass). Held in memory for the next time Readings opens, then cleared.
+// chart from Lucky home and the compass).
 import type { ArtId } from '../../arts/ids.ts'
+import { makeAsk } from '../../shared/makeAsk.ts'
 import { saveGroupChoice, type GroupId } from '../../systems/groups.ts'
 
-export interface ReadingAsk {
+interface ReadingAsk {
   culture: GroupId
   art?: ArtId
 }
 
-let pending: ReadingAsk | null = null
+const { ask, peek: peekReadingAsk, clear: clearReadingAsk } = makeAsk<ReadingAsk>()
+export { peekReadingAsk, clearReadingAsk }
 
 /** Opens Readings on a culture, or on one art of it, the next time it opens. */
-export function askReading(ask: ReadingAsk): void {
-  saveGroupChoice(ask.culture)
-  pending = ask
-}
-
-/** What was asked for, if anything. Read during render (twice in React's strict mode), so it is not cleared here. */
-export const peekReadingAsk = (): ReadingAsk | null => pending
-
-/** Forget the ask, once Readings has opened with it. */
-export function clearReadingAsk(): void {
-  pending = null
+export function askReading(what: ReadingAsk): void {
+  saveGroupChoice(what.culture)
+  ask(what)
 }

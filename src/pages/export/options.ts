@@ -35,25 +35,19 @@ export interface Options {
   include: Include
 }
 
-export { todayYmd }
-
 export function loadOptions(): Options {
   const t = todayYmd()
   const week = presetRange('week', t)
   const base: Options = { arts: ALL_ARTS, preset: 'week', from: isoOf(week.from), to: isoOf(week.to), place: 'birth', include: DEFAULT_INCLUDE }
-  try {
-    const v = readJson<Partial<Options> | null>(KEYS.calendarExport, null)
-    if (!v) return base
-    return {
-      arts: Array.isArray(v.arts) ? ALL_ARTS.filter((a) => v.arts!.includes(a)) : base.arts,
-      preset: v.preset === 'custom' || PRESETS.some((p) => p.id === v.preset) ? v.preset! : base.preset,
-      from: typeof v.from === 'string' ? v.from : base.from,
-      to: typeof v.to === 'string' ? v.to : base.to,
-      place: v.place === 'bangkok' ? 'bangkok' : 'birth',
-      include: { ...DEFAULT_INCLUDE, ...v.include },
-    }
-  } catch {
-    return base
+  const v = readJson<Partial<Options> | null>(KEYS.calendarExport, null)
+  if (!v) return base
+  return {
+    arts: Array.isArray(v.arts) ? ALL_ARTS.filter((a) => v.arts!.includes(a)) : base.arts,
+    preset: v.preset === 'custom' || PRESETS.some((p) => p.id === v.preset) ? v.preset! : base.preset,
+    from: typeof v.from === 'string' ? v.from : base.from,
+    to: typeof v.to === 'string' ? v.to : base.to,
+    place: v.place === 'bangkok' ? 'bangkok' : 'birth',
+    include: { ...DEFAULT_INCLUDE, ...v.include },
   }
 }
 

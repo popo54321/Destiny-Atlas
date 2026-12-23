@@ -76,7 +76,7 @@ function FirmWarnings({ r, lang }: { r: RowResult; lang: Lang }) {
 const whyOf = (v: TraditionView) => textOf([...v.arts].sort((a, b) => Math.abs(b.score ?? 0) - Math.abs(a.score ?? 0))[0]?.why ?? '')
 
 /** A split: who says yes and no and why, or how the user's tradition settled it; the nearest agreed day; the Follow buttons. */
-export function SplitNote({ r, lang, nearest, rowKey, follow = true }: { r: RowResult; lang: Lang; nearest?: FindNearest; rowKey: string; follow?: boolean }) {
+function SplitNote({ r, lang, nearest, rowKey, follow = true }: { r: RowResult; lang: Lang; nearest?: FindNearest; rowKey: string; follow?: boolean }) {
   const w = words(lang)
   const [, setOwn] = useTradition()
   if (!r.sides) return null

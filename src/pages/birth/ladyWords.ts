@@ -2,7 +2,7 @@
 // Your birthday (ROADMAP J66). Who she is and what she rides are in src/sections/festivals/songkranLady.ts.
 import type { Pose } from '../../sections/festivals/songkranLady.ts'
 
-export interface LadyWords {
+interface LadyWords {
   /** Part titles. */
   ofYear: (year: string) => string
   yours: string

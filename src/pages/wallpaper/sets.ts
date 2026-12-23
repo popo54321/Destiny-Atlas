@@ -19,20 +19,20 @@ interface SetBase {
   note: Both
   sources: Source[]
 }
-export interface FestivalSet extends SetBase {
+interface FestivalSet extends SetBase {
   kind: 'festival'
   colours: Swatch[]
   /** The month it is kept in: the nearest one ahead stands first. */
   month: number
 }
-export interface WeekSet extends SetBase {
+interface WeekSet extends SetBase {
   kind: 'week'
   /** One colour a day, 0 Sunday to 6 Saturday. */
   week: Swatch[]
   /** Only offered from two weeks before this festival until it ends. */
   only?: 'navaratri'
 }
-export type ColourSet = FestivalSet | WeekSet
+type ColourSet = FestivalSet | WeekSet
 
 const b = (en: string, th: string): Both => ({ en, th })
 

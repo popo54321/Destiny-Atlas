@@ -1,5 +1,6 @@
 // The Settings page (ROADMAP J17): the language (moved here from the header), the years (พ.ศ. or ค.ศ.), what to see
 // (the same choices as the header's pill) and the "App and updates" card.
+import { Chips } from '../shared/answer/Chips.tsx'
 import { LANGS, pick, useLang } from '../i18n/lang.ts'
 import { eraYear, useYears } from '../i18n/years.ts'
 import { useLens } from '../shared/lens/lens.ts'
@@ -34,11 +35,7 @@ export default function SettingsPage() {
         <h3 id="settings-years">{w.years}</h3>
         <p className="small muted">{w.yearsHelp}</p>
         <div className="settings-langs" role="group" aria-labelledby="settings-years">
-          {(['be', 'ad'] as const).map((y) => (
-            <button key={y} type="button" className={`person-chip${years === y ? ' active' : ''}`} aria-pressed={years === y} onClick={() => setYears(y)}>
-              {eraYear(new Date().getFullYear(), lang, y)}
-            </button>
-          ))}
+          <Chips options={(['be', 'ad'] as const).map((id) => ({ id, label: eraYear(new Date().getFullYear(), lang, id) }))} value={years} onChange={setYears} />
         </div>
       </section>
       <section className="card" aria-labelledby="settings-lens">

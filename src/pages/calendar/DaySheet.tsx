@@ -2,10 +2,11 @@
 // bottom of the screen and holds the day's traditional date in plain words (the chosen calendar
 // first, then the others in the choice of what to see), the day's festivals, the Chinese almanac's
 // words for the person when Bazi is in the choice, and the same reading the Today tab gives.
-// Esc, the Close button, a tap outside or Android's back button (useBackCloses, J17) closes it.
+// Its Close button, a tap outside and what closes every panel (useDialog.ts) close it.
 // On a computer (ROADMAP J21, `beside`) it is drawn beside the month instead, as a plain part of
 // the page: no dimmed page, focus stays on the grid, and the month's own Esc key closes it.
-import { useEffect, useMemo, useRef } from 'react'
+import { useMemo } from 'react'
+import { dayMonth, longDate } from '../../i18n/dates.ts'
 import type { CultureId } from '../../arts/ids.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { tradMonth, type Said } from '../../calendar/month/dates.ts'
@@ -16,11 +17,10 @@ import ChineseDay from '../../calendar/month/ChineseDay.tsx'
 import { firstTimeOf } from '../../sections/festivals/firstTime.ts'
 import { nameOn } from '../../sections/festivals/upcoming.ts'
 import { askFestival } from '../festivals/handoff.ts'
-import { isoOf } from '../../core/time/index.ts'
-import { openPanels, useBackCloses } from '../../app/back.ts'
+import { isoOf, ymdOf } from '../../core/time/index.ts'
+import { useDialog } from '../../shared/sheet/useDialog.ts'
 import { DayReading } from '../today/TodayPage.tsx'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
-import { dayMonth, longDate } from './longDate.ts'
 
 function Line({ s, lead }: { s: Said; lead?: string }) {
   return (
@@ -45,29 +45,11 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose,
   const [lang] = useLang()
   const dw = pick(CALENDAR_PAGE_WORDS, lang)
   const mw = pick(MONTH_GRID_WORDS, lang)
-  const box = useRef<HTMLElement>(null)
-  useBackCloses(!beside, onClose)
-  const [year, month, day] = iso.split('-').map(Number)
+  const panel = useDialog<HTMLElement>(!beside, onClose)
+  const { year, month, day } = ymdOf(iso)
   const order = [culture, ...cultures.filter((c) => c !== culture)].join(',')
   const dates = useMemo(() => (order.split(',') as CultureId[]).map((c) => ({ c, d: tradMonth(c, year, month, lang)[day - 1] })), [order, year, month, day, lang])
   const when = longDate(iso, lang)
-  // The page re-draws as the dots come in, so the latest Close is kept aside for the Esc key.
-  const close = useRef(onClose)
-  useEffect(() => {
-    close.current = onClose
-  })
-  useEffect(() => {
-    if (!beside) box.current?.focus()
-  }, [iso, beside])
-  useEffect(() => {
-    if (beside) return
-    const esc = (e: KeyboardEvent) => {
-      // A panel over this one (Adjust, Ask AI) closes first; this sheet counts as one itself.
-      if (e.key === 'Escape' && openPanels() < 2) close.current()
-    }
-    document.addEventListener('keydown', esc)
-    return () => document.removeEventListener('keydown', esc)
-  }, [beside])
   const main = dates[0]?.d
   const body = (
     <>
@@ -120,7 +102,7 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose,
   return (
     <div className="mg-sheet-wrap">
       <div className="mg-sheet-back" onClick={onClose} aria-hidden="true" />
-      <section className="mg-sheet" data-ask role="dialog" aria-modal="true" aria-label={dw.yourDayWhen(when)} tabIndex={-1} ref={box}>
+      <section className="mg-sheet" data-ask role="dialog" aria-modal="true" aria-label={dw.yourDayWhen(when)} tabIndex={-1} ref={panel}>
         {body}
       </section>
     </div>

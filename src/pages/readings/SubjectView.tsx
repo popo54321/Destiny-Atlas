@@ -1,6 +1,7 @@
 // The Readings page by subject (ROADMAP J37): love, work, money, health or family, answer first. With
 // "Combine the arts" on (or one art chosen) one answer stands at the top; otherwise each art answers
 // on its own. The sentences come from src/systems/subjects.ts, with each art's reasons behind "Why".
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { yearsFor } from '../../i18n/yearText.ts'
 import { useEffect, useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
@@ -25,7 +26,7 @@ import { askGoodDays } from '../gooddays/handoff.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './subjects.css'
 
-export interface SubjectViewProps {
+interface SubjectViewProps {
   chart: ChartResult
   person: GdPerson | null
   arts: readonly ArtId[]
@@ -99,11 +100,7 @@ export default function SubjectView({ chart, person, arts: given, name, personId
   return (
     <div className="subject-view" data-ask data-ask-in={w.name[subject]}>
       <div className="adjust-options subject-chips" role="group" aria-label={w.page.pick}>
-        {SUBJECTS.map((s) => (
-          <button key={s} type="button" className={`person-chip${s === subject ? ' active' : ''}`} aria-pressed={s === subject} onClick={() => setSubject(s)}>
-            {w.name[s]}
-          </button>
-        ))}
+        <Chips options={SUBJECTS.map((id) => ({ id, label: w.name[id] }))} value={subject} onChange={setSubject} />
       </div>
 
       {!one && <EachOnItsOwn lang={lang} />}

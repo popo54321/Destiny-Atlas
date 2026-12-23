@@ -10,7 +10,6 @@ export const westernBase: ArtBase = {
     short: { en: 'Western', th: 'ตะวันตก' },
     native: '☉ ☽',
     method: 'electional astrology',
-    seal: '☉',
     calendar: { name: { en: 'Western', th: 'ตะวันตก' }, native: '☉ ☽' },
     exportLabel: ['Western', '☉ ☽'],
     exportTh: 'โหราศาสตร์ตะวันตก',

@@ -1,4 +1,5 @@
 // The English words of the small arts on the Readings page (ROADMAP J44). The Thai is in words.th.ts.
+import { DAYS_EN } from '../../i18n/dates.ts'
 import { LIFE_WORDS } from '../../sections/small/lifeGraphText.ts'
 import type { SmallWords } from './words.types.ts'
 import { TH } from './words.th.ts'
@@ -30,7 +31,7 @@ const EN: SmallWords = {
     shareGood: 'These help each other: ',
     gridNote: 'The art’s own names stand beside each meaning. มรณะ means “death” as a word, but here it stands for things that come to an end. Books differ on the order of the last two places in the year row; both mean people who help you.',
     born: (weekday, month, animal) => `Set from ${weekday}, ${month}, Year of the ${animal}.`,
-    weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    weekdays: DAYS_EN,
     month: (m, second) => `Thai lunar month ${m}${second ? ' (the second one that year)' : ''}`,
     animals: ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'],
     dayBefore: LIFE_WORDS.en.dayBefore,

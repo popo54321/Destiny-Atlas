@@ -2,6 +2,7 @@
 // the old Chinese book apart, the chosen tradition first or alone. One calm line says when a mole
 // is a doctor's business. The data is in src/sections/signs/moles.ts.
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { MOLES, MOLE_BOOKS, MOLE_DOCTOR, MOLE_SOURCES, moleById, nearestMole, type MolePlace, type MoleReading } from '../../sections/signs/moles.ts'
@@ -95,11 +96,7 @@ export function Moles() {
       <p>{w.intro}</p>
       <LensNote options={MOLE_BOOKS} filter={tradition} names={words.traditions} onAll={() => setTradition(null)} lang={lang} />
       <div className="btn-row shelf-switch" role="group" aria-label={w.pick}>
-        {(['face', 'body'] as const).map((p) => (
-          <button key={p} type="button" className={`person-chip${part === p ? ' active' : ''}`} aria-pressed={part === p} onClick={() => { setPart(p); setId(null) }}>
-            {w[p]}
-          </button>
-        ))}
+        <Chips options={(['face', 'body'] as const).map((id) => ({ id, label: w[id] }))} value={part} onChange={(p) => { setPart(p); setId(null) }} />
       </div>
       <div className="mole-pick card">
         <figure>
@@ -130,11 +127,7 @@ export function Moles() {
         )}
       </div>
       <div className="mole-places" role="group" aria-label={w.pick}>
-        {MOLES.filter((m) => m.part === part).map((m) => (
-          <button key={m.id} type="button" className={`person-chip${m.id === id ? ' active' : ''}`} aria-pressed={m.id === id} onClick={() => setId(m.id)}>
-            {pick(m.names, lang)}
-          </button>
-        ))}
+        <Chips options={MOLES.filter((m) => m.part === part).map((m) => ({ id: m.id, label: pick(m.names, lang) }))} value={id} onChange={setId} />
       </div>
       <Part title={w.doctorTitle} tone="care">
         <p>{pick(MOLE_DOCTOR, lang)}</p>

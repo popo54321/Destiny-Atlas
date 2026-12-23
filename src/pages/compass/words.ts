@@ -67,7 +67,6 @@ const EN: CompassWords = {
   degreesLabel: 'Degrees on a compass (0 to 359.5)',
   degreesHelp: 'North is 0, east 90, south 180 and west 270. A hand compass or a phone’s own compass app gives this number.',
   pickLabel: 'Or pick one of the 24 directions on a feng shui compass',
-  pickNone: 'Choose a direction',
   mountainOption: (dir, slice, zh, from, to) => `${dir[0].toUpperCase()}${dir.slice(1)} ${slice} · ${zh} (${from} to ${to})`,
   typedGives: (front, deg, back) => `The front faces ${front} (${deg}) and the back faces ${back}.`,
 

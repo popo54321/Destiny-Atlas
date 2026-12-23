@@ -1,9 +1,9 @@
 // Whose day today is in the older belief of the Chechens and Ingush (ROADMAP J108).
+import { DAYS_EN, DAYS_TH } from '../../i18n/dates.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
-import { todayYmd } from '../../core/time/today.ts'
+import { todayYmd, weekdayOf } from '../../core/time/index.ts'
 import type { Person } from '../../people/people.ts'
-import { weekdayOf } from '../../sections/small/weekday.ts'
 import { VAINAKH_DAYS, VAINAKH_SOURCES } from '../../sections/small/vainakh.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -14,7 +14,7 @@ const NOBODY: readonly Person[] = []
 const WEEK = [1, 2, 3, 4, 5, 6, 0]
 const WORDS = {
   en: {
-    days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    days: DAYS_EN,
     title: (d: string) => `${d} in the older Chechen and Ingush week`,
     today: (d: string) => `Today is ${d}.`,
     none: 'No old line for today',
@@ -29,7 +29,7 @@ const WORDS = {
     ],
   },
   th: {
-    days: ['อาทิตย์', 'จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์'],
+    days: DAYS_TH,
     title: (d: string) => `วัน${d}ในความเชื่อเก่าของชาวเชเชนและอินกุช`,
     today: (d: string) => `วันนี้วัน${d}`,
     none: 'วันนี้ไม่มีเรื่องเล่าเก่า',

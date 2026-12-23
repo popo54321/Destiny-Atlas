@@ -2,17 +2,18 @@
 // and 厄年 as Japan does, with the person's own dates. It follows the choice of what to see: Thai,
 // Japanese or both. The sums are in src/sections/birth/ages.ts.
 import { useState } from 'react'
+import { todayYmd, type YMD } from '../../core/time/index.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { shortDate, yearIn } from '../../i18n/dates.ts'
 import { useWords } from '../../core/text/t.ts'
-import type { YMD } from '../../core/time/date.ts'
 import { BENJAPHET_AGES, YAKUDOSHI, runningAge, goingOn, thaiAgeNow, thaiAgeSpans, yakuNow, yakuYears, type Sex } from '../../sections/birth/ages.ts'
 import { AGE_SOURCES, JAPAN_AGE_DO, THAI_AGE_DO } from '../../sections/birth/agesText.ts'
 import { AgesElsewhere, HappyAges } from './Customs.tsx'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Part, Sources } from '../shelf/Shelf.tsx'
-import { todayYmd, useBirthPerson } from './helpers.ts'
+import { useBirthPerson } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
 
 type Born = { birth: YMD; sex: Sex } | null
@@ -77,11 +78,7 @@ function JapanAges({ born }: { born: Born }) {
       <p className="small muted">{w.japanTerm}</p>
       <p className="small" data-no-ask>{w.sexLabel}</p>
       <div className="btn-row shelf-switch" role="group" aria-label={w.sexLabel}>
-        {(['male', 'female'] as const).map((s) => (
-          <button key={s} type="button" className={`person-chip${s === sex ? ' active' : ''}`} aria-pressed={s === sex} onClick={() => setPicked(s)}>
-            {w.sex[s]}
-          </button>
-        ))}
+        <Chips options={(['male', 'female'] as const).map((id) => ({ id, label: w.sex[id] }))} value={sex} onChange={setPicked} />
       </div>
       <Fold title={w.doTitle} eager>
         <Lines items={JAPAN_AGE_DO.map((x) => pick(x, lang))} />

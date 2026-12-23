@@ -9,6 +9,10 @@ const EN: AnswerWords = {
   showingSome: (shown, total) => `Showing ${shown} of ${total}`,
   showingAll: (total) => `Showing all ${total}`,
   clearFilters: 'Clear the filters',
+  artsToShow: 'Arts to show',
+  show: 'Show:',
+  showAllArts: 'Show all',
+  clearAllArts: 'Clear all',
 }
 
 export const ANSWER_WORDS = { en: EN, th: TH }

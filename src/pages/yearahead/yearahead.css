@@ -35,8 +35,6 @@
 }
 
 /* Art filter */
-.ya-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.8rem 0 0; }
-.ya-filter .person-chip:not(.active) { border-style: dashed; color: var(--muted); text-decoration: line-through; }
 
 /* Plain words first: the art's own term sits under them in small grey type. */
 .year-ahead .plain-term { display: block; font-size: 0.8rem; font-weight: 400; }
@@ -46,11 +44,6 @@
 .ya-term { display: block; font-size: 0.75rem; margin-top: 0.1rem; overflow-wrap: anywhere; }
 
 /* Answer first (ROADMAP J18): the choices behind one button, the year in one card, the months closed to a line. */
-.ya-adjust-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; margin: 0 0 0.8rem; }
-.ya-adjust-row > span { flex: 1 1 8rem; min-width: 0; overflow-wrap: anywhere; }
-.ya-adjust { min-height: 2.75rem; padding: 0.4rem 1.2rem; }
-.ya-choices { display: grid; gap: 0.8rem; }
-.ya-choices label { display: grid; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
 .ya-year p { margin: 0.3rem 0; }
 .ya-year h3 { margin: 0 0 0.5rem; }
 .ya-art-year { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
