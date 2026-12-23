@@ -10,18 +10,15 @@ import { dayReasonText } from './flow.ts'
 import { TH } from './words.th.ts'
 import { AREA_EN } from './areaWords.ts'
 import { LAYER_EN } from './layerWords.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap, lowerFirst } from '../../core/text/index.ts'
 import type { ZiweiWords } from './words.types.ts'
+import { MONTHS_EN } from '../../i18n/dates.ts'
 
 export type { ZiweiWords } from './words.types.ts'
 
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
-const lc = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 const byStar = <T,>(f: (s: MainStar) => T) => Object.fromEntries((Object.keys(MAIN_STAR_TEXT) as MainStar[]).map((s) => [s, f(s)])) as Record<MainStar, T>
 
 export const EN: ZiweiWords = {
-  list,
   mainStar: MAIN_STAR_TEXT,
   strengthBrief: byStar((s) => MAIN_STAR_TEXT[s].strengths.split(',')[0]),
   pair: PAIR_TEXT,
@@ -62,7 +59,7 @@ export const EN: ZiweiWords = {
   note: noteText,
   dayReason: dayReasonText,
   lunarText: (l) => lunarText({ ...l, year: 0 } as LunarDate),
-  date: (d, m, y) => `${d} ${MONTHS[m - 1]} ${y}`,
+  date: (d, m, y) => `${d} ${MONTHS_EN[m - 1]} ${y}`,
   years: (a, b) => `${a} to ${b}`,
   schoolNote:
     'This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead).',
@@ -208,8 +205,8 @@ export const EN: ZiweiWords = {
     lesson: (p, theme, todo) => `Your lesson sits in the ${p} palace (化忌): ${theme}. ${todo}`,
     note: 'Zi Wei readings are tendencies, not fixed fate. The tradition itself says the chart shows the weather; how you sail is up to you.',
     plain1: (gifts) => `Lean on what you do best: ${gifts}. Choose work and roles that use these strengths every day.`,
-    plain2: (lu, ji, todo) => `Put time into ${lu}, where luck comes most naturally. With ${ji}, go slowly: ${lc(todo)}`,
-    plainBoth: (area, todo) => `Your best luck and your main lesson are both in ${area}. Put time into it, but go slowly: ${lc(todo)}`,
+    plain2: (lu, ji, todo) => `Put time into ${lu}, where luck comes most naturally. With ${ji}, go slowly: ${lowerFirst(todo)}`,
+    plainBoth: (area, todo) => `Your best luck and your main lesson are both in ${area}. Put time into it, but go slowly: ${lowerFirst(todo)}`,
     plain3: (tip) => `${tip ?? ''} Treat all of this as a weather forecast, not fixed fate: how you sail is up to you.`.trim(),
   },
   headline: (o) => `${o.branch} Life palace${!o.borrowed ? ` with ${o.stars}` : ` (empty, borrowing ${o.stars})`}, ${o.bureau}, Body palace in ${o.body}`,

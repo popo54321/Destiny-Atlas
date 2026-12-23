@@ -32,7 +32,7 @@ export function planInput(): PlanInput {
   const settings = getReminders()
   return {
     settings,
-    person: personFor(s, p).view?.views ?? null,
+    person: personFor(s, p, getLang()).view?.views ?? null,
     ...(p.id !== s.meId && s.people.length > 1 && p.form.name.trim() && { who: p.form.name.trim() }),
     arts: lensArts(lens),
     goodDayArts: goodDayArts(state),

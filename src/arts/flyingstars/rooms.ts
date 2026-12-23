@@ -50,7 +50,7 @@ const CARE: Record<RoomKind, readonly CellKind[]> = {
 export const roomGrade = (kind: RoomKind, cell: CellKind): RoomGrade => (GOOD[kind].includes(cell) ? 'good' : CARE[kind].includes(cell) ? 'care' : 'fine')
 
 /** What the year brings to the part: leave it alone (五黃), keep it airy (二黑) or start no building work (太歲, 歲破, 三煞). */
-export type YearNote = 'five' | 'two' | 'noBuilding'
+type YearNote = 'five' | 'two' | 'noBuilding'
 
 export interface RoomFacts {
   kind: RoomKind
@@ -121,8 +121,6 @@ export function roomFacts(home: Home, kua: KuaProfile, today: Date): RoomFacts[]
 const heavy = (s: Sector) => s.mountain === 5 || s.facing === 5 || (s.mountain === 2 && !timely(s.mountainState)) || (s.facing === 2 && !timely(s.facingState))
 
 // ---------- A condo's readings: balcony, building and own door ----------
-
-export type FrontKind = 'balcony' | 'building' | 'door'
 
 export interface TwoFronts {
   /** The side the rest of the page is read from. */

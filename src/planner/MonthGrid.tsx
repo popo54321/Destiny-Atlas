@@ -8,7 +8,7 @@ import { officerTone, officerWord } from '../calendar/plainDay.ts'
 import { pick, tr, type Lang } from '../i18n/lang.ts'
 import type { PlanDay } from './month.ts'
 import { PLANNER_WORDS } from './words.ts'
-import { PLAIN_LUCK } from '../arts/bazi/plainLuck.ts'
+import { themeOf } from './theme.ts'
 import './planner.css'
 
 /** The all-traditions result for a day: undefined while it is still being worked out. */
@@ -20,7 +20,7 @@ export function DayBrings({ d, lang }: { d: PlanDay; lang: Lang }) {
   return (
     <>
       <p className="plan-brings">
-        {w.brings(PLAIN_LUCK[lang].godShort[d.god])}
+        {themeOf(d, lang)}
         {d.verdict !== 'mixed' && <b className={d.verdict === 'favourable' ? 'good' : 'bad'}> · {d.verdict === 'favourable' ? w.you.good : w.you.bad}</b>}
       </p>
       {d.links.length > 0 && (
@@ -98,7 +98,7 @@ export function BestDays({ days, lang, monthName }: { days: PlanDay[]; lang: Lan
               <b>
                 {w.weekdays[d.weekday]} {d.day} {monthName}
               </b>{' '}
-              {officerWord(d.officer, lang)} · {w.brings(PLAIN_LUCK[lang].godShort[d.god])}
+              {officerWord(d.officer, lang)} · {themeOf(d, lang)}
             </li>
           ))}
         </ul>

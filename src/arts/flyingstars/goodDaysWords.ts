@@ -3,7 +3,7 @@
 // stars (calendar/gooddays/words.ts and words.plain.ts put them under `flyingstars`). The plain
 // set leads with everyday words and keeps the art's term after an invisible mark.
 import { enActivity, OFFICER_EN } from '../../core/almanac/almanac.ts'
-import { addTerm, cap, joinTermed, pt, withTerm } from '../../calendar/gooddays/term.ts'
+import { addTerm, cap, joinTermed, pt, withTerm, ziPart } from '../../calendar/gooddays/term.ts'
 import { BRANCH_INFO, type Branch } from '../../core/ganzhi/index.ts'
 import { PALACE_EN, STARS, type Palace, type Star } from '../../core/luoshu/index.ts'
 import { STAR_FS } from './texts.ts'
@@ -11,7 +11,7 @@ import { STAR_FS } from './texts.ts'
 export type FsStarWhy = 'ruling' | 'celebration' | 'white' | 'scholarGood' | 'scholar' | 'quarrel' | 'robbery' | 'sickness' | 'five'
 export type FsAffliction = 'y5' | 'y2' | 'ySanSha' | 'yBreak' | 'yTaiSui' | 'm5' | 'm2' | 'mBreak' | 'mSanSha'
 /** The 20-year period (元運) a day falls in. */
-export interface FsEra {
+interface FsEra {
   period: Star
   from: number
   to: number
@@ -108,8 +108,6 @@ export const FLYINGSTARS_GD_EN: FlyingStarsGdWords = {
 // ---------- Plain English ----------
 
 const animal = (b: Branch) => BRANCH_INFO[b].animal
-/** The 子 hour's two halves, in words. */
-const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? `, ${late}` : branch === '子' ? ', early part' : '')
 /** Each Ming Gua direction's gift, in everyday words. */
 const MANSION: Record<FsMansion, string> = { shengQi: 'success', tianYi: 'health', yanNian: 'relationships', fuWei: 'calm' }
 const MANSION_ZH: Record<FsMansion, string> = { shengQi: '生氣', tianYi: '天醫', yanNian: '延年', fuWei: '伏位' }

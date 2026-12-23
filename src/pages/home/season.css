@@ -6,5 +6,3 @@
 .season-days { list-style: none; padding: 0; display: grid; gap: 0.25rem; }
 .season-days li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; max-width: 24rem; }
 .season-days .now { font-weight: 600; }
-.season-go { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.season-go .btn { min-height: 2.75rem; }

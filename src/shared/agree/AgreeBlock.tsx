@@ -14,6 +14,7 @@ import { pick, tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { useTradition } from '../tradition.ts'
 import { splitTerm, textOf } from '../../calendar/gooddays/term.ts'
 import './agree.css'
+import { Native } from '../Native.tsx'
 
 /** One row of the table: a topic, the purpose or a match topic. */
 export interface AgreeRow {
@@ -100,7 +101,7 @@ export function SplitNote({ r, lang, nearest, rowKey, follow = true }: { r: RowR
       </ul>
       {nearest && <Nearest find={nearest} rowKey={rowKey} lang={lang} />}
       {follow && (
-        <p className="agree-follow">
+        <p className="btn-row">
           {followChoices(r).map((t) => (
             <button key={t} className="btn secondary" onClick={() => setOwn(t)}>
               {w.follow(tradName(t, lang))}
@@ -126,7 +127,7 @@ export function AgreeHeadline({ r, sentence, lang, nearest, rowKey = 'purpose', 
       <p className="agree-head-line">
         {lead}
         <VerdictBadge v={r.verdict} lang={lang} solo={r.solo} word={r.traditions[0]?.arts[0]?.word ?? word} /> <span className="agree-sentence">{sentence}</span>{' '}
-        {r.total > 0 && r.verdict !== 'split' && !r.solo && <span className="small muted">{w.agreeCount(r.agree, r.total)}</span>}
+        {r.total > 0 && r.verdict !== 'split' && !r.solo && <span className="small muted">{w.agreeCount(r)}</span>}
       </p>
       {r.sides && (r.verdict === 'split' || r.settledBy) && <SplitNote r={r} lang={lang} nearest={nearest} rowKey={rowKey} follow={follow} />}
       <FirmWarnings r={r} lang={lang} />
@@ -179,13 +180,13 @@ function RowDetail({ r, rowKey, lang, own, nearest, follow }: { r: RowResult; ro
   const w = words(lang)
   return (
     <div className="agree-detail small">
-      {r.total > 0 && r.verdict !== 'split' && !r.solo && <p className="muted">{w.agreeCount(r.agree, r.total)}</p>}
+      {r.total > 0 && r.verdict !== 'split' && !r.solo && <p className="muted">{w.agreeCount(r)}</p>}
       {r.sides && (r.verdict === 'split' || r.settledBy) && <SplitNote r={r} lang={lang} nearest={nearest} rowKey={rowKey} follow={follow} />}
       <FirmWarnings r={r} lang={lang} />
       {r.traditions.map((v) => (
         <div key={v.tradition} className="agree-trad">
           <p>
-            <b>{tradName(v.tradition, lang)}</b> {w.tradSays(v.score)} {markOf(v.score)} <span className="agree-term">{w.traditionNative[v.tradition]}</span>
+            <b>{tradName(v.tradition, lang)}</b> {w.tradSays(v.score)} {markOf(v.score)} <Native of={w.traditionNative[v.tradition]} name={tradName(v.tradition, lang)} className="agree-term" />
             {v.weight > 1 && <span className="agree-term"> · {w.double(v.tradition === own ? (v.weight > 2 ? `${w.ownWhy}, ${w.forPurposeWhy}` : w.ownWhy) : w.forPurposeWhy)}</span>}
           </p>
           <ul>
@@ -193,9 +194,9 @@ function RowDetail({ r, rowKey, lang, own, nearest, follow }: { r: RowResult; ro
               <li key={a.art}>
                 {artName(a.art, lang)}: {w.artSays(a.score)}
                 {a.why && <span className="agree-why"> · <Reason s={a.why} /></span>}
+                {' '}
+                <Native of={artNative(a.art)} name={artName(a.art, lang)} className="agree-term" />
                 <span className="agree-term">
-                  {' '}
-                  {artNative(a.art)}
                   {a.half === 'mood' ? ` · ${w.halfMood}` : a.half === 'hour' ? ` · ${w.halfHour}` : (a.voice ?? 1) < 1 ? ` · ${w.halfVoice}` : ''}
                 </span>
               </li>

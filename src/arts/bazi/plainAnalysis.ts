@@ -29,7 +29,6 @@ export interface PlainAnalysisWords {
   /** Everyday names for the four hidden palaces. */
   palace: Record<string, string>
   gua: string
-  and: string
 }
 
 const EN: PlainAnalysisWords = {
@@ -59,7 +58,6 @@ const EN: PlainAnalysisWords = {
   mixed: (areas) => `${areas} both help and rub against each other.`,
   palace: { 胎元: 'What you were born with', 胎息: 'Your private self', 命宮: 'How others see you', 身宮: 'What you build later in life' },
   gua: 'Your best directions',
-  and: 'and',
 }
 
 const TH: PlainAnalysisWords = {
@@ -89,7 +87,6 @@ const TH: PlainAnalysisWords = {
   mixed: (areas) => `เรื่อง${areas}มีทั้งช่วยกันและขัดกัน`,
   palace: { 胎元: 'พื้นฐานที่ติดตัวมา', 胎息: 'ตัวตนที่ไม่ค่อยให้ใครเห็น', 命宮: 'ภาพที่คนอื่นเห็น', 身宮: 'สิ่งที่คุณสร้างในช่วงหลัง' },
   gua: 'ทิศที่ดีของคุณ',
-  and: 'กับ',
 }
 
 export const PLAIN_ANALYSIS: Record<Lang, PlainAnalysisWords> = { en: EN, th: TH } as Record<Lang, PlainAnalysisWords>

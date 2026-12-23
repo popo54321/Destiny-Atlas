@@ -1,18 +1,12 @@
 // Standard Bazi lookup tables and derived facts.
 import type { Element, Stem, Branch, PillarInput, BaziChartInput, LuckPillarInput } from './types.ts'
-import { STEM_INFO, BRANCH_INFO, splitGanZhi, tenGod as sharedTenGod, type TenGod as SharedTenGod } from '../../../core/ganzhi/index.ts'
+import { STEM_INFO, BRANCH_INFO, pillarText, splitGanZhi, yearPillar, tenGod as sharedTenGod, type TenGod as SharedTenGod } from '../../../core/ganzhi/index.ts'
 import { LunarUtil, Solar } from 'lunar-typescript'
+import { lifeStage } from '../../../chart/engine/chart.ts'
 import { analyseChart } from '../analysis.ts'
 import { palaces } from '../palaces.ts'
 import { meetPillar, meetYear } from '../flow.ts'
 import { dateAtOffset, todayIso } from '../../../core/time/index.ts'
-
-// Tables are shared with the chart generator so both use the same hidden stems.
-const STEMS = STEM_INFO
-const BRANCHES = BRANCH_INFO
-
-const STEM_ORDER = Object.keys(STEMS) as Stem[]
-const BRANCH_ORDER = Object.keys(BRANCHES) as Branch[]
 
 export type TenGod =
   | 'Friend 比肩' | 'Rob Wealth 劫財'
@@ -47,7 +41,7 @@ export interface DerivedPillar {
 }
 
 function derivePillar(p: PillarInput, dm: Stem, isDay = false): DerivedPillar {
-  const s = STEMS[p.stem], b = BRANCHES[p.branch]
+  const s = STEM_INFO[p.stem], b = BRANCH_INFO[p.branch]
   return {
     stem: p.stem,
     branch: p.branch,
@@ -59,7 +53,7 @@ function derivePillar(p: PillarInput, dm: Stem, isDay = false): DerivedPillar {
     stemTenGod: isDay ? null : tenGod(dm, p.stem),
     hiddenStems: b.hidden.map((h) => ({
       stem: h,
-      element: `${STEMS[h].polarity} ${STEMS[h].element}`,
+      element: `${STEM_INFO[h].polarity} ${STEM_INFO[h].element}`,
       tenGod: tenGod(dm, h),
     })),
   }
@@ -76,11 +70,11 @@ export function elementCounts(pillars: PillarInput[]) {
   const withHidden: Record<Element, number> = { Wood: 0, Fire: 0, Earth: 0, Metal: 0, Water: 0 }
   const weights = [1, 0.5, 0.3]
   for (const p of pillars) {
-    visible[STEMS[p.stem].element]++
-    visible[BRANCHES[p.branch].element]++
-    withHidden[STEMS[p.stem].element]++
-    BRANCHES[p.branch].hidden.forEach((h, i) => {
-      withHidden[STEMS[h].element] = Math.round((withHidden[STEMS[h].element] + weights[i]) * 10) / 10
+    visible[STEM_INFO[p.stem].element]++
+    visible[BRANCH_INFO[p.branch].element]++
+    withHidden[STEM_INFO[p.stem].element]++
+    BRANCH_INFO[p.branch].hidden.forEach((h, i) => {
+      withHidden[STEM_INFO[h].element] = Math.round((withHidden[STEM_INFO[h].element] + weights[i]) * 10) / 10
     })
   }
   return { visible, withHidden }
@@ -104,8 +98,7 @@ export function yearPillarFor(date: Date): PillarInput {
 function baziYearFor(date: Date): number {
   const y = date.getUTCFullYear()
   const p = yearPillarFor(date)
-  const sameAsCalendar = STEM_ORDER[(((y - 4) % 10) + 10) % 10] === p.stem && BRANCH_ORDER[(((y - 4) % 12) + 12) % 12] === p.branch
-  return sameAsCalendar ? y : y - 1
+  return pillarText(yearPillar(y)) === pillarText(p) ? y : y - 1
 }
 
 /**
@@ -134,18 +127,10 @@ export function deriveChart(chart: BaziChartInput, asOf: Date) {
     .filter((k) => chart.pillars[k])
     .map((k) => ({ key: k, stem: chart.pillars[k]!.stem, branch: chart.pillars[k]!.branch }))
   const birthYear = Number(chart.subject.birth.localDateTime.slice(0, 4)) || undefined
-  const lifeStageOf = (stem: Stem, branch: Branch) => {
-    const order = BRANCH_ORDER
-    const start: Record<Stem, Branch> = { 甲: '亥', 乙: '午', 丙: '寅', 丁: '酉', 戊: '寅', 己: '酉', 庚: '巳', 辛: '子', 壬: '申', 癸: '卯' }
-    const names = ['长生', '沐浴', '冠带', '临官', '帝旺', '衰', '病', '死', '墓', '绝', '胎', '养']
-    const s0 = order.indexOf(start[stem])
-    const at = order.indexOf(branch)
-    return names[STEMS[stem].polarity === 'Yang' ? (at - s0 + 12) % 12 : (s0 - at + 12) % 12]
-  }
-  const analysis = analyseChart(simple, { gender: chart.subject.gender, birthYear, lifeStage: lifeStageOf })
+  const analysis = analyseChart(simple, { gender: chart.subject.gender, birthYear, lifeStage })
   const naYin = (gz: string) => (LunarUtil.NAYIN as Record<string, string>)[gz] ?? ''
   return {
-    dayMaster: { stem: dm, pinyin: STEMS[dm].pinyin, element: `${STEMS[dm].polarity} ${STEMS[dm].element}` },
+    dayMaster: { stem: dm, pinyin: STEM_INFO[dm].pinyin, element: `${STEM_INFO[dm].polarity} ${STEM_INFO[dm].element}` },
     pillars: {
       year: derivePillar(chart.pillars.year, dm),
       month: derivePillar(chart.pillars.month, dm),

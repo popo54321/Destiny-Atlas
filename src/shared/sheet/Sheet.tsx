@@ -9,6 +9,7 @@
 import { useEffect, useRef, useState, type PointerEvent as Press, type ReactNode } from 'react'
 import { useBackCloses } from '../../app/back.ts'
 import { isTopSheet, pushSheet } from './sheetStack.ts'
+import { useModal } from './useModal.ts'
 import './sheet.css'
 
 /** A drag down of at least this many pixels on the handle closes the sheet. */
@@ -33,6 +34,7 @@ export function Sheet({ open, onClose, title, done, children, className }: Sheet
     latest.current = onClose
   })
   useBackCloses(open, onClose)
+  useModal(open, panel)
   const [drag, setDrag] = useState(0)
   const start = useRef<number | null>(null)
 
@@ -40,10 +42,6 @@ export function Sheet({ open, onClose, title, done, children, className }: Sheet
     if (!open) return
     const close = () => latest.current()
     const unstack = pushSheet(close)
-    const before = document.activeElement instanceof HTMLElement ? document.activeElement : null
-    const overflow = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    panel.current?.focus()
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape' && isTopSheet(close)) close()
     }
@@ -51,8 +49,6 @@ export function Sheet({ open, onClose, title, done, children, className }: Sheet
     return () => {
       window.removeEventListener('keydown', onKey)
       unstack()
-      document.body.style.overflow = overflow
-      before?.focus()
     }
   }, [open])
 

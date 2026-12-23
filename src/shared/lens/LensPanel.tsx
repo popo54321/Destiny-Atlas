@@ -1,7 +1,7 @@
 // The choices of "What to see" (J16), as a list that folds by region of the world (J99): everything,
 // what is chosen now, then one row per region with its cultures inside. A region is only a heading for
 // finding things: what is saved is cultures and arts (lens.ts), never a region.
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { ORDER } from '../../arts/base.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
@@ -11,11 +11,13 @@ import { REGIONS, type RegionId } from '../../systems/regions.ts'
 import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
 import { useBackCloses } from '../../app/back.ts'
-import { EVERYTHING, HAS_LATER_ARTS, holdsFirstNine, isWide, laterArtsIn, lensArts, lensCultures, regionCultures, setCombine, setLens, toggled, useLens, wholeCultures } from './lens.ts'
+import { useModal } from '../sheet/useModal.ts'
+import { EVERYTHING, holdsFirstNine, isWide, laterArtsIn, lensArts, lensCultures, regionCultures, setCombine, setLens, toggled, useLens, wholeCultures } from './lens.ts'
 import { CustomsOnly } from './CustomsOnly.tsx'
 import { cultureName, lensLabel } from './lensLabel.ts'
 import { LENS_WORDS } from './words.ts'
 import './lens.css'
+import { Native } from '../Native.tsx'
 
 /** The Short readings page (J98), when the app has one: its small arts are not ticked here, so its row only opens it. */
 const SHORT = SECTIONS.flatMap((s) => s.tabs).find((t) => t.id === 'short')
@@ -29,7 +31,8 @@ function Row({ on, onTap, label, native, note, culture, sub }: { on: boolean | '
       </span>
       <span>
         <b>{label}</b>
-        {native && <span className="small muted"> {native}</span>}
+        {native && ' '}
+        {native && <Native of={native} name={label} className="small muted" />}
         {note && <span className="lens-row-note small muted">{note}</span>}
       </span>
     </button>
@@ -54,7 +57,7 @@ function CultureRow({ c, lang }: { c: CultureId; lang: Lang }) {
   return (
     <li>
       <div className="lens-culture">
-        <Row on={whole || (some && 'some')} onTap={() => setLens(toggled(lens, `culture:${c}`))} label={name} native={native === name || native === cultureName(c, 'en') ? undefined : native} note={w.cultureTells[c]} culture={c} />
+        <Row on={whole || (some && 'some')} onTap={() => setLens(toggled(lens, `culture:${c}`))} label={name} native={native} note={w.cultureTells[c]} culture={c} />
         {all.length > 1 && (
           <button type="button" className="lens-more" aria-expanded={open} aria-label={w.showArts(name)} onClick={() => setOpen(!open)}>
             <span aria-hidden="true">▾</span>
@@ -121,7 +124,7 @@ export function LensChoices({ lang, onLeave }: { lang: Lang; /** A row that open
   return (
     <div className="lens-choices">
       {/* One row, however much of it is on: "the first nine" is how a choice is saved, never a choice to offer (Po, 23 December 2026). */}
-      <Row on={full || (holdsFirstNine(lens) && 'some')} onTap={() => setLens(EVERYTHING)} label={w.everything} note={!full && holdsFirstNine(lens) ? w.someOn(held, ORDER.culture.length) : HAS_LATER_ARTS ? w.everythingLater : w.everythingNote} />
+      <Row on={full || (holdsFirstNine(lens) && 'some')} onTap={() => setLens(EVERYTHING)} label={w.everything} note={!full && holdsFirstNine(lens) ? w.someOn(held, ORDER.culture.length) : w.everythingLater} />
       {/* With one culture there is nothing to take off: the last one stays. */}
       {mine.length > 1 && (
         <div className="lens-mine" role="group" aria-label={w.yourChoice}>
@@ -180,6 +183,8 @@ export function LensPanel({ lang, onClose }: { lang: Lang; onClose: () => void }
   const { lens } = useLens()
   // Android's back button closes the panel first (ROADMAP J17).
   useBackCloses(true, onClose)
+  const panel = useRef<HTMLDivElement>(null)
+  useModal(true, panel)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose()
@@ -190,7 +195,7 @@ export function LensPanel({ lang, onClose }: { lang: Lang; onClose: () => void }
   return (
     <>
       <div className="lens-backdrop" onClick={onClose} />
-      <div className="lens-panel card" role="dialog" aria-label={w.whatToSee}>
+      <div ref={panel} className="lens-panel card" role="dialog" aria-modal="true" tabIndex={-1} aria-label={w.whatToSee}>
         <div className="lens-bar">
           <div>
             <h3>{w.whatToSee}</h3>

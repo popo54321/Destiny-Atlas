@@ -7,14 +7,12 @@ import type { PillarKey } from './pillars.ts'
 import type { Verdict } from './flow.ts'
 import type { Structure } from './strength.ts'
 import { DAY_MASTER } from './texts.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, lowerFirst } from '../../core/text/index.ts'
 
 /** Joins phrases that may hold "and" themselves, e.g. "x, as well as y". */
 export const alsoList = (xs: string[], joiner = ', as well as ') => xs.join(joiner)
 /** Splits lists such as "3 and 8" or "Centre, North-east and South-west" and joins them as one list. */
 export const flatList = (xs: string[]) => list([...new Set(xs.flatMap((x) => x.split(/, | and /)))])
-export const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
-const low = (t: string) => t.charAt(0).toLowerCase() + t.slice(1)
 const noStop = (t: string) => t.replace(/[.\s]+$/, '')
 
 /** What each element stands for, in everyday words. */
@@ -30,7 +28,7 @@ export const ELEMENT_PLAIN: Record<Element, { means: string; short: string }> = 
 export function selfNature(stem: Stem): { image: string; trait: string; rest: string; gifts: string } {
   const d = DAY_MASTER[stem]
   const [first, ...rest] = d.nature.split(/(?<=\.)\s+/)
-  return { image: d.image, trait: low(noStop(first)), rest: rest.join(' '), gifts: low(noStop(d.strengths)) }
+  return { image: d.image, trait: lowerFirst(noStop(first)), rest: rest.join(' '), gifts: lowerFirst(noStop(d.strengths)) }
 }
 
 export const STEM_TIP: Record<Stem, string> = {

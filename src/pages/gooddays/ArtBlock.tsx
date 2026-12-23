@@ -11,6 +11,7 @@ import HoursFold from './HoursFold.tsx'
 import SlotTimeline from './SlotTimeline.tsx'
 import TermText from './TermText.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
+import { Native } from '../../shared/Native.tsx'
 
 /** The good hours, joined where one runs into the next. */
 function goodTimes(slots: TimeSlot[], waking: boolean): { from: number; to: number }[] {
@@ -33,7 +34,7 @@ export default function ArtBlock({ a: day, iso, showName, waking, lang, notes = 
     <div className="gd-art">
       {showName && (
         <div className="gd-art-head">
-          <b>{artInGroup(a.art, lang)}</b> <span className="small muted">{ART_NAMES[a.art].native}</span>{' '}
+          <b>{artInGroup(a.art, lang)}</b> <Native of={ART_NAMES[a.art].native} name={artInGroup(a.art, lang)} className="small muted" />{' '}
           <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a, lang)}</span>
         </div>
       )}

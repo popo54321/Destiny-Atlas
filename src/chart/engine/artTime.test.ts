@@ -6,6 +6,8 @@ import { BIRTH_TIME, chartForArt } from './artTime.ts'
 import { sajuChart } from '../../arts/saju/chart.ts'
 import { ziweiChart } from '../../arts/ziwei/chart.ts'
 import { thaiChart } from '../../arts/thai/thai.ts'
+import { isoOf } from '../../core/time/index.ts'
+import { dayPillar } from '../../core/lunisolar/index.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { formToInput } from '../formState.ts'
 import { normaliseForm } from '../../people/people.ts'
@@ -184,5 +186,30 @@ describe('a birth before 06:00 is on the day before all through the Thai chart (
   it('leaves a birth from 06:00 on its own day, as one with no time', () => {
     const at = (time: ChartInput['time']) => thaiChart(computeChart({ ...base, date: { year: 2009, month: 1, day: 3 }, time })).lunar.day
     expect([at({ hour: 5, minute: 59 }), at({ hour: 6, minute: 0 }), at(null)]).toEqual([7, 8, 8])
+  })
+})
+
+describe('births across the date line', () => {
+  // The clock's own date gives the day pillar at 10:00 in the morning, on whichever side of 180° the place keeps its date.
+  it.each([
+    ['Apia', 'Pacific/Apia', -171.77, 2020],
+    ['Apia, before Samoa changed sides', 'Pacific/Apia', -171.77, 2005],
+    ['Nukuʻalofa', 'Pacific/Tongatapu', -175.2, 1995],
+    ['Chatham Islands', 'Pacific/Chatham', -176.56, 1995],
+    ['Kiritimati', 'Pacific/Kiritimati', -157.4, 2005],
+    ['Labasa', 'Pacific/Fiji', 179.38, 1995],
+    ['Taveuni', 'Pacific/Fiji', -179.97, 1995],
+    ['Attu', 'America/Adak', 172.9, 1955],
+    ['Provideniya', 'Asia/Anadyr', -173.2, 1995],
+    ['Uelen', 'Asia/Anadyr', -169.8, 1995],
+  ])('%s keeps the day of its own calendar', (_, timeZone, longitude, year) => {
+    const date = { year, month: 5, day: 5 }
+    const c = computeChart({ ...base, date, time: { hour: 10, minute: 0 }, timeZone, longitude, latitude: 0 })
+    const day = dayPillar(year, 5, 5)
+    expect(c.usedLocalTime).toMatchObject(date)
+    expect(Math.abs(c.solarCorrectionMinutes)).toBeLessThan(180)
+    expect(pillar(c, 'day')).toBe(day.stem + day.branch)
+    expect(pillar(sajuChart(c), 'day')).toBe(day.stem + day.branch)
+    expect(ziweiChart(c)?.birth?.solar).toBe(isoOf(date))
   })
 })

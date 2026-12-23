@@ -2,14 +2,12 @@
 // each reason leads with everyday words, and the art's own term follows after the TERM mark
 // (src/calendar/gooddays/term.ts). Entries left as ZIWEI_GD_EN were plain already.
 import { BRANCH_INFO, type Branch } from '../../core/ganzhi/index.ts'
-import { addTerm, cap, pt, termOf, textOf, withTerm } from '../../calendar/gooddays/term.ts'
+import { addTerm, cap, pt, termOf, textOf, withTerm, ziPart } from '../../calendar/gooddays/term.ts'
 import type { PalaceName } from './chart.ts'
 import { ZIWEI_GD_EN, type ZiweiGdWords } from './goodDaysWords.ts'
 import type { Hua } from './stars.ts'
 
 const animal = (b: Branch) => BRANCH_INFO[b].animal
-/** The 子 hour's two halves, in words. */
-const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? `, ${late}` : branch === '子' ? ', early part' : '')
 /** The Zi Wei palaces as the parts of life they cover. */
 export const PALACE_PLAIN: Record<PalaceName, string> = {
   命宮: 'self', 兄弟: 'brothers, sisters and peers', 夫妻: 'love and marriage', 子女: 'children', 財帛: 'money', 疾厄: 'health',

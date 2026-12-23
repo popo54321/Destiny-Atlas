@@ -52,6 +52,15 @@ describe('the day against the chart', () => {
     expect(d.lead).toBeDefined()
     expect(on(0).needsTime).toBeUndefined()
   })
+  it('speaks of a partner to grown-ups only', () => {
+    // The day and the month of December 2026 both bring her partner's star.
+    const partner = (year: number) => {
+      const p = born(year, 5, 5, { hour: 9, minute: 31 }, 'female')
+      return Array.from({ length: 12 }, (_, i) => baziDaily(ctx({ year: 2026, month: 12, day: i + 1 }, p))!.areas.love?.why ?? []).flat().filter((w) => w.en.includes('the sign of a partner'))
+    }
+    expect(partner(2018)).toEqual([])
+    expect(partner(1990).length).toBeGreaterThan(0)
+  })
   it('doesn’t repeat a sentence within a week', () => {
     for (let i = 0; i < 60; i++) for (let k = 1; k < 7; k++) expect(on(i).lead!.text).not.toBe(on(i + k).lead!.text)
   })

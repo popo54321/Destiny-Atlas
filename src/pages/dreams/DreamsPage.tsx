@@ -5,9 +5,9 @@
 // countries add theirs; the diary and "After a bad dream" open from here too (J32). The search (ROADMAP J31) takes a word or a whole sentence; see filters.ts.
 // The data is in src/sections/dreams/data.ts.
 import { useState } from 'react'
-import { useBackCloses } from '../../app/back.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
+import { useBackCloses } from '../../app/back.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { THAI_UNDO, SANOOK_UNDO } from '../../sections/dreams/after.ts'
 import { DREAM_CHOICES } from '../../sections/dreams/choices/index.ts'
@@ -97,7 +97,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
     })
   }
   return (
-    <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} back={back} onBack={onBack} ask>
+    <ShelfDetail stacked title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} back={back} onBack={onBack} ask>
       <Part title={w.inPlainWords}>
         <p>{t(d.calm)}</p>
         <p className="small muted">{w.beliefNote}</p>
@@ -115,7 +115,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
             </p>
           </>
         )}
-        <div className="dream-calls">
+        <div className="btn-row">
           <button type="button" className="btn secondary" onClick={onDiary}>📔 {w.after.write}</button>
           <button type="button" className="btn secondary" onClick={onAfter}>🌤️ {w.after.title}</button>
         </div>
@@ -249,7 +249,7 @@ export default function DreamsPage() {
       <div className="shelf-filters dream-filters">
         <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
       </div>
-      <div className="dream-calls dream-doors">
+      <div className="btn-row">
         <DiaryDoor onOpen={() => go({ page: 'diary' })} />
         <button type="button" className="btn secondary" onClick={() => go({ page: 'after' })}>🌤️ {w.after.title}</button>
       </div>

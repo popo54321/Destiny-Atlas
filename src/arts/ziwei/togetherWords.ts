@@ -1,8 +1,8 @@
 // Zi Wei Dou Shu's words on the Read together card (systems/togetherWords.ts puts them under
-// `ziwei`). zwStars and zwPalace are also used by the notes there that compare Zi Wei with Bazi.
+// `ziwei`). zwStars is also used by the notes there that compare Zi Wei with Bazi.
 import type { PalaceName } from './chart.ts'
 import type { MainStar } from './stars.ts'
-import { MAIN_STAR_TEXT, PALACE_TEXT } from './texts.ts'
+import { MAIN_STAR_TEXT } from './texts.ts'
 import { PLAIN_AREA, PLAIN_STAR } from './plainTexts.ts'
 
 /** A palace's main stars, or the opposite palace's when it has none. */
@@ -13,7 +13,6 @@ export interface ZwMains {
 
 export interface ZiweiTogetherWords {
   noTime: string
-  stars: (m: ZwMains) => string
   life: string
   lifeValue: (gz: string, m: ZwMains) => string
   body: string
@@ -27,13 +26,11 @@ export interface ZiweiTogetherWords {
 }
 
 export const zwStars = (m: ZwMains) => (m.stars.length ? `${m.stars.join(' ')}${m.borrowed ? ' (borrowed from the opposite palace)' : ''}` : 'no main star')
-export const zwPalace = (p: PalaceName) => `${p} ${PALACE_TEXT[p].en}`
 
 const area = (p: PalaceName) => PLAIN_AREA[p].short
 
 export const ZIWEI_TOGETHER_EN: ZiweiTogetherWords = {
   noTime: 'Zi Wei Dou Shu needs the birth time.',
-  stars: zwStars,
   life: 'The star that stands for you (命宮)',
   lifeValue: (_gz, m) => (m.stars.length ? `${m.stars.map((s) => `${MAIN_STAR_TEXT[s].en}, ${PLAIN_STAR[s].like}`).join('; ')} (${m.stars.join(' ')}${m.borrowed ? ', borrowed from the box opposite' : ''})` : 'no main star'),
   body: 'Later life leans towards (身宮)',

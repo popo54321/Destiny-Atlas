@@ -1,5 +1,16 @@
 import { describe, expect, it } from 'vitest'
 import { BANGKOK, HOUR_MS, WAKING, addDays, dateAtOffset, daysInMonth, hhmm, isoOf, nowIn, pad2 } from '.'
+import { ageOn, isAdult, runningAge } from './age.ts'
+
+describe('ages', () => {
+  it('count the birthdays completed, with 29 February kept on 1 March', () => {
+    const leap = { year: 2008, month: 2, day: 29 }
+    expect(ageOn(leap, { year: 2026, month: 2, day: 28 })).toBe(17)
+    expect(ageOn(leap, { year: 2026, month: 3, day: 1 })).toBe(18)
+    expect(runningAge(leap, { year: 2026, month: 3, day: 1 })).toBe(19)
+    expect([28, 1].map((day) => isAdult(leap, { year: 2026, month: day === 1 ? 3 : 2, day }))).toEqual([false, true])
+  })
+})
 
 describe('pad2 and isoOf', () => {
   it('pads to two digits and writes ISO dates', () => {

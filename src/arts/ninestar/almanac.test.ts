@@ -1,10 +1,10 @@
-// The Japanese almanac against published ones: every day of 2025, 2026 and 2027 (almanac.published.ts),
+// The Japanese almanac against published ones: every day of 2025, 2026 and 2027 (almanac.fixture.ts),
 // and the days that went wrong while the app used China's calendar (docs/audit-2026-12/japanese.md).
 import { describe, expect, it } from 'vitest'
 import { UTC9, fromDayNumber } from '../../core/lunisolar/index.ts'
 import { festivalDate } from '../../sections/festivals/dates.ts'
 import { ROKUYO, dayInfo, nineStarMonth, type DayInfo, type Mark, type Spell } from './almanac.ts'
-import { PUBLISHED } from './almanac.published.ts'
+import { PUBLISHED } from './almanac.fixture.ts'
 import { boardsAt, boardsOn } from './ninestar.ts'
 import { CHOKU_TEXT, MARK_TEXT, SPELL_TEXT } from './texts.ts'
 import { CHOKU_TH, MARK_SHORT, MARK_TH, SPELL_SHORT, SPELL_TH } from './plainCalendar.ts'

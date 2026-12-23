@@ -5,6 +5,7 @@ import { withTerm } from '../../calendar/gooddays/term.ts'
 import { HOLIDAY_TH, OFFICER_TH } from './almanac.th.ts'
 import type { SajuGdWords } from './goodDaysWords.ts'
 import { ANIMAL_LIST, SAJU_GD_TH, SON_DIR, ageDayText, ko } from './goodDaysWords.th.ts'
+import { hhmm } from '../../core/time/index.ts'
 
 /** Korean holidays that HOLIDAY_TH does not name. */
 const HOLIDAY_MORE: Record<string, string> = { 섣달그믐: 'วันสิ้นปีตามจันทรคติ (วันหยุด)', 동지: 'วันเหมายัน (กินโจ๊กถั่วแดง)', 한식: 'วันฮันชิก (กินอาหารเย็น ไปไหว้หลุมศพ)' }
@@ -13,7 +14,7 @@ const holidayName = (h: { ko: string; en: string }) => HOLIDAY_TH[h.ko] ?? HOLID
 /** When the first 시 (23:00 on the clock) starts here, once the local sun time is counted. */
 const firstSi = (shift: number) => {
   const m = (23 * 60 + Math.round(shift) + 1440) % 1440
-  return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')} น.`
+  return `${hhmm(m)} น.`
 }
 
 export const SAJU_GD_PLAIN_TH: SajuGdWords = {

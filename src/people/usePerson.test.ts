@@ -13,10 +13,10 @@ const s: PeopleState = { people: [po, noName, broken], activeId: 'po', meId: 'po
 
 describe('personFor', () => {
   it('gives the chart, birth place and every art view the old Good days hook gave', () => {
-    const r = personFor(s, po)
+    const r = personFor(s, po, 'en')
     expect(r.view).not.toBeNull()
     const v = r.view!
-    expect(v).toMatchObject({ name: 'Po', index: 0, isMe: true, birth: '1990-02-04 04:30' })
+    expect(v).toMatchObject({ name: 'Po', index: 0, isMe: true })
     expect(v.birthPlace?.latitude).toBe(13.75)
     expect(v.views.name).toBe('Po')
     expect(v.views.dayBranch).toBe(gdPerson(v.chart, 'Po').dayBranch)
@@ -25,15 +25,15 @@ describe('personFor', () => {
     expect(viewsOf(v.chart, 'Po')).toBe(v.views)
   })
 
-  it('labels a person with no name by place in the list, in English, and leaves out an unknown time', () => {
-    const v = personFor(s, noName).view!
+  it('labels a person with no name by place in the list, in the language asked for', () => {
+    const v = personFor(s, noName, 'en').view!
     expect(v.name).toBe('Person 2')
+    expect(personFor(s, noName, 'th').view!.views.name).toBe('คนที่ 2')
     expect(v.isMe).toBe(false)
-    expect(v.birth).toBe('1987-07-21')
   })
 
   it('keeps the error when the birth details give no chart', () => {
-    const r = personResult(s, broken, chartFor(broken.form))
+    const r = personResult(s, broken, chartFor(broken.form), 'en')
     expect(r.view).toBeNull()
     expect(r.chart).toBeUndefined()
     expect(r.name).toBe('Broken')

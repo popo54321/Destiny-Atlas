@@ -5,9 +5,9 @@ import type { RoomKind } from './home.types.ts'
 import { VASTU, type TwoFronts } from './rooms.ts'
 import type { RoomWords } from './roomWords.types.ts'
 import { TH } from './roomWords.th.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
 
 const P: Record<Palace, string> = { C: 'middle', N: 'north', S: 'south', E: 'east', W: 'west', NE: 'north-east', SE: 'south-east', NW: 'north-west', SW: 'south-west' }
-const list = (xs: string[], word = 'and') => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${word} ${xs[xs.length - 1]}`)
 const the = (ps: readonly Palace[], word = 'and') => `the ${list(ps.map((p) => P[p]), word)}`
 const NOUN: Record<RoomKind, string> = { door: 'front door', bedroom: 'bedroom', kitchen: 'kitchen', toilet: 'toilet', desk: 'desk', living: 'living room', shelf: 'prayer shelf', storage: 'storage' }
 const ROOM: Record<RoomKind, string> = { door: 'Front door', bedroom: 'Bedroom', kitchen: 'Kitchen', toilet: 'Toilet', desk: 'Desk', living: 'Living room', shelf: 'Buddha or prayer shelf', storage: 'Storage' }
@@ -114,7 +114,6 @@ const EN: RoomWords = {
     const care = facts.filter((f) => f.grade === 'care')
     const bed = facts.find((f) => f.kind === 'bedroom')
     const desk = facts.find((f) => f.kind === 'desk')
-    const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
     const first = [
       good.length ? `${cap(names(good.slice(0, 3)))} ${good.slice(0, 3).length > 1 ? 'are' : 'is'} well placed.` : '',
       care.length ? `Give ${names(care.slice(0, 3))} a little care: keep ${care.slice(0, 3).length > 1 ? 'them' : 'it'} clean, bright and tidy.` : '',

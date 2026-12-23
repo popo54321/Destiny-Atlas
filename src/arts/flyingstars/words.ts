@@ -9,31 +9,31 @@ import {
   FORMATION_TEXT,
   KUA_TEXT,
   MANSION_TEXT,
-  MONTHS_EN,
   OFFICER_TEXT,
   PAIR_TEXT,
   PALACE_EN,
   PALACE_ZH,
   ROOM_TEXT,
-  SOLAR_MONTH_START,
   STAR_FS,
   TIMELINESS_TEXT,
 } from './texts.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
 import type { GoodFor, FlyingStarsWords, VisitSummary } from './words.types.ts'
+import { MONTHS_EN, SHORT_MONTHS_EN } from '../../i18n/dates.ts'
+import { SOLAR_MONTH_START } from '../../core/luoshu/index.ts'
 
 export type { GoodFor, Activity, FlyingStarsWords } from './words.types.ts'
 
-const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 /** A bearing to one decimal place, "182.5°". */
 export const deg = (n: number) => `${Math.round(n * 10) / 10}°`
 const uniq = <T,>(xs: T[]) => [...new Set(xs)]
 const P = PALACE_EN
 /** "the south and the north-west": parts of a home in plain words. */
 const spots = (ps: Palace[]) => list(uniq(ps).map((p) => `the ${P[p]}`))
-const MONTH_FULL: Record<string, string> = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July', Aug: 'August', Sep: 'September', Oct: 'October', Nov: 'November', Dec: 'December' }
-const fullDate = (d: string) => d.replace(/[A-Z][a-z]{2}$/, (m) => MONTH_FULL[m] ?? m)
+/** When solar month i starts (0 = the 寅 month): "4 February", or "4 Feb". */
+const monthStart = (i: number, months: readonly string[] = MONTHS_EN) => `${SOLAR_MONTH_START[i][0]} ${months[SOLAR_MONTH_START[i][1] - 1]}`
+const solarStart = (i: number) => monthStart(i, SHORT_MONTHS_EN)
 const GOOD_FOR: Record<GoodFor, string> = { both: 'work or a busy living area, and also for sleep', work: 'work or a busy living area', rest: 'sleep or quiet study', everyday: 'everyday living' }
 const ANIMAL = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig']
 const mz = (m: MansionStar) => `${MANSION_TEXT[m].zh} ${MANSION_TEXT[m].en}`
@@ -56,15 +56,12 @@ export const EN: FlyingStarsWords = {
   kua: KUA_TEXT,
   officer: OFFICER_TEXT,
   room: ROOM_TEXT,
-  elementCure: ELEMENT_CURE,
-  plainKua: PLAIN_KUA,
   plainFormation: PLAIN_FORMATION,
   pastFormation: (f, from, to) => `From ${from} to ${to} ${PLAIN_FORMATION_THEN[f] ?? 'this layout had its best years'}. Those years are over, so go by the room notes below, which are read for today.`,
   plainNotes: PLAIN_NOTES,
   animal: ANIMAL,
-  monthName: MONTHS_EN,
-  solarStart: (i) => SOLAR_MONTH_START[i],
-  solarStartFull: (i) => fullDate(SOLAR_MONTH_START[i]),
+  monthName: [...MONTHS_EN],
+  solarStart,
   group: { East: 'East', West: 'West' },
   date: (d, m, y) => `${d} ${MONTHS_EN[m - 1]} ${y}`,
 
@@ -161,7 +158,7 @@ export const EN: FlyingStarsWords = {
     [o.lift.length ? `${cap(spots(o.lift))} gets the year’s best luck, so use it more.` : '', ...visitLines(o.visits, 'This year')].filter(Boolean).join(' '),
   ],
   monthPlain: (o) => [
-    `From ${fullDate(SOLAR_MONTH_START[o.start])}, this month’s touchiest spot is the ${P[o.five]}, and the ${P[o.two]} is low on energy. Monthly effects are light compared with the year’s.`,
+    `From ${monthStart(o.start)}, this month’s touchiest spot is the ${P[o.five]}, and the ${P[o.two]} is low on energy. Monthly effects are light compared with the year’s.`,
     o.overlap.length ? `They land on this year’s touchy spots in ${spots(o.overlap)}, so take extra care to keep things calm there.` : 'They do not land on this year’s touchy spots, so this is an easy month for the home.',
     [o.lift.length ? `${cap(spots(o.lift))} gets the month’s best luck.` : '', ...visitLines(o.visits, 'This month')].filter(Boolean).join(' '),
   ],
@@ -253,7 +250,7 @@ export const EN: FlyingStarsWords = {
     plainTitle: (name) => `${name}: this year`,
   },
   month: {
-    title: (name, start) => `${name}: this month (from ${SOLAR_MONTH_START[start]})`,
+    title: (name, start) => `${name}: this month (from ${solarStart(start)})`,
     native: (branch) => `${branch}月 流月`,
     intro: 'Monthly stars are lighter than yearly ones. They matter most where they land on top of the yearly Five Yellow or Sickness Star.',
     plainTitle: (name) => `${name}: this month`,

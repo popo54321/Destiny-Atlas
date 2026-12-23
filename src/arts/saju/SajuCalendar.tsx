@@ -4,7 +4,7 @@ import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { lifeStage, naYinOf } from '../../chart/engine/chart.ts'
 import { usePerson } from '../../people/usePerson.ts'
-import { pairKey, SIX_CLASH, tenGod, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { tenGod, clashes, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { AGE_DAY_POINTS, ageDay } from './ageDays.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
 import { ageDayText } from './goodDaysWords.ts'
@@ -59,7 +59,6 @@ function ageOf(d: KoreanDay, me: Me | null, lang: Lang) {
   const word = kind && SAJU_CAL[lang].age[kind]
   return word ? { kind, word, good: AGE_DAY_POINTS[kind] > 0, text: (lang === 'th' ? ageDayTextTh : ageDayText)(kind) } : null
 }
-const clashes = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
 const lunarText = (d: KoreanDay) => `${d.lunar.leap ? '윤' : ''}${d.lunar.month}.${d.lunar.day}`
 
 export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {

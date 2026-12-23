@@ -8,6 +8,7 @@ import type { Element, TenGod } from '../../core/ganzhi/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 import { BAZI_WORDS } from './words.ts'
+import { cap, andList } from '../../core/text/index.ts'
 
 type Tone = 'good' | 'bad' | null
 
@@ -81,9 +82,6 @@ export interface PlainLuckWords {
   events: (f: PlainFacts) => string
 }
 
-const list = (xs: string[], and: string) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${and} ${xs[xs.length - 1]}`)
-const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
-
 const EN_AREA: Record<PillarKey, string> = { year: 'family', month: 'work', day: 'home life', hour: 'future plans' }
 
 type Bad = Exclude<EventKind, 'help' | 'self'>
@@ -112,13 +110,13 @@ function byArea(f: PlainFacts): { bad: { area: PillarKey; kinds: Bad[] }[]; help
 function enEvents(f: PlainFacts): string {
   const g = byArea(f)
   const out: string[] = []
-  if (g.bad.length) out.push(`Take care with ${list(g.bad.map((b) => `${EN_AREA[b.area]} (${b.kinds.map((k) => EN_BAD[k]).join(', ')})`), 'and')}.`)
+  if (g.bad.length) out.push(`Take care with ${andList(g.bad.map((b) => `${EN_AREA[b.area]} (${b.kinds.map((k) => EN_BAD[k]).join(', ')})`))}.`)
   if (f.behind && !f.turns) out.push(BEHIND.en(f.behind))
   if (f.settles) out.push('The change settles down in time.')
   if (f.turns) out.push('Plans may change direction this year.')
   if (f.repeats) out.push('This year repeats the theme of these ten years, so old matters may come up again.')
   if (g.self) out.push('Try not to be too hard on yourself.')
-  if (g.help.length) out.push(`Help comes through ${list(g.help.map((k) => EN_AREA[k]), 'and')}.`)
+  if (g.help.length) out.push(`Help comes through ${andList(g.help.map((k) => EN_AREA[k]))}.`)
   return out.join(' ')
 }
 

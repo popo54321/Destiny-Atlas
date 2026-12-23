@@ -19,8 +19,6 @@ interface LunarFacts {
 }
 
 export interface ZiweiWords {
-  /** "a, b and c" in this language. */
-  list: (xs: string[]) => string
   mainStar: Record<MainStar, MainStarText>
   /** The first of a star's strengths, for the advice section. */
   strengthBrief: Record<MainStar, string>

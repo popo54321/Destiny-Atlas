@@ -2,6 +2,7 @@
 import type { YMD } from '../../core/time/index.ts'
 import type { Palace } from './flyingstars.ts'
 import { PALACE_EN as P } from './texts.ts'
+import { andList } from '../../core/text/index.ts'
 
 /** The stars that bring good luck to a part of a home while they are in season or by nature. */
 export type GoodStar = 1 | 4 | 6 | 8 | 9
@@ -23,7 +24,7 @@ export interface FsMonthFacts {
   /** When the month's stars move in. */
   from: YMD
 }
-export interface FsYearFacts {
+interface FsYearFacts {
   year: number
   five: Palace
   two: Palace
@@ -44,7 +45,6 @@ export interface FlyingStarsYaWords {
 const SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 const part = (p: Palace) => (p === 'C' ? 'middle of your home' : `${P[p]} side`)
 const at = (p: Palace) => (p === 'C' ? `in the ${part(p)}` : `on the ${part(p)}`)
-const orList = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} or ${xs[xs.length - 1]}`)
 const GOOD: Record<GoodStar, string> = {
   1: 'career moves, learning and meeting people',
   4: 'study, writing and exams',
@@ -69,7 +69,7 @@ export const FLYINGSTARS_YA_EN: FlyingStarsYaWords = {
   yearTitle: (f) => `A new feng shui year begins: keep the ${part(f.five)} quiet`,
   yearText: (f) =>
     [
-      `Until early February ${f.year + 1}, no drilling or building work ${at(f.five)}${f.noBuilding.length ? `, nor on the ${orList(f.noBuilding.map((p) => P[p]))} ${f.noBuilding.length > 1 ? 'sides' : 'side'}` : ''}. If something there must be mended, mend it, and keep the work short.`,
+      `Until early February ${f.year + 1}, no drilling or building work ${at(f.five)}${f.noBuilding.length ? `, nor on the ${andList(f.noBuilding.map((p) => P[p]), 'or')} ${f.noBuilding.length > 1 ? 'sides' : 'side'}` : ''}. If something there must be mended, mend it, and keep the work short.`,
       `Keep the ${part(f.two)} bright, airy and tidy, for everyone’s health.`,
       f.best ? bestLine(f.best, 'all year') : '',
     ]

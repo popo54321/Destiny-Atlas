@@ -25,7 +25,7 @@ beforeAll(() => {
   _resetPeopleCache()
   setActive(addPerson({ ...DEFAULT_FORM, name: NAME, date: '1997-02-14', time: '09:31', timeUnknown: false }))
   const s = getPeople()
-  who = personFor(s, s.people.find((p) => p.form.name === NAME)!).view!
+  who = personFor(s, s.people.find((p) => p.form.name === NAME)!, 'en').view!
 })
 
 const readers = new Map<Lang, ReturnType<typeof subjectReader>>()
@@ -97,7 +97,7 @@ describe('the card', () => {
     box = document.createElement('div')
     document.body.append(box)
     root = createRoot(box)
-    act(() => root.render(<OneQuestion who={{ ...personFor(getPeople(), who.person), ...(view ? {} : { view: null }) }} />))
+    act(() => root.render(<OneQuestion who={{ ...personFor(getPeople(), who.person, 'en'), ...(view ? {} : { view: null }) }} />))
   }
   it('shows the text before it is copied, with the name only when asked for', async () => {
     const wrote = vi.fn<(text: string) => Promise<void>>(() => Promise.resolve())

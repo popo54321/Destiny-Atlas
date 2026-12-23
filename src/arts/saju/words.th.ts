@@ -7,10 +7,11 @@ import type { Structure } from '../bazi/strength.ts'
 import type { Verdict } from '../bazi/flow.ts'
 import { STEM_INFO, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { BRANCH_TTI, GROUP_KO, elKo, godKo, gzKo, stageKo } from './korean.ts'
-import type { FlowLink, SajuRelation } from './relations.ts'
-import type { Shinsal12, ShinsalBasis, ShinsalNote } from './sinsal.ts'
+import type { FlowLink, RelationKo, SajuRelation } from './relations.ts'
+import type { Shinsal12, ShinsalBasis, ShinsalKo, ShinsalNote } from './sinsal.ts'
 import { PILLAR_KO } from './chart.ts'
 import type { LuckLine, SajuWords, Season, YearRole } from './words.types.ts'
+import { MONTHS_TH } from '../../i18n/dates.ts'
 
 const list = thaiList
 /** A Western year in text, as พ.ศ. */
@@ -41,17 +42,10 @@ const ROLE_YEAR: Record<YearRole, string> = {
   yong: '용신 (ธาตุที่ช่วยคุณที่สุด)', hui: '희신 (ธาตุที่ช่วยรองลงมา)', gi: '기신 (ธาตุที่ไม่ถูกกับคุณ)', gu: '구신 (ธาตุที่ไปเสริมตัวที่ไม่ถูกกับคุณ)', han: '한신 (ธาตุกลางๆ ไม่ดีไม่ร้าย)',
 }
 
-const MONTH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-
 /** Everyday names of the ten gods, for the pattern and the calendar. */
 const GOD_NAME: Record<TenGod, string> = {
   比肩: 'ดาวเพื่อน', 劫财: 'ดาวคู่แข่ง', 食神: 'ดาวพรสวรรค์', 伤官: 'ดาวปากกล้า', 偏财: 'ดาวลาภลอย',
   正财: 'ดาวทรัพย์ประจำ', 七杀: 'ดาวกดดัน', 正官: 'ดาวขุนนาง', 偏印: 'ดาวปัญญาพิเศษ', 正印: 'ดาวอุปถัมภ์',
-}
-
-const STAGE_NAME: Record<string, string> = {
-  长生: 'เกิด', 沐浴: 'อาบน้ำ', 冠带: 'สวมหมวก', 临官: 'รับตำแหน่ง', 帝旺: 'รุ่งเรืองสุด', 衰: 'เสื่อม',
-  病: 'ป่วย', 死: 'ดับ', 墓: 'สุสาน (คลังเก็บ)', 绝: 'ตัดขาด', 胎: 'ปฏิสนธิ', 养: 'เลี้ยงดู',
 }
 
 const ILGAN: Record<Stem, { ko: string; image: string }> = {
@@ -258,7 +252,7 @@ const SHINSAL12_TEXT: Record<Shinsal12, string> = {
   화개살: 'ดาวฉัตร ชอบศิลปะ ศาสนา การศึกษา และชอบอยู่คนเดียว',
 }
 
-const SHINSAL_TEXT: Record<string, string> = {
+export const SHINSAL_TEXT: Record<ShinsalKo, string> = {
   천을귀인: 'ดาวคนคอยช่วยที่ดีที่สุด เวลาลำบากมักมีคนมาช่วยทัน และเรื่องร้ายมักกลายเป็นดี',
   문창귀인: 'ดาวบัณฑิต เรียนรู้เร็ว เขียนเก่ง และสอบได้ดี',
   양인살: 'ดาวดาบ กล้า มุ่งมั่น และใจร้อน เหมาะกับงานแพทย์ งานผ่าตัด กฎหมาย ทหาร หรืองานที่ต้องแม่นยำ ขับรถให้ระวัง',
@@ -270,7 +264,7 @@ const SHINSAL_TEXT: Record<string, string> = {
   현침살: 'ดาวเข็ม หัวไว พูดตรง ละเอียดแม่นยำ และถนัดใช้เครื่องมือเล็กๆ เช่น งานแพทย์ งานออกแบบ ไอที หรืองานตัดเย็บ',
 }
 
-const RELATION_TEXT: Record<string, string> = {
+const RELATION_TEXT: Record<RelationKo, string> = {
   천간합: 'เรื่องเหล่านั้นในชีวิตเกี่ยวพันกันดี แต่บางทีก็ทำให้ขยับตัวยาก',
   천간충: 'เรื่องเหล่านั้นในชีวิตมักต้องเลือกอย่างใดอย่างหนึ่ง',
   육합: 'ผูกพันกันแบบเงียบๆ และมักได้ความช่วยเหลือจากคนหรือเรื่องเหล่านั้น',
@@ -467,38 +461,26 @@ const yn = (b: boolean) => (b ? 'ใช่' : 'ไม่ใช่')
 export const TH: SajuWords = {
   list,
   sentence: (x) => x,
-  cap: (x) => x,
   ilgan: ILGAN,
   dayMaster: DAY_MASTER,
   stemPlain: STEM_PLAIN,
   animal: ANIMAL,
   groupText: GROUP_TEXT,
   groupPlain: GROUP_PLAIN,
-  godText,
   godName: GOD_NAME,
-  stageName: STAGE_NAME,
   pillarName: { year: 'ปี', month: 'เดือน', day: 'วัน', hour: 'ชั่วโมง' },
   stageText: STAGE_TEXT,
   shinsal12Text: SHINSAL12_TEXT,
-  shinsalText: SHINSAL_TEXT,
-  relationText: RELATION_TEXT,
   spousePalace: SPOUSE_PALACE,
-  elementHealth: ELEMENT_HEALTH,
   elementLuck: ELEMENT_LUCK,
   elementPlain: ELEMENT_PLAIN,
-  bodyPlain: BODY_PLAIN,
   godPlain: GOD_PLAIN,
-  partnerPlain: PARTNER_PLAIN,
   areaPlain: AREA_PLAIN,
   tensionPlain: TENSION_PLAIN,
   verdictPlain: VERDICT_PLAIN,
-  yearTip: YEAR_TIP,
-  chapterTip: CHAPTER_TIP,
   verdictKo: VERDICT_KO,
   pillar: pk,
-  groupName,
   energy,
-  colourPlain: unbracket,
 
   shinsalLine: (h, pillars) => `${h.ko} (${h.hanja}) ใน ${pillars} ของคุณ นับจาก${BASIS[h.basis.by](h.basis.chars)}: ${SHINSAL_TEXT[h.ko]}${h.noteId ? ` ${NOTE[h.noteId]}` : ''}`,
   seunLine: (y, gender) => {
@@ -610,7 +592,7 @@ export const TH: SajuWords = {
     plainTitle: 'เรื่องที่ขัดกันและเรื่องที่ราบรื่น',
     intro:
       '합 (合) รวม 충 (沖) ปะทะ 형 (刑) ลงทัณฑ์ 파 (破) แตก 해 (害) ทำร้าย และ 원진 (怨嗔) ขุ่นเคือง แต่ละเสาแทนเรื่องหนึ่งในชีวิต เสาปีคือบรรพบุรุษและโลกภายนอก เสาเดือนคือพ่อแม่และการงาน เสาวันคือตัวคุณและคู่ชีวิต เสาชั่วโมงคือลูกและชีวิตช่วงบั้นปลาย',
-    bullet: (r, pillars) => `${r.ko} (${r.hanja}) ระหว่าง ${pillars} ของคุณ: ${relDetail(r)} หมายถึง${RELATION_TEXT[r.ko] ?? ''}`,
+    bullet: (r, pillars) => `${r.ko} (${r.hanja}) ระหว่าง ${pillars} ของคุณ: ${relDetail(r)} หมายถึง${RELATION_TEXT[r.ko]}`,
     hub: (hub, others) => `เรื่องที่ติดขัดบ่อยคือ${AREA_PLAIN[hub]} มักขัดกับเรื่อง${list(others.map((k) => AREA_PLAIN[k]))}`,
     some: (all) => `เรื่อง${list(all.map((k) => AREA_PLAIN[k]))} อาจขัดกันบ้าง`,
     effects: (effects) => `ในชีวิตจริงอาจเจอ${list(effects)} ค่อยๆ แก้ไป อย่าฝืน`,
@@ -697,7 +679,7 @@ export const TH: SajuWords = {
     title: 'ดวงรอบสิบปี',
     plainTitle: 'ชีวิตทีละสิบปี',
     p1: (o) =>
-      `대운 (大運 ดวงใหญ่) เปลี่ยนทุกสิบปี 대운 ของคุณเดิน${o.forward ? 'ไปข้างหน้า (순행)' : 'ถอยหลัง (역행)'} เพราะ${o.gender === 'male' ? 'ผู้ชาย' : 'ผู้หญิง'}ที่เกิดปี${o.yang ? 'หยาง' : 'หยิน'} (${o.yearStem}) จะเดิน${o.forward ? 'ไปข้างหน้า' : 'ถอยหลัง'} 대운수 (大運數 เลขเริ่ม) ของคุณคือ ${o.daeunsu} 대운 แรกเริ่มวันที่ ${o.start.day} ${MONTH[o.start.month - 1]} ${thaiYear(o.start.year)}`,
+      `대운 (大運 ดวงใหญ่) เปลี่ยนทุกสิบปี 대운 ของคุณเดิน${o.forward ? 'ไปข้างหน้า (순행)' : 'ถอยหลัง (역행)'} เพราะ${o.gender === 'male' ? 'ผู้ชาย' : 'ผู้หญิง'}ที่เกิดปี${o.yang ? 'หยาง' : 'หยิน'} (${o.yearStem}) จะเดิน${o.forward ? 'ไปข้างหน้า' : 'ถอยหลัง'} 대운수 (大運數 เลขเริ่ม) ของคุณคือ ${o.daeunsu} 대운 แรกเริ่มวันที่ ${o.start.day} ${MONTHS_TH[o.start.month - 1]} ${thaiYear(o.start.year)}`,
     ages: 'เรื่องอายุ: ตั้งแต่มิถุนายน 2566 เกาหลีเปลี่ยนมาใช้ 만 나이 (อายุสากล นับจากวันเกิด) ในทางกฎหมายและราชการ แต่ตำราเก่าและแอป 만세력 จำนวนมากยังระบุ 대운 ด้วย 세는나이 (อายุแบบเกาหลี เกิดมานับหนึ่ง และเพิ่มอีกหนึ่งทุกปีใหม่) ซึ่งมากกว่าหนึ่งหรือสองปี ด้านล่างบอกไว้ทั้งสองแบบ',
     current: (o) => `ตอนนี้คุณอยู่ใน 대운 ${o.gz} (${thaiYear(o.start)} ถึง ${thaiYear(o.end)}): ${VERDICT_KO[o.verdict]}`,
     bullet: (p, gender) =>
@@ -724,7 +706,7 @@ export const TH: SajuWords = {
       return `โดยรวม${VERDICT_PLAIN[v]} ${YEAR_TIP[v]}${good}${bad}`
     },
     plainSamjae: 'ความเชื่อเกาหลีถือว่าปีนี้เป็นหนึ่งในสามปีที่ต้องระวังของคุณ ระวังการลงทุนที่เสี่ยง สัญญา และการเดินทางเป็นพิเศษ แต่ไม่ต้องกลัว',
-    ending: (y, last) => `ปี ${thaiYear(y)} แบบเกาหลีหมดวันที่ ${last.day} ${MONTH[last.month - 1]} ${thaiYear(last.year)} ถ้าจะเริ่มเรื่องใหม่ ให้ดูดวงปี ${thaiYear(y + 1)}`,
+    ending: (y, last) => `ปี ${thaiYear(y)} แบบเกาหลีหมดวันที่ ${last.day} ${MONTHS_TH[last.month - 1]} ${thaiYear(last.year)} ถ้าจะเริ่มเรื่องใหม่ ให้ดูดวงปี ${thaiYear(y + 1)}`,
   },
   years: {
     title: 'อีกไม่กี่ปีข้างหน้า',

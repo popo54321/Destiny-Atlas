@@ -17,14 +17,14 @@ export const ROKUYO = ['大安', '赤口', '先勝', '友引', '先負', '仏滅
 export type Rokuyo = (typeof ROKUYO)[number]
 
 /** The single lucky and unlucky days, the most telling first: the day cells show the first three. */
-export const MARKS = ['天赦日', '不成就日', '一粒万倍日', '己巳の日', '甲子の日', '鬼宿日', '三隣亡', '寅の日', '巳の日'] as const
+const MARKS = ['天赦日', '不成就日', '一粒万倍日', '己巳の日', '甲子の日', '鬼宿日', '三隣亡', '寅の日', '巳の日'] as const
 export type Mark = (typeof MARKS)[number]
 
 /** Spells of several days: the direction god away in heaven, and the spells when the ground is left alone. */
 export type Spell = '天一天上' | '大犯土' | '小犯土' | '土用'
 
 /** The twelve day officers (十二直), from the day whose branch is the solar month's own. */
-export const CHOKU = ['建', '除', '満', '平', '定', '執', '破', '危', '成', '収', '開', '閉'] as const
+const CHOKU = ['建', '除', '満', '平', '定', '執', '破', '危', '成', '収', '開', '閉'] as const
 export type Choku = (typeof CHOKU)[number]
 
 export interface DayInfo {

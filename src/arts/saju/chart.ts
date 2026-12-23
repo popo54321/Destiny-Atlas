@@ -5,14 +5,13 @@
 // 원진) are in relations.ts, the 12신살, special 신살 and 삼재 in sinsal.ts, and 대운 and 세운 in
 // daeun.ts.
 import * as A from 'astronomy-engine'
-import type { ChartResult } from '../../chart/engine/chart.ts'
-import { lifeStage } from '../../chart/engine/chart.ts'
+import { lifeStage, type ChartResult } from '../../chart/engine/chart.ts'
 import { chartForArt, koreanTime } from '../../chart/engine/artTime.ts'
-import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
+import { STRUCTURE_OF, controllerOf, generatorOf, type Structure } from '../bazi/strength.ts'
 import { johuStems } from '../bazi/climate.ts'
 import { kongWang } from '../bazi/stars.ts'
-import type { PillarKey, SimplePillar } from '../bazi/pillars.ts'
-import { CONTROLS, ELEMENTS, GENERATES, STEM_INFO, tenGod, type Branch, type Element, type Stem } from '../../core/ganzhi/index.ts'
+import { simplePillars, type PillarKey, type SimplePillar } from '../bazi/pillars.ts'
+import { ELEMENTS, STEM_INFO, tenGod, type Branch, type Element, type Stem } from '../../core/ganzhi/index.ts'
 import { daeunOf } from './daeun.ts'
 import { JIJANGGAN, mainQi } from './korean.ts'
 import { relationsOf } from './relations.ts'
@@ -21,11 +20,11 @@ import type { SajuPillar, Saryeong, StrengthKo, Yongsin, SajuChart } from './cha
 
 export type { StrengthKo, SajuChart } from './chart.types.ts'
 
-export const PILLAR_KO: Record<PillarKey, { ko: string; hanja: string; en: string; palace: string }> = {
-  hour: { ko: '시주', hanja: '時柱', en: 'Hour', palace: 'children, ideas and later life' },
-  day: { ko: '일주', hanja: '日柱', en: 'Day', palace: 'yourself and your spouse (배우자궁)' },
-  month: { ko: '월주', hanja: '月柱', en: 'Month', palace: 'parents, siblings, work setting and your prime' },
-  year: { ko: '년주', hanja: '年柱', en: 'Year', palace: 'ancestors, childhood and the wider world' },
+export const PILLAR_KO: Record<PillarKey, { ko: string; hanja: string; en: string }> = {
+  hour: { ko: '시주', hanja: '時柱', en: 'Hour' },
+  day: { ko: '일주', hanja: '日柱', en: 'Day' },
+  month: { ko: '월주', hanja: '月柱', en: 'Month' },
+  year: { ko: '년주', hanja: '年柱', en: 'Year' },
 }
 
 // ---------- Building blocks ----------
@@ -42,8 +41,6 @@ const supports = (dm: Stem, s: Stem) => {
   const g = STRUCTURE_OF[tenGod(dm, s)]
   return g === 'Companion' || g === 'Resource'
 }
-const generatorOf = (e: Element): Element => ELEMENTS.find((x) => GENERATES[x] === e)!
-const controllerOf = (e: Element): Element => ELEMENTS.find((x) => CONTROLS[x] === e)!
 
 /** 월령 사령: which hidden stem of the month branch rules on the day of birth, counted from the month's 절. */
 function saryeongAt(utcMs: number, monthBranch: Branch): Saryeong | null {
@@ -124,7 +121,7 @@ function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
 export function sajuChart(bazi: ChartResult): SajuChart {
   // The birth hour the Korean way, with a birth from 23:00 to midnight on the same day (chart/engine/artTime.ts).
   const base = chartForArt(bazi, 'saju')
-  const simple: SimplePillar[] = base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
+  const simple: SimplePillar[] = simplePillars(base)
   const dm = base.dayMaster.stem
   const year = simple.find((p) => p.key === 'year')!
   const dayP = simple.find((p) => p.key === 'day')!

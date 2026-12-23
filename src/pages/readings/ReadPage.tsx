@@ -3,7 +3,7 @@
 // card of main results, with each art's full reading one tap away; then lucky colours,
 // life periods and the small arts (เลข ๗ ตัว, the Maya day), each folded up. With several cultures
 // a row of links jumps to each; "Using your elements" sits under the Chinese card (ROADMAP J47).
-import { useMemo, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
@@ -16,7 +16,7 @@ import { CULTURE_EXTRA, isWide, lensArts, lensCultures, lensFamily, useLens, who
 import { FAMILIES, familyArts, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { tr, getLang, pick, useLang } from '../../i18n/lang.ts'
+import { tr, pick, useLang } from '../../i18n/lang.ts'
 import { ElementGuideCard } from '../../planner/ElementGuide.tsx'
 import { luckyArts, personLuck } from '../../lucky/forPerson.ts'
 import { LuckList } from '../../lucky/LuckView.tsx'
@@ -36,6 +36,7 @@ import './readings.css'
 import { SmallArtsBeside } from '../small/SmallArts.tsx'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
+import { clearReadingAsk, peekReadingAsk } from './handoff.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const MORE_ID = 'read-more-about'
@@ -51,6 +52,14 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const result = usePersonChart()
   const { person, index } = result
   const [choice, choose, clearFocus] = useGroupChoice()
+  // What another page asked for, for this visit.
+  const [asked] = useState(peekReadingAsk)
+  const [askedArt, setAskedArt] = useState(asked?.art ?? null)
+  const focus = choice.focus ?? askedArt
+  const onFocused = () => {
+    clearFocus()
+    setAskedArt(null)
+  }
   const [lang] = useLang()
   const w = pick(W, lang)
   const name = person.form.name.trim() || undefined
@@ -79,6 +88,11 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
     setCulture(c)
     if (wide && family) choose(c === 'all' ? family.groups[0] : c)
   }
+  // With everything chosen the page opens on the culture asked for; a choice of a few shows them all, so it goes to that one.
+  useEffect(() => {
+    if (peekReadingAsk() && !wide && asked && !asked.art) goTo(groupHeadId(asked.culture))
+    clearReadingAsk()
+  }, [asked, wide])
   const cultureName = (g: GroupId) => groupText(groupInfo(g), lang).name
   const showing = family ? (shownCulture === 'all' ? tr(family.name, lang) : cultureName(shownCulture)) : w.everything
   const hasChoice = wide || (family !== null && family.groups.length > 1)
@@ -101,7 +115,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
   const who = (
     <>
-      <b>{personLabel(person, index, getLang())}</b> · {shortDate(person.form.date, lang)}
+      <b>{personLabel(person, index, lang)}</b> · {shortDate(person.form.date, lang)}
       {person.form.timeUnknown ? '' : ` ${person.form.time}`}{' '}
       <button className="link" onClick={onEdit}>
         {w.editDetails}
@@ -219,9 +233,9 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         </>
       )}
       {result.chart && !bySubject && wide && family && choice.group && (
-        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} arts={lens.arts} chart={result.chart} name={name} personId={person.id} focus={choice.focus} onFocused={clearFocus} elements={elements} />
+        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} arts={lens.arts} chart={result.chart} name={name} personId={person.id} focus={focus} onFocused={onFocused} elements={elements} />
       )}
-      {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} elements={elements} />}
+      {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} focus={focus} onFocused={onFocused} elements={elements} />}
 
       {result.chart && !bySubject && (
         <section className="read-more" aria-label={w.moreAboutYou}>
@@ -269,22 +283,33 @@ function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) 
   )
 }
 
+/** What every reading below is given, whichever cultures show. */
+interface ReadingProps {
+  chart: ChartResult
+  name?: string
+  personId: string
+  /** An art to open and scroll to once. */
+  focus: ArtId | null
+  onFocused: () => void
+  elements: ReactNode
+}
+
 /** The readings for a chosen family, culture or single art. */
-function LensReadings({ lens, arts, culture, chart, name, personId, elements }: { elements: ReactNode; lens: Lens; arts: ArtId[]; culture: GroupId | 'all'; chart: ChartResult; name?: string; personId: string }) {
+function LensReadings({ lens, arts, culture, ...rest }: ReadingProps & { lens: Lens; arts: ArtId[]; culture: GroupId | 'all' }) {
   const fam = wholeFamily(lens)
   if (fam) {
     const f = familyInfo(fam)
-    return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} chart={chart} name={name} personId={personId} elements={elements} />
+    return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} {...rest} />
   }
   // One culture, or each culture of a mix such as Thai and Western.
-  return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} chart={chart} name={name} personId={personId} elements={elements} />)
+  return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} {...rest} />)
 }
 
-function CultureReadings({ lens, one, arts, chart, name, personId, elements }: { elements: ReactNode; lens: Lens; one: GroupId; arts: ArtId[]; chart: ChartResult; name?: string; personId: string }) {
+function CultureReadings({ lens, one, arts, ...rest }: ReadingProps & { lens: Lens; one: GroupId; arts: ArtId[] }) {
   const own = arts.filter((a) => groupOfArt(a) === one)
   // An art read in this culture's way too, though it sits with another (numerology under Thai). A mix
   // that holds that art itself shows it once, under its own culture.
   const inChoice = lensArts(lens)
   const extra = lens.startsWith('art:') ? [] : (CULTURE_EXTRA[one] ?? []).filter((a) => !inChoice.includes(a))
-  return <GroupPage group={groupInfo(one)} only={own} extra={extra} chart={chart} name={name} personId={personId} elements={elements} />
+  return <GroupPage group={groupInfo(one)} only={own} extra={extra} {...rest} />
 }

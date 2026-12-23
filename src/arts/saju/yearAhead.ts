@@ -15,8 +15,7 @@ import { sajuChart } from './chart.ts'
 import type { SajuChart } from './chart.types.ts'
 import { pillarMeets, seun } from './daeun.ts'
 import type { SajuFlowFacts } from './yearAheadWords.ts'
-
-const TONE = { favourable: 'good', mixed: 'mixed', challenging: 'hard' } as const
+import { VERDICT_TONE } from '../../lifeperiods/scale.ts'
 
 /** The person's Saju chart, worked out once for the twelve months, and for the lucky colours. */
 const charts = new WeakMap<ChartResult, SajuChart>()
@@ -55,7 +54,7 @@ export function yearMonth(p: GdPerson, { year, month }: { year: number; month: n
   const f = factsOf(c, m)
   return {
     art: 'saju',
-    tone: TONE[m.verdict],
+    tone: VERDICT_TONE[m.verdict],
     title: w.saju.monthTitle(f),
     text: w.saju.monthText(f),
     term: w.saju.monthTerm(f, monthStart(year, month)),
@@ -74,7 +73,7 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
     const t = msOf(d)
     if (t < from || t >= to) continue
     const f = factsOf(c, s)
-    out.push({ art: 'saju', date: d, tone: TONE[s.verdict], title: w.saju.yearTitle(s.verdict), text: w.saju.yearText(f), term: w.saju.yearTerm(f) })
+    out.push({ art: 'saju', date: d, tone: VERDICT_TONE[s.verdict], title: w.saju.yearTitle(s.verdict), text: w.saju.yearText(f), term: w.saju.yearTerm(f) })
     if (s.samjae) out.push({ art: 'saju', date: d, tone: 'hard', title: w.saju.title(s.samjae), text: w.saju.text, term: w.saju.term(s.stem, s.branch, s.samjae) })
   }
   return out

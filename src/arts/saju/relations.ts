@@ -4,8 +4,9 @@
 import { WONJIN, chartPairs, findFrames, fullPunishments, pairKey, type Branch, type PairKind } from '../../core/ganzhi/index.ts'
 import type { PillarKey, SimplePillar } from '../bazi/pillars.ts'
 
+export type RelationKo = '천간합' | '천간충' | '육합' | '충' | '형' | '자형' | '파' | '해' | '원진' | '삼합' | '반합' | '방합' | '삼형'
 export interface SajuRelation {
-  ko: string
+  ko: RelationKo
   hanja: string
   pillars: PillarKey[]
   detail: string
@@ -25,7 +26,7 @@ export interface FlowLink {
 
 /** Saju's own order: punishments before break and harm, then 원진. */
 const SAJU_PAIRS: readonly PairKind[] = ['stem-combine', 'stem-clash', 'six-combine', 'clash', 'punishment', 'self-punishment', 'destruction', 'harm', 'wonjin']
-const SAJU_PAIR: Partial<Record<PairKind, { ko: string; hanja: string; word: string; tone: SajuRelation['tone'] }>> = {
+const SAJU_PAIR: Partial<Record<PairKind, { ko: RelationKo; hanja: string; word: string; tone: SajuRelation['tone'] }>> = {
   'stem-combine': { ko: '천간합', hanja: '天干合', word: 'combine', tone: 'harmony' },
   'stem-clash': { ko: '천간충', hanja: '天干沖', word: 'clash', tone: 'tension' },
   'six-combine': { ko: '육합', hanja: '六合', word: 'combine', tone: 'harmony' },
@@ -62,7 +63,7 @@ export function relationsOf(pillars: SimplePillar[]): SajuRelation[] {
       const chars = f.present.join('')
       out.push({ ko: '반합', hanja: '半合', pillars: f.at.flat(), detail: `${chars} half ${f.element} frame`, tone: 'harmony', chars, toward: f.element })
     } else {
-      const [ko, hanja] = f.kind === 'three-harmony' ? ['삼합', '三合'] : ['방합', '方合']
+      const [ko, hanja] = f.kind === 'three-harmony' ? (['삼합', '三合'] as const) : (['방합', '方合'] as const)
       out.push({ ko, hanja, pillars: [...new Set(f.at.flat())], detail: `${f.trio.join('')} complete ${f.element} frame`, tone: 'harmony', chars: f.trio.join(''), toward: f.element })
     }
   }

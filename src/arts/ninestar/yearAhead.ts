@@ -10,10 +10,10 @@ import { lowerTone, periodEnd, starHits, type Hit } from './hits.ts'
 import { boardsAt, monthPeriod, yearPeriod, type Palace } from './ninestar.ts'
 import { PALACE_THEME } from './texts.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
+import { VERDICT_TONE } from '../../lifeperiods/scale.ts'
 
-const PALACE_TONE = { favourable: 'good', mixed: 'mixed', challenging: 'hard' } as const
 /** The square's tone, a step lower when something lands on the person's own star (hits.ts). */
-const toneOf = (mine: Palace, hits: Hit[]) => PALACE_TONE[lowerTone(PALACE_THEME[mine].tone, hits)]
+const toneOf = (mine: Palace, hits: Hit[]) => VERDICT_TONE[lowerTone(PALACE_THEME[mine].tone, hits)]
 
 /**
  * The topics each square speaks to, read from its theme (texts.ts PALACE_THEME): the centre bars big
@@ -21,7 +21,7 @@ const toneOf = (mine: Palace, hits: Hit[]) => PALACE_TONE[lowerTone(PALACE_THEME
  * home, south recognition, north rest (study and quiet romance, low energy), south-west steady work,
  * health and family, east new starts, south-east deals, travel and marriage.
  */
-export const PALACE_TOPICS: Record<Palace, Partial<Record<DayTopic, number>>> = {
+const PALACE_TOPICS: Record<Palace, Partial<Record<DayTopic, number>>> = {
   C: { work: -1, money: -1, travel: -1 },
   NW: { work: 2, health: -1 },
   W: { money: 2, love: 2 },

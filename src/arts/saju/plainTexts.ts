@@ -141,6 +141,5 @@ export const CHAPTER_TIP: Record<Verdict, string> = {
   challenging: 'Go steadily, look after yourself and keep big risks small.',
 }
 
-export const lowerFirst = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
 /** Drops a bracketed note, such as a Korean colour name. */
 export const unbracket = (x: string) => x.replace(/\s*\([^)]*\)/g, '')

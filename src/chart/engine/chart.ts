@@ -16,6 +16,7 @@ import {
 } from '../../core/ganzhi/index.ts'
 import {
   localToUtc,
+  meanSolarOffsetMinutes,
   trueSolarOffsetMinutes,
   utcToFixedOffset,
   zoneOffsetMinutes,
@@ -136,7 +137,7 @@ export const inKorea = (timeZone: string): boolean => /^(asia\/(seoul|pyongyang)
 export function koreanOffsetMinutes(input: Pick<ChartInput, 'timeZone' | 'longitude'>, utcMillis: number): number {
   const standard = zoneOffsetMinutes(input.timeZone, utcMillis) - summerMinutes(input.timeZone, utcMillis)
   if (inKorea(input.timeZone)) return Math.min(standard, 510)
-  return input.longitude === undefined ? standard : Math.round(input.longitude * 4)
+  return input.longitude === undefined ? standard : Math.round(meanSolarOffsetMinutes(input.longitude, standard))
 }
 
 export function computeChart(given: ChartInput): ChartResult {
@@ -155,7 +156,7 @@ export function computeChart(given: ChartInput): ChartResult {
   const summer = summerMinutes(input.timeZone, utc)
   let pillarOffset = zoneOffset - summer
   if (timeKnown && input.koreanHour) pillarOffset = koreanOffsetMinutes(input, utc)
-  else if (input.useTrueSolarTime) pillarOffset = trueSolarOffsetMinutes(input.longitude!, utc)
+  else if (input.useTrueSolarTime) pillarOffset = trueSolarOffsetMinutes(input.longitude!, utc, zoneOffset)
   if (timeKnown && given.useTrueSolarTime && input.longitude === undefined) notes.push('True solar time needs a longitude; clock time used instead.')
   if (timeKnown && summer) notes.push('The clocks were ahead for summer time at this birth. That is taken off before the day and hour are counted.')
   const used = utcToFixedOffset(utc, pillarOffset)

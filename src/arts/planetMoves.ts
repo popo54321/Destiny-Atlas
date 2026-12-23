@@ -7,7 +7,7 @@ import { MOVERS, movesBetween, thaiClock, type Move, type Mover } from './thai/m
 import { SIGN_EN, thaiChart, type ThaiChart } from './thai/thai.ts'
 import { siderealLon } from './vedic/vedic.ts'
 
-export { MOVERS, MOVE_AFTER, MOVE_LEAD, houseFrom, isStrong, movesBetween, movesNear, signNow, thaiClock, yearRole } from './thai/moves.ts'
+export { MOVERS, MOVE_AFTER, MOVE_LEAD, houseFrom, isStrong, movesBetween, movesNear, signNow, yearRole } from './thai/moves.ts'
 export type { Move, Mover } from './thai/moves.ts'
 export { MOVE_TEXT, type MoveMark } from './thai/movesText.ts'
 export { HOUSE_PART } from './thai/dailyTexts.ts'

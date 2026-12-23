@@ -1,6 +1,6 @@
 // The words of the trip and moving planner. The Thai is in words.th.ts.
 import { andList } from '../../../core/text/index.ts'
-import { MONTHS_EN, shortDate } from '../../../i18n/dates.ts'
+import { shortDate, SHORT_MONTHS_EN } from '../../../i18n/dates.ts'
 import type { Lang } from '../../../i18n/lang.ts'
 import { PALACE_EN } from '../../../core/luoshu/index.ts'
 import type { YMD } from '../../../core/time/index.ts'
@@ -10,10 +10,10 @@ import { TH } from './words.th.ts'
 
 const date = (d: YMD) => shortDate(d, 'en')
 /** Days that follow a dated window: "5, 11 and 12 Feb", with no year. */
-const dates = (ds: YMD[]) => byMonth(ds).map(({ month, days }) => `${andList(days.map(String))} ${MONTHS_EN[month - 1].slice(0, 3)}`).join('; ')
+const dates = (ds: YMD[]) => byMonth(ds).map(({ month, days }) => `${andList(days.map(String))} ${SHORT_MONTHS_EN[month - 1]}`).join('; ')
 const why = (xs: string[]) => (xs.length ? ` (${xs.join(', ')})` : '')
 
-export const EN: TripWords = {
+const EN: TripWords = {
   title: 'Lucky trips and moving house',
   term: '祐気取り · 引っ越し',
   jump: 'Plan a lucky trip or a move',

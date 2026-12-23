@@ -53,7 +53,7 @@
 .avatar-button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 2px solid var(--accent); border-radius: 50%; background: var(--moo-pink); color: var(--heading); font-family: var(--display); font-size: 1.1rem; font-weight: 600; line-height: 1; overflow: hidden; }
 .avatar-button .moo-face { width: 2.1rem; height: auto; }
 .moo-sheet-backdrop { position: fixed; inset: 0; z-index: 40; background: rgb(60 20 40 / 0.25); }
-.moo-sheet { position: fixed; z-index: 41; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(28rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; margin: 0; }
+.moo-sheet { outline: none; position: fixed; z-index: 41; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(28rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; margin: 0; }
 .avatar-people { display: grid; gap: 0.4rem; margin: 0.6rem 0 1rem; }
 .avatar-people .person-chip { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; padding: 0.35rem 0.8rem; text-align: left; }
 .avatar-mini { display: grid; place-items: center; flex: 0 0 auto; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--moo-pink); color: var(--heading); font-family: var(--display); font-weight: 600; }

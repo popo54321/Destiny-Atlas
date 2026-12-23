@@ -25,7 +25,6 @@
 .agree-sides li.yes::marker { color: var(--wood); }
 .agree-sides li.no::marker { color: var(--fire); }
 .agree-nearest { font-weight: 600; }
-.agree-follow { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
 .agree-rows { margin: 0.8rem 0; }
 .agree-rows h4 { margin: 0.2rem 0; }

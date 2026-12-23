@@ -68,7 +68,7 @@ export default function ExportPage() {
   const mainNames = useNameEntry(mainP.id)
   const secondNames = useNameEntry(secondP?.id)
   // The first person comes from the header; the second is worked out the same way.
-  const whoB = useMemo(() => (secondP ? personFor(s, secondP) : null), [s, secondP])
+  const whoB = useMemo(() => (secondP ? personFor(s, secondP, lang) : null), [s, secondP, lang])
   const main = useMemo(() => exportPerson(who, mainNames), [who, mainNames])
   const second = useMemo(() => exportPerson(whoB, secondNames), [whoB, secondNames])
 
@@ -197,11 +197,11 @@ export default function ExportPage() {
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              ถ้าอยากถามเรื่องดวงจีนอย่างเดียว ไปที่ดวงจีนใน<a href="#read">หน้าดวงของฉัน</a> แล้วกด “<b>คัดลอกดวงนี้ไปให้ Claude</b>”
+              ถ้าอยากถามเรื่องดวงจีนอย่างเดียว ไปที่ดวงจีนใน<a href="#read">หน้าดวงของฉัน</a> แล้วกด “<b>คัดลอกดวงนี้ไปถาม AI</b>”
             </>
           ) : (
             <>
-              Only want the Chinese birth chart (Bazi)? Open Bazi under <a href="#read">Me</a> and tap <b>Copy for Claude</b>.
+              Only want the Chinese birth chart (Bazi)? Open Bazi under <a href="#read">Me</a> and tap <b>Copy for AI</b>.
             </>
           )}
         </p>

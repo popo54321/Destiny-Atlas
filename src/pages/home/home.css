@@ -23,7 +23,7 @@
 .moo-grade.avoid { background: #fbe0da; color: #8a2219; }
 /* The day's own verdict stands out when it is a warning; the arts' answers under it stay soft. */
 .yd-head .moo-grade.avoid { background: var(--fire); color: #fff; }
-.moo-hero-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+.moo-hero-actions { margin-top: 0.4rem; }
 .moo-hero-actions .btn { font-size: 1.02rem; }
 @media (max-width: 560px) {
   .moo-hero { padding: 0.9rem 1rem 1.1rem; }

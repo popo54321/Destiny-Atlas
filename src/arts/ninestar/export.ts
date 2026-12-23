@@ -1,14 +1,12 @@
 // Nine Star Ki's section of the calendar export, with the Japanese almanac.
 import { byMonths, cached, type ExportPerson } from '../../export/calendar/context.ts'
-import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
+import { dayLabel } from '../../export/calendar/range.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
 import { dashList as list } from '../../core/text/index.ts'
 import { isoOf } from '../../core/time/index.ts'
 import { boardsOn, dayDirections, monthPeriod, nineStarChart, nineStarMonth, PALACE_EN, relation, yearPeriod, type DayInfo, type DirectionInfo, type NineStarChart, type Period } from './ninestar.ts'
 import { nineStarReading, nineStarText, starName } from './reading.ts'
 import { CHOKU_TEXT, MARK_TEXT, PALACE_THEME, ROKUYO_TEXT, SPELL_TEXT } from './texts.ts'
-
-const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 
 const ns = (p: ExportPerson): NineStarChart => cached(p.chart, 'ninestar', () => nineStarChart(p.chart))
 const dirLine = (dirs: DirectionInfo[]) => {
@@ -49,7 +47,7 @@ export const nineStarExport: ArtExport = {
     return ctx.days.map((d) => {
       const x = all.get(d.iso)!
       return [
-        wd(d),
+        dayLabel(d),
         x.ganzhi,
         `${x.lunar.leap ? 'leap ' : ''}${x.lunar.month}/${x.lunar.day}`,
         `${x.rokuyo} ${ROKUYO_TEXT[x.rokuyo].en}`,

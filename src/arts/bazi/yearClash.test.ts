@@ -11,7 +11,7 @@ import { clashByBirthYear } from '../../sections/birth/chong.ts'
 import { homeDay, marriageMansion } from './dayTaboos.ts'
 import { chineseDay } from './goodDays.ts'
 import { brideMonths } from './brideMonths.ts'
-import { clashYears, pillarOfYear, yearClash } from './yearClash.ts'
+import { clashYears, yearClash } from './yearClash.ts'
 
 const p = (gz: string) => splitGanZhi(gz) as { stem: Stem; branch: Branch }
 const born = (y: number, m: number, d: number) => gdPerson(computeChart({ date: { year: y, month: m, day: d }, time: { hour: 9, minute: 0 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'female', useTrueSolarTime: true, ziHourRule: 'next-day' }), 'x')
@@ -27,7 +27,6 @@ describe('a day against the birth year', () => {
     expect(yearClash(p('甲子'), p('甲子'))).toBeNull()
   })
   it('names the birth years the calendar prints', () => {
-    expect(pillarOfYear(2027)).toEqual({ stem: '丁', branch: '未' })
     const c = clashYears(p('庚午'), 2027)
     expect(c.animal).toBe('子')
     expect(c.years).toEqual([1948, 1960, 1972, 1984, 1996, 2008, 2020])

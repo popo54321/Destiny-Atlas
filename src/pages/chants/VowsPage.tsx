@@ -77,7 +77,7 @@ function VowEditor({ id, start, title, onSave, onClose }: { id: string; start: V
           {w.needOne}
         </p>
       )}
-      <div className="vow-actions">
+      <div className="btn-row short">
         <button type="submit" className="btn">
           {w.save}
         </button>
@@ -113,7 +113,7 @@ function VowCard({ v, today, onEdit, go }: { v: Vow; today: string; onEdit: () =
         {line(w.promised, v.promised)}
       </dl>
       {v.made && <p className="small muted">{w.madeOn(w.date(v.made))}</p>}
-      <div className="vow-actions">
+      <div className="btn-row">
         <button type="button" className={`btn${v.done ? ' secondary' : ''}`} onClick={() => setVowDone(v.id, v.done ? null : today)}>
           {v.done ? w.notDone : w.markDone}
         </button>
@@ -208,7 +208,7 @@ export default function VowsPage({ go }: TabProps) {
       </Fold>
       <Fold title={w.lateTitle}>
         <Lines items={w.late} />
-        <p className="vow-actions">
+        <p className="btn-row">
           <button type="button" className="btn secondary" onClick={() => openChant(go, 'undo-vow')}>
             {w.undo}
           </button>
@@ -220,7 +220,7 @@ export default function VowsPage({ go }: TabProps) {
       <Fold title={w.elsewhereTitle} className="world-fold">
         <Elsewhere go={go} />
       </Fold>
-      <p className="vow-actions">
+      <p className="btn-row">
         <button type="button" className="btn secondary" onClick={() => go('chants')}>
           {w.toChants}
         </button>

@@ -1,23 +1,22 @@
 // Compatibility in Bazi (合婚): the day masters, the Ten Gods each is to the other, the elements
 // each brings and the day and year branches. The branch relations Bazi and Korean Saju share are in
 // src/match/branches.ts.
-import { STEM_CLASH, STEM_COMBINE, pairKey, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { STEM_CLASH, STEM_COMBINE, pairKey, tenGod, type Element, type TenGod } from '../../core/ganzhi/index.ts'
 import { charmed, coupleNow } from './couple.ts'
 import { COUPLE_WORDS } from './coupleWords.ts'
 import { weightedPoints } from './strength.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { baziMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
-import type { BranchKind } from '../../match/kinds.ts'
+import type { BranchKind, Purpose, Topic } from '../../match/kinds.ts'
 import type { MatchWords } from '../../match/words.types.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import type { MatchPlainWords } from '../../match/plainView.types.ts'
 import { animalOf, branchRelation, BRANCH_TOPIC } from '../../match/branches.ts'
 import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, type MatchPoint, bondOf, byPurpose } from '../../match/types.ts'
-import type { Purpose, Topic } from '../../match/kinds.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
 
-const dayStem = (p: MatchPerson) => p.pillars.find((x) => x.key === 'day')!.stem as Stem
+const dayStem = (p: MatchPerson) => p.pillars.find((x) => x.key === 'day')!.stem
 
 /** Points for a branch pair, scaled by how much that pillar matters for this purpose. */
 function branchPoint(kind: BranchKind, text: string, scale: number, plain: string, term: string): MatchPoint | null {

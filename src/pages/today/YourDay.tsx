@@ -98,8 +98,12 @@ function HolyToday({ iso, when, lens }: { iso: string; when: When; lens: DayAsk[
 const EVENING = 18
 
 /** Today, tomorrow or the week (ROADMAP J75). */
-export default function YourDay() {
-  const [view, setView] = useState<DayView>('today')
+export default function YourDay({ onView }: { /** Which of the three is open, for the heading over the card. */ onView?: (view: DayView) => void }) {
+  const [view, setDay] = useState<DayView>('today')
+  const setView = (v: DayView) => {
+    setDay(v)
+    onView?.(v)
+  }
   const who = usePerson()
   const [lang] = useLang()
   const lens = useLens()

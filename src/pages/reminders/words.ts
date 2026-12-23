@@ -17,7 +17,7 @@ const EN: RemindersWords = {
     festival: { label: 'Festivals', note: 'Three days before and on the day, and the day before for a god’s day. Only for the traditions you chose under “What to see” (the 👁️ button at the top).' },
     birthYear: { label: 'Your birthday year', note: 'Once a year, a week before your birthday, when the reading for your new year starts. It works with Thai astrology, or with Western astrology if your birth time and place are filled in.' },
     holyDay: { label: 'Thai Buddhist holy days', note: 'About four times a month (วันพระ).' },
-    goodDay: { label: 'A good day coming up', note: 'Pick what you are planning, such as a haircut, and it tells you the day before a good day for it. If you haven’t turned on “Combine the arts into one answer”, it goes by the one art you picked on the “Find a good day for…” page.' },
+    goodDay: { label: 'A good day coming up', note: 'Pick what you are planning, such as a haircut, and it tells you the day before a good day for it. If you haven’t turned on “Combine the arts into one answer”, it goes by the one art you picked on the “Good days” page.' },
     colour: { label: 'The day’s colour', note: 'Every day: what to wear and which colour to skip.' },
   },
   followed: (names) => `Also the festivals of the peoples you follow: ${names}`,

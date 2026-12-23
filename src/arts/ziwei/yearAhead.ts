@@ -9,15 +9,15 @@ import type { Tone } from '../../core/tone/index.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
-import type { ZiweiChart } from './chart.ts'
+import type { ZiweiChart, PalaceName } from './chart.ts'
 import { flowMonth, judgeMonth, periodFor } from './flow.ts'
-import type { PalaceName } from './chart.ts'
 import { judgeYear } from './layers.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
+import { DAY_TOPICS } from '../../core/agree/index.ts'
 
 /** The topic of each palace; 命宮 (the self) stands for every topic. */
-const PALACE_TOPIC: Record<PalaceName, DayTopic[]> = {
-  命宮: ['work', 'money', 'love', 'health', 'travel', 'study', 'home'],
+const PALACE_TOPIC: Record<PalaceName, readonly DayTopic[]> = {
+  命宮: DAY_TOPICS,
   兄弟: ['home'],
   夫妻: ['love'],
   子女: ['home'],
@@ -32,10 +32,10 @@ const PALACE_TOPIC: Record<PalaceName, DayTopic[]> = {
 }
 
 /** The month's topics: its tone (good +1, hard −1) in every topic, doubled in the month palace's topics. */
-export function ziweiMonthTopics(tone: Tone, palace: PalaceName): Partial<Record<DayTopic, number>> {
+function ziweiMonthTopics(tone: Tone, palace: PalaceName): Partial<Record<DayTopic, number>> {
   const s = tone === 'good' ? 1 : tone === 'hard' ? -1 : 0
   const own = PALACE_TOPIC[palace]
-  return Object.fromEntries((['work', 'money', 'love', 'health', 'travel', 'study', 'home'] as const).map((t) => [t, s * (own.includes(t) ? 2 : 1)]))
+  return Object.fromEntries(DAY_TOPICS.map((t) => [t, s * (own.includes(t) ? 2 : 1)]))
 }
 
 function ziweiMonth(c: ZiweiChart, y: number, m: number, w: YaWords): ArtMonth {

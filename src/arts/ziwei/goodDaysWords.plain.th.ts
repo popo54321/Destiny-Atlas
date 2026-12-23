@@ -1,8 +1,7 @@
 // ภาษาไทยแบบเข้าใจง่ายสำหรับจื่อเวยในหน้าหาฤกษ์ (ROADMAP 8e). Same shape as ZIWEI_GD_TH: each
 // reason leads with everyday Thai, and the art's own term follows after the TERM mark
 // (src/calendar/gooddays/term.ts). Entries left as ZIWEI_GD_TH were plain already.
-import type { Branch } from '../../core/ganzhi/index.ts'
-import { ANIMAL } from '../../calendar/gooddays/hours.th.ts'
+import { ANIMAL, ziPart } from '../../calendar/gooddays/hours.th.ts'
 import { addTerm, pt, termOf, textOf, withTerm } from '../../calendar/gooddays/term.ts'
 import { thaiList as list } from '../../i18n/thai.ts'
 import type { PalaceName } from './chart.ts'
@@ -10,7 +9,6 @@ import type { ZiweiGdWords } from './goodDaysWords.ts'
 import { ZIWEI_GD_TH } from './goodDaysWords.th.ts'
 import type { Hua } from './stars.ts'
 
-const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? ` ${late}` : branch === '子' ? ' ช่วงต้น' : '')
 /** ตำหนักจื่อเวยในชื่อเรื่องที่ดูแล */
 export const PALACE_PLAIN_TH: Record<PalaceName, string> = {
   命宮: 'ตัวคุณเอง', 兄弟: 'พี่น้องและเพื่อนร่วมงาน', 夫妻: 'ความรักและชีวิตคู่', 子女: 'ลูก', 財帛: 'เงิน', 疾厄: 'สุขภาพ',

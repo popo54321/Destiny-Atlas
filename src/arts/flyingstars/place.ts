@@ -70,9 +70,9 @@ export function restingLuck(c: NatalChart, now: Star, nearYear: number): Resting
 // ---------- What stands outside (形勢) ----------
 
 /** What the home's own chart makes of a side: in line with it, the other way round, or no wish either way. */
-export type OutsideView = 'moneyOpen' | 'moneyHigh' | 'peopleHigh' | 'peopleOpen' | 'none'
+type OutsideView = 'moneyOpen' | 'moneyHigh' | 'peopleHigh' | 'peopleOpen' | 'none'
 /** What the 20 years make of north and south, for any building (零神 and 正神). */
-export type AreaView = 'waterGood' | 'waterLess' | 'highGood' | null
+type AreaView = 'waterGood' | 'waterLess' | 'highGood' | null
 
 export interface OutsideFacts {
   at: Palace

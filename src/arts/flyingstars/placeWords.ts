@@ -5,6 +5,7 @@ import { thaiYear } from '../../i18n/thai.ts'
 import type { Palace } from './flyingstars.ts'
 import type { OutsideKind } from './home.types.ts'
 import type { OutsideFacts, RestingLuck } from './place.ts'
+import { cap } from '../../core/text/index.ts'
 
 export interface PlaceWords {
   // The home form
@@ -53,7 +54,6 @@ export interface PlaceWords {
 }
 
 const P: Record<Palace, string> = { C: 'middle', N: 'north', S: 'south', E: 'east', W: 'west', NE: 'north-east', SE: 'south-east', NW: 'north-west', SW: 'south-west' }
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
 const OUT: Record<OutsideKind, string> = { open: 'Open view', water: 'Water or a wide road', high: 'Tall building or hill' }
 
 const EN: PlaceWords = {

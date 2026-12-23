@@ -9,7 +9,7 @@ import type { YMD } from '../../core/time/index.ts'
 /** The stations in order. There is no 牛: that belongs to the count of 28 in the Japanese almanac. */
 export const STATIONS = '角亢氐房心尾箕斗女虚危室壁奎婁胃昴畢觜参井鬼柳星張翼軫'
 const N = 27
-export const mod27 = (n: number) => ((n % N) + N) % N
+const mod27 = (n: number) => ((n % N) + N) % N
 /** A station's place in the list, 0 to 26. */
 export const stationIndex = (kanji: string) => STATIONS.indexOf(kanji)
 

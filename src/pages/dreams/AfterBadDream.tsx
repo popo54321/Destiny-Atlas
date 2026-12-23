@@ -46,7 +46,7 @@ export function AfterBadDream({ back, onBack, onDiary }: { back?: string; onBack
   const { customs: world } = useWorld(DREAMS_WORLD)
   const customs = [...BOOK_ORDER.flatMap((b) => BAD_DREAM_CUSTOMS.filter((c) => c.tradition === b)), ...world]
   return (
-    <ShelfDetail title={`🌤️ ${w.title}`} back={back} onBack={onBack}>
+    <ShelfDetail stacked title={`🌤️ ${w.title}`} back={back} onBack={onBack}>
       <Part title={w.firstTitle}>
         <p>{w.first}</p>
         <Lines items={w.steps} />

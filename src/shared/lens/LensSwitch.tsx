@@ -11,6 +11,7 @@ import { EVERYTHING, lensCultures, setCombine, setLens, useLens, THAI_CHINESE } 
 import { LensPanel } from './LensPanel.tsx'
 import { LENS_WORDS } from './words.ts'
 import './lens.css'
+import { Native } from '../Native.tsx'
 
 // Whether the panel is open. The first-launch question opens the header's panel too: the page under it
 // starts afresh at the first tick, so a panel of its own would close there.
@@ -66,7 +67,7 @@ export function LensWelcome() {
       <div className="lens-chips">
         {FIRST_ASKED.map((c) => (
           <button key={c} type="button" className="person-chip" style={groupThemeStyle(c)} onClick={() => setLens(`culture:${c}`)}>
-            {cultureName(c, lang)} {groupInfo(c).native !== cultureName(c, 'en') && <span className="small">{groupInfo(c).native}</span>}
+            {cultureName(c, lang)} <Native of={groupInfo(c).native} name={cultureName(c, lang)} />
           </button>
         ))}
         <button type="button" className="person-chip" onClick={() => setLens(THAI_CHINESE)}>

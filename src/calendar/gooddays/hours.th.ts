@@ -13,3 +13,6 @@ export const GOD_TH: Record<string, string> = {
 /** "ยาม 甲子 (ชวด)", with the 子 hour's two halves named. */
 export const hourName = (gz: string, branch: Branch, part: -1 | 0 | 1, late: string) =>
   `ยาม ${gz} (${ANIMAL_TH[branch]})${part === 1 ? ` ${late}` : branch === '子' ? ' ยาม 子 ช่วงต้น' : ''}`
+
+/** ยาม 子 สองช่วงเป็นคำ; ยามอื่นไม่มี */
+export const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? ` ${late}` : branch === '子' ? ' ช่วงต้น' : '')

@@ -4,7 +4,7 @@ import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import { nameDay } from '../../calendar/gooddays/named.ts'
 import type { PairDay, Stretch } from '../../calendar/gooddays/pair.ts'
 import { splitTerm } from '../../calendar/gooddays/term.ts'
-import { type ArtDay, type Grade, type Place } from '../../calendar/gooddays/types.ts'
+import { type ArtDay, type Grade, type Place, type YMD } from '../../calendar/gooddays/types.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { artName, gradeWord } from './choices.ts'
 import { hhmmWrap } from './ics.ts'
@@ -48,6 +48,18 @@ export function notesTh(d: DayResult, c: About, slot?: Stretch): string {
     ...(d.arts.length > 1 ? [`${d.agree} จาก ${d.arts.length} ศาสตร์บอกว่าดี${d.against ? ` และ ${d.against} ศาสตร์บอกว่าต้องระวัง` : ''}`] : []),
     ...(slot ? [`${stretch(slot)} เป็นช่วงดีที่ยาวที่สุดของวัน ${placeTh(c.place)}`] : []),
     ...d.arts.flatMap(artLines),
+    '',
+    BELIEF,
+  ].join('\n')
+}
+
+/** One good stretch of today, with every art's word on the day. */
+export function todayNotesTh(date: YMD, s: Stretch & { label?: string }, arts: ArtDay[], c: About): string {
+  return [
+    longDate(date, 'th'),
+    `Holy Moo เลือกช่วงเวลานี้${c.name ? `ให้ ${c.name} ` : ''}สำหรับ${purposeTh(c.purpose)}`,
+    `${stretch(s)} ${s.label || 'เป็นช่วงเวลาดี'} ${placeTh(c.place)}`,
+    ...arts.flatMap(artLines),
     '',
     BELIEF,
   ].join('\n')

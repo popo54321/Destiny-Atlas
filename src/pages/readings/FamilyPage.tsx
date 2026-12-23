@@ -8,6 +8,7 @@ import GroupPage from './GroupPage.tsx'
 import { groupInfo, type FamilyInfo, type GroupId, type GroupInfo } from '../../systems/groups.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import { Native } from '../../shared/Native.tsx'
 
 export default function FamilyPage({
   family,
@@ -44,15 +45,18 @@ export default function FamilyPage({
   const some = (g: GroupInfo) => (arts && g.arts.some((a) => !arts.includes(a)) ? g.arts.filter((a) => arts.includes(a)) : undefined)
   return (
     <div className="family-page">
-      <header className="card family-head">
-        <h2>
-          {tr(family.name)} <span className="native">{family.native}</span>
-        </h2>
-        <details className="read-origin small">
-          <summary>{pick(W).whereFrom}</summary>
-          <p>{tr(family.origin)}</p>
-        </details>
-      </header>
+      {/* A family of one culture is that culture: its own card says it all. */}
+      {cultures.length > 1 && (
+        <header className="card family-head">
+          <h2>
+            {tr(family.name)} <Native of={family.native} name={tr(family.name)} className="native" />
+          </h2>
+          <details className="read-origin small">
+            <summary>{pick(W).whereFrom}</summary>
+            <p>{tr(family.origin)}</p>
+          </details>
+        </header>
+      )}
       {shown.map((g) => (
         <div key={g.id} className="family-culture">
           <GroupPage group={g} only={some(g)} chart={chart} name={name} personId={personId} focus={focus} onFocused={onFocused} elements={elements} />

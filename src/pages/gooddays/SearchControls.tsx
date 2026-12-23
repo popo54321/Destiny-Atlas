@@ -1,3 +1,4 @@
+import { shortDate } from '../../i18n/dates.ts'
 import { personLabel } from '../../people/people.ts'
 import type { ReactNode } from 'react'
 import type { Place as TimesPlace } from '../../core/time/index.ts'
@@ -135,7 +136,7 @@ export default function SearchControls(p: Props) {
       </label>
       <label className="check">
         <input type="checkbox" checked={useChart} disabled={!who} onChange={(e) => setUseChart(e.target.checked)} /> {w.useMyChart}
-        {who ? w.born(personLabel(who.person, who.index, lang), who.birth) : ''}
+        {who ? w.born(personLabel(who.person, who.index, lang), `${shortDate(who.person.form.date, lang)}${who.chart.input.time ? ` ${who.person.form.time}` : ''}`) : ''}
       </label>
       {second}
     </div>

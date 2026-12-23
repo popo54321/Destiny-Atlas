@@ -6,6 +6,7 @@ import type { ArtId } from '../../arts/types.ts'
 import '../../people/people.css'
 import '../../systems/themes.css'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import { Native } from '../../shared/Native.tsx'
 
 export default function SystemsPage({ onPick, onPickGroup }: { onPick: (id: ArtId) => void; onPickGroup: (id: GroupId) => void }) {
   const [lang] = useLang()
@@ -20,13 +21,13 @@ export default function SystemsPage({ onPick, onPickGroup }: { onPick: (id: ArtI
       {FAMILIES.map((f) => (
         <div key={f.id} className="systems-family">
           <h2 className="family-title">
-            {tr(f.name)} <span className="native small">{f.native}</span>
+            {tr(f.name)} <Native of={f.native} name={tr(f.name)} className="native small" />
           </h2>
       {f.groups.map((id) => groupText(groupInfo(id), lang)).map((g) => (
         <div key={g.id} className="systems-group">
           <header className="card group-head art-theme" style={groupThemeStyle(g.id)} data-art={GROUP_THEME[g.id]}>
             <h2>
-              {g.name} {g.native !== g.name && <span className="native">{g.native}</span>}
+              {g.name} <Native of={g.native} name={g.name} className="native" />
             </h2>
             <p className="small">{g.origin}</p>
             <button className="btn" onClick={() => onPickGroup(g.id)}>
@@ -37,7 +38,7 @@ export default function SystemsPage({ onPick, onPickGroup }: { onPick: (id: ArtI
             {g.arts.map((id) => systemText(id, lang)).map((s) => (
               <article key={s.id} className={`card system-card art-theme${s.ready ? '' : ' soon'}`} style={themeStyle(s.id)} data-art={s.id}>
                 <h3>{s.name}</h3>
-                <div className="native">{s.native}</div>
+                <Native of={s.native} name={s.name} className="native" />
                 <h4>{pick(W).origin}</h4>
                 <p className="small">{s.origin}</p>
                 <h4>{pick(W).howItWorks}</h4>

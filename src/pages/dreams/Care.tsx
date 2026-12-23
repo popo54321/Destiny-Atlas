@@ -7,7 +7,7 @@ import { DREAMS_WORDS } from './words.ts'
 export function Calls() {
   const w = useWords(DREAMS_WORDS).care
   return (
-    <div className="dream-calls">
+    <div className="btn-row dream-calls">
       <a className="btn" href="tel:1323">{w.mind}</a>
       <a className="btn" href="tel:1300">{w.abuse}</a>
       <a className="btn secondary" href="https://findahelpline.com/" target="_blank" rel="noreferrer">{w.elsewhere}</a>

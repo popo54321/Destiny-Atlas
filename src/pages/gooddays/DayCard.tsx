@@ -18,6 +18,7 @@ import type { Person } from '../../people/people.ts'
 import { GD_GROUPS, artInGroup, artName, gradeWord } from './choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
+import { Native } from '../../shared/Native.tsx'
 
 const MARK: Record<string, string> = { Excellent: '★', Good: '✓', Fair: '·', Avoid: '✗' }
 
@@ -44,7 +45,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
         {ag ? <VerdictBadge v={ag.head.verdict} lang={lang} /> : <span className={`grade ${d.grade.toLowerCase()}`}>{d.arts.length === 1 ? dayWord(d.arts[0], lang) : gradeWord(d.grade, lang)}</span>}
         {ag ? (
           <span className="small muted">
-            {ag.head.total > 0 && ag.head.verdict !== 'split' ? aw.agreeCount(ag.head.agree, ag.head.total) : ''}
+            {ag.head.total > 0 && ag.head.verdict !== 'split' ? aw.agreeCount(ag.head) : ''}
             {splitOn.length > 0 && <span className="gd-split-on"> · {aw.splitOn(splitOn.map((t) => aw.topicIn[t]))}</span>}
           </span>
         ) : all ? (
@@ -99,7 +100,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
               <div key={g.id} className="gd-culture">
                 {byGroup.length > 1 && (
                   <h4 className="gd-culture-name">
-                    {tr(g.name, lang)} {g.native !== g.name.en && <span className="small muted">{g.native}</span>}
+                    {tr(g.name, lang)} <Native of={g.native} name={tr(g.name, lang)} className="small muted" />
                   </h4>
                 )}
                 {arts.map((a) => (

@@ -16,8 +16,6 @@
 .dream-about li + li { margin-top: 0.3rem; }
 .dream-care { display: grid; gap: 0.6rem; }
 .dream-care p { margin: 0; }
-.dream-calls { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.dream-calls .btn { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
 
 /* "What happened in it?", after a bad dream and the diary (ROADMAP J32). */
 .dream-choices { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
@@ -27,9 +25,8 @@
 .dream-says p { margin: 0.15rem 0 0; }
 .dream-answer .dream-others { display: grid; gap: 0.5rem; }
 .dream-lines > summary, .dream-others > summary, .dream-about details > summary { min-height: 2.75rem; padding: 0.6rem 0; box-sizing: border-box; cursor: pointer; }
-.dreams-page .dream-calls { margin-top: 0.5rem; }
-.dreams-page .dream-doors { margin-top: 0; }
-.dream-calls .btn, .dream-tall { min-height: 2.75rem; }
+.dreams-page .shelf-part > .btn-row { margin-top: 0.5rem; }
+.dream-tall { min-height: 2.75rem; }
 .dreams-page .shelf-part > .dream-tall { margin-top: 0.6rem; }
 .dream-heading { margin: 0.4rem 0 0; }
 .dream-note { margin: 0; }

@@ -25,7 +25,7 @@ export const ziwei: ArtModule = {
   match: { names: ziweiMatchNames, read: (a, b, purpose, { lang, today }) => ziweiMatch(a, b, purpose, lang, today), skip: 'needsTime' },
   export: ziweiExport,
   exportSize: { perDay: 190, profile: 1200, msPerDay: 0.11 },
-  yearAhead: { month: yearMonth, keyDates: yearEvents },
+  yearAhead: { month: yearMonth, keyDates: yearEvents, needsTime: true },
   topics: ziweiTopics,
   article: { en: articleEn, th: articleTh },
 }

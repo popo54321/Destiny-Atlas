@@ -7,8 +7,9 @@
 .layout-computer .app-card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
 .layout-computer .app-card h3 { margin-top: 0; font-size: 1.3rem; }
 .app-card h3 { margin: 1.2rem 0 0.4rem; }
-.app-card-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.6rem 0; }
-.app-card-row .btn { text-decoration: none; text-align: center; }
+.app-card .btn-row { margin: 0.6rem 0; }
+/* Half the page is too narrow for these side by side, so they stand one under another at one width. */
+.layout-computer .app-card .btn-row { display: grid; max-width: 24rem; }
 .app-card-status { margin: 0.4rem 0; }
 .app-card-history { margin: 0.6rem 0; padding-left: 1.3rem; }
 .app-card-history > li { margin-bottom: 0.6rem; }

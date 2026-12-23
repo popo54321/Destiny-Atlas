@@ -1,4 +1,4 @@
-// Festivals and offerings (ROADMAP J8, J39): the festivals and holy days of six
+// Festivals and offerings (ROADMAP J8, J39): the festivals and holy days of many
 // traditions, with their dates worked out for each year. One tab, loaded
 // when first opened; it opens from More in the bottom bar (ROADMAP J17) and from its
 // home tile. Its tab id is the same as when it was a planned section.
@@ -9,7 +9,7 @@ import type { SectionModule } from '../types.ts'
 export const festivals: SectionModule = {
   id: 'festivals',
   name: { en: 'Festivals and offerings', th: 'เทศกาลและของไหว้' },
-  note: { en: 'When festivals and holy days fall in six traditions, and what to offer', th: 'เทศกาลและวันสำคัญของ 6 ตำรา ปีนี้ตรงกับวันไหน และไหว้อะไร' },
+  note: { en: 'When festivals and holy days fall, in Thailand and around the world, and what to offer', th: 'เทศกาลและวันสำคัญของไทยและทั่วโลก ปีนี้ตรงกับวันไหน และไหว้อะไร' },
   arts: [],
   look: ATLAS_LOOK,
   tabs: [

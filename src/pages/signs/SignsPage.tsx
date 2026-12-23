@@ -12,7 +12,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { SIGNS, UNDO_WAYS } from '../../sections/signs/data.ts'
 import { SIGN_TOPICS, type Sign, type SignReading, type SignTable, type SignTopic, type UndoWay } from '../../sections/signs/types.ts'
 import type { Both, Source } from '../../sections/content.types.ts'
-import { OriginPicker, Part, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics } from '../shelf/Shelf.tsx'
+import { OriginPicker, Part, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics, type ShelfTag } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
 import { filterSigns, orderedReadings, readingShows, searchSigns, signTraditions, topicCounts, withReadings } from './filters.ts'
 import { Moles } from './Moles.tsx'
@@ -42,14 +42,17 @@ function toneLabel(r: SignReading, topic: SignTopic, w: ReturnType<typeof useWor
 }
 
 /** One tag a tradition on a card; one whose own readings differ (Britain says bad, Scotland good) is "good or bad". */
-function cardTags(all: SignReading[], topic: SignTopic, first: CultureFilter<OriginId>, w: ReturnType<typeof useWords<typeof SIGNS_WORDS.en>>, more: (n: number) => string): string[] {
+function cardTags(all: SignReading[], topic: SignTopic, first: CultureFilter<OriginId>, w: ReturnType<typeof useWords<typeof SIGNS_WORDS.en>>, more: (n: number) => string): ShelfTag[] {
   const readings = all.filter((r) => readingShows(r.tradition, first))
   // A sign of another people alone, in the fold, still says whose it is.
   if (!readings.length) return cardTags(all, topic, all[0].tradition, w, more)
   const others = new Set(all.filter((r) => !readings.includes(r)).map((r) => r.tradition)).size
   const tags = [...new Set(readings.map((r) => r.tradition))].map((tr) => {
-    const labels = [...new Set(readings.filter((r) => r.tradition === tr).map((r) => toneLabel(r, topic, w)))]
-    return `${w.traditions[tr]}: ${labels.length === 1 ? labels[0] : w.tone.mixed}`
+    const own = readings.filter((r) => r.tradition === tr)
+    const labels = [...new Set(own.map((r) => toneLabel(r, topic, w)))]
+    const label = `${w.traditions[tr]}: ${labels.length === 1 ? labels[0] : w.tone.mixed}`
+    const tone = labels.length === 1 ? own[0].tone : 'mixed'
+    return tone === 'good' ? label : { label, tone: tone === 'bad' ? ('bad' as const) : ('even' as const) }
   })
   return others ? [...tags, more(others)] : tags
 }
@@ -282,7 +285,7 @@ export default function SignsPage() {
       <ShelfIntro pose="lizard" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
-      <div className="shelf-switch" role="group" aria-label={w.title}>
+      <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
         {(['signs', 'moles', 'undoWays'] as const).map((s) => (
           <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
             {w[s]}

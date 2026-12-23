@@ -46,7 +46,7 @@ export default function NewArtCard({ hasPerson }: { hasPerson: boolean }) {
         ))}
       </ul>
       {combine && <p>{included ? w.combinedNow : w.combined}</p>}
-      <div className="btn-row">
+      <div className="btn-row short">
         <button type="button" className="btn" onClick={() => (included ? answerNewArts([art], 'added') : add(art))}>
           {included ? w.keep : w.add}
         </button>

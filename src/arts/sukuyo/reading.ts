@@ -15,11 +15,11 @@ export const stationName = (i: number, lang: Lang) => pick(SUKUYO_WORDS, lang).s
 export const stationLabel = (i: number, lang: Lang) => `${stationName(i, lang)} ${STATIONS[i]}宿`
 
 /** What a station's people are like, as a sentence. */
-export function characterLine(i: number, lang: Lang): string {
+function characterLine(i: number, lang: Lang): string {
   const s = pick(SUKUYO_WORDS, lang).stations[i]
   return lang === 'th' ? s.is : `You are ${s.is}.`
 }
-export const watchLine = (i: number, lang: Lang): string | null => {
+const watchLine = (i: number, lang: Lang): string | null => {
   const w = pick(SUKUYO_WORDS, lang)
   const s = w.stations[i]
   return s.watch ? `${w.reading.station.watch}${lang === 'th' ? '' : ':'} ${s.watch}${lang === 'th' ? '' : '.'}` : null

@@ -12,6 +12,7 @@ import { kimonView, roomFacts, toggleRoom, vastuView, type RoomFacts } from './r
 import { ROOM_WORDS } from './roomWords.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { cap } from '../../core/text/index.ts'
 
 const ICON: Record<RoomKind, string> = { door: '🚪', bedroom: '🛏️', kitchen: '🍳', toilet: '🚽', desk: '💻', living: '🛋️', shelf: '🙏', storage: '📦' }
 
@@ -25,7 +26,7 @@ export function RoomPlan({ home, chart, kua, today, others = [], onChange, onBed
   const place = (p: Palace) => {
     const side = p === chart.facing.palace ? pv.front : p === chart.sitting.palace ? pv.back : ''
     const name = p === 'C' ? pv.centre : palace[p]
-    return `${name[0].toUpperCase()}${name.slice(1)}${side ? ` · ${side}` : ''}`
+    return `${cap(name)}${side ? ` · ${side}` : ''}`
   }
   const toggle = (p: Palace, k: RoomKind) => {
     const has = home.rooms?.[p]?.includes(k)

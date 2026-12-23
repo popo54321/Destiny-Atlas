@@ -25,7 +25,7 @@ export interface LuckyDay {
   shop: boolean
 }
 
-export function luckyDay(d: DayInfo): LuckyDay | null {
+function luckyDay(d: DayInfo): LuckyDay | null {
   const has = (x: string) => d.rokuyo === x || (d.marks as string[]).includes(x)
   const signs = SIGNS.filter(has)
   const against = (['不成就日', '仏滅', '赤口', '三隣亡'] as const).filter(has)

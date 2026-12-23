@@ -5,11 +5,9 @@ import { HUA_TEXT, PALACE_TEXT } from './texts.ts'
 import { lunarOf, ziweiChart, type ZiweiChart } from './chart.ts'
 import { flowMonth, periodFor, type FlowDay } from './flow.ts'
 import { byMonths, cached, type ExportPerson } from '../../export/calendar/context.ts'
-import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
+import { dayLabel } from '../../export/calendar/range.ts'
 import { isoOf } from '../../core/time/index.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
-
-const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 
 const zw = (p: ExportPerson): ZiweiChart | null => cached(p.chart, 'ziwei', () => ziweiChart(p.chart))
 const palaceName = (c: ZiweiChart, pos: number) => `${c.palaces[pos].name} ${PALACE_TEXT[c.palaces[pos].name].en} (${c.palaces[pos].branch})`
@@ -60,7 +58,7 @@ export const ziweiExport: ArtExport = {
     return ctx.days.map((d) => {
       const f = all.get(d.iso)!
       return [
-        wd(d),
+        dayLabel(d),
         `${f.dayStem}${f.dayBranch}`,
         `${f.lunar.isLeap ? 'leap ' : ''}${f.lunar.month}/${f.lunar.day}`,
         palaceName(c, f.dayPos),

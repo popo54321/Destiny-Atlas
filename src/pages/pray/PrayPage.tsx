@@ -106,7 +106,7 @@ function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every plac
       <Part title={spot ? w.story : w.whoIsThere}>
         <p>{t(p.deity)}</p>
         {shared.length > 0 && (
-          <div className="shelf-offers">
+          <div className="btn-row shelf-offers">
             {shared.map((id) => (
               <button key={id} type="button" className="btn secondary" onClick={() => onDeity(id)}>
                 {w.morePlaces(t(DEITIES[id].names))}

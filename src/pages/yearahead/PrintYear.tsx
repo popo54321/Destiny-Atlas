@@ -11,8 +11,6 @@ import type { PersonView } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { YaMonth, YearAhead } from '../../yearahead/types.ts'
-import { YEAR_TONE_WORD } from '../../core/tone/index.ts'
-import { tr } from '../../i18n/lang.ts'
 import { officerTone } from '../../calendar/plainDay.ts'
 import { overallSentence } from '../../shared/agree/rows.ts'
 import { bestDays, monthPlan, type PlanDay } from '../../planner/month.ts'
@@ -21,6 +19,7 @@ import { ElementGuideCard } from '../../planner/ElementGuide.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { APP_WORDS } from '../../app/words.ts'
 import { YEARAHEAD_PAGE_WORDS as W } from './words.ts'
+import { monthWord } from './monthWord.ts'
 import { PrintArtYears } from './ArtYears.tsx'
 
 /** What a month holds in a line: the combined sentence, or with one art that art's own words. */
@@ -100,7 +99,7 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
         <ul className="print-glance">
           {ya.months.filter((m) => m.arts.length).map((m) => (
             <li key={m.label}>
-              <b>{m.label}</b> <span className={`ya-tone ${m.tone}`}>{tr(YEAR_TONE_WORD[m.tone], lang)}</span> {monthLine(m, lang)}
+              <b>{m.label}</b> <span className={`ya-tone ${m.tone}`}>{monthWord(m, lang)}</span> {monthLine(m, lang)}
             </li>
           ))}
         </ul>
@@ -119,7 +118,7 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
         return (
           <section key={m.label} className="print-section print-month">
             <h3>
-              {m.label} <span className={`ya-tone ${m.tone}`}>{tr(YEAR_TONE_WORD[m.tone], lang)}</span>
+              {m.label} <span className={`ya-tone ${m.tone}`}>{monthWord(m, lang)}</span>
             </h3>
             <p className="print-month-out small">
               {m.arts.length > 1 ? `${w.monthOutlook} ` : ''}

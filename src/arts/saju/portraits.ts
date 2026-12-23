@@ -5,6 +5,7 @@
 // apart: no two may share a sentence. The Thai is in portraits.th.ts, written on its own.
 import { BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import type { Portrait } from './portraits.types.ts'
+import { cap } from '../../core/text/index.ts'
 
 /** The sixty pairs in order, from 甲子. */
 export const SIXTY: string[] = Array.from({ length: 60 }, (_, i) => STEMS[i % 10] + BRANCHES[i % 12])
@@ -16,7 +17,7 @@ const JOINED: Record<string, string> = { 甲寅: 'gabin', 甲午: 'gabo', 乙酉
 /** A day's Korean name in our letters: 辛未 is "Sinmi". */
 export function dayNameEn(stem: Stem, branch: Branch): string {
   const x = JOINED[stem + branch] ?? STEM_SAY[stem] + BRANCH_SAY[branch]
-  return x[0].toUpperCase() + x.slice(1)
+  return cap(x)
 }
 
 export const PORTRAITS_EN: Record<string, Portrait> = {

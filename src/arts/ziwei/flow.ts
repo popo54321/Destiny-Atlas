@@ -105,7 +105,7 @@ export function dayReasonText(r: DayReason): string {
 const LUCKY_SET = new Set<string>(['左輔', '右弼', '文昌', '文曲', '天魁', '天鉞', '祿存'])
 const HARSH_SET = new Set<string>(['擎羊', '陀羅', '火星', '鈴星', '地空', '地劫'])
 
-export type FlowFeel = 'good' | 'caution' | 'neutral'
+type FlowFeel = 'good' | 'caution' | 'neutral'
 
 export interface FlowVerdict {
   hua: HuaPlace[]

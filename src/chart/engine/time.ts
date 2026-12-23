@@ -91,9 +91,16 @@ function equationOfTimeMinutes(utcMillis: number): number {
 }
 
 /**
- * True (apparent) solar time offset from UTC in minutes for a longitude at an instant:
- * 4 minutes per degree east, plus the equation of time.
+ * Mean sun time at a longitude, in minutes ahead of UTC: 4 minutes per degree east. Places that keep the
+ * date of the other side of the 180° line (Samoa, Tonga, Chatham, Attu) would come out a whole day from
+ * their own clock, so the offset is taken on the day of the zone's.
  */
-export function trueSolarOffsetMinutes(longitude: number, utcMillis: number): number {
-  return longitude * 4 + equationOfTimeMinutes(utcMillis)
+export function meanSolarOffsetMinutes(longitude: number, zoneOffset: number): number {
+  const sun = longitude * 4
+  return sun + Math.round((zoneOffset - sun) / 1440) * 1440
+}
+
+/** True (apparent) sun time at a longitude, in minutes ahead of UTC: the mean plus the equation of time. */
+export function trueSolarOffsetMinutes(longitude: number, utcMillis: number, zoneOffset: number): number {
+  return meanSolarOffsetMinutes(longitude, zoneOffset) + equationOfTimeMinutes(utcMillis)
 }

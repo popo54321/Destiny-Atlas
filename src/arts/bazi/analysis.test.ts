@@ -5,8 +5,8 @@ import { kongWang } from './stars.ts'
 import { mingGua } from './mingGua.ts'
 import { palaces } from './palaces.ts'
 import type { SimplePillar } from './pillars.ts'
-import { splitGanZhi } from '../../core/ganzhi/index.ts'
-import { assessPillar, flowYears, yearGanZhi } from './flow.ts'
+import { splitGanZhi, yearPillar } from '../../core/ganzhi/index.ts'
+import { assessPillar, flowYears } from './flow.ts'
 import { chartPattern } from './pattern.ts'
 import { stretchNow } from './luckNow.ts'
 import { chineseLuck } from './lucky.ts'
@@ -75,7 +75,7 @@ describe('chart analysis', () => {
   })
 
   it('rates yearly pillars against the chart', () => {
-    expect(yearGanZhi(2026)).toEqual({ stem: '丙', branch: '午' })
+    expect(yearPillar(2026)).toEqual({ stem: '丙', branch: '午' })
     const ys = flowYears(2024, 2028, 1994, po, a.strength)
     expect(ys).toHaveLength(5)
     // 2024 甲辰 clashes the year branch 戌

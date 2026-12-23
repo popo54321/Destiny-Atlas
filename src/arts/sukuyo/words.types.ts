@@ -1,7 +1,7 @@
 // The shape of Sukuyō's words (words.ts in English, words.th.ts in Thai).
 import type { Kind, Pair, Place } from './sukuyo.ts'
 
-export interface Station {
+interface Station {
   /** The name as it is said, without 宿. Several share one, so the character always follows. */
   name: string
   /** The Indian star it matches, by name. */
@@ -24,7 +24,7 @@ export interface SukuyoWords {
   /** The Good days purposes DAY_LINES speaks of. */
   purpose: Record<string, string>
   list: (xs: string[]) => string
-  spell: { short: string; text: string; more: (from: string, to: string) => string }
+  spell: { text: string; more: (from: string, to: string) => string }
   reading: {
     system: string
     headline: (name: string, kind: string) => string

@@ -2,7 +2,7 @@
 // Used by the luck and annual tables, the reading and the good-day finder. Bazi asks meetPillar for a
 // ten-year stretch or a day, meetYear for a year and meetMonth for a month
 // (docs/world-2026/core/bazi.md, section 10, job 3). assessPillar is the older sum Korean Saju starts from.
-import { BRANCH_INFO, BRANCHES, SIX_CLASH, SIX_COMBINE, STEMS, STEM_COMBINE, STEM_INFO, findFrames, pairKey, tenGod, type Branch, type Element, type Pillar, type Stem, type TenGod, interact, type Relation } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, SIX_COMBINE, STEM_COMBINE, STEM_INFO, findFrames, pairKey, tenGod, interact, clashes, yearPillar, type Branch, type Element, type Pillar, type Stem, type TenGod, type Relation, type NatalChart } from '../../core/ganzhi/index.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
 import type { StrengthResult } from './strength.ts'
 import type { ReadingTone } from '../../core/tone/index.ts'
@@ -34,8 +34,8 @@ export interface FlowAssessment {
 export function assessPillar(stem: Stem, branch: Branch, natal: SimplePillar[], strength: StrengthResult): FlowAssessment {
   const day = natal.find((p) => p.key === 'day')!
   const dm = day.stem
-  const chart = Object.fromEntries(natal.map((p) => [p.key, { stem: p.stem, branch: p.branch }])) as Record<PillarKey, { stem: Stem; branch: Branch }>
-  const i = interact({ stem, branch }, chart as never)
+  const chart = Object.fromEntries(natal.map((p) => [p.key, { stem: p.stem, branch: p.branch }])) as NatalChart
+  const i = interact({ stem, branch }, chart)
   const sEl = STEM_INFO[stem].element
   const bEl = BRANCH_INFO[branch].element
   const notes: string[] = []
@@ -87,11 +87,6 @@ export function assessPillar(stem: Stem, branch: Branch, natal: SimplePillar[], 
   }
 }
 
-/** Year pillar of a Gregorian year (counted from its Start of Spring). */
-export function yearGanZhi(year: number): { stem: Stem; branch: Branch } {
-  return { stem: STEMS[(((year - 4) % 10) + 10) % 10], branch: BRANCHES[(((year - 4) % 12) + 12) % 12] }
-}
-
 // ---------- Bazi's own verdict ----------
 // The books give the principles (滴天髓闡微 歲運, 子平真詮 on clashes); the points are the app's settings,
 // tried on thousands of charts so that hard years don't drown the rest.
@@ -123,7 +118,7 @@ export function meetPillar(stem: Stem, branch: Branch, natal: SimplePillar[], st
 
   const eased: PillarKey[] = []
   for (const p of natal) {
-    if (!SIX_CLASH.has(pairKey(branch, p.branch))) continue
+    if (!clashes(branch, p.branch)) continue
     // Shaking out a harmful element helps; shaking a helpful one costs most.
     const hit = { '-1': 0.5, '1': -1, '0': -0.5 }[sign(BRANCH_INFO[p.branch].element) as -1 | 0 | 1]
     const rest = outside.filter((x) => x !== p).map((x) => x.branch)
@@ -152,12 +147,12 @@ type Stretch = Pillar & { startYear: number; endYear: number }
  * live in, the year someone you meet there" (滴天髓闡微). When the two clash, the side the chart needs should be the stronger.
  */
 export function meetYear(year: number, natal: SimplePillar[], strength: StrengthResult, luck?: Stretch[]): FlowAssessment {
-  const { stem, branch } = yearGanZhi(year)
+  const { stem, branch } = yearPillar(year)
   const ten = stretchOfYear(luck, year)
   if (!ten) return meetPillar(stem, branch, natal, strength)
   const own = meetPillar(stem, branch, natal, strength, ten)
   let turns = false
-  if (SIX_CLASH.has(pairKey(branch, ten.branch))) {
+  if (clashes(branch, ten.branch)) {
     const helps = (b: Branch) => strength.favourable.includes(BRANCH_INFO[b].element)
     const rules = (b: Branch) => [...natal, ten, { branch }].filter((p) => BRANCH_INFO[p.branch].element === BRANCH_INFO[b].element).length
     const [a, b] = helps(branch) ? [branch, ten.branch] : [ten.branch, branch]

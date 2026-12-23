@@ -10,7 +10,8 @@ import { seun } from './daeun.ts'
 import { samjaeBranches, shinsal12, SHINSAL12 } from './sinsal.ts'
 import { nextSamjae, sajuReading, sajuText, yearWhy } from './reading.ts'
 import { DAY_WORDS } from './dayWords.ts'
-import { SAJU_WORDS } from './words.ts'
+import { SHINSAL_TEXT, godText } from './texts.ts'
+import { SHINSAL_TEXT as SHINSAL_TEXT_TH } from './words.th.ts'
 
 const po = computeChart({
   date: { year: 1994, month: 4, day: 15 },
@@ -270,7 +271,7 @@ describe('small wrong answers put right (J73)', () => {
   })
 
   it('says nothing that threatens a family or accuses a partner', () => {
-    expect(JSON.stringify([SAJU_WORDS.en.shinsalText, SAJU_WORDS.th.shinsalText, DAY_WORDS.en.stars, DAY_WORDS.th.stars])).not.toMatch(/blood|accident|อุบัติเหตุ/)
-    expect(SAJU_WORDS.en.godText('七杀', 'female')).not.toContain('lover')
+    expect(JSON.stringify([SHINSAL_TEXT, SHINSAL_TEXT_TH, DAY_WORDS.en.stars, DAY_WORDS.th.stars])).not.toMatch(/blood|accident|อุบัติเหตุ/)
+    expect(godText('七杀', 'female')).not.toContain('lover')
   })
 })

@@ -6,12 +6,12 @@ import { plainProblems } from '../../reading/plainCheck.ts'
 import { PEOPLE, peopleOf } from './people.ts'
 import { firstYear, whenAll, whenOf, yearsAhead } from './when.ts'
 import { starBranches } from './stars.ts'
+import { simplePillars } from './pillars.ts'
 
 const born = (year: number, month: number, day: number, time: [number, number] | null, gender: 'male' | 'female') =>
   computeChart({ date: { year, month, day }, time: time && { hour: time[0], minute: time[1] }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput)
 const today = new Date('2026-12-22T05:00:00Z')
 const A = born(1994, 4, 15, [9, 31], 'male')
-const pillarsOf = (c: ReturnType<typeof born>) => c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
 
 /** 300 births from 1950 on, one in nine with no time. */
 function* sample() {
@@ -30,7 +30,7 @@ describe('when', () => {
     expect(w.all.find((y) => y.year === 2037)?.signs).toEqual(['joy'])
   })
   it('has 紅鸞 and 天喜 as the research lists them', () => {
-    const of = (year: number) => pillarsOf(born(year, 6, 1, [12, 0], 'male'))
+    const of = (year: number) => simplePillars(born(year, 6, 1, [12, 0], 'male'))
     // 1984 is a Rat year, and the animals follow in order.
     expect(Array.from({ length: 12 }, (_, i) => starBranches('紅鸞', of(1984 + i))[0]).join('')).toBe('卯寅丑子亥戌酉申未午巳辰')
     expect(starBranches('天喜', of(1984))).toEqual(['酉'])

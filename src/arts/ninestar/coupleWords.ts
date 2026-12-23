@@ -1,6 +1,6 @@
 // The words of the year for two people in Nine Star Ki (couple.ts), in both languages.
 import type { YMD } from '../../core/time/index.ts'
-import { andList } from '../../core/text/index.ts'
+import { andList, lowerFirst } from '../../core/text/index.ts'
 import { shortDate } from '../../i18n/dates.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
@@ -43,8 +43,8 @@ const EN: CoupleWords = {
     'rest care': (x, y) => `Keep plans small. ${y} has to tread carefully, and ${x} has little energy to spare.`,
     'care care': () => 'Plans may shift for you both. Keep a spare one, and take big decisions slowly.',
   },
-  hit: (name, text) => `For ${name}: ${text.charAt(0).toLowerCase()}${text.slice(1)}`,
-  hitBoth: (text) => `For both of you: ${text.charAt(0).toLowerCase()}${text.slice(1)}`,
+  hit: (name, text) => `For ${name}: ${lowerFirst(text)}`,
+  hitBoth: (text) => `For both of you: ${lowerFirst(text)}`,
   directions: (ds) => `Good directions for you both on a long trip: ${ds}.`,
   home: { pick: 'For moving home, pick a month that agrees too.', wait: 'Leave moving home for another year if you can.' },
   noDirections: 'No direction is good for you both on a long trip. For a short one, the month counts instead.',

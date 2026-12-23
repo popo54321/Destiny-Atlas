@@ -7,3 +7,6 @@ export interface SimplePillar {
   stem: Stem
   branch: Branch
 }
+
+/** A chart's pillars as the analysis takes them, without the chart's own extras. */
+export const simplePillars = (chart: { pillars: readonly SimplePillar[] }): SimplePillar[] => chart.pillars.map(({ key, stem, branch }) => ({ key, stem, branch }))

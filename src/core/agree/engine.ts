@@ -36,6 +36,14 @@ function onSide(verdict: Verdict, score: number): boolean {
   return score > CUT.avoid && score < CUT.good
 }
 
+/** Where the traditions stand, the result's own side first, and no side that nobody is on. */
+export function sidesTaken({ verdict, traditions }: Pick<RowResult, 'verdict' | 'traditions'>): { side: 'good' | 'mixed' | 'avoid'; n: number }[] {
+  return (['good', 'mixed', 'avoid'] as const)
+    .map((side) => ({ side, n: traditions.filter((v) => onSide(side, v.score)).length }))
+    .filter((x) => x.n)
+    .sort((a, b) => Number(b.side === verdict) - Number(a.side === verdict))
+}
+
 /** A firm don't keeps a result at Mixed or below: Very good, Good and Split become Mixed. */
 export const capped = (v: Verdict): Verdict => (VERDICT_RANK[v] > VERDICT_RANK.mixed ? 'mixed' : v)
 

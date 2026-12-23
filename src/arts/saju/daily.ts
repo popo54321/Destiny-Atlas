@@ -5,6 +5,7 @@
 // The best hours are the Korean hour table's, which the pages already show. None of it moves the day's grade.
 import { STEM_INFO, tenGod, type TenGod } from '../../core/ganzhi/index.ts'
 import { animalOf, branchRelation } from '../../match/branches.ts'
+import { isAdult } from '../../core/time/age.ts'
 import type { DayCtx } from '../../calendar/gooddays/types.ts'
 import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import type { AreaSigns, ArtDaily, DailyArea } from '../daily.types.ts'
@@ -13,7 +14,7 @@ import { pillarMeets } from './daeun.ts'
 import { DAY_KIND, HOW, MEETING, SAY, type Lean, type Meeting } from './dailyTexts.ts'
 import { godKo, gzKo } from './korean.ts'
 import { chartOf } from './yearAhead.ts'
-import { isAdult, loveStars } from './when.ts'
+import { loveStars } from './when.ts'
 
 /** The part of everyday life each side of a chart speaks to. */
 const AREA_OF: Record<Structure, DailyArea> = { Companion: 'work', Output: 'work', Wealth: 'money', Influence: 'work', Resource: 'work' }
@@ -44,7 +45,7 @@ export function sajuDaily(ctx: DayCtx): ArtDaily | null {
   const rivals = god === '劫财' && lean < 1
   const area = rivals ? 'money' : AREA_OF[side]
   add(area, rivals ? -1 : lean, rivals ? SAY.rivals : SAY.area(area, lean))
-  if (loveStars(c.gender).includes(god) && isAdult(c, ctx.date)) add('love', lean, SAY.area('love', lean))
+  if (loveStars(c.gender).includes(god) && isAdult(ctx.person.birth, ctx.date)) add('love', lean, SAY.area('love', lean))
 
   const mine = c.pillars.find((p) => p.key === 'day')!.branch
   const rel = mine === branch ? 'same' : branchRelation(mine, branch, true)

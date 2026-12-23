@@ -2,11 +2,11 @@
 import type { DayPageWords } from './dayPageWords.types.ts'
 import type { YearClash } from './yearClash.ts'
 import { DAY_PAGE_TH } from './dayPageWords.th.ts'
-
+import { andList } from '../../core/text/index.ts'
 
 export const strengthOf = (c: YearClash) => (c === 'animal' ? 'animal' : 'strong')
 
-export const DAY_PAGE_EN: DayPageWords = {
+const DAY_PAGE_EN: DayPageWords = {
   tone: {
     good: 'A good day for most people.',
     lucky: 'A fair day, on the lucky side.',
@@ -14,7 +14,7 @@ export const DAY_PAGE_EN: DayPageWords = {
     hard: 'A day that needs care. Leave anything big for another day.',
   },
   notFor: (a, y) => `Not for people born in the year of the ${a}: ${y.join(', ')}.`,
-  strongest: (y) => `Strongest for those born in ${y.length < 2 ? y.join('') : `${y.slice(0, -1).join(', ')} and ${y[y.length - 1]}`}.`,
+  strongest: (y) => `Strongest for those born in ${andList(y)}.`,
   earlyBirth: 'If the birthday is in January or early February, count the year before.',
   goodFor: 'Good for:',
   avoid: 'Avoid:',

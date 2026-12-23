@@ -2,7 +2,7 @@
 // reason leads with everyday words, and the art's own term follows after the TERM mark
 // (src/calendar/gooddays/term.ts). Entries left as BAZI_GD_EN were plain already.
 import { enActivity } from '../../core/almanac/almanac.ts'
-import { joinTermed, pt, termOf, textOf, withTerm } from '../../calendar/gooddays/term.ts'
+import { joinTermed, pt, termOf, textOf, withTerm, ziPart } from '../../calendar/gooddays/term.ts'
 import type { Role } from '../../calendar/purposes.ts'
 import { BRANCH_INFO, type Branch, type Element, type PillarName } from '../../core/ganzhi/index.ts'
 import { BAZI_GD_EN, HOUR_GOD_EN, type BaziGdWords } from './goodDaysWords.ts'
@@ -10,8 +10,6 @@ import { BAZI_GD_EN, HOUR_GOD_EN, type BaziGdWords } from './goodDaysWords.ts'
 const animal = (b: Branch) => BRANCH_INFO[b].animal
 const lowerActs = (terms: string[]) => terms.map(enActivity).join(', ').toLowerCase()
 const godTerm = (lucky: boolean, god: string) => `${lucky ? '黃道 Yellow Path' : '黑道 Black Path'}, ${god} ${HOUR_GOD_EN[god] ?? ''}`.trim()
-/** The 子 hour's two halves, in words. */
-const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ? `, ${late}` : branch === '子' ? ', early part' : '')
 
 /** What each Ten Gods role brings, in everyday words. */
 const ROLE: Record<Role, string> = { Wealth: 'money', Output: 'ideas and results', Influence: 'standing and authority', Resource: 'support and learning', Companion: 'friends and allies' }

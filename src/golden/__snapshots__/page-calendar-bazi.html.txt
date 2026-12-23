@@ -262,8 +262,8 @@
 </button>
 </div>
 <div class="export">
-<button>Copy month for Claude</button>
-<button>Copy year for Claude</button>
+<button>Copy month for AI</button>
+<button>Copy year for AI</button>
 <button>Download year as CSV</button>
 </div>
 <section>
@@ -696,8 +696,8 @@
 </button>
 </div>
 <div class="export">
-<button>Copy month for Claude</button>
-<button>Copy year for Claude</button>
+<button>Copy month for AI</button>
+<button>Copy year for AI</button>
 <button>Download year as CSV</button>
 </div>
 <section>

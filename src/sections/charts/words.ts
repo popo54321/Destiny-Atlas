@@ -21,7 +21,7 @@ const EN: ChartsSectionWords = {
   calendarNote: 'Good days and days to be careful, in each tradition’s own calendar',
   monthDays: 'Good days by month',
   monthDaysNote: 'The Thai good days of each month for a car, a wedding or a new home',
-  export: 'Export',
+  export: 'Ask AI',
   exportNote: 'Save your charts as one file, then ask an AI such as Claude about them',
 }
 

@@ -8,7 +8,6 @@ export interface LensWords {
   /** What the panel is for. */
   panelHelp: string
   everything: string
-  everythingNote: string
   /** Under "Everything" when newer arts are still off. */
   someOn: (on: number, total: number) => string
   /** A mix of three or more on the header button: the first name and how many more. */

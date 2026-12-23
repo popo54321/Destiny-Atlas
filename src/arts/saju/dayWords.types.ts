@@ -4,7 +4,7 @@ import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import type { Portrait } from './portraits.types.ts'
 
 /** One marker star (신살) told both ways: what it gives, what to look out for, and what to use it for. */
-export interface StarWords {
+interface StarWords {
   name: string
   gift: string
   watch: string

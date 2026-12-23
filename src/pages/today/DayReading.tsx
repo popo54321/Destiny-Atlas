@@ -53,6 +53,7 @@ import EachArtAnswer from './EachArtAnswer.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
+import { Native } from '../../shared/Native.tsx'
 
 /**
  * The person's reading for one day: every art's verdict, the hours, lucky
@@ -118,11 +119,12 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   const goodStretches = (waking ? wakingSlots(together) : together).filter((s) => s.rating === 'good')
   const byGroup = FAMILIES.map((g) => ({ g, arts: arts.filter((a) => familyOf(groupOfArt(a.art)).id === g.id) })).filter((x) => x.arts.length)
   const noSlots = arts.filter((a) => !a.slots?.length)
-  // The calendar file stays in English and in the ordinary wording, like Export, so it is built from a run of its own.
-  const fileArts = memoBy(arts, 'file', () => ids.map((a) => run(a, { ...ctx, lang: 'en', plain: false }, purpose)).filter((a): a is ArtDay => !!a))
+  // The calendar file follows the app's language, as Good days' does: Thai uses the screen's own plain words,
+  // English the ordinary wording, so it is built from a run of its own.
+  const fileArts = lang === 'th' ? arts : memoBy(arts, 'file', () => ids.map((a) => run(a, { ...ctx, plain: false }, purpose)).filter((a): a is ArtDay => !!a))
   // A day already gone has no good times left to add; a day ahead keeps all of them.
   const fileFrom = minute ?? (iso > now.placeIso ? -1 : 1440)
-  const events = todayEvents(date, combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
+  const events = todayEvents(date, combinedSlots(fileArts, lang, hourOpts), fileFrom, fileArts, { purpose, place, lang, name: who && person ? who.name : undefined, waking })
 
   // The person's own day (ROADMAP J75), as on Home. With several arts apart, one of those with a daily reading of its own gives it.
   const when = live ? 'today' : iso === isoOf(addDays(now.date, 1)) ? 'tomorrow' : 'other'
@@ -214,7 +216,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           {byGroup.map(({ g, arts: list }) => (
             <div key={g.id} className="gd-culture">
               <h4 className="gd-culture-name">
-                {tr(g.name)} <span className="today-term">{g.native}</span>
+                {tr(g.name)} <Native of={g.native} name={tr(g.name)} className="today-term" />
               </h4>
               {list.map((a) => (
                 <TodayArt key={a.art} a={a} aim={aim} waking={saved.waking} now={minute} today={live} />

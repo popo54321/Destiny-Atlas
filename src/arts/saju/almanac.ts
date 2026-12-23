@@ -10,16 +10,16 @@
 // rather than from lunar-typescript, which works in Beijing time.
 import { BRANCHES, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { UTC9, dayNumber, dayPillar, fromDayNumber, type LunarDate } from '../../core/lunisolar/index.ts'
-import { daysInMonth } from '../../core/time/index.ts'
+import { daysInMonth, hhmm } from '../../core/time/index.ts'
 
-export { dayNumber, dayPillar, type LunarDate } from '../../core/lunisolar/index.ts'
+export { dayPillar, type LunarDate } from '../../core/lunisolar/index.ts'
 
 const DAY = 86_400_000
 const KST = 9 * 3_600_000
 
 const kstClock = (utcMs: number): string => {
   const d = new Date(utcMs + KST + 30_000) // round to the nearest minute
-  return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`
+  return hhmm(d.getUTCHours() * 60 + d.getUTCMinutes())
 }
 
 // ---------- 24 solar terms (24절기) ----------

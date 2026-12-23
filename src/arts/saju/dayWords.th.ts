@@ -4,11 +4,11 @@ import type { Element } from '../../core/ganzhi/index.ts'
 import { godKo, stageKo } from './korean.ts'
 import { DAY_ANIMAL_TH, PORTRAITS_TH, dayNameTh } from './portraits.th.ts'
 import type { DayWords, StarPlace } from './dayWords.types.ts'
+import { MONTHS_TH } from '../../i18n/dates.ts'
+import { hhmm } from '../../core/time/index.ts'
 
 const EL: Record<Element, string> = { Wood: 'ไม้', Fire: 'ไฟ', Earth: 'ดิน', Metal: 'ทอง', Water: 'น้ำ' }
-const MONTH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
 const PLACE: Record<StarPlace, string> = { strong: 'ดาวนี้เด่นชัดในตัวคุณ', work: 'เห็นชัดที่สุดตอนทำงาน', light: 'ในดวงคุณมีแค่นิดหน่อย' }
-const two = (n: number) => String(n).padStart(2, '0')
 
 export const DAY_TH: DayWords = {
   name: dayNameTh,
@@ -17,7 +17,7 @@ export const DAY_TH: DayWords = {
   portraits: PORTRAITS_TH,
   portrait: (p) => [`คุณเหมือน${p.see}`, p.home, `จุดเด่นคือ${p.gift} ที่ต้องระวังคือ${p.watch} ลอง${p.tryIt}`],
   note: (o) => `“${o.name}” (${o.hangul}) คือชื่อวันเกิดของคุณในภาษาเกาหลี มีทั้งหมดหกสิบชื่อเวียนกันไป หมอดูเกาหลีเริ่มดูจากวันนี้ก่อน`,
-  moved: (o) => `เกาหลีนับเวลาเกิดแบบของตัวเอง เวลาของคุณตรงกับ ${two(o.hour)}:${two(o.minute)} น. วันที่ ${o.day} ${MONTH[o.month - 1]} จึงดูจากวันนั้น`,
+  moved: (o) => `เกาหลีนับเวลาเกิดแบบของตัวเอง เวลาของคุณตรงกับ ${hhmm(o.hour * 60 + o.minute)} น. วันที่ ${o.day} ${MONTHS_TH[o.month - 1]} จึงดูจากวันนั้น`,
   noTime: 'ถ้าเกิดใกล้เที่ยงคืน วันของคุณอาจเป็นวันก่อนหน้าหรือวันถัดไป ใส่เวลาเกิดแล้วจะรู้แน่',
   detail: {
     p1: (o) => `일주 (日柱 เสาวัน) ของคุณคือ ${o.gz} ลำดับที่ ${o.number} จากหกสิบ หมอดูเกาหลีเริ่มจากเสานี้ (일주론) ตัวบนคือตัวคุณ ตัวล่างคือที่นั่ง ซึ่งบอกเรื่องบ้านและคู่ชีวิต`,

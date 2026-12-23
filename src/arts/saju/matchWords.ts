@@ -12,7 +12,7 @@ export type SajuNeed = '용신' | '희신' | '기신' | '구신'
 /** Two pillars by their sound (납음): the year pillars are the outer match, the day pillars the inner one. */
 export type SoundLayer = 'outer' | 'inner'
 /** Of two elements: the first feeds the second, the first holds the second back, or they are the same. */
-export type SoundLink = 'feeds' | 'controls' | 'same'
+type SoundLink = 'feeds' | 'controls' | 'same'
 
 export interface SajuMatchWords {
   yong: (other: string, e: Element, me: string) => string
@@ -31,7 +31,7 @@ export interface SajuMatchWords {
 }
 
 /** A year when love comes up for both, each one's points for it, and who should go carefully in it. */
-export interface CoupleYear {
+interface CoupleYear {
   year: number
   points: [number, number]
   care: string[]

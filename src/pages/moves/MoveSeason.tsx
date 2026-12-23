@@ -24,7 +24,7 @@ export function MoveSeason({ move, today, onGo }: { move: Move; today: YMD; onGo
         {longDate(move.date, lang)} {w.at(move.time)} <span className="season-count">{w.count(daysBetween(today, move.date))}</span>
       </p>
       <p>{house ? `${w.homeOwn(tr(HOUSE_PART[house - 1], lang))} ${MOVE_TEXT[move.planet][house - 1][lang]}` : w.homeNoTime}</p>
-      <div className="season-go">
+      <div className="btn-row">
         <button type="button" className="btn" onClick={() => onGo('moves')}>
           {w.homeButton}
         </button>

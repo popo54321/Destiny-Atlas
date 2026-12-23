@@ -3,7 +3,7 @@ import type { ReadingsPageWords } from './words.types.ts'
 
 export const TH: ReadingsPageWords = {
   chooseATradition: 'เลือกตำรา',
-  theArtsAreGrouped: 'ศาสตร์จัดกลุ่มตามที่มา คือเอเชียตะวันออก (จีน เกาหลี ญี่ปุ่น) อินเดียและไทย และตะวันตก แต่ละกลุ่มเปิดอ่านได้ในหน้าเดียว พร้อมสรุปว่าตรงไหนที่ตรงกัน',
+  theArtsAreGrouped: 'ศาสตร์จัดกลุ่มตามที่มา ศาสตร์ในกลุ่มเดียวกันมักดูเรื่องเดียวกันด้วยวิธีต่างกัน แต่ละกลุ่มเปิดอ่านได้ในหน้าเดียว พร้อมสรุปว่าตรงไหนที่ตรงกัน',
   readTheArtsTogether: (name) => `ดูทุกศาสตร์ของ${name}รวมกัน`,
   read: (name) => `ดูดวงแบบ${name}`,
   origin: 'ที่มา',

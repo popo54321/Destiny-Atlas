@@ -9,6 +9,26 @@ export interface ChangeEntry {
 }
 
 export const CHANGELOG: ChangeEntry[] = [
+  { date: '2026-12-23', en: { title: 'Pages that say what they show', notes: ['The best days on the Calendar are now picked from the days with a green dot. Before, the list could name a day with a red dot.', 'Beside a combined answer you now see where every tradition stands, such as “3 of 5 traditions say good, 2 say neither”.', 'Home shows buttons only for the traditions you chose, and “Open my house chart” opens the chart even if feng shui was not in your choice: it is then added to “What to see”.', 'In Thai, someone with no name is now “คนที่ 1” on every page.', 'On a phone, buttons under each other are now all the same width.', 'Today’s calendar file is in the language you use.', 'Birth details explain how all thirteen arts count your birth time.'] }, th: { title: 'แต่ละหน้าพูดตรงกับที่แสดง', notes: ['วันดีที่สุดในปฏิทินเลือกจากวันที่เป็นจุดเขียว เมื่อก่อนบางทีมีวันจุดแดงติดมาด้วย', 'ข้างคำตอบรวมบอกแล้วว่าแต่ละตำราว่าอย่างไร เช่น “3 ใน 5 ตำราว่าดี อีก 2 ตำราว่ากลางๆ”', 'หน้าแรกแสดงแค่ปุ่มของตำราที่เลือกไว้ ส่วนปุ่ม “เปิดผังบ้านของฉัน” เปิดผังให้เลย ถ้ายังไม่ได้เลือกฮวงจุ้ย แอปจะเพิ่มให้ใน “ดูดวงแบบไหน”', 'คนที่ไม่ได้ใส่ชื่อ หน้าภาษาไทยเรียกว่า คนที่ 1 แล้วทุกหน้า', 'ปุ่มที่เรียงต่อกันในมือถือกว้างเท่ากันหมด', 'ไฟล์ปฏิทินจากหน้าวันนี้เป็นภาษาไทยแล้ว', 'หน้าข้อมูลวันเกิดบอกครบทั้ง 13 ศาสตร์ว่านับเวลาเกิดอย่างไร'] } },
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'Three fixes in the Chinese and Korean arts',
+      notes: [
+        'If you were born in Samoa, Tonga, the Chatham Islands, Kiritimati, eastern Fiji or the far east of Russia, Bazi, Korean Saju and Zi Wei now read you by the right day. Before, they were a day out.',
+        'In western Europe in summer, and in western China, the Korean hours just after midnight now have the right name in Good days.',
+        'Bazi’s day no longer talks about a partner to anyone under 18.',
+      ],
+    },
+    th: {
+      title: 'แก้ 3 จุดในดวงจีนและดวงเกาหลี',
+      notes: [
+        'คนที่เกิดในซามัว ตองกา หมู่เกาะแชทัม เกาะคิริติมาส ฟิจิฝั่งตะวันออก หรือรัสเซียฝั่งตะวันออกสุด ดวงจีนปาจื้อ จื่อเวย และดวงเกาหลีใช้วันเกิดถูกวันแล้ว ก่อนหน้านี้คลาดไปหนึ่งวัน',
+        'ในหน้าหาฤกษ์ ยามแบบเกาหลีช่วงหลังเที่ยงคืนของยุโรปตะวันตกในหน้าร้อนและจีนฝั่งตะวันตก ขึ้นชื่อถูกแล้ว',
+        'ดวงจีนรายวันของคนอายุไม่ถึง 18 จะไม่พูดเรื่องคู่แล้ว',
+      ],
+    },
+  },
   {
     date: '2026-12-23',
     en: {
@@ -16,6 +36,7 @@ export const CHANGELOG: ChangeEntry[] = [
       notes: [
         'Type your birth town in Thai or English. Every Thai province and big cities around the world are found without internet too.',
         'If a year is too short or a town isn’t found, the app says so beside the box. Half a date never replaces the one you saved.',
+        'If you couldn’t find your town before, check your birth place once in Birth details. The app may have used Bangkok for you.',
         'Back closes what you opened before it leaves the page.',
       ],
     },
@@ -24,6 +45,7 @@ export const CHANGELOG: ChangeEntry[] = [
       notes: [
         'พิมพ์ชื่อเมืองเกิดเป็นภาษาไทยหรืออังกฤษก็ได้ ถึงไม่มีเน็ตก็ค้นเจอทุกจังหวัดในไทยและเมืองใหญ่ทั่วโลก',
         'ใส่ปีไม่ครบหรือหาเมืองไม่เจอ แอปบอกตรงช่องนั้นเลย และวันเกิดเดิมจะไม่หายถ้ายังแก้ไม่เสร็จ',
+        'ถ้าเคยหาเมืองเกิดไม่เจอ ลองเปิดหน้าข้อมูลวันเกิดดูอีกที ก่อนหน้านี้แอปอาจใช้กรุงเทพฯ แทนเมืองของคุณ',
         'กดย้อนกลับแล้วปิดหน้าต่างที่เปิดอยู่ก่อน ไม่ออกจากหน้านั้นทันที',
       ],
     },

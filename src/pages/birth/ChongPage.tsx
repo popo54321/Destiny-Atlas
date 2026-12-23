@@ -51,7 +51,7 @@ export default function ChongPage({ go }: TabProps) {
   )
   // The clash year, or the unlucky ages of Thailand and Japan (ROADMAP J44).
   const shelfSwitch = (
-    <div className="shelf-switch" role="group" aria-label={w.title}>
+    <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
       {(['chong', 'ages'] as const).map((s) => (
         <button key={s} type="button" className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
           {s === 'chong' ? words.ages.toChong : words.ages.toAges}

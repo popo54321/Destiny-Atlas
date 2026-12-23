@@ -72,7 +72,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
       <h2>📲 {w.appAndUpdates}</h2>
       <p className="small">{w.youHave(buildDate(BUILD, lang), kindText)}</p>
       <p className="small muted">{w.updatesArriveByThemselves}</p>
-      <div className="app-card-row">
+      <div className="btn-row">
         <button className="btn" onClick={() => void runCheck()} disabled={check === 'busy'}>
           🔍 {check === 'busy' ? w.checking : w.checkForNewVersion}
         </button>
@@ -126,7 +126,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
 
       <div>
       <h3>{w.getTheApp}</h3>
-      <div className="app-card-row">
+      <div className="btn-row">
         <a className={`btn${androidBrowser ? '' : ' secondary'}`} href={ANDROID_APK_URL} download>
           🤖 {w.downloadForAndroid}
         </a>

@@ -5,6 +5,9 @@
 .read-who .link { min-height: 2.75rem; padding: 0 0.2rem; }
 .read-origin { margin: 0.2rem 0 0; }
 .read-origin > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; color: var(--accent); font-weight: 600; }
+.read-origin > summary, .together-more > summary { gap: 0.4rem; }
+.read-origin > summary::before, .together-more > summary::before { content: '▸'; color: var(--accent); }
+.read-origin[open] > summary::before, .together-more[open] > summary::before { content: '▾'; }
 .read-origin p { margin: 0 0 0.4rem; }
 .group-head h2, .family-head h2 { margin-bottom: 0; }
 .group-page > .art-section { margin: 0.5rem 0 0.8rem; }

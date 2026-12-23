@@ -59,12 +59,10 @@ export interface FlyingStarsWords {
   timeliness: Record<Timeliness, { zh: string; en: string }>
   pairText: Record<string, string>
   formation: Record<FormationId, { zh: string; en: string; text: string; good: boolean | null }>
-  mansion: Record<MansionStar, { zh: string; en: string; text: string; use: string }>
+  mansion: Record<MansionStar, { zh: string; en: string; text: string }>
   kua: Record<Star, { trigram: string; nature: string }>
   officer: Record<string, { zh: string; en: string; text: string }>
   room: typeof ROOM_TEXT
-  elementCure: Record<Element, string>
-  plainKua: Record<Star, { image: string; short: string }>
   plainFormation: Record<FormationId, string>
   /** A pattern that belonged to an earlier 20 years, in plain words; the others keep plainFormation. */
   pastFormation: (f: FormationId, from: number, to: number) => string
@@ -74,8 +72,6 @@ export interface FlyingStarsWords {
   monthName: string[]
   /** Start of solar month i (0 = the 寅 month), short: "4 Feb". */
   solarStart: (i: number) => string
-  /** The same start written out: "4 February". */
-  solarStartFull: (i: number) => string
   group: Record<Group, string>
   /** A day of the month in full: "15 December 2026". */
   date: (day: number, month: number, year: number) => string

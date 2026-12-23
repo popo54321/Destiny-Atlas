@@ -77,9 +77,9 @@ function EntryForm({ start, onDone }: { start: DiaryDraft; onDone: (kept: boolea
           </select>
         </div>
       )}
-      <div className="dream-calls">
-        <button type="submit" className="btn dream-tall">{w.save}</button>
-        <button type="button" className="btn secondary dream-tall" onClick={cancel}>{w.cancel}</button>
+      <div className="btn-row short">
+        <button type="submit" className="btn">{w.save}</button>
+        <button type="button" className="btn secondary" onClick={cancel}>{w.cancel}</button>
       </div>
     </form>
   )
@@ -113,7 +113,7 @@ function DiaryOfPerson({ start, back, onBack, onDream }: DiaryProps) {
   })
   const [full, setFull] = useState(false)
   return (
-    <ShelfDetail title={`📔 ${w.title}`} sub={people.people.length > 1 || person.form.name.trim() ? w.of(name) : undefined} back={back} onBack={onBack}>
+    <ShelfDetail stacked title={`📔 ${w.title}`} sub={people.people.length > 1 || person.form.name.trim() ? w.of(name) : undefined} back={back} onBack={onBack}>
       <Part title={w.privateTitle}>
         <p>{w.privateText}</p>
         {entries.length > 0 && <button type="button" className="btn secondary dream-tall" onClick={downloadPeople}>{w.backup}</button>}
@@ -141,9 +141,9 @@ function DiaryOfPerson({ start, back, onBack, onDream }: DiaryProps) {
               </div>
             )}
             {!editing && (
-              <div className="dream-calls">
-                <button type="button" className="btn secondary dream-tall" onClick={() => setEditing(e)}>{w.edit}</button>
-                <button type="button" className="btn secondary dream-tall" onClick={() => confirm(w.deleteAsk(diaryDate(e.date, lang))) && deleteEntry(e.id)}>{w.remove}</button>
+              <div className="btn-row short">
+                <button type="button" className="btn secondary" onClick={() => setEditing(e)}>{w.edit}</button>
+                <button type="button" className="btn secondary" onClick={() => confirm(w.deleteAsk(diaryDate(e.date, lang))) && deleteEntry(e.id)}>{w.remove}</button>
               </div>
             )}
             {/* A dream that may be about being hurt gets the people to call, not a chat. */}

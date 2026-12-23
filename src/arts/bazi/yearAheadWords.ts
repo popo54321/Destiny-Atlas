@@ -2,7 +2,7 @@
 // pillar, the 立春 that turns the Chinese year, and a new ten-year luck pillar. The plain words come
 // from PLAIN_LUCK (plainLuck.ts), so the page says what Readings says.
 import type { Branch, Stem } from '../../core/ganzhi/index.ts'
-import { andList as list } from '../../core/text/index.ts'
+import { andList as list, cap } from '../../core/text/index.ts'
 import { areasOf } from './areas.ts'
 import type { Verdict } from './flow.ts'
 import { BEHIND, PLAIN_LUCK, type PlainFacts } from './plainLuck.ts'
@@ -22,7 +22,6 @@ export interface BaziYaWords {
   periodText: (f: PlainFacts, o: { from: number; to: number; mid: number }) => string
 }
 
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const VERDICT_WORD: Record<Verdict, string> = { favourable: 'a good year', mixed: 'a mixed year', challenging: 'a year that needs care' }
 
 /** Areas to take care of, areas that help, and the ones that are both. */

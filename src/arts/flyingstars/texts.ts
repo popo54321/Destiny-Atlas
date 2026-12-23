@@ -1,7 +1,7 @@
 import type { Element, Palace, Star } from '../../core/luoshu/index.ts'
 import type { FormationId, MansionStar, Timeliness } from './flyingstars.ts'
 
-export const PALACE_EN: Record<Palace, string> = { C: 'centre', NW: 'north-west', W: 'west', NE: 'north-east', S: 'south', N: 'north', SW: 'south-west', E: 'east', SE: 'south-east' }
+export { PALACE_EN } from '../../core/luoshu/index.ts'
 export const PALACE_ZH: Record<Palace, string> = { C: '中宮', NW: '乾', W: '兌', NE: '艮', S: '離', N: '坎', SW: '坤', E: '震', SE: '巽' }
 
 export interface FlyingStarText {
@@ -11,22 +11,19 @@ export interface FlyingStarText {
   timely: string
   /** What it brings out of season. */
   untimely: string
-  /** Family member and body area linked to its trigram. */
-  person: string
-  body: string
 }
 
 /** The nine stars as they are read in Xuan Kong. */
 export const STAR_FS: Record<Star, FlyingStarText> = {
-  1: { zh: '一白貪狼', name: 'One White, the Greedy Wolf', timely: 'wisdom, career moves, fame through learning, helpful travel and new romance', untimely: 'worry, drifting, cold, kidney and ear strain, and romance that ends in gossip', person: 'middle son', body: 'kidneys, ears and blood' },
-  2: { zh: '二黑巨門', name: 'Two Black, the Giant Door', timely: 'land, property, steady savings and a strong mother figure', untimely: 'illness and low energy (it is called the Sickness Star 病符), stomach upsets and worry for older women', person: 'mother', body: 'stomach and digestion' },
-  3: { zh: '三碧祿存', name: 'Three Jade, the Quarrel Star', timely: 'drive, growth, winning competitions and new ventures', untimely: 'arguments, lawsuits, theft and harsh words', person: 'eldest son', body: 'liver, feet and nerves' },
-  4: { zh: '四綠文曲', name: 'Four Green, the Literary Star', timely: 'study, writing, exams, good name and gentle romance', untimely: 'scandal, indecision, affairs and drifting plans', person: 'eldest daughter', body: 'thighs, breathing and the gall bladder' },
-  5: { zh: '五黃廉貞', name: 'Five Yellow, the Emperor of Bad Luck', timely: 'power and command (only in Period 5)', untimely: 'accidents, illness, loss and setbacks that pile up; it is the heaviest star and should be kept quiet', person: 'no one; it rules the centre', body: 'the whole system, especially digestion and swellings' },
-  6: { zh: '六白武曲', name: 'Six White, the Military Star', timely: 'authority, promotion, help from people above you and windfalls', untimely: 'loneliness at the top, stubbornness, legal trouble and head or lung strain', person: 'father', body: 'head, lungs and bones' },
-  7: { zh: '七赤破軍', name: 'Seven Red, the Broken Soldier', timely: 'money through talk, sales, sharp minds and intuition', untimely: 'robbery, cuts, gossip and arguments, and mouth or lung trouble', person: 'youngest daughter', body: 'mouth, teeth and lungs' },
-  8: { zh: '八白左輔', name: 'Eight White, the Left Assistant', timely: 'wealth, property, steady growth and good fortune for young people', untimely: 'mild stagnation and money tied up in property', person: 'youngest son', body: 'hands, back and joints' },
-  9: { zh: '九紫右弼', name: 'Nine Purple, the Right Assistant', timely: 'celebration, fame, weddings, new beginnings and recognition', untimely: 'heat, temper, eye and heart strain and a higher fire risk', person: 'middle daughter', body: 'heart, eyes and blood pressure' },
+  1: { zh: '一白貪狼', name: 'One White, the Greedy Wolf', timely: 'wisdom, career moves, fame through learning, helpful travel and new romance', untimely: 'worry, drifting, cold, kidney and ear strain, and romance that ends in gossip' },
+  2: { zh: '二黑巨門', name: 'Two Black, the Giant Door', timely: 'land, property, steady savings and a strong mother figure', untimely: 'illness and low energy (it is called the Sickness Star 病符), stomach upsets and worry for older women' },
+  3: { zh: '三碧祿存', name: 'Three Jade, the Quarrel Star', timely: 'drive, growth, winning competitions and new ventures', untimely: 'arguments, lawsuits, theft and harsh words' },
+  4: { zh: '四綠文曲', name: 'Four Green, the Literary Star', timely: 'study, writing, exams, good name and gentle romance', untimely: 'scandal, indecision, affairs and drifting plans' },
+  5: { zh: '五黃廉貞', name: 'Five Yellow, the Emperor of Bad Luck', timely: 'power and command (only in Period 5)', untimely: 'accidents, illness, loss and setbacks that pile up; it is the heaviest star and should be kept quiet' },
+  6: { zh: '六白武曲', name: 'Six White, the Military Star', timely: 'authority, promotion, help from people above you and windfalls', untimely: 'loneliness at the top, stubbornness, legal trouble and head or lung strain' },
+  7: { zh: '七赤破軍', name: 'Seven Red, the Broken Soldier', timely: 'money through talk, sales, sharp minds and intuition', untimely: 'robbery, cuts, gossip and arguments, and mouth or lung trouble' },
+  8: { zh: '八白左輔', name: 'Eight White, the Left Assistant', timely: 'wealth, property, steady growth and good fortune for young people', untimely: 'mild stagnation and money tied up in property' },
+  9: { zh: '九紫右弼', name: 'Nine Purple, the Right Assistant', timely: 'celebration, fame, weddings, new beginnings and recognition', untimely: 'heat, temper, eye and heart strain and a higher fire risk' },
 }
 
 export const TIMELINESS_TEXT: Record<Timeliness, { zh: string; en: string }> = {
@@ -102,15 +99,15 @@ export const FORMATION_TEXT: Record<FormationId, { zh: string; en: string; text:
   heShiCouple: { zh: '夫婦合十', en: 'Couple sum of ten', good: true, text: 'In every palace the mountain and facing stars add up to ten, so the two charts work as partners.' },
 }
 
-export const MANSION_TEXT: Record<MansionStar, { zh: string; en: string; text: string; use: string }> = {
-  shengQi: { zh: '生氣', en: 'Life Breath', text: 'your best direction, for success, wealth and drive', use: 'Face it when you work, negotiate or study for exams. A front door or main desk here is ideal.' },
-  tianYi: { zh: '天醫', en: 'Heavenly Doctor', text: 'health, recovery and help from kind people', use: 'Point the head of the bed this way when you need rest or recovery, and use it for the kitchen stove\'s fire mouth in the old method.' },
-  yanNian: { zh: '延年', en: 'Long Life', text: 'relationships, harmony at home and long life', use: 'Good for the bed or the sofa where the family gathers; face it in talks where you need goodwill.' },
-  fuWei: { zh: '伏位', en: 'Stability', text: 'calm, clear thinking and personal growth', use: 'Good for meditation, study and quiet planning.' },
-  huoHai: { zh: '禍害', en: 'Mishaps', text: 'small setbacks, petty quarrels and minor illness', use: 'Fine for a store room, bathroom or utility room.' },
-  liuSha: { zh: '六煞', en: 'Six Killings', text: 'scandal, wasted effort and trouble in relationships', use: 'Fine for a toilet or store room; avoid facing it in meetings.' },
-  wuGui: { zh: '五鬼', en: 'Five Ghosts', text: 'fire, theft and betrayal by people around you', use: 'Keep heat sources safe here; fine for a bathroom.' },
-  jueMing: { zh: '絕命', en: 'Total Loss', text: 'the worst direction, for loss, illness and broken plans', use: 'Never sleep with your head this way or face it at work; a toilet here is said to "press down" the bad luck.' },
+export const MANSION_TEXT: Record<MansionStar, { zh: string; en: string; text: string }> = {
+  shengQi: { zh: '生氣', en: 'Life Breath', text: 'your best direction, for success, wealth and drive' },
+  tianYi: { zh: '天醫', en: 'Heavenly Doctor', text: 'health, recovery and help from kind people' },
+  yanNian: { zh: '延年', en: 'Long Life', text: 'relationships, harmony at home and long life' },
+  fuWei: { zh: '伏位', en: 'Stability', text: 'calm, clear thinking and personal growth' },
+  huoHai: { zh: '禍害', en: 'Mishaps', text: 'small setbacks, petty quarrels and minor illness' },
+  liuSha: { zh: '六煞', en: 'Six Killings', text: 'scandal, wasted effort and trouble in relationships' },
+  wuGui: { zh: '五鬼', en: 'Five Ghosts', text: 'fire, theft and betrayal by people around you' },
+  jueMing: { zh: '絕命', en: 'Total Loss', text: 'the worst direction, for loss, illness and broken plans' },
 }
 
 export const KUA_TEXT: Record<Star, { trigram: string; nature: string }> = {
@@ -159,5 +156,3 @@ export const ELEMENT_CURE: Record<Element, string> = {
   earth: 'earth: stones, ceramics, yellow or beige colours and square shapes',
 }
 
-export const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-export const SOLAR_MONTH_START = ['4 Feb', '6 Mar', '5 Apr', '5 May', '6 Jun', '7 Jul', '7 Aug', '8 Sep', '8 Oct', '7 Nov', '7 Dec', '6 Jan']

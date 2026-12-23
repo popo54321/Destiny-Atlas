@@ -3,7 +3,7 @@ import {
   FLIGHT,
   PALACE_EN,
   PALACE_JA,
-  SOLAR_MONTH_START,
+  monthStartOf,
   STARS,
   monthPeriod,
   relation,
@@ -14,13 +14,12 @@ import {
   type Palace,
   type Period,
   type Star,
-  type YMD,
 } from './ninestar.ts'
 import { PALACE_TONE } from './texts.ts'
 import { lowerTone, periodEnd, starHits, visitor } from './hits.ts'
 import { HIT_WORDS } from './hitWords.ts'
 import { moveMonths } from './trip/plan.ts'
-import { MONTHS_EN } from '../../i18n/dates.ts'
+import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
 import { EN, NINESTAR_WORDS, type NineStarWords, type PeriodDirs } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 
@@ -47,7 +46,6 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
   const g = STARS[c.getsumei]
   const name = (s: Star) => starName(s, w)
   const hw = pick(HIT_WORDS, lang)
-  const dateOf = (d: YMD) => w.monthStart(`${d.day} ${MONTHS_EN[d.month - 1].slice(0, 3)}`, d.year)
 
   sections.push({
     id: 'core',
@@ -120,7 +118,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
     const thisYear = y === now.year
     const hits = starHits(p)
     const visit = visitor(p, c)
-    const hit = { hits, month: false, end: dateOf(periodEnd(p)) }
+    const hit = { hits, month: false, end: w.date(periodEnd(p)) }
     sections.push({
       id: thisYear ? 'year' : 'nextyear',
       title: w.year.title(thisYear, y),
@@ -139,12 +137,11 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
     const y = now.year + Math.floor((now.month - 1 + i) / 12)
     const p = monthPeriod(c, y, m)
     const d = dirSummary(p.dirs, w)
-    const gy = m === 12 ? y + 1 : y
-    tones.push({ start: w.monthStart(SOLAR_MONTH_START[m - 1], gy), palace: p.mine })
+    tones.push({ start: w.date(monthStartOf(y, m)), palace: p.mine })
     const hits = starHits(p)
     months.push(
       w.months.bullet({
-        start: w.monthStartShort(SOLAR_MONTH_START[m - 1], gy),
+        start: w.shortDate(monthStartOf(y, m)),
         branch: p.branch,
         centre: STARS[p.center].ja,
         palace: w.palaceShort(p.mine),
@@ -172,7 +169,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
   const bestDir = yp.dirs.find((d) => d.status === 'best') ?? yp.dirs.find((d) => d.status === 'good')
   const dir = bestDir ? w.palace[bestDir.palace] : null
   const move = moveMonths(c, now, 2)
-  const moves = w.advice.moveMonths(move.map((m) => ({ start: w.monthStart(SOLAR_MONTH_START[m.month - 1], m.month === 12 ? m.year + 1 : m.year), dirs: m.sides.map((s) => w.palace[s]) })))
+  const moves = w.advice.moveMonths(move.map((m) => ({ start: w.date(monthStartOf(m.year, m.month)), dirs: m.sides.map((s) => w.palace[s]) })))
   sections.push({
     id: 'advice',
     title: w.advice.title,
@@ -214,7 +211,8 @@ export function nineStarText(c: NineStarChart, name?: string, today: Date = new 
     const y = now.year + Math.floor((now.month - 1 + i) / 12)
     const p = monthPeriod(c, y, m)
     const d = dirSummary(p.dirs)
-    lines.push(`Month ${p.branch} (from ${SOLAR_MONTH_START[m - 1]}): centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}${hitText(p)}`)
+    const start = monthStartOf(y, m)
+    lines.push(`Month ${p.branch} (from ${start.day} ${SHORT_MONTHS_EN[start.month - 1]}): centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}${hitText(p)}`)
   }
   return lines.join('\n')
 }

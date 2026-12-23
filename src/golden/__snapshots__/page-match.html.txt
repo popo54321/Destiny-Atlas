@@ -103,9 +103,9 @@
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
-<div class="mt-days" data-no-ask="true">
-<a class="btn secondary mt-link" href="#gooddays">Find a wedding day for both of you</a>
-<a class="btn secondary mt-link" href="#gooddays">Find a day to move in together</a>
+<div class="btn-row mt-days" data-no-ask="true">
+<a class="btn secondary" href="#gooddays">Find a wedding day for both of you</a>
+<a class="btn secondary" href="#gooddays">Find a day to move in together</a>
 </div>
 <details class="fold fold-main mt-why">
 <summary class="btn fold-main-btn" data-no-ask="true">
@@ -1128,7 +1128,7 @@
 <li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>
 <li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
 </li>
-<li>Overall, the match is called good, or one that needs care, when clearly more arts lean that way, by at least a third of them.</li>
+<li>The overall answer is an average, with one voice for each tradition: three Chinese arts together count as much as one Korean art, and the tradition you follow most counts twice. Traditions that say neither good nor bad are left out. So the answer can be good though fewer than half of the arts say so.</li>
 <li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>
 <li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>
 </ul>
@@ -1239,9 +1239,9 @@
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
-<div class="mt-days" data-no-ask="true">
-<a class="btn secondary mt-link" href="#gooddays">Find a wedding day for both of you</a>
-<a class="btn secondary mt-link" href="#gooddays">Find a day to move in together</a>
+<div class="btn-row mt-days" data-no-ask="true">
+<a class="btn secondary" href="#gooddays">Find a wedding day for both of you</a>
+<a class="btn secondary" href="#gooddays">Find a day to move in together</a>
 </div>
 <details class="fold fold-main mt-why">
 <summary class="btn fold-main-btn" data-no-ask="true">
@@ -2264,7 +2264,7 @@
 <li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>
 <li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
 </li>
-<li>Overall, the match is called good, or one that needs care, when clearly more arts lean that way, by at least a third of them.</li>
+<li>The overall answer is an average, with one voice for each tradition: three Chinese arts together count as much as one Korean art, and the tradition you follow most counts twice. Traditions that say neither good nor bad are left out. So the answer can be good though fewer than half of the arts say so.</li>
 <li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>
 <li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>
 </ul>

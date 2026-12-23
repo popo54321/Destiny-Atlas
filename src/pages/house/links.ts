@@ -1,12 +1,16 @@
 // Where the Lucky home page sends people: the Flying Stars house chart (on
 // Readings) and Good days, opened on a purpose.
-import { groupOfArt, saveGroupChoice } from '../../systems/groups.ts'
+import { getLensState, lensArts, setLens, withArt } from '../../shared/lens/lens.ts'
+import { groupOfArt } from '../../systems/groups.ts'
+import { askReading } from '../readings/handoff.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { today } from '../gooddays/choices.ts'
 
-/** Opens Readings on the group that holds Flying Stars. */
+/** Opens Readings with the house chart open. Readings shows only what is in "What to see", so feng shui joins it first. */
 export function openHouseChart(go: (tab: string) => void): void {
-  saveGroupChoice(groupOfArt('flyingstars'))
+  const { lens } = getLensState()
+  if (!lensArts(lens).includes('flyingstars')) setLens(withArt(lens, 'flyingstars'))
+  askReading({ culture: groupOfArt('flyingstars'), art: 'flyingstars' })
   go('read')
 }
 

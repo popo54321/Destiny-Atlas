@@ -122,14 +122,14 @@ export function ziweiDay(ctx: DayCtx): ArtDay | null {
     let next: { pos: number; base: number } | undefined
     const slots: TimeSlot[] = doubleHours(0).map((p) => {
       const i = BRANCHES.indexOf(p.branch)
-      let stem = STEMS[(base + i) % 10] as Stem
+      let stem = STEMS[(base + i) % 10]
       let pos = mod(f.dayPos + i)
       if (p.part === 1) {
         if (!next) {
           const g = flowDay(c, nd.getUTCFullYear(), nd.getUTCMonth() + 1, nd.getUTCDate())
           next = { pos: g.dayPos, base: (STEMS.indexOf(g.dayStem) % 5) * 2 }
         }
-        stem = STEMS[next.base] as Stem
+        stem = STEMS[next.base]
         pos = next.pos
       }
       const { s, why, bad } = hour(stem, pos)

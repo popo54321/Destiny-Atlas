@@ -6,7 +6,7 @@ import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const EN: FestivalWords = {
   title: 'Festivals and offerings',
-  intro: 'The festivals and holy days of six traditions, with their dates worked out for any year. Open one to see what it is for, what people offer, what they do, and an easy way to join in if it is new to you.',
+  intro: 'The festivals and holy days of Thailand, its neighbours and the rest of the world, with their dates worked out for any year. Open one to see what it is for, what people offer, what they do, and an easy way to join in if it is new to you.',
   notice: 'Temples and families keep these days in their own ways, and a lunar date can differ by a day from place to place. Check with your temple or shrine if the exact day matters.',
   cowAlt: 'The cow, carrying a red lantern',
   culture: 'Tradition',

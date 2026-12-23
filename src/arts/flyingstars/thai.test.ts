@@ -13,7 +13,7 @@ const BANNED_TH = ['ดาว', 'ยุค', 'กัว', 'ห้าเหลื
 /** Any Latin letter: the Thai reading keeps no English or pinyin. */
 const LATIN = /[A-Za-z]/
 
-const tables = ['starFs', 'timeliness', 'pairText', 'formation', 'mansion', 'kua', 'officer', 'room', 'elementCure', 'plainKua', 'plainFormation', 'palace'] as const
+const tables = ['starFs', 'timeliness', 'pairText', 'formation', 'mansion', 'kua', 'officer', 'room', 'plainFormation', 'palace'] as const
 
 describe('Flying Stars in Thai', () => {
   it('has every table filled for every key', () => {

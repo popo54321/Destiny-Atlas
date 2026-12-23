@@ -95,18 +95,18 @@ export function Directions({ go }: { go: (tab: string) => void }) {
       <h4>{w.partTitle}</h4>
       <p className="small">{w.partText}</p>
       <Disturbed mine={dirs ? dirs.good.map((r) => r.palace) : []} />
-      <p className="house-actions" data-no-ask>
-        <span className="small muted">{w.dirHowToFace}</span>
-        <button className="btn secondary" onClick={() => go('compass')}>
-          🧭 {w.compassButton}
-        </button>
-      </p>
-      <p className="house-actions" data-no-ask>
-        <button className="btn" onClick={() => openHouseChart(go)}>
-          {w.houseChart}
-        </button>
-        <span className="small muted">{w.houseChartNote}</span>
-      </p>
+      <div className="house-actions" data-no-ask>
+        <p className="small muted">{w.dirHowToFace}</p>
+        <p className="small muted">{w.houseChartNote}</p>
+        <div className="btn-row">
+          <button className="btn secondary" onClick={() => go('compass')}>
+            🧭 {w.compassButton}
+          </button>
+          <button className="btn" onClick={() => openHouseChart(go)}>
+            {w.houseChart}
+          </button>
+        </div>
+      </div>
       <AskAi title={w.dirTitle} people={dirs ? undefined : []} />
     </section>
   )

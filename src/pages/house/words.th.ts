@@ -1,5 +1,5 @@
 // The Thai words of the Home page. The English is in words.ts.
-import { thaiYear } from '../../i18n/thai.ts'
+import { thaiOf, thaiYear } from '../../i18n/thai.ts'
 import type { HouseWords } from './words.types.ts'
 import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
@@ -43,7 +43,7 @@ export const TH: HouseWords = {
   beliefNote: 'เป็นสิ่งที่คนเชื่อและเล่าต่อกันมา ไม่มีใครรับประกันได้ว่าบ้านจะนำโชค',
   dirTitle: 'ทิศดีของคุณตามฮวงจุ้ยจีน',
   dirIntro: 'ฮวงจุ้ยจีนให้แต่ละคนมีทิศดี 4 ทิศและทิศที่ควรเลี่ยง 4 ทิศ คิดจากปีเกิด คนนิยมใช้เลือกว่าประตูหน้าบ้าน เตียง และโต๊ะทำงานควรหันไปทางไหน (เป็นวิธีแปดทิศ หรือ ปาจ๋าย 八宅)',
-  dirFor: (name, year, male) => `ของ ${name} ปีเกิดตามปฏิทินฮวงจุ้ย ${thaiYear(year)} นับแบบ${male ? 'ผู้ชาย' : 'ผู้หญิง'}`,
+  dirFor: (name, year, male) => `${thaiOf(name)} ปีเกิดตามปฏิทินฮวงจุ้ย ${thaiYear(year)} นับแบบ${male ? 'ผู้ชาย' : 'ผู้หญิง'}`,
   dirGood: 'ทิศที่ดีกับคุณ',
   dirBad: 'ทิศที่ไม่ค่อยดีกับคุณ',
   dirUse: {

@@ -4,17 +4,16 @@
 // already keeps, so nothing is worked out once per window.
 import { Lunar, Solar } from 'lunar-typescript'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
-import type { Branch, Stem } from '../../core/ganzhi/index.ts'
+import type { Branch, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import type { YMD } from '../../core/time/index.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
 import { meetMonth, meetPillar, meetYear } from './flow.ts'
 import { plainFacts } from './plainLuck.ts'
-import type { TenGod } from '../../core/ganzhi/index.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
-
-const VERDICT_TONE = { favourable: 'good', mixed: 'mixed', challenging: 'hard' } as const
+import { VERDICT_TONE } from '../../lifeperiods/scale.ts'
+import { DAY_TOPICS } from '../../core/agree/index.ts'
 
 /**
  * The month's topics. The pillar's verdict (favourable +1, mixed 0, challenging −1) is the mood of
@@ -28,7 +27,7 @@ export function baziMonthTopics(verdict: 'favourable' | 'mixed' | 'challenging',
   const s = verdict === 'favourable' ? 1 : verdict === 'challenging' ? -1 : 0
   const touched = new Set(gods.flatMap(godTopics))
   const out: Partial<Record<DayTopic, number>> = {}
-  for (const t of ['work', 'money', 'love', 'health', 'travel', 'study', 'home'] as const) out[t] = s * (touched.has(t) ? 2 : 1)
+  for (const t of DAY_TOPICS) out[t] = s * (touched.has(t) ? 2 : 1)
   if (gods.includes('劫财')) out.money = Math.max(-2, out.money! - 1)
   return out
 }

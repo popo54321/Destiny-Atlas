@@ -1,5 +1,5 @@
 // The shape of the words in words.ts and words.th.ts, as a type only.
-import type { DayTopic, MatchTopic, TraditionId, Verdict } from './types.ts'
+import type { DayTopic, MatchTopic, RowResult, TraditionId, Verdict } from './types.ts'
 
 export interface AgreeWords {
   /** The five results, as a short label. */
@@ -13,8 +13,8 @@ export interface AgreeWords {
   /** The tradition's everyday name and, in small type, its own name. */
   tradition: Record<TraditionId, string>
   traditionNative: Record<TraditionId, string>
-  /** "3 of 4 traditions agree". */
-  agreeCount: (agree: number, total: number) => string
+  /** "3 of 4 traditions say good, 1 says neither": how many stand where, so the count never argues with the result beside it. */
+  agreeCount: (r: Pick<RowResult, 'verdict' | 'traditions'>) => string
   /** With a purpose: "Good for signing a contract." */
   forPurpose: (v: Verdict, purpose: string) => string
   noViewFor: (purpose: string) => string

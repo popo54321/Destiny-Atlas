@@ -3,19 +3,18 @@
 // 五黃, 二黑, 三煞 and the breakers sit this year and month, which matters most for moving and
 // renovation. With a Ming Gua, it also names the person's good directions that are clear this month.
 import { CLASH_USE, CLASH_YEAR_GOOD_USE, CLASH_YEAR_USE, STAR_USE } from '../../calendar/gooddays/hourUse.ts'
-import type { Star } from '../../core/luoshu/index.ts'
-import { solarYearMonth } from '../../core/luoshu/index.ts'
+import { solarYearMonth, type Star } from '../../core/luoshu/index.ts'
 import { fsDay, type Activity } from './calendarDays.ts'
-import { BRANCHES, monthOverlay, periodOfYear, periodStart, yearOverlay, type Palace } from './flyingstars.ts'
+import { monthOverlay, periodOfYear, periodStart, yearOverlay, type Palace } from './flyingstars.ts'
 import { A } from '../../astro/ephemeris.ts'
-import type { Branch } from '../../core/ganzhi/index.ts'
+import { BRANCHES, clashes, type Branch } from '../../core/ganzhi/index.ts'
 import { doubleHours } from '../../calendar/gooddays/doubleHours.ts'
 import { Tally, type ArtDay, type DayCtx, type SlotRating, type TimeSlot, type YMD } from '../../calendar/gooddays/types.ts'
 import { ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
 import type { FsAffliction, FsStarWhy } from './goodDaysWords.ts'
-import { dateAtOffset } from '../../core/time/index.ts'
+import { dateAtOffset, ymdNumber } from '../../core/time/index.ts'
 
 const ACT: Record<string, Activity | undefined> = {
   move: 'move', property: 'move', bed: 'move',
@@ -83,7 +82,7 @@ export function flyingStarsDay(ctx: DayCtx): ArtDay {
 
   // Year breaker day and the person's clash.
   const yb = sy.yearBranch
-  if (d.branch === BRANCHES[(BRANCHES.indexOf(yb) + 6) % 12] && pid !== 'funeral') t.block(w.yearBreaker(d.branch, yb))
+  if (clashes(d.branch, yb) && pid !== 'funeral') t.block(w.yearBreaker(d.branch, yb))
   if (ctx.person && d.clash === ctx.person.solarYearBranch) t.bad(2, w.clashBirth(ctx.person.solarYearBranch))
 
   // Afflicted directions this year and month, for moving and building.
@@ -140,8 +139,8 @@ function solstices(year: number) {
  * (on 子午卯酉, 辰戌丑未 and 寅申巳亥 days) and rises hour by hour; from the summer solstice day it
  * starts at 9, 6 or 3 and falls.
  */
-export function hourStar(d: YMD, dayBranch: string, hourIndex: number): Star {
-  const n = d.year * 10000 + d.month * 100 + d.day
+export function hourStar(d: YMD, dayBranch: Branch, hourIndex: number): Star {
+  const n = ymdNumber(d)
   const s = solstices(d.year)
   const rising = n >= s.dec || n < s.june
   const g = BRANCHES.indexOf(dayBranch) % 3
@@ -173,7 +172,7 @@ function rateStar(star: Star, pid: string, period: Star): { rating: SlotRating; 
 
 const DOWN: Record<SlotRating, SlotRating> = { good: 'fair', fair: 'poor', poor: 'poor' }
 
-function hourSlots(ctx: DayCtx, dayBranch: string, words: GoodDaysWords, period: Star): TimeSlot[] {
+function hourSlots(ctx: DayCtx, dayBranch: Branch, words: GoodDaysWords, period: Star): TimeSlot[] {
   const w = words.flyingstars
   const pid = ruleId(ctx.purpose)
   const nd = new Date(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day + 1))
@@ -190,18 +189,18 @@ function hourSlots(ctx: DayCtx, dayBranch: string, words: GoodDaysWords, period:
     let rating = r.rating
     let use = STAR_USE[star]
     const notes = [w.hourStar(star, r.why)]
-    if (BRANCHES[(BRANCHES.indexOf(db) + 6) % 12] === p.branch) {
+    if (clashes(db, p.branch)) {
       rating = 'poor'
       use = CLASH_USE
       notes.push(w.hourBreaker(db))
     }
-    if (mine && BRANCHES[(BRANCHES.indexOf(mine) + 6) % 12] === p.branch) {
+    if (mine && clashes(mine, p.branch)) {
       rating = DOWN[rating]
       // The star's own words would praise an hour the clash holds back, so the advice names the clash.
       if (use !== CLASH_USE) use = rating === 'fair' ? CLASH_YEAR_GOOD_USE : CLASH_YEAR_USE
       notes.push(w.hourClashBirth(mine))
     }
-    const label = w.hourLabel({ branch: p.branch as Branch, star, late })
+    const label = w.hourLabel({ branch: p.branch, star, late })
     return { from: p.from, to: p.to, rating, label, note: words.semi(notes), use }
   })
 }

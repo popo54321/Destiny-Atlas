@@ -1,7 +1,6 @@
 /* Feng shui compass (J9). Shared colour tokens only; every button at least 44 px tall. */
 .compass-page .card h3 { margin: 0 0 0.4rem; }
 .compass-card, .compass-answer { margin-bottom: 0.8rem; }
-.compass-actions { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; align-items: center; }
 .compass-page .btn { min-height: 2.75rem; }
 .compass-live { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; }
 .compass-read { flex: 1 1 14rem; min-width: 0; }

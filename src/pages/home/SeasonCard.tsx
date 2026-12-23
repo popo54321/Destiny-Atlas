@@ -82,7 +82,7 @@ function Card({ season, today, onGo }: { season: Season & { id: SeasonId }; toda
       )}
       {chong && <Clash year={year} />}
       {id === 'songkran' && <p>{w.songkran(`${shortDate(date.start, lang)} – ${shortDate(lastDay(date), lang)}`)}</p>}
-      <div className="season-go">
+      <div className="btn-row">
         {id === 'newyear' && button(w.toYear, () => onGo('year'), true)}
         {chong && button(w.toChong, () => onGo('chong'), id === 'chinese')}
         {id === 'chinese' && button(w.toChinese, festival('chinese-new-year'))}

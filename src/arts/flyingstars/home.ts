@@ -1,6 +1,6 @@
 // Reading a home's chart sector by sector, and the saved homes.
-import type { Star } from '../../core/luoshu/index.ts'
-import { CTRL, FLIGHT, GEN, GOOD_MANSIONS, elementOf, houseGua, groupOf, natalChart, periodStart, timeliness, timely, isPastFormation, type Afflictions, type FormationId, type KuaProfile, type MansionStar, type NatalChart, type Palace, type Timeliness } from './flyingstars.ts'
+import { CTRL, GEN, type Star } from '../../core/luoshu/index.ts'
+import { FLIGHT, GOOD_MANSIONS, elementOf, houseGua, groupOf, natalChart, periodStart, timeliness, timely, isPastFormation, type Afflictions, type FormationId, type KuaProfile, type MansionStar, type NatalChart, type Palace, type Timeliness } from './flyingstars.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { ROOM_KINDS, type BedMate, type HomeAdvice, type LayoutMood, type OutsidePlan, type RoomPlan, type VisitKind } from './home.types.ts'
 import { cleanOutside } from './place.ts'

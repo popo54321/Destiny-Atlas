@@ -1,5 +1,6 @@
 // The Thai words of how the arts are combined. The English is in words.ts.
 import { thaiList } from '../../i18n/thai.ts'
+import { sidesTaken } from './engine.ts'
 import { CUT, SOLO_CUT } from './types.ts'
 import type { AgreeWords } from './words.types.ts'
 
@@ -11,7 +12,13 @@ export const TH: AgreeWords = {
   match: { overall: 'ภาพรวม', talking: 'การพูดคุย', money: 'เรื่องเงิน', family: 'ครอบครัว', passion: 'ความดึงดูดใจ' },
   tradition: { chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', thaiIndian: 'ไทยและอินเดีย', western: 'ตะวันตก', burmese: 'พม่า', tibetan: 'ทิเบต', javabali: 'ชวาและบาหลี' },
   traditionNative: { chinese: '中華', japanese: '日本', korean: '한국', thaiIndian: 'ไทย · भारत', western: 'Western', burmese: 'မြန်မာ', tibetan: 'བོད', javabali: 'weton · dewasa' },
-  agreeCount: (agree, total) => (total === 1 ? 'มีตำราเดียวที่ดูเรื่องนี้' : `${agree} ใน ${total} ตำราเห็นตรงกัน`),
+  agreeCount: (r) => {
+    const total = r.traditions.length
+    if (total === 1) return 'มีตำราเดียวที่ดูเรื่องนี้'
+    const says = { good: 'ว่าดี', mixed: 'ว่ากลางๆ', avoid: 'ว่าไม่ดี' }
+    const [first, ...rest] = sidesTaken(r)
+    return `${first.n} ใน ${total} ตำรา${says[first.side]}${rest.length ? ` อีก ${rest.map(({ side, n }) => `${n} ตำรา${says[side]}`).join(' และ ')}` : ''}`
+  },
   forPurpose: (v, p) =>
     ({
       veryGood: `ดีมากสำหรับ${p}`,

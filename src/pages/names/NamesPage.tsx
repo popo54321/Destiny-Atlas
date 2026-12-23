@@ -55,7 +55,7 @@ export default function NamesPage({ go }: TabProps) {
         <p>{w.intro}</p>
         <ThaiWay text={w.thaiResult} />
       </ShelfIntro>
-      <div className="shelf-switch" role="group" aria-label={w.title}>
+      <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
         {PARTS.map((p) => (
           <button key={p} className={`btn${part === p ? '' : ' secondary'}`} aria-pressed={part === p} onClick={() => setPart(p)}>
             {n.kinds[p]}

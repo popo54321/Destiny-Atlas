@@ -2,9 +2,11 @@
 // Pure functions: the 24 mountains, the natal chart of a home (下卦 and 替卦),
 // its formations, the annual and monthly overlay, the yearly afflictions, and
 // the personal Ming Gua (命卦).
-import { FLIGHT, STARS, board, monthStar, solarYearMonth, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { FLIGHT, STARS, board, groupOf, kuaNumber, mansions, monthStar, solarYearMonth, yearStar, type Board, type Element, type MansionStar, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { BRANCHES, yearPillar, type Branch } from '../../core/ganzhi/index.ts'
 
 export { FLIGHT, type Palace, type Star }
+export { BAD_MANSIONS, GOOD_MANSIONS, groupOf, kuaNumber, mansions, type MansionStar } from '../../core/luoshu/index.ts'
 
 type Yuan = 'earth' | 'heaven' | 'man'
 
@@ -112,8 +114,6 @@ interface StarFlight {
   /** The star that goes into the centre (the replacement star in 替卦). */
   center: Star
   forward: boolean
-  /** The mountain whose yin or yang decided the flight. */
-  ruler: Mountain | null
 }
 
 export type FormationId =
@@ -168,10 +168,10 @@ const VOID_FROM = 6
  */
 function starFlight(n: Star, yuan: Yuan, period: Star, method: ChartMethod): StarFlight {
   const home = n === 5 ? NUM_PALACE[period] : NUM_PALACE[n]
-  if (home === 'C') return { original: n, center: n, forward: true, ruler: null } // only in period 5, where 5 never reaches a side palace
+  if (home === 'C') return { original: n, center: n, forward: true } // only in period 5, where 5 never reaches a side palace
   const ruler = MOUNTAINS.find((m) => m.palace === home && m.yuan === yuan)!
   const center = method === 'replacement' && n !== 5 ? ruler.replacement : n
-  return { original: n, center, forward: ruler.yang, ruler }
+  return { original: n, center, forward: ruler.yang }
 }
 
 export function natalChart(period: Star, facingDeg: number, force?: ChartMethod): NatalChart {
@@ -271,20 +271,16 @@ export const timely = (t: Timeliness) => t === 'prosperous' || t === 'growing'
 
 // ---------- Elements ----------
 
-export const GEN: Record<Element, Element> = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' }
-export const CTRL: Record<Element, Element> = { water: 'fire', fire: 'metal', metal: 'wood', wood: 'earth', earth: 'water' }
 export const elementOf = (s: Star): Element => STARS[s].element
 
 // ---------- Annual and monthly overlay, afflictions ----------
 
-export const BRANCHES = '子丑寅卯辰巳午未申酉戌亥'
 export const BRANCH_ANIMAL = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig']
-export const yearBranchOf = (solarYear: number) => BRANCHES[(((solarYear - 4) % 12) + 12) % 12]
 /** Solar month 1 is the 寅 month from 立春. */
 const monthBranchOfSolar = (solarMonth: number) => BRANCHES[(solarMonth + 1) % 12]
 
 /** Three Killings (三煞): the side of the compass opposite the branch's frame. */
-function sanSha(branch: string): { palace: Palace; mountains: string } {
+function sanSha(branch: Branch): { palace: Palace; mountains: string } {
   const i = BRANCHES.indexOf(branch)
   if ([8, 0, 4].includes(i)) return { palace: 'S', mountains: '巳午未' } // 申子辰 water frame
   if ([2, 6, 10].includes(i)) return { palace: 'N', mountains: '亥子丑' } // 寅午戌 fire frame
@@ -293,7 +289,7 @@ function sanSha(branch: string): { palace: Palace; mountains: string } {
 }
 
 export interface Afflictions {
-  branch: string
+  branch: Branch
   /** 太歲 Grand Duke: the mountain of the year's (or month's) branch. */
   taiSui: Mountain
   /** 歲破 (or 月破) Year Breaker: the opposite mountain. */
@@ -304,7 +300,7 @@ export interface Afflictions {
   two: Palace
 }
 
-export function afflictions(center: Star, branch: string): Afflictions {
+export function afflictions(center: Star, branch: Branch): Afflictions {
   const b = board(center)
   const i = BRANCHES.indexOf(branch)
   return {
@@ -327,7 +323,7 @@ export interface Overlay {
 
 export function yearOverlay(solarYear: number): Overlay {
   const center = yearStar(solarYear)
-  return { solarYear, center, board: board(center), afflictions: afflictions(center, yearBranchOf(solarYear)) }
+  return { solarYear, center, board: board(center), afflictions: afflictions(center, yearPillar(solarYear).branch) }
 }
 
 export function monthOverlay(solarYear: number, solarMonth: number): Overlay {
@@ -335,52 +331,7 @@ export function monthOverlay(solarYear: number, solarMonth: number): Overlay {
   return { solarYear, solarMonth, center, board: board(center), afflictions: afflictions(center, monthBranchOfSolar(solarMonth)) }
 }
 
-// ---------- Ming Gua (命卦) and the Eight Mansions (八宅) ----------
-
-export type MansionStar = 'shengQi' | 'tianYi' | 'yanNian' | 'fuWei' | 'huoHai' | 'liuSha' | 'wuGui' | 'jueMing'
-export const GOOD_MANSIONS: MansionStar[] = ['shengQi', 'tianYi', 'yanNian', 'fuWei']
-export const BAD_MANSIONS: MansionStar[] = ['huoHai', 'liuSha', 'wuGui', 'jueMing']
-
-const TRIGRAM_ORDER: Palace[] = ['NW', 'N', 'NE', 'E', 'SE', 'S', 'SW', 'W'] // 乾 坎 艮 震 巽 離 坤 兌
-const ABBR: Record<string, MansionStar> = { 生: 'shengQi', 天: 'tianYi', 延: 'yanNian', 禍: 'huoHai', 六: 'liuSha', 五: 'wuGui', 絕: 'jueMing' }
-/**
- * 大遊年歌: for each house trigram, the stars of the next seven trigrams in the order
- * 乾 坎 艮 震 巽 離 坤 兌.
- */
-const YOU_NIAN: Record<Palace, string> = {
-  NW: '六天五禍絕延生',
-  N: '五天生延絕禍六',
-  NE: '六絕禍生延天五',
-  E: '延生禍絕五天六',
-  SE: '天五六禍生絕延',
-  S: '六五絕延禍生天',
-  SW: '天延絕生禍五六',
-  W: '生禍延絕六五天',
-  C: '',
-}
-
-/** The eight directions for a Gua (or a house sitting in that trigram). */
-export function mansions(gua: Star): Record<MansionStar, Palace> {
-  const home = NUM_PALACE[gua]
-  const out = { fuWei: home } as Record<MansionStar, Palace>
-  const start = TRIGRAM_ORDER.indexOf(home)
-  ;[...YOU_NIAN[home]].forEach((ch, k) => (out[ABBR[ch]] = TRIGRAM_ORDER[(start + 1 + k) % 8]))
-  return out
-}
-
-const EAST_GROUP: Star[] = [1, 3, 4, 9]
-export const groupOf = (gua: Star): 'East' | 'West' => (EAST_GROUP.includes(gua) ? 'East' : 'West')
-
-/**
- * Ming Gua from the solar year (which starts at 立春, about 4 February).
- * Men: 11 minus the year's digit sum (mod 9); women: 4 plus it. A 5 becomes 2 for men and 8 for women.
- */
-export function kuaNumber(solarYear: number, gender: 'male' | 'female'): { kua: Star; raw: Star } {
-  const r = ((solarYear % 9) + 9) % 9
-  const raw = wrap(gender === 'male' ? 11 - r : r + 4)
-  const kua: Star = raw === 5 ? (gender === 'male' ? 2 : 8) : raw
-  return { kua, raw }
-}
+// ---------- A person's Gua and the house's (八宅; the rules are in core/luoshu/kua.ts) ----------
 
 export interface KuaProfile {
   solarYear: number

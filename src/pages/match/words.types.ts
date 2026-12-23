@@ -36,6 +36,8 @@ export interface MatchPageWords {
   scoreScale: string
   compatibility: string
   twoSavedPeopleCompared: string
+  /** Nobody is saved yet. */
+  addTwoPeople: string
   compatibilityNeedsTwoPeople: string
   firstPerson: string
   changeAtTheTop: string

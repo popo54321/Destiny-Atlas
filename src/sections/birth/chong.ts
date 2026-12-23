@@ -7,18 +7,18 @@
 // punishment, 害 the harm and 破 the destruction. Both agree on the first two and differ on
 // the rest, so the page shows them side by side.
 import { Lunar } from 'lunar-typescript'
-import { BRANCHES, DESTRUCTION, PUNISHMENT, SELF_PUNISH, SIX_CLASH, SIX_COMBINE, SIX_HARM, THREE_HARMONY, pairKey, type Branch } from '../../core/ganzhi/index.ts'
+import { BRANCHES, DESTRUCTION, PUNISHMENT, SELF_PUNISH, SIX_CLASH, SIX_COMBINE, SIX_HARM, THREE_HARMONY, pairKey, yearPillar, type Branch } from '../../core/ganzhi/index.ts'
 import { getSolarTerms } from '../../core/almanac/solarTerms.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { S } from '../../arts/thai/thai.ts'
-import { clashYears, pillarOfYear, yearClash } from '../../arts/bazi/yearClash.ts'
+import { clashYears, yearClash } from '../../arts/bazi/yearClash.ts'
 
 /** Years the page can show. */
 export const CHONG_YEARS = { from: 1901, to: 2099 } as const
 
 const mod12 = (n: number) => ((n % 12) + 12) % 12
 /** The animal of a year (the year that begins at Chinese New Year of `year`): 2027 is 未, the Goat. */
-export const animalOfYear = (year: number): Branch => BRANCHES[mod12(year - 4)]
+export const animalOfYear = (year: number): Branch => yearPillar(year).branch
 
 const before = (a: YMD, b: YMD) => a.year * 10000 + a.month * 100 + a.day < b.year * 10000 + b.month * 100 + b.day
 
@@ -116,9 +116,9 @@ export function chineseList(year: Branch): { animal: Branch; kinds: ChineseClash
  * when the year's stem controls the birth stem, then when both stems are the same, then by the animal alone.
  */
 export function clashByBirthYear(year: number): { animal: Branch; strongest: number[]; next: number[]; rest: number[] } {
-  const p = pillarOfYear(year)
+  const p = yearPillar(year)
   const { animal, years } = clashYears(p, year)
-  const of = (k: ReturnType<typeof yearClash>) => years.filter((y) => yearClash(p, pillarOfYear(y)) === k)
+  const of = (k: ReturnType<typeof yearClash>) => years.filter((y) => yearClash(p, yearPillar(y)) === k)
   return { animal, strongest: of('controls'), next: of('same'), rest: of('animal') }
 }
 

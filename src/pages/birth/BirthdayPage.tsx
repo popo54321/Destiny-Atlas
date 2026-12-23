@@ -207,7 +207,7 @@ export default function BirthdayPage({ go }: TabProps) {
             <strong>{w.means}</strong>: {t(d.full.means)}
           </p>
         </Fold>
-        <div className="birth-more">
+        <div className="btn-row">
           <button type="button" className="btn secondary" onClick={() => openChant(go, 'itipiso')}>
             {w.toItipiso}
           </button>

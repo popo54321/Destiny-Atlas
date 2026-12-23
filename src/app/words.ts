@@ -22,7 +22,7 @@ const EN: AppWords = {
   placeTogether: 'Together',
   placeMore: 'More',
   subCalendar: 'Calendar',
-  subGoodDays: 'Find a good day for…',
+  subGoodDays: 'Good days',
   subMonthDays: 'Best days by month',
   reminders: 'Reminders',
   remindersNote: 'Holy days, festivals, good days and the day’s colour',

@@ -2,11 +2,20 @@
 // person sees what went wrong instead of a blank page.
 import { Component, type ReactNode } from 'react'
 import { pick } from '../i18n/lang.ts'
-import { KEYS, remove } from '../core/store/index.ts'
+import { KEYS, remove, type StorageKey } from '../core/store/index.ts'
 import { PAGE_GUARD_WORDS as W } from './pageGuardWords.ts'
 
-/** Saved choices for how a page looks. Clearing them never touches saved people. */
-const VIEW_KEYS = [KEYS.group, KEYS.system, KEYS.groupOpen, KEYS.readingMode]
+/** The saved choices of how each page looks, by tab: one of them may be what it stumbles over. Never people or what they wrote. */
+const VIEW_KEYS: Record<string, readonly StorageKey[]> = {
+  home: [KEYS.today, KEYS.homeArt],
+  today: [KEYS.today],
+  read: [KEYS.group, KEYS.system, KEYS.groupOpen, KEYS.readingMode],
+  year: [KEYS.yearAhead],
+  match: [KEYS.match],
+  gooddays: [KEYS.goodDaysArt],
+  calendar: [KEYS.calendarView, KEYS.calendarArt, KEYS.today],
+  export: [KEYS.calendarExport, KEYS.today],
+}
 
 interface Props {
   page: string
@@ -43,7 +52,7 @@ export default class PageGuard extends Component<Props, State> {
   }
 
   private resetView = () => {
-    for (const k of VIEW_KEYS) remove(k)
+    for (const k of VIEW_KEYS[this.props.page] ?? []) remove(k)
     this.setState({ error: null, copied: false })
   }
 

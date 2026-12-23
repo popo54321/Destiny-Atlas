@@ -12,7 +12,7 @@ export type SeasonState = '旺' | '相' | '休' | '囚' | '死'
 export type Polarity = 'Yang' | 'Yin'
 
 /** Whether money (財) and rank (官殺) each help this chart, by its useful and harmful elements. */
-export interface MoneyRank {
+interface MoneyRank {
   money: boolean
   rank: boolean
 }

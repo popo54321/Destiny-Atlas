@@ -9,6 +9,7 @@ import { outsideFacts, outsideWish, toggleOutside } from './place.ts'
 import { PLACE_WORDS } from './placeWords.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { cap } from '../../core/text/index.ts'
 
 const ICON: Record<OutsideKind, string> = { open: '🌤️', water: '🌊', high: '🏢' }
 
@@ -20,7 +21,7 @@ export function Outside({ home, chart, today, onChange }: { home: Home; chart: N
   const [said, setSaid] = useState('')
   const now = periodAt(today)
   const until = periodStart(now, today.getFullYear()) + 19
-  const name = (p: Palace) => `${palace[p][0].toUpperCase()}${palace[p].slice(1)}`
+  const name = (p: Palace) => cap(palace[p])
   const toggle = (p: Palace) => {
     setSaid((home.outside?.[p] === kind ? w.outsideRemoved : w.outsideAdded)(kind, name(p)))
     onChange(toggleOutside(home.outside, p, kind))

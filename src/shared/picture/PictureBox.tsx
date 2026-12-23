@@ -38,7 +38,7 @@ export function PictureBox({ make, name, alt }: { make: () => Promise<Blob>; nam
   return (
     <div className="pic-box">
       <img src={pic.url} alt={alt ?? w.alt} />
-      <div className="pic-buttons">
+      <div className="btn-row pic-buttons">
         {share && <button type="button" className="btn" onClick={() => void sharePicture(pic.blob, name)}>{app ? w.saveOrShare : w.share}</button>}
         {!app && <button type="button" className={share ? 'btn secondary' : 'btn'} onClick={() => savePicture(pic.blob, name)}>{w.save}</button>}
       </div>

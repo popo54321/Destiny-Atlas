@@ -12,6 +12,7 @@ import { KEYS, read, write } from '../../core/store/index.ts'
 import { LEARN_PAGE_WORDS as W } from './words.ts'
 import { mapText } from '../../i18n/thatDay.ts'
 import { writtenYears } from '../../i18n/yearText.ts'
+import { Native } from '../../shared/Native.tsx'
 
 function savedChoice(): ArticleId {
   const v = read(KEYS.learn)
@@ -27,7 +28,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
     <article className="learn-article">
       <header className="card learn-head">
         <h2>
-          {a.name} <span className="learn-native">{a.native}</span>
+          {a.name} <Native of={a.native} name={a.name} className="learn-native" />
         </h2>
         <p>{a.summary}</p>
         <nav aria-label={pick(W, lang).sections} className="learn-toc">

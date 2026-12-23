@@ -142,6 +142,22 @@ describe('Korean 시', () => {
     expect(at(r, '12:00').label).toContain('오시') // 오시 11:30–13:30
     expect(at(r, '11:20').label).toContain('사시')
   })
+  it('keeps the hour names where the 시 start more than an hour after the clock’s (Paris in summer, 乙酉 day)', () => {
+    const PARIS: Place = { name: 'Paris', latitude: 48.86, longitude: 2.35, timeZone: 'Europe/Paris' }
+    const r = day('saju', '2026-07-10', 'contract', null, PARIS)!
+    checkSlots(r)
+    // Midnight falls inside 해시: the first 50 minutes are still the 甲申 day's, with its hour god.
+    expect(at(r, '00:20').label).toContain('乙亥時')
+    expect(at(r, '00:20').note).toContain(hourGod('申', '亥').hanja)
+    expect(at(r, '01:30').label).toContain('丙子時')
+    expect(at(r, '23:30').label).toContain('丁亥時')
+    expect(at(r, '23:30').note).toContain(hourGod('酉', '亥').hanja)
+  })
+  it('gives the whole day where the clock and the sun are on two sides of the date line (Tonga)', () => {
+    const TONGA: Place = { name: 'Nukuʻalofa', latitude: -21.14, longitude: -175.2, timeZone: 'Pacific/Tongatapu' }
+    expect(lmtShift({ year: 2026, month: 7, day: 10 }, TONGA)).toBe(40)
+    checkSlots(day('saju', '2026-07-10', 'contract', null, TONGA)!)
+  })
   it('rates the 흑도시 and the hour that clashes the day poor on 20 Dec 2026 (戊辰)', () => {
     const r = day('saju', '2026-12-20', 'contract', null)!
     expect(at(r, '20:00').rating).toBe('poor') // 술시 백호, clashes 辰
@@ -165,7 +181,7 @@ describe('Feng shui hour stars', () => {
       const d = { year: s.getYear(), month: s.getMonth(), day: s.getDay() }
       l.getTimes()
         .slice(0, 12)
-        .forEach((t, h) => expect(hourStar(d, l.getDayZhi(), h)).toBe(t.getNineStar().getIndex() + 1))
+        .forEach((t, h) => expect(hourStar(d, l.getDayZhi() as Branch, h)).toBe(t.getNineStar().getIndex() + 1))
     }
     expect(checked).toBeGreaterThan(700)
   })

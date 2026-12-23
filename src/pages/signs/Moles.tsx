@@ -94,7 +94,7 @@ export function Moles() {
     <div className="moles">
       <p>{w.intro}</p>
       <LensNote options={MOLE_BOOKS} filter={tradition} names={words.traditions} onAll={() => setTradition(null)} lang={lang} />
-      <div className="shelf-switch" role="group" aria-label={w.pick}>
+      <div className="btn-row shelf-switch" role="group" aria-label={w.pick}>
         {(['face', 'body'] as const).map((p) => (
           <button key={p} type="button" className={`person-chip${part === p ? ' active' : ''}`} aria-pressed={part === p} onClick={() => { setPart(p); setId(null) }}>
             {w[p]}

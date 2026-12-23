@@ -19,10 +19,11 @@ export interface CalendarPageWords {
   /** Whose month it is when no birth details are filled in. */
   everyone: string
   monthIntro: (name: string, smallDate: string) => string
-  legend: string
+  /** `own`: the dots are read for somebody. With no birth details in they are everyone's. */
+  legend: (own: boolean) => string
   /** Added when several arts are combined, so a dot can be split. */
   legendSplit: string
-  dotsFrom: (art: string) => string
+  dotsFrom: (art: string, own: boolean) => string
   dotsAll: string
   clashMark: string
   legendClash: string
@@ -31,7 +32,7 @@ export interface CalendarPageWords {
   festivalsTitle: string
   festivalUntil: (date: string) => string
   festivalMore: string
-  noGood: string
+  noGood: (own: boolean) => string
   /** On a computer (ROADMAP J21): the intro with the keys, and the line beside the month when no day is open. */
   monthIntroWide: (name: string, smallDate: string) => string
   pickADay: string

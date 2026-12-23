@@ -104,6 +104,8 @@ export interface ArtModule extends ArtBase {
   yearAhead?: {
     month?: (p: GdPerson, ym: { year: number; month: number; mid: number }, w: YaWords) => ArtMonth | null
     keyDates?: (p: GdPerson, from: number, to: number, w: YaWords) => YaEvent[]
+    /** The art has no months for a birth whose time isn't known. */
+    needsTime?: true
     /** What each year of the art's own counting is about, for every one that touches the window. No mark or score is read from it. */
     year?: (p: GdPerson, from: number, to: number, w: YaWords) => ArtYear[]
   }

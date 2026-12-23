@@ -18,6 +18,9 @@ vi.mock('../../i18n/lang.ts', async (orig) => {
   return { ...real, useLang: () => ['th', real.setLang] as const }
 })
 
+// The text for an AI chat is copied, not drawn; here it is drawn, to read it.
+vi.mock('../../systems/CopyText.tsx', () => ({ default: ({ text }: { text: string }) => <pre>{text}</pre> }))
+
 const mem = new Map<string, string>()
 beforeAll(() => {
   globalThis.localStorage = {
@@ -44,6 +47,9 @@ const today = new Date(2026, 11, 15)
 
 /** Common English words that must not survive in a Thai line. The arts' own Latin terms (Drik Panchang) are not in the list. */
 const ENGLISH = /\b(the|and|of|is|are|in|on|to|your|you|with|for|good|hard|mixed|day|year|sign|signs|star|stars|palace|branch|element|match|undefined|NaN)\b/i
+
+const place = { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
+const form = (name: string, date: string, time: string, gender: string) => ({ name, date, time, timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
 
 describe('Compatibility in Thai', () => {
   it('has Thai for every table key', () => {
@@ -95,8 +101,6 @@ describe('Compatibility in Thai', () => {
   })
 
   it('shows the page in Thai', () => {
-    const place = { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
-    const form = (name: string, date: string, time: string, gender: string) => ({ name, date, time, timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
     mem.set(
       'bazi.people.v1',
       JSON.stringify({
@@ -118,5 +122,16 @@ describe('Compatibility in Thai', () => {
     expect(html).toContain('ดวงจีน')
     expect(html).not.toContain('Second person')
     expect(html).not.toContain('Adjust')
+  })
+  it('calls people with no name คนที่ 1 and คนที่ 2 on the page, and Person 1 and Person 2 only in the English text (J110)', () => {
+    mem.set('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('', '1994-04-15', '09:31', 'male'), updated: 1 }, { id: 'p2', form: form('', '1996-08-20', '14:00', 'female'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
+    _resetPeopleCache()
+    const html = renderToString(<MatchPage />)
+    const copied = html.slice(html.indexOf('<pre>'), html.indexOf('</pre>'))
+    expect(copied).toContain('Person 1 and Person 2')
+    expect(copied).not.toContain('คนที่')
+    const page = html.replace(copied, '')
+    expect(page).toContain('คนที่ 1 กับ คนที่ 2')
+    expect(page).not.toMatch(/Person \d/)
   })
 })

@@ -3,8 +3,8 @@ import type { BaziViewWords } from './viewWords.types.ts'
 import { TH } from './viewWords.th.ts'
 
 const EN: BaziViewWords = {
-  copyForClaude: 'Copy for Claude',
-  copiedForClaude: 'Copied. Paste it into Claude.',
+  copyForClaude: 'Copy for AI',
+  copiedForClaude: 'Copied. Paste it into your AI chat.',
   copyFailed: 'Copy failed, try again',
   fourPillars: 'Four pillars',
   dayMaster: 'Day Master',

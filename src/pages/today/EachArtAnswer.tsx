@@ -22,7 +22,7 @@ export default function EachArtAnswer({ arts, aim, live, lang }: { arts: ArtDay[
               <span className="today-each-head">
                 <b>{artName(a.art)}</b> <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a, lang)}</span>
               </span>
-              <span className="small">{tr(artDayLine(a.grade, aim, live), lang)}</span>
+              {!a.noView && <span className="small">{tr(artDayLine(a.grade, aim, live), lang)}</span>}
               {best && (
                 <span className="small">
                   {w.bestTime} {best.times}

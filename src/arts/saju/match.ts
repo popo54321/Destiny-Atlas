@@ -17,9 +17,10 @@ import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, typ
 import type { Purpose } from '../../match/kinds.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
 import { sajuChart } from './chart.ts'
+import { isAdult } from '../../core/time/age.ts'
 import { todayYmd } from '../../core/time/index.ts'
 import { sajuYearOf, yearEnding } from './reading.ts'
-import { isAdult, loveYears } from './when.ts'
+import { loveYears } from './when.ts'
 import type { SajuChart } from './chart.types.ts'
 import { BRANCH_KO, BRANCH_TTI, STEM_KO } from './korean.ts'
 import type { SajuNeed, SoundLayer } from './matchWords.ts'
@@ -74,7 +75,7 @@ const tti = (b: Branch) => `${BRANCH_KO[b]}(${b}) ${BRANCH_TTI[b]}띠`
 /** A couple's good years (rule 6): those of the next ten where love comes up for both, the best three in order. */
 function yearsPoint(a: MatchPerson, sa: SajuChart, b: MatchPerson, sb: SajuChart, today: Date, w: MatchWords, p: MatchPlainWords): MatchPoint | null {
   const on = todayYmd(today)
-  if (!isAdult(sa, on) || !isAdult(sb, on)) return null
+  if (!isAdult(sa.base.input.date, on) || !isAdult(sb.base.input.date, on)) return null
   const now = sajuYearOf(today)
   const from = yearEnding(now, today) ? now + 1 : now
   const theirs = new Map(loveYears(sb, from).map((y) => [y.year, y]))
