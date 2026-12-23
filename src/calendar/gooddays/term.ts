@@ -1,5 +1,5 @@
 // Plain words with the art's own term kept apart (ROADMAP 8e, Po's rule: nothing is just jargon).
-// The plain word sets (words.plain.ts, words.plain.th.ts) write each reason, note and label as
+// The plain word sets (each art's goodDaysWords.plain files) write each reason, note and label as
 // everyday words, then an invisible mark, then the art's term. The Good days screen shows the
 // words and puts the term in small grey type. A string with no mark is shown as it is, so the
 // ordinary word sets (calendar files, Export, Today) pass through untouched.

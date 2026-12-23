@@ -6,7 +6,7 @@ import { computeChart } from '../../chart/engine/chart.ts'
 import { ACTIVITY_EN } from '../../core/almanac/almanac.ts'
 import { PURPOSES, PURPOSE_GROUPS, forPurpose, purposeById, ruleId } from '../purposes.ts'
 import { BANGKOK } from '../../arts/vedic/panchang.ts'
-import { artDay } from './finder.ts'
+import { run } from './agree.ts'
 import { gdPerson } from './person.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { ART_ORDER, type ArtDay } from './types.ts'
@@ -27,7 +27,7 @@ const mai = gdPerson(
 )
 function judge(art: ArtId, t: number, purpose: string, person = po): ArtDay | null {
   const { weekday, ...date } = at(t)
-  return artDay(art, { date, iso: `${date.year}-${pad2(date.month)}-${pad2(date.day)}`, weekday, purpose: purposeById(purpose)!, person, place: BANGKOK, daytimeOnly: true })
+  return run(art, { date, iso: `${date.year}-${pad2(date.month)}-${pad2(date.day)}`, weekday, purpose: purposeById(purpose)!, person, place: BANGKOK, daytimeOnly: true })
 }
 const text = (r: ArtDay | null) => (r ? [...r.reasons, ...r.warnings].join(' | ') : '')
 const DAY = 86_400_000

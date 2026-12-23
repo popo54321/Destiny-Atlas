@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { Solar } from 'lunar-typescript'
 import { computeChart, type ChartInput } from './chart.ts'
+import { toExportChart } from './toExport.ts'
 
 const base: Omit<ChartInput, 'date' | 'time' | 'timeZone'> = {
   gender: 'male',
@@ -154,4 +155,10 @@ describe('element balance', () => {
     expect(sum).toBeGreaterThan(99.8)
     expect(sum).toBeLessThan(100.2)
   })
+})
+
+test('luck pillars that start on 29 February are written on 1 March in a year without one', () => {
+  const chart = computeChart({ ...base, date: { year: 1963, month: 11, day: 9 }, time: { hour: 9, minute: 0 }, timeZone: 'Asia/Bangkok' })
+  expect(chart.luck.startDate).toMatchObject({ month: 2, day: 29 })
+  expect(toExportChart(chart).luckPillars!.slice(0, 3).map((p) => p.startDate)).toEqual(['1964-02-29', '1974-03-01', '1984-02-29'])
 })

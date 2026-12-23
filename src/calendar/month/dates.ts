@@ -27,7 +27,7 @@ import { EXTRA_HOLIDAY_TH } from '../../arts/saju/plainCalendar.ts'
 import { ROKUYO, dayInfo, type Mark } from '../../arts/ninestar/almanac.ts'
 import { CHOKU_TEXT, MARK_TEXT, ROKUYO_TEXT, SPELL_TEXT } from '../../arts/ninestar/texts.ts'
 import { CHOKU_TH, MARK_SHORT, MARK_TH, MARK_WORD, ROKUYO_SHORT, ROKUYO_TH, ROKUYO_WORD, SPELL_SHORT, SPELL_TH } from '../../arts/ninestar/plainCalendar.ts'
-import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
+import { panchangMonth } from '../../arts/vedic/panchang.ts'
 import { tithiName } from '../../arts/vedic/vedic.ts'
 import { tithiNameTh } from '../../arts/vedic/texts.th.ts'
 import { A } from '../../astro/ephemeris.ts'
@@ -36,7 +36,7 @@ import { SOLAR_TERM_TH } from '../words.th.ts'
 import { isanDay, ISAN_WORDS } from '../../arts/thai/isanDays.ts'
 import { northSaid } from '../../arts/thai/northernDays.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
-import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
+import { BANGKOK, daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
 import { tr, type Lang } from '../../i18n/lang.ts'
 import { MONTH_GRID_WORDS } from './words.ts'
 
@@ -68,8 +68,6 @@ export interface TradDay {
 
 /** The cultures that have a date of their own on the grid, in the "Dates from" order (the Readings page's culture order). */
 export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western', 'burmese', 'tibetan', 'javabali']
-
-/** The Chinese month names lunar-typescript gives, by number. */
 
 /** The region's own day under the Thai date, for people who chose one (ROADMAP J66 and J57). */
 function regionSaid(date: YMD, lang: Lang): Said[] {
@@ -222,7 +220,7 @@ function indian(year: number, month: number, lang: Lang): TradDay[] {
 }
 
 /** The Moon's shape, new moon first: one picture for each eighth of the month. */
-export const MOON_ICONS = ['🌑', '🌒', '🌓', '🌔', '🌕', '🌖', '🌗', '🌘']
+const MOON_ICONS = ['🌑', '🌒', '🌓', '🌔', '🌕', '🌖', '🌗', '🌘']
 
 /** The local day (device time zone) of a moment, as YYYY-MM-DD. */
 const localIso = (ms: number) => {

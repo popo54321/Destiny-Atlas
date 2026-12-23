@@ -3,19 +3,10 @@ import type { Lang } from '../../i18n/lang.ts'
 import type { Purpose } from '../purposes.ts'
 import type { GdPerson } from './person.ts'
 import { ART_ORDER, round1, type ArtDay, type DayCtx, type Grade, type Place, type YMD } from './types.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { addDays, isoOf, weekdayOf } from '../../core/time/index.ts'
 import { combineRow, VERDICT_RANK, type RowResult, type TraditionId, type Verdict } from '../../core/agree/index.ts'
-import { ARTS } from '../../arts/registry.ts'
 import type { ArtId } from '../../arts/types.ts'
-import { dayAgree, scoreOf, type DayAgree } from './agree.ts'
-
-export function artDay(art: ArtId, ctx: DayCtx): ArtDay | null {
-  try {
-    return ARTS[art].goodDays?.(ctx) ?? null
-  } catch {
-    return null // an art outside its date range
-  }
-}
+import { dayAgree, run, scoreOf, type DayAgree } from './agree.ts'
 
 export interface FinderOptions {
   purpose: Purpose
@@ -54,7 +45,7 @@ export interface DayResult {
 }
 
 /** A combined result as a grade, for the calendar file, Export and the colours: Split and Mixed are Fair. */
-export const GRADE_OF: Record<Verdict, Grade> = { veryGood: 'Excellent', good: 'Good', split: 'Fair', mixed: 'Fair', avoid: 'Avoid' }
+const GRADE_OF: Record<Verdict, Grade> = { veryGood: 'Excellent', good: 'Good', split: 'Fair', mixed: 'Fair', avoid: 'Avoid' }
 
 /** The grade and the sort score of a combined result. */
 export function gradeOfRow(r: RowResult): Pick<DayResult, 'score' | 'grade'> {
@@ -78,16 +69,14 @@ export function combine(arts: ArtDay[], ctx?: DayCtx, opts: Pick<FinderOptions, 
 
 export function findDays(arts: ArtId[], opts: FinderOptions): DayResult[] {
   const out: DayResult[] = []
-  const t0 = Date.UTC(opts.from.year, opts.from.month - 1, opts.from.day)
   const list = ART_ORDER.filter((a) => arts.includes(a))
   for (let i = 0; i < opts.days; i++) {
-    const t = new Date(t0 + i * 86_400_000)
-    const date = { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() }
-    const weekday = t.getUTCDay()
+    const date = addDays(opts.from, i)
+    const weekday = weekdayOf(date)
     const weekend = weekday === 0 || weekday === 6
     if ((opts.weekdaysOnly && weekend) || (opts.weekendsOnly && !weekend)) continue
     const ctx: DayCtx = { date, iso: isoOf(date), weekday, purpose: opts.purpose, person: opts.person, place: opts.place, daytimeOnly: opts.daytimeOnly ?? true, lang: opts.lang, plain: opts.plain }
-    const results = list.map((a) => artDay(a, ctx)).filter((x): x is ArtDay => !!x)
+    const results = list.map((a) => run(a, ctx)).filter((x): x is ArtDay => !!x)
     if (!results.length) continue
     out.push({ date, iso: ctx.iso, weekday, arts: results, ...combine(results, ctx, opts) })
   }

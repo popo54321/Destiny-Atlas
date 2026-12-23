@@ -17,7 +17,6 @@ import SideBar from './app/SideBar.tsx'
 import { useLayout } from './app/layout.ts'
 import { backStep, closeNewestPanel, depthOf, depthState, openPanels } from './app/back.ts'
 import { isNative } from './install/native.ts'
-import { IS_NEXT } from './core/channel/channel.ts'
 import { Cow, CowFace } from './mascot/Cow.tsx'
 
 // The tabs, their pages and their looks all come from the registry: the shell's own tabs
@@ -176,7 +175,6 @@ export default function App() {
             <CowFace />
             <span className="brand-name">
               Holy Moo
-              {IS_NEXT && <span className="test-badge">{w.testVersion}</span>}
               <small>{w.tagline}</small>
             </span>
           </button>

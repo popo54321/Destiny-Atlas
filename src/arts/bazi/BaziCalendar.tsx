@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
-import { yearIn } from '../../i18n/dates.ts'
+import { MONTHS_TH, SHORT_MONTHS_TH, yearIn } from '../../i18n/dates.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import '../../calendar/calendar.css'
 import {
@@ -25,7 +25,7 @@ import { personDay, type Personal } from './dayPage.ts'
 import { DayDetail } from './DayPage.tsx'
 import { tr, useLang, type Lang, pick } from '../../i18n/lang.ts'
 import { TH as BAZI_TH } from './words.th.ts'
-import { MONTHS_SHORT_TH, MONTHS_TH, SOLAR_TERM_TH, WEEKDAY_TH } from '../../calendar/words.th.ts'
+import { SOLAR_TERM_TH, WEEKDAY_TH } from '../../calendar/words.th.ts'
 import { copyText, download } from '../../core/text/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { CAL_WORDS, officerTone, officerWord } from '../../calendar/plainDay.ts'
@@ -245,7 +245,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
                 <td>{t.zh}</td>
                 <td>{th ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en}</td>
                 <td>{t.kind === 'jie' ? pick(W, lang).startsMonth(t.monthBranch) : ''}</td>
-                <td>{`${String(t.at.day).padStart(2, '0')} ${th ? MONTHS_SHORT_TH[t.at.month - 1] : MONTHS[t.at.month - 1].slice(0, 3)} ${String(t.at.hour).padStart(2, '0')}:${String(t.at.minute).padStart(2, '0')}`}</td>
+                <td>{`${String(t.at.day).padStart(2, '0')} ${th ? SHORT_MONTHS_TH[t.at.month - 1] : MONTHS[t.at.month - 1].slice(0, 3)} ${String(t.at.hour).padStart(2, '0')}:${String(t.at.minute).padStart(2, '0')}`}</td>
               </tr>
             ))}
           </tbody>

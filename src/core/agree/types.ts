@@ -34,6 +34,8 @@ export const VERDICT_RANK: Record<Verdict, number> = { veryGood: 4, good: 3, spl
  *   Mixed in between.
  */
 export const CUT = { veryGood: 0.5, good: 0.1, avoid: -0.35, strong: 1 } as const
+/** Where one art's own score becomes a yes (or a no, below zero), and a strong one: its grades are whole numbers. */
+export const SOLO_CUT = { yes: 0.5, strong: 1.5 } as const
 
 /** How many traditions must give a firm don't before it caps the result (the user's own tradition caps alone). */
 export const FIRM_TRADITIONS = 2
@@ -91,7 +93,7 @@ export interface RowResult {
    * its own it counts as a strong no in its tradition and shows, without the cap.
    */
   capped?: boolean
-  /** For a split: the traditions for (+0.5 or more) and against (−0.5 or less), strongest first. */
+  /** For a split: the traditions for (+0.1 or more) and against (−0.35 or less), strongest first. */
   sides?: { yes: TraditionView[]; no: TraditionView[] }
   /** The user's own tradition settled the split. */
   settledBy?: TraditionId

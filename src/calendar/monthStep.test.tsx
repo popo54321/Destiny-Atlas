@@ -4,7 +4,7 @@ import { act } from 'react'
 import { createRoot } from 'react-dom/client'
 import { describe, expect, it, vi } from 'vitest'
 import MonthStep from './MonthStep.tsx'
-import { shiftMonth } from './monthShift.ts'
+import { shiftMonth } from '../core/time/index.ts'
 
 describe('month step', () => {
   it('moves across the end and start of the year', () => {

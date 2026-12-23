@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- The test version of Holy Moo was served here on 16 and 17 December 2026. A phone that opened it may
+still have its icon, its offline worker and people saved in it under names that start with "next:".
+This page adds those people to the app's own list and opens the app; nothing is deleted. The old worker
+is left in place with a copy of this page, so the icon opens the app offline too.
+Keep this file until the end of 2027. -->
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Holy Moo</title>
+    <script>
+      try {
+        const old = JSON.parse(localStorage.getItem('next:bazi.people.v1'))
+        const app = JSON.parse(localStorage.getItem('bazi.people.v1')) ?? { ...old, people: [] }
+        const copied = localStorage.getItem('next:copied.v1') ?? ''
+        // Someone copied from the app and unchanged since then is in the app's list, or was deleted there on purpose.
+        const missing = (old?.people ?? []).filter(
+          (p) => p.updated > copied && (p.form.name || p.form.date !== '1990-01-01') && !app.people.some((x) => x.id === p.id),
+        )
+        if (missing.length) {
+          localStorage.setItem('bazi.people.v1', JSON.stringify({ ...app, people: [...app.people, ...missing] }))
+          // Once only, so someone deleted in the app later doesn't come back.
+          localStorage.setItem('next:copied.v1', new Date().toISOString())
+        }
+      } catch {
+        // Storage blocked or unreadable: just open the app.
+      }
+      const openApp = () => location.replace('../' + location.hash)
+      // The old worker never renews the page it opens offline, so this puts it there.
+      const OLD = 'holy-moo-next-v1'
+      const keepForOffline = async () => {
+        if (await caches.has(OLD)) await (await caches.open(OLD)).put('./', await fetch('index.html'))
+      }
+      keepForOffline().then(openApp, openApp)
+    </script>
+  </head>
+  <body>
+    <p><a href="../">เปิด Holy Moo</a></p>
+    <p lang="en"><a href="../">Open Holy Moo</a></p>
+  </body>
+</html>

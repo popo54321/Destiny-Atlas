@@ -1,7 +1,7 @@
 // The Bazi calendar's settings (year, month, time zone, chart box) and its
 // "Reset to defaults" (ROADMAP 8e). They live under `bazi-calendar-settings`.
 import { KEYS, remove } from '../../core/store/index.ts'
-import { browserUtcOffset } from '../../shared/settings.ts'
+import { deviceOffset } from '../../core/time/index.ts'
 
 export interface Settings {
   year: number
@@ -13,7 +13,7 @@ export interface Settings {
 /** What the calendar shows with nothing saved: this month, the device's time zone and an empty chart box (your saved chart). */
 export function defaultSettings(): Settings {
   const now = new Date()
-  return { year: now.getFullYear(), month: now.getMonth() + 1, utcOffset: browserUtcOffset(), chart: '' }
+  return { year: now.getFullYear(), month: now.getMonth() + 1, utcOffset: deviceOffset(), chart: '' }
 }
 
 /** True when the calendar already shows the defaults, so "Reset to defaults" has nothing to do. */

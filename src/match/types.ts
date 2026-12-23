@@ -107,7 +107,7 @@ export const on = (p: MatchPoint, ...about: MatchTopic[]): MatchPoint => ({ ...p
 export const overallScore = (score: number) => Math.max(-2, Math.min(2, Math.round((score - 50) / 5) / 2))
 
 /** The topics from the tagged points: their weights added up, every 6 points one step, within ±2. */
-export function topicsOf(points: MatchPoint[]): Partial<Record<MatchTopic, number>> {
+function topicsOf(points: MatchPoint[]): Partial<Record<MatchTopic, number>> {
   const sum: Partial<Record<MatchTopic, number>> = {}
   for (const p of points) if (p.tone !== 'note') for (const t of p.about ?? []) sum[t] = (sum[t] ?? 0) + p.weight
   return Object.fromEntries(Object.entries(sum).map(([t, v]) => [t, Math.max(-2, Math.min(2, Math.round(((v as number) / 6) * 2) / 2))]))

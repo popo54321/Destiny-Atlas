@@ -1,11 +1,9 @@
 // Thai words for the shared calendar pages (the Chinese almanac calendar and Good days).
 // The English stays in the views and in almanac.ts; these tables hold only what is too long to sit inline.
-
-export const MONTHS_TH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-export const MONTHS_SHORT_TH = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
+import { SHORT_DAYS_EN, SHORT_DAYS_TH } from '../i18n/dates.ts'
 
 /** Thai weekday abbreviations, keyed by the English ones the calendar code uses. */
-export const WEEKDAY_TH: Record<string, string> = { Sun: 'อา.', Mon: 'จ.', Tue: 'อ.', Wed: 'พ.', Thu: 'พฤ.', Fri: 'ศ.', Sat: 'ส.' }
+export const WEEKDAY_TH: Record<string, string> = Object.fromEntries(SHORT_DAYS_EN.map((d, i) => [d, SHORT_DAYS_TH[i]]))
 
 /** The 24 solar terms (二十四節氣) in Thai, keyed by their Chinese name. */
 export const SOLAR_TERM_TH: Record<string, string> = {

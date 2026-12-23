@@ -1,4 +1,4 @@
-// Shared set-up for the golden-output tests in this folder (step 12, PR 0).
+// Shared set-up for the golden-output tests in this folder.
 // The golden files under __snapshots__ freeze what the app says today, so the
 // rebuild can move code without changing a word. If a change to the words is
 // meant, run `npx vitest run src/golden -u` and check the diff in the pull request.
@@ -126,7 +126,6 @@ export const stable = (v: unknown): string => JSON.stringify(plain(v, new Set())
 /** A ChartResult is large and is already frozen by the reading snapshot; show it by its pillars only. */
 const chartTag = (c: ChartResult) => c.pillars.map((p) => `${p.stem}${p.branch}`).join(' ')
 
-/** Stable JSON with every embedded birth chart (and GdPerson) shown by its pillars, to keep the files readable. */
 /** A combined row (core/agree) on one line: the result, its score, how many agree, each tradition's score, the firm rules and who settled a split. */
 export function rowText(r: RowResult): string {
   const trads = r.traditions.map((t) => `${t.tradition} ${t.score}${t.weight !== 1 ? `×${t.weight}` : ''}`).join(', ')

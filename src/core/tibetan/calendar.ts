@@ -7,7 +7,7 @@
 // Phugpa is the most widely used Tibetan calendar. Tsurphu, the Karma Kagyu school's, is only asked for a
 // birth that falls between the two New Years.
 import { dayNumber, fromDayNumber } from '../lunisolar/index.ts'
-import { addDays, type YMD } from '../time/date.ts'
+import { addDays, mod, type YMD } from '../time/date.ts'
 
 const M1 = 167025 / 5656
 const S1 = 65 / 804
@@ -26,7 +26,6 @@ export const inTibetanRange = (year: number): boolean => year >= TIBETAN_RANGE.f
 
 /** Julian day number of 1 January 1970. */
 const JDN_1970 = 2440588
-const mod = (a: number, b: number) => ((a % b) + b) % b
 const jdnOf = (d: YMD) => dayNumber(d.year, d.month, d.day) + JDN_1970
 const dateOf = (jdn: number): YMD => fromDayNumber(jdn - JDN_1970)
 

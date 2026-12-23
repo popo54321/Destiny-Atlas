@@ -6,7 +6,8 @@ import { computeChart } from '../../chart/engine/chart.ts'
 import { PURPOSES } from '../purposes.ts'
 import { BANGKOK } from '../../arts/vedic/panchang.ts'
 import type { Branch } from '../../core/ganzhi/index.ts'
-import { artDay, findDays } from './finder.ts'
+import { run } from './agree.ts'
+import { findDays } from './finder.ts'
 import { gdPerson, type GdPerson } from './person.ts'
 import { hourGod, lmtShift } from '../../arts/saju/goodDays.ts'
 import { hourStar } from '../../arts/flyingstars/goodDays.ts'
@@ -23,7 +24,7 @@ const SEOUL: Place = { name: 'Seoul', latitude: 37.57, longitude: 126.98, timeZo
 
 function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK, daytimeOnly = true): ArtDay | null {
   const [y, m, d] = iso.split('-').map(Number)
-  return artDay(art, {
+  return run(art, {
     date: { year: y, month: m, day: d },
     iso: `${y}-${pad2(m)}-${pad2(d)}`,
     weekday: new Date(Date.UTC(y, m - 1, d)).getUTCDay(),

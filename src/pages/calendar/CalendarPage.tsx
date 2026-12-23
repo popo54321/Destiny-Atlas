@@ -20,9 +20,9 @@ import { usePerson } from '../../people/usePerson.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import { load as loadToday, weekdayOf, ymdOfIso } from '../today/dayParts.ts'
-import { findDays } from '../../calendar/gooddays/finder.ts'
 import { dateCultures, dotArts, startCulture } from '../../calendar/month/choice.ts'
-import { dayAgree } from '../../calendar/gooddays/agree.ts'
+import { dayAgree, run } from '../../calendar/gooddays/agree.ts'
+import { ART_ORDER, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { placeOfSaved } from '../today/dayAnswer.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
@@ -159,10 +159,11 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   const cache = memoBy(person, 'dayHeads', () => new Map<string, RowResult | null>())
   const read = (date: YMD, iso: string): RowResult | null => {
     // Only the arts asked for are read, so one art's dots come quickly.
-    const found = arts.length ? findDays(arts, { purpose, from: date, days: 1, person, place, daytimeOnly: saved.waking, lang })[0]?.arts ?? [] : []
+    const ctx = { date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }
+    const found = ART_ORDER.filter((a) => arts.includes(a)).map((a) => run(a, ctx)).filter((a): a is ArtDay => !!a)
     // Several arts give one answer only when the person combines them (ROADMAP J16).
     const one = found.length === 1 || (found.length > 1 && combine)
-    return one ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, found, { own }).head : null
+    return one ? dayAgree(ctx, found, { own }).head : null
   }
   // The days still to read. A calendar turns its month without this page drawing again, so the first
   // day it misses starts the work itself; an effect here would never hear of the new month.

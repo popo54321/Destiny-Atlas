@@ -6,7 +6,6 @@ export interface InstallWords {
   installTheApp: string
   itOpensFullScreen: string
   downloadForAndroid: string
-  testVersionForNow: string
   /** App and updates card (AppCard.tsx). */
   appAndUpdates: string
   youHave: (date: string, kind: string) => string

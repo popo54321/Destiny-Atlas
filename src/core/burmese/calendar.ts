@@ -6,7 +6,7 @@
 // A board in Burma decides the real calendar, so months after CONFIRMED_TO are what the rule expects.
 // Each November, compare the new holiday list with calendar.test.ts and add a correction if it differs.
 import { dayNumber, fromDayNumber } from '../lunisolar/index.ts'
-import type { YMD } from '../time/date.ts'
+import { mod, type YMD } from '../time/date.ts'
 
 /** The solar year and the lunar month in days, and the Julian date (Burma's clock) year 0 began. */
 export const SOLAR_YEAR = 1577917828 / 4320000
@@ -17,7 +17,6 @@ const JDN_1970 = 2440588
 /** The last Western year whose Burmese holidays have been announced. */
 export const CONFIRMED_TO = 2027
 
-const mod = (a: number, b: number) => ((a % b) + b) % b
 const jdnOf = (d: YMD) => dayNumber(d.year, d.month, d.day) + JDN_1970
 const dateOf = (jdn: number): YMD => fromDayNumber(jdn - JDN_1970)
 

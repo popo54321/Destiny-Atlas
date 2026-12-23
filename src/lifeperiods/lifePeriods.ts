@@ -7,7 +7,8 @@ import { safe } from '../core/text/index.ts'
 import type { ArtId } from '../arts/ids.ts'
 import { ART_ANSWERS } from '../arts/answers.ts'
 import { FIRST_NINE, ORDER } from '../arts/base.ts'
-import { decMs, decYmd } from './scale.ts'
+import { todayYmd } from '../core/time/index.ts'
+import { decYmd } from './scale.ts'
 import type { LpSpan } from './types.ts'
 import { LP_WORDS } from './words.ts'
 
@@ -36,7 +37,7 @@ export const hasLifePeriods = (arts: readonly ArtId[]): boolean => ORDER.lifePer
 export function lifePeriods(c: ChartResult, today: Date, lang: Lang = 'en', years = 90, only: readonly ArtId[] = FIRST_NINE): LifePeriods {
   const w = pick(LP_WORDS, lang)
   const birth = decYmd(c.input.date)
-  const now = decMs(today.getTime())
+  const now = decYmd(todayYmd(today))
   const end = Math.max(birth + years, now + 20)
   // Only the arts in the choice of what to see (ROADMAP J22), or the first nine.
   const rows = ORDER.lifePeriods.filter((art) => only.includes(art)).map((art): LpRow => {

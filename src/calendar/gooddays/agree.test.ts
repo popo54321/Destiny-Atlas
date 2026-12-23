@@ -8,11 +8,12 @@ import { ART_BASE } from '../../arts/base.ts'
 import { ARTS } from '../../arts/registry.ts'
 import { BANGKOK } from '../../arts/vedic/panchang.ts'
 import { DAY_TOPICS, NO_PURPOSE, purposeBoost, purposeTopics, TRADITIONS } from '../../core/agree/index.ts'
-import { KEYS, read } from '../../core/store/index.ts'
+import { setYears } from '../../i18n/years.ts'
+import { setThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
+import { KEYS, read, remove } from '../../core/store/index.ts'
 import { getTradition, setTradition } from '../../shared/tradition.ts'
 import { PURPOSES } from '../purposes.ts'
-import { dayAgree, nearestAgreedDay, withTopics } from './agree.ts'
-import { artDay } from './finder.ts'
+import { dayAgree, nearestAgreedDay, run, withTopics } from './agree.ts'
 import { gdPerson } from './person.ts'
 import { ART_ORDER, type ArtDay, type DayCtx } from './types.ts'
 
@@ -21,7 +22,7 @@ const po = gdPerson(
   'Po',
 )
 const ctxOf = (purpose: string): DayCtx => ({ date: { year: 2027, month: 1, day: 6 }, iso: '2027-01-06', weekday: 3, purpose: PURPOSES.find((p) => p.id === purpose)!, person: po, place: BANGKOK, daytimeOnly: true })
-const read9 = (ctx: DayCtx) => ART_ORDER.map((a) => artDay(a, ctx)).filter((x): x is ArtDay => !!x)
+const read9 = (ctx: DayCtx) => ART_ORDER.map((a) => run(a, ctx)).filter((x): x is ArtDay => !!x)
 
 describe('the arts together, by tradition', () => {
   it('gives every purpose but "any" at least one topic, and only known traditions a double weight', () => {
@@ -79,5 +80,43 @@ describe('the saved tradition', () => {
     expect(getTradition()).toBeNull()
     expect(read(KEYS.tradition)).toBeNull()
     g.localStorage = original
+  })
+})
+
+describe('kept readings', () => {
+  // Everything a reading can rest on, changed one thing at a time and asked in turns: a kept reading
+  // must equal one worked out afresh, so none can come from another person, region, language or place.
+  const mai = gdPerson(computeChart({ date: { year: 1988, month: 9, day: 11 }, time: { hour: 22, minute: 5 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Mai')
+  const west = { ...BANGKOK, longitude: 97.5 }
+  const asks: [string, Partial<DayCtx>, (() => void)?][] = [
+    ['Po', {}],
+    ['another person', { person: mai }],
+    ['nobody', { person: null }],
+    ['Thai', { lang: 'th' }],
+    ['plain Thai', { lang: 'th', plain: true }],
+    ['a town further west', { place: west }],
+    ['another zone', { place: { ...BANGKOK, timeZone: 'Asia/Kolkata' } }],
+    ['the whole day', { daytimeOnly: false }],
+    ['the north', { lang: 'th' }, () => setThaiRegion('chiangmai')],
+    ['Isan', { lang: 'th' }, () => setThaiRegion('isan')],
+    ['Thai in ค.ศ.', { lang: 'th' }, () => setYears('ad')],
+    ['English in พ.ศ.', {}, () => setYears('be')],
+  ]
+  const usual = () => {
+    setThaiRegion(null)
+    remove(KEYS.years)
+  }
+
+  it('are the same as fresh ones, whatever was asked before', () => {
+    const days = [6, 14].map((day): Partial<DayCtx> => ({ date: { year: 2027, month: 1, day }, iso: `2027-01-${String(day).padStart(2, '0')}`, weekday: new Date(Date.UTC(2027, 0, day)).getUTCDay() }))
+    for (const purpose of ['any', 'wedding'])
+      for (const day of days)
+        for (const round of [1, 2])
+          for (const [name, change, set] of asks) {
+            set?.()
+            const ctx = { ...ctxOf(purpose), ...day, ...change }
+            for (const art of ART_ORDER) expect(run(art, ctx, ctx.purpose), `${art}, ${name}, ${purpose}, round ${round}`).toEqual(ARTS[art].goodDays!(ctx) ?? null)
+            usual()
+          }
   })
 })

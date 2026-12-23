@@ -8,7 +8,8 @@ import { ART_NAMES } from '../../calendar/gooddays/types.ts'
 import type { ArtExport, ArtState } from './arts/types.ts'
 import { demote, offsetLabel, pickPlace, readingText, type ExportCtx, type ExportPerson, type PlaceChoice } from './context.ts'
 import { dashList as list } from '../../core/text/index.ts'
-import { daysInMonth, isoOf, pad2, type YMD } from '../../core/time/index.ts'
+import { daysInMonth, hhmm, isoOf, type YMD, todayIso } from '../../core/time/index.ts'
+import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
 import { MAX_YEARS, WEEKDAY, daysBetween, monthsOf, spanDays, tooLong } from './range.ts'
 import { ARTS, ORDER } from '../../arts/registry.ts'
 import { isLoaded } from '../../arts/load.ts'
@@ -67,8 +68,7 @@ const ARTS_LABEL = (arts: ArtExport[]) => arts.map((a) => a.title).join('; ')
 
 function birthLine(p: ExportPerson): string {
   const i = p.chart.input
-  const d = `${i.date.year}-${pad2(i.date.month)}-${pad2(i.date.day)}`
-  const t = i.time ? `${pad2(i.time.hour)}:${pad2(i.time.minute)}` : 'time unknown'
+  const t = i.time ? hhmm(i.time.hour * 60 + i.time.minute) : 'time unknown'
   const place = [i.placeName, i.latitude != null && i.longitude != null ? `lat ${i.latitude.toFixed(2)}, long ${i.longitude.toFixed(2)}` : i.longitude != null ? `long ${i.longitude.toFixed(2)}` : null].filter(Boolean).join(', ')
   const rules = [
     i.time ? (i.useTrueSolarTime ? `true solar time used for the pillars (${Math.round(p.chart.solarCorrectionMinutes)} minutes from clock time)` : 'clock time used for the pillars') : null,
@@ -77,7 +77,7 @@ function birthLine(p: ExportPerson): string {
   const pillars = p.chart.pillars.map((x) => `${x.key} ${x.stem}${x.branch}`).join(', ')
   return [
     `- Name: ${p.name}`,
-    `- Born: ${d} ${t}, ${i.timeZone} (${offsetLabel(i.timeZone, p.chart.utcMillis)})${place ? `, ${place}` : ''}`,
+    `- Born: ${isoOf(i.date)} ${t}, ${i.timeZone} (${offsetLabel(i.timeZone, p.chart.utcMillis)})${place ? `, ${place}` : ''}`,
     `- Gender: ${i.gender}`,
     ...(p.dateOnly ? ['- Only the birth date was given. The birthplace and gender above were assumed, so treat anything that depends on them as unsure.'] : []),
     `- Birth moment (UTC): ${new Date(p.chart.utcMillis).toISOString().slice(0, 16).replace('T', ' ')}`,
@@ -98,8 +98,6 @@ function chunks(from: YMD, to: YMD): { from: YMD; to: YMD }[] {
     return { from: a, to: b }
   })
 }
-
-const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 export function checkRequest(req: Pick<ExportRequest, 'from' | 'to' | 'arts'>): string | null {
   const n = spanDays(req.from, req.to)
@@ -133,7 +131,7 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
       '',
       `This document was made by ${req.person.name}'s divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds ${list(parts as string[])} for ${arts.length} art${arts.length > 1 ? 's' : ''}. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.`,
       '',
-      `- Made: ${isoOf({ year: today.getFullYear(), month: today.getMonth() + 1, day: today.getDate() })}`,
+      `- Made: ${todayIso(today)}`,
       `- Range: ${first.iso} (${WEEKDAY[first.weekday]}) to ${last.iso} (${WEEKDAY[last.weekday]}), ${n} day${n > 1 ? 's' : ''}`,
       `- Calendar place and clock: ${placeNote}. Dates are ISO (YYYY-MM-DD) and times 24-hour local time unless an art says otherwise (the Thai calendar keeps Thai time, the Korean calendar Korean time).`,
       `- Arts: ${ARTS_LABEL(arts)}`,
@@ -172,7 +170,7 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
     if (inc.days) {
       add(`${a.title}: days`, () => ['', H(3, `Day by day${req.second ? ` (${req.person.name})` : ''}`), '', `Fields: ${a.dayFields}`, ''].join('\n'), a.id)
       for (const ch of chunks(req.from, req.to)) {
-        add(`${a.title}: ${MONTH_NAMES[ch.from.month - 1]} ${ch.from.year}`, () => {
+        add(`${a.title}: ${SHORT_MONTHS_EN[ch.from.month - 1]} ${ch.from.year}`, () => {
           const lines = a.days({ ...main, from: ch.from, to: ch.to, days: daysBetween(ch.from, ch.to) }, state)
           return lines.length ? lines.map((l) => `- ${l}`).join('\n') : '- (no day lines for this art: see the profile above)'
         }, a.id)
@@ -188,10 +186,10 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
     // several workers can share them out; the summary reads them all.
     const kept: DayResult[][] = []
     add('Good days: header', () =>
-      ['', H(2, `Good days for: ${purpose.en}`), '', `From the app's Good days finder (擇日) with ${ids.length > 1 ? 'all ticked arts together' : 'one art'}: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; ${ids.length > 1 ? 'the overall grade counts the arts that say Good or Excellent less those that say Avoid (Excellent when two-thirds agree with at most one against). ' : ''}Best times are local time in ${main.place.name}, between 07:00 and 21:00.`, '', 'Fields: date weekday | overall grade (arts for / against) | each art\'s grade | best times', ''].join('\n'),
+      ['', H(2, `Good days for: ${purpose.en}`), '', `From the app's Good days finder (擇日) with ${ids.length > 1 ? 'all ticked arts together' : 'one art'}: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; ${ids.length > 1 ? 'the overall grade averages the arts of each tradition (Chinese, Western and so on), then the traditions, leaving out a tradition whose arts all say Fair. A tradition known for this purpose counts double. When two or more traditions strictly rule the day out, it is Fair at most. ' : ''}Best times are local time in ${main.place.name}, between 07:00 and 21:00.`, '', 'Fields: date weekday | overall grade (arts for / against) | each art\'s grade | best times', ''].join('\n'),
     )
     chunks(req.from, req.to).forEach((ch, i) => {
-      const label = `Good days: ${MONTH_NAMES[ch.from.month - 1]} ${ch.from.year}`
+      const label = `Good days: ${SHORT_MONTHS_EN[ch.from.month - 1]} ${ch.from.year}`
       add(label, () => {
         const days = findDays(ids, { purpose, from: ch.from, days: spanDays(ch.from, ch.to), person, place: main.place })
         kept[i] = days

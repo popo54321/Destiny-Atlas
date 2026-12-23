@@ -5,7 +5,7 @@ import { ART_ORDER, artNameIn } from '../../calendar/gooddays/types.ts'
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import { FAMILIES, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
-import { GOOD_DAYS_IN_GROUP, GRADE_WORD, type Grade } from '../../core/tone/index.ts'
+import { NAME_IN_GROUP, GRADE_WORD, type Grade } from '../../core/tone/index.ts'
 import { KEYS, read } from '../../core/store/index.ts'
 import { familyLens, isLens, isWide, lensArts, readLens, type Lens } from '../../shared/lens/lens.ts'
 
@@ -49,7 +49,7 @@ export function pageChoice(saved: Choice, lens: Lens, combined: boolean): Choice
 }
 export const artsOf = (c: Choice): ArtId[] => (c === 'all' ? ART_ORDER : isCultures(c) ? ART_ORDER.filter((a) => lensArts(c).includes(a)) : [c as ArtId])
 /** The name of an art inside its culture's row (the Chinese almanac row would otherwise just say "Chinese"). */
-const IN_GROUP: Partial<Record<ArtId, Tr>> = GOOD_DAYS_IN_GROUP
+const IN_GROUP: Partial<Record<ArtId, Tr>> = NAME_IN_GROUP
 export const artName = (a: ArtId, lang: Lang) => artNameIn(a, lang)
 export const artInGroup = (a: ArtId, lang: Lang) => (IN_GROUP[a] ? tr(IN_GROUP[a], lang) : artName(a, lang))
 /** How many days the answer card shows. */

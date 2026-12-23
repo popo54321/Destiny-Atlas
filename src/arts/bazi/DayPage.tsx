@@ -3,6 +3,7 @@
 // leave, the hours in three grades, directions with a use, the stars that help, the next season marker and
 // the Thai calendar's word on the day. The facts are in dayPage.ts, the art's own terms under Details.
 import { TEN_GOD_EN, interact, pillarText, stemElement, type CalendarDay, type NatalChart, type Stem } from '../../core/almanac/index.ts'
+import { OFFICER_ORDER } from '../../core/almanac/officers.ts'
 import { OFFICER_TH, activityWord, almanacFor, directionWord } from '../../core/almanac/almanac.ts'
 import type { Relation } from '../../core/ganzhi/index.ts'
 import { SOLAR_TERM_TH } from '../../calendar/words.th.ts'
@@ -57,7 +58,6 @@ const el = (s: Stem) => `el-${stemElement(s).toLowerCase()}`
 const DAY_NAMES_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 const DAY_NAMES_TH = ['อาทิตย์', 'จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์']
 
-const OFFICER_ORDER = '建除满平定执破危成收开闭'
 /** Activities shown before "See the whole list". */
 const FIRST = 3
 const NOTHING_ELSE = '馀事勿取'

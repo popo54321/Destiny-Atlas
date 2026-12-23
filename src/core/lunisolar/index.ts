@@ -40,7 +40,7 @@ export function dayPillar(y: number, m: number, d: number): { stem: Stem; branch
 }
 
 /** One solar term. */
-export interface SunTerm {
+interface SunTerm {
   /** 0 is 小寒 (Sun at 285°, early January), then one step every 15°. Even ones (節) start a solar month. */
   index: number
   /** The civil day it falls on, as a day number. */

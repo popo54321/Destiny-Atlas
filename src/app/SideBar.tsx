@@ -5,7 +5,6 @@ import { pick, tr, useLang } from '../i18n/lang.ts'
 import type { TabEntry } from '../sections/types.ts'
 import LensSwitch from '../shared/lens/LensSwitch.tsx'
 import { CowFace } from '../mascot/Cow.tsx'
-import { IS_NEXT } from '../core/channel/channel.ts'
 import { PLACES, moreTabs, placeOf } from './places.ts'
 import PersonAvatar from './PersonAvatar.tsx'
 import { APP_WORDS } from './words.ts'
@@ -29,7 +28,6 @@ export default function SideBar({ tab, tabs, go }: SideBarProps) {
             <CowFace />
             <span className="brand-name">
               Holy Moo
-              {IS_NEXT && <span className="test-badge">{w.testVersion}</span>}
               <small>{w.tagline}</small>
             </span>
           </button>

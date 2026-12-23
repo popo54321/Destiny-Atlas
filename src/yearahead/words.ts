@@ -18,14 +18,13 @@ import { FLYINGSTARS_YA_EN } from '../arts/flyingstars/yearAheadWords.ts'
 import { SAJU_YA_EN } from '../arts/saju/yearAheadWords.ts'
 import { TH } from './words.th.ts'
 import { andList as list } from '../core/text/index.ts'
+import { MONTHS_EN, SHORT_MONTHS_EN } from '../i18n/dates.ts'
 import { BAZI_YA_EN } from '../arts/bazi/yearAheadWords.ts'
 import type { YaWords } from './words.types.ts'
 
 export type { YaWords } from './words.types.ts'
 
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const SHORT = MONTHS.map((m) => m.slice(0, 3))
-const date = (d: YMD) => `${d.day} ${SHORT[d.month - 1]} ${d.year}`
+const date = (d: YMD) => `${d.day} ${SHORT_MONTHS_EN[d.month - 1]} ${d.year}`
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`
 const pointName = (b: string) => (b === 'Ascendant' ? 'rising sign' : b === 'Midheaven' ? 'Midheaven (career point)' : b)
@@ -41,9 +40,9 @@ const WESTERN_ADVICE: Record<string, [string, string]> = {
 }
 
 export const EN: YaWords = {
-  months: MONTHS,
+  months: MONTHS_EN,
   date,
-  monthLabel: (y, m) => `${MONTHS[m - 1]} ${y}`,
+  monthLabel: (y, m) => `${MONTHS_EN[m - 1]} ${y}`,
   art: {
     bazi: { name: 'Bazi', how: 'compares each Chinese month with your birth chart (month pillars, 月柱)' },
     vedic: { name: 'Indian', how: 'follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)' },
@@ -62,7 +61,7 @@ export const EN: YaWords = {
   vedic: VEDIC_YA_EN,
   western: {
     title: (hits) => `Mostly about your ${list([...new Set(hits.map((a) => WESTERN_WORDS.en.plainPoint[a.b]))])}`,
-    text: (hits, more, exact) => `${hits.map((a) => WESTERN_WORDS.en.now.plainTransit(a)).join(' ')}${more > 0 ? ` Plus ${more} smaller ${more === 1 ? 'influence' : 'influences'}.` : ''}${exact.length ? ` You may feel it most around ${list(exact.map((d) => String(d.day)))} ${SHORT[exact[0].month - 1]}.` : ''}`,
+    text: (hits, more, exact) => `${hits.map((a) => WESTERN_WORDS.en.now.plainTransit(a)).join(' ')}${more > 0 ? ` Plus ${more} smaller ${more === 1 ? 'influence' : 'influences'}.` : ''}${exact.length ? ` You may feel it most around ${list(exact.map((d) => String(d.day)))} ${SHORT_MONTHS_EN[exact[0].month - 1]}.` : ''}`,
     advice: (body, easy) => `What to do: ${WESTERN_ADVICE[body][easy ? 0 : 1]}`,
     term: (hits, more) => `${cap(list(hits.map(hit)))}${more > 0 ? `, plus ${plural(more, 'lighter contact')}` : ''} (transits)`,
     noneTitle: 'A quiet month',

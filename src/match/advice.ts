@@ -50,7 +50,7 @@ const TAKSA_ROLES: Partial<Record<TaksaPlace, [Role | null, Role | null]>> = {
 const dayStem = (p: MatchPerson) => p.pillars.find((x) => x.key === 'day')!.stem as Stem
 
 /** The arts whose rules say who suits which role. */
-export const ROLE_ARTS = ['bazi', 'ninestar', 'thai'] as const
+const ROLE_ARTS = ['bazi', 'ninestar', 'thai'] as const
 type RoleArt = (typeof ROLE_ARTS)[number]
 
 /** The roles each art points to; only the arts that were compared (the choice of what to see) get a vote. */

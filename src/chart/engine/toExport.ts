@@ -1,9 +1,9 @@
 // Adapter from a ChartResult to the plain object the "copy for Claude" export expects
-// (shape agreed with the export work in src/export/). Kept free of imports from there
-// so the two can land in either order.
+// (src/export/).
 import type { Branch, Stem } from '../../core/ganzhi/index.ts'
 import type { ChartResult } from './chart.ts'
-import { pad2 } from '../../core/time/index.ts'
+import { birthdayIn } from '../../core/time/age.ts'
+import { isoOf, pad2 } from '../../core/time/index.ts'
 
 interface ExportPillar {
   stem: Stem
@@ -60,8 +60,8 @@ export function toExportChart(r: ChartResult, extra: { name?: string; latitude?:
     luckPillars: r.luck.pillars.map((p) => ({
       startAge: p.startAge,
       startYear: p.startYear,
-      // Each luck pillar starts on the same day of the year, ten years apart.
-      startDate: `${p.startYear}-${pad2(r.luck.startDate.month)}-${pad2(r.luck.startDate.day)}`,
+      // Each luck pillar starts on the same day of the year, ten years apart (1 March for 29 February in a year without one).
+      startDate: isoOf(birthdayIn(r.luck.startDate, p.startYear)),
       stem: p.stem,
       branch: p.branch,
     })),

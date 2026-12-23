@@ -1,7 +1,7 @@
 // Previous month / Next month buttons for every art's calendar, so a person can step through the
 // months without opening the Month box each time. "This month" shows only when another month is open.
 import { useLang } from '../i18n/lang.ts'
-import { shiftMonth, thisMonth, type YearMonth } from './monthShift.ts'
+import { shiftMonth, thisMonth, type YearMonth } from '../core/time/index.ts'
 import './calendar.css'
 
 const WORDS = {

@@ -12,6 +12,28 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Small fixes: town search, Life periods and years',
+      notes: [
+        'The town search no longer opens its list again after you clear the box or pick a town.',
+        'Life periods puts “now” in the right stretch on the days around a change.',
+        'After you switch the years between BE and AD, every day text and reminder follows.',
+        'If you still have the old “Holy Moo (test)” icon, it opens the app and brings the people you saved there.',
+      ],
+    },
+    th: {
+      title: 'แก้จุดเล็กๆ: ค้นหาเมือง ช่วงชีวิต และปี พ.ศ.',
+      notes: [
+        'ช่องค้นหาเมืองไม่เด้งรายชื่อกลับมาอีก หลังลบคำหรือเลือกเมืองแล้ว',
+        'หน้าช่วงชีวิตบอก “ตอนนี้” ถูกช่วง แม้เป็นวันใกล้เปลี่ยนช่วง',
+        'เปลี่ยนปีเป็น พ.ศ. หรือ ค.ศ. แล้ว คำทำนายรายวันกับการแจ้งเตือนเปลี่ยนตามทันที',
+        'ชื่อราศีเมถุนสะกดเหมือนกันทุกหน้าแล้ว',
+        'ถ้ายังมีไอคอน “Holy Moo (test)” อันเก่าอยู่ กดแล้วจะเข้าแอป และรายชื่อคนที่บันทึกไว้ในนั้นจะตามมาด้วย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Two fixes: the New Year card and the calendar’s dots',
       notes: ['The main button on the New Year card on Home opens your next 12 months again.', 'The green and red dots in the calendar now show when you go to another month.'],
     },

@@ -3,7 +3,7 @@
 // tell a day differently. No React.
 import { thaiMonth } from '../../arts/thaiRules.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
-import type { YearMonth } from '../../calendar/monthShift.ts'
+import type { YearMonth } from '../../core/time/index.ts'
 import { purposeById } from '../../calendar/purposes.ts'
 import { BANGKOK, daysInMonth, isoOf } from '../../core/time/index.ts'
 import type { Lang } from '../../i18n/lang.ts'

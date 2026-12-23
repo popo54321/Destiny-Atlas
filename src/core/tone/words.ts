@@ -46,12 +46,8 @@ export const MATCH_TONE_WORD: Record<MatchTone, Tr> = {
   hard: { en: 'Needs care', th: 'ต้องระวัง' },
 }
 
-/**
- * How the Chinese row is named where the arts are grouped. Good days and Today
- * word the Thai differently, so the two stay apart.
- */
-export const GOOD_DAYS_IN_GROUP = { bazi: { en: 'Almanac and Bazi', th: 'ปฏิทินจีนและดวงจีน' } } as const satisfies Record<string, Tr>
-export const TODAY_IN_GROUP = { bazi: { en: 'Almanac and Bazi', th: 'ปฏิทินจีนและดวงจีน' } } as const satisfies Record<string, Tr>
+/** How the Chinese row is named where the arts are grouped, on Good days and Today. */
+export const NAME_IN_GROUP = { bazi: { en: 'Almanac and Bazi', th: 'ปฏิทินจีนและดวงจีน' } } as const satisfies Record<string, Tr>
 
 /** One language of a word table, for the word sets that hold plain strings. Thai falls back to English, as `tr` does. */
 export function wordsIn<K extends string>(table: Record<K, Tr>, lang: Lang): Record<K, string> {

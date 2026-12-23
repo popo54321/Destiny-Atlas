@@ -86,8 +86,7 @@ export function offsetLabel(timeZone: string, ms: number): string {
   return v === 'GMT' ? 'UTC+00:00' : v.replace('GMT', 'UTC')
 }
 
-/** Moves Markdown headings down so a pasted text sits under the export's own headings. */
-/** Shift Markdown headings so the highest one sits at `top` (and none is higher). */
+/** Moves Markdown headings down, so the highest sits at `top` and a pasted text stays under the export's own headings. */
 export function demote(text: string, top: number): string {
   const levels = [...text.matchAll(/^(#{1,6}) /gm)].map((m) => m[1].length)
   if (!levels.length) return text

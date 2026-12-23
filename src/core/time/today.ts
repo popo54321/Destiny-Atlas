@@ -2,7 +2,7 @@
 // computer, on every page, in every art and in the reminders. A place or an art's own clock can
 // still say what its hours and sky are, but it never decides which day is called today. In
 // Thailand this is Thailand's date.
-import { isoOf, type YMD } from './date.ts'
+import { isoOf, weekdayOf, type YMD, type YearMonth } from './date.ts'
 import { nowIn } from './zone.ts'
 
 /** Today's date for the reader. */
@@ -10,6 +10,12 @@ export const todayYmd = (at: Date = new Date()): YMD => ({ year: at.getFullYear(
 
 /** The same, as "2026-12-22". */
 export const todayIso = (at: Date = new Date()): string => isoOf(todayYmd(at))
+
+/** The month today is in. */
+export function thisMonth(): YearMonth {
+  const { year, month } = todayYmd()
+  return { year, month }
+}
 
 /**
  * Today with the clock of the place its hours are for. `minute` is null while that place is on
@@ -20,5 +26,5 @@ export function todayAt(timeZone: string, at: Date = new Date()): { date: YMD; i
   const date = todayYmd(at)
   const iso = isoOf(date)
   const there = nowIn(timeZone, at)
-  return { date, iso, weekday: new Date(Date.UTC(date.year, date.month - 1, date.day)).getUTCDay(), minute: there.iso === iso ? there.minute : null, placeIso: there.iso }
+  return { date, iso, weekday: weekdayOf(date), minute: there.iso === iso ? there.minute : null, placeIso: there.iso }
 }

@@ -16,7 +16,6 @@ export interface PlannerWords {
   viewPlain: string
   viewArts: string
   title: (month: string, year: number) => string
-  intro: (name: string) => string
   noPerson: string
   enterBirthDetails: string
   prevMonth: string
@@ -25,7 +24,6 @@ export interface PlannerWords {
   best: string
   noBest: string
   key: string
-  keyBadge: string
   /** The small print under the grid: where each part comes from. */
   howTitle: string
   how: string[]
@@ -42,6 +40,6 @@ export interface PlannerWords {
   printHowTo: string
   yearAtAGlance: string
   monthOutlook: string
-  months: string[]
-  weekdays: string[]
+  months: readonly string[]
+  weekdays: readonly string[]
 }

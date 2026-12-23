@@ -1848,7 +1848,7 @@ Fields: date weekday | Universal Day | Personal Day | how the day meets your Lif
 
 ## Good days for: Any important matter
 
-From the app's Good days finder (擇日) with all ticked arts together: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; the overall grade counts the arts that say Good or Excellent less those that say Avoid (Excellent when two-thirds agree with at most one against). Best times are local time in birth place, between 07:00 and 21:00.
+From the app's Good days finder (擇日) with all ticked arts together: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; the overall grade averages the arts of each tradition (Chinese, Western and so on), then the traditions, leaving out a tradition whose arts all say Fair. A tradition known for this purpose counts double. When two or more traditions strictly rule the day out, it is Fair at most. Best times are local time in birth place, between 07:00 and 21:00.
 
 Fields: date weekday | overall grade (arts for / against) | each art's grade | best times
 
@@ -3733,7 +3733,7 @@ Fields: date weekday | Universal Day | Personal Day | how the day meets your Lif
 
 ## Good days for: Any important matter
 
-From the app's Good days finder (擇日) with all ticked arts together: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; the overall grade counts the arts that say Good or Excellent less those that say Avoid (Excellent when two-thirds agree with at most one against). Best times are local time in Bangkok, between 07:00 and 21:00.
+From the app's Good days finder (擇日) with all ticked arts together: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; the overall grade averages the arts of each tradition (Chinese, Western and so on), then the traditions, leaving out a tradition whose arts all say Fair. A tradition known for this purpose counts double. When two or more traditions strictly rule the day out, it is Fair at most. Best times are local time in Bangkok, between 07:00 and 21:00.
 
 Fields: date weekday | overall grade (arts for / against) | each art's grade | best times
 

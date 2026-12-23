@@ -1,14 +1,14 @@
 // How the arts are combined (Po approved, 16 December 2026). Pure functions, no React.
 //
 // 1. Each art scores each topic from −2 to +2, or has no view, and names any firm don't.
-// 2. Arts are averaged inside their tradition (Chinese, Korean, Thai & Indian, Western).
+// 2. Arts are averaged inside their tradition (TRADITIONS in types.ts).
 // 3. Traditions are averaged per topic, ×2 for those known for the purpose and ×2 for the
 //    user's own tradition; traditions whose arts all say "neither" are left out of the average.
 //    Firm don'ts from two traditions (or from the user's own) keep the topic at Mixed or below.
 // 4. The headline is the purpose's result, or with no purpose a sentence built from the topics.
 // 5. A split is settled by the user's own tradition when one is set (except on Compatibility).
 // See types.ts for the thresholds and HANDOVER "How the arts are combined".
-import { CUT, FIRM_TRADITIONS, TRADITIONS, VERDICT_RANK, WEIGHT, type ArtScore, type CombineOptions, type RowResult, type TraditionId, type TraditionView, type Verdict } from './types.ts'
+import { CUT, FIRM_TRADITIONS, SOLO_CUT, TRADITIONS, VERDICT_RANK, WEIGHT, type ArtScore, type CombineOptions, type RowResult, type TraditionId, type TraditionView, type Verdict } from './types.ts'
 
 const round2 = (n: number) => Math.round(n * 100) / 100
 const clamp = (n: number) => Math.max(-2, Math.min(2, n))
@@ -22,15 +22,15 @@ export function verdictOf(score: number): Verdict {
  * The result of one art on its own, on the scale the arts report in: its Excellent (+2) is Very
  * good, Good (+1) is Good, Fair (0) is Mixed, Avoid (−1) or a ban (−2) is Avoid.
  */
-export const soloVerdict = (score: number): Verdict => (score >= 1.5 ? 'veryGood' : score >= 0.5 ? 'good' : score <= -0.5 ? 'avoid' : 'mixed')
+const soloVerdict = (score: number): Verdict => (score >= SOLO_CUT.strong ? 'veryGood' : score >= SOLO_CUT.yes ? 'good' : score <= -SOLO_CUT.yes ? 'avoid' : 'mixed')
 
-/** Strong views on both sides (+1 or more and −1 or less) that cancel out (score strictly between −0.5 and +0.5). */
+/** Strong views on both sides (+1 or more and −1 or less) that cancel out (score between the Avoid and Good cuts, both left out). */
 export function isSplit(views: TraditionView[], score: number): boolean {
   return views.some((v) => v.score >= CUT.strong) && views.some((v) => v.score <= -CUT.strong) && score > CUT.avoid && score < CUT.good
 }
 
 /** Whether a tradition's score sits on a result's side. */
-export function onSide(verdict: Verdict, score: number): boolean {
+function onSide(verdict: Verdict, score: number): boolean {
   if (verdict === 'veryGood' || verdict === 'good') return score >= CUT.good
   if (verdict === 'avoid') return score <= CUT.avoid
   return score > CUT.avoid && score < CUT.good
@@ -74,7 +74,7 @@ export function combineRow(arts: ArtScore[], opts: CombineOptions = {}): RowResu
 }
 
 /** The result from the traditions' views: split check, thresholds, the firm-don't cap and the user's tradition. */
-export function resultOf(traditions: TraditionView[], firm: RowResult['firm'], opts: CombineOptions = {}): RowResult {
+function resultOf(traditions: TraditionView[], firm: RowResult['firm'], opts: CombineOptions = {}): RowResult {
   if (opts.solo && traditions.length) {
     const verdict = soloVerdict(traditions[0].score)
     return { verdict, raw: verdict, score: traditions[0].score, traditions, agree: 1, total: 1, firm, solo: true }
@@ -103,7 +103,7 @@ export function resultOf(traditions: TraditionView[], firm: RowResult['firm'], o
  * Whether the firm don'ts cap the result: they come from FIRM_TRADITIONS traditions or more, or
  * from the user's own tradition (the one they follow).
  */
-export function capsOf(firm: RowResult['firm'], opts: CombineOptions = {}): boolean {
+function capsOf(firm: RowResult['firm'], opts: CombineOptions = {}): boolean {
   const from = new Set(firm.map((f) => f.tradition ?? f.art))
   return from.size >= FIRM_TRADITIONS || (!!opts.own && from.has(opts.own))
 }
@@ -114,11 +114,6 @@ export function capsOf(firm: RowResult['firm'], opts: CombineOptions = {}): bool
  */
 export const allAgree = (r: RowResult | null | undefined): boolean =>
   !!r && (r.verdict === 'good' || r.verdict === 'veryGood') && !r.capped && r.total > 0 && r.traditions.every((v) => v.score >= 0)
-
-/** The first of a run of results (one per day, in order) where every tradition agrees; -1 if none. */
-export function nearestAgreed(rows: readonly (RowResult | null | undefined)[]): number {
-  return rows.findIndex(allAgree)
-}
 
 /** How a day or a month reads with no purpose: the topics in four groups, and one overall result. */
 export interface Overall<K extends string> {

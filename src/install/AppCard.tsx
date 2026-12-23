@@ -2,9 +2,8 @@
 // check for a new one, the update history, and the Android and iPhone downloads with the
 // steps for each. Built like the same card in Po's Money Tracking and Tally apps.
 import { useEffect, useState } from 'react'
-import { CHANNEL } from '../core/channel/channel.ts'
 import { pick, useLang } from '../i18n/lang.ts'
-import { ANDROID_RELEASES_PAGE, LIVE_WEB_APP, androidApkUrl, REAL_APK_RELEASED, showAndroidDownload } from './android.ts'
+import { ANDROID_RELEASES_PAGE, LIVE_WEB_APP, ANDROID_APK_URL, showAndroidDownload } from './android.ts'
 import { CHANGELOG } from './changelog.ts'
 import { applyUpdate, BUILD, buildDate, checkForUpdate, currentAppKind, type AppKind, type UpdateCheck } from './updates.ts'
 import { INSTALL_WORDS as W } from './words.ts'
@@ -21,7 +20,6 @@ function onAndroidBrowser(): boolean {
     userAgent: nav.userAgent,
     standalone: window.matchMedia?.('(display-mode: standalone)').matches || nav.standalone === true,
     referrer: document.referrer,
-    channel: CHANNEL,
   })
 }
 
@@ -129,7 +127,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
       <div>
       <h3>{w.getTheApp}</h3>
       <div className="app-card-row">
-        <a className={`btn${androidBrowser ? '' : ' secondary'}`} href={androidApkUrl()} download>
+        <a className={`btn${androidBrowser ? '' : ' secondary'}`} href={ANDROID_APK_URL} download>
           🤖 {w.downloadForAndroid}
         </a>
         <a className="btn secondary" href={ANDROID_RELEASES_PAGE} target="_blank" rel="noreferrer">
@@ -139,10 +137,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
           {w.iphoneWebApp} ↗
         </a>
       </div>
-      <p className="small muted">
-        {w.androidSteps}
-        {!REAL_APK_RELEASED && <> {w.testVersionForNow}</>}
-      </p>
+      <p className="small muted">{w.androidSteps}</p>
       {!isNative() && <p className="small muted">{w.movingFromOldApp}</p>}
       <p className="small muted">{w.iphoneSteps}</p>
       </div>

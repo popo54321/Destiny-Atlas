@@ -1,4 +1,4 @@
-// Stem, branch and element tables, the Ten Gods and pillar helpers (docs/architecture.md, PR 3).
+// Stem, branch and element tables, the Ten Gods and pillar helpers.
 // Canonical form everywhere in the app: Chinese characters (甲..癸, 子..亥).
 // No imports, so the plain-Node calendar script (scripts/calendar.ts) can load it.
 
@@ -117,6 +117,11 @@ export function tenGod(dayMaster: Stem, other: Stem): TenGod {
   return same ? '偏印' : '正印'
 }
 
+/** The twelve animals by branch, as Thai names them: ปีชวด, ยามฉลู. */
+export const ANIMAL_TH: Record<Branch, string> = {
+  子: 'ชวด', 丑: 'ฉลู', 寅: 'ขาล', 卯: 'เถาะ', 辰: 'มะโรง', 巳: 'มะเส็ง', 午: 'มะเมีย', 未: 'มะแม', 申: 'วอก', 酉: 'ระกา', 戌: 'จอ', 亥: 'กุน',
+}
+
 export function isStem(s: string): s is Stem {
   return (STEMS as readonly string[]).includes(s)
 }
@@ -154,5 +159,9 @@ export function describePillar(p: Pillar): string {
   return `${s.pinyin} ${b.pinyin} (${s.polarity} ${s.element} ${b.animal})`
 }
 
-const STEM_LIST = Object.keys(STEM_INFO) as Stem[]
-export const stemIndex = (s: Stem): number => STEM_LIST.indexOf(s)
+/**
+ * How to treat a birth from 23:00 to midnight (the late 子 hour).
+ * - 'next-day': the day pillar changes at 23:00 (the classical rule).
+ * - 'same-day': the day pillar changes at midnight, and 23:00 to midnight is still a 子 hour.
+ */
+export type ZiHourRule = 'next-day' | 'same-day'

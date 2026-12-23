@@ -45,7 +45,8 @@ export function zoneOffsetMinutes(timeZone: string, utcMillis: number): number {
 /**
  * Convert a wall-clock time in an IANA zone to a UTC instant (ms).
  * Handles daylight saving and historical offsets via the platform's zone database.
- * For a time that falls in a DST gap or overlap, picks the earlier valid reading.
+ * An hour that happens twice, when the clocks go back, is read as the earlier one west of Greenwich
+ * and the later one east of it (London too). People's charts rest on this, so it stays.
  */
 export function localToUtc(t: LocalDateTime, timeZone: string): number {
   const naive = Date.UTC(t.year, t.month - 1, t.day, t.hour, t.minute)

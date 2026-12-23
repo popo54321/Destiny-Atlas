@@ -4,7 +4,6 @@
 // names from Bazi, ตำหนัก for Zi Wei palaces, เลขกัว for feng shui, ลัคนา and
 // ราศี for the signs. The Hindu words are in src/arts/vedic/matchWords.th.ts.
 import { thaiList } from '../i18n/thai.ts'
-import type { Branch } from '../core/ganzhi/index.ts'
 import { SAJU_MATCH_TH } from '../arts/saju/matchWords.th.ts'
 import { BAZI_MATCH_TH } from '../arts/bazi/matchWords.th.ts'
 import type { Aspect } from '../arts/western/western.ts'
@@ -17,10 +16,6 @@ import { NINESTAR_MATCH_TH } from '../arts/ninestar/matchWords.th.ts'
 import { FLYINGSTARS_MATCH_TH } from '../arts/flyingstars/matchWords.th.ts'
 
 const list = thaiList
-
-export const ANIMAL: Record<Branch, string> = {
-  子: 'ชวด', 丑: 'ฉลู', 寅: 'ขาล', 卯: 'เถาะ', 辰: 'มะโรง', 巳: 'มะเส็ง', 午: 'มะเมีย', 未: 'มะแม', 申: 'วอก', 酉: 'ระกา', 戌: 'จอ', 亥: 'กุน',
-}
 
 const POINT: Record<Aspect['a'], string> = {
   Sun: 'ดาวอาทิตย์', Moon: 'ดาวจันทร์', Mercury: 'ดาวพุธ', Venus: 'ดาวศุกร์', Mars: 'ดาวอังคาร', Jupiter: 'ดาวพฤหัสบดี', Saturn: 'ดาวเสาร์',

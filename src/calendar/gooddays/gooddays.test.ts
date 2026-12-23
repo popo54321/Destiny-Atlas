@@ -4,7 +4,8 @@ import '../../arts/everyArt.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { PURPOSES } from '../purposes.ts'
 import { gdPerson, type GdPerson } from './person.ts'
-import { artDay, combine, findDays, rankDays } from './finder.ts'
+import { run } from './agree.ts'
+import { combine, findDays, rankDays } from './finder.ts'
 import { BANGKOK } from '../../arts/vedic/panchang.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { ART_ORDER, type ArtDay, type Place } from './types.ts'
@@ -30,7 +31,7 @@ const DELHI: Place = { name: 'New Delhi', latitude: 28.61, longitude: 77.21, tim
 
 function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK): ArtDay {
   const [y, m, d] = iso.split('-').map(Number)
-  const r = artDay(art, {
+  const r = run(art, {
     date: { year: y, month: m, day: d },
     iso: `${y}-${pad2(m)}-${pad2(d)}`,
     weekday: new Date(Date.UTC(y, m - 1, d)).getUTCDay(),

@@ -1,10 +1,9 @@
 // The English words of how the arts are combined. The Thai is in words.th.ts.
-import { CUT } from './types.ts'
+import { andList as list } from '../text/list.ts'
+import { CUT, SOLO_CUT } from './types.ts'
 import type { AgreeWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 
-/** "a, b and c". */
-const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`)
 /** "Signing a contract" inside a sentence: "signing a contract". Leaves names and capitals in the middle alone. */
 const lower = (s: string) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s)
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
@@ -18,7 +17,6 @@ const EN: AgreeWords = {
   tradition: { chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', thaiIndian: 'Thai and Indian', western: 'Western', burmese: 'Burmese', tibetan: 'Tibetan', javabali: 'Java and Bali' },
   traditionNative: { chinese: '中華', japanese: '日本', korean: '한국', thaiIndian: 'ไทย · भारत', western: 'Western', burmese: 'မြန်မာ', tibetan: 'བོད', javabali: 'weton · dewasa' },
   agreeCount: (agree, total) => (total === 1 ? 'Only one tradition reads this.' : `${agree} of ${total} traditions agree.`),
-  onlyOne: (t) => `Only ${t} reads this.`,
   forPurpose: (v, p) =>
     ({
       veryGood: `Very good for ${lower(p)}.`,
@@ -49,10 +47,8 @@ const EN: AgreeWords = {
   firmBy: (art) => `${art} has a rule against it.`,
   whereHead: 'Where they agree, where they differ',
   whereHelp: '👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.',
-  tapHint: 'Tap for details',
-  rowFor: (p) => p,
   tradSays: (s) => (s >= CUT.strong ? 'strongly yes' : s >= CUT.good ? 'yes' : s <= -CUT.strong ? 'strongly no' : s <= CUT.avoid ? 'no' : 'neither yes nor no'),
-  artSays: (s) => (s == null ? 'no view' : s >= 1.5 ? 'strongly yes' : s >= 0.5 ? 'yes' : s <= -1.5 ? 'strongly no' : s <= -0.5 ? 'no' : 'neither'),
+  artSays: (s) => (s == null ? 'no view' : s >= SOLO_CUT.strong ? 'strongly yes' : s >= SOLO_CUT.yes ? 'yes' : s <= -SOLO_CUT.strong ? 'strongly no' : s <= -SOLO_CUT.yes ? 'no' : 'neither'),
   halfMood: 'counts half: one mood for the whole day',
   halfVoice: 'counts half: a single rule stands behind it',
   halfHour: 'counts half: your birth hour is not known',
@@ -62,10 +58,8 @@ const EN: AgreeWords = {
   pickerLabel: 'Which tradition do you follow most?',
   pickerNone: 'None: weigh them all the same',
   pickerHelp: 'This only counts where the app adds the traditions into one answer. Yours counts double, and decides when the others are split. If yours has a strict rule against something, the answer is never better than “Mixed”. A strict rule in any tradition is always shown.',
-  pickerNote: (t) => `You follow ${t}: it counts double and settles a split.`,
   hideSplit: 'Hide split days',
   splitOn: (ts) => `Split on ${list(ts)}`,
-  splitBadge: 'Split',
   calendarKey: 'A two-colour corner marks a day the traditions disagree on.',
   monthSides: (topic, yes, no) => `${topic}: ${list(yes)} ${yes.length > 1 ? 'see' : 'sees'} a good month; ${list(no)} ${no.length > 1 ? 'say' : 'says'} it needs care.`,
   matchSplit: 'The traditions disagree here. Both sides are shown; your own tradition does not settle a match.',
@@ -73,4 +67,3 @@ const EN: AgreeWords = {
 }
 
 export const AGREE_WORDS = { en: EN, th: TH }
-export { EN as AGREE_EN }

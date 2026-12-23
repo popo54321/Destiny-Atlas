@@ -15,7 +15,6 @@ export interface AgreeWords {
   traditionNative: Record<TraditionId, string>
   /** "3 of 4 traditions agree". */
   agreeCount: (agree: number, total: number) => string
-  onlyOne: (tradition: string) => string
   /** With a purpose: "Good for signing a contract." */
   forPurpose: (v: Verdict, purpose: string) => string
   noViewFor: (purpose: string) => string
@@ -42,8 +41,6 @@ export interface AgreeWords {
   /** The page block. */
   whereHead: string
   whereHelp: string
-  tapHint: string
-  rowFor: (purpose: string) => string
   /** One tradition in a row's detail. */
   tradSays: (score: number) => string
   artSays: (score: number | null) => string
@@ -59,13 +56,10 @@ export interface AgreeWords {
   pickerLabel: string
   pickerNone: string
   pickerHelp: string
-  pickerNote: (tradition: string) => string
   /** Good days and the calendar. */
   hideSplit: string
   splitOn: (topics: string[]) => string
-  splitBadge: string
   calendarKey: string
-  /** Year ahead and Compatibility. */
   /** A split month: "Love: Chinese sees a good month; Western sees a hard one." */
   monthSides: (topic: string, yes: string[], no: string[]) => string
   matchSplit: string

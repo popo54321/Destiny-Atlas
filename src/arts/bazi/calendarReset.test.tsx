@@ -15,7 +15,7 @@ import { renderToString } from 'react-dom/server'
 import { inLang } from '../../golden/fixtures.ts'
 import { CalendarView } from './BaziCalendar.tsx'
 import { atDefaults, defaultSettings, resetCalendar, resetLoses } from './calendarSettings.ts'
-import { browserUtcOffset } from '../../shared/settings.ts'
+import { deviceOffset } from '../../core/time/index.ts'
 
 const SETTINGS = 'bazi-calendar-settings'
 
@@ -25,7 +25,7 @@ beforeEach(() => {
 
 describe('calendar reset', () => {
   it('defaults are this month, the device time zone and an empty chart box', () => {
-    expect(defaultSettings()).toEqual({ year: 2026, month: 12, utcOffset: browserUtcOffset(), chart: '' })
+    expect(defaultSettings()).toEqual({ year: 2026, month: 12, utcOffset: deviceOffset(), chart: '' })
     expect(atDefaults(defaultSettings())).toBe(true)
     expect(atDefaults({ ...defaultSettings(), month: 3 })).toBe(false)
     expect(atDefaults({ ...defaultSettings(), utcOffset: 7 })).toBe(false)

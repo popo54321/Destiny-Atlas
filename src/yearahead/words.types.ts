@@ -17,11 +17,11 @@ import type { BaziYaWords } from '../arts/bazi/yearAheadWords.ts'
  * Every month row and date on the page has a title and text in everyday words,
  * and a term: the art's own words for it, shown after them in small grey type.
  */
-export type SunBack = { on: YMD; time: string; sameDay: boolean } | null
+type SunBack = { on: YMD; time: string; sameDay: boolean } | null
 
 export interface YaWords {
   /** Month names, January first. */
-  months: string[]
+  months: readonly string[]
   /** "15 Mar 2026". */
   date: (d: YMD) => string
   /** "March 2026". */
