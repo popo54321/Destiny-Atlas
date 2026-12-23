@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Saved good days match the screen',
+      notes: ['The calendar file you save in English from Good days for one person now counts the tradition you follow. Before, a few days in it could have a different grade from the screen.'],
+    },
+    th: {
+      title: 'ไฟล์วันดีภาษาอังกฤษตรงกับหน้าจอแล้ว',
+      notes: ['ไฟล์ปฏิทินภาษาอังกฤษที่บันทึกจากหน้าหาฤกษ์สำหรับคนเดียว นับตำราที่คุณเชื่อที่สุดด้วยแล้ว ก่อนหน้านี้ผลของบางวันในไฟล์ไม่ตรงกับบนหน้าจอ'],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Easier to use with a keyboard',
       notes: ['When a panel is open, Tab stays inside it. Close a day in the Calendar and you are back on that day.'],
     },

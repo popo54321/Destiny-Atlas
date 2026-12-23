@@ -1,6 +1,6 @@
 // Flying Stars feng shui's words on the Good days page: the day star, the day officer, the
 // year and month breakers, the afflicted directions, your Ming Gua directions and the hour
-// stars (calendar/gooddays/words.ts and words.plain.ts put them under `flyingstars`). The plain
+// stars (calendar/gooddays/wordSet.ts puts them under `flyingstars`). The plain
 // set leads with everyday words and keeps the art's term after an invisible mark.
 import { enActivity, OFFICER_EN } from '../../core/almanac/almanac.ts'
 import { addTerm, cap, joinTermed, pt, withTerm, ziPart } from '../../calendar/gooddays/term.ts'

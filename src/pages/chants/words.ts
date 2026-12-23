@@ -34,7 +34,6 @@ const CHANT_EN: ChantWords = {
   then: 'Then',
   size: 'Size of the letters',
   sizes: { medium: 'Medium', large: 'Large', larger: 'Larger', largest: 'Largest' },
-  sounds: 'How it sounds',
   soundKey: 'Say th, ph and kh as a t, p and k with a puff of air: th as in Thailand, never as in think.',
   means: 'What it means',
   meansEach: 'What each part means',

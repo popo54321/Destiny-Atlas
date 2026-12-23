@@ -83,7 +83,6 @@ interface LuckPillar {
 interface ElementScore {
   element: Element
   count: number // visible characters (stems + branches)
-  weighted: number // including hidden stems
   percent: number // share of weighted total
 }
 
@@ -251,7 +250,7 @@ function scoreElements(pillars: Pillar[], analysis: ChartAnalysis): ElementScore
     count[p.stemElement] += 1
     count[p.branchElement] += 1
   }
-  return analysis.elements.map((e) => ({ element: e.key, count: count[e.key], weighted: e.points, percent: Math.round(e.percent * 10) / 10 }))
+  return analysis.elements.map((e) => ({ element: e.key, count: count[e.key], percent: Math.round(e.percent * 10) / 10 }))
 }
 
 // Twelve life stages (长生十二宫) of the Day Master in a branch.

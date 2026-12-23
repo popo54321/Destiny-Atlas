@@ -3,7 +3,6 @@
 // chart and Good days. One tab, #house (not #home, which is the home page),
 // loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
 
 export const house: SectionModule = {
@@ -11,7 +10,6 @@ export const house: SectionModule = {
   name: { en: 'Lucky home', th: 'บ้านมงคล' },
   note: { en: 'The spirit house, moving day, and where to put the door, bed and stove', th: 'ศาลพระภูมิ ฤกษ์ขึ้นบ้านใหม่ และควรวางประตู เตียง เตาไว้ตรงไหน' },
   arts: [],
-  look: ATLAS_LOOK,
   tabs: [
     {
       id: 'house',

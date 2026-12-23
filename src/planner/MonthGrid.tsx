@@ -1,8 +1,5 @@
-// A month of PlanDays as a grid: seven columns on a wide screen and on paper, one day per row on a
-// phone, so every cell can hold its tip. Used by the Calendar's "For you, in plain words" view and by
-// "Print my year".
-import type { RowResult } from '../core/agree/index.ts'
-import { AGREE_WORDS } from '../core/agree/index.ts'
+// A month as a grid: seven columns on a wide screen and on paper, one day per row on a
+// phone, so every cell can hold its tip, for "Print my year".
 import { directionWord } from '../core/almanac/almanac.ts'
 import { officerTone, officerWord } from '../calendar/plainDay.ts'
 import { pick, tr, type Lang } from '../i18n/lang.ts'
@@ -10,9 +7,6 @@ import type { PlanDay } from './month.ts'
 import { PLANNER_WORDS } from './words.ts'
 import { themeOf } from './theme.ts'
 import './planner.css'
-
-/** The all-traditions result for a day: undefined while it is still being worked out. */
-export type HeadOf = (iso: string) => RowResult | null | undefined
 
 /** What the day brings the person, how it sits with them, and its links to their birth year and day. */
 export function DayBrings({ d, lang }: { d: PlanDay; lang: Lang }) {
@@ -34,18 +28,15 @@ export function DayBrings({ d, lang }: { d: PlanDay; lang: Lang }) {
   )
 }
 
-function Cell({ d, lang, head }: { d: PlanDay; lang: Lang; head?: HeadOf }) {
+function Cell({ d, lang }: { d: PlanDay; lang: Lang }) {
   const w = pick(PLANNER_WORDS, lang)
   const tone = officerTone(d.officer)
-  const h = head?.(d.iso)
-  const v = h?.verdict
   return (
     <article className={`plan-day v-${d.verdict}`} aria-label={`${d.day} ${w.weekdays[d.weekday]}`}>
       <header className="plan-head">
         <span className="plan-date">{d.day}</span>
         <span className="plan-wd">{w.weekdays[d.weekday]}</span>
         <span className={`plan-kind ${tone ?? ''}`}>{officerWord(d.officer, lang)}</span>
-        {v && <span className={`agree-badge plan-grade ${h?.raw === 'split' && !h.settledBy ? 'split' : v}`} title={w.together}>{pick(AGREE_WORDS, lang).verdict[v]}</span>}
       </header>
       <DayBrings d={d} lang={lang} />
       <p className="plan-tip">{w.tip[d.officer]}</p>
@@ -66,7 +57,7 @@ function Cell({ d, lang, head }: { d: PlanDay; lang: Lang; head?: HeadOf }) {
   )
 }
 
-export function MonthGrid({ days, lang, head }: { days: PlanDay[]; lang: Lang; head?: HeadOf }) {
+export function MonthGrid({ days, lang }: { days: PlanDay[]; lang: Lang }) {
   const w = pick(PLANNER_WORDS, lang)
   if (!days.length) return null
   // Weeks start on Sunday, as on the Calendar tab.
@@ -79,7 +70,7 @@ export function MonthGrid({ days, lang, head }: { days: PlanDay[]; lang: Lang; h
       ))}
       {Array.from({ length: lead }, (_, k) => <div key={`x${k}`} className="plan-blank" aria-hidden="true" />)}
       {days.map((d) => (
-        <Cell key={d.iso} d={d} lang={lang} head={head} />
+        <Cell key={d.iso} d={d} lang={lang} />
       ))}
     </div>
   )

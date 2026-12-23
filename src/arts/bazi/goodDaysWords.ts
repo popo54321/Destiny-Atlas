@@ -1,8 +1,7 @@
 // The words Bazi's Good days scorer (goodDays.ts) writes: the Chinese almanac's verdict on the day,
 // the twelve double hours with their hour gods, and the person's own chart, in English. The Thai is
 // in goodDaysWords.th.ts and the plain screen words in goodDaysWords.plain(.th).ts.
-// src/calendar/gooddays/words.ts puts these in GoodDaysWords as its chinese part, so the text is
-// exactly as before.
+// calendar/gooddays/wordSet.ts puts them under `chinese`.
 import { enActivity } from '../../core/almanac/almanac.ts'
 import { BRANCH_INFO, type Branch, type Element, type Stem, type PillarName } from '../../core/ganzhi/index.ts'
 import type { WeddingWarnings } from './dayTaboos.ts'

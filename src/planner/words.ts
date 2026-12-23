@@ -25,7 +25,6 @@ const EN: PlannerWords = {
   friend: { day: 'Gets on with your birth day', year: 'Gets on with your birth year' },
   direction: (d) => `Lucky direction: ${d}`,
   wear: 'Wear:',
-  together: 'All traditions:',
   viewPlain: 'For you, in plain words',
   viewArts: 'Each art’s calendar',
   title: (m, y) => `Your month: ${m} ${yearIn(y, 'en')}`,

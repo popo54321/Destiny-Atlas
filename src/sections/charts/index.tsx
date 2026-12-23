@@ -1,9 +1,8 @@
-// The chart arts: the nine arts read from a birth chart, and the tabs that read
+// The chart arts: the arts read from a birth chart, and the tabs that read
 // them together (Today, Readings, Year ahead, Compatibility, Good days, Calendar
 // and Export). Pages load only when their tab is first opened.
 import { ORDER } from '../../arts/base.ts'
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule, TabProps } from '../types.ts'
 import { CHARTS_SECTION_WORDS as W } from './words.ts'
 
@@ -12,7 +11,6 @@ export const charts: SectionModule = {
   name: { en: W.en.destiny, th: W.th.destiny },
   note: { en: W.en.destinyNote, th: W.th.destinyNote },
   arts: ORDER.culture,
-  look: ATLAS_LOOK,
   tabs: [
     { id: 'today', label: { en: W.en.today, th: W.th.today }, icon: '☀️', note: { en: W.en.goodAndPoorTimes, th: W.th.goodAndPoorTimes }, Page: lazyPage<TabProps>(() => import('../../pages/today/TodayPage.tsx')) },
     {

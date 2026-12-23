@@ -90,7 +90,6 @@ export interface CompassWords {
   suits: string
   balance: string
   fullReading: string
-  details: string
 
   // Folds
   /** What this direction means to other peoples (J106). */

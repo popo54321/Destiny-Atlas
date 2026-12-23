@@ -23,7 +23,6 @@ const EN: ReadingsPageWords = {
   acrossTraditions: 'Across traditions',
   whereTheyMeet: 'Where they meet',
   tradition: (name) => `${name} tradition`,
-  arts: (name) => `${name} arts`,
   hide: 'Hide',
   readFull: 'Full reading',
   editDetails: 'edit details',

@@ -33,7 +33,6 @@ export const CHANT_TH: ChantWords = {
   then: 'แล้วสวดต่อ',
   size: 'ขนาดตัวหนังสือ',
   sizes: { medium: 'กลาง', large: 'ใหญ่', larger: 'ใหญ่ขึ้น', largest: 'ใหญ่สุด' },
-  sounds: 'คำอ่าน',
   soundKey: '',
   means: 'ความหมาย',
   meansEach: 'ความหมายทีละบท',

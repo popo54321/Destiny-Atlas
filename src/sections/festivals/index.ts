@@ -1,9 +1,8 @@
 // Festivals and offerings (ROADMAP J8, J39): the festivals and holy days of many
 // traditions, with their dates worked out for each year. One tab, loaded
 // when first opened; it opens from More in the bottom bar (ROADMAP J17) and from its
-// home tile. Its tab id is the same as when it was a planned section.
+// home tile.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
 
 export const festivals: SectionModule = {
@@ -11,7 +10,6 @@ export const festivals: SectionModule = {
   name: { en: 'Festivals and offerings', th: 'เทศกาลและของไหว้' },
   note: { en: 'When festivals and holy days fall, in Thailand and around the world, and what to offer', th: 'เทศกาลและวันสำคัญของไทยและทั่วโลก ปีนี้ตรงกับวันไหน และไหว้อะไร' },
   arts: [],
-  look: ATLAS_LOOK,
   tabs: [
     {
       id: 'festivals',

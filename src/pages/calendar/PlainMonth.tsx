@@ -21,7 +21,7 @@ import { useInSteps } from '../../shared/useInSteps.ts'
 import { toldWith } from '../../systems/regions.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { monthPlanInSteps, type PlanDay } from '../../planner/month.ts'
-import { HowItWorks, type HeadOf } from '../../planner/MonthGrid.tsx'
+import { HowItWorks } from '../../planner/MonthGrid.tsx'
 import { themeOf } from '../../planner/theme.ts'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { daysInMonth, isoOf, shiftMonth as shift, thisMonth, todayIso, weekdayOf, ymdOf } from '../../core/time/index.ts'
@@ -29,7 +29,7 @@ import { gridKey, tradMonth, type TradDay } from '../../calendar/month/dates.ts'
 import { festivalCultures, monthFestivals, shortName, type DayFestival } from '../../calendar/month/festivals.ts'
 import { dotOf, type Dot } from '../../calendar/month/choice.ts'
 import { MONTH_GRID_WORDS } from '../../calendar/month/words.ts'
-import { AGREE_WORDS } from '../../core/agree/index.ts'
+import { AGREE_WORDS, type RowResult } from '../../core/agree/index.ts'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
 import DaySheet from './DaySheet.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
@@ -45,7 +45,7 @@ const NOT_YET = { plan: [] as PlanDay[], fests: new Map<string, DayFestival[]>()
 
 interface PlainMonthProps {
   /** Each day's result for the dots: undefined while it is still being worked out. */
-  head?: HeadOf
+  head?: (iso: string) => RowResult | null | undefined
   /** Whose dates are shown, and the cultures the "Dates from" choice offers. */
   culture: CultureId
   cultures: CultureId[]

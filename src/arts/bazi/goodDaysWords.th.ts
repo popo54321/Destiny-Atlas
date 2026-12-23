@@ -1,7 +1,6 @@
 // Thai words for Bazi's Good days scorer. Same shape as BAZI_GD_EN in goodDaysWords.ts. The
 // almanac's activities use its own Thai words (core/almanac/almanac.ts), the hour gods and animals come
 // from calendar/gooddays/hours.th.ts, and Chinese terms (黃道, 日破, 建除) stay in Chinese.
-// src/calendar/gooddays/words.th.ts puts these in its word set as the chinese part.
 import { thActivity } from '../../core/almanac/almanac.ts'
 import { GOD_TH, hourName } from '../../calendar/gooddays/hours.th.ts'
 import type { Role } from '../../calendar/purposes.ts'

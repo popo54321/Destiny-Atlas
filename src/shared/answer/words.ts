@@ -5,7 +5,6 @@ import { TH } from './words.th.ts'
 const EN: AnswerWords = {
   adjust: 'Adjust',
   done: 'Done',
-  hide: 'Hide',
   showingSome: (shown, total) => `Showing ${shown} of ${total}`,
   showingAll: (total) => `Showing all ${total}`,
   clearFilters: 'Clear the filters',

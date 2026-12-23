@@ -107,7 +107,7 @@ export function dayHours(a: DayAnswer, own: TraditionId | null, minute: number):
   }
 }
 
-interface DayLucky {
+export interface DayLucky {
   art: ArtId | null
   /** All of that art's colours for the day, when it has more than `wear` shows. */
   all: ArtLuck | null

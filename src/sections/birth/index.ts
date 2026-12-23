@@ -2,7 +2,6 @@
 // (พระประจำวันเกิด and พระธาตุประจำปีเกิด). The clash-year tab also holds
 // the unlucky ages, เบญจเพส and 厄年 (J44). The third tab is the moves of Rahu, Saturn and Jupiter (J77). Tabs under More, each loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
 
 export const birth: SectionModule = {
@@ -10,7 +9,6 @@ export const birth: SectionModule = {
   name: { en: 'Your birth day and year', th: 'วันเกิดและปีเกิด' },
   note: { en: 'Whether your animal clashes with the year, and the Buddha image and prayer of your birth day', th: 'ปีนี้ชงกับปีเกิดไหม วันเกิดไหว้พระปางไหน และสวดบทไหน' },
   arts: [],
-  look: ATLAS_LOOK,
   tabs: [
     {
       id: 'chong',

@@ -22,7 +22,6 @@ export const TH: ReadingsPageWords = {
   acrossTraditions: 'เทียบกับตำราอื่น',
   whereTheyMeet: 'ตรงไหนที่ตรงกัน',
   tradition: (name) => `ศาสตร์${name}`,
-  arts: (name) => `ศาสตร์${name}`,
   hide: 'ซ่อน',
   readFull: 'ดูดวงแบบเต็ม',
   editDetails: 'แก้ข้อมูล',

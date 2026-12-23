@@ -1,6 +1,6 @@
 // The words of the Compatibility page, kept apart from the matching rules (ROADMAP step 10).
 // EN is the English; words.th.ts holds the Thai in the same shape. Weights and tones stay in
-// east.ts and each art's match.ts: only the text lives here.
+// each art's match.ts: only the text lives here.
 import { NUMEROLOGY_MATCH_EN } from '../arts/numerology/matchWords.ts'
 import { THAI_MATCH_EN } from '../arts/thai/matchWords.ts'
 import { VEDIC_MATCH_EN } from '../arts/vedic/matchWords.ts'
@@ -11,13 +11,11 @@ import type { Lang } from '../i18n/lang.ts'
 import { SAJU_MATCH_EN } from '../arts/saju/matchWords.ts'
 import { BAZI_MATCH_EN } from '../arts/bazi/matchWords.ts'
 import { TH } from './words.th.ts'
-import { andList as list } from '../core/text/index.ts'
 import type { MatchWords } from './words.types.ts'
 
 export type { MatchWords } from './words.types.ts'
 
 export const EN: MatchWords = {
-  list,
   headline: {
     good: { love: 'A good match', business: 'A good working match', coworker: 'Easy to work with', friend: 'Natural friends', parent: 'A warm parent and child bond', siblings: 'Close as siblings' },
     mixed: { love: 'Some ease, some effort', business: 'Workable with clear roles', coworker: 'Fine with clear roles', friend: 'Good friends with some give and take', parent: 'Loving, with some friction', siblings: 'Close, with the usual rivalry' },

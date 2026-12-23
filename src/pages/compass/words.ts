@@ -97,7 +97,6 @@ const EN: CompassWords = {
   suits: 'Suits',
   balance: 'To balance it',
   fullReading: 'The full house reading',
-  details: 'Details for feng shui readers',
 
   elsewhereTitle: 'This direction in other traditions',
   elsewhereIntro: (dir) => `The front of your home faces ${dir}. Here is what other peoples connect with that side. Each one is a custom of its own, so don’t add them up, and none of them changes the reading above.`,

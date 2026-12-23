@@ -15,7 +15,6 @@ const EN: PrayWords = {
   deity: 'God or figure',
   tradition: 'Tradition',
   country: 'Country',
-  askFor: 'To ask for',
   topicsTitle: 'What do you want to ask for?',
   wishNote: {
     love: 'Finding a partner, a happy relationship, getting married',

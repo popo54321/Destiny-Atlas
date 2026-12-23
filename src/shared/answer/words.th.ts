@@ -4,7 +4,6 @@ import type { AnswerWords } from './words.types.ts'
 export const TH: AnswerWords = {
   adjust: 'เปลี่ยนตัวเลือก',
   done: 'เสร็จ',
-  hide: 'ซ่อน',
   showingSome: (shown, total) => `แสดง ${shown} จาก ${total}`,
   showingAll: (total) => `แสดงทั้งหมด ${total}`,
   clearFilters: 'ล้างตัวกรอง',

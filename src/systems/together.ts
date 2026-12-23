@@ -195,7 +195,7 @@ function westernNotes(x: Context): TogetherNote[] {
     const links: WesternLink[] = []
     if (planet === sunRuler) links.push({ kind: 'sun', sign: sun.sign })
     if (wc.chartRuler === planet) links.push({ kind: 'ruler' })
-    if (row.dignity === 'domicile' || row.dignity === 'exaltation') links.push({ kind: 'strong', sign: row.sign, own: row.dignity === 'domicile' })
+    if (row.dignity === 'domicile' || row.dignity === 'exaltation') links.push({ kind: 'strong', sign: row.sign })
     out.push({
       kind: links.length ? 'agree' : 'note',
       title: w.westernTitle({ what, single, planet }),

@@ -9,7 +9,6 @@ export const ninestarBase: ArtBase = {
   names: {
     short: { en: 'Japanese', th: 'ญี่ปุ่น' },
     native: '六曜 九星',
-    method: 'Japanese almanac days and Nine Star Ki',
     calendar: { name: { en: 'Japanese', th: 'ญี่ปุ่น' }, native: '九星 六曜' },
     exportLabel: ['Nine Star Ki', '九星'],
     exportTh: 'เก้าดาว',

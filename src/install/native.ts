@@ -9,7 +9,7 @@ export const isNative = (): boolean => Capacitor.isNativePlatform()
 const Printer = registerPlugin<{ print: (o: { title: string }) => Promise<void> }>('Printer')
 
 /** Opens an address in the phone's browser (the app itself shows only Holy Moo's own pages). */
-export async function openOutside(url: string): Promise<void> {
+async function openOutside(url: string): Promise<void> {
   const { Browser } = await import('@capacitor/browser')
   await Browser.open({ url })
 }

@@ -149,6 +149,9 @@ function withRanks(months: YaMonth[], events: YearAhead['events'], opts: YaOptio
   }
 }
 
+/** An art that reads its own years whole and has no word on single months (Mahabote). */
+export const yearOnly = (a: ArtId) => !ARTS[a].yearAhead?.month
+
 /** Every art that has something to say in this year: in a month or on a date. */
 export const yearArts = (ya: YearAhead): ArtId[] => [...new Set([...ya.months.flatMap((m) => m.arts.map((a) => a.art)), ...ya.events.map((e) => e.art)])]
 

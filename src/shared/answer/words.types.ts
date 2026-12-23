@@ -6,8 +6,6 @@ export interface AnswerWords {
   adjust: string
   /** The button at the bottom of the panel that closes it. */
   done: string
-  /** Under the closed fold that holds the rest of a page. */
-  hide: string
   /** Beside the filters line when some filter is on. */
   showingSome: (shown: number, total: number) => string
   /** The filters line when nothing is filtered. */

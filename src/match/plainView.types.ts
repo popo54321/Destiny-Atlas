@@ -1,5 +1,5 @@
 // The shapes of the words in plainView.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { NumerologyMatchPlainWords } from '../arts/numerology/matchWords.ts'
 import type { ThaiMatchPlainWords } from '../arts/thai/matchWords.ts'
 import type { VedicMatchPlainWords } from '../arts/vedic/matchWords.ts'

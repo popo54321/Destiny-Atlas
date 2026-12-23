@@ -24,7 +24,6 @@ export const TH: PlannerWords = {
   friend: { day: 'หนุนวันเกิดของคุณ', year: 'หนุนปีเกิด' },
   direction: (d) => `ทิศมงคล: ${d}`,
   wear: 'สีมงคล:',
-  together: 'ทุกศาสตร์:',
   viewPlain: 'ของคุณ แบบอ่านง่าย',
   viewArts: 'ปฏิทินแต่ละศาสตร์',
   title: (m, y) => `เดือนนี้ของคุณ: ${m} ${eraYear(y, 'th')}`,

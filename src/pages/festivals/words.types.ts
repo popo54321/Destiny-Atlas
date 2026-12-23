@@ -36,7 +36,6 @@ export interface FestivalWords {
   /** Under "About the start of October", for a festival with no exact day that year (J101). */
   aboutNote: string
   when: string
-  thisYear: string
   laterYears: string
   whatFor: string
   offerings: string

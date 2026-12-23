@@ -15,7 +15,6 @@ import { type Pattern, chartPattern } from './pattern.ts'
 // ---------- Everything together ----------
 
 export interface ChartAnalysis {
-  scheme: string
   totalPoints: number
   tenGods: (Score<TenGod> & { en: string })[]
   structures: Score<Structure>[]
@@ -46,7 +45,6 @@ export function analyseChart(pillars: SimplePillar[], opts: { gender?: 'male' | 
   let gua: MingGua | undefined
   if (opts.birthYear) gua = mingGua(yearOfPillar(year.stem, year.branch, opts.birthYear), opts.gender === 'female' ? 'female' : 'male')
   return {
-    scheme: 'Stems 10 points each; each branch 10 points shared by its hidden stems (6/3/1, 7/3 or 10); month branch doubled.',
     totalPoints: w.total,
     tenGods: w.tenGods.map((g) => ({ ...g, en: TEN_GOD_EN[g.key] })),
     structures: w.structures,

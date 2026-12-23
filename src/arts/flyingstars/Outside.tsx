@@ -8,6 +8,7 @@ import { OUTSIDE_KINDS, type OutsideKind } from './home.types.ts'
 import { outsideFacts, outsideWish, toggleOutside } from './place.ts'
 import { PLACE_WORDS } from './placeWords.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { cap } from '../../core/text/index.ts'
 
@@ -33,11 +34,7 @@ export function Outside({ home, chart, today, onChange }: { home: Home; chart: N
       <p>{w.outsideWish(outsideWish(chart, now))}</p>
       <p className="small" data-no-ask>{w.outsideHow}</p>
       <div className="fs-room-picks" role="group" aria-label={w.outsidePick}>
-        {OUTSIDE_KINDS.map((k) => (
-          <button key={k} type="button" className={`person-chip${k === kind ? ' active' : ''}`} aria-pressed={k === kind} onClick={() => setKind(k)}>
-            <span aria-hidden="true">{ICON[k]}</span> {w.outside[k]}
-          </button>
-        ))}
+        <Chips options={OUTSIDE_KINDS.map((id) => ({ id, label: <><span aria-hidden="true">{ICON[id]}</span> {w.outside[id]}</> }))} value={kind} onChange={setKind} />
       </div>
       <div className="fs-around" role="group" aria-label={w.outsideGrid}>
         {ROWS.flat().map((p) => {

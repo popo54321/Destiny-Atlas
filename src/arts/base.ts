@@ -67,7 +67,7 @@ export const hasSlot = (id: ArtId, slot: ArtSlot): boolean => (ORDER[slot] as re
 /** Whether none of the arts does it: the page then shows shared/lens/NoSlot.tsx. */
 export const noneHas = (arts: readonly ArtId[], slot: ArtSlot): boolean => !arts.some((a) => hasSlot(a, slot))
 
-/** Each art's light part, culture by culture. Contrast is checked in themes.test.ts. */
+/** Each art's light part, culture by culture. Contrast is checked in systems/groups.test.ts. */
 export const ART_BASE: Record<ArtId, ArtBase> = {
   bazi: baziBase,
   ziwei: ziweiBase,

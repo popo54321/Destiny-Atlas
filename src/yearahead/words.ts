@@ -41,8 +41,6 @@ const WESTERN_ADVICE: Record<string, [string, string]> = {
 
 export const EN: YaWords = {
   lang: 'en',
-  months: MONTHS_EN,
-  date,
   monthLabel: (y, m) => `${MONTHS_EN[m - 1]} ${y}`,
   art: {
     bazi: { name: 'Bazi', how: 'compares each Chinese month with your birth chart (month pillars, 月柱)' },

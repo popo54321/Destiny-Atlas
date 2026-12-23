@@ -1,8 +1,7 @@
 // The words Korean Saju's Good days scorer (goodDays.ts) writes: 손 없는 날, the 12직, clashes (충)
 // with the person, 삼재, 윤달, Korean holidays and the twelve 시 with their notes, in English. The
 // Thai is in goodDaysWords.th.ts and the plain screen words in goodDaysWords.plain(.th).ts.
-// src/calendar/gooddays/words.ts puts these in GoodDaysWords as its korean part, so the text is
-// exactly as before.
+// calendar/gooddays/wordSet.ts puts them under `korean`.
 import { BRANCH_INFO, type Branch } from '../../core/ganzhi/index.ts'
 import type { AgeDay } from './ageDays.ts'
 import type { Holiday, Officer } from './almanac.ts'

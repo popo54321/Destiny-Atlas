@@ -9,7 +9,6 @@ export const mahaboteBase: ArtBase = {
   names: {
     short: { en: 'Burmese', th: 'พม่า' },
     native: 'မဟာဘုတ်',
-    method: 'Burmese good and slow days',
     // The good and slow days belong to the Burmese calendar and not to Mahabote, so the button says so.
     calendar: { name: { en: 'Burmese calendar', th: 'ปฏิทินพม่า' }, native: 'ပြက္ခဒိန်' },
     exportLabel: ['Burmese Mahabote', 'မဟာဘုတ်'],

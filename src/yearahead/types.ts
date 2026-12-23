@@ -57,8 +57,8 @@ export interface ArtYear {
   /** The theme's short name, and the theme in a sentence. */
   title: string
   summary: string
-  /** `mark` is for an art that rates a row; `term` is its own word for it. */
-  rows: { name: string; mark?: Tone; text: string; term?: string }[]
+  /** `term` is the art's own word for the row. */
+  rows: { name: string; text: string; term?: string }[]
   notes: string[]
 }
 

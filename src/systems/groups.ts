@@ -197,9 +197,6 @@ export function groupOfArt(id: ArtId): GroupId {
   return GROUPS.find((g) => g.arts.includes(id))!.id
 }
 
-/** Every art is in exactly one group (checked by the tests). */
-export const ALL_GROUPED: ArtId[] = GROUPS.flatMap((g) => g.arts)
-
 interface GroupChoice {
   group: GroupId | null
   /** An art to open and scroll to once (from an old saved choice or the All systems page). */
@@ -208,7 +205,7 @@ interface GroupChoice {
 
 const isGroup = (v: string | null | undefined): v is GroupId => GROUPS.some((g) => g.id === v)
 
-/** The app's own storage (with the test version's prefix, see core/store/storage.ts); tests pass a stand-in. */
+/** The app's own storage; tests pass a stand-in. */
 const APP_STORE = { getItem: (k: StorageKey) => read(k), setItem: (k: StorageKey, v: string) => write(k, v) }
 
 /** Reads the saved choice. An old saved art id still works: it opens that art's group at that art. */

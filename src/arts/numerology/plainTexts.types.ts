@@ -1,5 +1,5 @@
 // The shapes of the words in plainTexts.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 
 export interface PlainNumber {
   /** "a natural leader" */

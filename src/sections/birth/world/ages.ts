@@ -1,7 +1,7 @@
 // Careful ages and ages to celebrate beyond the first six peoples (ROADMAP J105, docs/world-2026/sections/
 // birthday-ages.md part 2, with the changes of gaps/charms-signs-dreams.md AG-01 and AG-02: the Kazakh and
 // Roman ages are shown without dates, and never as "you are in it").
-import { addDays, type YMD } from '../../../core/time/date.ts'
+import { addDays, shiftMonth, type YMD } from '../../../core/time/date.ts'
 import { birthdayIn, runningAge } from '../../../core/time/age.ts'
 import { BRANCHES } from '../../../core/ganzhi/index.ts'
 import { shortDate } from '../../../i18n/dates.ts'
@@ -128,8 +128,7 @@ const ages: BirthCustom[] = [
 export function longAge(birth: YMD, n: 77 | 88 | 99): YMD {
   const k = n / 11
   const y = birthdayIn(birth, birth.year + n)
-  const m = y.month - 1 + k
-  const at = { year: y.year + Math.floor(m / 12), month: (m % 12) + 1 }
+  const at = shiftMonth(y, k)
   // A day the month doesn't have (31 June) stands at its last day.
   const last = new Date(Date.UTC(at.year, at.month, 0)).getUTCDate()
   return addDays({ ...at, day: Math.min(y.day, last) }, k)

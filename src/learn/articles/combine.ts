@@ -1,5 +1,5 @@
 // The article "How we combine the arts" (About the arts), in English. The Thai is in combine.th.ts.
-// The numbers here are the ones in core/agree/types.ts (CUT, WEIGHT); combine.test.ts checks they match.
+// The numbers here are the ones in core/agree/types.ts (CUT, WEIGHT); pages/learn/learn.test.tsx checks they match.
 import type { Article } from '../types.ts'
 
 export const COMBINE_EN: Article = {

@@ -1,5 +1,5 @@
 // Nine Star Ki's words on the Good days page: the 六曜, the Japanese almanac days, the day
-// star and the lucky directions (calendar/gooddays/words.ts and words.plain.ts put them under
+// star and the lucky directions (calendar/gooddays/wordSet.ts puts them under
 // `japanese`). The plain set keeps the art's term after an invisible mark.
 import { cap, withTerm } from '../../calendar/gooddays/term.ts'
 import { PALACE_EN, type Choku, type Palace, type Rokuyo } from './ninestar.ts'

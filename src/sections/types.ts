@@ -5,7 +5,6 @@
 // may import this.
 import type { ComponentType, LazyExoticComponent } from 'react'
 import type { Tr } from '../i18n/lang.ts'
-import type { PageLook } from '../systems/pageTheme.ts'
 
 /** The sections. 'fortune' (fortune telling) was removed on 16 December 2026 and 'herbs' (herbs and remedies) on 17 December 2026; never reuse either. */
 type SectionId = 'charts' | 'charms' | 'pray' | 'names' | 'dreams' | 'signs' | 'house' | 'festivals' | 'compass' | 'birth' | 'chants'
@@ -47,6 +46,4 @@ export interface SectionModule {
   arts: readonly string[]
   /** The section's tabs. Any tab that no place in src/app/places.ts names goes under More. */
   tabs: readonly TabEntry[]
-  /** The look its tabs wear; the arts inside keep their own. Every section today wears the app's own look. */
-  look: PageLook
 }

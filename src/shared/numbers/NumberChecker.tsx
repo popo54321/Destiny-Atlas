@@ -16,7 +16,7 @@ export function Grade({ v }: { v: Verdict }) {
 }
 
 /** A meaning with its grade; the line about the end of the list when there is none. */
-export function Meaning({ m }: { m: ThaiMeaning | undefined }) {
+function Meaning({ m }: { m: ThaiMeaning | undefined }) {
   const w = useWords(NUMBER_WORDS)
   if (!m) return <p className="small muted">{w.beyondList}</p>
   return (

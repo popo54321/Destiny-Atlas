@@ -70,7 +70,7 @@ export interface Part {
 }
 
 /** Joins neighbouring pieces of the same art, so the preview shows one coloured block per art. */
-export function blocks(parts: Part[]): Part[] {
+function blocks(parts: Part[]): Part[] {
   const out: Part[] = []
   for (const p of parts) {
     const last = out[out.length - 1]

@@ -22,7 +22,6 @@ describe('Year ahead in Thai', () => {
       expect(TH.art[k]?.name, k).toBeTruthy()
       expect(TH.art[k]?.how, k).toBeTruthy()
     }
-    expect(TH.months).toHaveLength(12)
   })
 
   it('writes every month and date in Thai with no English left', () => {

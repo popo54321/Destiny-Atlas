@@ -8,7 +8,7 @@
 //   four nights and up, or 500 km and up   the year's
 //   moving house                           the year's and the month's, both good; no good direction in
 //                                          a year when your star is in the centre
-import { addDays, ymdNumber, type YMD } from '../../../core/time/index.ts'
+import { addDays, shiftMonth, ymdNumber, type YMD } from '../../../core/time/index.ts'
 import { boardsOn, dayDirections, dayInfo, monthPeriod, yearPeriod, type DirectionInfo, type NineStarChart } from '../ninestar.ts'
 import { TOO_NEAR_KM, kmBetween, sidesOf, SIDES, type Side, type Spot } from './bearing.ts'
 
@@ -140,8 +140,7 @@ export function bestWindows(p: Plan, max: number): { kind: State; windows: Windo
 export function moveMonths(c: NineStarChart, from: { year: number; month: number }, max: number): { year: number; month: number; sides: Side[] }[] {
   const out: { year: number; month: number; sides: Side[] }[] = []
   for (let i = 0; i < 12 && out.length < max; i++) {
-    const month = ((from.month - 1 + i) % 12) + 1
-    const year = from.year + Math.floor((from.month - 1 + i) / 12)
+    const { year, month } = shiftMonth(from, i)
     const y = yearPeriod(c, year)
     if (y.mine === 'C') continue
     const m = monthPeriod(c, year, month)

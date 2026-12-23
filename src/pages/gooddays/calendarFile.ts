@@ -1,11 +1,16 @@
 // Good days and Today as calendar events, for a calendar file a phone can open.
-import type { DayResult } from '../../calendar/gooddays/finder.ts'
-import type { PairDay, Stretch } from '../../calendar/gooddays/pair.ts'
+import type { ArtId } from '../../arts/ids.ts'
+import { findDays, type DayResult } from '../../calendar/gooddays/finder.ts'
+import { pairDays, type PairDay, type Stretch } from '../../calendar/gooddays/pair.ts'
+import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { ART_NAMES, type ArtDay, type Place, type TimeSlot, type YMD } from '../../calendar/gooddays/types.ts'
 import { GRADE_WORD, type Grade } from '../../core/tone/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { notesTh, pairNotesTh, titleTh, todayNotesTh } from './calendarFile.th.ts'
-import { type IcsEvent } from '../../calendar/ics.ts'
+import { downloadIcs, toIcs, type IcsEvent } from '../../calendar/ics.ts'
+import type { Purpose } from '../../calendar/purposes.ts'
+import type { TraditionId } from '../../core/agree/index.ts'
+import { bestForBoth, type PairPeople } from './pairView.ts'
 import { bestStretch, goodStretches, hhmmWrap } from './stretches.ts'
 
 export type EventShape = 'day' | 'best'
@@ -118,4 +123,42 @@ export function todayEvents(date: YMD, slots: TimeSlot[], minute: number, arts: 
         'A tradition to reflect on, not a promise of how things will go.',
       ].join('\n'),
     }))
+}
+
+/** What the page searched with, for the file it saves. */
+interface Searched {
+  purpose: Purpose
+  arts: ArtId[]
+  place: Place
+  daytime: boolean
+  lang: Lang
+  shape: EventShape
+  /** The choice of arts, in each event's id. It never changes, so a file saved again replaces its events. */
+  key: string
+  /** The tradition the person follows, which weighs in the grades on the screen. */
+  own: TraditionId | null
+}
+
+/**
+ * Downloads days as a calendar file in the app's language. Thai uses the screen's own plain words, with
+ * each art's term in brackets. English keeps the ordinary wording, so every day is worked out again for it.
+ */
+export function saveDays(list: DayResult[], person: GdPerson | null, name: string | undefined, s: Searched) {
+  const { purpose, place, lang, shape, key } = s
+  const days = [...list].sort((a, b) => a.iso.localeCompare(b.iso))
+  const forFile = lang === 'th' ? days : days.map((d) => findDays(s.arts, { purpose, from: d.date, days: 1, person, place, daytimeOnly: s.daytime, own: s.own })[0] ?? d)
+  const events = dayEvents(forFile, { purpose, place, lang, name, waking: s.daytime, shape, key })
+  downloadIcs(`good-days-${purpose.id}-${days[0].iso}${days.length > 1 ? '-on' : ''}.ics`, toIcs(events, fileName(purpose, lang)))
+}
+
+/** The same for two people. `hours` gives the hours good for both. */
+export function savePairDays(list: PairDay[], two: PairPeople, names: { a: string; b: string }, hours: (d: PairDay) => Stretch[] | null, s: Searched) {
+  const { purpose, place, lang } = s
+  const forFile = list.map((x) => {
+    const opts = { purpose, from: x.a.date, days: 1, place, daytimeOnly: s.daytime, own: s.own }
+    const d = lang === 'th' ? x : (pairDays(findDays(s.arts, { ...opts, person: two.a }), findDays(s.arts, { ...opts, person: two.b }))[0] ?? x)
+    return { d, best: s.shape === 'best' ? bestForBoth(hours(d)) : undefined }
+  })
+  const events = pairEvents(forFile, names, { purpose, place, lang, key: `${s.key}-pair` })
+  downloadIcs(`good-days-${purpose.id}-for-two.ics`, toIcs(events, fileName(purpose, lang)))
 }

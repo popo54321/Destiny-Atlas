@@ -9,7 +9,6 @@ export const vedicBase: ArtBase = {
   names: {
     short: { en: 'Indian', th: 'อินเดีย' },
     native: 'मुहूर्त',
-    method: 'muhurta from the panchang',
     calendar: { name: { en: 'Indian', th: 'อินเดีย' }, native: 'पञ्चाङ्ग' },
     exportLabel: ['Indian', 'ज्योतिष'],
     exportTh: 'ดวงอินเดีย',

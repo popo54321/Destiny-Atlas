@@ -1,5 +1,5 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { PalaceName } from '../arts/ziwei/chart.ts'
 import type { DayPlanet } from '../arts/thai/thai.ts'
 import type { Sign } from '../astro/ephemeris.ts'
