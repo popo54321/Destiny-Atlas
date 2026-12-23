@@ -13,7 +13,7 @@ const EN: RemindersWords = {
   choose: 'What to be reminded of',
   chooseHelp: 'One time of day serves them all, so there is never more than one reminder a day.',
   kinds: {
-    vow: { label: 'A vow to keep', note: 'A week before the day you set, the day before, and on the day. It never says what the vow is.' },
+    vow: { label: 'A promise to keep', note: 'A week before the day you set, the day before, and on the day. It never says what the promise is.' },
     festival: { label: 'Festivals', note: 'Three days before and on the day, and the day before for a god’s day. Only for the traditions you chose under “What to see” (the 👁️ button at the top).' },
     birthYear: { label: 'Your birthday year', note: 'Once a year, a week before your birthday, when the reading for your new year starts. It works with Thai astrology, or with Western astrology if your birth time and place are filled in.' },
     holyDay: { label: 'Thai Buddhist holy days', note: 'About four times a month (วันพระ).' },

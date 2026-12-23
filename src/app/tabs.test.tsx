@@ -213,7 +213,7 @@ describe('the shell', () => {
     show('more')
     await until(() => box.querySelectorAll('.more-row').length > 0)
     const rows = [...box.querySelectorAll<HTMLButtonElement>('.more-row')]
-    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Short readings', 'Charms', 'Places to pray', 'Chants', 'My vows', 'Clash year (ปีชง)', 'Your birthday', 'Rahu, Saturn and Jupiter moves', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Export', 'Settings'])
+    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Short readings', 'Charms', 'Places to pray', 'Chants', 'My promises and thanks', 'Clash year (ปีชง)', 'Your birthday', 'Rahu, Saturn and Jupiter moves', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Export', 'Settings'])
     act(() => rows[13].click())
     expect(location.hash).toBe('#names')
     expect(here()).toBe('More')

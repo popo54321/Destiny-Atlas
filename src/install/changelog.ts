@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'My vows is now “My promises and thanks”',
+      notes: ['The page where you write down what you promised in return for a wish has a clearer name. Everything you wrote there is still in it.'],
+    },
+    th: {
+      title: 'หน้า “บนไว้ แก้บน” มีชื่อภาษาอังกฤษใหม่',
+      notes: ['ชื่อภาษาอังกฤษอ่านเข้าใจง่ายขึ้น ส่วนชื่อไทยและเรื่องที่จดไว้ยังเหมือนเดิม'],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'A new art from two islands: Java and Bali',
       notes: [
         'Your birth day has a second name in Java and in Bali, and the pair comes round every 35 days. See your day on each island and what an old list from each says about it.',
