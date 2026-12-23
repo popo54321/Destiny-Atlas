@@ -2,7 +2,9 @@
 // off each time the panel opens, so a picture never carries them by accident.
 import { useCallback, useMemo, useRef, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
+import { ART_BASE } from '../../arts/base.ts'
 import { Cow } from '../../mascot/Cow.tsx'
+import { useLens } from '../lens/lens.ts'
 import { Sheet } from '../sheet/Sheet.tsx'
 import { withPeople, type CardChoices, type CardPerson, type ShareCard } from './card.ts'
 import { PictureBox } from './PictureBox.tsx'
@@ -25,6 +27,7 @@ function Panel({ card, people = [], titled, name }: Props) {
   const w = useWords(PICTURE_WORDS)
   const [on, setOn] = useState<CardChoices>({ names: false, birth: false })
   const cow = useRef<HTMLDivElement>(null)
+  const { arts } = useLens()
   // The card as it stood when the panel opened; a clock on the page behind must not redraw it.
   const [base] = useState(card)
   const [who] = useState(people)
@@ -39,7 +42,7 @@ function Panel({ card, people = [], titled, name }: Props) {
   return (
     <>
       <div ref={cow} hidden>
-        <Cow />
+        {arts.some((a) => ART_BASE[a].mascot !== false) && <Cow />}
       </div>
       {who.length > 0 && (
         <fieldset className="pic-choices">

@@ -10,10 +10,13 @@
 // - Western: the Moon's phase, worked out with astronomy-engine in the device's time zone;
 // - Burmese: the Burmese lunar date (core/burmese);
 // - Tibetan: the date by the Phugpa calendar (core/tibetan).
+// - Java and Bali: the market day (core/javabali), with the full and new moon of the printed Balinese calendar.
 import { CONFIRMED_TO, burmeseDate, burmeseNewYear } from '../../core/burmese/calendar.ts'
 import { inTibetanRange, tibetanDay } from '../../core/tibetan/calendar.ts'
 import { longTibetan, oddTibetan } from '../../arts/tibetan/calendarWords.ts'
 import { longBurmese, monthName, moonOf, shortBurmese } from '../../arts/mahabote/calendarWords.ts'
+import { baliMoon } from '../../core/javabali/moon.ts'
+import { bothNames, marketName, moonLabel, moonLine } from '../../arts/javabali/calendarWords.ts'
 import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
 import type { CultureId } from '../../arts/ids.ts'
 import { thaiMonth } from '../../arts/thai/thaiDays.ts'
@@ -64,7 +67,7 @@ export interface TradDay {
 }
 
 /** The cultures that have a date of their own on the grid, in the "Dates from" order (the Readings page's culture order). */
-export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western', 'burmese', 'tibetan']
+export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western', 'burmese', 'tibetan', 'javabali']
 
 /** The Chinese month names lunar-typescript gives, by number. */
 
@@ -304,7 +307,23 @@ function tibetan(year: number, month: number, lang: Lang): TradDay[] {
   })
 }
 
-const MAKERS: Record<CultureId, (year: number, month: number, lang: Lang) => TradDay[]> = { thai, chinese, korean, japanese, indian, western, burmese, tibetan }
+/** The market day (core/javabali), under its Javanese name, with both islands' names on a tap. The moon is the printed Balinese calendar's, never the sky's. */
+function javabali(year: number, month: number, lang: Lang): TradDay[] {
+  return Array.from({ length: daysInMonth(year, month) }, (_, k) => {
+    const date = { year, month, day: k + 1 }
+    const moon = baliMoon(date)
+    return {
+      iso: isoOf(date),
+      short: marketName(date, 'java', lang),
+      full: { text: bothNames(date, lang) },
+      mark: moon?.moon ? 'key' : undefined,
+      label: moon?.moon ? moonLabel(moon.moon, lang) : undefined,
+      notes: moon ? [{ text: moonLine(moon, lang) }] : [],
+    }
+  })
+}
+
+const MAKERS: Record<CultureId, (year: number, month: number, lang: Lang) => TradDay[]> = { thai, chinese, korean, japanese, indian, western, burmese, tibetan, javabali }
 
 const cache = new Map<string, TradDay[]>()
 

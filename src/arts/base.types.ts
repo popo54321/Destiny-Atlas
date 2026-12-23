@@ -58,4 +58,6 @@ export interface ArtBase {
   names: ArtNames
   /** The art's colours and heading font. */
   theme: ArtTheme
+  /** False for an art whose pictures to share go without the cow, when no other art is chosen (Java and Bali). */
+  mascot?: false
 }

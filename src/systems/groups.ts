@@ -88,9 +88,17 @@ export const GROUPS: GroupInfo[] = [
     origin:
       'The art of the five elements (འབྱུང་རྩིས) belongs to the Tibetan people and is also used in Bhutan and Mongolia. The elements and the twelve animals came from China and the star calendar from India, and Tibetans joined them with older practices of their own.',
   },
+  {
+    id: 'javabali',
+    name: 'Java and Bali',
+    native: 'weton · dewasa',
+    arts: artsOf('javabali'),
+    origin:
+      'In Java and in Bali each day has two names, one from the seven-day week and one from a five-day market week, and the pair comes back every 35 days. The two islands share the count and read it in their own ways, from sunset in Java and from sunrise in Bali. In Bali it is part of Hindu life.',
+  },
 ]
 
-export type FamilyId = 'east' | 'south' | 'west' | 'burmese' | 'tibetan'
+export type FamilyId = 'east' | 'south' | 'west' | 'burmese' | 'tibetan' | 'javabali'
 
 /**
  * The families the cultures belong to: the Chinese family, the Indian family, the West, and one for each later culture. A
@@ -155,6 +163,16 @@ export const FAMILIES: FamilyInfo[] = [
     origin: {
       en: 'Tibetan elements compare your birth year with each new year. The elements came from China and the star calendar from India, and Tibet made something different from both.',
       th: 'ธาตุแบบทิเบตเอาปีเกิดมาเทียบกับแต่ละปี ธาตุมาจากจีน ปฏิทินดวงดาวมาจากอินเดีย แล้วทิเบตพัฒนาจนต่างจากทั้งสองแห่ง',
+    },
+  },
+  {
+    id: 'javabali',
+    name: { en: 'Java and Bali', th: 'ชวาและบาหลี' },
+    native: 'weton · dewasa',
+    groups: ['javabali'],
+    origin: {
+      en: 'In Java and in Bali each day has two names, one from the seven-day week and one from a five-day market week, and the pair comes back every 35 days. The two islands share the count and read it in their own ways, from sunset in Java and from sunrise in Bali. In Bali it is part of Hindu life.',
+      th: 'ที่ชวาและบาหลี แต่ละวันมีสองชื่อ มาจากสัปดาห์ 7 วันและสัปดาห์ตลาดนัด 5 วัน คู่เดิมเวียนมาทุก 35 วัน สองเกาะนับรอบเดียวกันแต่อ่านคนละแบบ ชวาเริ่มวันตอนพระอาทิตย์ตก บาหลีเริ่มตอนพระอาทิตย์ขึ้น ที่บาหลีเป็นส่วนหนึ่งของชีวิตชาวฮินดู',
     },
   },
 ]

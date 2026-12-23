@@ -1,25 +1,27 @@
 # Roadmap: Destiny Atlas
 
-Updated 22 December 2026, Bangkok time. This is the to-do list. Work from the top down: the first step that is not ticked is the next job. `HANDOVER.md` explains how the app is built; this file says what to do next.
+Updated 23 December 2026, Bangkok time. This is the to-do list. Work from the top down: the first step that is not ticked is the next job. `HANDOVER.md` explains how the app is built; this file says what to do next.
 
-## Start here (handover of 22 December 2026, 15:00 Bangkok time)
+## Start here (23 December 2026)
 
 Po moved the work from Claude Duet to Claude Code. This part is the one place to start; everything else is linked from it.
 
 **Paste this into a new Claude Code chat with `popo54321/Destiny-Atlas` attached:**
 
-> Read "Start here" at the top of ROADMAP.md, then HANDOVER.md, and carry on with the first open job.
+> Read "Start here" at the top of ROADMAP.md, then HANDOVER.md, and do what I ask next.
 
-**Live now** at https://popo54321.github.io/Destiny-Atlas/: everything up to J46 (the newcomer read, #190), J47 (its design fixes, #192), J48 (all the Thai rewritten, #183), J49 and J53 (the year setting, #186). Today's additions: any mix of traditions (#174), the jobs from the masters' audit (J22 to J45, #171 to #177), reminders, pictures to share and the lucky wallpaper (#177), lucky names taken out (#177), and the bug hunt's fixes (#178, #179, #181). The first batch of the research jobs is in too: J67, J68, J71, J72, J74, J76 and J96 (#199), J58 and J66 (#200), and J97 (#201). The second batch followed the same day: J69, J70, J73, J90, J93, J98 and J99 (#204). Android version 2.1.0 is out; a phone with an older version has to install it by hand once.
+**Live now** at https://popo54321.github.io/Destiny-Atlas/: every job on the board, J1 to J109. The 51 jobs open on the morning of 22 December 2026 went live in #199 to #213. The app has thirteen fortune arts (the original nine, then Sukuyō, Burmese Mahabote, Tibetan elements, and Java and Bali, each off until added), 25 short readings, and festivals, charms, signs and places from around the world. Android version 2.1.0 is out; a phone with an older version has to install it by hand once. Later changes reach it through the app's own updates.
 
-**What is left, in this order.** Jobs that don't touch the same art can run side by side, one agent each:
+**The board is empty.** New work starts from what Po asks. These were left open while building, and each needs Po's word or someone else's eyes:
 
-| Order | Job | State | Branch | Read first |
-|---|---|---|---|---|
-| 1 | Put right what is wrong today | All done | – | – |
-| 2 | What people see every day: J75, J57, J77 | J75 taken; J57 and J77 after it, as they touch the same art | none | `docs/world-2026/core/thai-users.md` |
-| 3 | The five arts Thai people use most, made deeper: J78 to J95 | J81, J84, J86, J87, J91 and J94 taken; one job at a time in each art | none | `docs/world-2026/core/README.md` |
-| 4 | The rest of the world: J63, J62, J59 to J61, then J100 to J109 | J100 taken; J59, J62, J63, J108 and J109 can start now | none | `docs/world-expansion.md`, `docs/world-2026/arts/app-fit.md` |
+- Six optional ideas in `docs/world-2026/arts/yearlord/fit.md`, part 8.
+- Maya lines on Home, Today, the Calendar and Good days. The Maya day count is a short reading only.
+- Mapuche bird signs, left out for now.
+- The Balinese days for each task, left out for now by Po's decision. `docs/world-2026/arts/javabali/rules.md`, part 8, has the tables.
+- Whether "My vows" should have a Thai name.
+- A setting that shows the whole Thai chart the ลาหิรี way. Today it is a fold in the reading.
+- Year ahead repeats its lines about slow planets from month to month.
+- The points and cut-offs in several arts are the app's own, and no practitioner has checked them. Nor has any reader from the Burmese, Tibetan, Javanese, Balinese and smaller peoples checked their texts, or the Thai spelling of some names.
 
 **Po's decisions on 22 December 2026, in Po's words:**
 
@@ -146,7 +148,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J62 | The medieval European moon book, with the Lithuanian moon, Hesiod and the unlucky dates. No mention of the church ([moonbook/fit.md](docs/world-2026/arts/moonbook/fit.md)) | `main` | J98 | Done (#206) |
 | J59 | Burmese Mahabote, a full art ([mahabote/fit.md](docs/world-2026/arts/mahabote/fit.md)) | `main` | J99 | Done (#212) |
 | J60 | Tibetan elements, a full art, with the Mongolian seat of the year ([tibetan/fit.md](docs/world-2026/arts/tibetan/fit.md)) | `main` | J59 | Done (#212) |
-| J61 | Java and Bali day counts, a full art. Without the Balinese task days at first ([javabali/fit.md](docs/world-2026/arts/javabali/fit.md)) | `main` | J60 | Taken, 22 December 2026 |
+| J61 | Java and Bali day counts, a full art. Without the Balinese task days at first ([javabali/fit.md](docs/world-2026/arts/javabali/fit.md)) | `main` | J60 | Done (#213) |
 | J100 | Menu topics: a closed "rest of the world" fold, and following a people's customs without its fortune art (W4, W5) ([sections/fit.md](docs/world-2026/sections/fit.md)) | `main` | J99 | Done (#206) |
 | J101 | Festivals from around the world (W6) ([sections/festivals.md](docs/world-2026/sections/festivals.md), [gaps/festivals-places.md](docs/world-2026/gaps/festivals-places.md)) | `main` | J100 | Done (#207) |
 | J102 | Places to ask for something around the world, with จุดเสริมดวง and ขอได้ทุกเรื่อง (W7) ([sections/places.md](docs/world-2026/sections/places.md)) | `main` | J100 | Done (#207) |
@@ -446,7 +448,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 23 December 2026 (#211): the lucky colours on Home open in full. Po: "Thai people love สีมงคล so you should have it in full or have button bring them there." A button under the two main colours opens the whole table in the same card, with the picture to share, and each colour now lines up with what it is for.
 - 22 December 2026, J59 (#212): Burmese Mahabote is the eleventh art and brings the seventh culture. One of seven birth houses from the weekday and the Burmese year, your house this year, a Burmese calendar with good and slow days, and what old rhymes say of two birth days. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else. J60 can start.
 - 22 December 2026, J60 (#212): Tibetan elements is the twelfth art and brings the eighth culture, Tibetan. It says how five parts of life stand this Tibetan year (drive, rest, work, luck, peace of mind), with your weekdays, good directions, a Tibetan calendar, Good days, four things for two people to talk about, Export and an article. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else. The eight Mongolian seats are a new card in Short readings. J61 can be joined.
-- Left after what is listed here: 1 jobs, in the order of the board.
+- 22 December 2026, J61 (#213): 23 December 2026, J61 (#NNN): the day counts of Java and Bali are the thirteenth art and bring the ninth culture. Your birth day on each island and what an old list from each says of it, a calendar with a tab for each island, days for opening a business, your own Balinese count for each day, and a Javanese couple sum with no score. The Balinese days for each task are left out for now, as Po decided. It is switched off until someone adds it from the card on Home, and changes nothing for anyone else.
+- Left after what is listed here: 0 jobs, in the order of the board.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.

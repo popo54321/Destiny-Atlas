@@ -27,7 +27,7 @@ interface PairWords {
   /** While the days are read for the two, a few at a time. */
   working: (days: number) => string
   customs: string
-  customsLines: Record<'thai' | 'bazi' | 'vedic' | 'ninestar', string>
+  customsLines: Record<'thai' | 'bazi' | 'vedic' | 'ninestar' | 'javabali', string>
   customsNorth: string
 }
 
@@ -62,6 +62,7 @@ const EN: PairWords = {
     bazi: 'Chinese: many families also avoid a day that clashes with the animal year of either set of parents, which you can check below, or that falls on a parent’s birthday. The odd lunar months from the 1st to the 9th are chosen less often, above all the 7th, the ghost month.',
     vedic: 'Indian: family astrologers check the day against the birth Moon of both partners, as this page does when you choose two people. The rainy-season months and the weeks when Venus or Jupiter is too close to the Sun are avoided too, and are already counted.',
     ninestar: 'Japanese: a day that is good for only part of the day can still be used. Hold the ceremony inside its good hours, which are listed for each day.',
+    javabali: 'Java: many families choose the date with a sum of their own. Each village does it differently, so the app doesn’t offer one.',
   },
 }
 
@@ -96,6 +97,7 @@ const TH: PairWords = {
     bazi: 'จีน หลายครอบครัวเลี่ยงวันที่ชงกับปีเกิดของพ่อแม่ทั้งสองฝ่าย (เช็กได้ข้างล่าง) และเลี่ยงวันเกิดของพ่อแม่ด้วย เดือนคี่ตามปฏิทินจีนตั้งแต่เดือน 1 ถึงเดือน 9 มีคนเลือกน้อยกว่า โดยเฉพาะเดือน 7 ซึ่งคนจีนเรียกว่าเดือนผี',
     vedic: 'อินเดีย โหรประจำครอบครัวจะเทียบวันกับดวงจันทร์ตอนเกิดของทั้งคู่ หน้านี้ก็ดูแบบเดียวกันเมื่อเลือกไว้สองคน ส่วนช่วงเดือนหน้าฝนและช่วงที่ดาวศุกร์หรือดาวพฤหัสบดีอยู่ใกล้ดวงอาทิตย์เกินไปก็ควรเลี่ยง ซึ่งคิดรวมไว้แล้ว',
     ninestar: 'ญี่ปุ่น วันที่ดีแค่บางช่วงก็ยังใช้ได้ จัดพิธีในช่วงเวลาที่ดีของวันนั้น ดูเวลาได้ในแต่ละวัน',
+    javabali: 'ชวา หลายครอบครัวเลือกวันแต่งด้วยสูตรของตัวเอง แต่ละหมู่บ้านคิดไม่เหมือนกัน แอปจึงไม่มีส่วนนี้',
   },
 }
 

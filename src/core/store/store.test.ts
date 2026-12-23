@@ -24,6 +24,7 @@ const TODAY = [
   'bazi.helpChange.v1',
   'bazi.homeArt.v1',
   'bazi.homeTown.v1',
+  'bazi.javaBaliCalendar',
   'bazi.lang.v1',
   'bazi.learn.v1',
   'bazi.lens.v1',

@@ -28,7 +28,7 @@ import '../../lucky/lucky.css'
 import { answerOfOne, dayAnswer, dayAnswerWork, placeOfSaved, type DayAsk } from './dayAnswer.ts'
 import { artShown, dayActs, dayHours, dayLucky, luckOrder, type Act } from './dayCard.ts'
 import { artName, load } from './dayParts.ts'
-import { dayWord, hm } from '../../calendar/gooddays/types.ts'
+import { dayWord, hm, noViewLine } from '../../calendar/gooddays/types.ts'
 import { dailyOf } from './daily.ts'
 import { DAILY_WORDS } from './dailyWords.ts'
 import DayOwn from './DayOwn.tsx'
@@ -215,7 +215,7 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
       {when === 'tomorrow' && <p className="yd-date">{longDate(iso, lang)}</p>}
       <div className="moo-luck yd-head">
         <span className={`moo-grade ${grade.toLowerCase()}`}>{ag.head.solo || !ag.head.verdict ? answer.arts.length === 1 ? dayWord(answer.arts[0], lang) : tr(GRADE_WORD[grade], lang) : pick(AGREE_WORDS, lang).verdict[ag.head.verdict]}</span>{' '}
-        <span>{on(ag.purpose ? tr(artDayLine(grade, aim), lang) : w.mood[acts.mood])}</span>
+        <span>{on(noViewLine(answer.arts) ?? (ag.purpose ? tr(artDayLine(grade, aim), lang) : w.mood[acts.mood]))}</span>
       </div>
       {daily && <DayOwn daily={daily} iso={iso} when={when} lang={lang} named={!solo} best={ownBest} />}
 

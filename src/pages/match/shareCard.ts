@@ -11,7 +11,7 @@ export function matchCard(m: Match, purpose: Tr, summary: string | null, lang: L
     over: tr(purpose, lang),
     title: pick(W, lang).twoPeople,
     badge: summary && countedArts(m).some((x) => !x.noMark) ? { text: tr(MATCH_TONE_WORD[m.tone], lang), tone: m.tone } : undefined,
-    lines: summary ? [summary] : [],
+    lines: [...(summary ? [summary] : []), ...m.arts.flatMap((x) => x.always ?? [])],
     rows: m.arts.map((x) => (x.tie ? { text: x.name, value: x.tie, tone: x.tone } : { text: x.name, value: String(x.score), tone: x.tone, bar: x.score })),
   }
 }

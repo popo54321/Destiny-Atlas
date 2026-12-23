@@ -15,4 +15,5 @@ export const LATE_PARTS: Record<LateArt, () => Promise<ArtParts>> = {
   sukuyo: () => import('./sukuyo/parts.ts'),
   mahabote: () => import('./mahabote/parts.ts'),
   tibetan: () => import('./tibetan/parts.ts'),
+  javabali: () => import('./javabali/parts.ts'),
 }

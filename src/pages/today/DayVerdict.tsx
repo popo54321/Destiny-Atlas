@@ -38,6 +38,10 @@ interface Props {
   ctx: DayCtx
   arts: readonly ArtId[]
   own: TraditionId | null
+  /** The one art's own word for a day it gives no view on. */
+  word?: Tr
+  /** What to say when none of the arts has a rule for the matter (noViewLine). */
+  silent?: string | null
   /** The person's own day: money, work and love (DayOwn, ROADMAP J75), under what to do. */
   children?: ReactNode
 }
@@ -46,13 +50,13 @@ interface Props {
  * The answer card (ROADMAP J18): the verdict for the day, what to do, right now and the good
  * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayWhy).
  */
-export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own, children }: Props) {
+export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own, word, silent, children }: Props) {
   return (
       <div className={`today-now card grade-${grade.toLowerCase()}`} data-ask>
         <div className="today-day">
-          <AgreeHeadline r={head} sentence={sentence} lang={lang} nearest={nearest} lead={<>{pick({ en: W.en.todayOverall, th: W.th.todayOverall }, { en: W.en.theDayOverall, th: W.th.theDayOverall })} </>} />
+          <AgreeHeadline r={head} sentence={silent ? '' : sentence} lang={lang} nearest={nearest} word={word} lead={<>{pick({ en: W.en.todayOverall, th: W.th.todayOverall }, { en: W.en.theDayOverall, th: W.th.theDayOverall })} </>} />
         </div>
-        <p className="today-advice">{tr(dayAdvice(grade, aim, live, live ? !!next : goodStretches.length > 0))}</p>
+        <p className="today-advice">{silent ?? tr(dayAdvice(grade, aim, live, live ? !!next : goodStretches.length > 0))}</p>
         {children}
         {here && hasHours && (
           <div className="today-right-now">
@@ -77,7 +81,7 @@ export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, 
               ? pickWords(W).noStretchLaterToday
               : pickWords(W).noStretchToday}
         </div>}
-        {(grade === 'Fair' || grade === 'Avoid' || (live ? !next : !goodStretches.length)) && (
+        {!silent && (grade === 'Fair' || grade === 'Avoid' || (live ? !next : !goodStretches.length)) && (
           <NextGoodDay className="today-better" ctx={ctx} purpose={purpose} arts={arts} own={own} lang={lang} />
         )}
         {events.length > 0 && (
