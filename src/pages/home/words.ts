@@ -16,9 +16,6 @@ const EN: HomePageWords = {
   pickTopic: 'What would you like to look at?',
   byCulture: 'Read your chart the way one culture does',
   cultureReadings: (name) => `${name} readings`,
-  comingLater: 'Coming later',
-  laterNote: 'Sections we plan to add. They are placeholders for now: nothing is in them yet.',
-  placeholder: 'Placeholder, not started',
   more: 'More',
   cowHello: 'The Holy Moo cow, with a gold halo, waving hello',
 }

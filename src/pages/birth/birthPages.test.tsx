@@ -122,7 +122,7 @@ describe('the clash year', () => {
     setLang('th')
     chong()
     expect(box.querySelector('.birth-answer h3')!.textContent).toBe('ปี 2570 คนปีจอชงร่วม')
-    expect(box.textContent).toContain('วันเสาร์ที่ 6 ก.พ. 2570')
+    expect(box.textContent).toContain('วันเสาร์ที่ 6 กุมภาพันธ์ 2570')
     expect(box.textContent!.replace('Nid', '').replaceAll('ถาม AI', '')).not.toMatch(/[A-Za-z]{2,}|\b20[2-4]\d\b/)
   })
   it('opens a temple in Places to pray, once', () => {

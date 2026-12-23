@@ -33,10 +33,6 @@
 .shelf-tag.even { background: var(--moo-gold-soft); color: #5a4100; }
 .shelf-none { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
 
-.shelf-empty { display: flex; align-items: center; gap: 1rem; border: 2px dashed var(--moo-pink-mid); }
-.shelf-empty h3 { margin: 0 0 0.2rem; }
-.shelf-empty p { margin: 0; }
-@media (max-width: 420px) { .shelf-empty { flex-direction: column; text-align: center; } }
 
 .shelf-detail { display: grid; gap: 0.8rem; }
 .shelf-detail > * { margin: 0; min-width: 0; }

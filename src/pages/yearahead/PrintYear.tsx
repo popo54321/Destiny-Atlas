@@ -5,13 +5,14 @@
 // The day grids use the Chinese reading only: the all-traditions verdict for every day of a year
 // takes minutes (about 9 seconds a month), so each month gets its all-traditions outlook instead.
 import { personLabel } from '../../people/people.ts'
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo } from 'react'
 import { shortDate } from '../../i18n/dates.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { YaMonth, YearAhead } from '../../yearahead/types.ts'
 import { officerTone } from '../../calendar/plainDay.ts'
+import { useProgress } from '../../shared/useInSteps.ts'
 import { overallSentence } from '../../shared/agree/rows.ts'
 import { bestDays, monthPlan, type PlanDay } from '../../planner/month.ts'
 import { BestDays, MonthGrid } from '../../planner/MonthGrid.tsx'
@@ -27,7 +28,6 @@ const monthLine = (m: YaMonth, lang: Lang): string => (m.arts.length > 1 ? overa
 
 export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; ya: YearAhead; lang: Lang; onBack: () => void }) {
   const w = pick(PLANNER_WORDS, lang)
-  const [plans, setPlans] = useState<PlanDay[][]>([])
   const person = who.views
   // The day-by-day months and the element guide come from the Chinese almanac and chart, so they are
   // printed only when that art is in the choice of what to see (ROADMAP J22).
@@ -41,23 +41,22 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
   }, [])
 
   // About a third of a second a month, so one month at a time: the page stays responsive and shows progress.
-  useEffect(() => {
-    if (!chinese) return
-    let stop = false
-    const out: PlanDay[][] = []
-    const step = () => {
-      if (stop) return
-      const m = ya.months[out.length]
-      out.push(monthPlan(m.year, m.month, person))
-      setPlans([...out])
-      if (out.length < ya.months.length) setTimeout(step, 0)
-    }
-    const t = setTimeout(step, 30)
-    return () => {
-      stop = true
-      clearTimeout(t)
-    }
-  }, [ya, person, chinese])
+  const work = useMemo(
+    () =>
+      chinese
+        ? function* () {
+            const out: PlanDay[][] = []
+            for (const m of ya.months) {
+              out.push(monthPlan(m.year, m.month, person))
+              yield [...out]
+            }
+            return out
+          }
+        : null,
+    [ya, person, chinese],
+  )
+  const { value, soFar } = useProgress(work)
+  const plans = value ?? soFar ?? []
 
   const ready = !chinese || plans.length === ya.months.length
   const first = ya.months[0]

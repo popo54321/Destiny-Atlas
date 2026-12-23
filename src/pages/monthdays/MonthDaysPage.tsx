@@ -2,6 +2,7 @@
 // ฤกษ์แต่งงาน, ฤกษ์ขึ้นบ้านใหม่. One purpose, one month, five days at most, each with its lunar day, the
 // reason and the time. The person's own days are one tap away in Good days.
 import { useMemo, useState } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { useWords } from '../../core/text/index.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { longDate, monthYear } from '../../i18n/dates.ts'
@@ -85,11 +86,7 @@ export default function MonthDaysPage({ go }: Pick<TabProps, 'go'>) {
       <h2>{w.title}</h2>
       <p className="small muted">{w.forEveryone}</p>
       <div className="gd-arts" role="group" aria-label={w.pickPurpose}>
-        {MONTH_PURPOSES.map((p) => (
-          <button key={p} type="button" className={`person-chip${p === purpose ? ' active' : ''}`} aria-pressed={p === purpose} onClick={() => setPurpose(p)}>
-            {w.purpose[p]}
-          </button>
-        ))}
+        <Chips options={MONTH_PURPOSES.map((id) => ({ id, label: w.purpose[id] }))} value={purpose} onChange={setPurpose} />
       </div>
       <MonthStep {...ym} onChange={setYm} />
       <section className="card gd-best" aria-labelledby="md-title" data-ask>

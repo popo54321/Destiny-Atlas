@@ -33,9 +33,3 @@ export interface Stone extends Entry, Partial<Owned> {
   /** More words people type for it. The app's own stones have theirs in searchWords.ts. */
   search?: readonly string[]
 }
-
-/** What the bracelet maker asks: what the bracelet is for and the colours liked. */
-export interface BraceletChoice {
-  wish: CharmWish | null
-  colours: StoneColour[]
-}

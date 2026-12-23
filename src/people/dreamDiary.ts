@@ -4,8 +4,9 @@
 // themselves with "Save people to a file" on Birth details (exportPeople in people.ts).
 // people.ts imports this file, so this file must not import people.ts.
 import { KEYS, createSaved, isRecord, useStore } from '../core/store/index.ts'
+import { newId } from './id.ts'
 
-export interface DiaryEntry {
+interface DiaryEntry {
   id: string
   /** The person it belongs to (Person.id). */
   person: string
@@ -17,8 +18,6 @@ export interface DiaryEntry {
   /** When it was last changed, ISO time. */
   updated: string
 }
-
-const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4)
 
 /** Keeps what is a diary entry and drops anything else: the file or the storage may be damaged. */
 export function cleanEntries(raw: unknown): DiaryEntry[] {

@@ -5,7 +5,6 @@
 // Above it, only when there is one, a vow whose day of thanks is near (J35).
 import { Suspense, lazy, useState, useSyncExternalStore } from 'react'
 import { DayReading } from './DayReading.tsx'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { addDays, isoOf, todayAt } from '../../core/time/index.ts'
 import { usePerson } from '../../people/usePerson.ts'
@@ -34,7 +33,6 @@ const never = () => () => {}
 export { DayReading }
 
 export default function TodayPage({ go }: Partial<TabProps>) {
-  usePageArt(null)
   const wide = useLayout() === 'computer'
   // Not when the page is drawn to a string (tests): nothing can load there.
   const drawn = useSyncExternalStore(never, () => true, () => false)

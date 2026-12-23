@@ -10,7 +10,6 @@ export const thaiBase: ArtBase = {
     short: { en: 'Thai', th: 'ไทย' },
     native: 'ฤกษ์',
     method: 'Thai day rules and your ทักษา',
-    seal: 'โหร',
     calendar: { name: { en: 'Thai', th: 'ไทย' }, native: 'ปฏิทินไทย' },
     exportLabel: ['Thai', 'โหราศาสตร์'],
     exportTh: 'ดวงไทย',

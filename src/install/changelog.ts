@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Easier to use with a keyboard',
+      notes: ['When a panel is open, Tab stays inside it. Close a day in the Calendar and you are back on that day.'],
+    },
+    th: {
+      title: 'ใช้แป้นพิมพ์กับแอปได้สะดวกขึ้น',
+      notes: ['เปิดหน้าต่างไหนอยู่ ปุ่มแท็บจะเลื่อนอยู่แค่ในหน้าต่างนั้น ปิดวันที่เปิดดูในปฏิทินแล้วก็กลับมาอยู่ที่วันเดิม'],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'The whole app works without the internet',
       notes: [
         'After one visit every page is stored on your device, so you can use all of it without the internet. “App and updates” shows when it is ready.',

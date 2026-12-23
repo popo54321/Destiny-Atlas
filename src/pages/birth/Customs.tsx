@@ -1,12 +1,13 @@
 // Other peoples' birthdays, careful ages and happy ages on the two birth pages (ROADMAP J105). What the
 // reader's choice or the peoples they follow bring stands in the page; everything else waits in one closed fold,
 // so a Thai reader's page grows by a line. The data is in src/sections/birth/customs.ts and ./world/.
+import { todayYmd } from '../../core/time/index.ts'
 import { YearNow } from '../../arts/japaneseDays.tsx'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { shortDate } from '../../i18n/dates.ts'
-import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
-import type { Both, Source } from '../../sections/content.types.ts'
+import { useLang } from '../../i18n/lang.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
+import type { Source } from '../../sections/content.types.ts'
 import { BIRTHDAY_CUSTOMS, CAREFUL_AGES, HAPPY_AGES, LONG_LIFE_AGES, nextAge } from '../../sections/birth/customs.ts'
 import type { BirthCustom, Born } from '../../sections/birth/customTypes.ts'
 import { BIRTH_WORLD } from '../../sections/birth/handle.ts'
@@ -19,7 +20,6 @@ import { Sources } from '../shelf/Shelf.tsx'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
 import { PlaceButton } from './Buttons.tsx'
-import { todayYmd } from './helpers.ts'
 import { CUSTOM_WORDS } from './customWords.ts'
 
 type Go = (tab: string) => void
@@ -30,7 +30,7 @@ const originsOf = (x: BirthCustom) => x.origins
 function Custom({ x, born, go, named }: { x: BirthCustom; born: Born | null; go: Go; named?: boolean }) {
   const [lang] = useLang()
   const w = useWords(CUSTOM_WORDS)
-  const t = (v: Both) => pick(v, lang)
+  const t = useBoth()
   const today = todayYmd()
   const mine = (born && x.find?.(born, today)) ?? []
   const own = born && x.own?.(born, today)

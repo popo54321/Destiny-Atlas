@@ -3,7 +3,7 @@
 
 export interface YearaheadPageWords {
   thisMonth: string
-  ofSayGood: (good: string | number, rated: string | number, x: string | number, x2: string | number) => string
+  ofSayGood: (good: number, rated: number, hard: number) => string
   howToReadMarks: string
   eachArtGivesIts: string
   favourMeaning: string
@@ -23,10 +23,6 @@ export interface YearaheadPageWords {
   wholeYear: string
   toReading: string
   starting: string
-  artsToShow: string
-  show: string
-  showAll: string
-  clearAll: string
   noArtIsChosen: string
   bestMonths: string
   hardestMonths: string
@@ -41,10 +37,7 @@ export interface YearaheadPageWords {
   ziWei: string
   isLeftOutBecause: string
   notRatedArts: string
-  /** Answer first (ROADMAP J18): the button that opens the choices, the panel's title and its close button. */
-  adjust: string
   adjustTitle: string
-  done: string
   /** The line beside Adjust: whose year and from which month, and how many arts are switched off. */
   yearFor: (name: string, start: string) => string
   artsHidden: (n: number) => string

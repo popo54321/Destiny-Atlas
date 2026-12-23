@@ -11,7 +11,7 @@ import { createRoot, type Root } from 'react-dom/client'
 import TodayPage from './TodayPage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
-import { closeTopSheet } from '../../shared/sheet/sheetStack.ts'
+import { closeNewestPanel } from '../../app/back.ts'
 import { KEYS } from '../../core/store/keys.ts'
 
 const PO = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
@@ -69,7 +69,7 @@ describe('Today, answer first', () => {
 
   it('changes what the day is read for from the Adjust panel', () => {
     show('en', { lens: 'all', combine: true, chosen: true })
-    expect(box.querySelector('.today-adjust-row')!.textContent).toContain('What for: Any important matter')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('What for: Any important matter')
     act(() => button('Adjust').click())
     expect(sheet()!.getAttribute('role')).toBe('dialog')
     expect(sheet()!.textContent).toContain('Adjust the reading')
@@ -81,7 +81,7 @@ describe('Today, answer first', () => {
     expect(JSON.parse(localStorage.getItem(KEYS.today)!).purpose).toBe('wedding')
     act(() => button('Done').click())
     expect(sheet()).toBeNull()
-    expect(box.querySelector('.today-adjust-row')!.textContent).toContain('Wedding')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('Wedding')
     expect(box.querySelector('.today-advice')!.textContent).toContain('Wedding')
   })
 
@@ -89,9 +89,9 @@ describe('Today, answer first', () => {
     show('en', { lens: 'culture:western', combine: false, chosen: true })
     act(() => button('Adjust').click())
     act(() => button('Numerology').click())
-    expect(box.querySelector('.today-adjust-row')!.textContent).toContain('1 art hidden')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('1 art hidden')
     act(() => {
-      expect(closeTopSheet()).toBe(true)
+      expect(closeNewestPanel()).toBe(true)
     })
     expect(sheet()).toBeNull()
     // Western alone is left, so it answers by itself.
@@ -111,7 +111,7 @@ describe('Today, answer first', () => {
   it('speaks Thai', () => {
     show('th', { lens: 'culture:thai', combine: false, chosen: true })
     expect(button('เปลี่ยนตัวเลือก')).toBeTruthy()
-    expect(box.querySelector('.today-adjust-row')!.textContent).toContain('ดูวันสำหรับ:')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('ดูวันสำหรับ:')
     expect(box.querySelector('.today-why summary')!.textContent).toContain('ทำไม')
     act(() => button('เปลี่ยนตัวเลือก').click())
     expect(sheet()!.textContent).toContain('เปลี่ยนตัวเลือก')

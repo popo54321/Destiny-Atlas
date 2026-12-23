@@ -13,7 +13,6 @@ import type { TabProps } from '../../sections/types.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { useSplit } from '../../shared/lens/useWorld.ts'
 import { ORIGIN_NAMES, originsIn } from '../../systems/regions.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { ShelfIntro } from '../shelf/Shelf.tsx'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
@@ -26,7 +25,6 @@ const originsOf = (a: SmallArt) => [a.origin]
 
 /** `list` is for the tests. */
 export default function ShortPage({ go, list = SMALL_ARTS }: Pick<TabProps, 'go'> & { list?: readonly SmallArt[] }) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(SHORT_WORDS)
   const { person, index, unfilled, chart, error } = usePersonChart()

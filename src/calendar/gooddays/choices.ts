@@ -9,7 +9,6 @@ import { NAME_IN_GROUP, GRADE_WORD, type Grade } from '../../core/tone/index.ts'
 import { KEYS, read } from '../../core/store/index.ts'
 import { familyLens, isLens, isWide, lensArts, readLens, type Lens } from '../../shared/lens/lens.ts'
 
-export const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 export const MAX_ALL = 120
 export const MAX_ONE = 400
 
@@ -58,8 +57,6 @@ const BEST_SHOWN = 3
 export const bestOf = (ranked: DayResult[], shown = BEST_SHOWN) => ranked.filter((d) => d.grade === 'Excellent' || d.grade === 'Good').slice(0, shown)
 
 export const gradeWord = (g: Grade, lang: Lang) => tr(GRADE_WORD[g], lang)
-
-export { todayIso as today } from '../../core/time/index.ts'
 
 export const loadArt = (): Choice => {
   const saved = read(KEYS.goodDaysArt)

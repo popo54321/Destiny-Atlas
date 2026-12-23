@@ -21,7 +21,7 @@ const EN: ExportPageWords = {
   from: 'From',
   toLabel: 'To',
   to: 'to',
-  maxDays: (x, MAX_YEARS) => `${x}Up to ${MAX_YEARS} years at a time.`,
+  maxDays: (days, max) => `${days > 0 ? `${days} day${days === 1 ? '' : 's'}. ` : ''}Up to ${max} years at a time.`,
   timesOnTheCalendar: 'Show times by the clock in',
   theBirthPlace: 'the birth place',
   bangkok: 'Bangkok',
@@ -45,7 +45,7 @@ const EN: ExportPageWords = {
   theChoicesHaveChanged: 'You changed a choice after making this file. Make it again to update it.',
   promptHint: 'There is a sample question at the end of the file. Change it to your own before you send it.',
   arts: 'Arts',
-  tickOnlyTheArts: (tr) => `Tick only the ${tr} arts`,
+  tickOnlyTheArts: (name) => `Tick only the ${name} arts`,
   all: 'All',
   noArts: 'None',
 }

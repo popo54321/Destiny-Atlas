@@ -8,7 +8,6 @@ import { useEffect, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { ThaiWay } from '../../shared/lens/LensNote.tsx'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { BANK_SOURCES, HOUSE_SOURCES, PHONE_SOURCES, PLATE_SOURCES } from '../../sections/names/sources.ts'
@@ -29,7 +28,6 @@ const SOURCES = { phone: PHONE_SOURCES, plate: PLATE_SOURCES, house: HOUSE_SOURC
 const PURPOSE: Partial<Record<PartId, string>> = { phone: 'newphone', plate: 'newplate' }
 
 export default function NamesPage({ go }: TabProps) {
-  usePageArt(null)
   const w = useWords(NAMES_WORDS)
   const [lang] = useLang()
   const n = useWords(NUMBER_WORDS)

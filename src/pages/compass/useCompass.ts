@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { smoothHeading } from '../../sections/compass/heading.ts'
 import { startCompass, type CompassFix, type CompassStatus, type CompassWindow } from '../../sections/compass/sensor.ts'
 
-export type CompassState = 'idle' | CompassStatus
+type CompassState = 'idle' | CompassStatus
 
 export interface Compass {
   status: CompassState

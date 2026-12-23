@@ -6,10 +6,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import type { TabProps } from '../../sections/types.ts'
-import type { Both } from '../../sections/content.types.ts'
 import { FESTIVALS, FESTIVAL_ORIGINS, festivalById } from '../../sections/festivals/data.ts'
 import { FESTIVAL_YEARS, datesInSteps, datesOf, type FestivalDate } from '../../sections/festivals/dates.ts'
 import { firstTimeOf } from '../../sections/festivals/firstTime.ts'
@@ -19,6 +17,7 @@ import { downloadIcs, toIcs } from '../../calendar/ics.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { addDays, todayYmd } from '../../core/time/index.ts'
 import { Lines, OriginPicker, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { useOpenEntry } from '../shelf/useOpenEntry.ts'
 import { LADY_SOURCES } from '../../sections/festivals/songkranLady.ts'
 import { LadyOfYear } from '../birth/SongkranLady.tsx'
 import { EHO_SOURCE } from '../../sections/festivals/luckyDirection.ts'
@@ -136,7 +135,7 @@ function Dates({ f, dates, year }: { f: Festival; dates: readonly FestivalDate[]
 function FestivalDetail({ f, year, onBack, go }: { f: Festival; year: number; onBack: () => void; go: (tab: string) => void }) {
   const [lang] = useLang()
   const w = useWords(FESTIVAL_WORDS)
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   const other = lang === 'th' ? f.names.en : f.names.th
   const local = f.names.local?.map((n) => n.text) ?? []
   const today = todayYmd()
@@ -214,10 +213,9 @@ function useDated(found: readonly Festival[], now: number, shown: number): { rea
 }
 
 export default function FestivalsPage({ go }: TabProps) {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(FESTIVAL_WORDS)
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   const today = todayYmd()
   // A festival opened from Today or the Calendar (handoff.ts), in its own year.
   const [ask] = useState(peekFestivalAsk)
@@ -233,11 +231,7 @@ export default function FestivalsPage({ go }: TabProps) {
   const origins = originsIn([...FESTIVAL_ORIGINS, ...found.flatMap((f) => f.origins)])
   const [culture, setCulture] = useCultureFilter(origins)
   const [kind, setKind] = useState<Kind | null>(null)
-  const [open, setOpen] = useState<string | null>(ask?.id ?? null)
-  const show = (id: string | null) => {
-    setOpen(id)
-    window.scrollTo({ top: 0 })
-  }
+  const [open, show] = useOpenEntry(ask?.id ?? null)
   const { ready, world } = useDated(found, today.year, year)
   const festival = open ? (festivalById(open) ?? found.find((f) => f.id === open)) : undefined
   if (festival)
@@ -321,8 +315,6 @@ export default function FestivalsPage({ go }: TabProps) {
       <AddToCalendar list={adding} file={`festivals-${year}${culture ? `-${culture}` : ''}`} />
       {!kind && adding.length > 0 && monthly.length > 0 && <p className="small muted">{w.addNoteMonthly}</p>}
       <ShelfList
-        pose="lantern"
-        total={list.length || FESTIVALS.length}
         shown={list.length}
         onReset={() => {
           setCulture(null)

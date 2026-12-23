@@ -2,12 +2,13 @@
 // the shared bottom panel (src/shared/sheet/Sheet.tsx). The row shows, in a line, what the page
 // is showing now, so the answer below makes sense without opening the panel.
 import { useState, type ReactNode } from 'react'
-import { useWords } from '../../core/text/t.ts'
+import { Chips } from './Chips.tsx'
+import { pick } from '../../i18n/lang.ts'
 import { Sheet } from '../sheet/Sheet.tsx'
 import { ANSWER_WORDS } from './words.ts'
 import './answer.css'
 
-export interface AdjustRowProps {
+interface AdjustRowProps {
   /** One line on what the page shows now ("Showing 12 of 51 · Thai"). */
   summary: ReactNode
   /** The heading of the panel. */
@@ -19,7 +20,7 @@ export interface AdjustRowProps {
 }
 
 export function AdjustRow({ summary, title, children, className }: AdjustRowProps) {
-  const w = useWords(ANSWER_WORDS)
+  const w = pick(ANSWER_WORDS)
   const [open, setOpen] = useState(false)
   return (
     <div className={`adjust-row${className ? ` ${className}` : ''}`}>
@@ -40,11 +41,7 @@ export function ChoiceList<T extends string>({ label, options, value, onChange }
     <div className="adjust-choices" role="group" aria-label={label}>
       <span className="small muted">{label}</span>
       <div className="adjust-options">
-        {options.map((o) => (
-          <button key={o.id} type="button" className={`person-chip${value === o.id ? ' active' : ''}`} aria-pressed={value === o.id} onClick={() => onChange(o.id)}>
-            {o.label}
-          </button>
-        ))}
+        <Chips options={options} value={value} onChange={onChange} />
       </div>
     </div>
   )

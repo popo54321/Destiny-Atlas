@@ -3,9 +3,8 @@
 // tell a day differently. No React.
 import { thaiMonth } from '../../arts/thaiRules.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
-import type { YearMonth } from '../../core/time/index.ts'
+import { BANGKOK, daysInMonth, isoOf, ymdOf, type YearMonth } from '../../core/time/index.ts'
 import { purposeById } from '../../calendar/purposes.ts'
-import { BANGKOK, daysInMonth, isoOf } from '../../core/time/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import type { GoodDaysAsk } from '../gooddays/handoff.ts'
 
@@ -17,7 +16,7 @@ export type MonthPurpose = (typeof MONTH_PURPOSES)[number]
 const SHOWN = 5
 const FEW = 3
 
-export interface MonthList {
+interface MonthList {
   /** The best days, by date. */
   good: DayResult[]
   /** Usable days that aren't good ones, by date: only when the month has fewer than three good ones. */
@@ -34,8 +33,7 @@ export function monthSearch(purpose: MonthPurpose, ym: YearMonth, today: string)
 
 export function monthList(purpose: MonthPurpose, ym: YearMonth, today: string, lang: Lang): MonthList {
   const ask = monthSearch(purpose, ym, today)
-  const [year, month, day] = ask.from.split('-').map(Number)
-  const ranked = rankDays(findDays(['thai'], { purpose: purposeById(purpose)!, from: { year, month, day }, days: ask.days, person: null, place: BANGKOK, lang, plain: true }))
+  const ranked = rankDays(findDays(['thai'], { purpose: purposeById(purpose)!, from: ymdOf(ask.from), days: ask.days, person: null, place: BANGKOK, lang, plain: true }))
   const byDate = (list: DayResult[]) => list.sort((a, b) => a.iso.localeCompare(b.iso))
   const good = ranked.filter((d) => d.grade !== 'Fair').slice(0, SHOWN)
   const fair = good.length < FEW ? ranked.filter((d) => d.grade === 'Fair').slice(0, FEW - good.length) : []

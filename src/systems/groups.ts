@@ -197,11 +197,10 @@ export function groupOfArt(id: ArtId): GroupId {
   return GROUPS.find((g) => g.arts.includes(id))!.id
 }
 
-/** Every ready art is in exactly one group (checked by the tests). */
+/** Every art is in exactly one group (checked by the tests). */
 export const ALL_GROUPED: ArtId[] = GROUPS.flatMap((g) => g.arts)
-export const readyArts = (g: GroupInfo) => g.arts.filter((a) => SYSTEMS.find((s) => s.id === a)?.ready)
 
-export interface GroupChoice {
+interface GroupChoice {
   group: GroupId | null
   /** An art to open and scroll to once (from an old saved choice or the All systems page). */
   focus: ArtId | null
@@ -209,17 +208,17 @@ export interface GroupChoice {
 
 const isGroup = (v: string | null | undefined): v is GroupId => GROUPS.some((g) => g.id === v)
 
-/** Reads the saved choice. An old saved art id still works: it opens that art's group at that art. */
 /** The app's own storage (with the test version's prefix, see core/store/storage.ts); tests pass a stand-in. */
 const APP_STORE = { getItem: (k: StorageKey) => read(k), setItem: (k: StorageKey, v: string) => write(k, v) }
 
+/** Reads the saved choice. An old saved art id still works: it opens that art's group at that art. */
 export function loadGroupChoice(store: { getItem(key: StorageKey): string | null } | undefined = APP_STORE): GroupChoice {
   const v = store?.getItem(KEYS.group)
   if (v === 'all') return { group: null, focus: null }
   if (isGroup(v)) return { group: v, focus: null }
   // The older saved choice: a single art id.
   const old = store?.getItem(KEYS.system)
-  const art = SYSTEMS.find((s) => s.id === old && s.ready)
+  const art = SYSTEMS.find((s) => s.id === old)
   if (art) return { group: groupOfArt(art.id), focus: art.id }
   return { group: null, focus: null }
 }

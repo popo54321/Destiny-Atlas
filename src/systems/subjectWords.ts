@@ -42,7 +42,6 @@ const EN: SubjectWords = {
   watch: (risk) => `Watch out for ${risk}.`,
   habits: (h) => `Make room for ${h}.`,
   askDay: (day) => `${day} is a good day to ask for money or a favour.`,
-  dealDay: (day) => `Try to hold negotiations on a ${day}.`,
   parents: (e, t) => pillar('parents, brothers and sisters', e, t),
   children: (e, t) => pillar('children', e, t),
   baziDo: {

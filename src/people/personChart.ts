@@ -6,7 +6,7 @@ import { FORM_WORDS } from '../chart/formWords.ts'
 import { birthWeekday } from 'suriyayatra'
 import { THAI_DAY_START } from '../arts/thai/thai.ts'
 import { formToInput, type FormState } from '../chart/formState.ts'
-import { longDate } from '../i18n/dates.ts'
+import { DAYS_EN, longDate } from '../i18n/dates.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { hhmm, pad2, type Place } from '../core/time/index.ts'
 
@@ -26,7 +26,7 @@ export function birthPlace(c: ChartResult): Place | null {
 }
 
 /** English weekday names by suriyayatra's index (7 is Wednesday night). */
-const WEEKDAY_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Wednesday night']
+const WEEKDAY_EN = [...DAYS_EN, 'Wednesday night']
 
 /** What each art makes of this birth, for the note on Birth details. Null until the form gives a chart. */
 export function birthCount(form: FormState, lang: Lang = 'en'): CountLine[] | null {

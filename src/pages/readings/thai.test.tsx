@@ -100,18 +100,18 @@ describe('shared pages in Thai', () => {
     const all = renderToString(<SystemsPage onPick={() => {}} onPickGroup={() => {}} />)
     for (const g of GROUPS) expect(all).toContain(groupText(g, 'th').name)
     for (const t of ['ที่มา', 'ดูอย่างไร', 'ข้อจำกัด']) expect(all).toContain(t)
-    for (const t of ['Choose a tradition', 'How it works', 'Good at', 'Coming soon']) expect(all).not.toContain(t)
+    for (const t of ['Choose a tradition', 'How it works', 'Good at']) expect(all).not.toContain(t)
 
     const group = renderToString(<GroupPage group={GROUPS[0]} chart={po} name="Po" personId="p1" />)
     for (const t of ['อ่านรวมกัน', 'ดูดวงแบบเต็ม', 'ตรงไหนที่ตรงกัน', 'ที่มาของศาสตร์']) expect(group).toContain(t)
     for (const t of ['Read together', 'Full reading', 'Where they meet', 'Where it comes from']) expect(group).not.toContain(t)
 
     const home = renderToString(
-      <HomePage sections={[{ id: 'charts', name: 'ดวงชะตา', note: 'x', links: [] }, { id: 'dreams', name: 'ทำนายฝัน', note: 'x', placeholder: true, links: [] }]} more={[]} onGo={() => {}} />,
+      <HomePage sections={[{ id: 'charts', name: 'ดวงชะตา', note: 'x', links: [] }]} more={[]} onGo={() => {}} />,
     )
-    for (const t of ['สวัสดีจ้า', 'ดวงวันนี้', 'อยากดูเรื่องไหนดี', 'เร็วๆ นี้', 'หมวดที่กำลังจะเพิ่ม', 'โปรดใช้วิจารณญาณ']) expect(home).toContain(t)
+    for (const t of ['สวัสดีจ้า', 'ดวงวันนี้', 'อยากดูเรื่องไหนดี', 'โปรดใช้วิจารณญาณ']) expect(home).toContain(t)
     for (const g of lensCultures('all')) expect(home).toContain(`ดูดวงแบบ${groupText(groupInfo(g), 'th').name}`)
-    for (const t of ['Coming later', 'Placeholder', ' readings', 'Hello']) expect(home).not.toContain(t)
+    for (const t of [' readings', 'Hello']) expect(home).not.toContain(t)
     mem.delete('bazi.lang.v1')
   })
 })

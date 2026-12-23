@@ -10,12 +10,13 @@ import { Native } from '../../shared/Native.tsx'
 
 export default function SystemsPage({ onPick, onPickGroup }: { onPick: (id: ArtId) => void; onPickGroup: (id: GroupId) => void }) {
   const [lang] = useLang()
+  const w = pick(W)
   return (
     <section className="systems-page">
       <div className="card">
-        <h2>{pick(W).chooseATradition}</h2>
+        <h2>{w.chooseATradition}</h2>
         <p className="muted">
-          {pick(W).theArtsAreGrouped}
+          {w.theArtsAreGrouped}
         </p>
       </div>
       {FAMILIES.map((f) => (
@@ -31,32 +32,28 @@ export default function SystemsPage({ onPick, onPickGroup }: { onPick: (id: ArtI
             </h2>
             <p className="small">{g.origin}</p>
             <button className="btn" onClick={() => onPickGroup(g.id)}>
-              {g.arts.length > 1 ? pick(W).readTheArtsTogether(g.name) : pick(W).read(g.name)}
+              {g.arts.length > 1 ? w.readTheArtsTogether(g.name) : w.read(g.name)}
             </button>
           </header>
           <div className="systems-grid">
             {g.arts.map((id) => systemText(id, lang)).map((s) => (
-              <article key={s.id} className={`card system-card art-theme${s.ready ? '' : ' soon'}`} style={themeStyle(s.id)} data-art={s.id}>
+              <article key={s.id} className="card system-card art-theme" style={themeStyle(s.id)} data-art={s.id}>
                 <h3>{s.name}</h3>
                 <Native of={s.native} name={s.name} className="native" />
-                <h4>{pick(W).origin}</h4>
+                <h4>{w.origin}</h4>
                 <p className="small">{s.origin}</p>
-                <h4>{pick(W).howItWorks}</h4>
+                <h4>{w.howItWorks}</h4>
                 <p className="small">{s.how}</p>
-                <h4>{pick(W).goodAt}</h4>
+                <h4>{w.goodAt}</h4>
                 <ul className="small">{s.goodAt.map((x) => <li key={x}>{x}</li>)}</ul>
-                <h4>{pick(W).limits}</h4>
+                <h4>{w.limits}</h4>
                 <ul className="small">{s.limits.map((x) => <li key={x}>{x}</li>)}</ul>
-                <h4>{pick(W).needs}</h4>
+                <h4>{w.needs}</h4>
                 <p className="small">{s.needs}</p>
                 <div style={{ marginTop: '0.6rem' }}>
-                  {s.ready ? (
-                    <button className="btn" onClick={() => onPick(s.id)}>
-                      {pick(W).readWith(s.name)}
-                    </button>
-                  ) : (
-                    <span className="muted small">{pick(W).comingSoon}</span>
-                  )}
+                  <button className="btn" onClick={() => onPick(s.id)}>
+                    {w.readWith(s.name)}
+                  </button>
                 </div>
               </article>
             ))}

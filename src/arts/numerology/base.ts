@@ -10,7 +10,6 @@ export const numerologyBase: ArtBase = {
     short: { en: 'Numerology', th: 'เลขศาสตร์' },
     native: '1–9',
     method: 'Personal and Universal Day numbers',
-    seal: 'Nº',
     calendar: { name: { en: 'Numerology', th: 'เลขศาสตร์' }, native: '1–9' },
     exportLabel: ['Numerology', '1–9'],
     exportTh: 'เลขศาสตร์',

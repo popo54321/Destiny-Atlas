@@ -5,7 +5,7 @@ import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import CharmsPage from './CharmsPage.tsx'
-import { searchBoth, searchEntries } from './search.ts'
+import { searchBoth } from './search.ts'
 import { stonePeople } from './filters.ts'
 import { CHARMS } from '../../sections/charms/charmList.ts'
 import type { Charm } from '../../sections/charms/charmTypes.ts'
@@ -15,8 +15,8 @@ import { CHARMS_WORLD } from '../../sections/world.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 
 const of = (c: Charm) => c.origins
-const charms = (q: string) => searchEntries(CHARMS, q, of).found.map((c) => c.id)
-const stones = (q: string) => searchEntries(STONES, q, stonePeople).found.map((s) => s.id)
+const charms = (q: string) => searchBoth(CHARMS, [], q, of).own.map((c) => c.id)
+const stones = (q: string) => searchBoth(STONES, [], q, stonePeople).own.map((s) => s.id)
 
 describe('what a search finds', () => {
   it('has words of its own for every charm and stone, and none for anything else', () => {
@@ -34,7 +34,7 @@ describe('what a search finds', () => {
   it('finds stones the same way, and guesses a misspelt name', () => {
     expect(stones('lapis')).toEqual(['lapis-lazuli'])
     expect(stones('ตาแมว')).toContain('cats-eye')
-    expect(searchEntries(STONES, 'amathyst', stonePeople)).toMatchObject({ found: [{ id: 'amethyst' }], meant: ['amethyst'] })
+    expect(searchBoth(STONES, [], 'amathyst', stonePeople)).toMatchObject({ own: [{ id: 'amethyst' }], meant: ['amethyst'] })
   })
   it('gives everything for nothing typed or for filler alone, and nothing for a word nobody has', () => {
     expect(charms(' ')).toHaveLength(CHARMS.length)

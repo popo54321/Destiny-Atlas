@@ -117,9 +117,9 @@ function namesOf(p: Place): string[] {
   return [...th, ...bare, ...en, ...(p.names.local?.map((n) => n.text) ?? []), ...(p.search ?? []).map(tidy), ...(Object.hasOwn(PLACE_WORDS, p.id) ? list(PLACE_WORDS[p.id]).map(tidy) : [])].map((x) => x.trim()).filter((x) => x.length > 1)
 }
 
-export type Facet = 'place' | 'deity' | 'wish' | 'country' | 'area' | 'kind'
+type Facet = 'place' | 'deity' | 'wish' | 'country' | 'area' | 'kind'
 
-export interface PlaceIndex {
+interface PlaceIndex {
   index: SearchIndex
   /** Which facets each place has, such as "deity:ganesha". */
   of: Map<string, Set<string>>

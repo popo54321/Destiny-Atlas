@@ -1,5 +1,6 @@
 // The buttons the clash-year page and the birthday page share: the twelve animals, and a link to
 // a place in Places to pray.
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { openPlace } from '../pray/handoff.ts'
@@ -13,11 +14,7 @@ export function AnimalButtons({ value, onPick }: { value: Branch | null; onPick:
   const [lang] = useLang()
   return (
     <div className="birth-choices" role="group" aria-label={pick(BIRTH_WORDS, lang).animalPick}>
-      {BRANCHES.map((b) => (
-        <button key={b} type="button" className={`person-chip${value === b ? ' active' : ''}`} aria-pressed={value === b} onClick={() => onPick(b)}>
-          {animalName(b, lang)}
-        </button>
-      ))}
+      <Chips options={BRANCHES.map((id) => ({ id, label: animalName(id, lang) }))} value={value} onChange={onPick} />
     </div>
   )
 }

@@ -1,9 +1,9 @@
 // The Dream meanings page's search: English, Thai, plurals and the group filter.
 import { describe, expect, it } from 'vitest'
 import { DREAMS } from '../../sections/dreams/data.ts'
-import { filterDreams } from './filters.ts'
+import { searchDreams } from './filters.ts'
 
-const ids = (q: string, theme: Parameters<typeof filterDreams>[2] = null) => filterDreams(DREAMS, q, theme).map((d) => d.id)
+const ids = (q: string) => searchDreams(DREAMS, q).found.map((d) => d.id)
 
 describe('dream search', () => {
   it('shows everything with nothing typed', () => {
@@ -19,9 +19,5 @@ describe('dream search', () => {
     expect(ids('งู')).toContain('snake')
     expect(ids('ฟันหัก')).toContain('teeth')
     expect(ids('ฝันเห็นช้างเผือก')).toContain('elephant')
-  })
-  it('keeps to the chosen group', () => {
-    expect(ids('', 'animals').every((id) => DREAMS.find((d) => d.id === id)?.theme === 'animals')).toBe(true)
-    expect(ids('snake', 'money')).toEqual([])
   })
 })

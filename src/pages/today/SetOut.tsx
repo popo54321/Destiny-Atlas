@@ -4,11 +4,11 @@
 // moment is read from the phone's own clock: people leave from where they are.
 import type { TimeSlot, YMD } from '../../calendar/gooddays/types.ts'
 import { hm } from '../../calendar/gooddays/types.ts'
-import { addDays, isoOf, nowIn } from '../../core/time/index.ts'
+import { addDays, isoOf, nowIn, weekdayOf } from '../../core/time/index.ts'
 import { pick, tr } from '../../i18n/lang.ts'
 import { bothGood, goodWatch, lateNight, MARK_SIGN, nextFine, thaiDayOf, watchAt, watchesOf, type Mark, type Watch } from '../../arts/thaiRules.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
-import { WEEK, weekdayOf } from './dayParts.ts'
+import { WEEK } from './dayParts.ts'
 import { TODAY_PAGE_WORDS } from './words.ts'
 import { SET_OUT_WORDS } from './setOutWords.ts'
 import './setout.css'

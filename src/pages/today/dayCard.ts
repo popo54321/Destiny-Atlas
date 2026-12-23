@@ -4,14 +4,15 @@
 // results choose the lines, and what the arts do not say is left out.
 import type { ArtId } from '../../arts/types.ts'
 import { purposeById, PURPOSES, type Purpose } from '../../calendar/purposes.ts'
-import { wakingSlots, type TimeSlot } from '../../calendar/gooddays/types.ts'
-import { DAY_TOPICS, hasPurpose, type DayTopic, type RowResult, type TraditionId } from '../../core/agree/index.ts'
+import { dayWord, wakingSlots, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import { AGREE_WORDS, DAY_TOPICS, hasPurpose, type DayTopic, type RowResult, type TraditionId } from '../../core/agree/index.ts'
 import { DAY_TOPIC_PURPOSE } from '../../core/agree/purposes.ts'
 import { ART_BASE } from '../../arts/registry.ts'
 import { KEYS, readJson } from '../../core/store/index.ts'
-import type { Lang, Tr } from '../../i18n/lang.ts'
+import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import type { DayDirection } from '../../lucky/direction.ts'
 import { dayDirections, dayLuck, personLuck } from '../../lucky/forPerson.ts'
+import { GRADE_WORD } from '../../core/tone/index.ts'
 import type { ArtLuck, LuckRow, Swatch } from '../../lucky/lucky.ts'
 import type { DayAnswer } from './dayAnswer.ts'
 import { combinedSlots } from './today.ts'
@@ -20,7 +21,7 @@ import type { DayMood } from './yourDayWords.types.ts'
 /** What to do, or to leave: a topic, the purpose chosen on Today, one mood's own words, or a plain line. */
 export type Act = { kind: 'topic'; topic: DayTopic } | { kind: 'purpose' } | { kind: 'suits'; what: Tr } | { kind: 'any' } | { kind: 'everyday' }
 
-export interface DayActs {
+interface DayActs {
   mood: DayMood
   doIt: Act
   /** Null when nothing needs putting off. */
@@ -55,6 +56,12 @@ export function dayActs(a: DayAnswer, suits?: ArtLuck['suits']): DayActs | null 
   if (suits) return { mood, doIt, leave: { kind: 'suits', what: suits.no }, waitFor: null }
   if (worst) return { mood, doIt, leave: { kind: 'topic', topic: worst.topic }, waitFor: purposeById(DAY_TOPIC_PURPOSE[worst.topic]) ?? PURPOSES[0] }
   return { mood, doIt, leave: null, waitFor: null }
+}
+
+/** The day in a word: how the arts agree, or the one art's own word, or the grade. */
+export function gradeText({ ag, grade, arts }: DayAnswer, lang: Lang): string {
+  if (ag?.head.verdict && !ag.head.solo) return AGREE_WORDS[lang].verdict[ag.head.verdict]
+  return arts.length === 1 ? dayWord(arts[0], lang) : grade ? tr(GRADE_WORD[grade], lang) : ''
 }
 
 export interface DayHours {
@@ -100,7 +107,7 @@ export function dayHours(a: DayAnswer, own: TraditionId | null, minute: number):
   }
 }
 
-export interface DayLucky {
+interface DayLucky {
   art: ArtId | null
   /** All of that art's colours for the day, when it has more than `wear` shows. */
   all: ArtLuck | null

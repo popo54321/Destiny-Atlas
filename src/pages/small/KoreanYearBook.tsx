@@ -1,16 +1,15 @@
 // 토정비결 on the Year ahead page (ROADMAP J45): the year's verse in plain words first, then what to do
 // with it. The old couplet, the working and the book's history are folded underneath.
 import { useState } from 'react'
+import { todayYmd, type YMD } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { longDate, yearIn } from '../../i18n/dates.ts'
 import { useWords } from '../../core/text/t.ts'
-import type { YMD } from '../../core/time/date.ts'
 import { seollal, tojeong, tojeongYear } from '../../sections/small/tojeong.ts'
 import { TOJEONG_SOURCES } from '../../sections/small/tojeongText.ts'
 import { VERSES } from '../../sections/small/tojeongVerses.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Sources } from '../shelf/Shelf.tsx'
-import { todayYmd } from '../birth/helpers.ts'
 import { SMALL_WORDS } from './words.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './small.css'

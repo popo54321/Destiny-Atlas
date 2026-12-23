@@ -1,4 +1,5 @@
 // The English words of the Festivals and offerings page. The Thai is in words.th.ts.
+import { SHORT_DAYS_EN, MONTHS_EN } from '../../i18n/dates.ts'
 import type { FestivalWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
@@ -22,8 +23,8 @@ const EN: FestivalWords = {
   nextUp: (name, days) => (days === 0 ? `Today: ${name}` : days === 1 ? `Tomorrow: ${name}` : `Next up: ${name}, in ${days} days`),
   passed: 'Over for this year',
   yearName: (y) => String(yearIn(y, 'en')),
-  weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
-  months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  weekdays: SHORT_DAYS_EN,
+  months: MONTHS_EN,
   noDate: 'No day this year',
   aboutNote: 'We have no exact day for this year: it hasn’t been announced yet, or each place picks its own. So it isn’t in reminders or calendar files.',
   when: 'When it falls',

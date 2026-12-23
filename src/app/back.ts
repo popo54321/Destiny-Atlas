@@ -28,18 +28,22 @@ export function backStep(s: { panels: number; depth: number; tab: string; home: 
   return 'exit'
 }
 
-// Open panels (the "What to see" panel, the person panel), newest last, each with its way to close.
-const closers: (() => void)[] = []
+// What is open over a page, newest last: the panels (useDialog.ts), and the screens opened from a list.
+const opened: { close: () => void; dialog: boolean }[] = []
 
-/** How many panels are open. */
-export const openPanels = (): number => closers.length
+/** How many panels and screens are open. */
+export const openPanels = (): number => opened.length
 
 /** Closes the newest open panel; false if none was open. */
 export function closeNewestPanel(): boolean {
-  const close = closers.at(-1)
-  if (!close) return false
-  close()
-  return true
+  const newest = opened.at(-1)
+  newest?.close()
+  return !!newest
+}
+
+/** Escape closes the newest panel. A screen opened from a list (a charm, a dream) stays: Escape is for panels. */
+function onEscape(e: KeyboardEvent): void {
+  if (e.key === 'Escape' && opened.at(-1)?.dialog) closeNewestPanel()
 }
 
 /** How many panels a history entry stands for. */
@@ -52,7 +56,7 @@ let due: ReturnType<typeof setTimeout> | undefined
 export function matchPanels(): void {
   clearTimeout(due)
   due = setTimeout(() => {
-    const more = closers.length - panelsIn(history.state)
+    const more = opened.length - panelsIn(history.state)
     if (moving || !more) return
     if (more < 0) {
       moving = true
@@ -65,16 +69,16 @@ export function matchPanels(): void {
 /** After the browser's Back or Forward: closes the panels this entry no longer has. */
 export function panelsMoved(): void {
   moving = false
-  for (const close of closers.slice(panelsIn(history.state)).reverse()) close()
+  for (const { close } of opened.slice(panelsIn(history.state)).reverse()) close()
   matchPanels()
 }
 
 /**
  * While `open`, the browser's Back and Android's back button close this panel (with `close`) before
  * they leave the page. For screens opened one over the other, `open` is how many there are, and
- * `close` closes the newest.
+ * `close` closes the newest. `dialog`: a panel over the page, which Escape closes too (useDialog.ts).
  */
-export function useBackCloses(open: boolean | number, close: () => void): void {
+export function useBackCloses(open: boolean | number, close: () => void, dialog = false): void {
   const latest = useRef(close)
   useEffect(() => {
     latest.current = close
@@ -82,12 +86,13 @@ export function useBackCloses(open: boolean | number, close: () => void): void {
   const count = Number(open)
   useEffect(() => {
     if (!count) return
-    const mine = Array.from({ length: count }, () => () => latest.current())
-    closers.push(...mine)
+    const mine = Array.from({ length: count }, () => ({ close: () => latest.current(), dialog }))
+    opened.push(...mine)
+    window.addEventListener('keydown', onEscape) // the same function, so it is only ever there once
     matchPanels()
     return () => {
-      for (const c of mine) closers.splice(closers.lastIndexOf(c), 1)
+      for (const x of mine) opened.splice(opened.indexOf(x), 1)
       matchPanels()
     }
-  }, [count])
+  }, [count, dialog])
 }

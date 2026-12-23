@@ -1,5 +1,5 @@
-// One picker for saved people: the header's "Reading for", the second person on Compatibility and
-// Export (drop-downs) and the row of people on Birth details (buttons).
+// One picker for saved people: the second person on Compatibility, Good days and Export (drop-downs)
+// and the row of people on Birth details (buttons).
 import { type Lang, pick } from '../i18n/lang.ts'
 import { shortDate } from '../i18n/dates.ts'
 import { isUnfilled, personLabel, usePeople } from './people.ts'
@@ -14,17 +14,13 @@ interface Props {
   exclude?: string
   /** Shows the birth date after each name. */
   showDate?: boolean
-  /** Adds " (me)" after the person marked as "me" (drop-down only; the buttons always mark them). */
-  markMe?: boolean
   /** A first option for nobody, with this label (drop-down only). */
   none?: string
-  /** One last option after the people, such as "Add or edit people…" (drop-down only). */
-  extra?: { value: string; label: string }
   /** A row of buttons instead of a drop-down, with "me" and locked people tagged. */
   chips?: boolean
 }
 
-export default function PersonSelect({ value, onChange, lang, exclude, showDate, markMe, none, extra, chips }: Props) {
+export default function PersonSelect({ value, onChange, lang, exclude, showDate, none, chips }: Props) {
   const s = usePeople()
   if (chips)
     return (
@@ -44,19 +40,13 @@ export default function PersonSelect({ value, onChange, lang, exclude, showDate,
     <select value={value} onChange={(e) => onChange(e.target.value)}>
       {none !== undefined && <option value="">{none}</option>}
       {s.people.map((p, i) =>
-        p.id === exclude ? null : showDate ? (
+        p.id === exclude ? null : (
           <option key={p.id} value={p.id}>
             {personLabel(p, i, lang)}
-            {!isUnfilled(p) && ` · ${shortDate(p.form.date, lang)}`}
-          </option>
-        ) : (
-          <option key={p.id} value={p.id}>
-            {personLabel(p, i, lang)}
-            {markMe && p.id === s.meId ? pick(W, lang).meSuffix : ''}
+            {showDate && !isUnfilled(p) && ` · ${shortDate(p.form.date, lang)}`}
           </option>
         ),
       )}
-      {extra && <option value={extra.value}>{extra.label}</option>}
     </select>
   )
 }

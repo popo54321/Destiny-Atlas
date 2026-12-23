@@ -3,13 +3,6 @@
 
 export interface CalendarPageWords {
   calendarOf: string
-  sunday: string
-  monday: string
-  tuesday: string
-  wednesday: string
-  thursday: string
-  friday: string
-  saturday: string
   showYourDay: (when: string | number) => string
   yourDayWhen: (when: string | number) => string
   yourDay: string

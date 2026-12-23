@@ -20,7 +20,7 @@ export const TH: ExportPageWords = {
   from: 'ตั้งแต่',
   toLabel: 'ถึง',
   to: 'ถึง',
-  maxDays: (_x, MAX_YEARS, x2) => `${x2}ทำได้ครั้งละไม่เกิน ${MAX_YEARS} ปี`,
+  maxDays: (days, max) => `${days > 0 ? `${days} วัน ` : ''}ทำได้ครั้งละไม่เกิน ${max} ปี`,
   timesOnTheCalendar: 'แสดงเวลาตามนาฬิกาของ',
   theBirthPlace: 'ที่เกิด',
   bangkok: 'กรุงเทพฯ',
@@ -44,7 +44,7 @@ export const TH: ExportPageWords = {
   theChoicesHaveChanged: 'เปลี่ยนตัวเลือกหลังจากสร้างไฟล์นี้แล้ว กด “สร้างไฟล์ใหม่” เพื่ออัปเดต',
   promptHint: 'ท้ายไฟล์มีคำถามตัวอย่าง เปลี่ยนเป็นคำถามของคุณก่อนส่งได้',
   arts: 'ศาสตร์',
-  tickOnlyTheArts: (_tr, tr2) => `ติ๊กเฉพาะตำรา${tr2}`,
+  tickOnlyTheArts: (name) => `ติ๊กเฉพาะตำรา${name}`,
   all: 'ทั้งหมด',
   noArts: 'ไม่เลือก',
 }

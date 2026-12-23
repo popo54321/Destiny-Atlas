@@ -1,13 +1,12 @@
 // "Not sure of your birth time?" over the Bazi reading (J82, facts in notSure.ts). Without a time: what holds
 // whatever the hour, and the hours to compare, one of which can be kept as a guess. With a time near a
 // border: the two charts side by side, folded. The app never picks an hour for anyone.
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { guessTime } from '../../people/people.ts'
 import { useActivePerson } from '../../people/usePerson.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { pad2 } from '../../core/time/index.ts'
-import { pick, useLang } from '../../i18n/lang.ts'
 import { HOUR_SPANS, baziBorders, hourUnknown, type BaziBorder, type HourGroup, type Side } from './notSure.ts'
 import { NOT_SURE_WORDS } from './notSureWords.ts'
 import { BAZI_WORDS } from './words.ts'

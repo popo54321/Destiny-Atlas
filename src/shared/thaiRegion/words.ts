@@ -1,7 +1,7 @@
 // The words of the regional Thai customs setting (RegionChoice.tsx), in both languages.
 import type { ThaiRegion } from './thaiRegion.ts'
 
-export interface RegionWords {
+interface RegionWords {
   title: string
   help: string
   off: string

@@ -58,7 +58,6 @@ export interface CompassWords {
   degreesLabel: string
   degreesHelp: string
   pickLabel: string
-  pickNone: string
   /** One of the 24 slices in the list: "South 2 · 午 (172.5° to 187.5°)". */
   mountainOption: (dir: string, slice: number, zh: string, from: string, to: string) => string
   typedGives: (front: string, deg: string, back: string) => string

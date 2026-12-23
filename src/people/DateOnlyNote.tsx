@@ -2,6 +2,7 @@
 // place and sex are the form's own until the person has given each, or says they are right (J117),
 // and the time may be unknown. A birth time that is only a guess (J82) has its note here too, since
 // every reading rests on it. Nothing shows for anyone else.
+import { weekdayOf, ymdOf } from '../core/time/index.ts'
 import { useWords } from '../core/text/t.ts'
 import { shortDate } from '../i18n/dates.ts'
 import { useLang } from '../i18n/lang.ts'
@@ -53,8 +54,7 @@ export default function DateOnlyNote({ full = false }: { full?: boolean }) {
     )
   if (!what || isUnfilled(person)) return null
   const timeless = noTime(person)
-  const [y, m, d] = person.form.date.split('-').map(Number)
-  const wednesday = new Date(Date.UTC(y, m - 1, d)).getUTCDay() === 3
+  const wednesday = weekdayOf(ymdOf(person.form.date)) === 3
   const says = [
     timeless && w.restsOn(shortDate(person.form.date, lang)),
     w.assumed[what],

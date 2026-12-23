@@ -7,7 +7,7 @@ import { AgreeHeadline, AgreeRows, VerdictBadge } from '../../shared/agree/Agree
 import { dayRows, daySentence } from '../../shared/agree/rows.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import { familyOf, groupOfArt } from '../../systems/groups.ts'
-import { tr, type Lang } from '../../i18n/lang.ts'
+import { pick, tr, type Lang } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import { todayIso } from '../../core/time/index.ts'
@@ -17,7 +17,6 @@ import { AskAi } from '../../shared/askai/AskAi.tsx'
 import type { Person } from '../../people/people.ts'
 import { GD_GROUPS, artInGroup, artName, gradeWord } from '../../calendar/gooddays/choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
-import { pick as pickWords } from '../../i18n/lang.ts'
 import { Native } from '../../shared/Native.tsx'
 
 const MARK: Record<string, string> = { Excellent: '★', Good: '✓', Fair: '·', Avoid: '✗' }
@@ -32,12 +31,12 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
   const about = <T,>(x: T): T => (d.iso === todayIso() ? x : thatDay(x))
   const splitOn = ag && ag.purpose ? splitTopics(ag) : []
   const thaiIndian = open ? thaiIndianSplit(d.arts, lang) : null
-  const aw = AGREE_WORDS[lang === 'th' ? 'th' : 'en']
+  const aw = AGREE_WORDS[lang]
   return (
     <div className={`good-day grade-${d.grade.toLowerCase()}`} data-ask>
       <div className="gd-head" onClick={() => all && setOpen(!open)}>
-        <label className="gd-pick" title={pickWords(W, lang).tickToAdd} onClick={(e) => e.stopPropagation()}>
-          <input type="checkbox" checked={picked} onChange={onPick} aria-label={pickWords(W, lang).addToTheCalendar(longDate(d.iso, lang))} />
+        <label className="gd-pick" title={pick(W, lang).tickToAdd} onClick={(e) => e.stopPropagation()}>
+          <input type="checkbox" checked={picked} onChange={onPick} aria-label={pick(W, lang).addToTheCalendar(longDate(d.iso, lang))} />
         </label>
         <span className="gd-date">
           {longDate(d.iso, lang)}
@@ -60,7 +59,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
           </span>
         ) : (
           <span className="small muted">
-            {pickWords(W, lang).score} {d.score > -50 ? d.score : '–'}
+            {pick(W, lang).score} {d.score > -50 ? d.score : '–'}
           </span>
         )}
       </div>
@@ -90,8 +89,8 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
           </div>
           <button className="link-btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
             {open
-              ? pickWords(W, lang).hideEachArtS
-              : pickWords(W, lang).showEachArtS}
+              ? pick(W, lang).hideEachArtS
+              : pick(W, lang).showEachArtS}
           </button>
           {open && ag && <AgreeRows rows={about(dayRows(ag, lang))} lang={lang} />}
           {thaiIndian && <p className="small muted">{thaiIndian}</p>}

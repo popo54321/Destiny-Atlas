@@ -6,7 +6,7 @@
 // (CharmsPage.tsx), so opening a stone and coming back loses none of them.
 import { useMemo, useState } from 'react'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import { ARTS, ORDER } from '../../arts/registry.ts'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import type { ArtLuck } from '../../lucky/lucky.ts'
@@ -20,7 +20,7 @@ import { STONES } from '../../sections/charms/data.ts'
 import { CHARM_WISHES, type StoneColour } from '../../sections/charms/types.ts'
 import { PRECIOUS, RULE_LINES, RULE_SOURCES, SOFT } from '../../sections/charms/braceletRules.ts'
 import { BEAD_SIZES, FITS, MAKING_SOURCES, SPARE_BEADS, WRIST_MAX, WRIST_MIN, WRIST_WAYS, type BeadSize, type Fit, type WristWay } from '../../sections/charms/braceletGuide.ts'
-import type { Both, Source } from '../../sections/content.types.ts'
+import type { Source } from '../../sections/content.types.ts'
 import { AdjustRow, ChoiceList } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import NumberInput from '../../shared/NumberInput.tsx'
@@ -65,7 +65,7 @@ function BeadRing({ picks, beads, label }: { picks: StonePick[]; beads: number; 
 /** What one tradition says about the wrist and when. */
 function WristWayView({ way, lang }: { way: WristWay; lang: Lang }) {
   const w = useWords(CHARMS_WORDS)
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   return (
     <Part title={`${cultureName(way.culture, lang)}: ${t(way.wrist)}`}>
       <Lines items={way.detail.map(t)} />
@@ -83,7 +83,7 @@ export function BraceletMaker({ choices, onChoices, onOpen }: { choices: MakerCh
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
   const a = useWords(ANSWER_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   const lens = useLens()
   const { wish, wrist, beadMm, fit } = choices
   const set = (c: Partial<MakerChoices>) => onChoices({ ...choices, ...c })

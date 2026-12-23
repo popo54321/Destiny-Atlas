@@ -8,7 +8,7 @@ import { APP_WORDS } from '../app/words.ts'
 import { farDown } from './farDown.ts'
 
 /** How long the page is still before the button leaves the text alone. */
-export const REST_MS = 3000
+const REST_MS = 3000
 
 export default function BackToTop() {
   const [lang] = useLang()

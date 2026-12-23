@@ -1,9 +1,10 @@
 // The Thai words of the Charms page. The English is in words.ts.
+import { WEEKDAYS_TH } from '../../i18n/dates.ts'
 import { thaiOf } from '../../i18n/thai.ts'
 import type { CharmsWords } from './words.types.ts'
 import { thaiList } from '../../i18n/thai.ts'
 
-const TH_DAY = ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์', 'วันพุธกลางคืน']
+const TH_DAY = [...WEEKDAYS_TH, 'วันพุธกลางคืน']
 
 export const TH: CharmsWords = {
   title: 'เครื่องรางและหินมงคล',
@@ -56,7 +57,6 @@ export const TH: CharmsWords = {
   mm: (n) => `${n} มม.`,
   fitLabel: 'ความหลวม',
   fit: { close: 'พอดี (ข้อมือ + 1 ซม.)', loose: 'หลวม (ข้อมือ + 2 ซม.)' },
-  anyWish: 'ทุกเรื่อง',
   makerSummary: (wish, wrist, mm) => `${wish ? `เรื่อง${wish}` : 'ทุกเรื่อง'} · ข้อมือ ${wrist} ซม. · หิน ${mm} มม.`,
   braceletFor: (name) => `กำไล${thaiOf(name)}`,
   fromArts: (t) => `เลือกจากสีมงคลในดวงของคุณตามตำรา${t}`,
@@ -96,7 +96,6 @@ export const TH: CharmsWords = {
   whenHead: 'ใส่เมื่อไร',
   whyTitle: 'ทำไมเป็นหินเหล่านี้',
   whyIntro: 'สีมงคลในดวงของคุณตามแต่ละศาสตร์ และใช้เสริมเรื่องอะไร ถ้ามีศาสตร์ไหนให้เลี่ยงสีไหน ก็ไม่ใช้สีนั้น',
-  luckyColours: 'สีมงคล',
   avoidColours: 'ควรเลี่ยง',
   stonesLeftOut: 'หินที่ไม่ได้ใช้ เพราะเป็นสีที่ควรเลี่ยง',
   notUsed: 'หินที่ไม่ใช้ร้อยกำไล',

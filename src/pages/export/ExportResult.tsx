@@ -1,9 +1,8 @@
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import { themeStyle } from '../../systems/themes.ts'
 import { previewBlocks, type Part } from './options.ts'
 import { useMemo } from 'react'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 
 /** The finished document: its size, copy and download buttons, and a preview coloured by art. */
 export default function ExportResult({ parts, text, copied, stale, copy, saveFile, lang }: { parts: Part[]; text: string; copied: boolean; stale: boolean; copy: () => void; saveFile: () => void; lang: Lang }) {

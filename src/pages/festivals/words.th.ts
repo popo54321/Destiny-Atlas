@@ -1,4 +1,5 @@
 // The Thai words of the Festivals and offerings page. The English is in words.ts.
+import { SHORT_DAYS_TH, MONTHS_TH } from '../../i18n/dates.ts'
 import type { FestivalWords } from './words.types.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 import { ORIGIN_NAMES } from '../../systems/regions.ts'
@@ -21,8 +22,8 @@ export const TH: FestivalWords = {
   nextUp: (name, days) => (days === 0 ? `วันนี้: ${name}` : days === 1 ? `พรุ่งนี้: ${name}` : `ถัดไป: ${name} อีก ${days} วัน`),
   passed: 'ปีนี้ผ่านไปแล้ว',
   yearName: (y) => String(thaiYear(y)),
-  weekdays: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'],
-  months: ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'],
+  weekdays: SHORT_DAYS_TH,
+  months: MONTHS_TH,
   noDate: 'ปีนี้ไม่มีวันนี้',
   aboutNote: 'ปีนี้ยังไม่มีวันที่แน่นอน เพราะยังไม่ประกาศ หรือแต่ละที่เลือกวันกันเอง เลยไม่อยู่ในการเตือนและไฟล์ปฏิทิน',
   when: 'ตรงกับวันไหน',

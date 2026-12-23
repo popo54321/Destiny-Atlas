@@ -1,4 +1,5 @@
 // The English words of the chants page and the vows page. The Thai is in words.th.ts.
+import { shortDate } from '../../i18n/dates.ts'
 import { CHANT_TH, VOW_TH } from './words.th.ts'
 import type { ChantWords, VowWords } from './words.types.ts'
 
@@ -22,7 +23,6 @@ const CHANT_EN: ChantWords = {
   readAt: (by) => `Read it at ${by}`,
   birthdayTitle: 'The prayer of your birth day',
   birthdayText: 'Each day of the week has its own Buddha image, prayer and number of times.',
-  birthdayButton: 'See yours',
   toVows: 'My promises and thanks',
   before: 'Before you start',
   when: 'When',
@@ -44,8 +44,6 @@ const CHANT_EN: ChantWords = {
   open: (chant) => `Open the chant: ${chant}`,
   addVowHere: 'Write down a promise made here',
 }
-
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 const VOW_EN: VowWords = {
   title: 'My promises and thanks',
@@ -72,7 +70,7 @@ const VOW_EN: VowWords = {
   cancel: 'Cancel',
   needOne: 'Fill in who you asked, or what you promised.',
   noName: 'A promise',
-  date: (iso) => `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`,
+  date: (iso) => shortDate(iso, 'en'),
   dueIn: (date, days) => `Give thanks by ${date} (${days === 1 ? 'tomorrow' : `in ${days} days`})`,
   dueToday: 'You planned to give thanks today',
   duePassed: (date) => `You planned to go by ${date}. You can still go, whenever you are ready.`,

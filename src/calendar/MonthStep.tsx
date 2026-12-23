@@ -11,7 +11,7 @@ const WORDS = {
 
 export default function MonthStep({ year, month, onChange }: YearMonth & { onChange: (ym: YearMonth) => void }) {
   const [lang] = useLang()
-  const w = WORDS[lang === 'th' ? 'th' : 'en']
+  const w = WORDS[lang]
   const now = thisMonth()
   const ok = Number.isInteger(year) && Number.isInteger(month)
   return (

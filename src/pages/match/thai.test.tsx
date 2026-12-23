@@ -112,6 +112,7 @@ describe('Compatibility in Thai', () => {
         meId: 'p1',
       }),
     )
+    mem.set('bazi.lang.v1', 'th')
     _resetPeopleCache()
     const html = renderToString(<MatchPage />)
     expect(html).toContain('ดวงคู่')

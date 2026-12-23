@@ -206,6 +206,9 @@ describe('buttons that do what they say', () => {
     act(() => box.querySelector<HTMLButtonElement>('.shelf-card')!.click())
     expect(box.querySelector('.shelf-detail')).not.toBeNull()
     expect(openPanels()).toBe(1)
+    // Escape is for the panels over a page: it leaves an opened sign alone.
+    act(() => void window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })))
+    expect(box.querySelector('.shelf-detail')).not.toBeNull()
     act(() => void closeNewestPanel())
     expect(box.querySelector('.shelf-detail')).toBeNull()
     expect(openPanels()).toBe(0)

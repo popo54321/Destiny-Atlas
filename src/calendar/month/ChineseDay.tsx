@@ -8,7 +8,7 @@ import { DAY_PAGE_WORDS } from '../../arts/bazi/dayPageWords.ts'
 import { getCalendar } from '../../core/almanac/index.ts'
 import { parseChart } from '../../core/ganzhi/index.ts'
 import { usePerson } from '../../people/usePerson.ts'
-import { deviceOffset } from '../../core/time/index.ts'
+import { deviceOffset, ymdOf } from '../../core/time/index.ts'
 import { DayBrings } from '../../planner/MonthGrid.tsx'
 import type { PlanDay } from '../../planner/month.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -19,7 +19,7 @@ import { MONTH_GRID_WORDS } from './words.ts'
 function FullDay({ iso }: { iso: string }) {
   const [lang] = useLang()
   const me = usePerson()?.views
-  const [year, month] = iso.split('-').map(Number)
+  const { year, month } = ymdOf(iso)
   const utcOffset = deviceOffset(new Date(year, month - 1, 15))
   const d = getCalendar(year, { utcOffset, month }).find((x) => x.date === iso)
   if (!d) return null

@@ -1,6 +1,7 @@
 // The words of a chant in large Thai letters, one line to a breath, with the sound in English
 // letters under each line for people who can't read Thai; and the buttons that set the size.
 import type { CSSProperties } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { useWords } from '../../core/text/t.ts'
 import { useLang } from '../../i18n/lang.ts'
 import type { ChantPart } from '../../sections/chants/types.ts'
@@ -46,11 +47,7 @@ export function ChantSizeButtons() {
     <div className="chant-sizes" role="group" data-no-ask aria-label={w.size}>
       <span className="small muted">{w.size}</span>
       <div>
-        {CHANT_SIZES.map((s) => (
-          <button key={s} type="button" className={`person-chip${s === size ? ' active' : ''}`} aria-pressed={s === size} onClick={() => setChantSize(s)}>
-            {w.sizes[s]}
-          </button>
-        ))}
+        <Chips options={CHANT_SIZES.map((id) => ({ id, label: w.sizes[id] }))} value={size} onChange={setChantSize} />
       </div>
     </div>
   )

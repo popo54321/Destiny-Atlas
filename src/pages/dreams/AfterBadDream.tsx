@@ -5,7 +5,7 @@ import { useWords } from '../../core/text/t.ts'
 import { BAD_DREAM_CUSTOMS, HSE, SANOOK_FIVE } from '../../sections/dreams/after.ts'
 import type { BadDreamCustom } from '../../sections/dreams/types.ts'
 import { cultureName } from '../../shared/lens/lensLabel.ts'
-import { Lines, Part, ShelfDetail, Sources } from '../shelf/Shelf.tsx'
+import { Lines, Part, ShelfDetail, SourceLink, Sources } from '../shelf/Shelf.tsx'
 import { BOOK_ORDER, flagged, sortBooks } from './books.tsx'
 import { Calls } from './Care.tsx'
 import { DREAMS_WORLD } from '../../sections/world.ts'
@@ -33,7 +33,7 @@ function Custom({ c }: { c: BadDreamCustom }) {
       )}
       <p>{pick(c.why, lang)}</p>
       <p className="small">
-        <a className="source-link" href={c.source.url} target="_blank" rel="noreferrer">{c.source.title}</a>
+        <SourceLink source={c.source} />
         {c.source.by && <span className="source-by">{c.source.by}</span>}
       </p>
     </details>

@@ -15,3 +15,9 @@ export function useWords<T>(table: { en: T; th?: T }): T {
   const [lang] = useLang()
   return pick(table, lang)
 }
+
+/** The reader's half of a text that has both languages, as the lists of charms, dreams or places hold them. */
+export function useBoth(): (text: { en: string; th: string }) => string {
+  const [lang] = useLang()
+  return (text) => pick(text, lang)
+}

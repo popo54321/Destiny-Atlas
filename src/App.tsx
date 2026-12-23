@@ -1,5 +1,5 @@
 import { Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { PageArtContext, applyLook } from './systems/pageTheme.ts'
+import { applyLook } from './systems/pageTheme.ts'
 import PageGuard from './shared/PageGuard.tsx'
 import BackToTop from './shared/BackToTop.tsx'
 import { useSyncMe } from './people/useSyncMe.ts'
@@ -29,8 +29,6 @@ import { CowFace } from './mascot/Cow.tsx'
 // is first opened (src/core/ui/lazyPage.ts).
 
 const fromHash = () => tabOf(location.hash).id
-
-const ignoreArt = () => {}
 
 export default function App() {
   const [tab, setTab] = useState<string>(fromHash)
@@ -148,7 +146,6 @@ export default function App() {
     // The computer layout (ROADMAP J21): the sidebar on the left, the page on the right. The page
     // sits in .page-body inside main.page-<tab>, which src/app/wide.css uses for the wide pages.
     return (
-      <PageArtContext.Provider value={ignoreArt}>
       <div className="app layout-computer">
         <button type="button" className="skip-link" onClick={() => mainRef.current?.focus()}>
           {w.skipToPage}
@@ -164,11 +161,9 @@ export default function App() {
           {footer}
         </div>
       </div>
-      </PageArtContext.Provider>
     )
   }
   return (
-    <PageArtContext.Provider value={ignoreArt}>
     <div className={layout === 'tablet' ? 'app layout-tablet' : 'app'}>
       <header className="app-header">
         <h1>
@@ -195,6 +190,5 @@ export default function App() {
       <BackToTop />
       <BottomBar tab={tab} go={choose} />
     </div>
-    </PageArtContext.Provider>
   )
 }

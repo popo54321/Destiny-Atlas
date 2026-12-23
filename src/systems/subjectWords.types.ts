@@ -1,7 +1,7 @@
 // The shapes of the words in subjectWords.ts, as types only, so the English and Thai files do not import each other.
 import type { SubjectId, Ease, ThemeId } from './subjects.types.ts'
 
-export type HeadKey = Ease | 'split'
+type HeadKey = Ease | 'split'
 
 export interface SubjectWords {
   name: Record<SubjectId, string>
@@ -25,7 +25,6 @@ export interface SubjectWords {
   watch: (risk: string) => string
   habits: (habits: string) => string
   askDay: (day: string) => string
-  dealDay: (day: string) => string
   /** The month pillar of the Four Pillars stands for parents, brothers and sisters. */
   parents: (e: Ease, theme: string) => string
   /** The hour pillar stands for children. */

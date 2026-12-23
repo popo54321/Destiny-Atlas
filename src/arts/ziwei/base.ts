@@ -10,7 +10,6 @@ export const ziweiBase: ArtBase = {
     short: { en: 'Zi Wei', th: 'จื่อเวย' },
     native: '紫微',
     method: 'day palace and day-stem 四化 in your chart',
-    seal: '紫微',
     calendar: { name: { en: 'Zi Wei', th: 'จื่อเวย' }, native: '紫微' },
     exportLabel: ['Zi Wei', '紫微斗數'],
     exportTh: 'จื่อเวย',

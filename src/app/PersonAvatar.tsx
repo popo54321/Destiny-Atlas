@@ -2,14 +2,13 @@
 // their name (the cow's face when there is no name). Tapping it opens a panel to switch to
 // another saved person, or to add and edit people on Birth details. In the computer layout's
 // sidebar (ROADMAP J21) the button also shows "Reading for" and the name beside the letter.
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { pick, useLang } from '../i18n/lang.ts'
 import { personLabel, setActive } from '../people/people.ts'
 import { useActivePerson } from '../people/usePerson.ts'
 import { PEOPLE_WORDS } from '../people/words.ts'
 import { CowFace } from '../mascot/Cow.tsx'
-import { useModal } from '../shared/sheet/useModal.ts'
-import { useBackCloses } from './back.ts'
+import { useDialog } from '../shared/sheet/useDialog.ts'
 import { initialOf } from './initial.ts'
 import { APP_WORDS } from './words.ts'
 
@@ -23,17 +22,7 @@ export default function PersonAvatar({ onEdit, withName = false }: { onEdit: () 
   const name = personLabel(person, Math.max(0, index), lang)
   const initial = initialOf(person.form.name)
   const close = () => setOpen(false)
-  useBackCloses(open, close)
-  const panel = useRef<HTMLDivElement>(null)
-  useModal(open, panel)
-  useEffect(() => {
-    if (!open) return
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') close()
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [open])
+  const panel = useDialog(open, close)
   return (
     <div className="avatar-switch">
       <button type="button" className={`avatar-button${withName ? ' with-name' : ''}`} aria-haspopup="dialog" aria-expanded={open} aria-label={w.switchPerson(name)} title={name} onClick={() => setOpen(!open)}>

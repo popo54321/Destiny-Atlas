@@ -1,6 +1,6 @@
 // The words around the Japanese Buddha of the birth year (YearBuddha.tsx), in both languages. What
 // each figure stands for is in src/sections/birth/yearBuddha.ts.
-export interface YearBuddhaWords {
+interface YearBuddhaWords {
   title: string
   yours: (animalYear: string, name: string) => string
   boar: string

@@ -12,7 +12,6 @@ export const baziBase: ArtBase = {
     short: { en: 'Chinese', th: 'จีน' },
     native: '擇日',
     method: 'Chinese almanac and your Bazi chart',
-    seal: '八字',
     calendar: { name: { en: 'Chinese almanac', th: 'ปฏิทินจีน' }, native: '萬年曆' },
     exportLabel: ['Bazi', '八字'],
     exportTh: 'ดวงจีน',

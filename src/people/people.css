@@ -17,7 +17,6 @@
 .system-card h4 { margin: 0.6rem 0 0.2rem; font-size: 0.95rem; }
 .system-card ul { margin: 0; padding-left: 1.1rem; }
 .system-card p { margin: 0.35rem 0; }
-.system-card.soon { filter: saturate(0.3); }
 
 /* Locked people: read-only birth details. */
 .lock-tag { margin-left: 0.35rem; font-size: 0.8em; }

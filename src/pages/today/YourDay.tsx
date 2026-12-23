@@ -5,7 +5,6 @@
 // "Combine the arts". The arts are read after the page has drawn, a little at a time.
 import { useEffect, useState, type ReactNode } from 'react'
 import type { Grade } from '../../calendar/gooddays/types.ts'
-import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { directionWord } from '../../core/almanac/almanac.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { useWords } from '../../core/text/t.ts'
@@ -26,9 +25,9 @@ import { LUCK_VIEW_WORDS } from '../../lucky/viewWords.ts'
 import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import '../../lucky/lucky.css'
 import { answerOfOne, dayAnswer, dayAnswerWork, placeOfSaved, type DayAsk } from './dayAnswer.ts'
-import { artShown, dayActs, dayHours, dayLucky, luckOrder, type Act } from './dayCard.ts'
+import { artShown, dayActs, dayHours, dayLucky, gradeText, luckOrder, type Act } from './dayCard.ts'
 import { artName, load } from './dayParts.ts'
-import { dayWord, hm, noViewLine } from '../../calendar/gooddays/types.ts'
+import { hm, noViewLine } from '../../calendar/gooddays/types.ts'
 import { dailyOf } from './daily.ts'
 import { DAILY_WORDS } from './dailyWords.ts'
 import DayOwn from './DayOwn.tsx'
@@ -39,7 +38,7 @@ import NextHours from './NextHours.tsx'
 import { SetOutLine } from './SetOut.tsx'
 import { SET_OUT_WORDS } from './setOutWords.ts'
 import { artDayLine } from './plainToday.ts'
-import { addDays, isoOf, todayAt } from '../../core/time/index.ts'
+import { addDays, isoOf, todayAt, ymdOf } from '../../core/time/index.ts'
 import { hasPurpose } from '../../core/agree/index.ts'
 import { sayOn, type When } from '../../i18n/thatDay.ts'
 import { useClock } from './useClock.ts'
@@ -72,8 +71,7 @@ function HolyToday({ iso, when, lens }: { iso: string; when: When; lens: DayAsk[
   const [on, setOn] = useState<{ festivals: { id: string; name: { en: string; th?: string } }[]; wanPhra: boolean } | null>(null)
   useEffect(() => {
     let live = true
-    const [year, month, day] = iso.split('-').map(Number)
-    import('./holyToday.ts').then((m) => m.holyTodayWhenReady({ year, month, day }, lens)).then(
+    import('./holyToday.ts').then((m) => m.holyTodayWhenReady(ymdOf(iso), lens)).then(
       (is) => live && setOn(is),
       () => {}, // offline before it was ever loaded: the card does without it
     )
@@ -218,7 +216,7 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
       )}
       {when === 'tomorrow' && <p className="yd-date">{longDate(iso, lang)}</p>}
       <div className="moo-luck yd-head">
-        <span className={`moo-grade ${grade.toLowerCase()}`}>{ag.head.solo || !ag.head.verdict ? answer.arts.length === 1 ? dayWord(answer.arts[0], lang) : tr(GRADE_WORD[grade], lang) : pick(AGREE_WORDS, lang).verdict[ag.head.verdict]}</span>{' '}
+        <span className={`moo-grade ${grade.toLowerCase()}`}>{gradeText(answer, lang)}</span>{' '}
         <span>{on(noViewLine(answer.arts) ?? (ag.purpose ? tr(artDayLine(grade, aim), lang) : w.mood[acts.mood]))}</span>
       </div>
       {daily && <DayOwn daily={daily} iso={iso} when={when} lang={lang} named={!solo} best={ownBest} />}

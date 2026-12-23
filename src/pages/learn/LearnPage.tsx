@@ -2,7 +2,6 @@
 import { useEffect, useState } from 'react'
 import '../../people/people.css'
 import './learn.css'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { articlesFor } from '../../learn/articles/index.ts'
 import { useLang, type Lang, pick } from '../../i18n/lang.ts'
 import type { Article, ArticleId } from '../../learn/types.ts'
@@ -21,6 +20,7 @@ function savedChoice(): ArticleId {
 const anchor = (a: Article, k: number) => `learn-${a.id}-${k}`
 
 function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
+  const w = pick(W, lang)
   const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   return (
     <article className="learn-article">
@@ -29,8 +29,8 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
           {a.name} <Native of={a.native} name={a.name} className="learn-native" />
         </h2>
         <p>{a.summary}</p>
-        <nav aria-label={pick(W, lang).sections} className="learn-toc">
-          <b className="small">{pick(W, lang).onThisPage}</b>
+        <nav aria-label={w.sections} className="learn-toc">
+          <b className="small">{w.onThisPage}</b>
           <ol>
             {a.sections.map((s, k) => (
               <li key={k}>
@@ -42,14 +42,14 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
             {a.terms.length > 0 && (
               <li>
                 <button className="link" onClick={() => jump(anchor(a, -1))}>
-                  {pick(W, lang).wordsToKnow}
+                  {w.wordsToKnow}
                 </button>
               </li>
             )}
             {a.sources.length > 0 && (
               <li>
                 <button className="link" onClick={() => jump(anchor(a, -2))}>
-                  {pick(W, lang).furtherReading}
+                  {w.furtherReading}
                 </button>
               </li>
             )}
@@ -88,7 +88,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
 
       {a.terms.length > 0 && (
         <section id={anchor(a, -1)} className="card learn-section">
-          <h3>{pick(W, lang).wordsToKnow}</h3>
+          <h3>{w.wordsToKnow}</h3>
           <dl className="learn-terms">
             {a.terms.map((t) => (
               <div key={t.term}>
@@ -104,7 +104,7 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
 
       {a.sources.length > 0 && (
         <section id={anchor(a, -2)} className="card learn-section">
-          <h3>{pick(W, lang).furtherReading}</h3>
+          <h3>{w.furtherReading}</h3>
           <ul>
             {a.sources.map((s) => (
               <li key={s}>{s}</li>
@@ -118,10 +118,10 @@ function ArticleView({ a, lang }: { a: Article; lang: Lang }) {
 
 export default function LearnPage() {
   const [lang] = useLang()
+  const w = pick(W, lang)
   const list = mapText(articlesFor(lang), (s) => writtenYears(s, lang))
   const [id, setId] = useState<ArticleId>(savedChoice)
   const a = list.find((x) => x.id === id) ?? list[0]
-  usePageArt(a.id === 'combine' ? null : a.id)
   useEffect(() => {
     write(KEYS.learn, a.id)
   }, [a.id])
@@ -131,11 +131,11 @@ export default function LearnPage() {
   }
   return (
     <div className="learn-page">
-      <h2 className="learn-title">{pick(W, lang).aboutTheArts}</h2>
+      <h2 className="learn-title">{w.aboutTheArts}</h2>
       <p className="muted">
-        {pick(W, lang).whereEachArtComes}
+        {w.whereEachArtComes}
       </p>
-      <div className="system-pills learn-pills" role="tablist" aria-label={pick(W, lang).arts}>
+      <div className="system-pills learn-pills" role="tablist" aria-label={w.arts}>
         {list.map((x) => (
           <button key={x.id} role="tab" aria-selected={x.id === a.id} className={`person-chip${x.id === a.id ? ' active' : ''}`} onClick={() => choose(x.id)}>
             {x.name}
@@ -149,7 +149,7 @@ export default function LearnPage() {
           const next = list[(k + 1) % list.length]
           return (
             <button className="person-chip" onClick={() => choose(next.id)}>
-              {pick(W, lang).next} {next.name} →
+              {w.next} {next.name} →
             </button>
           )
         })()}

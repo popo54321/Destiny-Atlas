@@ -2,9 +2,10 @@
 // device. The person's own follow "What to see". The colours of festivals and
 // of the days of the week (sets.ts, J107) stand apart from them and need no birth date.
 import { useCallback, useRef, useState } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { artNameIn } from '../../calendar/gooddays/types.ts'
 import { useWords } from '../../core/text/t.ts'
-import { todayYmd } from '../../core/time/today.ts'
+import { todayYmd, weekdayOf } from '../../core/time/index.ts'
 import { tr, useLang } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { Cow } from '../../mascot/Cow.tsx'
@@ -14,7 +15,6 @@ import { usePersonChart } from '../../people/usePerson.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { shownOrigins, useLens } from '../../shared/lens/lens.ts'
 import { PictureBox } from '../../shared/picture/PictureBox.tsx'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { Sources } from '../shelf/Shelf.tsx'
 import { colourChoices, paintOf } from './colours.ts'
 import { PATTERNS, drawWallpaper, wallpaperSize, type Pattern } from './draw.ts'
@@ -55,7 +55,6 @@ function Wallpaper({ hexes, pattern, seed, withCow, width, height, alt }: Wallpa
 }
 
 export default function WallpaperPage() {
-  usePageArt(null)
   const [lang] = useLang()
   const w = useWords(WALLPAPER_WORDS)
   const who = usePersonChart()
@@ -82,7 +81,7 @@ export default function WallpaperPage() {
     </>
   )
   const now = todayYmd()
-  const weekday = new Date(Date.UTC(now.year, now.month - 1, now.day)).getUTCDay()
+  const weekday = weekdayOf(now)
   const sets = setsOn(now, shownOrigins(lens))
   const set = sets.find((x) => x.id === setId) ?? sets[0]
   // Someone without lucky colours of their own starts on the ones that need none.
@@ -98,11 +97,7 @@ export default function WallpaperPage() {
       <section className="card wall-choices">
         <fieldset>
           <legend>{w.whose}</legend>
-          {(['mine', 'sets'] as const).map((v) => (
-            <button key={v} type="button" className={`person-chip${view === v ? ' active' : ''}`} aria-pressed={view === v} onClick={() => setTab(v)}>
-              {w[v]}
-            </button>
-          ))}
+          <Chips options={(['mine', 'sets'] as const).map((id) => ({ id, label: w[id] }))} value={view} onChange={setTab} />
         </fieldset>
         {view === 'mine' && !pickOne && (
           <>
@@ -162,11 +157,7 @@ export default function WallpaperPage() {
         {clash && <p className="small">{w.clash(clash)}</p>}
         <fieldset>
           <legend>{w.pattern}</legend>
-          {PATTERNS.map((p) => (
-            <button key={p} type="button" className={`person-chip${pattern === p ? ' active' : ''}`} aria-pressed={pattern === p} onClick={() => setPattern(p)}>
-              {w.patterns[p]}
-            </button>
-          ))}
+          <Chips options={PATTERNS.map((id) => ({ id, label: w.patterns[id] }))} value={pattern} onChange={setPattern} />
         </fieldset>
         {w.patternNotes[pattern] && <p className="small muted">{w.patternNotes[pattern]}</p>}
         <label className="wall-cow">

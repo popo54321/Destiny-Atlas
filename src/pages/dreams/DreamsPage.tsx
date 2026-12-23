@@ -6,20 +6,17 @@
 // The data is in src/sections/dreams/data.ts.
 import { useState } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import { useBackCloses } from '../../app/back.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { THAI_UNDO, SANOOK_UNDO } from '../../sections/dreams/after.ts'
 import { DREAM_CHOICES } from '../../sections/dreams/choices/index.ts'
 import { COUNTRY_READINGS } from '../../sections/dreams/countries.ts'
 import { COMMON_DREAMS, DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
 import { DREAM_THEMES, type Dream, type DreamNote, type DreamTheme, type WorldDream } from '../../sections/dreams/types.ts'
-import type { Both } from '../../sections/content.types.ts'
 import { useFolds } from '../shelf/useFolds.ts'
-import { WorldFold } from '../shelf/WorldFold.tsx'
+import { ShelfResults } from '../shelf/ShelfResults.tsx'
 import { originsIn } from '../../systems/regions.ts'
-import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources } from '../shelf/Shelf.tsx'
-import { SHELF_WORDS } from '../shelf/words.ts'
+import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfSearch, SourceLink, Sources } from '../shelf/Shelf.tsx'
 import { AfterBadDream } from './AfterBadDream.tsx'
 import { allSources, flagged, sortBooks, type DreamBook } from './books.tsx'
 import { Care } from './Care.tsx'
@@ -38,7 +35,7 @@ import './dreams.css'
 function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: string; onBack: () => void; onDiary: () => void; onAfter: () => void }) {
   const [lang] = useLang()
   const w = useWords(DREAMS_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   const other = lang === 'th' ? d.names.en : d.names.th
   /** Books with nothing on this dream: named in one line, with no card of their own. */
   const missing = (['thai', 'chinese', 'western'] as const).filter((c) => !d[c])
@@ -112,7 +109,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
           <>
             <p>{w.undo} {t(undo)}</p>
             <p className="small muted">
-              {w.from} <a className="source-link" href={SANOOK_UNDO.url} target="_blank" rel="noreferrer">{SANOOK_UNDO.title}</a>
+              {w.from} <SourceLink source={SANOOK_UNDO} />
             </p>
           </>
         )}
@@ -135,7 +132,7 @@ function Note({ note }: { note: DreamNote }) {
       <p>{note.place === 'timing' && <strong>{pick(note.title, lang)}: </strong>}{pick(note.says, lang)}</p>
       <p className="small muted">
         {w.from}{' '}
-        {note.sources.map((s, i) => <span key={s.title}>{i > 0 && ' · '}<a className="source-link" href={s.url} target="_blank" rel="noreferrer">{s.title}</a></span>)}
+        {note.sources.map((s, i) => <span key={s.title}>{i > 0 && ' · '}<SourceLink source={s} /></span>)}
       </p>
     </>
   )
@@ -173,13 +170,7 @@ function About() {
         </ul>
         <p className="small muted">
           {w.from}{' '}
-          {DREAM_TIMING.source.url ? (
-            <a className="source-link" href={DREAM_TIMING.source.url} target="_blank" rel="noreferrer">
-              {DREAM_TIMING.source.title}
-            </a>
-          ) : (
-            DREAM_TIMING.source.title
-          )}
+          <SourceLink source={DREAM_TIMING.source} />
           {DREAM_TIMING.source.by && `, ${DREAM_TIMING.source.by}`}
         </p>
         {notes.filter((n) => n.place === 'timing').map((n) => <Note key={n.id} note={n} />)}
@@ -199,11 +190,8 @@ function About() {
 type Screen = { dream: string } | { page: 'diary'; dreams?: string[] } | { page: 'after' }
 
 export default function DreamsPage() {
-  usePageArt(null)
-  const [lang] = useLang()
   const w = useWords(DREAMS_WORDS)
-  const shelf = useWords(SHELF_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   const [query, setQuery] = useState('')
   const [theme, setTheme] = useState<DreamTheme | null>(null)
   /** The screens opened over the list, the newest last: a dream, the diary, "After a bad dream". */
@@ -243,8 +231,13 @@ export default function DreamsPage() {
   const outside = !inTheme.length && !others.some(own) && all.length > 0
   const mine = outside ? [] : others.filter(own)
   const found = outside ? all : inTheme
-  const shown = mine.length + found.length
-  const otherCard = (d: WorldDream) => <ShelfCard key={d.id} title={`${d.icon} ${t(d.names)}`} sub={w.themes[d.theme]} text={t(d.calm)} tags={d.readings.map((r) => w.countries[r.tradition])} onOpen={() => show(d.id)} />
+  const shown: (Dream | WorldDream)[] = [...mine, ...found]
+  /** On a card: whose it is, for a dream only other peoples read; else the books it is in and its first lucky numbers. */
+  const tagsOf = (d: Dream | WorldDream) =>
+    'readings' in d
+      ? d.readings.map((r) => w.countries[r.tradition])
+      : [d.thai && w.short.thai, d.chinese && w.short.chinese, d.western && w.short.western, d.thai?.numbers[0] && `🔢 ${w.luckyNumbers} ${d.thai.numbers[0].digits.slice(0, 3).join(' · ')}`].filter((x): x is string => !!x)
+  const card = (d: Dream | WorldDream) => <ShelfCard key={d.id} title={`${d.icon} ${t(d.names)}`} sub={w.themes[d.theme]} text={t(d.calm)} tags={tagsOf(d)} onOpen={() => show(d.id)} />
   const reset = () => { setQuery(''); setTheme(null) }
   const offers = (near.length ? near : COMMON_DREAMS.slice(0, 8).flatMap((id) => DREAMS.filter((d) => d.id === id))).map((d) => ({ id: d.id, label: `${d.icon} ${t(d.names)}` }))
   return (
@@ -260,29 +253,14 @@ export default function DreamsPage() {
         <button type="button" className="btn secondary" onClick={() => go({ page: 'after' })}>🌤️ {w.after.title}</button>
       </div>
       {/* The kind of dream sits behind Adjust (ROADMAP J20); the search box stays in view. */}
-      <ShelfAdjust shown={shown} total={Math.max(DREAMS.length, shown)} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
+      <ShelfAdjust shown={shown.length} total={Math.max(DREAMS.length, shown.length)} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
         <Picker label={w.theme} options={DREAM_THEMES.map((id) => ({ id, label: w.themes[id] }))} value={theme} onChange={setTheme} />
       </ShelfAdjust>
-      {meant && <ShelfNote>{shelf.didYouMean(meant.join(' '))}</ShelfNote>}
-      {outside && <ShelfNote>{shelf.outsideFilter}</ShelfNote>}
-      {care && <Care />}
-      {!care && !shown && !away.length && query.trim() && <ShelfNotFound query={query} near={near.length > 0} offers={offers} onOpen={show} onReset={reset} />}
-      {shown > 0 && <ShelfList pose="dream" total={DREAMS.length} shown={shown} onReset={reset}>
-        {mine.map(otherCard)}
-        {found.map((d) => (
-          <ShelfCard
-            key={d.id}
-            title={`${d.icon} ${t(d.names)}`}
-            sub={w.themes[d.theme]}
-            text={t(d.calm)}
-            tags={[d.thai && w.short.thai, d.chinese && w.short.chinese, d.western && w.short.western, d.thai?.numbers[0] && `🔢 ${w.luckyNumbers} ${d.thai.numbers[0].digits.slice(0, 3).join(' · ')}`].filter((x): x is string => !!x)}
-            onOpen={() => show(d.id)}
-          />
-        ))}
-      </ShelfList>}
-      <WorldFold entries={away} peopleOf={(d) => originsIn(d.readings.map((r) => r.tradition))} folds={folds} startOpen={!!query.trim() && !shown}>
-        {(l) => <div className="shelf-cards">{l.map(otherCard)}</div>}
-      </WorldFold>
+      <ShelfResults
+        query={query} meant={meant} outside={outside} shown={shown} rest={away}
+        peopleOf={(d) => ('readings' in d ? originsIn(d.readings.map((r) => r.tradition)) : [])} folds={folds} cards={(l, frame) => frame(l.map(card))}
+        offers={offers} near={near.length > 0} onOpen={show} onReset={reset} other={care && <Care />}
+      />
       <About />
     </div>
   )

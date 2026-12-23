@@ -10,7 +10,7 @@ import { PLACES, moreTabs, placeOf } from './places.ts'
 import PersonAvatar from './PersonAvatar.tsx'
 import { APP_WORDS } from './words.ts'
 
-export interface SideBarProps {
+interface SideBarProps {
   tab: string
   tabs: readonly TabEntry[]
   go: (tab: string) => void

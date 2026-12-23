@@ -1,8 +1,7 @@
 // The chants Thai people really use (ROADMAP J35): a list in groups, and one chant at a time in
 // large letters to read aloud. The words are in src/sections/chants/.
-import { useEffect, useState } from 'react'
-import { useWords } from '../../core/text/t.ts'
-import { pick, useLang } from '../../i18n/lang.ts'
+import { useEffect } from 'react'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import { CHANTS, LINKED_CHANTS } from '../../sections/chants/data.ts'
 import { NAMO } from '../../sections/chants/everyday.ts'
 import { CHANTS_WORLD } from '../../sections/chants/handle.ts'
@@ -14,9 +13,9 @@ import { Fold } from '../../shared/answer/Fold.tsx'
 import { ThaiWay } from '../../shared/lens/LensNote.tsx'
 import { isWide, useLens } from '../../shared/lens/lens.ts'
 import { useSplit, useWorld } from '../../shared/lens/useWorld.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { PlaceButton } from '../birth/Buttons.tsx'
 import { Lines, Part, ShelfCard, ShelfDetail, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
+import { useOpenEntry } from '../shelf/useOpenEntry.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
 import { useFolds } from '../shelf/useFolds.ts'
 import { ChantSizeButtons, ChantText } from './ChantText.tsx'
@@ -30,9 +29,8 @@ const FEW_PARTS = 3
 const originsOf = (c: Chant) => c.origins ?? []
 
 function ChantDetail({ c, go, onBack }: { c: Chant; go: TabProps['go']; onBack: () => void }) {
-  const [lang] = useLang()
   const w = useWords(CHANT_WORDS)
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   const long = c.parts.length > FEW_PARTS
   const heading = (p: ChantPart) => [p.title && t(p.title), p.times && t(p.times)].filter(Boolean).join(' · ')
   const means = (x: Both) => (
@@ -125,17 +123,11 @@ function ChantDetail({ c, go, onBack }: { c: Chant; go: TabProps['go']; onBack: 
 }
 
 export default function ChantsPage({ go }: TabProps) {
-  usePageArt(null)
-  const [lang] = useLang()
   const w = useWords(CHANT_WORDS)
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   // Places to pray, Your birthday and the vows page can ask for one chant to be open.
-  const [open, setOpen] = useState<string | null>(peekChantAsk)
+  const [open, show] = useOpenEntry(peekChantAsk)
   useEffect(clearChantAsk, [])
-  const show = (id: string | null) => {
-    setOpen(id)
-    window.scrollTo({ top: 0 })
-  }
   const folds = useFolds()
   // Prayers of other peoples (J106): a chosen or followed people's stand in the list, the rest in the fold at its end.
   const { chants: world } = useWorld(CHANTS_WORLD)

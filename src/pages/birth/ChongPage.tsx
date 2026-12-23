@@ -3,13 +3,11 @@
 // careful with, and the animal's friends. The rules are in src/sections/birth/chong.ts.
 import { useState } from 'react'
 import type { Branch } from '../../core/ganzhi/index.ts'
-import { addDays } from '../../core/time/date.ts'
-import { pick, useLang } from '../../i18n/lang.ts'
-import { yearIn } from '../../i18n/dates.ts'
-import { useWords } from '../../core/text/t.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
+import { addDays, todayYmd } from '../../core/time/index.ts'
+import { useLang } from '../../i18n/lang.ts'
+import { longDate, yearIn } from '../../i18n/dates.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import type { TabProps } from '../../sections/types.ts'
-import type { Both } from '../../sections/content.types.ts'
 import { CHONG_YEARS, animalOfYear, certificateYearOf, chineseClash, chineseList, chineseNewYear, chineseYearOf, clashByBirthYear, friendsOf, nextThaiClashes, springYearOf, startYear, thaiClash, thaiList, thaiYearOf } from '../../sections/birth/chong.ts'
 import { CARE, CHINESE_CLASH, CHONG_TEMPLES, MERIT, TEMPLE_STEPS, THAI_CLASH } from '../../sections/birth/chongText.ts'
 import { CHONG_SOURCES } from '../../sections/birth/sources.ts'
@@ -20,17 +18,16 @@ import { Lines, Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { Ages } from './Ages.tsx'
 import { HappyAges } from './Customs.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
-import { animalName, longDate, todayYmd, useBirthPerson } from './helpers.ts'
+import { animalName, useBirthPerson } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './birth.css'
 
 export default function ChongPage({ go }: TabProps) {
-  usePageArt(null)
   const [lang] = useLang()
   const words = useWords(BIRTH_WORDS)
   const w = words.chong
-  const t = (x: Both) => pick(x, lang)
+  const t = useBoth()
   const name = (b: Branch) => animalName(b, lang)
   const person = useBirthPerson()
   const [year, setYear] = useState(() => startYear(todayYmd()))

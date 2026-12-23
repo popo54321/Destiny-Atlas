@@ -1,5 +1,5 @@
 // The words of the card on the Thai year's four weekdays (ROADMAP J79).
-import { yearIn } from '../../i18n/dates.ts'
+import { DAYS_EN, WEEKDAYS_TH, yearIn } from '../../i18n/dates.ts'
 import type { Source } from '../content.types.ts'
 import type { YearDay } from './yearWeekdays.ts'
 
@@ -34,7 +34,7 @@ const EN: YearWeekdaysWords = {
     ubat: { term: 'วันอุบาทว์', what: 'Leave happy events for another day', tip: 'Ordinary days go on as usual.' },
     lokawinat: { term: 'วันโลกาวินาศ', what: 'The one to leave most of all', tip: 'Don’t begin anything big. Routine work is fine.' },
   },
-  days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+  days: DAYS_EN,
   clash: (d) => `${d.join(' and ')} is on both sides this year. Books disagree on which side wins, so for anything big it is easier to pick another day.`,
   next: (y) => `The year after, ${yearIn(y, 'en')}`,
   nextNote: 'Worked out by the same rule. The official announcement comes shortly before the Thai New Year.',
@@ -57,7 +57,7 @@ const TH: YearWeekdaysWords = {
     ubat: { term: 'วันอุบาทว์', what: 'เลี่ยงงานมงคล', tip: 'เรื่องทั่วไปทำได้ตามปกติ' },
     lokawinat: { term: 'วันโลกาวินาศ', what: 'ควรเลี่ยงที่สุด', tip: 'อย่าเพิ่งเริ่มเรื่องใหญ่ งานประจำทำได้ปกติ' },
   },
-  days: ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์'],
+  days: WEEKDAYS_TH,
   clash: (d) => `ปีนี้${d.join('และ')}เป็นทั้งวันดีและวันที่ควรเลี่ยง แต่ละตำราตัดสินไม่เหมือนกัน ถ้าเป็นเรื่องใหญ่เลือกวันอื่นจะสบายใจกว่า`,
   next: (y) => `ดูปีถัดไป พ.ศ. ${yearIn(y, 'th')}`,
   nextNote: 'คิดตามสูตรเดียวกัน ส่วนประกาศสงกรานต์จะออกก่อนสงกรานต์ไม่นาน',

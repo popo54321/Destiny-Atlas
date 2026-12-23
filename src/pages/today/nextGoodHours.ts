@@ -6,8 +6,7 @@ import { wakingSlots, type ArtDay, type DayCtx } from '../../calendar/gooddays/t
 import type { ArtId } from '../../arts/types.ts'
 import type { TraditionId } from '../../core/agree/index.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
-import { addDays, isoOf } from '../../core/time/index.ts'
-import { weekdayOf } from './dayParts.ts'
+import { addDays, isoOf, weekdayOf } from '../../core/time/index.ts'
 import { goodStretches } from './dayCard.ts'
 
 /** How far ahead to look. */

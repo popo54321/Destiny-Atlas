@@ -29,15 +29,14 @@ import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { combinedSlots, nextGood, slotAt } from './today.ts'
 import { readsHours } from './dayCard.ts'
-import { addDays, isoOf, todayAt } from '../../core/time/index.ts'
+import { addDays, isoOf, todayAt, weekdayOf, ymdOf } from '../../core/time/index.ts'
 import { todayEvents } from '../gooddays/calendarFile.ts'
-import { tr, useLang, type Tr } from '../../i18n/lang.ts'
+import { pick, tr, useLang, type Tr } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
-import { thaiList } from '../../i18n/thai.ts'
 import { KEYS, writeJson } from '../../core/store/index.ts'
 import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { answerOfOne, dayAnswer, placeOfSaved, purposeOfSaved } from './dayAnswer.ts'
-import { artName, load, placeName, weekdayOf, type Saved } from './dayParts.ts'
+import { artName, load, placeName, type Saved } from './dayParts.ts'
 import { useClock } from './useClock.ts'
 import DayControls from './DayControls.tsx'
 import DayVerdict from './DayVerdict.tsx'
@@ -52,7 +51,6 @@ import TodayTimeline from './TodayTimeline.tsx'
 import EachArtAnswer from './EachArtAnswer.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
-import { pick as pickWords } from '../../i18n/lang.ts'
 import { Native } from '../../shared/Native.tsx'
 
 /**
@@ -69,6 +67,7 @@ import { Native } from '../../shared/Native.tsx'
 export function DayReading({ iso: day, head, after, wide = false, askAll = false }: { iso?: string; head?: ReactNode; after?: ReactNode; wide?: boolean; askAll?: boolean }) {
   const who = usePerson()
   const [lang] = useLang()
+  const w = pick(W)
   const [saved, setSaved] = useState(load)
   const set = (patch: Partial<Saved>) => {
     const next = { ...saved, ...patch }
@@ -84,13 +83,11 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   const iso = day ?? now.iso
   /** The day read is today, the reader's own date (core/time/today.ts). */
   const live = iso === now.iso
-  const [year, month, dd] = iso.split('-').map(Number)
-  const date = live ? now.date : { year, month, day: dd }
+  const date = live ? now.date : ymdOf(iso)
   const weekday = live ? now.weekday : weekdayOf(date)
   /** The minute of the day for the "now" marks: none on any day but today, and none while the place of the hours is on another date. */
   const minute = live ? (now.minute ?? undefined) : undefined
   const nowMinute = minute ?? -1
-  const pick = (today: Tr, other: Tr) => tr(live ? today : other)
   /** The arts' words speak of today; on another day they speak of that day. */
   const about = <T,>(x: T): T => (live ? x : thatDay(x))
   const { waking } = saved
@@ -110,7 +107,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   const nearest = (row: string) =>
     memoBy(arts, `nearest|${own}|${row}`, () => {
       const found = nearestAgreedDay(row as 'purpose', ctx, ids, { own })
-      return found ? pickWords(AGREE_WORDS, lang).nearestDay(longDate(found, lang)) : null
+      return found ? pick(AGREE_WORDS, lang).nearestDay(longDate(found, lang)) : null
     })
   const hourOpts = { person, purpose, own }
   const together = combinedSlots(arts, lang, hourOpts)
@@ -146,7 +143,6 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           lang={lang}
           aim={aim}
           live={live}
-          pick={pick}
           here={here}
           next={next}
           nowMinute={nowMinute}
@@ -192,27 +188,27 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
         <details className="today-why" open={wide || undefined}>
           <summary className="btn today-why-btn" data-no-ask>
             <span className="today-why-closed">
-              {pickWords(W).why} <span className="today-why-more">{pickWords(W).whyMore}</span>
+              {w.why} <span className="today-why-more">{w.whyMore}</span>
             </span>
-            <span className="today-why-open">{pickWords(W).hideWhy}</span>
+            <span className="today-why-open">{w.hideWhy}</span>
           </summary>
           {lens.combined && ag && <AgreeRows rows={about(dayRows(ag, lang))} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
           {grade && !solo && (
             <>
-              <h4>{pickWords(W).allArtsTogetherThrough}</h4>
-              <TodayTimeline plainLabel slots={together} waking={saved.waking} now={minute} note={pickWords(W).stretchHelp} />
+              <h4>{w.allArtsTogetherThrough}</h4>
+              <TodayTimeline plainLabel slots={together} waking={saved.waking} now={minute} note={w.stretchHelp} />
             </>
           )}
 
           {minute !== undefined && !solo && <RightNowList arts={arts} nowMinute={minute} />}
           {noSlots.length > 0 && !solo && (
             <p className="small muted">
-              {pickWords(W).theWholeDayOnly(noSlots.map((a) => artName(a.art)).join(', '), noSlots.length > 1 ? 'judge' : 'judges', noSlots.length > 1 ? 'they are' : 'it is', thaiList(noSlots.map((a) => artName(a.art))))}
+              {w.theWholeDayOnly(noSlots.map((a) => artName(a.art)))}
             </p>
           )}
 
-          <h3>{solo ? pickWords(W).theDayHourByHour : pickWords(W).eachArtThroughDay}</h3>
-          <p className="small muted" data-no-ask>{pickWords(W).barsHelp(purpose.en, purpose.th)}</p>
+          <h3>{solo ? w.theDayHourByHour : w.eachArtThroughDay}</h3>
+          <p className="small muted" data-no-ask>{w.barsHelp(tr(aim))}</p>
           {byGroup.map(({ g, arts: list }) => (
             <div key={g.id} className="gd-culture">
               <h4 className="gd-culture-name">
@@ -223,35 +219,35 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
               ))}
             </div>
           ))}
-          <p className="small muted">{pickWords(W).hoursCaveat}</p>
+          <p className="small muted">{w.hoursCaveat}</p>
           <details className="today-details small">
-            <summary>{pickWords(W).detailsHowEachArt}</summary>
-            <p className="today-term">{pickWords(W).theTwelveDoubleHours}</p>
+            <summary>{w.detailsHowEachArt}</summary>
+            <p className="today-term">{w.theTwelveDoubleHours}</p>
           </details>
         </details>
       )}
     </>
   )
-  const luck = <DayLuck pick={pick} person={person} whoName={who ? personLabel(who.person, who.index, lang) : undefined} date={date} weekday={weekday} arts={lens.arts} today={live} />
+  const luck = <DayLuck person={person} whoName={who ? personLabel(who.person, who.index, lang) : undefined} date={date} weekday={weekday} arts={lens.arts} today={live} />
 
   return (
-    <div className="calendar good-days today-page" data-ask={askAll ? undefined : ''} data-ask-in={[longDate(iso), pickWords(W).readFor(tr(aim)), pickWords(W).timesAreFor(place.name, placeName(place))].join(' · ')}>
+    <div className="calendar good-days today-page" data-ask={askAll ? undefined : ''} data-ask-in={[longDate(iso), w.readFor(tr(aim)), w.timesAreFor(placeName(place))].join(' · ')}>
       {head}
       <p className="today-when">
         <b>{longDate(iso)}</b>{' '}
-        · {tr(minute !== undefined ? { en: W.en.in(hm(minute), place.name, placeName(place)), th: W.th.in(hm(minute), place.name, placeName(place)) } : { en: W.en.timesAreFor(place.name, placeName(place)), th: W.th.timesAreFor(place.name, placeName(place)) })}
+        · {minute !== undefined ? w.in(hm(minute), placeName(place)) : w.timesAreFor(placeName(place))}
         {who ? (
-          <span className="muted"> · {pickWords(W).for(personLabel(who.person, who.index, lang))}</span>
+          <span className="muted"> · {w.for(personLabel(who.person, who.index, lang))}</span>
         ) : (
           <span className="muted">
             {' '}
-            · {pickWords(W).aGeneralReading} <a href="#people">{pickWords(W).addBirthDetails}</a>
+            · {w.aGeneralReading} <a href="#people">{w.addBirthDetails}</a>
           </span>
         )}
       </p>
 
       <DayControls purpose={purpose} saved={saved} set={set} who={who} allArts={allArts} toggle={toggle} />
-      {noneHas(lens.arts, 'goodDays') ? <NoSlot arts={lens.arts} slot="goodDays" lang={lang} /> : arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
+      {noneHas(lens.arts, 'goodDays') ? <NoSlot arts={lens.arts} slot="goodDays" lang={lang} /> : arts.length === 0 && <p className="card small">{w.noArtIsChosen}</p>}
 
       {wide ? (
         // On a computer (ROADMAP J21): the answer beside the hours and the detail.
@@ -277,7 +273,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           {luck}
         </>
       )}
-      {arts.length > 0 && <AskAi whole={askAll ? 'all' : 'page'} title={live ? `${pickWords(W).today}: ${longDate(iso)}` : longDate(iso)} />}
+      {arts.length > 0 && <AskAi whole={askAll ? 'all' : 'page'} title={live ? `${w.today}: ${longDate(iso)}` : longDate(iso)} />}
     </div>
   )
 }

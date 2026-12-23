@@ -8,4 +8,8 @@ export const TH: AnswerWords = {
   showingSome: (shown, total) => `แสดง ${shown} จาก ${total}`,
   showingAll: (total) => `แสดงทั้งหมด ${total}`,
   clearFilters: 'ล้างตัวกรอง',
+  artsToShow: 'ศาสตร์ที่จะแสดง',
+  show: 'แสดง:',
+  showAllArts: 'แสดงทั้งหมด',
+  clearAllArts: 'ล้างทั้งหมด',
 }

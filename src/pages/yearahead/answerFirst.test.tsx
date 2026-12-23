@@ -71,7 +71,7 @@ describe('Year ahead, answer first', () => {
   it('moves the start month and the arts into the Adjust panel', () => {
     show('en', { lens: 'all', combine: true, chosen: true })
     expect(box.querySelector('select')).toBeNull()
-    expect(box.querySelector('.ya-adjust-row')!.textContent).toContain('12 months for Po, from December 2026')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('12 months for Po, from December 2026')
     act(() => button('Adjust').click())
     const sheet = box.querySelector('.sheet')!
     expect(sheet.textContent).toContain('Adjust the year')
@@ -82,7 +82,7 @@ describe('Year ahead, answer first', () => {
     })
     act(() => button('Done').click())
     expect(box.querySelector('.sheet')).toBeNull()
-    expect(box.querySelector('.ya-adjust-row')!.textContent).toContain('from January 2027')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('from January 2027')
     expect(months()[0].querySelector('summary')!.textContent).toContain('January 2027')
   })
 
@@ -104,7 +104,7 @@ describe('Year ahead, answer first', () => {
   it('speaks Thai', () => {
     show('th', { lens: 'culture:thai', combine: false, chosen: true })
     expect(button('เปลี่ยนตัวเลือก')).toBeTruthy()
-    expect(box.querySelector('.ya-adjust-row')!.textContent).toContain('12 เดือนของ Po')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('12 เดือนของ Po')
     expect(button('พิมพ์ทั้งปี')).toBeTruthy()
     expect(box.querySelector('.ya-tap')!.textContent).toBe('กดเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร')
   })

@@ -1,4 +1,5 @@
 // The Thai words of the Good days page. The English is in words.ts.
+import { thaiList } from '../../i18n/thai.ts'
 import type { GooddaysPageWords } from './words.types.ts'
 
 export const TH: GooddaysPageWords = {
@@ -51,11 +52,10 @@ export const TH: GooddaysPageWords = {
   allCulturesTogether: 'ทุกตำรารวมกัน',
   all: (length) => `ทั้ง ${length} ศาสตร์`,
   artsIntro: 'แต่ละศาสตร์มีวิธีเลือกวันของตัวเอง วันที่ผลรวมดีที่สุดอยู่บนสุด อยากรู้เหตุผล กดที่วันนั้น',
-  theArtsReadTogether: (_nameEn, name) => `ทุกศาสตร์ของตำรา${name}รวมกัน:`,
+  theArtsReadTogether: (name) => `ทุกศาสตร์ของตำรา${name}รวมกัน:`,
   good: 'ดี',
   fair: 'กลางๆ',
   poor: 'ต้องระวัง',
-  now: 'ตอนนี้',
   whyThisRating: 'เหตุผล: ',
   everyHour: 'ดูทุกช่วงเวลา',
   goodTimes: 'ช่วงเวลาดี: ',
@@ -63,7 +63,7 @@ export const TH: GooddaysPageWords = {
   bestTime: 'เวลาดีที่สุด: ',
   hideTheAlmanacDetails: 'ซ่อนรายละเอียดปฏิทินจีน',
   detailsTheFullChinese: 'รายละเอียด: ปฏิทินจีนของวันนี้แบบเต็ม',
-  forThisZiWei: (_x, thaiList) => `สำหรับเรื่องนี้ จื่อเวยดูเรื่อง${thaiList}ในดวงของคุณ`,
+  forThisZiWei: (parts) => `สำหรับเรื่องนี้ จื่อเวยดูเรื่อง${thaiList(parts)}ในดวงของคุณ`,
   detailsHowEachArt: 'รายละเอียด: วิธีดูของแต่ละศาสตร์ แบบในตำรา',
   searchLine: (purpose, days, from) => `ดูวันสำหรับ: ${purpose} · ${days} วัน เริ่ม ${from}`,
   adjustTitle: 'ค้นวันแบบไหน',

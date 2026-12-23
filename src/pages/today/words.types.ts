@@ -6,26 +6,27 @@ export interface TodayPageWords {
   /** On the picture to share, before what the colours are for. */
   cardColours: string
   theDayOverall: string
-  ofArtsSayGood: (agree: string | number, length: string | number, x: string | number, x2: string | number) => string
   rightNow: string
-  goodSlot: (x: string | number, x2: string | number, thaiList: string | number) => string
+  goodSlot: (stretches: string[]) => string
   noGoodStretch: string
   thisIsAGood: (end: string | number) => string
   nextGoodStretch: (hm: string | number, end: string | number) => string
   noStretchLaterToday: string
   noStretchToday: string
+  /** The button that saves the good stretches: how many, and whether they are today's. */
+  addStretches: (n: number, today: boolean) => string
   downloadsACalendarFile: string
   allArtsTogetherThrough: string
   stretchHelp: string
-  in: (hm: string | number, name: string | number, placeName: string | number) => string
-  timesAreFor: (name: string | number, placeName: string | number) => string
+  in: (time: string, place: string) => string
+  timesAreFor: (place: string) => string
   for: (name: string | number) => string
   aGeneralReading: string
   addBirthDetails: string
   noArtIsChosen: string
-  theWholeDayOnly: (x: string | number, x2: string | number, x3: string | number, thaiList: string | number) => string
+  theWholeDayOnly: (arts: string[]) => string
   eachArtThroughDay: string
-  barsHelp: (en: string | number, th: string | number) => string
+  barsHelp: (purpose: string) => string
   hoursCaveat: string
   detailsHowEachArt: string
   theTwelveDoubleHours: string
@@ -34,14 +35,10 @@ export interface TodayPageWords {
   bangkok: string
   birthPlace: string
   wakingHoursOnly: string
-  artsToShow: string
-  show: string
-  showAll: string
-  clearAll: string
   luckyToday: string
   luckyForDay: string
-  workedOutToday: (x: string | number, x2: string | number) => string
-  workedOutForDay: (x: string | number, x2: string | number) => string
+  workedOutToday: (name?: string) => string
+  workedOutForDay: (name?: string) => string
   noOneChosenToday: string
   noOneChosenDay: string
   yourLifelongLuckyColours: string
@@ -52,7 +49,6 @@ export interface TodayPageWords {
   coloursNeedBirth: string
   noLuckyColours: (arts: string, one: boolean) => string
   good: string
-  fair: string
   poor: string
   now: string
   whyThisRatingLead: string
@@ -63,10 +59,7 @@ export interface TodayPageWords {
   rightNowTitle: string
   forTheWholeDay: string
   today: string
-  /** Answer first (ROADMAP J18): the button that opens the choices, the panel's title and its close button. */
-  adjust: string
   adjustTitle: string
-  done: string
   /** The line beside Adjust: what the day is read for, and how many arts are switched off. */
   readFor: (purpose: string) => string
   artsHidden: (n: number) => string

@@ -1,9 +1,7 @@
 import type { Purpose } from '../../calendar/purposes.ts'
 import { ARTS } from '../../arts/registry.ts'
-import type { Lang } from '../../i18n/lang.ts'
-import { thaiList } from '../../i18n/thai.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 
 /** Which part of the Zi Wei chart the purpose is read from. */
 export default function ZiweiNote({ purpose, lang }: { purpose: Purpose; lang: Lang }) {
@@ -12,7 +10,7 @@ export default function ZiweiNote({ purpose, lang }: { purpose: Purpose; lang: L
   if (!focus) return null
   return (
     <p className="small muted">
-      {w.forThisZiWei(focus.plain.join(' and '), thaiList(focus.plain))}{' '}
+      {w.forThisZiWei(focus.plain)}{' '}
       <span className="gd-term-inline">{focus.names.join(' ')}</span>
     </p>
   )

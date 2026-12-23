@@ -20,6 +20,12 @@ export const shiftMonth = (ym: YearMonth, by: number): YearMonth => {
 /** A date as one number that sorts by time: 20261205. */
 export const ymdNumber = (d: YMD): number => d.year * 10000 + d.month * 100 + d.day
 
+/** The date in "2026-12-05"; not numbers when the text is no date. */
+export const ymdOf = (iso: string): YMD => {
+  const [year, month, day] = iso.split('-').map(Number)
+  return { year, month, day }
+}
+
 /** "2026-12-05". The year is not padded. */
 export const isoOf = (d: YMD) => `${d.year}-${pad2(d.month)}-${pad2(d.day)}`
 

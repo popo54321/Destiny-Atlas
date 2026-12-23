@@ -1,4 +1,5 @@
 // The Thai words of the Lucky numbers page. The English is in words.ts.
+import { WEEKDAYS_TH } from '../../i18n/dates.ts'
 import type { NamesWords } from './words.types.ts'
 
 export const TH: NamesWords = {
@@ -37,5 +38,5 @@ export const TH: NamesWords = {
   elsewhereSame: 'ผลแบบไทยด้านบนยังเหมือนเดิม',
   weekTitle: 'สีประจำวันของที่อื่น',
   weekIntro: 'อีก 2 ที่ก็ให้แต่ละวันมีสีของตัวเอง แต่ไม่ใช่สีมงคลของคุณ สีมงคลคิดจากข้อมูลวันเกิด',
-  weekdays: ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์'],
+  weekdays: WEEKDAYS_TH,
 }

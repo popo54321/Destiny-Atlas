@@ -1,4 +1,5 @@
 import { Solar } from 'lunar-typescript'
+import { ymdOf } from '../../core/time/index.ts'
 import { activityWord, directionWord, OFFICER_TH } from '../../core/almanac/almanac.ts'
 import type { ArtDay } from '../../calendar/gooddays/types.ts'
 import type { Lang } from '../../i18n/lang.ts'
@@ -6,8 +7,8 @@ import { thaiList } from '../../i18n/thai.ts'
 
 /** The day's pillar (干支) for the almanac details. */
 const dayPillar = (iso: string) => {
-  const [y, m, d] = iso.split('-').map(Number)
-  return Solar.fromYmd(y, m, d).getLunar().getDayInGanZhi()
+  const { year, month, day } = ymdOf(iso)
+  return Solar.fromYmd(year, month, day).getLunar().getDayInGanZhi()
 }
 
 /** The full Chinese almanac for one day, under an art's verdict. */

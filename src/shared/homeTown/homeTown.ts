@@ -7,7 +7,7 @@ import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import { read, write } from '../../core/store/storage.ts'
 
-export interface HomeTown extends Place {
+interface HomeTown extends Place {
   country: string
   on: boolean
 }

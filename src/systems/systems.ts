@@ -10,7 +10,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'bazi',
     name: 'Bazi',
     native: '八字 · Four Pillars of Destiny',
-    ready: true,
     origin: 'China. Grew out of Tang dynasty fate calculation (Li Xuzhong, 8th century) and took its modern form under Xu Ziping in the Song dynasty (10th century), which is why it is also called Ziping astrology. Still the main fate system used across China, Hong Kong, Taiwan, Singapore and Malaysia.',
     how: 'Your birth year, month, day and two-hour period are each written as a pair of Chinese characters, eight in all. Every character belongs to one of five elements: wood, fire, earth, metal or water. The reading weighs how the others help or tire the element of your birth day, which stands for you.',
     goodAt: [
@@ -30,7 +29,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'thai',
     name: 'Thai astrology',
     native: 'โหราศาสตร์ไทย',
-    ready: true,
     origin: 'Thailand. Came from Indian Jyotish through Khmer and Mon courts and was adapted at the Ayutthaya and Rattanakosin courts, where court astrologers (โหรหลวง) set royal ceremonies. Still used across Thailand for names, weddings, ordinations and house moves.',
     how: 'The planets are placed among the stars at the moment you were born. The sign rising in the east then (ลัคนา) decides which planet looks after which part of your life. The weekday you were born on gives each planet a second job (ทักษา), which is where your lucky colours come from.',
     goodAt: [
@@ -50,7 +48,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'western',
     name: 'Western astrology',
     native: 'Your birth chart',
-    ready: true,
     origin: 'Babylon and Hellenistic Egypt. Babylonian sky omens were joined with Greek geometry in Alexandria around the 2nd century BC; Ptolemy wrote it down in the Tetrabiblos (2nd century AD). Passed through Persian and Arabic scholars to medieval Europe, and revived as psychological astrology in the 20th century.',
     how: 'The Sun, Moon and planets are placed in the twelve star signs, counted from the first day of spring. The sign rising in the east when you were born shows how you come across, and it sets which part of life each planet affects. The angles between planets show which sides of you help each other and which pull apart.',
     goodAt: [
@@ -71,7 +68,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'ninestar',
     name: 'Nine Star Ki',
     native: '九星気学 · Kyūsei Kigaku',
-    ready: true,
     origin: 'Japan, from Chinese roots. Based on the Lo Shu magic square and the nine stars of Chinese Flying Star feng shui; Sonoda Shinjirō shaped it into Kyūsei Kigaku in the 1920s. Widely used in Japan for moving house, travel directions and timing.',
     how: 'Your birth year and month each give one of nine stars, linked to the eight trigrams and the five elements. Every year, month and day the stars move round the nine squares, which shows lucky and unlucky directions and times.',
     goodAt: [
@@ -91,7 +87,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'saju',
     name: 'Korean Saju',
     native: '사주팔자 · 四柱八字',
-    ready: true,
     origin: 'Korea, from Chinese Bazi. In the Joseon dynasty it was taught to court fortune-tellers and tested in a state exam (음양과). Today it is the most consulted fortune system in Korea, from saju parlours (철학관) to phone apps, and is checked before weddings, house moves and the new year.',
     how: 'It uses the same eight characters as Bazi, taken from your birth year, month, day and hour, but reads them the Korean way. Each character plays a part in your life, such as money, work or support. The reading then looks for the one element that helps you most (용신), by checking how strong your own element is and how hot or cold your chart is.',
     goodAt: [
@@ -111,7 +106,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'numerology',
     name: 'Numerology',
     native: 'Pythagorean · Chaldean · เลขศาสตร์',
-    ready: true,
     origin: 'Greece and Babylon. The idea that numbers carry meaning goes back to Pythagoras (6th century BC); the letter values used today were set out in the early 20th century by L. Dow Balliett and refined by Hans Decoz. The older Chaldean system was made famous by the palmist Cheiro in the 1920s. Thailand has its own popular number lore, เลขศาสตร์, used for names, phone numbers and car plates.',
     how: 'Your birth date and the letters of your full birth name are turned into numbers and added until one digit is left (11, 22 and 33 are kept as master numbers). Each number from 1 to 9 has a character, and yearly, monthly and daily cycles show the timing.',
     goodAt: [
@@ -131,7 +125,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'flyingstars',
     name: 'Feng shui Flying Stars',
     native: '玄空飛星 · Xuan Kong',
-    ready: true,
     origin: 'China. Grew from the Lo Shu square and the Yellow River map; Jiang Dahong wrote down Xuan Kong in the 17th century, and Shen Zhurong\'s school (沈氏玄空, about 1900) gave the method most teachers use today. The Eight Mansions school (八宅) that gives your Gua number is older and simpler, and the two are often used together.',
     how: 'The way a home faces and the twenty-year period it was built or moved into decide how each part of the home does: some parts are good for people and health, some for money. Each year and month shifts the picture a little. Your birth year and sex also give you a Gua number, with four good and four bad directions of your own.',
     goodAt: [
@@ -151,7 +144,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'ziwei',
     name: 'Zi Wei Dou Shu',
     native: '紫微斗數 · Purple Star',
-    ready: true,
     origin: 'China. Traditionally credited to the Taoist Chen Tuan (陳摶) in the 10th century and written down in the Ming dynasty book 紫微斗數全書. It spread through Taiwan and Hong Kong in the 20th century and is now, with Bazi, the most used Chinese birth chart.',
     how: 'Your birth date in the Chinese moon calendar and your two-hour period place over 100 stars, led by the Purple Star (紫微), in twelve boxes. Each box is one area of life, such as work, money or marriage. Four of the stars bring gain, power, fame or an obstacle, and the focus moves round the boxes every ten years and every year.',
     goodAt: [
@@ -171,7 +163,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'vedic',
     name: 'Indian astrology',
     native: 'ज्योतिष · Jyotish',
-    ready: true,
     origin: 'India. In English it is often called Vedic astrology. It is rooted in the Vedanga Jyotisha (about 1000 BC) and shaped by Parashara’s Brihat Parashara Hora Shastra and Varahamihira’s Brihat Jataka (6th century AD). Still consulted across India and Nepal for marriages, naming, house moves and festivals.',
     how: 'The planets are placed among the stars at the moment you were born. The sign rising in the east then (lagna) sets out twelve parts of life. The group of stars the Moon was in (nakshatra, one of 27) decides the order and dates of your life chapters, each ruled by a planet.',
     goodAt: [
@@ -191,7 +182,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'sukuyo',
     name: 'Sukuyō moon stations',
     native: '宿曜占星術 · Sukuyō Senseijutsu',
-    ready: true,
     origin: 'Japan, from India by way of China. The text it rests on (宿曜経) was put into Chinese in 759 by the monk Amoghavajra, and Kūkai is said to have brought it to Japan in 806. Buddhist monks practised it, and it had a strong place at the Japanese court from the 10th to the 14th century.',
     how: 'Every date has one of 27 moon stations, counted from the old Japanese calendar and not from the sky. Your birthday gives your own station. Counting from it to another person’s station, or to the station of a day, says what the two are to each other.',
     goodAt: [
@@ -210,7 +200,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'mahabote',
     name: 'Burmese Mahabote',
     native: 'မဟာဘုတ် · Mahabote',
-    ready: true,
     origin: 'Myanmar (Burma). A Buddhist Burmese tradition, credited to Jivaka, the Buddha’s physician. Nobody has shown how old its chart of seven houses is. The weekday planets and the rhymes about pairs of birth days that go with it were in print by 1882.',
     how: 'The Burmese year you were born in is divided by 7. What is left over says how the seven weekdays are placed in seven houses, and the house with your weekday in it is yours. The same sum with this year’s number gives your house for the year. Beside it, the Burmese calendar marks good days and slow days in each month.',
     goodAt: [
@@ -230,7 +219,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'tibetan',
     name: 'Tibetan elements',
     native: 'འབྱུང་རྩིས · Jungtsi',
-    ready: true,
     origin: 'Tibet, and also used in Bhutan and Mongolia. The five elements and twelve animals came from China, by Tibetan tradition in the 7th century, and the star calendar from India. The basic handbook, the White Beryl, is dated to 1687.',
     how: 'Your birth year gives an element to five parts of life: vitality, body and rest, work and goals, luck, and peace of mind. Each Tibetan year has five elements too, and comparing them shows where the year backs you and where to go gently. Days are read from a pair of elements in the Tibetan calendar and from your birth animal.',
     goodAt: [
@@ -250,7 +238,6 @@ export const SYSTEMS: SystemInfo[] = [
     id: 'javabali',
     name: 'Java and Bali day count',
     native: 'weton · dewasa',
-    ready: true,
     origin: 'Java and Bali, two islands in Indonesia. Both use a five-day market week beside the seven-day one, and calendars there still print it. The lists of what each birth day means come from popular handbooks, and we couldn’t find the older text behind them.',
     how: 'The weekday and the market day of your birth make one of 35 pairs, and each island has a list of what people born on that pair are like. In Java a new day starts at sunset and in Bali at sunrise, so many people have a different day on each island. The values of the two days add up to a number that is used in sums, for a couple or for opening a business.',
     goodAt: [
@@ -270,7 +257,7 @@ export const SYSTEMS: SystemInfo[] = [
 
 export const systemInfo = (id: ArtId) => SYSTEMS.find((s) => s.id === id)!
 
-/** An art's details in the reader's language: the Thai text over the English, with the same id and ready flag. */
+/** An art's details in the reader's language: the Thai text over the English, with the same id. */
 export const systemText = (id: ArtId, lang: Lang = getLang()): SystemInfo => {
   const s = systemInfo(id)
   return lang === 'th' ? { ...s, ...SYSTEMS_TH[id] } : s

@@ -3,6 +3,7 @@
 // marked or left out for either.
 import { useState } from 'react'
 import { Solar } from 'lunar-typescript'
+import { ymdOf } from '../core/time/index.ts'
 import { BRIDE_MONTHS, brideMonths } from '../arts/bazi/brideMonths.ts'
 import { BAZI_WORDS } from '../arts/bazi/words.ts'
 import { BRANCHES, SIX_CLASH, pairKey, type Branch } from '../core/ganzhi/index.ts'
@@ -16,8 +17,8 @@ export interface Bride {
 }
 
 const branchOf = (iso: string) => {
-  const [y, m, d] = iso.split('-').map(Number)
-  return Solar.fromYmd(y, m, d).getLunar().getDayZhi()
+  const { year, month, day } = ymdOf(iso)
+  return Solar.fromYmd(year, month, day).getLunar().getDayZhi()
 }
 
 export default function ChineseWedding({ brides, from, days, lang }: { /** The women the days are read for. */ brides: Bride[]; /** The first day searched. */ from: string; /** The good days found. */ days: string[]; lang: Lang }) {

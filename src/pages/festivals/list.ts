@@ -5,7 +5,7 @@ import { datesOf, type FestivalDate } from '../../sections/festivals/dates.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { AboutThen, Festival, Kind } from '../../sections/festivals/types.ts'
 import { daysBetween, kindOf, lastDay, mainDay } from '../../sections/festivals/upcoming.ts'
-import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
+import { addDays, isoOf, weekdayOf, type YMD } from '../../core/time/date.ts'
 import { shownWith, type OriginId } from '../../systems/regions.ts'
 
 export { daysBetween, lastDay }
@@ -66,7 +66,7 @@ function inOrder(list: readonly Festival[], { culture, kind }: Pick, dates: (f: 
 }
 
 /** A festival that is on or coming, with how many days until the day that counts (0 while it is on). */
-export interface NextFestival {
+interface NextFestival {
   f: Festival
   date: FestivalDate
   days: number
@@ -89,18 +89,16 @@ export function nextFestivals(list: readonly Festival[], today: YMD, culture: Cu
 }
 
 /** Words for a date label. */
-export interface DateWords {
+interface DateWords {
   weekdays: readonly string[]
   months: readonly string[]
   /** A year as the reader writes it: 2027, or 2570 in Thai. */
   yearName: (year: number) => string
 }
 
-const weekday = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
-
 /** "Sat 14 February" or "14–16 April", with the year when asked. Thai keeps the same order. */
 export function dateLabel(d: FestivalDate, w: DateWords, withYear = false): string {
-  const one = (x: YMD) => `${w.weekdays[weekday(x)]} ${x.day} ${w.months[x.month - 1]}`
+  const one = (x: YMD) => `${w.weekdays[weekdayOf(x)]} ${x.day} ${w.months[x.month - 1]}`
   const y = (x: YMD) => (withYear ? ` ${w.yearName(x.year)}` : '')
   const end = d.end
   if (!end || isoOf(end) === isoOf(d.start)) return `${one(d.start)}${y(d.start)}`

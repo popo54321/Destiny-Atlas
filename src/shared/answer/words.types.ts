@@ -14,4 +14,10 @@ export interface AnswerWords {
   showingAll: (total: number) => string
   /** The button in the panel that clears every filter. */
   clearFilters: string
+  /** The row of arts to show or hide, as a screen reader names it. */
+  artsToShow: string
+  /** Before the arts. */
+  show: string
+  showAllArts: string
+  clearAllArts: string
 }

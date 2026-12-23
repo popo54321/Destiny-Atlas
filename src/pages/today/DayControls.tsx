@@ -1,11 +1,11 @@
-import { useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import type { Purpose } from '../../calendar/purposes.ts'
 import { ART_ORDER, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { pick, tr } from '../../i18n/lang.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
-import { Sheet } from '../../shared/sheet/Sheet.tsx'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { ArtFilter } from '../../shared/answer/ArtFilter.tsx'
 import { PurposeOptions } from '../gooddays/PurposeOptions.tsx'
 import { artName, placeName, type Saved } from './dayParts.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
@@ -26,70 +26,49 @@ interface Props {
  * whole day, every art) give an answer at once.
  */
 export default function DayControls(props: Props) {
+  const w = pick(W)
   const { purpose, saved, allArts } = props
-  const [open, setOpen] = useState(false)
   const hidden = allArts.filter((a) => saved.hidden.includes(a.art)).length
   return (
-    <div className="today-adjust-row">
-      <span className="small">
-        {pick(W).readFor(tr({ en: purpose.en, th: purpose.th }))}
-        {hidden > 0 && <span className="muted"> · {pick(W).artsHidden(hidden)}</span>}
-      </span>
-      <button type="button" className="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(true)}>
-        {pick(W).adjust}
-      </button>
-      <Sheet open={open} onClose={() => setOpen(false)} title={pick(W).adjustTitle} done={pick(W).done} className="today-sheet">
-        <DayChoices {...props} />
-      </Sheet>
-    </div>
+    <AdjustRow
+      title={w.adjustTitle}
+      summary={
+        <>
+          {w.readFor(tr({ en: purpose.en, th: purpose.th }))}
+          {hidden > 0 && <span className="muted"> · {w.artsHidden(hidden)}</span>}
+        </>
+      }
+    >
+      <DayChoices {...props} />
+    </AdjustRow>
   )
 }
 
 /** What the day is read for, whose hours, waking hours only, and which arts to show. */
 function DayChoices({ purpose, saved, set, who, allArts, toggle }: Props) {
+  const w = pick(W)
   return (
-    <>
-      <div className="today-choices">
-        <label>
-          {pick(W).whatFor}
-          <select value={purpose.id} onChange={(e) => set({ purpose: e.target.value })}>
-            <PurposeOptions />
-          </select>
-        </label>
-        <PlaceChoice
-          label={pick(W).timesFor}
-          value={saved.place}
-          onChange={(v) => set({ place: v as Saved['place'] })}
-          options={[
-            { value: 'bangkok', text: pick(W).bangkok },
-            { value: 'birth', text: `${pick(W).birthPlace}${who?.birthPlace ? ` (${placeName(who.birthPlace)})` : ''}`, disabled: !who?.birthPlace },
-          ]}
-        />
-        <label className="today-check">
-          <input type="checkbox" checked={saved.waking} onChange={(e) => set({ waking: e.target.checked })} />
-          <span>{pick(W).wakingHoursOnly}</span>
-        </label>
-      </div>
-
-      {allArts.length > 1 && (
-        <div className="today-filter" role="group" aria-label={pick(W).artsToShow}>
-          <span className="small muted">{pick(W).show}</span>
-          {allArts.map((a) => (
-            <button key={a.art} type="button" className={`person-chip${saved.hidden.includes(a.art) ? '' : ' active'}`} aria-pressed={!saved.hidden.includes(a.art)} onClick={() => toggle(a.art)}>
-              {artName(a.art)}
-            </button>
-          ))}
-          {saved.hidden.length > 0 ? (
-            <button type="button" className="link-btn small" onClick={() => set({ hidden: [] })}>
-              {pick(W).showAll}
-            </button>
-          ) : (
-            <button type="button" className="link-btn small" onClick={() => set({ hidden: [...ART_ORDER] })}>
-              {pick(W).clearAll}
-            </button>
-          )}
-        </div>
-      )}
-    </>
+    <div className="adjust-together">
+      <label>
+        {w.whatFor}
+        <select value={purpose.id} onChange={(e) => set({ purpose: e.target.value })}>
+          <PurposeOptions />
+        </select>
+      </label>
+      <PlaceChoice
+        label={w.timesFor}
+        value={saved.place}
+        onChange={(v) => set({ place: v as Saved['place'] })}
+        options={[
+          { value: 'bangkok', text: w.bangkok },
+          { value: 'birth', text: `${w.birthPlace}${who?.birthPlace ? ` (${placeName(who.birthPlace)})` : ''}`, disabled: !who?.birthPlace },
+        ]}
+      />
+      <label className="check">
+        <input type="checkbox" checked={saved.waking} onChange={(e) => set({ waking: e.target.checked })} />
+        <span>{w.wakingHoursOnly}</span>
+      </label>
+      {allArts.length > 1 && <ArtFilter arts={allArts.map(({ art }) => ({ id: art, label: artName(art) }))} hidden={saved.hidden} onToggle={toggle} onAll={(shown) => set({ hidden: shown ? [] : [...ART_ORDER] })} />}
+    </div>
   )
 }

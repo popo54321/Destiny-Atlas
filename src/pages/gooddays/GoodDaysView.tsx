@@ -4,17 +4,17 @@
 // The parts are in this folder: ArtPicker, SearchControls, SearchNotes, DayCard
 // (with ArtBlock and AlmanacDetails), CalendarFileCard and SchoolsNote.
 import { useCallback, useEffect, useMemo, useState } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { isWide, useLens } from '../../shared/lens/lens.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
 import { noneHas } from '../../arts/registry.ts'
 import { LENS_WORDS } from '../../shared/lens/words.ts'
 import { shortDate } from '../../i18n/dates.ts'
-import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import './gooddays.css'
 import '../../people/people.css'
 import { PURPOSES, purposeById } from '../../calendar/purposes.ts'
-import { BANGKOK, addDays } from '../../core/time/index.ts'
+import { addDays, BANGKOK, todayIso, ymdOf } from '../../core/time/index.ts'
 import type { Place } from '../../chart/engine/places.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
@@ -25,10 +25,7 @@ import { REGION_PURPOSES } from '../../arts/thaiRules.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
-import { familyInfo } from '../../systems/groups.ts'
-import { useLang } from '../../i18n/lang.ts'
-import { GROUP_THEME } from '../../systems/themes.ts'
+import { pick, useLang } from '../../i18n/lang.ts'
 import { personFor, usePersonChart } from '../../people/usePerson.ts'
 import { personLabel } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
@@ -45,7 +42,7 @@ import { dayEvents, fileName, pairEvents, type EventShape } from './calendarFile
 import { downloadIcs, toIcs } from '../../calendar/ics.ts'
 import { KEYS, write } from '../../core/store/index.ts'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from './handoff.ts'
-import { MAX_ALL, MAX_ONE, artInGroup, chosenArts, groupOfChoice, loadArt, pageChoice, today, type Choice, type SortBy, type When } from '../../calendar/gooddays/choices.ts'
+import { MAX_ALL, MAX_ONE, artInGroup, chosenArts, groupOfChoice, loadArt, pageChoice, type Choice, type SortBy, type When } from '../../calendar/gooddays/choices.ts'
 import ArtPicker from './ArtPicker.tsx'
 import ArtMethods from './ArtMethods.tsx'
 import SearchControls from './SearchControls.tsx'
@@ -62,7 +59,6 @@ import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
-import { pick as pickWords } from '../../i18n/lang.ts'
 
 export default function GoodDaysView() {
   const [lang] = useLang()
@@ -70,7 +66,7 @@ export default function GoodDaysView() {
   if (!noneHas(arts, 'goodDays')) return <GoodDays />
   return (
     <div className="calendar good-days">
-      <h2>{pickWords(W, lang).goodDayFinder}</h2>
+      <h2>{pick(W, lang).goodDayFinder}</h2>
       <NoSlot arts={arts} slot="goodDays" lang={lang} />
     </div>
   )
@@ -80,7 +76,7 @@ function GoodDays() {
   const chart = usePersonChart()
   const who = chart.view
   const [lang] = useLang()
-  const w = pickWords(W, lang)
+  const w = pick(W, lang)
   // A festival's "find a good day" link sets the first search (handoff.ts).
   const [ask] = useState(peekGoodDaysAsk)
   const [savedArt, setArtState] = useState<Choice>(() => ask?.art ?? loadArt())
@@ -92,7 +88,6 @@ function GoodDays() {
   const lensId = lens.lens
   const art = pageChoice(savedArt, lens.lens, lens.combined)
   const chosenGroup = groupOfChoice(art)
-  usePageArt(art === 'all' || (art.includes(':') && !chosenGroup) ? null : chosenGroup ? GROUP_THEME[familyInfo(chosenGroup).groups[0]] : (art as ArtId))
   /** The choice's name in a calendar file's event ids. It never changes, so a file saved again replaces its events. */
   const fileKey = chosenGroup ? `group-${chosenGroup}` : art.replace(':', '-')
   const setArt = (a: Choice) => {
@@ -101,7 +96,7 @@ function GoodDays() {
   }
   useEffect(clearGoodDaysAsk, [])
   const [purposeId, setPurposeId] = useState(ask && purposeById(ask.purpose) ? ask.purpose : 'contract')
-  const [from, setFrom] = useState(ask?.from ?? today())
+  const [from, setFrom] = useState(ask?.from ?? todayIso())
   // Kept as typed text, so the box can be emptied and retyped (a number state turned an empty box into 0).
   const [daysText, setDaysText] = useState(ask ? String(ask.days) : '30')
   const days = Number(daysText) || 0
@@ -131,19 +126,19 @@ function GoodDays() {
   const personB = person && whoB ? whoB.views : null
   const two = useMemo(() => (person && personB ? { a: person, b: personB } : null), [person, personB])
   const names = { a: personLabel(chart.person, people.people.indexOf(chart.person), lang), b: second ? personLabel(second, people.people.indexOf(second), lang) : '' }
-  const p2 = pickWords(PAIR_WORDS, lang)
+  const p2 = pick(PAIR_WORDS, lang)
   // The region changes the Thai day rules (ROADMAP J66), so the search is read again when it does.
   const [region] = useThaiRegion()
   const [hideSplit, setHideSplit] = useState(false)
 
   /** The search read for a person: all its days, or `n` of them starting `skip` days in. */
   const read = useCallback((forWhom: GdPerson | null, skip = 0, n = span) => {
-    const [y, m, d] = from.split('-').map(Number)
-    if (!y || !m || !d) return []
+    const start = ymdOf(from)
+    if (!start.year || !start.month || !start.day) return []
     void region // thaiDay reads the setting itself
     return findDays(chosenArts(art, wide, lensId), {
       purpose,
-      from: addDays({ year: y, month: m, day: d }, skip),
+      from: addDays(start, skip),
       days: n,
       person: forWhom,
       place,
@@ -176,7 +171,7 @@ function GoodDays() {
   const noZiwei = !!person && !person.ziwei
   const [picked, setPicked] = useState<Set<string>>(() => new Set())
   const [shape, setShape] = useState<EventShape>('best')
-  const pick = (iso: string) =>
+  const tick = (iso: string) =>
     setPicked((old) => {
       const next = new Set(old)
       if (next.has(iso)) next.delete(iso)
@@ -201,10 +196,7 @@ function GoodDays() {
     if (!list.length) return
     // The file is in the app's language. Thai uses the screen's own plain words, with each art's term in
     // brackets. English keeps the ordinary wording, so every day is worked out again for it.
-    const forFile = lang === 'th' ? list : list.map((r) => {
-      const [y, m, d] = r.iso.split('-').map(Number)
-      return findDays(chosenArts(art, wide, lensId), { purpose, from: { year: y, month: m, day: d }, days: 1, person, place, daytimeOnly: daytime })[0] ?? r
-    })
+    const forFile = lang === 'th' ? list : list.map((r) => findDays(chosenArts(art, wide, lensId), { purpose, from: ymdOf(r.iso), days: 1, person, place, daytimeOnly: daytime })[0] ?? r)
     const events = dayEvents(byDate(forFile), { purpose, place, lang, name: person && who ? personLabel(who.person, who.index, lang) : undefined, waking: daytime, shape, key: fileKey })
     downloadIcs(`good-days-${purpose.id}-${list.length === 1 ? list[0].iso : `${byDate(list)[0].iso}-on`}.ics`, toIcs(events, fileName(purpose, lang)))
   }
@@ -214,16 +206,7 @@ function GoodDays() {
   ) : (
     inLens.length > 1 && (
       <div className="gd-arts" role="group" aria-label={w.artsLabel}>
-        {lens.combined && (
-          <button className={`person-chip${art === 'all' ? ' active' : ''}`} aria-pressed={art === 'all'} onClick={() => setArt('all')}>
-            {pickWords(LENS_WORDS, lang).allTogether}
-          </button>
-        )}
-        {inLens.map((a) => (
-          <button key={a} className={`person-chip${art === a ? ' active' : ''}`} aria-pressed={art === a} onClick={() => setArt(a)}>
-            {artInGroup(a, lang)}
-          </button>
-        ))}
+        <Chips<Choice> options={[...(lens.combined ? [{ id: 'all' as const, label: pick(LENS_WORDS, lang).allTogether }] : []), ...inLens.map((id) => ({ id, label: artInGroup(id, lang) }))]} value={art} onChange={setArt} />
       </div>
     )
   )
@@ -284,7 +267,7 @@ function GoodDays() {
         {all && (
           <>
             <label className="small gd-hide-split check">
-              <input type="checkbox" checked={hideSplit} onChange={(e) => setHideSplit(e.target.checked)} /> {pickWords(AGREE_WORDS, lang).hideSplit}
+              <input type="checkbox" checked={hideSplit} onChange={(e) => setHideSplit(e.target.checked)} /> {pick(AGREE_WORDS, lang).hideSplit}
             </label>
             <TraditionPicker lang={lang} compact />
           </>
@@ -345,10 +328,10 @@ function GoodDays() {
         <div className="good-list">
           {two
             ? shownPairs.map((d) => (
-                <PairDayCard key={`${art}-${d.iso}-${second?.id}`} d={d} names={names} hours={hours(d)} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} people={askPeople} />
+                <PairDayCard key={`${art}-${d.iso}-${second?.id}`} d={d} names={names} hours={hours(d)} waking={daytime} picked={picked.has(d.iso)} onPick={() => tick(d.iso)} lang={lang} people={askPeople} />
               ))
             : shown.map((d) => (
-            <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} people={askPeople} />
+            <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => tick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} people={askPeople} />
           ))}
         </div>
         <SchoolsNote lang={lang} />

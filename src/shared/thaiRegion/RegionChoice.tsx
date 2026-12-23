@@ -1,20 +1,17 @@
 // The buttons for the regional Thai customs, and what they mean: in Settings and in a fold on Good days
 // (ROADMAP J66). Only regions the app has rules for are offered.
+import { Chips } from '../answer/Chips.tsx'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { Fold } from '../answer/Fold.tsx'
 import { REGIONS, useThaiRegion } from './thaiRegion.ts'
 import { REGION_WORDS } from './words.ts'
 
-export function RegionButtons({ lang }: { lang: Lang }) {
+function RegionButtons({ lang }: { lang: Lang }) {
   const [region, set] = useThaiRegion()
   const w = pick(REGION_WORDS, lang)
   return (
     <div className="settings-langs region-choice" role="group" aria-label={w.title} data-no-ask>
-      {[null, ...REGIONS].map((r) => (
-        <button key={r ?? 'off'} type="button" className={`person-chip${region === r ? ' active' : ''}`} aria-pressed={region === r} onClick={() => set(r)}>
-          {r ? w.regions[r] : w.off}
-        </button>
-      ))}
+      <Chips options={[null, ...REGIONS].map((id) => ({ id, label: id ? w.regions[id] : w.off }))} value={region} onChange={set} />
     </div>
   )
 }

@@ -5,7 +5,7 @@
 // no place.
 import type { AppWords } from './words.types.ts'
 
-export type PlaceId = 'today' | 'me' | 'calendar' | 'together' | 'more'
+type PlaceId = 'today' | 'me' | 'calendar' | 'together' | 'more'
 
 export interface Place {
   id: PlaceId

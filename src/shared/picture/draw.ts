@@ -4,8 +4,8 @@ import type { Tone } from '../../core/tone/index.ts'
 import type { ShareCard } from './card.ts'
 import { wrapText } from './wrap.ts'
 
-export const CARD_W = 1080
-export const CARD_H = 1350
+const CARD_W = 1080
+const CARD_H = 1350
 const PAD = 90
 const INNER = CARD_W - PAD * 2
 const HEAD = `Mitr, 'Noto Sans Thai', system-ui, sans-serif`
@@ -16,7 +16,7 @@ const MUTED = '#665a4d'
 /** The bars of a chart: the app's lucky gold, over 3 to 1 on the card. */
 const CHART = '#9a6f24'
 /** Dark text on a light ground, 4.5 to 1 or more, as on the pages. */
-export const TONE_INK: Record<Tone, { bg: string; fg: string }> = {
+const TONE_INK: Record<Tone, { bg: string; fg: string }> = {
   good: { bg: '#e3f3e4', fg: '#1f5c38' },
   mixed: { bg: '#fff1c7', fg: '#5f4300' },
   neutral: { bg: '#ece6df', fg: '#4a3f33' },

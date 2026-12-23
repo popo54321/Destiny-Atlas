@@ -4,6 +4,7 @@
 // life periods and the small arts (เลข ๗ ตัว, the Maya day), each folded up. With several cultures
 // a row of links jumps to each; "Using your elements" sits under the Chinese card (ROADMAP J47).
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
@@ -12,10 +13,8 @@ import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
 import GroupPage from './GroupPage.tsx'
 import { groupHeadId } from '../../reading/headIds.ts'
-import { CULTURE_EXTRA, isWide, lensArts, lensCultures, lensFamily, useLens, wholeCultures, wholeFamily } from '../../shared/lens/lens.ts'
+import { CULTURE_EXTRA, isWide, lensArts, lensCultures, useLens, wholeCultures, wholeFamily } from '../../shared/lens/lens.ts'
 import { FAMILIES, familyArts, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
-import { GROUP_THEME } from '../../systems/themes.ts'
-import { usePageArt } from '../../systems/pageTheme.ts'
 import { tr, pick, useLang } from '../../i18n/lang.ts'
 import { ElementGuideCard } from '../../planner/ElementGuide.tsx'
 import { luckyArts, personLuck } from '../../lucky/forPerson.ts'
@@ -68,7 +67,6 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   // culture or art.
   const lens = useLens()
   const wide = isWide(lens.lens)
-  const lensFam = lensFamily(lens.lens)
   const whole = wholeFamily(lens.lens)
   // The families with an art in the choice: with the first nine chosen, a later art's family stays out.
   const families = FAMILIES.filter((f) => familyArts(f).some(lens.has))
@@ -77,8 +75,6 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
     wide && choice.group && family && choice.group !== family.groups[0] && !choice.focus ? choice.group : 'all',
   )
   const shownCulture = family && culture !== 'all' && family.groups.includes(culture) ? culture : 'all'
-  const themeFamily = family ?? (lensFam ? familyInfo(lensFam) : null)
-  usePageArt(themeFamily ? GROUP_THEME[shownCulture === 'all' ? themeFamily.groups[0] : shownCulture] : null)
 
   const pickFamily = (id: FamilyId | 'all') => {
     setCulture('all')
@@ -180,11 +176,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
       {result.chart && (
         <div className="read-how" role="group" aria-label={how.how}>
-          {[false, true].map((v) => (
-            <button key={String(v)} type="button" className={`person-chip${v === bySubject ? ' active' : ''}`} aria-pressed={v === bySubject} onClick={() => setBySubject(v)}>
-              {v ? how.bySubject : how.byArt}
-            </button>
-          ))}
+          <Chips options={[{ id: false, label: how.byArt }, { id: true, label: how.bySubject }]} value={bySubject} onChange={setBySubject} />
         </div>
       )}
       {result.chart && bySubject && (
@@ -215,7 +207,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
       {result.chart && !bySubject && wide && family === null && (
         <>
           {families.map((f) => (
-            <FamilyPage key={f.id} family={f} group={f.groups[0]} only="all" arts={lens.arts} chart={result.chart!} name={name} personId={person.id} elements={elements} />
+            <FamilyPage key={f.id} family={f} only="all" arts={lens.arts} chart={result.chart!} name={name} personId={person.id} elements={elements} />
           ))}
           <Fold title={w.howEachArtWorks} note={w.howEachArtWorksNote} className="read-systems">
             <SystemsPage
@@ -233,7 +225,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         </>
       )}
       {result.chart && !bySubject && wide && family && choice.group && (
-        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} arts={lens.arts} chart={result.chart} name={name} personId={person.id} focus={focus} onFocused={onFocused} elements={elements} />
+        <FamilyPage key={family.id} family={family} only={shownCulture} arts={lens.arts} chart={result.chart} name={name} personId={person.id} focus={focus} onFocused={onFocused} elements={elements} />
       )}
       {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} focus={focus} onFocused={onFocused} elements={elements} />}
 
@@ -299,7 +291,7 @@ function LensReadings({ lens, arts, culture, ...rest }: ReadingProps & { lens: L
   const fam = wholeFamily(lens)
   if (fam) {
     const f = familyInfo(fam)
-    return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} {...rest} />
+    return <FamilyPage key={f.id} family={f} only={culture} {...rest} />
   }
   // One culture, or each culture of a mix such as Thai and Western.
   return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} {...rest} />)

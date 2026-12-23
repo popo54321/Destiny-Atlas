@@ -26,7 +26,7 @@ export function Meaning({ m }: { m: ThaiMeaning | undefined }) {
   )
 }
 
-export function NumPart({ title, children }: { title: string; children: ReactNode }) {
+function NumPart({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="card num-part">
       <h3>{title}</h3>
@@ -36,7 +36,7 @@ export function NumPart({ title, children }: { title: string; children: ReactNod
 }
 
 /** The answer on top: the grade, then what to change (one weak part, one thing to do). */
-export function VerdictCard({ v, text, children }: { v: Verdict; text: string; children: ReactNode }) {
+function VerdictCard({ v, text, children }: { v: Verdict; text: string; children: ReactNode }) {
   const w = useWords(NUMBER_WORDS)
   return (
     <section className={`names-result card ${v}`} aria-live="polite">

@@ -3,20 +3,21 @@
 // src/sections/charms/charmList.ts. The tradition starts on the choice of what to see.
 import type { ReactNode } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { useWords } from '../../core/text/t.ts'
+import { useBoth, useWords } from '../../core/text/t.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { sortWorld, useWorld } from '../../shared/lens/useWorld.ts'
 import { CHARMS_WORLD } from '../../sections/world.ts'
 import type { Folds } from '../shelf/useFolds.ts'
-import { WorldFold } from '../shelf/WorldFold.tsx'
+import { ShelfResults } from '../shelf/ShelfResults.tsx'
+import { keepTyped } from '../shelf/keepTyped.ts'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import type { CultureFilter } from '../../shared/lens/lens.ts'
 import { CHARMS } from '../../sections/charms/charmList.ts'
 import { CHARM_USES, type Charm, type CharmUse } from '../../sections/charms/charmTypes.ts'
 import { BUY_SAFELY, BUY_SOURCES } from '../../sections/charms/buySafely.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Lines, OriginPicker, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfList, Sources } from '../shelf/Shelf.tsx'
-import { Results, SearchBox } from './SearchBox.tsx'
+import { Lines, OriginPicker, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, Sources } from '../shelf/Shelf.tsx'
+import { SearchBox } from './SearchBox.tsx'
 import { searchBoth } from './search.ts'
 import { openGoodDay } from '../house/links.ts'
 import { FINDER_START, filterCharms, type FinderFilters } from './finder.ts'
@@ -26,7 +27,7 @@ import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
 export function CharmDetail({ c, onBack, onGuide, go }: { c: Charm; onBack: () => void; onGuide: () => void; go?: (tab: string) => void }) {
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   const parts: [string, readonly Both[] | undefined][] = [
     [w.placeOf[c.kept], c.place],
     [w.firstUse, c.firstUse],
@@ -113,7 +114,7 @@ const COMMON = ['buddha-amulet', 'pixiu', 'yue-lao-thread', 'maneki-neko', 'omam
 export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen, onGuide, folds, origins, query, onQuery, other }: FinderProps) {
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
-  const t = (b: Both) => pick(b, lang)
+  const t = useBoth()
   const names = ORIGIN_NAMES[lang]
   const clear = () => {
     onFilters(FINDER_START)
@@ -126,9 +127,7 @@ export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen
   const { charms: world } = useWorld(CHARMS_WORLD)
   const found = searchBoth(CHARMS, world, query, peopleOf)
   const { shown: matching, rest } = sortWorld(found.own, found.world, tradition, (l, of) => filterCharms(l, filters, of), peopleOf)
-  // A filter left on must not hide the one charm someone typed the name of.
-  const outside = !matching.length && found.own.length > 0 && !!query.trim()
-  const list = outside ? found.own : matching
+  const { shown: list, outside } = keepTyped(found.own, matching, query)
   const card = (c: Charm) => (
     <ShelfCard key={c.id} title={t(c.names)} sub={[c.origins.map((x) => names[x]).join(', '), w.kept[c.kept]].join(' · ')} text={t(c.what)} tags={c.uses.map((x) => w.use[x])} onOpen={() => onOpen(c.id)} />
   )
@@ -146,16 +145,11 @@ export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen
         </div>
       </ShelfAdjust>
       <LensNote options={origins} filter={tradition} names={names} onAll={() => onTradition(null)} lang={lang} />
-      <Results query={query} meant={found.meant} outside={outside} found={list.length} more={rest.length} offers={COMMON.flatMap((id) => CHARMS.filter((c) => c.id === id)).map((c) => ({ id: c.id, label: t(c.names) }))} onOpen={onOpen} onReset={reset} other={other}>
-        {(list.length > 0 || !rest.length || !query.trim()) && (
-          <ShelfList pose="bracelet" total={CHARMS.length} shown={list.length} onReset={reset}>
-            {list.map(card)}
-          </ShelfList>
-        )}
-        <WorldFold entries={rest} peopleOf={peopleOf} folds={folds} startOpen={!!query.trim() && !list.length}>
-          {(l) => <div className="shelf-cards">{l.map(card)}</div>}
-        </WorldFold>
-      </Results>
+      <ShelfResults
+        query={query} meant={found.meant} outside={outside} shown={list} rest={rest} peopleOf={peopleOf} folds={folds} cards={(l, frame) => frame(l.map(card))}
+        offers={COMMON.flatMap((id) => CHARMS.filter((c) => c.id === id)).map((c) => ({ id: c.id, label: t(c.names) }))} tip={w.searchTip} onOpen={onOpen}
+        onReset={reset} other={other}
+      />
     </>
   )
 }

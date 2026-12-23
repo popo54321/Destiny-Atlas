@@ -51,11 +51,10 @@ export interface GooddaysPageWords {
   allCulturesTogether: string
   all: (length: string | number) => string
   artsIntro: string
-  theArtsReadTogether: (nameEn: string | undefined, name: string) => string
+  theArtsReadTogether: (name: string) => string
   good: string
   fair: string
   poor: string
-  now: string
   whyThisRating: string
   /** The folded hours on a card, and how many of them are good. */
   everyHour: string
@@ -65,7 +64,7 @@ export interface GooddaysPageWords {
   bestTime: string
   hideTheAlmanacDetails: string
   detailsTheFullChinese: string
-  forThisZiWei: (x: string | number, thaiList: string | number) => string
+  forThisZiWei: (parts: string[]) => string
   detailsHowEachArt: string
   /** Answer first (ROADMAP J20): the line beside Adjust, the panel, the answer card and the fold. */
   searchLine: (purpose: string, days: number, from: string) => string

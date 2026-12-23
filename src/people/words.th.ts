@@ -4,6 +4,5 @@ import type { PeopleWords } from './words.types.ts'
 export const TH: PeopleWords = {
   me: 'ฉัน',
   locked: 'ล็อกอยู่',
-  meSuffix: ' (ฉัน)',
   addOrEditPeople: 'เพิ่มหรือแก้ไขรายชื่อ…',
 }

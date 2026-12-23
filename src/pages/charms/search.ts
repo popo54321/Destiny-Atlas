@@ -20,7 +20,7 @@ interface Findable extends Entry {
 const nameParts = (name: string) => [name, ...name.split(/[(),]/).map((x) => x.trim())].filter(Boolean)
 
 /** Everything an entry answers to. */
-export const wordsFor = (e: Findable, people: readonly OriginId[]): string[] => [
+const wordsFor = (e: Findable, people: readonly OriginId[]): string[] => [
   ...nameParts(e.names.en),
   ...nameParts(e.names.th),
   ...(e.names.local?.map((n) => n.text) ?? []),
@@ -33,7 +33,6 @@ export const wordsFor = (e: Findable, people: readonly OriginId[]): string[] => 
 
 /** One index for each pair of lists: the app's own and the world's, which comes later. */
 const made = new WeakMap<readonly Findable[], WeakMap<readonly Findable[], SearchIndex>>()
-const NONE: readonly never[] = []
 
 /**
  * What a query finds, best first, in the app's own list and in the rest of the world's, and the words we think were meant
@@ -50,10 +49,4 @@ export function searchBoth<T extends Findable>(own: readonly T[], world: readonl
   if (empty) return { own, world }
   const found = (list: readonly T[]) => ids.flatMap((id) => list.filter((e) => e.id === id))
   return { own: found(own), world: found(world), ...(meant && { meant }) }
-}
-
-/** The same for one list. */
-export function searchEntries<T extends Findable>(list: readonly T[], query: string, peopleOf: (x: T) => readonly OriginId[]): { found: readonly T[]; meant?: string[] } {
-  const { own, meant } = searchBoth(list, NONE as readonly T[], query, peopleOf)
-  return { found: own, meant }
 }

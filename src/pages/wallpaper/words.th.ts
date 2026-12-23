@@ -1,3 +1,4 @@
+import { WEEKDAYS_TH } from '../../i18n/dates.ts'
 import type { WallpaperWords } from './words.types.ts'
 
 export const TH: WallpaperWords = {
@@ -17,7 +18,7 @@ export const TH: WallpaperWords = {
   setsLabel: 'เทศกาลหรือวัน',
   clash: (colour) => `ตำราไทยให้คุณเลี่ยงสี${colour} ส่วนภาพนี้ใช้สีตามความเชื่อของที่อื่น จะใช้หรือไม่ก็แล้วแต่คุณ`,
   day: 'วัน',
-  days: ['วันอาทิตย์', 'วันจันทร์', 'วันอังคาร', 'วันพุธ', 'วันพฤหัสบดี', 'วันศุกร์', 'วันเสาร์'],
+  days: WEEKDAYS_TH,
   today: (day) => `${day} (วันนี้)`,
   pattern: 'ลาย',
   patterns: { clouds: 'เมฆ', waves: 'คลื่น', flowers: 'ดอกไม้', stars: 'ดาว', dots: 'จุด', clovers: 'ใบโคลเวอร์สี่แฉก', swallows: 'นกนางแอ่น', spots: 'ลายวัว' },

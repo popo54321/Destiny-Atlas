@@ -66,7 +66,6 @@ export const TH: CompassWords = {
   degreesLabel: 'องศาบนเข็มทิศ (0 ถึง 359.5)',
   degreesHelp: 'เหนือคือ 0 ตะวันออก 90 ใต้ 180 และตะวันตก 270 ดูตัวเลขนี้ได้จากเข็มทิศมือหรือแอปเข็มทิศในโทรศัพท์',
   pickLabel: 'หรือเลือกจากทิศย่อย 24 ทิศบนเข็มทิศฮวงจุ้ย',
-  pickNone: 'เลือกทิศ',
   mountainOption: (dir, slice, zh, from, to) => `${dir} ${slice} · ${zh} (${from} ถึง ${to})`,
   typedGives: (front, deg, back) => `หน้าบ้านหันไปทาง${front} (${deg}) หลังบ้านหันไปทาง${back}`,
 

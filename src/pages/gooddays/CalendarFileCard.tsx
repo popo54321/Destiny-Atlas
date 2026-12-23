@@ -1,8 +1,7 @@
 import { tFor } from '../../core/text/index.ts'
-import type { Lang } from '../../i18n/lang.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
 import type { EventShape } from './calendarFile.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
-import { pick } from '../../i18n/lang.ts'
 
 /** Downloading the ticked days, or the best ten, as a calendar file. */
 export default function CalendarFileCard<D>({ shape, setShape, tickedDays, ranked, save, all, lang }: { shape: EventShape; setShape: (s: EventShape) => void; tickedDays: D[]; ranked: D[]; save: (list: D[]) => void; all: boolean; lang: Lang }) {

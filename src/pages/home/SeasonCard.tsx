@@ -4,13 +4,12 @@
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
 import { useWords } from '../../core/text/t.ts'
-import { todayYmd } from '../../core/time/index.ts'
+import { addDays, todayYmd, ymdOf, type YMD } from '../../core/time/index.ts'
 import { longDate, shortDate, yearIn } from '../../i18n/dates.ts'
 import { tr, useLang } from '../../i18n/lang.ts'
 import { isUnfilled } from '../../people/people.ts'
 import { ANIMAL_TH } from '../../people/thaiNames.ts'
 import { useActivePerson } from '../../people/usePerson.ts'
-import { addDays, type YMD } from '../../core/time/date.ts'
 import { animalOfYear, chineseClash, chineseYearOf, startYear, thaiClash, thaiList } from '../../sections/birth/chong.ts'
 import { daysBetween, lastDay } from '../../sections/festivals/upcoming.ts'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
@@ -34,8 +33,7 @@ function Clash({ year }: { year: number }) {
   const name = (b: Branch) => (lang === 'th' ? ANIMAL_TH[b] : BRANCH_INFO[b].animal)
   const shown = yearIn(year, lang)
   if (isUnfilled(person) || !person.form.date) return <p>{w.clashList(shown, thaiList(yearAnimal).map((x) => name(x.animal)).join(lang === 'th' ? ' ' : ', '))}</p>
-  const [y, month, day] = person.form.date.split('-').map(Number)
-  const own = animalOfYear(chineseYearOf({ year: y, month, day }))
+  const own = animalOfYear(chineseYearOf(ymdOf(person.form.date)))
   const kind = thaiClash(own, yearAnimal) ?? (chineseClash(own, yearAnimal).length ? 'chinese' : null)
   return (
     <>

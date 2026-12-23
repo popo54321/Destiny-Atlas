@@ -91,7 +91,6 @@ describe('tabs from the registry', () => {
     expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', 'house', 'compass', 'birth', 'chants'])
     expect(SECTIONS[0].arts).toEqual(ORDER.culture)
     for (const s of SECTIONS.slice(1)) expect(s.arts).toEqual([])
-    expect(SECTIONS.filter((s) => s.placeholder)).toEqual([])
     for (const t of TABS) expect(t.look).toBe(ATLAS_LOOK)
   })
   it('puts a tab missing from TAB_ORDER last, so a new section needs no other change', () => {

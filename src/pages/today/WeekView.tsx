@@ -3,31 +3,30 @@
 // date (dayAnswer.ts, daily.ts). The days are read one after another, a little at a time.
 import { useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
-import { dayWord, hm, wakingSlots } from '../../calendar/gooddays/types.ts'
-import { AGREE_WORDS, type TraditionId } from '../../core/agree/index.ts'
-import { addDays, isoOf } from '../../core/time/index.ts'
-import { GRADE_WORD } from '../../core/tone/index.ts'
+import { hm, wakingSlots } from '../../calendar/gooddays/types.ts'
+import { type TraditionId } from '../../core/agree/index.ts'
+import { addDays, isoOf, weekdayOf, ymdOf } from '../../core/time/index.ts'
 import { useWords } from '../../core/text/t.ts'
 import { shortDate } from '../../i18n/dates.ts'
-import { pick, tr } from '../../i18n/lang.ts'
+import { tr } from '../../i18n/lang.ts'
 import { useInSteps } from '../../shared/useInSteps.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { answerOfOne, dayAnswerSteps, placeOfSaved, type DayAnswer, type DayAsk } from './dayAnswer.ts'
 import { dailyOf } from './daily.ts'
-import { dayLucky, goodStretches, luckOrder } from './dayCard.ts'
-import { WEEK, weekdayOf, ymdOfIso } from './dayParts.ts'
+import { dayLucky, goodStretches, gradeText, luckOrder } from './dayCard.ts'
+import { WEEK } from './dayParts.ts'
 import DayOwn from './DayOwn.tsx'
 import { DAILY_WORDS } from './dailyWords.ts'
 import { YOUR_DAY_WORDS } from './yourDayWords.ts'
 
 /** What the week is asked for: a day's question without its date. `art` is the one art shown when several answer apart. */
-export interface WeekAsk extends Omit<DayAsk, 'iso'> {
+interface WeekAsk extends Omit<DayAsk, 'iso'> {
   art: (names: readonly ArtId[]) => ArtId
 }
 
 export default function WeekView({ from, ask, onOpen }: { from: string; ask: WeekAsk; onOpen?: (iso: string) => void }) {
   const w = useWords(DAILY_WORDS)
-  const days = Array.from({ length: 7 }, (_, i) => isoOf(addDays(ymdOfIso(from), i)))
+  const days = Array.from({ length: 7 }, (_, i) => isoOf(addDays(ymdOf(from), i)))
   // Each day waits for the one before it, so the first ones show soon on a slow phone.
   const [done, setDone] = useState(0)
   return (
@@ -63,7 +62,7 @@ function WeekDay({ iso, index, ask, start, onDone, onOpen }: { iso: string; inde
   )
   const whole = useInSteps<DayAnswer>(start ? work : null)
   const name = index === 0 ? w.today : index === 1 ? w.tomorrow : null
-  const weekday = tr(WEEK[weekdayOf(ymdOfIso(iso))], lang)
+  const weekday = tr(WEEK[weekdayOf(ymdOf(iso))], lang)
   const date = (
     <span className="week-date">
       {name ? `${name} · ` : ''}{weekday} {shortDate(iso, lang)}
@@ -90,7 +89,7 @@ function WeekRow({ whole, iso, date, index, own, ask, onOpen }: { whole: DayAnsw
       <details className="week-day">
         <summary>
           {date}
-          <span className={`week-grade ${grade.toLowerCase()}`}>{ag.head.solo || !ag.head.verdict ? answer.arts.length === 1 ? dayWord(answer.arts[0], lang) : tr(GRADE_WORD[grade], lang) : pick(AGREE_WORDS, lang).verdict[ag.head.verdict]}</span>
+          <span className={`week-grade ${grade.toLowerCase()}`}>{gradeText(answer, lang)}</span>
           <span className="week-bits">
             {colours.length > 0 && (
               <span>

@@ -10,7 +10,6 @@ export const javabaliBase: ArtBase = {
     short: { en: 'Java and Bali', th: 'ชวาและบาหลี' },
     native: 'weton · dewasa',
     method: 'opening days from a Javanese village count',
-    seal: '35',
     calendar: { name: { en: 'Java and Bali calendar', th: 'ปฏิทินชวาและบาหลี' }, native: 'pasaran' },
     exportLabel: ['Java and Bali day counts', 'weton · dewasa'],
     exportTh: 'ปฏิทินนับวันของชวาและบาหลี',

@@ -4,7 +4,7 @@
 import { useState, type ReactNode } from 'react'
 import './answer.css'
 
-export interface FoldProps {
+interface FoldProps {
   /** What the fold holds, in a few words. */
   title: ReactNode
   /** A short line beside the title (how many, or what is inside). */
