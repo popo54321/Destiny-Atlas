@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useLens } from '../../shared/lens/lens.ts'
 import { ART_BASE, ORDER, noneHas } from '../../arts/registry.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
 import { ART_CALENDARS } from '../../arts/calendars.ts'
 import type { ArtId, CalendarDayHook } from '../../arts/types.ts'
 import type { CultureId } from '../../arts/ids.ts'
+import type { YMD } from '../../core/time/index.ts'
 import { DayReading } from '../today/TodayPage.tsx'
 import { FAMILIES, familyArts, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { tr, useLang, type Lang } from '../../i18n/lang.ts'
@@ -154,15 +155,41 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   useHomeTown() // placeOfSaved reads the town itself
   const place = placeOfSaved(saved, who)
   const purpose = PURPOSES.find((p) => p.id === saved.purpose) ?? PURPOSES[0]
-  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${place.latitude}|${saved.waking}|${arts.join(',')}|${own}|${combine}|${lang}`
+  const context = `${purpose.id}|${place.name}|${place.latitude}|${saved.waking}|${arts.join(',')}|${own}|${combine}|${lang}`
   const cache = memoBy(person, 'dayHeads', () => new Map<string, RowResult | null>())
-  const asked: string[] = []
+  const read = (date: YMD, iso: string): RowResult | null => {
+    // Only the arts asked for are read, so one art's dots come quickly.
+    const found = arts.length ? findDays(arts, { purpose, from: date, days: 1, person, place, daytimeOnly: saved.waking, lang })[0]?.arts ?? [] : []
+    // Several arts give one answer only when the person combines them (ROADMAP J16).
+    const one = found.length === 1 || (found.length > 1 && combine)
+    return one ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, found, { own }).head : null
+  }
+  // The days still to read. A calendar turns its month without this page drawing again, so the first
+  // day it misses starts the work itself; an effect here would never hear of the new month.
+  const jobs = useRef(new Map<string, { of: string; into: typeof cache; run: () => void }>()).current
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
+  const now = useRef({ context, cache })
+  useEffect(() => {
+    now.current = { context, cache }
+  }, [context, cache])
+  useEffect(() => () => clearTimeout(timer.current), [])
+  const step = () => {
+    let n = 0
+    for (const [k, job] of jobs) {
+      jobs.delete(k)
+      if (job.of !== now.current.context || job.into !== now.current.cache) continue // asked before the person, the place or the arts changed
+      job.run()
+      if (++n === 3) break
+    }
+    timer.current = jobs.size ? setTimeout(step, 0) : undefined
+    if (!jobs.size) bump((x) => x + 1)
+  }
   /** The day's combined result: undefined while it is still being worked out, null when no art has a view. */
   const head = (iso: string): RowResult | null | undefined => {
-    const k = keyOf(iso)
-    if (!cache.has(k)) {
-      asked.push(iso)
-      return undefined
+    const k = `${iso}|${context}`
+    if (!cache.has(k) && jobs.get(k)?.into !== cache) {
+      jobs.set(k, { of: context, into: cache, run: () => cache.set(k, read(ymdOfIso(iso), iso)) })
+      timer.current ??= setTimeout(step, 50)
     }
     return cache.get(k)
   }
@@ -170,29 +197,6 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
     const h = head(iso)
     return h && h.raw === 'split' && !h.settledBy ? 'agree-split' : undefined
   }
-  useEffect(() => {
-    if (!asked.length) return
-    let stop = false
-    const todo = [...new Set(asked)]
-    const step = () => {
-      if (stop) return
-      for (const iso of todo.splice(0, 3)) {
-        const date = ymdOfIso(iso)
-        // Only the arts asked for are read, so one art's dots come quickly.
-        const found = arts.length ? findDays(arts, { purpose, from: date, days: 1, person, place, daytimeOnly: saved.waking, lang })[0]?.arts ?? [] : []
-        // Several arts give one answer only when the person combines them (ROADMAP J16).
-        const one = found.length === 1 || (found.length > 1 && combine)
-        cache.set(keyOf(iso), one ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, found, { own }).head : null)
-      }
-      if (todo.length) setTimeout(step, 0)
-      else bump((n) => n + 1)
-    }
-    const t = setTimeout(step, 50)
-    return () => {
-      stop = true
-      clearTimeout(t)
-    }
-  })
   return { head, mark }
 }
 
