@@ -2,7 +2,7 @@
 import PlaceSearch from '../../chart/PlaceSearch.tsx'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { setHome } from './homeTown.ts'
-import { TOWNS, townName } from './towns.ts'
+import { BUILT_IN_PLACES as TOWNS, townName } from '../../chart/engine/places.ts'
 import { HOME_TOWN_WORDS as W } from './words.ts'
 import './homeTown.css'
 

@@ -1,9 +1,8 @@
 import { personLabel } from '../../people/people.ts'
 import type { ReactNode } from 'react'
-import type { Place } from '../../chart/engine/places.ts'
 import type { Place as TimesPlace } from '../../core/time/index.ts'
 import { setHome, useHomeTown } from '../../shared/homeTown/homeTown.ts'
-import { townName } from '../../shared/homeTown/towns.ts'
+import { placeLabel, placeNameIn, type Place } from '../../chart/engine/places.ts'
 import { HOME_TOWN_WORDS } from '../../shared/homeTown/words.ts'
 import PlaceSearch from '../../chart/PlaceSearch.tsx'
 import { BANGKOK } from '../../core/time/index.ts'
@@ -91,10 +90,10 @@ export default function SearchControls(p: Props) {
           <option value="bangkok">{w.bangkok}</option>
           <option value="birth" disabled={!who?.birthPlace}>
             {w.birthPlace}
-            {who?.birthPlace ? ` (${who.birthPlace.name})` : ''}
+            {who?.birthPlace ? ` (${placeNameIn(who.birthPlace, lang)})` : ''}
           </option>
-          {home && <option value="home">{pick(HOME_TOWN_WORDS, lang).here(townName(home.name, lang))}</option>}
-          {town && <option value="town">{town.country ? `${town.name}, ${town.country}` : town.name}</option>}
+          {home && <option value="home">{pick(HOME_TOWN_WORDS, lang).here(placeNameIn(home, lang))}</option>}
+          {town && <option value="town">{placeLabel(town, lang)}</option>}
           <option value="other">{w.anotherTown}</option>
         </select>
         {place !== BANGKOK && placeChoice !== 'other' && (

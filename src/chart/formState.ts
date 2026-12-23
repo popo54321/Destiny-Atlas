@@ -18,7 +18,7 @@ export interface FormState {
   thaiYearChecked?: boolean
   /** Which of two charts the person chose for a birth on a border, and the birth it was chosen for (`bornAt`). A choice for another birth is not read. */
   borderPick?: BorderPick & { at: string }
-  /** The time is the person's guess (J82), and holds as one while `time` is still this. `dateOnly` is put back when the guess is taken back. */
+  /** The time is the person's guess (J82), and holds as one while `time` is still this. `dateOnly` is only in what was saved before J117 (people.ts, `readPerson`). */
   timeGuess?: { time: string; dateOnly?: boolean }
 }
 
@@ -37,13 +37,17 @@ export const DEFAULT_FORM: FormState = {
   gender: 'male',
 }
 
+/** What a new person's form opens with: no birth date and no time, so nothing made up is read as theirs. */
+export const NEW_FORM: FormState = { ...DEFAULT_FORM, date: '', time: '', timeUnknown: true }
+
 export function formToInput(f: FormState): ChartInput {
   const [year, month, day] = f.date.split('-').map(Number)
   if (!year || !month || !day) throw new Error(tr({ en: 'Enter a birth date.', th: 'ใส่วันเกิด' }))
   let time: ChartInput['time'] = null
-  if (!f.timeUnknown) {
+  // With the tick off and the box still empty, the time is as unknown as before.
+  if (!f.timeUnknown && f.time) {
     const [hour, minute] = f.time.split(':').map(Number)
-    if (Number.isNaN(hour) || Number.isNaN(minute)) throw new Error(tr({ en: 'Enter a birth time, or tick "Time unknown".', th: 'ใส่เวลาเกิด หรือติ๊ก "ไม่รู้เวลาเกิด"' }))
+    if (!Number.isInteger(hour) || !Number.isInteger(minute)) throw new Error(tr({ en: 'Enter a birth time, or tick "Time unknown".', th: 'ใส่เวลาเกิด หรือติ๊ก "ไม่รู้เวลาเกิด"' }))
     time = { hour, minute }
   }
   let timeZone: string

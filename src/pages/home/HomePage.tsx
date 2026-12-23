@@ -10,8 +10,8 @@ import '../../install/install.css'
 import { GROUPS, groupText, saveGroupChoice, type GroupId } from '../../systems/groups.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { useActivePerson } from '../../people/usePerson.ts'
-import { isUnfilled } from '../../people/people.ts'
+import { usePersonChart } from '../../people/usePerson.ts'
+import { personLabel } from '../../people/people.ts'
 import NewArtCard from '../../shared/lens/NewArtCard.tsx'
 import { Cow } from '../../mascot/Cow.tsx'
 import DateOnlyNote, { DateOnlyLine } from '../../people/DateOnlyNote.tsx'
@@ -72,10 +72,11 @@ export default function HomePage({ sections, more, onGo }: Props) {
   usePageArt(null)
   const [lang] = useLang()
   const w = pick(W, lang)
-  const { person } = useActivePerson()
-  const hasPerson = !isUnfilled(person)
+  const { people, person, index, unfilled, view } = usePersonChart()
+  const hasPerson = !unfilled
   const head = useRef<HTMLHeadingElement>(null)
-  const name = hasPerson ? person.form.name.trim() : ''
+  // Never over the reading for everyone, which is what shows when the details give no chart.
+  const name = view ? person.form.name.trim() : ''
   const ready = sections.filter((s) => !s.placeholder)
   // A section with one page is one card to tap: a link inside it would only repeat its name.
   const wide = ready.filter((s) => s.id === 'charts')
@@ -129,7 +130,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
           <div>
             <p className="moo-hello">{w.hello(name)}</p>
             <h2 ref={head} tabIndex={-1}>
-              {w.luckToday(name)}
+              {w.luckToday(name || (view && people.people.length > 1 ? personLabel(person, index, lang) : ''))}
             </h2>
           </div>
         </div>
@@ -138,6 +139,11 @@ export default function HomePage({ sections, more, onGo }: Props) {
           {hasPerson ? (
             <>
               <DateOnlyLine />
+              {!view && (
+                <p className="small muted">
+                  {w.generalReading} <a href="#people">{w.enterBirthDetails}</a>
+                </p>
+              )}
               {yourDay}
             </>
           ) : (

@@ -12,9 +12,8 @@ export interface ProfileWords {
   removeFromThisBrowser: (label: string, vows: number) => string
   remove: (label: string | number) => string
   storageNote: string
-  /** The form still holds the example it opens with. */
-  exampleNote: string
-  exampleIsRight: string
+  /** No birth date yet, so nothing can be read. */
+  needsDate: string
   lockedNote: (label: string | number) => string
   yourChineseBirthChart: string
   thisIsYouMarked: string

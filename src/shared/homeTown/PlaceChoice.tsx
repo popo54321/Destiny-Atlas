@@ -4,7 +4,7 @@ import { useState, type ReactNode } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { HomeTownPicker } from './HomeTownPicker.tsx'
 import { switchHome, useHomeTown } from './homeTown.ts'
-import { townName } from './towns.ts'
+import { placeNameIn } from '../../chart/engine/places.ts'
 import { HOME_TOWN_WORDS as W } from './words.ts'
 
 interface Props {
@@ -37,7 +37,7 @@ export function PlaceChoice({ label, value, onChange, options }: Props) {
           {options.map((o) => (
             <option key={o.value} value={o.value} disabled={o.disabled}>{o.text}</option>
           ))}
-          {home && <option value="home">{w.here(townName(home.name, lang))}</option>}
+          {home && <option value="home">{w.here(placeNameIn(home, lang))}</option>}
           <option value="pick">{home ? w.change : w.choose}</option>
         </select>
       </label>

@@ -4,6 +4,7 @@ import type { Reading } from '../../reading/types.ts'
 import type { Home } from '../../arts/flyingstars/home.ts'
 import type { NameEntry } from '../../arts/numerology/names.ts'
 import { BANGKOK, type Place, type YMD } from '../../core/time/index.ts'
+import type { Person } from '../../people/people.ts'
 import type { DayRef } from './range.ts'
 import { monthsOf } from './range.ts'
 import { birthPlace } from '../../people/personChart.ts'
@@ -13,8 +14,8 @@ export interface ExportPerson {
   /** The name to show, or a plain label such as "Person 1". */
   name: string
   chart: ChartResult
-  /** Only the birth date was given; the place and sex in the chart are the app's own (ROADMAP J76). */
-  dateOnly?: boolean
+  /** The place, the sex or both (true) in the chart are the app's own, as nobody gave them (ROADMAP J76). */
+  dateOnly?: Person['dateOnly']
   /** Numerology names kept for this person. */
   names?: NameEntry
   /** Feng shui homes kept for this person. */

@@ -216,7 +216,7 @@ export default function DreamsPage() {
     setScreens(screens.slice(0, -1))
     window.scrollTo({ top: 0 })
   }
-  useBackCloses(screens.length > 0, back)
+  useBackCloses(screens.length, back)
   const { dreams: elsewhere } = useWorld(DREAMS_WORLD)
   const folds = useFolds()
   const top = screens.at(-1)

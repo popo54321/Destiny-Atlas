@@ -2,6 +2,7 @@
 import type { Lang } from '../../i18n/lang.ts'
 import type { Person } from '../../people/people.ts'
 import { isUnfilled, personLabel } from '../../people/people.ts'
+import { placeNameIn } from '../../chart/engine/places.ts'
 import { ASK_AI_WORDS } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
 
@@ -11,9 +12,10 @@ export function birthLine(p: Person, index: number, lang: Lang, called?: string)
   const w = pick(ASK_AI_WORDS, lang)
   const f = p.form
   const name = called ?? personLabel(p, index, lang)
-  // Only a date was given: the place and sex in the form are nobody's (ROADMAP J76).
-  if (p.dateOnly) return w.bornDateOnly(name, f.date)
-  return w.born(name, f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
+  const born = w.born(name, f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place ? placeNameIn(f.place, lang) : '', f.gender)
+  if (!p.dateOnly) return born
+  // The place or the sex in the form is nobody's (ROADMAP J76).
+  return `${born}${lang === 'th' ? ' ' : '. '}${w.assumed[p.dateOnly === true ? 'both' : p.dateOnly]}`
 }
 
 export interface AskParts {

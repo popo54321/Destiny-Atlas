@@ -24,7 +24,7 @@ export interface AskAiWords {
   within: (places: string) => string
   born: (name: string, date: string, time: string, place: string, gender: string) => string
   /** For someone who gave only their birth date. */
-  bornDateOnly: (name: string, date: string) => string
+  assumed: Record<'both' | 'place' | 'sex', string>
   timeUnknown: string
   yearsNote: string
 }

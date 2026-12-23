@@ -1,8 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import ChartForm from '../chart/ChartForm.tsx'
-import type { FormState } from '../chart/formState.ts'
 import { BRANCH_INFO, STEM_INFO } from '../core/ganzhi/index.ts'
-import { addPerson, confirmPerson, downloadPeople, importPeople, isUnfilled, personLabel, removePerson, setActive, setLocked, setMe, updatePerson } from './people.ts'
+import { addPerson, downloadPeople, formShown, importPeople, isUnfilled, personLabel, removePerson, setActive, setLocked, setMe, updatePerson } from './people.ts'
 import { vowsOf } from './vows.ts'
 import { birthCount } from './personChart.ts'
 import { usePersonChart } from './usePerson.ts'
@@ -27,16 +26,9 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
   const { combined } = useLens()
   const locked = !!person.locked
   const unfilled = isUnfilled(person)
-  // The example's noon must not pass for a real birth time: it stays unknown until one is typed (ROADMAP J76).
-  const form = useMemo<FormState>(() => (unfilled && !locked ? { ...person.form, time: '', timeUnknown: true } : person.form), [person.form, unfilled, locked])
-  const onChange = (f: FormState) => {
-    if (locked) return
-    updatePerson(person.id, f)
-    // Someone whose real details equal the example, once they typed the time themselves.
-    if (unfilled && isUnfilled({ ...person, form: f })) confirmPerson(person.id)
-  }
-  const count = useMemo(() => birthCount(person.form, lang), [person.form, lang])
-  const label = personLabel(person, undefined, lang)
+  const form = useMemo(() => formShown(person), [person])
+  const count = useMemo(() => birthCount(form, lang), [form, lang])
+  const label = personLabel(person, result.index, lang)
   const fileRef = useRef<HTMLInputElement>(null)
   const [msg, setMsg] = useState('')
 
@@ -69,14 +61,11 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
       )}
       <DateOnlyNote full />
       {unfilled && (
-        <div className="card small example-note">
-          <p>{w.exampleNote}</p>
-          <button className="btn secondary" onClick={() => (locked ? confirmPerson(person.id) : updatePerson(person.id, form))}>
-            {w.exampleIsRight}
-          </button>
+        <div className="card small needs-date">
+          <p>{w.needsDate}</p>
         </div>
       )}
-      <ChartForm value={form} onChange={onChange} count={count} locked={locked} />
+      <ChartForm key={person.id} value={form} onChange={(f, given) => updatePerson(person.id, f, given)} count={count} locked={locked} />
 
       {/* It only counts in the combined answer, so it shows only while the arts are combined (J47). */}
       {combined && (

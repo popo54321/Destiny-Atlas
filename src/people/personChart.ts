@@ -22,7 +22,7 @@ export function chartFor(form: FormState): { chart?: ChartResult; input?: ChartI
 /** The birth place of a chart, when it has coordinates. */
 export function birthPlace(c: ChartResult): Place | null {
   const { latitude, longitude, timeZone, placeName } = c.input
-  return latitude != null && longitude != null ? { name: placeName || 'birth place', latitude, longitude, timeZone } : null
+  return latitude != null && longitude != null ? { ...(placeName ? { name: placeName } : { name: 'birth place', th: 'สถานที่เกิด' }), latitude, longitude, timeZone } : null
 }
 
 /** English weekday names by suriyayatra's index (7 is Wednesday night). */

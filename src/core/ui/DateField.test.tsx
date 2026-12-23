@@ -135,3 +135,66 @@ test('29 February goes with the year that has one', () => {
   act(() => answers()[0].click())
   expect(said.at(-1)).toBe('1940-02-29')
 })
+
+// J117: nothing typed is dropped in silence.
+const note = () => box.querySelector('[role=alert]')?.textContent
+test('a short year is a quiet hint while it is typed, and a plain message once the box is left', () => {
+  setLang('th')
+  show('')
+  act(() => year().focus())
+  type('37')
+  expect(note()).toBeUndefined()
+  expect(box.textContent).toContain('ใส่ปีให้ครบ 4 ตัว เช่น 2537')
+  act(() => year().blur())
+  expect(note()).toBe('ใส่ปีให้ครบ 4 ตัว เช่น 2537')
+})
+
+test('Thai digits count as figures', () => {
+  setLang('th')
+  show('1994-04-15')
+  type('๒๕๓๘')
+  expect([year().value, said.at(-1)]).toEqual(['2538', '1995-04-15'])
+})
+
+test('a year before the first one, or a day still to come, says so', () => {
+  const on = (min?: string, past?: boolean) => act(() => root.render(<DateField label="x" value="" min={min} past={past} onChange={(x) => said.push(x)} />))
+  on('1900-01-01', true)
+  type('1885')
+  expect(note()).toBe('The app goes back to AD 1900.')
+  type('9999')
+  expect(note()).toContain('outside')
+  type('2199')
+  expect(note()).toBe('That day hasn’t come yet. Check the year.')
+  type('1994')
+  expect(note()).toBeUndefined()
+  expect(said).toEqual([])
+})
+
+test('a form is not sent with half a date', () => {
+  const sent: string[] = []
+  function Form() {
+    const [v, setV] = useState('')
+    return (
+      <form onSubmit={(e) => (e.preventDefault(), sent.push(v))}>
+        <DateField label="x" value={v} onChange={setV} />
+        <button type="submit" />
+      </form>
+    )
+  }
+  act(() => root.render(<Form />))
+  const send = () => act(() => box.querySelector('button')!.click())
+  send()
+  expect(sent).toEqual(['']) // left empty is fine
+  pickDay(0, '15')
+  expect(note()).toBeUndefined()
+  send()
+  expect(note()).toBe('Fill in the day, the month and the year.')
+  pickDay(1, '01')
+  type('70')
+  send()
+  expect(note()).toBe('Type all four figures of the year, such as 1994.')
+  expect(sent).toHaveLength(1)
+  type('2027')
+  send()
+  expect(sent).toEqual(['', '2027-01-15'])
+})

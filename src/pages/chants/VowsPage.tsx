@@ -27,9 +27,20 @@ import './chants.css'
 /** How far ahead "Find a good day to go" looks when the vow has no date, or its date has passed. */
 const LOOK_AHEAD = 30
 
-function VowEditor({ start, title, onSave, onClose }: { start: VowForm; title: string; onSave: (f: VowForm) => void; onClose: () => void }) {
+/** Promises begun and not saved yet, for this visit: by person, then `new` or the promise's id. */
+const begunVows = new Map<string, VowForm>()
+
+function VowEditor({ id, start, title, onSave, onClose }: { id: string; start: VowForm; title: string; onSave: (f: VowForm) => void; onClose: () => void }) {
   const w = useWords(VOW_WORDS)
-  const [f, setF] = useState(start)
+  const [f, setState] = useState(() => begunVows.get(id) ?? start)
+  const setF = (next: VowForm) => {
+    setState(next)
+    begunVows.set(id, next)
+  }
+  const close = (then: () => void) => {
+    begunVows.delete(id)
+    then()
+  }
   const [short, setShort] = useState(false)
   const set = (k: keyof VowForm) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
   return (
@@ -37,7 +48,7 @@ function VowEditor({ start, title, onSave, onClose }: { start: VowForm; title: s
       className="card vow-form"
       onSubmit={(e) => {
         e.preventDefault()
-        if (f.to.trim() || f.promised.trim()) onSave(f)
+        if (f.to.trim() || f.promised.trim()) close(() => onSave(f))
         else setShort(true)
       }}
     >
@@ -70,7 +81,7 @@ function VowEditor({ start, title, onSave, onClose }: { start: VowForm; title: s
         <button type="submit" className="btn">
           {w.save}
         </button>
-        <button type="button" className="btn secondary" onClick={onClose}>
+        <button type="button" className="btn secondary" onClick={() => close(onClose)}>
           {w.cancel}
         </button>
       </div>
@@ -157,15 +168,20 @@ export default function VowsPage({ go }: TabProps) {
   const person = activePerson()
   const vows = inOrder(vowsOf(person.id, useVows()))
   const today = localToday()
+  const draftId = (of: string) => `${person.id} ${of}`
   // A place in Places to pray can begin a vow made there. `edit` is a vow's id, or 'new'.
-  const [begun] = useState(peekVowAsk)
+  const [begun] = useState(() => {
+    const ask = peekVowAsk()
+    if (ask) begunVows.delete(draftId('new'))
+    return ask
+  })
   useEffect(clearVowAsk, [])
-  const [edit, setEdit] = useState<string | null>(begun ? 'new' : null)
+  const [edit, setEdit] = useState<string | null>(begun || begunVows.has(draftId('new')) ? 'new' : null)
   const open = vows.filter((v) => !v.done)
   const done = vows.filter((v) => v.done)
   const card = (v: Vow) =>
     edit === v.id ? (
-      <VowEditor key={v.id} start={v} title={w.editTitle} onClose={() => setEdit(null)} onSave={(f) => { updateVow(v.id, f); setEdit(null) }} />
+      <VowEditor key={v.id} id={draftId(v.id)} start={v} title={w.editTitle} onClose={() => setEdit(null)} onSave={(f) => { updateVow(v.id, f); setEdit(null) }} />
     ) : (
       <VowCard key={v.id} v={v} today={today} go={go} onEdit={() => setEdit(v.id)} />
     )
@@ -176,7 +192,7 @@ export default function VowsPage({ go }: TabProps) {
       </ShelfIntro>
       {(people.length > 1 || person.form.name.trim()) && <h3 className="vow-whose">{w.whose(personLabel(person, people.indexOf(person), lang))}</h3>}
       {edit === 'new' ? (
-        <VowEditor start={begun ?? { ...EMPTY_VOW, made: today }} title={w.formTitle} onClose={() => setEdit(null)} onSave={(f) => { addVow(person.id, f); setEdit(null) }} />
+        <VowEditor key={person.id} id={draftId('new')} start={begun ?? { ...EMPTY_VOW, made: today }} title={w.formTitle} onClose={() => setEdit(null)} onSave={(f) => { addVow(person.id, f); setEdit(null) }} />
       ) : (
         <p>
           <button type="button" className="btn" onClick={() => setEdit('new')}>

@@ -22,7 +22,7 @@ import { SPECIAL_DAYS } from './specialDaysWords.ts'
 import { dayHours, monthGrades } from './dayHours.ts'
 import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
-import { townName } from '../../shared/homeTown/towns.ts'
+import { placeNameIn } from '../../chart/engine/places.ts'
 import type { Grade } from '../../core/tone/index.ts'
 import { CAL_WORDS } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
@@ -49,7 +49,6 @@ const chandraTh = (cb: { house: number; good: boolean | null }) =>
   cb.house === 8 ? 'จันทราษฏมะ (ดวงจันทร์อยู่ราศีที่ 8) เป็นวันที่อ่อนไหวที่สุดของเดือน' : cb.good ? 'ดวงจันทร์มีกำลัง' : cb.good === false ? 'ดวงจันทร์อ่อนกำลัง' : 'ดวงจันทร์มีกำลังพอใช้'
 /** "ขึ้น 4 ค่ำ" or "แรม 15 ค่ำ": the Thai way to name a lunar day. */
 const tithiDay = (t: number) => `${t <= 15 ? 'ขึ้น' : 'แรม'} ${((t - 1) % 15) + 1} ค่ำ`
-const placeTh = (name: string) => (name === 'birth place' ? 'สถานที่เกิด' : townName(name, 'th'))
 
 function useMe() {
   const who = usePerson()
@@ -58,9 +57,7 @@ function useMe() {
     const { person: p, index, chart } = who
     const v = vedicFromChart(chart)
     const moon = v.grahas[1]
-    const { latitude, longitude, timeZone, placeName } = chart.input
-    const place: Place | null = latitude != null && longitude != null ? { name: placeName || p.form.place?.name || 'birth place', latitude, longitude, timeZone } : null
-    return { name: personLabel(p, index, getLang()), nak: moon.nak, moonSign: moon.sign, place }
+    return { name: personLabel(p, index, getLang()), nak: moon.nak, moonSign: moon.sign, place: who.birthPlace }
   }, [who])
 }
 
@@ -113,7 +110,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
             write(KEYS.vedicCalendarPlace, v)
           }}
           options={[
-            ...(me?.place ? [{ value: 'person', text: th ? `${placeTh(me.place.name)} (สถานที่เกิดของ ${me.name})` : `${me.place.name} (${me.name}’s birth place)` }] : []),
+            ...(me?.place ? [{ value: 'person', text: th ? `${placeNameIn(me.place, 'th')} (สถานที่เกิดของ ${me.name})` : `${me.place.name} (${me.name}’s birth place)` }] : []),
             { value: 'bangkok', text: pick(W).bangkok },
           ]}
         />
@@ -121,7 +118,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
       {!ok && <p className="error">{pick(W).yearRange}</p>}
       <p className="small muted">
         {th
-          ? `เวลาทั้งหมดเป็นเวลาของ${placeTh(place.name)} (${place.timeZone}) วันแบบอินเดียนับจากพระอาทิตย์ขึ้นถึงพระอาทิตย์ขึ้นวันถัดไป แต่ละช่องจึงบอกวันทางจันทรคติ (ดิถี) และกลุ่มดาวที่ดวงจันทร์อยู่ (นักษัตร) ตอนพระอาทิตย์ขึ้น เดือนจันทรคติ (แบบอมานตะ นับจากวันดับถึงวันดับ): ${months.join(' ')}`
+          ? `เวลาทั้งหมดเป็นเวลาของ${placeNameIn(place, 'th')} (${place.timeZone}) วันแบบอินเดียนับจากพระอาทิตย์ขึ้นถึงพระอาทิตย์ขึ้นวันถัดไป แต่ละช่องจึงบอกวันทางจันทรคติ (ดิถี) และกลุ่มดาวที่ดวงจันทร์อยู่ (นักษัตร) ตอนพระอาทิตย์ขึ้น เดือนจันทรคติ (แบบอมานตะ นับจากวันดับถึงวันดับ): ${months.join(' ')}`
           : `Times are for ${place.name} (${place.timeZone}). Each Indian day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar month${months.length > 1 ? 's' : ''} (amanta, new moon to new moon): ${months.join(', ')}.`}
       </p>
       <div className="vd-legend">

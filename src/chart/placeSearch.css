@@ -2,3 +2,4 @@
 .place-results { list-style: none; margin: 0.2rem 0; padding: 0; border: 1px solid var(--border); border-radius: 6px; background: var(--card); max-height: 14rem; overflow: auto; }
 .place-results button { width: 100%; text-align: left; border: 0; background: none; padding: 0.35rem 0.6rem; color: inherit; }
 .place-results button:hover { background: var(--bg); }
+.place-none { color: var(--fire); }
