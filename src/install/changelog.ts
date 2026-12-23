@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Two fixes: the New Year card and the calendar’s dots',
+      notes: ['The main button on the New Year card on Home opens your next 12 months again.', 'The green and red dots in the calendar now show when you go to another month.'],
+    },
+    th: {
+      title: 'แก้ 2 จุด: การ์ดปีใหม่และจุดสีในปฏิทิน',
+      notes: ['ปุ่ม “ดูดวง 12 เดือนข้างหน้า” บนการ์ดปีใหม่ในหน้าแรกกดได้แล้ว', 'จุดเขียวจุดแดงในปฏิทินขึ้นครบเวลาเลื่อนไปเดือนอื่น'],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'My vows is now “My promises and thanks”',
       notes: ['The page where you write down what you promised in return for a wish has a clearer name. Everything you wrote there is still in it.'],
     },

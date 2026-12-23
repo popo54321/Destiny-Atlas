@@ -178,3 +178,16 @@ it('in Thai, a person without a name is not called "Person 1"', async () => {
   expect(box.textContent).toContain('คนที่ 1')
   expect(box.textContent).not.toContain('Person 1')
 })
+
+it('works out the dots of the next month too, without anything else on the page changing', async () => {
+  show(390)
+  // The page draws between two waits, as it does for a person.
+  const allDots = async () => {
+    for (let i = 0; i < 150 && box.querySelectorAll('.mg-dot').length < 28; i++) await act(async () => new Promise((r) => setTimeout(r, 100)))
+    expect(box.querySelectorAll('.mg-dot').length).toBeGreaterThanOrEqual(28)
+  }
+  await allDots()
+  act(() => [...box.querySelectorAll('button')].find((b) => b.textContent?.includes('Next month'))!.click())
+  expect(title()).toContain('January 2027')
+  await allDots()
+}, 40_000)
