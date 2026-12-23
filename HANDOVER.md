@@ -1973,7 +1973,9 @@ Everything is in `src/arts/sukuyo/`. `sukuyo.ts` has the sums (station of a date
 
 **Fixed on the way.** `ArtsReady` stopped calling React's `use` once a wait was over, and React complained the first time a real art loaded this way. It now keeps each wait's promise and asks for it again. The first nine still draw at once. "Where it comes from" on Readings adds a late art's own origin under the culture's text.
 
-**Changes to earlier HANDOVER text:** with a tenth art here, `EVERYTHING` is now `world`: "Show me everything" on a first visit saves `world`, and the choice `all` is labelled "The first nine arts".
+**All the lucky colours on Home (23 December 2026).** `dayLucky().all` is the whole `ArtLuck` when the art has more colours than the card shows; `YourDay.tsx` opens it in place with `LuckList` and the share picture. Keep it one tap away on the card: it is what many Thai readers come for (Po).
+
+**Changes to earlier HANDOVER text:** with a tenth art here, `EVERYTHING` is now `world`: "Show me everything" on a first visit saves `world`, and `all` stays the first nine. Both are called "Everything" (Po, 23 December 2026: "9 ศาสตร์แรก is weird to have in this, get it out"). "What to see" has one Everything row; it shows a dash and "9 of 10 arts are on" while newer arts are off, and a tap saves `world`. Any choice that holds the first nine goes by that name (`holdsFirstNine`).
 
 ## Small arts from around the world (J108, added 22 December 2026)
 

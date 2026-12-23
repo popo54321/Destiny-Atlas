@@ -20,6 +20,10 @@ import { useFollowed } from '../../shared/lens/customs.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { useInSteps } from '../../shared/useInSteps.ts'
+import { LuckList } from '../../lucky/LuckView.tsx'
+import { tableCard } from '../../lucky/tableCard.ts'
+import { LUCK_VIEW_WORDS } from '../../lucky/viewWords.ts'
+import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import '../../lucky/lucky.css'
 import { answerOfOne, dayAnswer, dayAnswerWork, placeOfSaved, type DayAsk } from './dayAnswer.ts'
 import { artShown, dayActs, dayHours, dayLucky, luckOrder, type Act } from './dayCard.ts'
@@ -143,8 +147,9 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
   const w = useWords(YOUR_DAY_WORDS)
   const d = useWords(DAILY_WORDS)
   const ready = useInSteps(dayAnswerWork(ask))
+  const [allColours, setAllColours] = useState(false)
   /** The words speak of today; on tomorrow's card they speak of tomorrow. */
-  const on = (s: string) => sayOn(when, s)
+  const on = <T,>(s: T): T => sayOn(when, s)
   if (!ready) return <p className="moo-luck yd-working">{on(w.working)}</p>
 
   // Quick now: every reading it needs is kept from the steps above.
@@ -219,7 +224,7 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
         {lucky.wear.length > 0 && (
           <Row icon="🎨" label={w.wear}>
             {lucky.wear.map((r) => (
-              <span key={r.occasion.en} className="yd-line luck-swatches">
+              <span key={r.occasion.en} className="yd-line luck-swatches yd-colour">
                 {r.colours.map((c) => (
                   <span key={c.hex + c.name.en} className="luck-swatch">
                     <span className="luck-dot" style={{ background: c.hex }} aria-hidden="true" />
@@ -230,7 +235,22 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
               </span>
             ))}
             {lucky.wear.length > 1 && from(lucky.art)}
+            {lucky.all && (
+              <button type="button" className="btn secondary yd-colours-btn" aria-expanded={allColours} onClick={() => setAllColours(!allColours)} data-no-ask>
+                {allColours ? w.fewerColours : w.allColours}
+              </button>
+            )}
           </Row>
+        )}
+        {/* Every matter's colour, opened here and not on another page: it is what many Thai readers come for (Po, 23 December 2026). */}
+        {lucky.all && allColours && (
+          <div className="yd-wide yd-colours">
+            <dt>{w.allColours}</dt>
+            <dd>
+              <LuckList list={[on(lucky.all)]} />
+              {lucky.all.table && <SharePicture name="holy-moo-colours" label={pick(LUCK_VIEW_WORDS, lang).share} card={() => tableCard(lucky.all!.table!.rows, ctx.date, lang)} />}
+            </dd>
+          </div>
         )}
         {lucky.skip.length > 0 && (
           <Row icon="🚫" label={w.skip}>

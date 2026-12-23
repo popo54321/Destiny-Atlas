@@ -125,11 +125,11 @@ describe('beside an art that does everything', () => {
 })
 
 describe('someone who chose Everything before the tenth art came', () => {
-  it('keeps the first nine, under a name that is still true', () => {
+  it('keeps the first nine, still under the name Everything', () => {
     expect(lensArts('all')).toEqual([...FIRST_NINE])
     expect(lensCultures('all')).toHaveLength(6)
-    expect(lensLabel('all', 'en')).toBe('The first nine arts')
-    expect(lensLabel('all', 'th')).toBe('9 ศาสตร์แรก')
+    expect(lensLabel('all', 'en')).toBe('Everything')
+    expect(lensLabel('all', 'th')).toBe('ทั้งหมด')
     expect(lensOf(FIRST_NINE)).toBe('all')
     expect(chosenArts('all', true, 'all')).toEqual(ART_ORDER)
   })

@@ -13,6 +13,14 @@
 .yd-rows dd { margin: 0; overflow-wrap: anywhere; }
 .yd-line { display: block; }
 .yd-line.luck-swatches { display: flex; }
+.yd-line.yd-colour { gap: 0 0.7rem; }
+/* What a colour is for goes on its own line, so every colour lines up. */
+.yd-colour .yd-from { flex-basis: 100%; }
+.yd-line.yd-colour + .yd-colour { margin-top: 0.4rem; }
+.yd-colours-btn { display: flex; justify-content: center; align-items: center; min-height: 2.75rem; margin-top: 0.5rem; }
+/* Read out, not drawn: the card under it has its own heading. */
+.yd-colours dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.yd-colours dd > .luck-card { margin: 0 0 0.6rem; padding: 0.8rem; box-shadow: none; }
 .yd-from { font-size: 0.85rem; color: var(--muted); }
 .yd-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-right: 0.8rem; color: var(--accent); }
 .yd-ease { margin: 0; }
@@ -24,6 +32,7 @@
    instead of sticking out of the card. */
 @media (max-width: 480px) {
   .yd-row { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); }
+  .yd-colours-btn { width: 100%; }
   .next-good-day, .next-good-btn { flex: 1 1 100%; justify-content: center; text-align: center; }
   .next-good-day { text-align: left; }
 }

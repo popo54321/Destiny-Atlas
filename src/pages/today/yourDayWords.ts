@@ -20,6 +20,8 @@ const EN: YourDayWords = {
   stillFine: 'Still fine today',
   leave: 'Leave for another day',
   wear: 'Lucky colour',
+  allColours: 'See every lucky colour',
+  fewerColours: 'Show fewer colours',
   skip: 'Colour to skip',
   direction: 'Lucky direction',
   number: 'Lucky number',
