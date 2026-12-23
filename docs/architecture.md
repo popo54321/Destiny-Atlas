@@ -2,7 +2,7 @@
 
 Reviewed 16 December 2026 at commit `2f572d5` (main, #65). Nothing in the repository was changed.
 
-> **History.** This file is a record of the step 12 review and plan, kept to show why the code is laid out as it is. The rebuild it plans is done (#67 to #113 and PR 21, see HANDOVER "Rebuild plan (step 12)"), so the folders, files and counts below describe the code as it was on 16 December 2026, not as it is now. For how the app is built today, read HANDOVER "What is built" and its folder map. Plans in this file that were later dropped or changed:
+> **History.** This file is a record of the step 12 review and plan, kept to show why the code is laid out as it is. The rebuild it plans is done (#67 to #113 and PR 21, see "Rebuild plan (step 12)" in `docs/history/HANDOVER-2026-12.md`; the other HANDOVER parts named here are in that file too), so the folders, files and counts below describe the code as it was on 16 December 2026, not as it is now. For how the app is built today, read `HANDOVER.md` and its folder map. Plans in this file that were later dropped or changed:
 >
 > - **Fortune telling** (the oracle arts, `OracleModule`, `ORACLES` and the `fortune` section) was taken out on Po's request on 16 December 2026 (HANDOVER "Fortune telling removed").
 > - **Step 13's planned sections** (spellcraft, herbs, witchcraft, pagan traditions, local beliefs about magic) were never built. Herbs and remedies were started and scrapped on 17 December 2026, when Po asked for the app to be all about fortune and faith (สายมู). The sections built instead are Charms, Places to pray, Dream meanings, Festivals and offerings, Signs and everyday beliefs, Lucky names and numbers and Lucky home (HANDOVER "History").

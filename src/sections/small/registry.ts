@@ -3,7 +3,7 @@
 // question. It has no ArtId, can't be ticked in "What to see", and never joins the combined answer.
 //
 // To add one: its rules and words in this folder, its card in src/pages/small/, and one entry here
-// (HANDOVER "Short readings (J98)"). An art that answers two questions, such as what your birth day
+// (HANDOVER "Short readings"). An art that answers two questions, such as what your birth day
 // means and what today is, has two entries, one for each card.
 import type { ReactNode } from 'react'
 import type { CultureId } from '../../arts/ids.ts'

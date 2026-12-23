@@ -1,4 +1,4 @@
-// The arts that load on their own (J97, HANDOVER "Arts that load on their own"): every art after the
+// The arts that load on their own (J97, HANDOVER "How to add an art"): every art after the
 // first nine. The first nine are in the registry's own file, which Home loads for everyone. A later
 // art gets one line here and one in lateParts.ts, and its files are fetched only for someone who chose it.
 //

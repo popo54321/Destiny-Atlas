@@ -84,7 +84,7 @@
   /* Readings and Compatibility in two columns. The rules lean only on the shell's own wrapper
      (main.page-read or main.page-match, then .page-body) and on the shared .card and
      .art-section classes, not on the pages' own parts, so they keep working when a page's
-     inside changes (HANDOVER "A computer layout of its own").
+     inside changes (HANDOVER "The computer layout").
      - Plain wrapper <div>s (no .card, no role) that hold cards are see-through (display:
        contents), up to three levels down, so their cards land in the two columns.
      - A card (div, section, article or aside with .card) or an art's section takes one column

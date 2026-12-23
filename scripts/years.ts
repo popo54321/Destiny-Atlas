@@ -1,5 +1,5 @@
 /// <reference lib="dom" />
-// Finds years shown in the wrong count (HANDOVER "The year setting"). Opens every page on a phone-sized
+// Finds years shown in the wrong count (HANDOVER "Years and dates"). Opens every page on a phone-sized
 // screen with everything unfolded, in the four combinations of language and years, and lists each
 // text that shows the other count: 2026 under พ.ศ./BE, or 2569 under ค.ศ./AD.
 //

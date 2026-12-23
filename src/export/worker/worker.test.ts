@@ -1,4 +1,4 @@
-// The export workers (HANDOVER "Faster long exports (J10)"): the message protocol, that the
+// The export workers (HANDOVER "The big export"): the message protocol, that the
 // document made in workers is the same to the byte as buildExport's (and as the golden files),
 // cancelling, and the fallback to the page when no worker can start.
 import { describe, expect, it, vi } from 'vitest'

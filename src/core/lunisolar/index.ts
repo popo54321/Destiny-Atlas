@@ -1,5 +1,5 @@
-// The East Asian lunisolar calendar worked out for one country's clock (HANDOVER, "Japanese lucky
-// days"): the 24 solar terms and the lunar months, each dated by the civil day it falls on there.
+// The East Asian lunisolar calendar worked out for one country's clock (HANDOVER, "The Japanese
+// calendar"): the 24 solar terms and the lunar months, each dated by the civil day it falls on there.
 //
 // The rules are the same everywhere (a month starts on the day of the new moon; the 11th month
 // holds the winter solstice; with 13 months between two solstices, the first one with no principal

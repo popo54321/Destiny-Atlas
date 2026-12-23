@@ -1,7 +1,7 @@
 // Your rooms on the plan (J42): what the home's chart, this year and the person's own directions say
 // about each room a person placed, as kinds the words can carry (roomWords.ts); how a condo's two
 // readings compare; and where Indian Vastu and Japanese home lore (鬼門) would put the same rooms.
-// Sources are listed in HANDOVER, "Your rooms on the plan".
+// Sources: src/sections/house/sources.ts.
 import { solarYearMonth, type Star } from '../../core/luoshu/index.ts'
 import { FLIGHT, mansions, natalChart, norm, periodAt, timely, yearOverlay, type KuaProfile, type MansionStar, type Palace } from './flyingstars.ts'
 import { frontBy, homeAdvice, homeChart, readSectors, yearNoBuilding, type Home, type Sector } from './home.ts'

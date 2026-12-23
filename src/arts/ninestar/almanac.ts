@@ -1,6 +1,6 @@
 // The Japanese almanac day (暦注): the old-calendar date and 六曜, the lucky and unlucky days
 // printed in Japanese calendars, the twelve day officers and the no-digging spells. Every page that
-// prints a Japanese traditional date or a 六曜 reads it from here (HANDOVER, "Japanese lucky days").
+// prints a Japanese traditional date or a 六曜 reads it from here (HANDOVER, "The Japanese calendar").
 //
 // Everything is worked out in Japan's time (core/lunisolar, UTC+9). 六曜 and 不成就日 go by the lunar
 // month; 天赦日, 一粒万倍日, 三隣亡 and 十二直 go by the solar month, and the whole day a solar term
