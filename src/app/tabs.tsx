@@ -5,8 +5,6 @@ import { lazyPage } from '../core/ui/lazyPage.ts'
 import { tr, useLang } from '../i18n/lang.ts'
 import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
 import type { SectionModule, TabEntry, TabProps } from '../sections/types.ts'
-import type { PageLook } from '../systems/pageTheme.ts'
-import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 import { APP_WORDS as W } from './words.ts'
 
 /** The shell's own tabs, which belong to no section. They wear the app's own look (Holy Moo). */
@@ -51,17 +49,9 @@ export const SHELL_TABS: readonly TabEntry[] = [
 /** The first tab, opened by an empty or unknown address. */
 export const HOME = 'home'
 
-/** A tab with the look it wears. */
-export interface Tab extends TabEntry {
-  look: PageLook
-}
-
 /** Every tab, the shell's and the sections', in TAB_ORDER; tabs not listed there go last, section by section. */
-export function buildTabs(sections: readonly SectionModule[] = SECTIONS): Tab[] {
-  const all: Tab[] = [
-    ...SHELL_TABS.map((t) => ({ ...t, look: ATLAS_LOOK })),
-    ...sections.flatMap((s) => s.tabs.map((t) => ({ ...t, look: s.look }))),
-  ]
+export function buildTabs(sections: readonly SectionModule[] = SECTIONS): TabEntry[] {
+  const all = [...SHELL_TABS, ...sections.flatMap((s) => s.tabs)]
   const rank = (id: string) => {
     const i = TAB_ORDER.indexOf(id)
     return i < 0 ? TAB_ORDER.length : i
@@ -69,10 +59,10 @@ export function buildTabs(sections: readonly SectionModule[] = SECTIONS): Tab[] 
   return all.sort((a, b) => rank(a.id) - rank(b.id))
 }
 
-export const TABS: readonly Tab[] = buildTabs()
+export const TABS: readonly TabEntry[] = buildTabs()
 
 /** The tab an address opens: a tab's own id or one of its old aliases, else the home page (so the old #fortune and #iching, from the fortune telling that was removed, and #herbs, from the herbs and remedies that were scrapped, open the home page). */
-export function tabOf(hash: string, tabs: readonly Tab[] = TABS): Tab {
+export function tabOf(hash: string, tabs: readonly TabEntry[] = TABS): TabEntry {
   const h = hash.replace(/^#/, '')
   return tabs.find((t) => t.id === h) ?? tabs.find((t) => t.aliases?.includes(h)) ?? tabs.find((t) => t.id === HOME)!
 }

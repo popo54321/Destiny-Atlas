@@ -7,7 +7,7 @@ import type { Yoga } from './yogas.types.ts'
 /**
  * Share of births, in percent, that have each pattern at all and without a weakness. Measured with
  * findYogas over 40,000 random births between 1940 and 2025 in Thailand (20,000 all over the world
- * gave the same to within half a point). rarity.test.ts measures a smaller set again.
+ * gave the same to within half a point). personal.test.ts measures a smaller set again.
  */
 export const SHARE: Record<string, { has: number; clear: number }> = {
   raja: { has: 86, clear: 30 },

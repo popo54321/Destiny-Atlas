@@ -1,34 +1,11 @@
 // Adapter from a ChartResult to the plain object the "copy for Claude" export expects
 // (src/export/).
-import type { Branch, Stem } from '../../core/ganzhi/index.ts'
+import type { BaziChartInput } from '../../arts/bazi/claude/types.ts'
 import type { ChartResult } from './chart.ts'
 import { birthdayIn } from '../../core/time/age.ts'
 import { isoOf, pad2 } from '../../core/time/index.ts'
 
-interface ExportPillar {
-  stem: Stem
-  branch: Branch
-}
-
-export interface ExportChart {
-  subject: {
-    name?: string
-    gender?: 'male' | 'female'
-    birth: {
-      localDateTime: string
-      timezone: string
-      location?: { name?: string; latitude?: number; longitude?: number }
-      hourKnown: boolean
-      solarTimeCorrected?: boolean
-    }
-  }
-  pillars: { year: ExportPillar; month: ExportPillar; day: ExportPillar; hour: ExportPillar | null }
-  luckPillars?: { startAge: number; startYear: number; startDate?: string; stem: Stem; branch: Branch }[]
-  notes?: string[]
-}
-
-
-export function toExportChart(r: ChartResult, extra: { name?: string; latitude?: number } = {}): ExportChart {
+export function toExportChart(r: ChartResult, extra: { name?: string; latitude?: number } = {}): BaziChartInput {
   const { input } = r
   const t = input.time ?? { hour: 12, minute: 0 }
   const by = Object.fromEntries(r.pillars.map((p) => [p.key, { stem: p.stem, branch: p.branch }]))

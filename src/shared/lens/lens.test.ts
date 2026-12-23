@@ -3,7 +3,7 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { FIRST_NINE, ORDER, firstNine } from '../../arts/base.ts'
 import { chosenArts, loadArt, pageChoice } from '../../calendar/gooddays/choices.ts'
-import { _resetLensCache, getLensState, inFilter, isLens, isWide, lensArts, lensCulture, lensCultures, lensFamily, lensOf, lensView, readLens, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, wholeFamily, THAI_CHINESE, type Lens } from './lens.ts'
+import { _resetLensCache, getLensState, inFilter, isLens, isWide, lensArts, lensCulture, lensCultures, lensOf, lensView, readLens, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, wholeFamily, THAI_CHINESE, type Lens } from './lens.ts'
 import { lensLabel, shortLensLabel } from './lensLabel.ts'
 
 /** The three East Asian cultures: the family button's choice. */
@@ -47,7 +47,6 @@ describe('what each choice holds', () => {
     expect(isLens('mix:thai+chinese')).toBe(true)
     for (const bad of ['mix:', 'mix:thai', 'mix:thai+martian', 'mix:thai+thai', 'mix:thai+art.tarot', 'mix:thai-chinese']) expect(isLens(bad), bad).toBe(false)
     expect([...lensArts('mix:thai+chinese')].sort()).toEqual(['bazi', 'flyingstars', 'thai', 'ziwei'])
-    expect(lensFamily('mix:thai+chinese')).toBeNull()
     expect(lensLabel('mix:thai+chinese', 'en')).toBe('Thai + Chinese')
     expect(lensLabel('mix:thai+chinese', 'th')).toBe('ไทย + จีน')
   })
@@ -68,7 +67,6 @@ describe('what each choice holds', () => {
   it('one art holds only that art', () => {
     expect(lensArts('art:ziwei')).toEqual(['ziwei'])
     expect(lensCulture('art:ziwei')).toBe('chinese')
-    expect(lensFamily('art:ziwei')).toBe('east')
   })
   it('knows a real choice from a made-up one', () => {
     expect(isLens('culture:thai')).toBe(true)

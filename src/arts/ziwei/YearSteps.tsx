@@ -1,6 +1,7 @@
 // The board's year and month: back and forward, and the chosen year in twelve lines (J84,
 // ziwei-fengshui.md, rule 4). The lines read better than the board on a phone.
 import { Lunar } from 'lunar-typescript'
+import { shiftMonth } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { shortDate, yearIn } from '../../i18n/dates.ts'
 import type { ZiweiChart } from './chart.ts'
@@ -34,8 +35,7 @@ export function YearSteps({ chart, at, now, onChange }: { chart: ZiweiChart; at:
   const first = chart.input.lunarYear
   const last = first + 99
   const move = (n: number): (() => void) | undefined => {
-    const m = at.year * 12 + at.month - 1 + n
-    const to = { year: Math.floor(m / 12), month: (m % 12) + 1 }
+    const to = shiftMonth(at, n)
     return to.year < first || to.year > last ? undefined : () => onChange(to)
   }
   const isNow = at.year === now.year && at.month === now.month

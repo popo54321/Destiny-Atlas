@@ -26,7 +26,6 @@ export interface ChantWords {
   then: string
   size: string
   sizes: Record<'medium' | 'large' | 'larger' | 'largest', string>
-  sounds: string
   soundKey: string
   means: string
   meansEach: string

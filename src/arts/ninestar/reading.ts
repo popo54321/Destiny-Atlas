@@ -19,6 +19,7 @@ import { PALACE_TONE } from './texts.ts'
 import { lowerTone, periodEnd, starHits, visitor } from './hits.ts'
 import { HIT_WORDS } from './hitWords.ts'
 import { moveMonths } from './trip/plan.ts'
+import { shiftMonth } from '../../core/time/index.ts'
 import { SHORT_MONTHS_EN } from '../../i18n/dates.ts'
 import { EN, NINESTAR_WORDS, type NineStarWords, type PeriodDirs } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
@@ -133,8 +134,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
   const months: string[] = []
   const tones: { start: string; palace: Palace }[] = []
   for (let i = 0; i < 12; i++) {
-    const m = ((now.month - 1 + i) % 12) + 1
-    const y = now.year + Math.floor((now.month - 1 + i) / 12)
+    const { year: y, month: m } = shiftMonth(now, i)
     const p = monthPeriod(c, y, m)
     const d = dirSummary(p.dirs, w)
     tones.push({ start: w.date(monthStartOf(y, m)), palace: p.mine })
@@ -207,8 +207,7 @@ export function nineStarText(c: NineStarChart, name?: string, today: Date = new 
     lines.push(`Year from 4 Feb ${y}: centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; good ${list(d.good) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}${hitText(p)}`)
   }
   for (let i = 0; i < 6; i++) {
-    const m = ((now.month - 1 + i) % 12) + 1
-    const y = now.year + Math.floor((now.month - 1 + i) / 12)
+    const { year: y, month: m } = shiftMonth(now, i)
     const p = monthPeriod(c, y, m)
     const d = dirSummary(p.dirs)
     const start = monthStartOf(y, m)

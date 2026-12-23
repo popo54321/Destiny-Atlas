@@ -750,7 +750,6 @@ export const TH: BaziWords = {
     title: 'คนในครอบครัวและช่วงวัยของชีวิต',
     plainTitle: 'คนในครอบครัวและช่วงวัยของชีวิต',
     intro: 'แต่ละเสาคือช่วงหนึ่งของชีวิต เทพบนเสานั้นบอกว่าช่วงนั้นเป็นอย่างไร',
-    life: FAMILY_LIFE,
     bullet: (o) =>
       `เสา${P[o.key]} ${o.stem}${o.branch} (${FAMILY_LIFE[o.key]}): ${god(o.god)}${o.fromBranch ? ' (จากกิ่งดิน)' : ''} ${o.tone === 'supportive' ? 'ดี' : o.tone === 'demanding' ? 'ต้องระวัง' : 'เป็นกลาง'} เรื่อง${THEME[o.god].short}เด่นในช่วงนี้`,
     plainSupportive: (areas) => (areas.length ? `ช่วงที่หนุนคุณมากที่สุด: ${list(areas.map((k) => AREA_PLAIN[k]))}` : 'ทุกช่วงต้องขยันแล้วจะได้ผล'),

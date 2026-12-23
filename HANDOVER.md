@@ -2416,3 +2416,21 @@ Edits outside the arts and `src/calendar/`: none but the nine golden files.
 Already in HANDOVER.md, "How to run and work": the test set-up, trying another date, the folded golden files, `npm run offline`. ROADMAP has "To look up again" for the tables that end.
 - `android.yml` on `main` builds only a version with no release yet, after the tests; on a pull request it no longer runs for `src/install/`. HANDOVER says so.
 - **For the open jobs (J114, J118, J121, J123):** a page test imports `box, draw, reset, choose, savePeople, PO` from `src/testing/page.tsx`. `localStorage` and React's act flag are there in every test. When merging a test file that both sides changed, keep the new tests and put `draw(…)` where they had the createRoot block. For a golden file under `gooddays-*`, `today.txt` or `page-*`: take either side, then `npx vitest run src/golden -u` and read the diff.
+
+## J121 (added 23 December 2026)
+
+**The split pages.**
+- Year ahead: `YearAheadPage.tsx` keeps the choices and the order of the page. `YearCard.tsx` is the answer card. `MonthCard.tsx` has a month, `Said` (an art's words with its term, also used under "Dates to note") and `ToneKey`. `yearOnly` is in `src/yearahead/yearAhead.ts`.
+- Compatibility: `MatchPage.tsx` keeps the two people, the comparison and `summaryOf`. `Answer.tsx` has the answer card and `WhyBlock`; `ArtCard.tsx` one art's card. `summary` is null when each art answers on its own, as in `matchCard`.
+- Good days: `useSearch.ts` keeps the search as one object (`Search`); change a part with `set({ … })`. The arts, the second person and "hide split days" stay on the page. `saveDays` and `savePairDays` in `calendarFile.ts` download the file.
+- Your day: `YourDayRows.tsx` has `Row`, `HolyToday` and `ColourRows`. Whether all colours are open is kept in the card on purpose, so they stay open while the card is worked out again.
+
+**Shared now.** `Swatches` (`src/lucky/Swatches.tsx`) draws colours in a row. `Chips` takes `big` for full buttons (the parts of Charms, Signs, Lucky numbers, Clash year). `startOfSpring(year)` in `core/almanac/solarTerms.ts`; `shiftMonth` in every place that counts months on; `remedyPlanets` in `arts/vedic/plainTexts.ts`.
+
+**One look.** Sections and tabs have no `look`; `applyAtlas()` in `systems/themes.ts` dresses the page once. `systems/pageTheme.ts`, `ATLAS_LOOK` and the root's `data-look` are gone.
+
+**Now wrong in HANDOVER** (line numbers of today): a section's look (547); `Said` in `YearAheadPage.tsx` (569, now `MonthCard.tsx`); `lensFamily` (981, removed, use `lensCultures`); the colours on Home opened by `YourDay.tsx` (1976, now `YourDayRows.tsx`). `names.method` is gone from each art's `base.ts`.
+
+**Merging J118.** Git stops in two files, as its lines have moved. Take this branch's version of both, then put in again:
+- `match/ArtCard.tsx`, `Points`: `role="img"` on `.mt-mark`. `match/Answer.tsx`: `role="group"` on `.mt-bars`.
+- `yearahead/MonthCard.tsx`: `lang={termLang(term, lang)}` on both `.ya-term` in `Said`, with its import; `said-only` for `ya-sr`. `yearahead/YearCard.tsx`: `role="img"` and the longer `aria-label` on `.ya-strip`.

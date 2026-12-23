@@ -20,7 +20,8 @@ function utcMs(t: LocalDateTime): number {
   return d.getTime()
 }
 
-function fromMs(ms: number): LocalDateTime {
+/** A UTC instant as a clock at UTC reads it. */
+export function fromMs(ms: number): LocalDateTime {
   const d = new Date(ms)
   return {
     year: d.getUTCFullYear(),

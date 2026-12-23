@@ -1,7 +1,6 @@
 // Chants and vows (ROADMAP J35): the prayers Thai people say most, in letters large enough to read
 // aloud, and a private list of vows. Two tabs under More, each loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
 
 export const chants: SectionModule = {
@@ -9,7 +8,6 @@ export const chants: SectionModule = {
   name: { en: 'Chants and promises', th: 'บทสวดมนต์และการบน' },
   note: { en: 'Prayers to read aloud, with what they mean, and a private list of the promises you have made', th: 'บทสวดตัวใหญ่ อ่านตามได้ มีความหมายทุกบท และที่จดว่าบนอะไรไว้' },
   arts: [],
-  look: ATLAS_LOOK,
   tabs: [
     {
       id: 'chants',

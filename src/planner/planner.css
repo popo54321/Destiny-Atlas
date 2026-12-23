@@ -18,7 +18,6 @@
 .plan-kind { font-weight: 700; font-size: 0.85rem; }
 .plan-kind.good, .plan-brings .good { color: var(--wood); }
 .plan-kind.bad, .plan-brings .bad { color: var(--fire); }
-.plan-grade { margin-left: auto; font-size: 0.72rem; }
 .plan-brings { font-size: 0.85rem; }
 .plan-links { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .plan-link { font-size: 0.72rem; font-weight: 700; padding: 0 0.35rem; border-radius: 0.5rem; border: 1px solid currentColor; }
@@ -39,7 +38,6 @@
   .plan-day.v-favourable { box-shadow: inset 0 -4px 0 var(--wood); border-left-color: var(--border); }
   .plan-day.v-challenging { box-shadow: inset 0 -4px 0 var(--fire); border-left-color: var(--border); }
   .plan-wd { display: none; }
-  .plan-grade { margin-left: 0; }
   .plan-tip, .plan-brings { font-size: 0.72rem; }
   .plan-kind { font-size: 0.75rem; }
 }
@@ -93,7 +91,7 @@
   .plan-day.v-favourable { box-shadow: inset 0 -3px 0 var(--wood); }
   .plan-day.v-challenging { box-shadow: inset 0 -3px 0 var(--fire); }
   .plan-date { font-size: 9pt; }
-  .plan-kind, .plan-brings, .plan-link, .plan-grade { font-size: 6.8pt; }
+  .plan-kind, .plan-brings, .plan-link { font-size: 6.8pt; }
   .plan-tip, .plan-foot { font-size: 6.3pt; }
   .plan-term { display: none; }
   .plan-dot { width: 6pt; height: 6pt; }

@@ -8,7 +8,7 @@ import { SIGN_TOPICS, type Sign, type SignTopic } from '../../sections/signs/typ
 import { FIRST_SIX, originRank, shownWith, originsIn, type OriginId } from '../../systems/regions.ts'
 
 /** Every phrase a sign answers to: its names, its local names and its search words. */
-export const signIndex = (list: readonly Sign[], options?: SearchOptions): SearchIndex =>
+const signIndex = (list: readonly Sign[], options?: SearchOptions): SearchIndex =>
   searchIndex(list.map((s) => ({ id: s.id, words: [s.names.en, s.names.th, ...(s.names.local?.flatMap((n) => n.text.split(/[・/、 ]/)) ?? []), ...(SIGN_WORDS[s.id] ?? []), ...(s.search ?? [])] })), options)
 
 /** One index a list: the app's own signs and the world's are searched apart. */

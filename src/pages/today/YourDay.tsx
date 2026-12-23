@@ -3,7 +3,7 @@
 // leave for another day, and the lucky colour, direction and number. The answer is the Today
 // page's own (dayAnswer.ts), so the two can never disagree, and it follows "What to see" and
 // "Combine the arts". The arts are read after the page has drawn, a little at a time.
-import { useEffect, useState, type ReactNode } from 'react'
+import { useState } from 'react'
 import type { Grade } from '../../calendar/gooddays/types.ts'
 import { directionWord } from '../../core/almanac/almanac.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
@@ -15,16 +15,12 @@ import type { ArtId } from '../../arts/types.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { noneHas } from '../../arts/registry.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
-import { useFollowed } from '../../shared/lens/customs.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { useInSteps } from '../../shared/useInSteps.ts'
-import { LuckList } from '../../lucky/LuckView.tsx'
-import { tableCard } from '../../lucky/tableCard.ts'
-import { LUCK_VIEW_WORDS } from '../../lucky/viewWords.ts'
-import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import '../../lucky/lucky.css'
 import { answerOfOne, dayAnswer, dayAnswerWork, placeOfSaved, type DayAsk } from './dayAnswer.ts'
+import { ColourRows, HolyToday, Row } from './YourDayRows.tsx'
 import { artShown, dayActs, dayHours, dayLucky, gradeText, luckOrder, type Act } from './dayCard.ts'
 import { artName, load } from './dayParts.ts'
 import { hm, noViewLine } from '../../calendar/gooddays/types.ts'
@@ -38,7 +34,7 @@ import NextHours from './NextHours.tsx'
 import { SetOutLine } from './SetOut.tsx'
 import { SET_OUT_WORDS } from './setOutWords.ts'
 import { artDayLine } from './plainToday.ts'
-import { addDays, isoOf, todayAt, ymdOf } from '../../core/time/index.ts'
+import { addDays, isoOf, todayAt } from '../../core/time/index.ts'
 import { hasPurpose } from '../../core/agree/index.ts'
 import { sayOn, type When } from '../../i18n/thatDay.ts'
 import { useClock } from './useClock.ts'
@@ -50,47 +46,8 @@ import { longDate } from '../../i18n/dates.ts'
 
 const GRADES: readonly Grade[] = ['Excellent', 'Good', 'Fair', 'Avoid']
 
-function Row({ icon, label, children, cls }: { icon: string; label: string; children: ReactNode; cls?: string }) {
-  return (
-    <div className={`yd-row${cls ? ` ${cls}` : ''}`}>
-      <dt>
-        <span aria-hidden="true">{icon}</span> {label}
-      </dt>
-      <dd>{children}</dd>
-    </div>
-  )
-}
-
 /** A stretch's end, empty for midnight. */
 const until = (m: number) => (m >= 1440 ? '' : hm(m))
-
-/** Today's festival or holy day, for the cultures in the choice; its data loads after the card. */
-function HolyToday({ iso, when, lens }: { iso: string; when: When; lens: DayAsk['lens']['lens'] }) {
-  const w = useWords(YOUR_DAY_WORDS)
-  const followed = useFollowed()
-  const [on, setOn] = useState<{ festivals: { id: string; name: { en: string; th?: string } }[]; wanPhra: boolean } | null>(null)
-  useEffect(() => {
-    let live = true
-    import('./holyToday.ts').then((m) => m.holyTodayWhenReady(ymdOf(iso), lens)).then(
-      (is) => live && setOn(is),
-      () => {}, // offline before it was ever loaded: the card does without it
-    )
-    return () => {
-      live = false
-    }
-  }, [iso, lens, followed])
-  if (!on || (!on.festivals.length && !on.wanPhra)) return null
-  return (
-    <Row icon="🪷" label={sayOn(when, w.todayIs)}>
-      {on.festivals.map((f) => (
-        <a key={f.id} href="#festivals" className="yd-link">
-          {tr(f.name)}
-        </a>
-      ))}
-      {on.wanPhra && <span className="yd-line">{w.wanPhra}</span>}
-    </Row>
-  )
-}
 
 /** From this hour of the reader's own clock, today's card also shows tomorrow's colours. */
 const EVENING = 18
@@ -149,6 +106,7 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
   const w = useWords(YOUR_DAY_WORDS)
   const d = useWords(DAILY_WORDS)
   const ready = useInSteps(dayAnswerWork(ask))
+  // Kept here, so the colours stay open while the card is worked out again.
   const [allColours, setAllColours] = useState(false)
   /** The words speak of today; on tomorrow's card they speak of tomorrow. */
   const on = <T,>(s: T): T => sayOn(when, s)
@@ -223,49 +181,7 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
 
       <dl className="yd-rows">
         <HolyToday iso={iso} when={when} lens={lens.lens} />
-        {lucky.wear.length > 0 && (
-          <Row icon="🎨" label={w.wear}>
-            {lucky.wear.map((r) => (
-              <span key={r.occasion.en} className="yd-line luck-swatches yd-colour">
-                {r.colours.map((c) => (
-                  <span key={c.hex + c.name.en} className="luck-swatch">
-                    <span className="luck-dot" style={{ background: c.hex }} aria-hidden="true" />
-                    {tr(c.name, lang)}
-                  </span>
-                ))}
-                {lucky.wear.length > 1 ? <span className="yd-from">{tr(r.occasion, lang)}</span> : from(lucky.art)}
-              </span>
-            ))}
-            {lucky.wear.length > 1 && from(lucky.art)}
-            {lucky.all && (
-              <button type="button" className="btn secondary yd-colours-btn" aria-expanded={allColours} onClick={() => setAllColours(!allColours)} data-no-ask>
-                {allColours ? w.fewerColours : w.allColours}
-              </button>
-            )}
-          </Row>
-        )}
-        {/* Every matter's colour, opened here and not on another page: it is what many Thai readers come for (Po, 23 December 2026). */}
-        {lucky.all && allColours && (
-          <div className="yd-wide yd-colours">
-            <dt>{w.allColours}</dt>
-            <dd>
-              <LuckList list={[on(lucky.all)]} />
-              {lucky.all.table && <SharePicture name="holy-moo-colours" label={pick(LUCK_VIEW_WORDS, lang).share} card={() => tableCard(lucky.all!.table!.rows, ctx.date, lang)} />}
-            </dd>
-          </div>
-        )}
-        {lucky.skip.length > 0 && (
-          <Row icon="🚫" label={w.skip}>
-            <span className="luck-swatches">
-              {lucky.skip.map((c) => (
-                <span key={c.hex + c.name.en} className="luck-swatch">
-                  <span className="luck-dot" style={{ background: c.hex }} aria-hidden="true" />
-                  {tr(c.name, lang)}
-                </span>
-              ))}
-            </span>
-          </Row>
-        )}
+        <ColourRows lucky={lucky} date={ctx.date} when={when} from={from(lucky.art)} open={allColours} setOpen={setAllColours} />
         <Row icon="⏰" label={careful ? w.saferHours : w.bestHours}>
           {!hours.read ? w.noHours : hours.good.length ? hours.good.map(({ slot, now: on }) => (on ? w.nowUntil(until(slot.to)) : w.stretch(hm(slot.from), until(slot.to)))).join(w.thenJoin) : when === 'tomorrow' ? on(w.hoursNone) : <NextHours had={hours.had} ctx={ctx} arts={answer.arts.map((a) => a.art)} own={own} lang={lang} />}
         </Row>

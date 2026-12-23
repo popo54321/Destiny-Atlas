@@ -46,7 +46,7 @@ export function pageChoice(saved: Choice, lens: Lens, combined: boolean): Choice
   if (combined && inLens.length > 1) return 'all'
   return inLens[0] ?? saved
 }
-export const artsOf = (c: Choice): ArtId[] => (c === 'all' ? ART_ORDER : isCultures(c) ? ART_ORDER.filter((a) => lensArts(c).includes(a)) : [c as ArtId])
+const artsOf = (c: Choice): ArtId[] => (c === 'all' ? ART_ORDER : isCultures(c) ? ART_ORDER.filter((a) => lensArts(c).includes(a)) : [c as ArtId])
 /** The name of an art inside its culture's row (the Chinese almanac row would otherwise just say "Chinese"). */
 const IN_GROUP: Partial<Record<ArtId, Tr>> = NAME_IN_GROUP
 export const artName = (a: ArtId, lang: Lang) => artNameIn(a, lang)

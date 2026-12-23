@@ -134,6 +134,12 @@ function venusInD9(c: VedicChart): 'better' | 'worse' | null {
 const civilWeekday = (ms: number, timeZone: string) => WEEKDAY_EN.indexOf(new Intl.DateTimeFormat('en-GB', { timeZone, weekday: 'long' }).format(new Date(ms)))
 
 /** Everyday text for every section the Vedic reading can produce, keyed by section id, in the language of the word set. */
+/** The planets to give a remedy for, four at most: the running chapters' lords, the rising sign's, then the weak ones. */
+export function remedyPlanets(c: VedicChart, { now }: VedicExtras, strength: StrengthFn): Graha[] {
+  const all = [...(now ? [now.maha.lord, now.antar.lord] : []), SIGN_LORD[c.lagna.sign], ...GRAHAS.filter((p) => strength(c, p) === 'weak')]
+  return [...new Set(all)].slice(0, 4)
+}
+
 export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'male' | 'female'; today: Date; strength: StrengthFn }, w: VedicWords): VedicPlain {
   const { strength } = opts
   const P = w.plain
@@ -304,16 +310,7 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   }
 
   // 15. Remedies
-  const picks: Graha[] = []
-  const add = (p: Graha) => {
-    if (!picks.includes(p) && picks.length < 4) picks.push(p)
-  }
-  if (now) {
-    add(now.maha.lord)
-    add(now.antar.lord)
-  }
-  add(lagnaLord)
-  for (const p of GRAHAS) if (strength(c, p) === 'weak') add(p)
+  const picks = remedyPlanets(c, ex, strength)
   S.remedies = {
     title: P.remedies.title,
     plain: [P.remedies.intro(picks), P.remedies.example(picks[0]), P.remedies.end],

@@ -3,7 +3,7 @@ import './everyArt.ts'
 import { ART_NAMES, ART_ORDER } from '../calendar/gooddays/types.ts'
 import { EXPORT_ARTS } from '../export/calendar/document.ts'
 import { ARTICLES, ARTICLES_TH } from '../learn/articles/index.ts'
-import { ALL_GROUPED, FAMILIES, GROUPS, groupOfArt } from '../systems/groups.ts'
+import { FAMILIES, GROUPS, groupOfArt } from '../systems/groups.ts'
 import { SYSTEMS } from '../systems/systems.ts'
 import { THEMES } from '../systems/themes.ts'
 import { ARTS, ART_BASE, ART_IDS, FIRST_NINE, ORDER, firstNine, hasSlot } from './registry.ts'
@@ -41,7 +41,7 @@ describe('art registry', () => {
     expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan', 'javabali'])
     expect(SYSTEMS.map((s) => s.id)).toEqual([...ORDER.info])
     expect(ART_ORDER).toEqual([...ORDER.info])
-    expect(ALL_GROUPED).toEqual([...ORDER.culture])
+    expect(GROUPS.flatMap((g) => g.arts)).toEqual([...ORDER.culture])
     expect(EXPORT_ARTS.map((a) => a.id)).toEqual([...ORDER.culture])
     expect(Object.keys(THEMES)).toEqual([...ORDER.culture])
     // The arts' articles in the registry's order, then the one on how they are combined (core/agree).
@@ -66,7 +66,7 @@ describe('art registry', () => {
       expect(THEMES[id], id).toBe(a.theme)
       expect(a.theme.accent, id).toMatch(/^#[0-9a-f]{6}$/)
       expect(ART_NAMES[id].name, id).toBe(a.names.short.en)
-      for (const s of [a.names.short.en, a.names.short.th, a.names.native, a.names.method, a.names.calendar.name.en, a.names.calendar.name.th, a.names.calendar.native, a.names.exportLabel[0], a.names.exportLabel[1], a.names.exportTh]) {
+      for (const s of [a.names.short.en, a.names.short.th, a.names.native, a.names.calendar.name.en, a.names.calendar.name.th, a.names.calendar.native, a.names.exportLabel[0], a.names.exportLabel[1], a.names.exportTh]) {
         expect((s ?? '').trim(), id).not.toBe('')
       }
     }

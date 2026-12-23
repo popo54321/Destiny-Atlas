@@ -2,6 +2,7 @@
 // Two presses and no dragging, so it works the same by finger, mouse and keyboard.
 import { useState, type ReactNode } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { ROWS, type KuaProfile, type NatalChart, type Palace } from './flyingstars.ts'
 import type { Home } from './home.ts'
@@ -39,11 +40,7 @@ export function RoomPlan({ home, chart, kua, today, others = [], onChange, onBed
       <h4>{w.title}</h4>
       <p className="small" data-no-ask>{w.how}</p>
       <div className="fs-room-picks" role="group" aria-label={w.pick}>
-        {ROOM_KINDS.map((k) => (
-          <button key={k} type="button" className={`person-chip${k === kind ? ' active' : ''}`} aria-pressed={k === kind} onClick={() => setKind(k)}>
-            <span aria-hidden="true">{ICON[k]}</span> {w.room[k]}
-          </button>
-        ))}
+        <Chips options={ROOM_KINDS.map((id) => ({ id, label: <><span aria-hidden="true">{ICON[id]}</span> {w.room[id]}</> }))} value={kind} onChange={setKind} />
       </div>
       <div className="fs-plan" role="group" aria-label={w.grid}>
         {ROWS.flat().map((p) => {

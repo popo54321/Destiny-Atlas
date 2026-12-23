@@ -1,5 +1,5 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { Element } from '../../core/luoshu/index.ts'
 import type { FormationId, MansionStar, Mountain, NatalChart, Palace, Star, Timeliness } from './flyingstars.ts'
 import type { ROOM_TEXT, FlyingStarText } from './texts.ts'

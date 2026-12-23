@@ -3,6 +3,7 @@
 // these through the registry (ARTS.bazi.yearAhead). The chart is the one the Good days person
 // already keeps, so nothing is worked out once per window.
 import { Lunar, Solar } from 'lunar-typescript'
+import { startOfSpring } from '../../core/almanac/solarTerms.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { Branch, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import type { YMD } from '../../core/time/index.ts'
@@ -46,8 +47,7 @@ export function baziMonth(p: GdPerson, { year: y, month: m }: { year: number; mo
 export function baziEvents(p: GdPerson, from: number, to: number, w: YaWords): YaEvent[] {
   const out: YaEvent[] = []
   for (let y = ymdOf(from).year; y <= ymdOf(to).year + 1; y++) {
-    const lichun = Lunar.fromYmd(y, 1, 1).getJieQiTable()['立春']
-    const d: YMD = { year: lichun.getYear(), month: lichun.getMonth(), day: lichun.getDay() }
+    const d = startOfSpring(y)
     const t = msOf(d)
     if (t < from || t >= to) continue
     const gz = Lunar.fromYmd(y, 1, 1).getYearInGanZhiExact()

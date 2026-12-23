@@ -45,7 +45,7 @@ interface Props {
 
 /**
  * The answer card (ROADMAP J18): the verdict for the day, what to do, right now and the good
- * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayWhy).
+ * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayReading.tsx).
  */
 export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own, word, silent, children }: Props) {
   const w = pick(W)

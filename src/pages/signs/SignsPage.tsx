@@ -3,6 +3,7 @@
 // The search box (ROADMAP J31) is the main way in; the topic and the tradition are filters. The data is in
 // src/sections/signs/data.ts.
 import { useMemo, useState } from 'react'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
@@ -272,11 +273,7 @@ export default function SignsPage() {
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
-        {(['signs', 'moles', 'undoWays'] as const).map((s) => (
-          <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
-            {w[s]}
-          </button>
-        ))}
+        <Chips big options={(['signs', 'moles', 'undoWays'] as const).map((id) => ({ id, label: w[id] }))} value={shelf} onChange={setShelf} />
       </div>
       {shelf === 'moles' ? (
         <Moles />

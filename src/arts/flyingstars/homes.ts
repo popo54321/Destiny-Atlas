@@ -34,7 +34,7 @@ export interface Home {
   outside?: OutsidePlan
 }
 
-/** `updated`: when it was last changed, ISO time. Missing on homes saved before J125. Only for joining a file (`joinHomes`); no reading sees it. */
+/** `updated`: when it was last changed, ISO time. Missing on homes saved before J125. Only for joining a file (people/personal.ts); no reading sees it. */
 type SavedHome = Home & { updated?: string }
 
 const isBearing = (x: unknown): x is number => typeof x === 'number' && x >= 0 && x < 360

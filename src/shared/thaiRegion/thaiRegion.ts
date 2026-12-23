@@ -3,7 +3,7 @@
 // does any value this version doesn't know. 'chiangmai' is the north (J57). To add the Tai Lue month
 // count, add 'tailue' to REGIONS, its words to words.ts and its rules to thaiDay: every
 // place that keeps worked-out days already has the region in its key (memo.ts, agree.ts `run`,
-// month/dates.ts `tradMonth`, notify.ts `plan`, GoodDaysView `read`).
+// calendar/month/dates.ts `tradMonth`, notify.ts `plan`, GoodDaysView.tsx `read`).
 import { createStore } from '../../core/store/createStore.ts'
 import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'

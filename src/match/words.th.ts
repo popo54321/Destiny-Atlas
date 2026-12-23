@@ -3,7 +3,6 @@
 // the Thai names follow each art's own Thai word set: ธาตุประจำตัว and the สิบเทพ
 // names from Bazi, ตำหนัก for Zi Wei palaces, เลขกัว for feng shui, ลัคนา and
 // ราศี for the signs. The Hindu words are in src/arts/vedic/matchWords.th.ts.
-import { thaiList } from '../i18n/thai.ts'
 import { SAJU_MATCH_TH } from '../arts/saju/matchWords.th.ts'
 import { BAZI_MATCH_TH } from '../arts/bazi/matchWords.th.ts'
 import type { Aspect } from '../arts/western/western.ts'
@@ -15,8 +14,6 @@ import { ZIWEI_MATCH_TH } from '../arts/ziwei/matchWords.th.ts'
 import { NINESTAR_MATCH_TH } from '../arts/ninestar/matchWords.th.ts'
 import { FLYINGSTARS_MATCH_TH } from '../arts/flyingstars/matchWords.th.ts'
 
-const list = thaiList
-
 const POINT: Record<Aspect['a'], string> = {
   Sun: 'ดาวอาทิตย์', Moon: 'ดาวจันทร์', Mercury: 'ดาวพุธ', Venus: 'ดาวศุกร์', Mars: 'ดาวอังคาร', Jupiter: 'ดาวพฤหัสบดี', Saturn: 'ดาวเสาร์',
   Uranus: 'ดาวยูเรนัส', Neptune: 'ดาวเนปจูน', Pluto: 'ดาวพลูโต', Node: 'โหนดเหนือ', Lilith: 'ลิลิธ', Ascendant: 'ลัคนา', Midheaven: 'จุดกลางฟ้า (จุดการงาน)',
@@ -24,9 +21,7 @@ const POINT: Record<Aspect['a'], string> = {
 const W_ELEMENT: Record<string, string> = { Fire: 'ไฟ', Earth: 'ดิน', Air: 'ลม', Water: 'น้ำ' }
 const BODY = { Sun: 'ดาวอาทิตย์', Moon: 'ดาวจันทร์' } as const
 
-
 export const TH: MatchWords = {
-  list,
   headline: {
     good: { love: 'คู่ที่เข้ากันดี', business: 'คู่ทำงานที่เข้ากันดี', coworker: 'ทำงานด้วยกันง่าย', friend: 'เป็นเพื่อนกันได้สบายๆ', parent: 'พ่อแม่ลูกที่ผูกพันกันดี', siblings: 'พี่น้องที่สนิทกัน' },
     mixed: { love: 'มีทั้งเรื่องที่เข้ากันง่ายและเรื่องที่ต้องปรับเข้าหากัน', business: 'ทำงานด้วยกันได้ถ้าแบ่งหน้าที่ชัด', coworker: 'ทำงานด้วยกันได้ถ้าแบ่งหน้าที่ชัด', friend: 'เป็นเพื่อนที่ดี แต่ต้องรู้จักให้และรับ', parent: 'รักกันดี แต่ขัดใจกันบ้าง', siblings: 'สนิทกัน แต่ก็แข่งกันบ้างตามประสาพี่น้อง' },

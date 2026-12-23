@@ -1,5 +1,7 @@
 // Time helpers: time-zone offsets and true solar time.
 
+import { fromMs } from '../../core/almanac/time.ts'
+
 export interface LocalDateTime {
   year: number
   month: number // 1-12
@@ -58,15 +60,7 @@ export function localToUtc(t: LocalDateTime, timeZone: string): number {
 
 /** Read a UTC instant as wall-clock time at a fixed offset (minutes east of UTC). */
 export function utcToFixedOffset(utcMillis: number, offsetMinutes: number): LocalDateTime & { second: number } {
-  const d = new Date(utcMillis + offsetMinutes * 60000)
-  return {
-    year: d.getUTCFullYear(),
-    month: d.getUTCMonth() + 1,
-    day: d.getUTCDate(),
-    hour: d.getUTCHours(),
-    minute: d.getUTCMinutes(),
-    second: d.getUTCSeconds(),
-  }
+  return fromMs(utcMillis + offsetMinutes * 60000)
 }
 
 /**

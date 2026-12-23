@@ -2,6 +2,7 @@
 // one that goes with their birth details, and the choice is for this look only.
 import type { Count } from '../../core/tibetan/seat.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
+import { Chips } from '../answer/Chips.tsx'
 import { COUNT_WORDS } from './countWords.ts'
 import './seat.css'
 
@@ -11,11 +12,7 @@ export function CountButtons({ count, onChange }: { count: Count; onChange: (c: 
   return (
     <div data-no-ask>
       <div className="seat-counts" role="group" aria-label={w.why}>
-        {(['man', 'woman'] as const).map((c) => (
-          <button key={c} type="button" className={`btn${c === count ? '' : ' secondary'}`} aria-pressed={c === count} onClick={() => onChange(c)}>
-            {w[c]}
-          </button>
-        ))}
+        <Chips big options={(['man', 'woman'] as const).map((id) => ({ id, label: w[id] }))} value={count} onChange={onChange} />
       </div>
       <p className="small muted">{w.why}</p>
     </div>

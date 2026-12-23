@@ -49,9 +49,11 @@ describe('Good days times for any town', () => {
 
   it('offers another town in Thai and English, next to Bangkok and the birth place, in the Adjust panel', () => {
     // Since J20 the search sits in the panel behind Adjust (SearchControls); the page shows what it searches for.
-    const noop = () => {}
     const controls = (lang: 'en' | 'th') => (
-      <SearchControls purposeId="contract" setPurposeId={noop} from="2026-12-15" setFrom={noop} daysText="30" setDaysText={noop} span={30} when="all" setWhen={noop} sortBy="score" setSortBy={noop} placeChoice="bangkok" setPlaceChoice={noop} town={null} setTown={noop} place={BANGKOK} placeName="Bangkok" daytime={false} setDaytime={noop} useChart setUseChart={noop} who={null} lang={lang} />
+      <SearchControls
+        search={{ purposeId: 'contract', from: '2026-12-15', daysText: '30', when: 'all', sortBy: 'score', placeChoice: 'bangkok', town: null, daytime: false, useChart: true }}
+        set={() => {}} span={30} place={BANGKOK} placeName="Bangkok" who={null} lang={lang}
+      />
     )
     const th = inLang('th', () => renderToString(controls('th')))
     expect(th).toContain('กรุงเทพฯ')

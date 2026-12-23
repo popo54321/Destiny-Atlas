@@ -8,7 +8,7 @@ import { daysBetween, kindOf, lastDay, mainDay } from '../../sections/festivals/
 import { addDays, isoOf, weekdayOf, type YMD } from '../../core/time/date.ts'
 import { shownWith, type OriginId } from '../../systems/regions.ts'
 
-export { daysBetween, lastDay }
+export { daysBetween }
 
 export interface Dated {
   f: Festival

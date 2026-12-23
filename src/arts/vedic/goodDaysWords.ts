@@ -1,7 +1,7 @@
 // The words Hindu astrology's Good days scorer (goodDays.ts) writes: reasons, warnings, best
 // times, choghadiya labels and notes, in English. The Thai is in goodDaysWords.th.ts and the plain
-// screen words in goodDaysWords.plain(.th).ts. src/calendar/gooddays/words.ts puts these in
-// GoodDaysWords as its vedic part, so the text is exactly as before.
+// screen words in goodDaysWords.plain(.th).ts. calendar/gooddays/wordSet.ts puts them
+// under `vedic`.
 import { DAY_NAME } from '../../calendar/gooddays/weekdays.ts'
 import { LUNAR_MONTHS, TARAS } from './panchang.ts'
 import { NAKSHATRAS, YOGAS, karanaName, tithiName } from './vedic.ts'

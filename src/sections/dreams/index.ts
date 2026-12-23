@@ -2,7 +2,6 @@
 // what the Thai, Chinese and Western dream books say it means, with the lucky
 // numbers the Thai books give. One tab, loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
 
 export const dreams: SectionModule = {
@@ -10,7 +9,6 @@ export const dreams: SectionModule = {
   name: { en: 'Dream meanings', th: 'ทำนายฝัน' },
   note: { en: 'What a dream means in Thai, Chinese, Western and other dream books, and its lucky numbers', th: 'ฝันแบบนี้ ตำราไทย จีน ตะวันตก และที่อื่นว่าหมายถึงอะไร พร้อมเลขมงคลจากความฝัน' },
   arts: [],
-  look: ATLAS_LOOK,
   tabs: [
     {
       id: 'dreams',

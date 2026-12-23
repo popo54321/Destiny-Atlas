@@ -2,6 +2,7 @@
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import { tr, type Lang, type Tr } from '../i18n/lang.ts'
 import { elementGuide, type ElementUse } from './elements.ts'
+import { Swatches } from '../lucky/Swatches.tsx'
 import { AskAi } from '../shared/askai/AskAi.tsx'
 import './planner.css'
 
@@ -42,26 +43,13 @@ const W = {
   },
 }
 
-function Swatches({ u, lang }: { u: ElementUse; lang: Lang }) {
-  return (
-    <span className="luck-swatches">
-      {u.colours.map((c) => (
-        <span key={c.hex} className="luck-swatch">
-          <span className="luck-dot" style={{ background: c.hex }} aria-hidden="true" />
-          {tr(c.name, lang)}
-        </span>
-      ))}
-    </span>
-  )
-}
-
 function Helps({ u, face, head, lang }: { u: ElementUse; face: Tr | null; head: Tr; lang: Lang }) {
   return (
     <div className="el-block helps">
       <h4>{tr(head, lang)}</h4>
       <dl>
         <dt>{tr(W.colours, lang)}</dt>
-        <dd><Swatches u={u} lang={lang} /></dd>
+        <dd><Swatches colours={u.colours} /></dd>
         <dt>{tr(W.directions, lang)}</dt>
         <dd>
           {tr(u.directions, lang)}
@@ -99,7 +87,7 @@ export function ElementGuideCard({ person, lang, ask }: { person: GdPerson; lang
           <p className="small">{tr(W.lessLead, lang)}</p>
           <dl>
             <dt>{tr(W.coloursLess, lang)}</dt>
-            <dd><Swatches u={u} lang={lang} /></dd>
+            <dd><Swatches colours={u.colours} /></dd>
             <dt>{tr(W.directionsLess, lang)}</dt>
             <dd>
               {tr(u.directions, lang)}

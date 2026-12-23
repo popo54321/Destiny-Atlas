@@ -17,7 +17,7 @@ export interface DailyWords {
   // The rows
   area: Record<DailyArea, string>
   level: Record<AreaLevel, string>
-  /** One everyday line for each area and level. They take turns by date (`lineFor`), so eight means none comes back within a week. */
+  /** One everyday line for each area and level. They take turns by date (`lineAt`), so eight means none comes back within a week. */
   line: Record<DailyArea, Record<AreaLevel, readonly string[]>>
   best: string
   /** The same on a day to leave big things alone. */

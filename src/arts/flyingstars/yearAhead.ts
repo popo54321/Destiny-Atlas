@@ -4,9 +4,9 @@
 // luck, never the person a good or bad month, so nothing here is rated. A home's own chart is read
 // on the Feng shui calendar, where the homes are saved.
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
-import type { YMD } from '../../calendar/gooddays/types.ts'
 import { solarYearMonth, type Star } from '../../core/luoshu/index.ts'
-import { Lunar, Solar } from 'lunar-typescript'
+import { Solar } from 'lunar-typescript'
+import { startOfSpring } from '../../core/almanac/solarTerms.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
@@ -60,8 +60,7 @@ export function yearMonth(p: GdPerson, { mid }: { mid: number }, w: YaWords): Ar
 export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): YaEvent[] {
   const out: YaEvent[] = []
   for (let year = ymdOf(from).year; year <= ymdOf(to).year; year++) {
-    const lichun = Lunar.fromYmd(year, 1, 1).getJieQiTable()['立春']
-    const date: YMD = { year: lichun.getYear(), month: lichun.getMonth(), day: lichun.getDay() }
+    const date = startOfSpring(year)
     const t = msOf(date)
     if (t < from || t >= to) continue
     const o = yearOverlay(year)

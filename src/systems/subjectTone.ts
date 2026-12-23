@@ -52,7 +52,7 @@ export const ZIWEI_TONE: Record<MainStar, Partial<Record<PalaceName, Tone>>> = {
   破軍: { 夫妻: care, 財帛: care, 疾厄: care, 父母: care, 兄弟: care },
 }
 
-/** The partner Saju's day branch describes (`partnerPlain`): an easy match, or one that asks for care. */
+/** The partner Saju's day branch describes: an easy match, or one that asks for care. */
 export const SAJU_PARTNER_TONE: Record<TenGod, Tone | undefined> = {
   比肩: care, 劫财: care, 食神: easy, 伤官: care, 偏财: undefined, 正财: easy, 七杀: care, 正官: easy, 偏印: care, 正印: easy,
 }

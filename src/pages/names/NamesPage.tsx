@@ -3,6 +3,7 @@
 // day. Everything is worked out in the browser (check.ts). Checking and finding names was taken out
 // on 22 December 2026 (Po: names are too subjective and personal).
 import { personLabel } from '../../people/people.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { useEffect, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
@@ -54,11 +55,7 @@ export default function NamesPage({ go }: TabProps) {
         <ThaiWay text={w.thaiResult} />
       </ShelfIntro>
       <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
-        {PARTS.map((p) => (
-          <button key={p} className={`btn${part === p ? '' : ' secondary'}`} aria-pressed={part === p} onClick={() => setPart(p)}>
-            {n.kinds[p]}
-          </button>
-        ))}
+        <Chips big options={PARTS.map((id) => ({ id, label: n.kinds[id] }))} value={part} onChange={setPart} />
       </div>
       {/* The birth day sits behind Adjust (ROADMAP J20); it starts on the person chosen in the header. */}
       <AdjustRow className="shelf-adjust" title={w.birthDay} summary={birth ? `${w.bornOn(day)}${choice === 'person' && who ? ` · ${personLabel(who.person, who.index, lang)}` : ''}` : w.pickDay}>

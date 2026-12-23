@@ -41,7 +41,7 @@ import { saturnFacts, saturnPoints } from './saturn.ts'
 import { findYogas, kaalSarp, kemadruma, kujaDosha, saturnNow, saturnPhases, yogakaraka } from './yogas.ts'
 import type { SaturnPhase } from './yogas.types.ts'
 import type { VedicExtras } from './reading.types.ts'
-import { vedicPlain } from './plainTexts.ts'
+import { remedyPlanets, vedicPlain } from './plainTexts.ts'
 import { EN, VEDIC_WORDS } from './words.ts'
 import type { VedicWords } from './words.types.ts'
 
@@ -388,22 +388,12 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
   })
 
   // 15. Remedies
-  const picks: Graha[] = []
-  const add = (p: Graha) => {
-    if (!picks.includes(p) && picks.length < 4) picks.push(p)
-  }
-  if (now) {
-    add(now.maha.lord)
-    add(now.antar.lord)
-  }
-  add(lagnaLord)
-  for (const p of GRAHAS) if (strength(c, p) === 'weak') add(p)
   sections.push({
     id: 'remedies',
     title: w.remedies.title,
     native: w.remedies.native,
     paragraphs: [w.remedies.intro, w.remedies.gems],
-    bullets: picks.map((p) => w.remedies.bullet(p)),
+    bullets: remedyPlanets(c, ex, strength).map((p) => w.remedies.bullet(p)),
   })
 
   const headline = w.headline({ lagna: L, known: c.lagnaKnown, moonSign: moon.sign, moonNak: moon.nak, now: nowLords, sadeSati: curr?.kind === 'sade-sati' })

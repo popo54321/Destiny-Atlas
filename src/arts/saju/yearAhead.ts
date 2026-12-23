@@ -2,7 +2,8 @@
 // the same rule as a year's 세운, and each 입춘 in the window, when the Korean year turns (with 삼재,
 // when it opens one of the three careful years). yearAhead.ts reads these through the registry
 // (ARTS.saju.yearAhead).
-import { Lunar, Solar } from 'lunar-typescript'
+import { Solar } from 'lunar-typescript'
+import { startOfSpring } from '../../core/almanac/solarTerms.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { YMD } from '../../calendar/gooddays/types.ts'
@@ -68,8 +69,7 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
   const y0 = ymdOf(from).year
   const c = chartOf(p)
   for (const s of seun(c, y0, ymdOf(to).year - y0 + 1)) {
-    const lichun = Lunar.fromYmd(s.year, 1, 1).getJieQiTable()['立春']
-    const d: YMD = { year: lichun.getYear(), month: lichun.getMonth(), day: lichun.getDay() }
+    const d = startOfSpring(s.year)
     const t = msOf(d)
     if (t < from || t >= to) continue
     const f = factsOf(c, s)

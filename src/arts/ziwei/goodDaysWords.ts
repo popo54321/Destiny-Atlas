@@ -1,8 +1,7 @@
 // The words Zi Wei Dou Shu's Good days scorer (goodDays.ts) writes: the day's palace, the day stem's
 // 四化 against the palace of the matter, the hours (流時) and their notes, in English. The Thai is in
 // goodDaysWords.th.ts and the plain screen words in goodDaysWords.plain(.th).ts.
-// src/calendar/gooddays/words.ts puts these in GoodDaysWords as its ziwei part, so the text is
-// exactly as before.
+// calendar/gooddays/wordSet.ts puts them under `ziwei`.
 import { BRANCH_INFO, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import type { PalaceName } from './chart.ts'
 import type { Hua } from './stars.ts'

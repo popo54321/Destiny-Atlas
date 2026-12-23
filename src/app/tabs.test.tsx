@@ -12,7 +12,6 @@ import App from '../App.tsx'
 import { HOME, SHELL_TABS, TABS, buildTabs, tabOf } from './tabs.tsx'
 import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
 import { ORDER } from '../arts/base.ts'
-import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 import { placeOf } from './places.ts'
 
 /** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
@@ -91,7 +90,6 @@ describe('tabs from the registry', () => {
     expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', 'house', 'compass', 'birth', 'chants'])
     expect(SECTIONS[0].arts).toEqual(ORDER.culture)
     for (const s of SECTIONS.slice(1)) expect(s.arts).toEqual([])
-    for (const t of TABS) expect(t.look).toBe(ATLAS_LOOK)
   })
   it('puts a tab missing from TAB_ORDER last, so a new section needs no other change', () => {
     const spells = { ...SECTIONS[1], tabs: [{ ...SECTIONS[1].tabs[0], id: 'spells' }] }
@@ -141,7 +139,6 @@ describe('the shell', () => {
   it.each(Object.entries(PLACE_OF))('#%s marks %s', (hash, place) => {
     show(hash)
     expect(here()).toBe(place)
-    expect(document.documentElement.dataset.look).toBe('atlas')
   })
   it.each([
     ['read', ['Readings', 'Year ahead'], 'Readings'],

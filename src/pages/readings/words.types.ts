@@ -22,7 +22,6 @@ export interface ReadingsPageWords {
   acrossTraditions: string
   whereTheyMeet: string
   tradition: (name: string | number) => string
-  arts: (name: string | number) => string
   hide: string
   /** The button that opens one art's full reading. */
   readFull: string

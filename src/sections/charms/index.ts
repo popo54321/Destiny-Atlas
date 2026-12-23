@@ -1,7 +1,6 @@
 // Charms (ROADMAP step 13): charms and amulets by wish and tradition, lucky stones and gems, and
 // how to make your own lucky bracelet. One tab, loaded when first opened.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
-import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule, TabProps } from '../types.ts'
 
 export const charms: SectionModule = {
@@ -9,7 +8,6 @@ export const charms: SectionModule = {
   name: { en: 'Charms', th: 'เครื่องราง' },
   note: { en: 'Charms and amulets, lucky stones, and how to make your own bracelet', th: 'เครื่องราง หินมงคล และวิธีร้อยกำไลมงคลของตัวเอง' },
   arts: [],
-  look: ATLAS_LOOK,
   tabs: [
     {
       id: 'charms',

@@ -1,5 +1,5 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import type { OwnPattern, PatternKey } from './pattern.ts'
 import type { HelpResult, OtherWay } from './helping.ts'
@@ -212,7 +212,6 @@ export interface BaziWords {
     title: string
     plainTitle: string
     intro: string
-    life: Record<PillarKey, string>
     bullet: (o: { key: PillarKey; stem: string; branch: string; god: TenGod; fromBranch: boolean; tone: 'supportive' | 'demanding' | 'neutral' }) => string
     plainSupportive: (areas: PillarKey[]) => string
     plainDemanding: (areas: PillarKey[]) => string

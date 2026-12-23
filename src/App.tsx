@@ -1,5 +1,5 @@
 import { Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { applyLook } from './systems/pageTheme.ts'
+import { applyAtlas } from './systems/themes.ts'
 import PageGuard from './shared/PageGuard.tsx'
 import BackToTop from './shared/BackToTop.tsx'
 import { useSyncMe } from './people/useSyncMe.ts'
@@ -43,10 +43,8 @@ export default function App() {
   // The page waits for a chosen art that loads on its own (src/shared/arts/ArtsReady.tsx).
   const chosen = useMemo(() => lensArts(lens), [lens])
   const mainKey = tab === 'settings' ? lang : `${lang}|${lens}|${years}`
-  // Each tab wears its section's look (today the Holy Moo look everywhere); only the
-  // arts' own sections inside a page are themed.
   const current = tabOf(tab)
-  useEffect(() => applyLook(current.look), [current.look])
+  useEffect(applyAtlas, [])
 
   // How many screens deep this visit is, kept in each history entry (src/app/back.ts).
   const depth = useRef(0)

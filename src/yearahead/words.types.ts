@@ -1,5 +1,5 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { YMD } from '../calendar/gooddays/types.ts'
 import type { Aspect } from '../arts/western/western.ts'
 import type { YearLordWords } from '../arts/western/yearLordWords.types.ts'
@@ -22,10 +22,6 @@ type SunBack = { on: YMD; time: string; sameDay: boolean } | null
 
 export interface YaWords {
   lang: Lang
-  /** Month names, January first. */
-  months: readonly string[]
-  /** "15 Mar 2026". */
-  date: (d: YMD) => string
   /** "March 2026". */
   monthLabel: (year: number, month: number) => string
   /** Each art's name and what it reads, for this page. */

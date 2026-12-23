@@ -11,7 +11,6 @@ export interface PlannerWords {
   friend: { day: string; year: string }
   direction: (dir: string) => string
   wear: string
-  together: string
   /** The page. */
   viewPlain: string
   viewArts: string

@@ -3,23 +3,12 @@
 import { useWords } from '../../core/text/t.ts'
 import { BANGKOK, todayAt } from '../../core/time/index.ts'
 import { tr, useLang } from '../../i18n/lang.ts'
-import type { Swatch } from '../../lucky/lucky.ts'
+import { Swatches } from '../../lucky/Swatches.tsx'
 import '../../lucky/lucky.css'
 import type { BirthDay } from '../../sections/birth/birthday.ts'
 import { useClock } from '../today/useClock.ts'
 import { QUICK_WORDS } from './quickWords.ts'
 import { weekdayColours } from './weekdayRows.ts'
-
-const Swatches = ({ colours }: { colours: readonly Swatch[] }) => (
-  <span className="luck-swatches">
-    {colours.map((c) => (
-      <span key={c.hex} className="luck-swatch">
-        <span className="luck-dot" style={{ background: c.hex }} aria-hidden="true" />
-        {tr(c.name)}
-      </span>
-    ))}
-  </span>
-)
 
 export default function WeekdayColours({ day, onClear }: { day: BirthDay; onClear: () => void }) {
   const w = useWords(QUICK_WORDS)

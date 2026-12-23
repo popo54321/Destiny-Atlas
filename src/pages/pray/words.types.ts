@@ -20,7 +20,6 @@ export interface PrayWords {
   /** The filter: whose tradition the place belongs to. */
   tradition: string
   country: string
-  askFor: string
   /** The heading over the topic buttons. */
   topicsTitle: string
   /** One line under each topic: what it covers, in everyday words. */

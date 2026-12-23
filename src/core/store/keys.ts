@@ -66,7 +66,7 @@ export const KEYS = {
   calendarExport: 'bazi.calendarExport.v1',
   /** The tradition the user follows most, when the arts are combined (core/agree); missing means none. Added 16 December 2026. */
   tradition: 'bazi.tradition.v1',
-  /** What to see across the whole app: everything, a family, a culture or one art, and whether to combine the arts (src/shared/lens.ts). Added 21 December 2026 (J16). */
+  /** What to see across the whole app: everything, a family, a culture or one art, and whether to combine the arts (src/shared/lens/lens.ts). Added 21 December 2026 (J16). */
   lens: 'bazi.lens.v1',
   /** What each person said to the arts that came after the first nine: 'added' or 'left' (src/shared/lens/newArts.ts). Added 22 December 2026 (J99). */
   newArts: 'bazi.newArts.v1',

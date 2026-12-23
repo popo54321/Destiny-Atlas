@@ -11,6 +11,7 @@ import type { TabProps } from '../../sections/types.ts'
 import { CHONG_YEARS, animalOfYear, certificateYearOf, chineseClash, chineseList, chineseNewYear, chineseYearOf, clashByBirthYear, friendsOf, nextThaiClashes, springYearOf, startYear, thaiClash, thaiList, thaiYearOf } from '../../sections/birth/chong.ts'
 import { CARE, CHINESE_CLASH, CHONG_TEMPLES, MERIT, TEMPLE_STEPS, THAI_CLASH } from '../../sections/birth/chongText.ts'
 import { CHONG_SOURCES } from '../../sections/birth/sources.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -49,11 +50,7 @@ export default function ChongPage({ go }: TabProps) {
   // The clash year, or the unlucky ages of Thailand and Japan (ROADMAP J44).
   const shelfSwitch = (
     <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
-      {(['chong', 'ages'] as const).map((s) => (
-        <button key={s} type="button" className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
-          {s === 'chong' ? words.ages.toChong : words.ages.toAges}
-        </button>
-      ))}
+      <Chips big options={[{ id: 'chong', label: words.ages.toChong }, { id: 'ages', label: words.ages.toAges }]} value={shelf} onChange={setShelf} />
     </div>
   )
   if (shelf === 'ages')

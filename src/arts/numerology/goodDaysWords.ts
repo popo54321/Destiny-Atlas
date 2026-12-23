@@ -1,5 +1,5 @@
-// Numerology's words on the Good days page (calendar/gooddays/words.ts and words.plain.ts
-// put them under `numerology`). The plain set keeps the art's term after an invisible mark.
+// Numerology's words on the Good days page (calendar/gooddays/wordSet.ts puts them
+// under `numerology`). The plain set keeps the art's term after an invisible mark.
 import { addTerm, pt, withTerm } from '../../calendar/gooddays/term.ts'
 import { DAY_SUITS } from './texts.ts'
 

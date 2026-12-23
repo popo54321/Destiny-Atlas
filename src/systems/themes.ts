@@ -1,7 +1,7 @@
 // A light theme for each art, applied to its section on the group page and to
 // its calendar. Each theme sets CSS custom properties that the existing styles
 // already use (--accent, --gold, --bg, --card, --border), plus a heading colour
-// and heading font. Light backgrounds only. Contrast is checked in themes.test.ts.
+// and heading font. Light backgrounds only. Contrast is checked in groups.test.ts.
 import type { CSSProperties } from 'react'
 import type { GroupId } from './groups.ts'
 import { ART_BASE, ORDER } from '../arts/base.ts'
@@ -47,22 +47,28 @@ export const GROUP_THEME: Record<GroupId, ArtId> = {
   javabali: 'javabali',
 }
 
-/** CSS custom properties for a theme, to put on a wrapper's style. */
-export function themeStyle(id: ArtId): CSSProperties {
-  const t = THEMES[id]
-  return {
-    '--accent': t.accent,
-    '--gold': t.accent2,
-    '--accent3': t.accent3,
-    '--bg': t.paper,
-    '--card': t.card,
-    '--border': t.border,
-    '--heading': t.heading,
-    '--heading-font': t.font,
-  } as CSSProperties
-}
+/** A theme's colours and heading font under the names the style sheets use. */
+const themeVars = (t: ArtTheme) => ({
+  '--accent': t.accent,
+  '--gold': t.accent2,
+  '--accent3': t.accent3,
+  '--bg': t.paper,
+  '--card': t.card,
+  '--border': t.border,
+  '--heading': t.heading,
+  '--heading-font': t.font,
+})
+
+/** An art's theme, to put on a wrapper's style. */
+export const themeStyle = (id: ArtId) => themeVars(THEMES[id]) as CSSProperties
 
 export const groupThemeStyle = (g: GroupId): CSSProperties => themeStyle(GROUP_THEME[g])
+
+/** Puts the app's own look on the whole page. The arts' sections carry their own theme on their wrappers (themeStyle and data-art). */
+export function applyAtlas(): void {
+  for (const [k, v] of Object.entries({ ...themeVars(ATLAS), '--serif': ATLAS.font })) document.documentElement.style.setProperty(k, v)
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', ATLAS.accent)
+}
 
 // ---------- WCAG contrast (used by the tests) ----------
 

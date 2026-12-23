@@ -1,5 +1,5 @@
 // The shapes of the words in togetherWords.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { Point, Sign } from '../astro/ephemeris.ts'
 import type { Verdict } from '../arts/bazi/flow.ts'
 import type { Element, Stem } from '../core/ganzhi/index.ts'
@@ -22,7 +22,7 @@ export interface DirEl {
   e: Element
 }
 
-export type WesternLink = { kind: 'sun'; sign: Sign } | { kind: 'ruler' } | { kind: 'strong'; sign: Sign; own: boolean }
+export type WesternLink = { kind: 'sun'; sign: Sign } | { kind: 'ruler' } | { kind: 'strong'; sign: Sign }
 
 export interface TogetherWords {
   list: (xs: string[]) => string

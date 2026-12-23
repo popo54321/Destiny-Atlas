@@ -1,5 +1,5 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
-// from here, so the English and Thai files no longer import each other.
+// from here, so the English and Thai files don't import each other.
 import type { Aspect } from '../arts/western/western.ts'
 import type { NumerologyMatchWords } from '../arts/numerology/matchWords.ts'
 import type { ThaiMatchWords } from '../arts/thai/matchWords.ts'
@@ -13,7 +13,6 @@ import type { MatchTone } from '../core/tone/index.ts'
 import type { Purpose } from './kinds.ts'
 
 export interface MatchWords extends BaziMatchWords, NumerologyMatchWords, ThaiMatchWords, VedicMatchWords, NineStarMatchWords, ZiweiMatchWords, FlyingStarsMatchWords, SajuMatchWords {
-  list: (xs: string[]) => string
   headline: Record<MatchTone, Record<Purpose, string>>
   /** Why an art is left out; `never` for an art that has no way to compare people. */
   skip: { unread: string; needsTime: string; never: string }

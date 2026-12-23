@@ -98,10 +98,10 @@ export interface DayCtx {
   plain?: boolean
 }
 
-/** Each art's Good days name, native name and method, from the registry. */
+/** Each art's Good days name and native name, from the registry. */
 export const ART_NAMES = Object.fromEntries(
-  ORDER.info.map((id) => [id, { name: ART_BASE[id].names.short.en, native: ART_BASE[id].names.native, method: ART_BASE[id].names.method }]),
-) as Record<ArtId, { name: string; native: string; method: string }>
+  ORDER.info.map((id) => [id, { name: ART_BASE[id].names.short.en, native: ART_BASE[id].names.native }]),
+) as Record<ArtId, { name: string; native: string }>
 
 /** The art names above in Thai, for the views (Export keeps the English). */
 export const ART_NAMES_TH = Object.fromEntries(ORDER.info.map((id) => [id, ART_BASE[id].names.short.th])) as Record<ArtId, string>

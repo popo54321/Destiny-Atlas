@@ -254,7 +254,6 @@ export const EN: BaziWords = {
     title: 'The people in your life, and its stages',
     plainTitle: 'Your family and the stages of life',
     intro: 'Each pillar stands for a part of life. The Ten God on each pillar colours that area.',
-    life: PILLAR_LIFE,
     bullet: (o) => {
       const short = TEN_GOD_THEME[o.god].short
       return `${cap(o.key)} pillar ${o.stem}${o.branch}, ${PILLAR_LIFE[o.key]}: ${god(o.god)}${o.fromBranch ? ' (from the branch)' : ''}, ${{ supportive: 'good', demanding: 'needs care', neutral: 'neutral' }[o.tone]}. ${cap(short)} mark this area.`

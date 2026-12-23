@@ -14,7 +14,6 @@ export const TH: PrayWords = {
   deity: 'เทพหรือสิ่งศักดิ์สิทธิ์',
   tradition: 'ตำรา',
   country: 'ประเทศ',
-  askFor: 'ขอเรื่อง',
   topicsTitle: 'อยากขอเรื่องอะไร',
   wishNote: {
     love: 'หาคู่ ความรักราบรื่น ได้แต่งงาน',

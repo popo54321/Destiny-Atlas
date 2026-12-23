@@ -1,9 +1,8 @@
 import { shortDate } from '../../i18n/dates.ts'
-import { personLabel } from '../../people/people.ts'
 import type { ReactNode } from 'react'
 import type { Place as TimesPlace } from '../../core/time/index.ts'
 import { setHome, useHomeTown } from '../../shared/homeTown/homeTown.ts'
-import { placeLabel, placeNameIn, type Place } from '../../chart/engine/places.ts'
+import { placeLabel, placeNameIn } from '../../chart/engine/places.ts'
 import { HOME_TOWN_WORDS } from '../../shared/homeTown/words.ts'
 import PlaceSearch from '../../chart/PlaceSearch.tsx'
 import { BANGKOK } from '../../core/time/index.ts'
@@ -13,31 +12,17 @@ import { Note } from '../../systems/PlainTerm.tsx'
 import type { SortBy, When } from '../../calendar/gooddays/choices.ts'
 import { PurposeOptions } from './PurposeOptions.tsx'
 import type { TimesChoice } from './timesPlace.ts'
+import type { Search } from './useSearch.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import DateField from '../../core/ui/DateField.tsx'
 
 interface Props {
-  purposeId: string
-  setPurposeId: (v: string) => void
-  from: string
-  setFrom: (v: string) => void
-  daysText: string
-  setDaysText: (v: string) => void
+  search: Search
+  set: (part: Partial<Search>) => void
+  /** How many days are searched: what was typed, within the limit. */
   span: number
-  when: When
-  setWhen: (v: When) => void
-  sortBy: SortBy
-  setSortBy: (v: SortBy) => void
-  placeChoice: TimesChoice
-  setPlaceChoice: (v: TimesChoice) => void
-  town: Place | null
-  setTown: (p: Place | null) => void
   place: TimesPlace
   placeName: string
-  daytime: boolean
-  setDaytime: (v: boolean) => void
-  useChart: boolean
-  setUseChart: (v: boolean) => void
   who: PersonView | null
   /** The second person's choice, when the page has more than one saved person. */
   second?: ReactNode
@@ -45,33 +30,33 @@ interface Props {
 }
 
 /** What to search for: the purpose, the dates, which days, the order, whose hours, and the person's chart. */
-export default function SearchControls(p: Props) {
-  const { purposeId, setPurposeId, from, setFrom, daysText, setDaysText, span, when, setWhen, sortBy, setSortBy, placeChoice, setPlaceChoice, town, setTown, place, placeName, daytime, setDaytime, useChart, setUseChart, who, second, lang } = p
+export default function SearchControls({ search, set, span, place, placeName, who, second, lang }: Props) {
+  const { placeChoice, town } = search
   const w = pick(W, lang)
   const home = useHomeTown()
   return (
     <div className="controls">
       <label>
         {w.whatFor}
-        <select value={purposeId} onChange={(e) => setPurposeId(e.target.value)}>
+        <select value={search.purposeId} onChange={(e) => set({ purposeId: e.target.value })}>
           <PurposeOptions />
         </select>
       </label>
-      <DateField label={w.from} value={from} onChange={setFrom} />
+      <DateField label={w.from} value={search.from} onChange={(from) => set({ from })} />
       <label>
         {w.daysToSearch} <input
           type="text"
           inputMode="numeric"
           pattern="[0-9]*"
           size={5}
-          value={daysText}
-          onChange={(e) => setDaysText(e.target.value.replace(/\D/g, '').slice(0, 4))}
-          onBlur={() => setDaysText(String(span))}
+          value={search.daysText}
+          onChange={(e) => set({ daysText: e.target.value.replace(/\D/g, '').slice(0, 4) })}
+          onBlur={() => set({ daysText: String(span) })}
         />
       </label>
       <label>
         {w.whichDays}
-        <select value={when} onChange={(e) => setWhen(e.target.value as typeof when)}>
+        <select value={search.when} onChange={(e) => set({ when: e.target.value as When })}>
           <option value="all">{w.anyDay}</option>
           <option value="weekdays">{w.weekdaysOnly}</option>
           <option value="weekends">{w.weekendsOnly}</option>
@@ -79,14 +64,14 @@ export default function SearchControls(p: Props) {
       </label>
       <label>
         {w.sortBy}
-        <select value={sortBy} onChange={(e) => setSortBy(e.target.value as typeof sortBy)}>
+        <select value={search.sortBy} onChange={(e) => set({ sortBy: e.target.value as SortBy })}>
           <option value="score">{w.bestScoreFirstThen}</option>
           <option value="date">{w.date}</option>
         </select>
       </label>
       <label>
         {w.timesFor}
-        <select value={placeChoice} onChange={(e) => setPlaceChoice(e.target.value as typeof placeChoice)}>
+        <select value={placeChoice} onChange={(e) => set({ placeChoice: e.target.value as TimesChoice })}>
           <option value="bangkok">{w.bangkok}</option>
           <option value="birth" disabled={!who?.birthPlace}>
             {w.birthPlace}
@@ -109,7 +94,7 @@ export default function SearchControls(p: Props) {
           className="link-btn small"
           onClick={() => {
             setHome(town)
-            setPlaceChoice('home')
+            set({ placeChoice: 'home' })
           }}
         >
           {pick(HOME_TOWN_WORDS, lang).keep}
@@ -120,10 +105,7 @@ export default function SearchControls(p: Props) {
           <PlaceSearch
             label={w.findATown}
             placeholder={w.typeATownName}
-            onPick={(p) => {
-              setTown(p)
-              setPlaceChoice('town')
-            }}
+            onPick={(p) => set({ town: p, placeChoice: 'town' })}
           />
           <span className="small muted">
             {w.pickTownHint(placeName)}
@@ -131,11 +113,11 @@ export default function SearchControls(p: Props) {
         </div>
       )}
       <label className="check">
-        <input type="checkbox" checked={daytime} onChange={(e) => setDaytime(e.target.checked)} /> {w.wakingHoursOnly}
+        <input type="checkbox" checked={search.daytime} onChange={(e) => set({ daytime: e.target.checked })} /> {w.wakingHoursOnly}
       </label>
       <label className="check">
-        <input type="checkbox" checked={useChart} disabled={!who} onChange={(e) => setUseChart(e.target.checked)} /> {w.useMyChart}
-        {who ? w.born(personLabel(who.person, who.index, lang), `${shortDate(who.person.form.date, lang)}${who.chart.input.time ? ` ${who.person.form.time}` : ''}`) : ''}
+        <input type="checkbox" checked={search.useChart} disabled={!who} onChange={(e) => set({ useChart: e.target.checked })} /> {w.useMyChart}
+        {who ? w.born(who.name, `${shortDate(who.person.form.date, lang)}${who.chart.input.time ? ` ${who.person.form.time}` : ''}`) : ''}
       </label>
       {second}
     </div>

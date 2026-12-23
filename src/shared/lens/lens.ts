@@ -12,7 +12,7 @@ import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import { readJson, writeJson } from '../../core/store/storage.ts'
 import { getLang, type Lang } from '../../i18n/lang.ts'
-import { FAMILIES, GROUPS, familyInfo, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
+import { FAMILIES, GROUPS, familyInfo, groupOfArt, type FamilyId } from '../../systems/groups.ts'
 import { getFollowed } from './customs.ts'
 import { answerNewArts } from './newArts.ts'
 import { OLD_FAMILIES, ORIGINS, shownWith, toldWith, type OriginId, type Owned, type RegionId } from '../../systems/regions.ts'
@@ -249,13 +249,6 @@ export const withoutArt = (lens: Lens, art: ArtId): Lens => tickedLens(tickedArt
 export function lensCulture(lens: Lens): CultureId | null {
   const c = lensCultures(lens)
   return c.length === 1 ? c[0] : null
-}
-
-/** The family a choice sits in, when it sits in one. */
-export function lensFamily(lens: Lens): FamilyId | null {
-  if (isWide(lens)) return null
-  const fams = new Set(lensCultures(lens).map((c) => familyOf(c).id))
-  return fams.size === 1 ? [...fams][0] : null
 }
 
 /** Where a person starts before choosing: Thai readers start on Thai, everyone else on everything. */

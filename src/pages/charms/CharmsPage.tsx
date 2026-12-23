@@ -14,6 +14,7 @@ import { CHARMS, CHARM_ORIGINS } from '../../sections/charms/charmList.ts'
 import type { Charm } from '../../sections/charms/charmTypes.ts'
 import { BuyGuide, CharmDetail, CharmFinder } from './CharmFinder.tsx'
 import { FINDER_START, type FinderFilters } from './finder.ts'
+import { Chips } from '../../shared/answer/Chips.tsx'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
@@ -152,11 +153,7 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="btn-row shelf-switch" role="group" aria-label={w.title}>
-        {(['charms', 'stones', 'maker'] as const).map((s) => (
-          <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
-            {w[s]}
-          </button>
-        ))}
+        <Chips big options={(['charms', 'stones', 'maker'] as const).map((id) => ({ id, label: w[id] }))} value={shelf} onChange={setShelf} />
       </div>
       {shelf === 'charms' ? (
         <CharmFinder filters={finder} onFilters={setFinder} tradition={charmsOf} onTradition={setCharmsOf} onOpen={show} onGuide={() => show(GUIDE)} folds={folds} origins={charmOrigins} query={query} onQuery={setQuery} other={other('stones')} />

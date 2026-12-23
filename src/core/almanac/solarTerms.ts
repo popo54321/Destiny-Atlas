@@ -1,11 +1,11 @@
-import { Solar } from 'lunar-typescript'
+import { Lunar, Solar } from 'lunar-typescript'
 import { LIBRARY_UTC_OFFSET, type LocalDateTime, compare, shiftOffset } from './time.ts'
 import type { Branch } from '../ganzhi/index.ts'
+import type { YMD } from '../time/date.ts'
 
 export interface SolarTermInfo {
   /** Simplified Chinese name, as lunar-typescript spells it. */
   zh: string
-  pinyin: string
   en: string
   /** "Jie" terms start a Bazi month; "Qi" terms sit in the middle of one. */
   kind: 'jie' | 'qi'
@@ -15,30 +15,30 @@ export interface SolarTermInfo {
 
 /** The 24 terms in calendar order, starting with Minor Cold (early January). */
 export const SOLAR_TERMS: SolarTermInfo[] = [
-  { zh: '小寒', pinyin: 'Xiaohan', en: 'Minor Cold', kind: 'jie', monthBranch: '丑' },
-  { zh: '大寒', pinyin: 'Dahan', en: 'Major Cold', kind: 'qi' },
-  { zh: '立春', pinyin: 'Lichun', en: 'Start of Spring', kind: 'jie', monthBranch: '寅' },
-  { zh: '雨水', pinyin: 'Yushui', en: 'Rain Water', kind: 'qi' },
-  { zh: '惊蛰', pinyin: 'Jingzhe', en: 'Awakening of Insects', kind: 'jie', monthBranch: '卯' },
-  { zh: '春分', pinyin: 'Chunfen', en: 'Spring Equinox', kind: 'qi' },
-  { zh: '清明', pinyin: 'Qingming', en: 'Clear and Bright', kind: 'jie', monthBranch: '辰' },
-  { zh: '谷雨', pinyin: 'Guyu', en: 'Grain Rain', kind: 'qi' },
-  { zh: '立夏', pinyin: 'Lixia', en: 'Start of Summer', kind: 'jie', monthBranch: '巳' },
-  { zh: '小满', pinyin: 'Xiaoman', en: 'Grain Buds', kind: 'qi' },
-  { zh: '芒种', pinyin: 'Mangzhong', en: 'Grain in Ear', kind: 'jie', monthBranch: '午' },
-  { zh: '夏至', pinyin: 'Xiazhi', en: 'Summer Solstice', kind: 'qi' },
-  { zh: '小暑', pinyin: 'Xiaoshu', en: 'Minor Heat', kind: 'jie', monthBranch: '未' },
-  { zh: '大暑', pinyin: 'Dashu', en: 'Major Heat', kind: 'qi' },
-  { zh: '立秋', pinyin: 'Liqiu', en: 'Start of Autumn', kind: 'jie', monthBranch: '申' },
-  { zh: '处暑', pinyin: 'Chushu', en: 'End of Heat', kind: 'qi' },
-  { zh: '白露', pinyin: 'Bailu', en: 'White Dew', kind: 'jie', monthBranch: '酉' },
-  { zh: '秋分', pinyin: 'Qiufen', en: 'Autumn Equinox', kind: 'qi' },
-  { zh: '寒露', pinyin: 'Hanlu', en: 'Cold Dew', kind: 'jie', monthBranch: '戌' },
-  { zh: '霜降', pinyin: 'Shuangjiang', en: 'Frost Descent', kind: 'qi' },
-  { zh: '立冬', pinyin: 'Lidong', en: 'Start of Winter', kind: 'jie', monthBranch: '亥' },
-  { zh: '小雪', pinyin: 'Xiaoxue', en: 'Minor Snow', kind: 'qi' },
-  { zh: '大雪', pinyin: 'Daxue', en: 'Major Snow', kind: 'jie', monthBranch: '子' },
-  { zh: '冬至', pinyin: 'Dongzhi', en: 'Winter Solstice', kind: 'qi' },
+  { zh: '小寒', en: 'Minor Cold', kind: 'jie', monthBranch: '丑' },
+  { zh: '大寒', en: 'Major Cold', kind: 'qi' },
+  { zh: '立春', en: 'Start of Spring', kind: 'jie', monthBranch: '寅' },
+  { zh: '雨水', en: 'Rain Water', kind: 'qi' },
+  { zh: '惊蛰', en: 'Awakening of Insects', kind: 'jie', monthBranch: '卯' },
+  { zh: '春分', en: 'Spring Equinox', kind: 'qi' },
+  { zh: '清明', en: 'Clear and Bright', kind: 'jie', monthBranch: '辰' },
+  { zh: '谷雨', en: 'Grain Rain', kind: 'qi' },
+  { zh: '立夏', en: 'Start of Summer', kind: 'jie', monthBranch: '巳' },
+  { zh: '小满', en: 'Grain Buds', kind: 'qi' },
+  { zh: '芒种', en: 'Grain in Ear', kind: 'jie', monthBranch: '午' },
+  { zh: '夏至', en: 'Summer Solstice', kind: 'qi' },
+  { zh: '小暑', en: 'Minor Heat', kind: 'jie', monthBranch: '未' },
+  { zh: '大暑', en: 'Major Heat', kind: 'qi' },
+  { zh: '立秋', en: 'Start of Autumn', kind: 'jie', monthBranch: '申' },
+  { zh: '处暑', en: 'End of Heat', kind: 'qi' },
+  { zh: '白露', en: 'White Dew', kind: 'jie', monthBranch: '酉' },
+  { zh: '秋分', en: 'Autumn Equinox', kind: 'qi' },
+  { zh: '寒露', en: 'Cold Dew', kind: 'jie', monthBranch: '戌' },
+  { zh: '霜降', en: 'Frost Descent', kind: 'qi' },
+  { zh: '立冬', en: 'Start of Winter', kind: 'jie', monthBranch: '亥' },
+  { zh: '小雪', en: 'Minor Snow', kind: 'qi' },
+  { zh: '大雪', en: 'Major Snow', kind: 'jie', monthBranch: '子' },
+  { zh: '冬至', en: 'Winter Solstice', kind: 'qi' },
 ]
 
 // lunar-typescript uses pinyin keys for the terms that belong to the
@@ -90,4 +90,10 @@ export function getSolarTermsSpan(year: number, utcOffset: number): SolarTermMom
   const seen = new Map<string, SolarTermMoment>()
   for (const t of all) seen.set(`${t.zh}@${t.at.year}-${t.at.month}-${t.at.day}`, t)
   return [...seen.values()].sort((a, b) => compare(a.at, b.at))
+}
+
+/** The day of 立春 in a year, when the Chinese year turns over, on China's calendar. */
+export function startOfSpring(year: number): YMD {
+  const day = Lunar.fromYmd(year, 1, 1).getJieQiTable()['立春']
+  return { year: day.getYear(), month: day.getMonth(), day: day.getDay() }
 }

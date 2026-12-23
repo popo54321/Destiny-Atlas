@@ -28,7 +28,6 @@ const EN: FestivalWords = {
   noDate: 'No day this year',
   aboutNote: 'We have no exact day for this year: it hasn’t been announced yet, or each place picks its own. So it isn’t in reminders or calendar files.',
   when: 'When it falls',
-  thisYear: 'This year',
   laterYears: 'The next few years',
   whatFor: 'What it is for',
   offerings: 'What to offer',

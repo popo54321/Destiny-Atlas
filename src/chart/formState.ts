@@ -19,8 +19,8 @@ export interface FormState {
   thaiYearChecked?: boolean
   /** Which of two charts the person chose for a birth on a border, and the birth it was chosen for (`bornAt`). A choice for another birth is not read. */
   borderPick?: BorderPick & { at: string }
-  /** The time is the person's guess (J82), and holds as one while `time` is still this. `dateOnly` is only in what was saved before J117 (people.ts, `readPerson`). */
-  timeGuess?: { time: string; dateOnly?: boolean }
+  /** The time is the person's guess (J82), and holds as one while `time` is still this. */
+  timeGuess?: { time: string }
 }
 
 /** The birth time, when it is only a guess. */
