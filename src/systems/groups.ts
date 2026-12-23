@@ -72,12 +72,28 @@ export const GROUPS: GroupInfo[] = [
     origin:
       'Western astrology and numerology both come down from the ancient Greek world: Babylonian sky-watching met Greek geometry in Alexandria, and Pythagoras taught that numbers hold the pattern of things. Modern numerology was shaped in the early 20th century, and Cheiro linked each number to a planet, so the two are often read together.',
   },
+  {
+    id: 'burmese',
+    name: 'Burmese',
+    native: 'မြန်မာ',
+    arts: artsOf('burmese'),
+    origin:
+      'Mahabote (မဟာဘုတ်) is a Buddhist Burmese way of reading a birthday from the day of the week and the Burmese year. Tradition credits Jivaka, the Buddha’s physician, but nobody has shown how old it is. The good and slow days come from the Burmese calendar.',
+  },
+  {
+    id: 'tibetan',
+    name: 'Tibetan',
+    native: 'བོད',
+    arts: artsOf('tibetan'),
+    origin:
+      'The art of the five elements (འབྱུང་རྩིས) belongs to the Tibetan people and is also used in Bhutan and Mongolia. The elements and the twelve animals came from China and the star calendar from India, and Tibetans joined them with older practices of their own.',
+  },
 ]
 
-export type FamilyId = 'east' | 'south' | 'west'
+export type FamilyId = 'east' | 'south' | 'west' | 'burmese' | 'tibetan'
 
 /**
- * The three families the cultures belong to: the Chinese family, the Indian family and the West. A
+ * The families the cultures belong to: the Chinese family, the Indian family, the West, and one for each later culture. A
  * later culture gets a family of its own, never a place in one of these: someone who chose "Indian and
  * Thai" would otherwise find their Readings page changed. (J99 lists the cultures by region instead.)
  */
@@ -119,6 +135,26 @@ export const FAMILIES: FamilyInfo[] = [
     origin: {
       en: 'Western astrology and numerology both come down from the Greek world of Alexandria.',
       th: 'โหราศาสตร์ตะวันตกและเลขศาสตร์สืบมาจากโลกกรีกที่เมืองอเล็กซานเดรีย',
+    },
+  },
+  {
+    id: 'burmese',
+    name: { en: 'Burmese', th: 'พม่า' },
+    native: 'မြန်မာ',
+    groups: ['burmese'],
+    origin: {
+      en: 'Mahabote reads a birthday from the day of the week and the Burmese year. Burma and Thailand share the weekday planets and some pairs of birth days, and each counts in its own way.',
+      th: 'มหาภูติดูดวงจากวันในสัปดาห์ที่เกิดกับปีเกิดแบบพม่า พม่ากับไทยใช้ดาวประจำวันเกิดและคู่วันเกิดบางคู่เหมือนกัน แต่ต่างมีวิธีนับของตัวเอง',
+    },
+  },
+  {
+    id: 'tibetan',
+    name: { en: 'Tibetan', th: 'ทิเบต' },
+    native: 'བོད',
+    groups: ['tibetan'],
+    origin: {
+      en: 'Tibetan elements compare your birth year with each new year. The elements came from China and the star calendar from India, and Tibet made something different from both.',
+      th: 'ธาตุแบบทิเบตเอาปีเกิดมาเทียบกับแต่ละปี ธาตุมาจากจีน ปฏิทินดวงดาวมาจากอินเดีย แล้วทิเบตพัฒนาจนต่างจากทั้งสองแห่ง',
     },
   },
 ]

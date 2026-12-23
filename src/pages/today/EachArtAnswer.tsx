@@ -1,7 +1,6 @@
 // The answer card when several arts are chosen and "Combine the arts" is off (ROADMAP J16, J18):
 // each art gives its own verdict for the day, in one line, with its best time. No combined line.
-import type { ArtDay } from '../../calendar/gooddays/types.ts'
-import { GRADE_WORD } from '../../core/tone/index.ts'
+import { dayWord, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { pick, tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
@@ -21,7 +20,7 @@ export default function EachArtAnswer({ arts, aim, live, lang }: { arts: ArtDay[
           return (
             <li key={a.art}>
               <span className="today-each-head">
-                <b>{artName(a.art)}</b> <span className={`grade ${a.grade.toLowerCase()}`}>{tr(GRADE_WORD[a.grade], lang)}</span>
+                <b>{artName(a.art)}</b> <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a, lang)}</span>
               </span>
               <span className="small">{tr(artDayLine(a.grade, aim, live), lang)}</span>
               {best && (

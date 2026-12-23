@@ -25,13 +25,16 @@ const ya = yearAhead(p, START)
 const month = (art: string, y: number, m: number) => ya.months.find((x) => x.year === y && x.month === m)!.arts.find((a) => a.art === art)!
 const events = (art: string) => ya.events.filter((e) => e.art === art)
 
+/** Mahabote and the Tibetan art read the whole year and leave the months (their pages.test.ts hold the years). */
+const MONTHLY = ORDER.yearAhead.filter((art) => art !== 'mahabote' && art !== 'tibetan')
+
 describe('every art that reads the year has twelve months', () => {
   it('with a birth time', () => {
-    for (const art of ORDER.yearAhead) for (const m of ya.months) expect(m.arts.some((a) => a.art === art && a.title && a.term), `${art} ${m.label}`).toBe(true)
+    for (const art of MONTHLY) for (const m of ya.months) expect(m.arts.some((a) => a.art === art && a.title && a.term), `${art} ${m.label}`).toBe(true)
   })
   it('without one, only Thai and Zi Wei stay out', () => {
     const none = yearAhead(gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: null, gender: 'male' }), 'x'), START)
-    for (const m of none.months) expect(ORDER.yearAhead.filter((art) => !m.arts.some((a) => a.art === art)).sort()).toEqual(['thai', 'ziwei'])
+    for (const m of none.months) expect(MONTHLY.filter((art) => !m.arts.some((a) => a.art === art)).sort()).toEqual(['thai', 'ziwei'])
   })
 })
 

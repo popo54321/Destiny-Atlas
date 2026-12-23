@@ -15,7 +15,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import CopyText from '../../systems/CopyText.tsx'
 import { tr, useLang, type Lang, getLang, pick } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
-import { compare, MATCH_ROWS, matchText, type Match } from '../../match/match.ts'
+import { compare, countedArts, MATCH_ROWS, matchText, type Match } from '../../match/match.ts'
 import { adviceText, matchAdvice, type Advice } from '../../match/advice.ts'
 import { artCard, tipsTold } from '../../match/card.ts'
 import { today } from '../gooddays/choices.ts'
@@ -145,7 +145,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
   return (
     <div className={`card mt-art mt-${m.tone}`} data-ask>
       <h3>
-        {m.name} <span className="muted">{m.native}</span> <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>
+        {m.name} <span className="muted">{m.native}</span> {!m.noMark && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
         {!m.tie && <span className="mt-score small muted"> {ui.of100(m.score)}</span>}
       </h3>
       <p className="mt-headline">
@@ -155,7 +155,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
         </b>
         {head !== m.headline && <span className="small muted"> {lang === 'th' ? m.headline : `${m.headline}.`}</span>} <span className="small muted mt-looks">{pw.looksAt(tr(comparedFor(names, bond).looksAt, lang))}</span>
       </p>
-      <section>
+      {(!m.noMark || c.goes.length > 0) && <section>
         <h4 className="mt-sub">{ui.goesWell}</h4>
         {c.goes.length ? <Points points={c.goes} lang={lang} /> : <p className="small">{ui.nothingGoes}</p>}
         {c.use && (
@@ -163,8 +163,8 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
             <b>{aw.useHead}</b> {aw.use[c.use][bond]}
           </p>
         )}
-      </section>
-      <section>
+      </section>}
+      {(!m.noMark || c.rubs.length > 0) && <section>
         <h4 className="mt-sub">{ui.whereYouRub}</h4>
         {c.rubs.length === 0 && <p className="small">{ui.nothingRubs}</p>}
         {c.rubs.map((r) => (
@@ -179,7 +179,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
             )}
           </div>
         ))}
-      </section>
+      </section>}
       {m.years && <BirthYearsPart y={m.years} />}
       {m.now && <NowPart now={m.now} />}
       {m.lives && <TwoLives v={m.lives} />}
@@ -307,11 +307,15 @@ function AdviceBlock({ v, lang, full }: { v: Advice; lang: Lang; full: boolean }
 /** The answer in a sentence or two. With one art chosen: its own words and score, with no count of arts (ROADMAP J22). */
 function summaryOf(m: Match, lang: Lang): string {
   const ui = pick(W, lang)
-  const solo = m.arts.length === 1 ? m.arts[0] : null
-  if (solo?.tie) return `${solo.headline}${lang === 'th' ? '' : '.'} ${ui.oneArtTie(solo.name)}`
+  // Arts whose answer is shown and not counted say so in their own cards.
+  const counted = countedArts(m)
+  const solo = m.arts.length === 1 ? m.arts[0] : counted.length === 1 ? counted[0] : null
+  if (solo?.tie) return `${solo.headline}${lang === 'th' ? '' : '.'} ${solo.tieLine ?? ui.oneArtTie(solo.name)}`
+  // Nothing here is counted: each art's own line, with no count and no average.
+  if (!counted.length && m.arts.length) return m.arts.map((x) => `${x.name}: ${x.headline}`).join(' · ')
   return solo
     ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}`
-    : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.score, m.hard ? ` บอกว่าต้องระวัง ${m.hard} ศาสตร์` : '')}`
+    : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, counted.length, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.score, m.hard ? ` บอกว่าต้องระวัง ${m.hard} ศาสตร์` : '')}`
 }
 
 /** The answer card: the overall verdict (when there is one answer), each art's score and the first thing to do. */
@@ -322,7 +326,7 @@ function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a:
   return (
     <div className={`card mt-summary mt-${m.tone}`}>
       <h3>
-        {ui.and(a, b)} {one && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
+        {ui.and(a, b)} {one && countedArts(m).some((x) => !x.noMark) && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
       {one && <p>{summaryOf(m, lang)}</p>}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>

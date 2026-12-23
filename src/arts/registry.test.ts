@@ -16,9 +16,9 @@ import type { ArtId } from './types.ts'
 const sorted = (xs: readonly string[]) => [...xs].sort()
 
 describe('art registry', () => {
-  it('holds each of the ten arts once, under its own id', () => {
-    expect(ART_IDS).toHaveLength(10)
-    expect(new Set(ART_IDS).size).toBe(10)
+  it('holds each of the twelve arts once, under its own id', () => {
+    expect(ART_IDS).toHaveLength(12)
+    expect(new Set(ART_IDS).size).toBe(12)
     expect(sorted(Object.keys(ARTS))).toEqual(sorted(ART_IDS))
     expect(sorted(Object.keys(ART_BASE))).toEqual(sorted(ART_IDS))
     expect(sorted(Object.keys(ART_ANSWERS))).toEqual(sorted(ART_IDS))
@@ -38,7 +38,7 @@ describe('art registry', () => {
   })
 
   it('keeps each page’s order as it was', () => {
-    expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo'])
+    expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo', 'mahabote', 'tibetan'])
     expect(SYSTEMS.map((s) => s.id)).toEqual([...ORDER.info])
     expect(ART_ORDER).toEqual([...ORDER.info])
     expect(ALL_GROUPED).toEqual([...ORDER.culture])

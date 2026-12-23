@@ -37,6 +37,8 @@ export interface SmallArt {
   id: string
   /** Whose art it is. The page prints this people's name over the card. */
   origin: OriginId
+  /** Cultures whose Readings and Year ahead show it too, without its people's festivals and charms following (regions.ts `withCultures`). */
+  beside?: readonly CultureId[]
   name: Both
   /** One line on what the card tells you. */
   note: Both
@@ -275,6 +277,16 @@ export const SMALL_ARTS: readonly SmallArt[] = [
     needs: [],
     load: () => import('../../pages/small/EightStars.tsx').then((m) => m.EightStars),
   },
+  {
+    id: 'mongolian-seat',
+    origin: 'mongolian',
+    beside: ['tibetan'],
+    name: { en: 'The eight Mongolian seats', th: 'ที่นั่งทั้งแปดของมองโกเลีย' },
+    note: { en: 'Which seat is yours until the next Mongolian New Year', th: 'ปีนี้คุณอยู่ที่นั่งไหน จนถึงปีใหม่มองโกเลียครั้งหน้า' },
+    answers: 'year',
+    needs: ['date'],
+    load: () => import('../../pages/small/MongolianSeat.tsx').then((m) => m.MongolianSeat),
+  },
 ]
 
 /** The small arts that answer one question. */
@@ -300,6 +312,6 @@ export const SMALL_MOST = 2
 export function smallArtsBeside(question: SmallQuestion, cultures: readonly CultureId[], everything: boolean, list: readonly SmallArt[] = SMALL_ARTS): SmallArt[] {
   const fits = (o: OriginId) => everything || cultures.some((c) => c === o || ORIGINS[o].withCultures.includes(c))
   return smallArtsOn(question, list)
-    .filter((a) => fits(a.origin))
+    .filter((a) => fits(a.origin) || a.beside?.some((c) => cultures.includes(c)))
     .slice(0, SMALL_MOST)
 }

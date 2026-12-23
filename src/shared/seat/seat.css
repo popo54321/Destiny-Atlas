@@ -1,0 +1,2 @@
+.seat-counts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0.6rem 0 0; }
+.seat-counts button { min-height: 44px; }

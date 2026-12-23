@@ -60,7 +60,7 @@ export function dailyOf(a: DayAnswer): Daily | null {
     const art = dailyArt(a.arts.map((x) => x.art))
     const own = (art && ARTS[art].daily!(ctx)) || null
     // One mood for the whole day says nothing about money, work or love.
-    const mood = a.arts.every((x) => ARTS[x.art].topics?.day === 'mood')
+    const mood = a.arts.every((x) => ARTS[x.art].topics?.day === 'mood' || (ARTS[x.art].topics?.voice ?? 1) < 1)
     const of = (t: DayTopic): RowResult | null | undefined => ag.topics[t] ?? (ag.purposeTopics.includes(t) ? ag.purposeRow : null)
     const distinct = new Set(DAY_TOPICS.map((t) => of(t)?.verdict)).size > 1
     const rows = mood

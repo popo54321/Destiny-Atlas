@@ -50,6 +50,8 @@ export interface AgreeWords {
   /** Small notes on an art's weight. */
   halfMood: string
   halfHour: string
+  /** A tradition with half a voice (ArtTopics.voice). */
+  halfVoice: string
   double: (why: string) => string
   forPurposeWhy: string
   ownWhy: string

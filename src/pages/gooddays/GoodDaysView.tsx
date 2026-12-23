@@ -205,7 +205,7 @@ function GoodDays() {
       const [y, m, d] = r.iso.split('-').map(Number)
       return findDays(chosenArts(art, wide, lensId), { purpose, from: { year: y, month: m, day: d }, days: 1, person, place, daytimeOnly: daytime })[0] ?? r
     })
-    const events = dayEvents(byDate(forFile), { purpose, place, lang, name: person ? who?.name : undefined, waking: daytime, shape, key: fileKey })
+    const events = dayEvents(byDate(forFile), { purpose, place, lang, name: person && who ? personLabel(who.person, who.index, lang) : undefined, waking: daytime, shape, key: fileKey })
     downloadIcs(`good-days-${purpose.id}-${list.length === 1 ? list[0].iso : `${byDate(list)[0].iso}-on`}.ics`, toIcs(events, fileName(purpose, lang)))
   }
 

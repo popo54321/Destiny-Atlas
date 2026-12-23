@@ -115,6 +115,7 @@ export function LensChoices({ lang, onLeave }: { lang: Lang; /** A row that open
   const w = pick(LENS_WORDS, lang)
   const { lens, combine, arts } = useLens()
   const mine = isWide(lens) ? [] : lensCultures(lens)
+  const kept: CultureId = lang === 'th' && mine.includes('thai') ? 'thai' : mine[0]
   const held = lensArts(lens).length
   const full = held === ORDER.culture.length
   return (
@@ -130,6 +131,12 @@ export function LensChoices({ lang, onLeave }: { lang: Lang; /** A row that open
               {cultureName(c, lang)} <span aria-hidden="true">✕</span>
             </button>
           ))}
+          {/* The choice is never empty, so clearing many leaves one: Thai for a Thai reader who has it, else the first ticked. */}
+          {mine.length > 2 && (
+            <button type="button" className="link" onClick={() => setLens(`culture:${kept}`)}>
+              {w.keepOnly(cultureName(kept, lang))}
+            </button>
+          )}
         </div>
       )}
       {REGIONS.map((r) => ({ r, cultures: regionCultures(r.id) }))

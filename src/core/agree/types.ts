@@ -10,11 +10,11 @@ export type MatchTopic = 'talking' | 'money' | 'family' | 'passion'
 export const MATCH_TOPICS: readonly MatchTopic[] = ['talking', 'money', 'family', 'passion']
 
 /**
- * The five traditions the nine arts come from. Arts are averaged inside their tradition first,
+ * The traditions the arts come from: five for the first nine, and one for each culture that came later. Arts are averaged inside their tradition first,
  * so a tradition with four arts does not outvote one with a single art.
  */
-export type TraditionId = 'chinese' | 'japanese' | 'korean' | 'thaiIndian' | 'western'
-export const TRADITIONS: readonly TraditionId[] = ['chinese', 'japanese', 'korean', 'thaiIndian', 'western']
+export type TraditionId = 'chinese' | 'japanese' | 'korean' | 'thaiIndian' | 'western' | 'burmese' | 'tibetan'
+export const TRADITIONS: readonly TraditionId[] = ['chinese', 'japanese', 'korean', 'thaiIndian', 'western', 'burmese', 'tibetan']
 export const isTradition = (v: unknown): v is TraditionId => TRADITIONS.includes(v as TraditionId)
 
 /** The five results, best first, then "no view" (null) where no tradition says anything. */
@@ -54,6 +54,10 @@ export interface ArtScore {
   why?: string
   /** Why the art counts half, if it does. */
   half?: 'mood' | 'hour'
+  /** How much its tradition counts, 1 when left out (ArtTopics.voice). */
+  voice?: number
+  /** The art's own word for its view, in place of the usual one, for when it is the only art shown (ArtDay.word). */
+  word?: { en: string; th?: string }
 }
 
 /** One tradition's view: the weighted average of its arts. */

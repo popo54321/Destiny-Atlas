@@ -42,6 +42,8 @@ export const GROUP_THEME: Record<GroupId, ArtId> = {
   thai: 'thai',
   indian: 'vedic',
   western: 'western',
+  burmese: 'mahabote',
+  tibetan: 'tibetan',
 }
 
 /** CSS custom properties for a theme, to put on a wrapper's style. */

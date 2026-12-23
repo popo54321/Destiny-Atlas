@@ -10,7 +10,7 @@ import { useLens } from '../lens/lens.ts'
 import type { ArtId } from '../../arts/ids.ts'
 import { AGREE_WORDS, CUT, followChoices, TRADITIONS, type AgreeWords, type RowResult, type TraditionId, type TraditionView, type Verdict } from '../../core/agree/index.ts'
 import { SOLO_WORD } from './soloWord.ts'
-import { pick, tr, type Lang } from '../../i18n/lang.ts'
+import { pick, tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { useTradition } from '../tradition.ts'
 import { splitTerm, textOf } from '../../calendar/gooddays/term.ts'
 import './agree.css'
@@ -34,10 +34,10 @@ const artNative = (a: string) => (a in ART_BASE ? ART_BASE[a as ArtId].names.nat
 const markOf = (score: number) => (score >= CUT.good ? '👍' : score <= CUT.avoid ? '👎' : '—')
 
 /** The result as a small coloured label; a split is drawn in two colours. */
-export function VerdictBadge({ v, lang, solo }: { v: Verdict | null; lang: Lang; solo?: boolean }) {
+export function VerdictBadge({ v, lang, solo, word }: { v: Verdict | null; lang: Lang; solo?: boolean; /** The one art's own word (ArtDay.word). */ word?: Tr }) {
   const w = words(lang)
   // One art on its own: the word its own card uses for the same grade.
-  if (solo && v) return <span className={`agree-badge ${v}`}>{tr(SOLO_WORD[v], lang)}</span>
+  if (solo && v) return <span className={`agree-badge ${v}`}>{tr(word ?? SOLO_WORD[v], lang)}</span>
   return <span className={`agree-badge ${v ?? 'none'}`}>{v ? w.verdict[v] : w.noView}</span>
 }
 
@@ -125,7 +125,7 @@ export function AgreeHeadline({ r, sentence, lang, nearest, rowKey = 'purpose', 
     <div className={`agree-head${r.verdict === 'split' ? ' is-split' : ''}`}>
       <p className="agree-head-line">
         {lead}
-        <VerdictBadge v={r.verdict} lang={lang} solo={r.solo} /> <span className="agree-sentence">{sentence}</span>{' '}
+        <VerdictBadge v={r.verdict} lang={lang} solo={r.solo} word={r.traditions[0]?.arts[0]?.word} /> <span className="agree-sentence">{sentence}</span>{' '}
         {r.total > 0 && r.verdict !== 'split' && !r.solo && <span className="small muted">{w.agreeCount(r.agree, r.total)}</span>}
       </p>
       {r.sides && (r.verdict === 'split' || r.settledBy) && <SplitNote r={r} lang={lang} nearest={nearest} rowKey={rowKey} follow={follow} />}
@@ -196,7 +196,7 @@ function RowDetail({ r, rowKey, lang, own, nearest, follow }: { r: RowResult; ro
                 <span className="agree-term">
                   {' '}
                   {artNative(a.art)}
-                  {a.half === 'mood' ? ` · ${w.halfMood}` : a.half === 'hour' ? ` · ${w.halfHour}` : ''}
+                  {a.half === 'mood' ? ` · ${w.halfMood}` : a.half === 'hour' ? ` · ${w.halfHour}` : (a.voice ?? 1) < 1 ? ` · ${w.halfVoice}` : ''}
                 </span>
               </li>
             ))}
@@ -229,7 +229,8 @@ export function TraditionPicker({ lang, compact = false }: { lang: Lang; compact
         <span>{w.pickerLabel}</span>{' '}
         <select value={own ?? ''} onChange={(e) => setOwn((e.target.value || null) as TraditionId | null)}>
           <option value="">{w.pickerNone}</option>
-          {TRADITIONS.map((t) => (
+          {/* A tradition that came later is offered to those who chose it, and to the one who follows it. */}
+          {TRADITIONS.filter((t) => t === own || artsIn(t, lang, has)).map((t) => (
             <option key={t} value={t}>
               {`${w.tradition[t]} (${artsIn(t, lang, has)})`}
             </option>

@@ -3,7 +3,7 @@
 import type { CultureId } from '../../arts/ids.ts'
 
 export interface MonthGridWords {
-  /** The six cultures, as the "Dates from" choice names them. */
+  /** The cultures, as the "Dates from" choice names them. */
   culture: Record<CultureId, string>
   /** What the small date under each day is, for the line above the grid. */
   smallDate: Record<CultureId, string>
@@ -38,6 +38,14 @@ export interface MonthGridWords {
   jaOfficer: (text: string) => string
   /** What the kanji and the small labels on the Japanese grid mean, above the list of them. */
   jaKey: string
+
+  // Burmese calendar
+  buMoon: { full: string; new: string }
+  buNew: string
+  buExpected: string
+
+  // Tibetan calendar
+  tiMonth: (month: number) => string
 
   // Hindu calendar
   inShort: (waxing: boolean, day: number) => string

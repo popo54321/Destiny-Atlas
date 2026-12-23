@@ -12,6 +12,57 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-23',
     en: {
+      title: 'Start again in one tap in “What to see”',
+      notes: ['Ticked too many? “Customs only” now has an “Untick all” button, and you can undo it. With three or more traditions chosen, one tap keeps just one of them.'],
+    },
+    th: {
+      title: 'เริ่มเลือกใหม่ได้ในครั้งเดียวที่ “ดูดวงแบบไหน”',
+      notes: ['ถ้าเลือกไว้เยอะเกินไป หัวข้อเฉพาะความเชื่อและเทศกาลมีปุ่ม “เอาออกทั้งหมด” แล้ว กดผิดก็เอากลับมาได้ ส่วนตำราดูดวง ถ้าเลือกไว้ 3 ตำราขึ้นไป กดครั้งเดียวก็เหลือตำราเดียว'],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'New: Tibetan elements, and the Mongolian seats',
+      notes: [
+        'Tibetan elements is a new art. From your birth date it shows how your drive, rest, work, luck and peace of mind stand this Tibetan year. It also has your good weekdays, good directions for the year, a Tibetan calendar and Good days.',
+        'It is off until you add it: tap “Add it” on the card on Home, or tick it in “What to see”. If you combine the arts, your combined answers will change on some days once you add it. Nothing changes if you don’t.',
+        'Short readings has a new card, the eight Mongolian seats: which one is yours until the next Mongolian New Year.',
+      ],
+    },
+    th: {
+      title: 'ใหม่: ธาตุแบบทิเบต และที่นั่งทั้งแปดของมองโกเลีย',
+      notes: [
+        'เพิ่มศาสตร์ใหม่ ธาตุแบบทิเบต ใส่แค่วันเกิดก็รู้ว่าปีนี้เรื่องงาน โชค การพักผ่อน และความสบายใจเป็นอย่างไร มีวันดีในสัปดาห์ ทิศดีประจำปี ปฏิทินทิเบต และใช้หาฤกษ์ได้ด้วย',
+        'ศาสตร์นี้ยังปิดอยู่จนกว่าจะเพิ่มเอง กดเพิ่มจากการ์ดในหน้าแรก หรือเลือกที่ “ดูดวงแบบไหน” ถ้ารวมหลายศาสตร์เป็นคำตอบเดียว คำตอบรวมของบางวันจะเปลี่ยนหลังเพิ่ม ถ้าไม่เพิ่มก็เหมือนเดิมทุกอย่าง',
+        'หน้าคำทำนายสั้นๆ มีการ์ดใหม่ ที่นั่งทั้งแปดของมองโกเลีย บอกว่าคุณอยู่ที่นั่งไหนจนถึงปีใหม่มองโกเลียครั้งหน้า',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
+      title: 'A new art from Burma: Mahabote',
+      notes: [
+        'Find out which of seven kinds of people you are, from the day of the week and the Burmese year you were born in.',
+        'See the good days for starting something and the days to go slowly, in a Burmese calendar of their own.',
+        'Year ahead can show your Burmese year, and Compatibility what old Burmese rhymes say about your two birth days.',
+        'It’s switched off until you add it, from the card on Home or under “What to see”. If you combine the arts, adding it changes the answer on some days.',
+      ],
+    },
+    th: {
+      title: 'ศาสตร์ใหม่จากพม่า: มหาภูติ',
+      notes: [
+        'ดูว่าคุณเป็นคนแบบไหนในเจ็ดแบบ จากวันในสัปดาห์และปีพม่าที่เกิด',
+        'มีปฏิทินพม่า บอกวันดีสำหรับเริ่มเรื่องใหม่และวันที่ควรค่อยเป็นค่อยไป',
+        'หน้าดวง 12 เดือนบอกปีแบบพม่าของคุณ และหน้าดวงคู่บอกว่ากลอนเก่าของพม่าว่าวันเกิดของทั้งสองคนไว้อย่างไร',
+        'ศาสตร์นี้ปิดไว้จนกว่าจะกดเพิ่ม จากการ์ดที่หน้าแรกหรือที่ “ดูดวงแบบไหน” ถ้ารวมทุกศาสตร์เป็นคำตอบเดียว เพิ่มแล้วคำตอบบางวันจะเปลี่ยน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-23',
+    en: {
       title: 'Every lucky colour, on Home',
       notes: ['Tap “See every lucky colour” on Home to open the colours for work, money, love, health and more, with everyone’s for the day beside your own. You can share the day’s table as a picture from there.'],
     },

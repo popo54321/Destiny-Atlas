@@ -1,5 +1,5 @@
 // The day as a picture to share (ROADMAP J40): the same answer as the page's card, without a name.
-import type { ArtDay, Grade } from '../../calendar/gooddays/types.ts'
+import { dayWord, type ArtDay, type Grade } from '../../calendar/gooddays/types.ts'
 import { GRADE_WORD, type Tone } from '../../core/tone/index.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, tr, type Lang, type Tr } from '../../i18n/lang.ts'
@@ -18,12 +18,12 @@ export function dayCard({ iso, live, grade, arts, aim, luck, lang }: { iso: stri
   return {
     over: longDate(iso, lang),
     title: grade ? tr(aim, lang) : live ? w.eachArtSaysToday : w.eachArtSaysDay,
-    badge: grade ? { text: tr(GRADE_WORD[grade], lang), tone: TONE[grade] } : undefined,
+    badge: grade ? { text: arts.length === 1 ? dayWord(arts[0], lang) : tr(GRADE_WORD[grade], lang), tone: TONE[grade] } : undefined,
     lines: [
       ...(grade ? [tr(dayAdvice(grade, aim, live, false), lang)] : []),
       ...(wear ? [`${w.cardColours} (${tr(wear.occasion, lang)})`] : []),
     ],
-    rows: grade ? undefined : arts.map((a) => ({ text: artName(a.art), value: tr(GRADE_WORD[a.grade], lang), tone: TONE[a.grade] })),
+    rows: grade ? undefined : arts.map((a) => ({ text: artName(a.art), value: dayWord(a, lang), tone: TONE[a.grade] })),
     colours: wear?.colours.map((c) => ({ hex: c.hex, name: tr(c.name, lang) })),
   }
 }

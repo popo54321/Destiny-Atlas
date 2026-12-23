@@ -35,6 +35,8 @@ export const KEYS = {
   ninestarCalendar: 'bazi.ninestarCalendar',
   /** The month open in Sukuyō's calendar. Added 22 December 2026 (J92). */
   sukuyoCalendar: 'bazi.sukuyoCalendar',
+  burmeseCalendar: 'bazi.burmeseCalendar',
+  tibetanCalendar: 'bazi.tibetanCalendar',
   sajuCalendar: 'bazi.sajuCalendar',
   numerologyCalendar: 'bazi.numerologyCalendar',
   flyingstarsCalendar: 'bazi.flyingstarsCalendar',

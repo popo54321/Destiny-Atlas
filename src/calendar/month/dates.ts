@@ -7,7 +7,13 @@
 // - Japanese: the six-day luck cycle (六曜) and the old-calendar date, in Japan's time
 //   (dayInfo in Nine Star Ki's almanac.ts, the one source for every page);
 // - Hindu: the lunar day at sunrise in Bangkok (panchangMonth), with Ekadashi on the Festivals section's day;
-// - Western: the Moon's phase, worked out with astronomy-engine in the device's time zone.
+// - Western: the Moon's phase, worked out with astronomy-engine in the device's time zone;
+// - Burmese: the Burmese lunar date (core/burmese);
+// - Tibetan: the date by the Phugpa calendar (core/tibetan).
+import { CONFIRMED_TO, burmeseDate, burmeseNewYear } from '../../core/burmese/calendar.ts'
+import { inTibetanRange, tibetanDay } from '../../core/tibetan/calendar.ts'
+import { longTibetan, oddTibetan } from '../../arts/tibetan/calendarWords.ts'
+import { longBurmese, monthName, moonOf, shortBurmese } from '../../arts/mahabote/calendarWords.ts'
 import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
 import type { CultureId } from '../../arts/ids.ts'
 import { thaiMonth } from '../../arts/thai/thaiDays.ts'
@@ -58,7 +64,7 @@ export interface TradDay {
 }
 
 /** The cultures that have a date of their own on the grid, in the "Dates from" order (the Readings page's culture order). */
-export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western']
+export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western', 'burmese', 'tibetan']
 
 /** The Chinese month names lunar-typescript gives, by number. */
 
@@ -257,7 +263,48 @@ function western(year: number, month: number, lang: Lang): TradDay[] {
   return out
 }
 
-const MAKERS: Record<CultureId, (year: number, month: number, lang: Lang) => TradDay[]> = { thai, chinese, korean, japanese, indian, western }
+/** The Burmese lunar date (core/burmese). Its holy days carry no label of their own: they can fall a day from the Thai วันพระ. */
+function burmese(year: number, month: number, lang: Lang): TradDay[] {
+  if (year < 1900 || year > 2100) return []
+  const w = MONTH_GRID_WORDS[lang]
+  return Array.from({ length: daysInMonth(year, month) }, (_, k) => {
+    const date = { year, month, day: k + 1 }
+    const b = burmeseDate(date)
+    const moon = moonOf(b)
+    const newYear = burmeseNewYear(b.year)
+    const first = b.day === 1
+    const turns = isoOf(newYear) === isoOf(date)
+    return {
+      iso: isoOf(date),
+      short: first ? monthName(b, lang) : shortBurmese(b, lang),
+      full: { text: longBurmese(b, lang) },
+      mark: moon || turns ? 'key' : undefined,
+      label: moon ? w.buMoon[moon] : undefined,
+      notes: [...(turns ? [{ text: w.buNew }] : []), ...(year > CONFIRMED_TO ? [{ text: w.buExpected }] : [])],
+    }
+  })
+}
+
+/** The Tibetan date. Its first day of a month is marked; the 15th is the full moon. No day is called holy here. */
+function tibetan(year: number, month: number, lang: Lang): TradDay[] {
+  if (!inTibetanRange(year)) return []
+  const w = MONTH_GRID_WORDS[lang]
+  return Array.from({ length: daysInMonth(year, month) }, (_, k) => {
+    const date = { year, month, day: k + 1 }
+    const t = tibetanDay(date)
+    const first = t.day === 1 && t.twice !== 2
+    const odd = oddTibetan(t, lang)
+    return {
+      iso: isoOf(date),
+      short: first ? w.tiMonth(t.month) : String(t.day),
+      full: { text: longTibetan(t, lang) },
+      mark: first ? 'key' : undefined,
+      notes: odd ? [{ text: odd }] : [],
+    }
+  })
+}
+
+const MAKERS: Record<CultureId, (year: number, month: number, lang: Lang) => TradDay[]> = { thai, chinese, korean, japanese, indian, western, burmese, tibetan }
 
 const cache = new Map<string, TradDay[]>()
 

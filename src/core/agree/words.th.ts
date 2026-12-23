@@ -9,8 +9,8 @@ export const TH: AgreeWords = {
   topic: { work: 'การงาน', money: 'การเงิน', love: 'ความรัก', health: 'สุขภาพ', travel: 'การเดินทาง', study: 'การเรียน', home: 'บ้านและครอบครัว' },
   topicIn: { work: 'การงาน', money: 'การเงิน', love: 'ความรัก', health: 'สุขภาพ', travel: 'การเดินทาง', study: 'การเรียน', home: 'บ้านและครอบครัว' },
   match: { overall: 'ภาพรวม', talking: 'การพูดคุย', money: 'เรื่องเงิน', family: 'ครอบครัว', passion: 'ความดึงดูดใจ' },
-  tradition: { chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', thaiIndian: 'ไทยและอินเดีย', western: 'ตะวันตก' },
-  traditionNative: { chinese: '中華', japanese: '日本', korean: '한국', thaiIndian: 'ไทย · भारत', western: 'Western' },
+  tradition: { chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', thaiIndian: 'ไทยและอินเดีย', western: 'ตะวันตก', burmese: 'พม่า', tibetan: 'ทิเบต' },
+  traditionNative: { chinese: '中華', japanese: '日本', korean: '한국', thaiIndian: 'ไทย · भारत', western: 'Western', burmese: 'မြန်မာ', tibetan: 'བོད' },
   agreeCount: (agree, total) => (total === 1 ? 'มีตำราเดียวที่ดูเรื่องนี้' : `${agree} ใน ${total} ตำราเห็นตรงกัน`),
   onlyOne: (t) => `มีแค่ตำรา${t}ที่ดูเรื่องนี้`,
   forPurpose: (v, p) =>
@@ -48,6 +48,7 @@ export const TH: AgreeWords = {
   tradSays: (s) => (s >= CUT.strong ? 'ว่าดีมาก' : s >= CUT.good ? 'ว่าดี' : s <= -CUT.strong ? 'ว่าไม่ดีเลย' : s <= CUT.avoid ? 'ว่าไม่ดี' : 'กลางๆ'),
   artSays: (s) => (s == null ? 'ไม่มีความเห็น' : s >= 1.5 ? 'ว่าดีมาก' : s >= 0.5 ? 'ว่าดี' : s <= -1.5 ? 'ว่าไม่ดีเลย' : s <= -0.5 ? 'ว่าไม่ดี' : 'กลางๆ'),
   halfMood: 'นับครึ่งเดียว เพราะให้ผลเดียวทั้งวัน',
+  halfVoice: 'นับครึ่งเดียว เพราะให้ผลเดียวกันกับทุกเรื่อง',
   halfHour: 'นับครึ่งเดียว เพราะไม่รู้เวลาเกิด',
   double: (why) => `นับสองเท่า: ${why}`,
   forPurposeWhy: 'ตำรานี้ขึ้นชื่อเรื่องนี้',

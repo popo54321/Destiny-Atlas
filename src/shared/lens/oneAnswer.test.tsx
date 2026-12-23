@@ -137,7 +137,12 @@ describe('Compatibility with one art', () => {
     save(`art:${art}`)
     const text = show(<MatchPage />)
     const head = box.querySelector('.mt-summary .mt-tone')?.textContent
-    expect(head).toBeTruthy()
+    // Mahabote and the Tibetan art give sentences and no mark (ArtMatch.noMark): no badge on the answer or on its card.
+    if (art === 'mahabote' || art === 'tibetan') {
+      expect(head).toBeUndefined()
+      expect(box.querySelector('.mt-art .mt-tone')).toBeNull()
+      expect(text).toMatch(/names the kind of tie you have and gives no score|in four parts of life and gives no score/)
+    } else expect(head).toBeTruthy()
     act(() => box.querySelectorAll('details').forEach((d) => (d.open = true)))
     const card = box.querySelector('.mt-art .mt-tone')?.textContent
     if (card) expect(card).toBe(head)
@@ -151,8 +156,8 @@ describe('Year ahead with one art', () => {
     const text = show(<YearAheadPage />)
     expect(text).not.toMatch(/No art is chosen|switched off|no month stands out/)
     expect(text).not.toMatch(/of 1 (arts|traditions)/)
-    // Something useful always shows: months, or the reason there are none (Sukuyō doesn't read the year month by month).
-    expect(!!box.querySelector('.ya-month') || !!box.querySelector('.ya-silent') || (!hasSlot(art, 'yearAhead') && !!box.querySelector('.no-slot'))).toBe(true)
+    // Something useful always shows: months, or the reason there are none (Sukuyō doesn't read the year; Mahabote names the year and leaves the months).
+    expect(!!box.querySelector('.ya-month') || !!box.querySelector('.ya-silent') || ((art === 'mahabote' || art === 'tibetan') && !!box.querySelector('.ya-art-years') && /no marks? on single months/.test(text)) || (!hasSlot(art, 'yearAhead') && !!box.querySelector('.no-slot'))).toBe(true)
   })
   it('asks for the birth time when that is what is missing', () => {
     save('art:ziwei', false, [{ ...A, timeUnknown: true }])

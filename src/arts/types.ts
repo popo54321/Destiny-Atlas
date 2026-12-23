@@ -37,6 +37,11 @@ export interface ArtTopics {
    * art that gives one mood for the whole day, which then counts half in every topic.
    */
   day: Record<DayTopic, string> | 'mood'
+  /**
+   * How much the art's tradition counts when it stands alone in it, 1 when left out: 0.5 for a tradition whose
+   * one art gives every kind of start the same mark (Mahabote). Unlike 'mood' it keeps each topic's own view.
+   */
+  voice?: number
   /** The art leans on the birth hour, so it counts half when the hour is not known. */
   hour?: boolean
   /** One line on how the topics were mapped, for whoever edits it. */

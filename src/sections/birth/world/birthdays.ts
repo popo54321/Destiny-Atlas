@@ -1,6 +1,6 @@
 // What goes with a birth date among the Burmese and in the United States (ROADMAP J105,
 // docs/world-2026/sections/birthday-ages.md entries 1, 6 and 7).
-import type { YMD } from '../../../core/time/date.ts'
+import { burmeseBirthDays } from '../../../core/burmese/calendar.ts'
 import type { Both, Source } from '../../content.types.ts'
 import type { BirthCustom, Born } from '../customTypes.ts'
 import type { WorldBirth } from '../world.ts'
@@ -25,15 +25,8 @@ const MONTHS: readonly Both[] = [
 const byMonth = (list: readonly Both[]) => list.map((is, i) => ({ on: MONTHS[i], is }))
 const monthOf = ({ birth }: Born) => [birth.month - 1]
 
-/** The weekday, 0 Sunday to 6 Saturday. */
-const weekday = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
-
-/** The row in the Burmese table. Its Wednesday splits at noon, unlike the Thai one, which splits at 18:00. */
-export function burmeseDay({ birth, time }: Born): number[] {
-  const d = weekday(birth)
-  if (d !== 3) return [d < 3 ? d : d + 1]
-  return time ? [time.hour < 12 ? 3 : 4] : [3, 4]
-}
+/** The row in the Burmese table, by the calendar's own rule (core/burmese, which Mahabote reads too). */
+export const burmeseDay = ({ birth, time }: Born): number[] => burmeseBirthDays(birth, time)
 
 const birthday: BirthCustom[] = [
   {

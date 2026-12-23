@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import { ART_NAMES, type ArtDay } from '../../calendar/gooddays/types.ts'
+import { ART_NAMES, dayWord, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { tr, type Tr, pick } from '../../i18n/lang.ts'
-import { GRADE_WORD } from '../../core/tone/index.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import TodayTimeline from './TodayTimeline.tsx'
 import { DayNotes } from '../gooddays/DayNotes.tsx'
@@ -21,7 +20,7 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
     <div className="gd-art" data-ask>
       <div className="gd-art-head">
         <b>{artName(a.art)}</b> <span className="today-term">{ART_NAMES[a.art].native}</span>{' '}
-        <span className={`grade ${a.grade.toLowerCase()}`}>{tr(GRADE_WORD[a.grade])}</span>
+        <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a)}</span>
       </div>
       <div className="small">{tr(artDayLine(a.grade, aim, today))}</div>
       {best && (

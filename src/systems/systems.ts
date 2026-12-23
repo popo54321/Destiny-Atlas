@@ -206,6 +206,46 @@ export const SYSTEMS: SystemInfo[] = [
     ],
     needs: 'Date of birth. Time and place are not needed.',
   },
+  {
+    id: 'mahabote',
+    name: 'Burmese Mahabote',
+    native: 'မဟာဘုတ် · Mahabote',
+    ready: true,
+    origin: 'Myanmar (Burma). A Buddhist Burmese tradition, credited to Jivaka, the Buddha’s physician. Nobody has shown how old its chart of seven houses is. The weekday planets and the rhymes about pairs of birth days that go with it were in print by 1882.',
+    how: 'The Burmese year you were born in is divided by 7. What is left over says how the seven weekdays are placed in seven houses, and the house with your weekday in it is yours. The same sum with this year’s number gives your house for the year. Beside it, the Burmese calendar marks good days and slow days in each month.',
+    goodAt: [
+      'Which of seven kinds of people you are, from your birth date alone',
+      'Good days for starting something, and days to go slowly, by the Burmese calendar',
+      'What old Burmese rhymes say about two birth days, for a couple or for business partners',
+    ],
+    limits: [
+      'There are seven answers for everyone, so it describes you in broad strokes',
+      'It has little on money, love and family, and nothing on health, lucky colours, lucky numbers or single months',
+      'It splits Wednesday at noon and Thai astrology splits it at 18:00, so your birth day can differ between the two',
+      'No Burmese reader has checked it yet',
+    ],
+    needs: 'Date of birth. The time matters for people born on a Wednesday, just before sunrise, or on the last day of the Burmese New Year festival.',
+  },
+  {
+    id: 'tibetan',
+    name: 'Tibetan elements',
+    native: 'འབྱུང་རྩིས · Jungtsi',
+    ready: true,
+    origin: 'Tibet, and also used in Bhutan and Mongolia. The five elements and twelve animals came from China, by Tibetan tradition in the 7th century, and the star calendar from India. The basic handbook, the White Beryl, is dated to 1687.',
+    how: 'Your birth year gives an element to five parts of life: vitality, body and rest, work and goals, luck, and peace of mind. Each Tibetan year has five elements too, and comparing them shows where the year backs you and where to go gently. Days are read from a pair of elements in the Tibetan calendar and from your birth animal.',
+    goodAt: [
+      'How your drive, rest, work, luck and peace of mind stand this year',
+      'Your good weekdays, and days that suit building, trips, business or meeting people',
+      'Good directions for the year',
+    ],
+    limits: [
+      'Everyone born in the same Tibetan year gets the same five results',
+      'It has no rule for love, family, lucky colours, lucky numbers, good hours or single months',
+      'The year turns at the Tibetan New Year, so your animal can differ from the Thai or Chinese one if you were born from January to early March',
+      'No Tibetan astrologer has checked it',
+    ],
+    needs: 'Date of birth. The time matters only for a birth on Tibetan New Year’s Day.',
+  },
 ]
 
 export const systemInfo = (id: ArtId) => SYSTEMS.find((s) => s.id === id)!

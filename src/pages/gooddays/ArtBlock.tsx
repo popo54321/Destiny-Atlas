@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ART_NAMES, hm, wakingSlots, type ArtDay, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import { ART_NAMES, dayWord, hm, wakingSlots, type ArtDay, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { type Lang, pick } from '../../i18n/lang.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
@@ -34,7 +34,7 @@ export default function ArtBlock({ a: day, iso, showName, waking, lang, notes = 
       {showName && (
         <div className="gd-art-head">
           <b>{artInGroup(a.art, lang)}</b> <span className="small muted">{ART_NAMES[a.art].native}</span>{' '}
-          <span className={`grade ${a.grade.toLowerCase()}`}>{gradeWord(a.grade, lang)}</span>
+          <span className={`grade ${a.grade.toLowerCase()}`}>{dayWord(a, lang)}</span>
         </div>
       )}
       {a.best && (
