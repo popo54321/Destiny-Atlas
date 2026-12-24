@@ -21,3 +21,15 @@ Every piece of text a person reads (readings, notes, labels, help, README, pull 
 **Thai as people speak it.** Po's rule (22 December 2026): Thai text can mix Thai with English words, and doesn't have to be all Thai. Write those English words in Thai letters (อัปเดต, not update); don't mix the English alphabet into Thai sentences. Names that are always written in English, such as Holy Moo, Android and iPhone, stay. Use the word Thai people say, such as อัปเดต, เวอร์ชัน or เช็ก, over a stiff Thai one (Po found "เช็กรุ่นใหม่" weird). No slang at all, in any language, not even timeless slang (Po, the same day): the app is for everyone, so use natural, friendly words that every age group uses.
 
 **No jargon on its own.** Po's rule (16 Dec 2026): "Nothing will just be jargon, everything need to be able to understand for everyone who use it." Every label, table cell and reading must make sense to someone who knows nothing about the art. Say it in everyday words first (what it means for the person and what to do). Technical terms may follow, as a small note, a tooltip or under a "Details" toggle, never as the only text.
+
+## Po's rules for every AI (24 December 2026)
+
+The full guide is PO-WORKING-GUIDE.md in the private repository popo54321/central-working-memory-for-ai. Read it first if you can open it. If you can't, these are the core rules. This project's own rules win where they differ.
+
+- **Keep `PROJECT-REPORT.md` up to date** in the same pull request or push as the work: what was asked, added, changed, removed and kept, each decision with its reason, what was checked and what wasn't. Newest first. Never guess a reason.
+- Finish the whole job. Look things up before asking. Ask in one numbered list, each with your suggestion.
+- Show a big design and wait for a yes. Do fixes and small changes straight away.
+- Done means a new person can use it, live, on a phone and a computer. Say what you didn't check.
+- When one fault is found, look for every fault like it and add a test.
+- Everyday words, no jargon on its own. British English, metric, no praise or filler.
+- No secrets, emails, real money amounts, birth details or health details in the repository. No AI model names.
