@@ -25,7 +25,7 @@ const arcsec = (a: number, b: number) => Math.abs(((a - b + 540) % 360) - 180) *
 
 // Reference 1: Swiss Ephemeris swetest on astro.com (www.astro.com/cgi/swetest.cgi),
 // version 3.01.01, options -sid1 (Lahiri) -house<long,lat>,W, fetched 15 Dec 2026.
-// 15 Apr 1994 02:31 UT, 100.5°E 13.75°N (Po's birth):
+// 15 Apr 1994 02:31 UT, 100.5°E 13.75°N (Test's birth):
 //   ayanamsa 23°46'51.5290", Asc 54.4599846, Sun 1.1227297, Moon 45.4972512,
 //   Mars 336.4940094, Jupiter 197.8990231, Saturn 314.9916912, mean Node 211.8026978.
 // 6 Jul 1935 05:38:16 UT, 91.6833°E 29.7167°N (the 14th Dalai Lama, see below):
@@ -150,7 +150,7 @@ describe('divisional charts and nakshatras', () => {
   })
 })
 
-describe("Po's chart", () => {
+describe("Test's chart", () => {
   const base = computeChart({
     date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75,
     gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day',
@@ -176,7 +176,7 @@ describe("Po's chart", () => {
       expect(p.length).toBeGreaterThan(10)
       expect(p).not.toMatch(/undefined|NaN/)
     }
-    const t = vedicText(c, 'Po', new Date(Date.UTC(2026, 11, 15)))
+    const t = vedicText(c, 'Test', new Date(Date.UTC(2026, 11, 15)))
     expect(t).toContain('Lagna')
     expect(t).not.toMatch(/undefined|NaN/)
   })

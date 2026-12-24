@@ -9,7 +9,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { PO, box, choose, draw, drawLoaded, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, choose, draw, drawLoaded, reset, savePeople } from '../../testing/page.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import CalendarPage from './CalendarPage.tsx'
@@ -46,7 +46,7 @@ afterEach(() => {
 
 function show(width: number, lang: 'en' | 'th' = 'en') {
   resize(width)
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   // One art, so the day's reading is quick to draw.
   choose('art:thai', lang)
   _resetLensCache()
@@ -152,7 +152,7 @@ describe('the month on a phone', () => {
 
 it('in Thai, a person without a name is not called "Person 1"', async () => {
   localStorage.setItem('bazi.lang.v1', 'th')
-  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...PO, name: '' }, updated: '2026-12-01T00:00:00.000Z', confirmed: true }], activeId: 'a', meId: 'a' }))
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'a', form: { ...TEST_PERSON, name: '' }, updated: '2026-12-01T00:00:00.000Z', confirmed: true }], activeId: 'a', meId: 'a' }))
   _resetPeopleCache()
   await drawLoaded(<CalendarPage />)
   expect(box.textContent).toContain('คนที่ 1')

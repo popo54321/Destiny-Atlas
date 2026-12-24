@@ -25,8 +25,8 @@ import { LANGS, PEOPLE, TODAY, gdOf, head, htmlLines, inLang, savePeople, stable
 const LONDON: Place = { name: 'London', latitude: 51.5, longitude: -0.13, timeZone: 'Europe/London' }
 
 const CASES: { label: string; person: GdPerson | null; place: Place; purposeId: string; waking: boolean }[] = [
-  { label: 'Po, Bangkok, any matter, daytime only', person: gdOf(PEOPLE[0]), place: BANGKOK, purposeId: 'any', waking: true },
-  { label: 'Po, Bangkok, wedding, whole day', person: gdOf(PEOPLE[0]), place: BANGKOK, purposeId: 'wedding', waking: false },
+  { label: 'Test, Bangkok, any matter, daytime only', person: gdOf(PEOPLE[0]), place: BANGKOK, purposeId: 'any', waking: true },
+  { label: 'Test, Bangkok, wedding, whole day', person: gdOf(PEOPLE[0]), place: BANGKOK, purposeId: 'wedding', waking: false },
   { label: 'London 1987, birth place, moving house, daytime only', person: gdOf(PEOPLE[1]), place: LONDON, purposeId: 'move', waking: true },
   { label: 'Tokyo 2000 (no time), Bangkok, any matter', person: gdOf(PEOPLE[2]), place: BANGKOK, purposeId: 'any', waking: true },
   { label: 'Nobody saved, Bangkok, any matter', person: null, place: BANGKOK, purposeId: 'any', waking: true },
@@ -63,7 +63,7 @@ describe('golden: today', () => {
   it('Today page', async () => {
     const out: string[] = []
     savePeople()
-    for (const lang of LANGS) out.push(head(`Po (${lang})`), htmlLines(inLang(lang, () => renderToString(<TodayPage />))))
+    for (const lang of LANGS) out.push(head(`Test (${lang})`), htmlLines(inLang(lang, () => renderToString(<TodayPage />))))
     savePeople([PEOPLE[1]])
     for (const lang of LANGS) out.push(head(`London 1987 (${lang})`), htmlLines(inLang(lang, () => renderToString(<TodayPage />))))
     await expect(fold(out.join('\n'))).toMatchFileSnapshot('__snapshots__/page-today.html.txt')

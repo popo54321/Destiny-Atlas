@@ -280,7 +280,7 @@ The birth at 00:20 on 6 May 1990 needs care in words: its day goes back to the 5
 | resent each other (원진) | Small things may annoy you. Let one go |
 | the same | A very "you" day. Take a break from your own habits |
 
-Example (run): 28 December 2026 is 丙子. For Po (辛 day stem) 丙 is 정관, a duty day, and 辛 and 丙 pair up. For the woman born on 5 May 1990 (庚午) it is 편관, a pressure day, and 子 clashes with her 午: "Do the hardest job first. Plans may move, so leave spare time."
+Example (run): 28 December 2026 is 丙子. For the test person (辛 day stem) 丙 is 정관, a duty day, and 辛 and 丙 pair up. For the woman born on 5 May 1990 (庚午) it is 편관, a pressure day, and 子 clashes with her 午: "Do the hardest job first. Plans may move, so leave spare time."
 
 A week's strip of these seven lines, and the same line in the reminder, come almost free.
 
@@ -461,7 +461,7 @@ I worked the table out from the eight trigrams: the row's trigram, then change t
 - Show the mark on Today and the Calendar as one word, only with Korea in the choice.
 - Don't rule a day out by this rule alone. It should move a day by one step.
 
-Test cases: Po (1994, man) is 33 in lunar 2026, remainder 1, row 坤. 30 December 2026 (戊寅) is his 생기 day and 28 December (丙子) his 절명 day. The woman born in 1990 is 37, remainder 5, row 巽. 28 December is her 생기 day, and it is also a day with no wandering spirit (lunar 20), so it is a very good day for her to move. 30 December is her 절명 day.
+Test cases: the test person (1994, man) is 33 in lunar 2026, remainder 1, row 坤. 30 December 2026 (戊寅) is his 생기 day and 28 December (丙子) his 절명 day. The woman born in 1990 is 37, remainder 5, row 巽. 28 December is her 생기 day, and it is also a day with no wandering spirit (lunar 20), so it is a very good day for her to move. 30 December is her 절명 day.
 
 ### Rule 6. Couples in full (궁합)
 

@@ -49,7 +49,7 @@ Times are local clock time, UTC+7. Month pillars change at the exact "jie" solar
 | 2026-12-31 | Thu | 己卯 | 庚子 | 丙午 | 冬月廿三 | 平 | (癸酉)鸡 |  |
 
 
-==================== Markdown, Po ====================
+==================== Markdown, Test ====================
 
 # Bazi calendar 2026
 
@@ -101,7 +101,7 @@ My natal chart: year 甲戌, month 戊辰, day 辛未, hour 癸巳. Day Master �
 | 2026-12-31 | Thu | 己卯 | 庚子 | 丙午 | 冬月廿三 | 平 | (癸酉)鸡 |  | 偏印 Indirect Resource | 偏财 Indirect Wealth | 天干合 year (己–甲 combine (Earth)); 六合 year (卯–戌 combine (Fire)); 六害 month (卯–辰 harm); 半合 day (卯未 half Wood frame) |
 
 
-==================== CSV, Po ====================
+==================== CSV, Test ====================
 
 Date,Wkday,Day,Month,Year,Lunar,Officer,Clash,Solar term (local time),Day stem god,Day branch god,Interactions with chart
 2026-12-01,Tue,己酉,己亥,丙午,十月廿三,开,(癸卯)兔,,偏印 Indirect Resource,比肩 Friend,天干合 year (己–甲 combine (Earth)); 六害 year (酉–戌 harm); 六合 month (酉–辰 combine (Metal)); 半合 hour (酉巳 half Metal frame)

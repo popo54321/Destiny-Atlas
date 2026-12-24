@@ -12,11 +12,11 @@ vi.mock('../i18n/lang.ts', async (orig) => {
 })
 
 const today = new Date('2026-12-15T05:00:00Z')
-const po = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+const testPerson = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
 const noTime = computeChart({ date: { year: 1988, month: 11, day: 2 }, time: null, timeZone: 'Europe/London', gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' })
 
 describe('life periods', () => {
-  const lp = lifePeriods(po, today)
+  const lp = lifePeriods(testPerson, today)
   const row = (art: string) => lp.rows.find((r) => r.art === art)!
 
   it('lines up every art that has long periods', () => {
@@ -28,7 +28,7 @@ describe('life periods', () => {
     }
   })
 
-  it('finds where Po stands now in each art', () => {
+  it('finds where Test stands now in each art', () => {
     // Born on a Friday: ศุกร์ 21 years, อาทิตย์ 6, then จันทร์ 15 from his 27th birthday.
     expect(row('thai').now?.term).toBe('ดาวเสวย จันทร์ (Moon)')
     expect(row('thai').now?.plain).toBe('home and feelings')
@@ -55,7 +55,7 @@ describe('life periods', () => {
 
   it('renders a timeline and a list led by plain words, terms in grey', () => {
     lang = 'en'
-    const en = renderToString(<LifePeriodsView chart={po} today={today} />)
+    const en = renderToString(<LifePeriodsView chart={testPerson} today={today} />)
     expect(en).toContain('Life periods')
     expect(en.match(/class="lp-lane /g)).toHaveLength(8)
     expect(en.match(/class="lp-span [a-z]+ now"/g)).toHaveLength(8)
@@ -71,7 +71,7 @@ describe('life periods', () => {
 
   it('has Thai with no English left outside the notes', () => {
     lang = 'th'
-    const th = renderToString(<LifePeriodsView chart={po} today={today} />)
+    const th = renderToString(<LifePeriodsView chart={testPerson} today={today} />)
     expect(th).toContain('ช่วงชีวิต')
     expect(th).toContain('ตอนนี้: บ้านและความรู้สึก ปี 2564 ถึง 2579')
     const items = th.split('<li class="lp-item').slice(1)
@@ -88,11 +88,11 @@ it('counts a moment and a date on one scale, so "now" never sits in the wrong st
     expect(Math.floor(decMs(Date.UTC(year, 0, 1)))).toBe(year)
     for (const month of [3, 8, 12]) expect(decMs(Date.UTC(year, month - 1, 28, 5))).toBe(decYmd({ year, month, day: 28 }))
   }
-  // Po's Bazi stretch changes on this day: the day before is still the old one.
-  const row = (at: Date) => lifePeriods(po, at, 'en', 90, ['bazi']).rows[0]
+  // Test's Bazi stretch changes on this day: the day before is still the old one.
+  const row = (at: Date) => lifePeriods(testPerson, at, 'en', 90, ['bazi']).rows[0]
   const next = row(today).next!
-  const start = po.luck.pillars.find((p) => p.startYear === Math.floor(next.from))!
-  const { month, day } = po.luck.startDate
+  const start = testPerson.luck.pillars.find((p) => p.startYear === Math.floor(next.from))!
+  const { month, day } = testPerson.luck.startDate
   expect(row(new Date(start.startYear, month - 1, day, 12)).now?.term).toBe(next.term)
   expect(row(new Date(start.startYear, month - 1, day - 1, 12)).now?.term).toBe(row(today).now?.term)
 })

@@ -7,12 +7,12 @@
 <p class="small muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>⟦z-5zgSu⟧
 <div class="adjust-row mt-adjust">⟦8KGezDq⟧
 <span class="small adjust-summary">⟦jWuyTNC⟧
-<b>Po and London 1987</b> · <!-- -->Partner or marriage</span>⟦0ToBSBN⟧
+<b>Test and London 1987</b> · <!-- -->Partner or marriage</span>⟦uqkeEuR⟧
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
-<div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">⟦3s5zKSV⟧
+<div data-ask="true" data-ask-in="Test and London 1987 · Partner or marriage">⟦xqJ5ca7⟧
 <div class="card mt-summary mt-good">⟦Gu8R5t8⟧
-<h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>⟦miQ8JAU⟧
+<h3>Test and London 1987:<!-- --> <span class="mt-tone good">Good</span>⟦1afb4nj⟧
 </h3>
 <p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>⟦YImP_OM⟧
 <div class="mt-bars" role="group" aria-label="Score in each art">⟦CeOlDfz⟧
@@ -247,12 +247,12 @@
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>⟦fG81X1Z⟧
+<span class="small">London 1987 brings order to Test&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Test&#x27;s Direct Officer 正官</span>⟦wvv28q-⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>⟦uT4Q04M⟧
+<span class="small">London 1987 feels responsible for Test.<span class="muted mt-term">Ten Gods: Test is London 1987&#x27;s Direct Wealth 正财</span>⟦KKLAgKm⟧
 </span>
 </li>
 </ul>
@@ -266,12 +266,12 @@
 <ul class="mt-points">
 <li class="hard">
 <span class="mt-mark" role="img" aria-label="strains" data-ask-say="strains:">−</span>⟦eOvrKgd⟧
-<span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>⟦orNYVkk⟧
+<span class="small">London 1987 brings more of what Test already has too much of, so Test can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Test (忌神)</span>⟦hVXm0-r⟧
 </span>
 </li>
 <li class="hard">
 ⟦eOvrKgd⟧
-<span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>⟦GqgmEUE⟧
+<span class="small">Test brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Test&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>⟦F3Qmwkn⟧
 </span>
 </li>
 </ul>
@@ -308,7 +308,7 @@
 <thead>
 <tr>
 <th scope="col">Year</th>⟦BrgnXlE⟧
-<th scope="col">Po</th>
+<th scope="col">Test</th>⟦0uywzHx⟧
 <th scope="col">London 1987</th>⟦IlefADg⟧
 </tr>
 </thead>
@@ -446,10 +446,10 @@
 <p>Compared: day masters, the useful elements each brings the other, and the day and year branches.</p>⟦Yy6oO6L⟧
 <ul>
 <li>The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.</li>⟦XKcUiZf⟧
-<li>To Po, London 1987&#x27;s day master is Direct Officer 正官: London 1987 brings order to Po&#x27;s life.</li>⟦xvr-v8G⟧
-<li>To London 1987, Po&#x27;s day master is Direct Wealth 正财: London 1987 feels responsible for Po.</li>⟦GT-3tCe⟧
-<li>London 1987&#x27;s chart is rich in Earth 土, which Po&#x27;s chart already has too much of: Po can feel crowded or drained.</li>⟦nChLFnp⟧
-<li>Po&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>⟦ZVGl_Yo⟧
+<li>To Test, London 1987&#x27;s day master is Direct Officer 正官: London 1987 brings order to Test&#x27;s life.</li>⟦Wjc_xtW⟧
+<li>To London 1987, Test&#x27;s day master is Direct Wealth 正财: London 1987 feels responsible for Test.</li>⟦ptgCbII⟧
+<li>London 1987&#x27;s chart is rich in Earth 土, which Test&#x27;s chart already has too much of: Test can feel crowded or drained.</li>⟦qBA-iH1⟧
+<li>Test&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>⟦qhQpgaP⟧
 <li>Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.</li>⟦-yYsbsJ⟧
 <li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>⟦44A8HEy⟧
 <li>Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.</li>⟦OYVuZmQ⟧
@@ -472,17 +472,17 @@
 <ul class="mt-points">
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>⟦CwLrcJl⟧
+<span class="small">Test brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>⟦6FtCETU⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>⟦dc4zEVp⟧
+<span class="small">London 1987 gives Test more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Test&#x27;s 子女 palace</span>⟦MqAAWNh⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>⟦mvKSWM_⟧
+<span class="small">London 1987 brings Test luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Test&#x27;s 交友 palace</span>⟦vPay-hH⟧
 </span>
 </li>
 </ul>
@@ -496,12 +496,12 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-<span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>⟦ZVYLtbL⟧
+<span class="small">Test can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>⟦MXKZ9N8⟧
 </span>
 </li>
 <li class="hard">
 ⟦eOvrKgd⟧
-<span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>⟦QjHD2np⟧
+<span class="small">London 1987 can be a source of worry for Test when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Test&#x27;s 疾厄 palace</span>⟦f8U4xcn⟧
 </span>
 </li>
 </ul>
@@ -514,7 +514,7 @@
 <h4 class="mt-sub">The ten years each of you is in</h4>⟦_hyplKt⟧
 <div class="mt-two">
 <p class="small">
-<b data-ask-say="Po:">Po</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>⟦Tb0BsFl⟧
+<b data-ask-say="Test:">Test</b> <!-- -->2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy.</p>⟦joSEKuM⟧
 <p class="small">
 <b data-ask-say="London 1987:">London 1987</b> <!-- -->2020 to 2029, mostly about home and property. These years look fairly easy.</p>⟦CSS1sdX⟧
 </div>
@@ -523,13 +523,13 @@
 ⟦jyZcwHE⟧
 <summary>How another school reads the two of you</summary>⟦sehjc5d⟧
 <ul>
-<li>London 1987 tends to look after Po and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>⟦C88E3rE⟧
+<li>London 1987 tends to look after Test and give freely.<span class="muted mt-term">夫妻 → 武曲化祿 → 夫妻</span>⟦cVuTiBA⟧
 </li>
-<li>London 1987 tends to admire Po and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>⟦WFa5qzq⟧
+<li>London 1987 tends to admire Test and speak well of them.<span class="muted mt-term">命宮 → 文曲化科 → 夫妻</span>⟦wj3-zuE⟧
 </li>
-<li>London 1987 tends to hold on to Po tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>⟦6MsDIRg⟧
+<li>London 1987 tends to hold on to Test tightly.<span class="muted mt-term">夫妻 → 文曲化忌 → 夫妻</span>⟦5Vl5C3l⟧
 </li>
-<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask.</li>⟦Z7ubPoA⟧
+<li>In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Test can ask.</li>⟦OFf9wkY⟧
 </ul>
 <p class="muted">Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.</p>⟦FcfqfBm⟧
 </details>
@@ -538,11 +538,11 @@
 <summary>Details for Zi Wei readers</summary>⟦TqZCa90⟧
 <p>Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.</p>⟦k1TortW⟧
 <ul>
-<li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po&#x27;s 交友 palace (friends).</li>⟦m_d_zRj⟧
-<li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Po&#x27;s 子女 palace (children).</li>⟦Sliiv7n⟧
-<li>London 1987&#x27;s birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po&#x27;s 疾厄 palace (health).</li>⟦5ZGhZ1z⟧
-<li>Po&#x27;s birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987&#x27;s 子女 palace (children). Po brings London 1987 luck where it counts.</li>⟦0TI9ZJ2⟧
-<li>Po&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>⟦17Rpr9_⟧
+<li>London 1987&#x27;s birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Test&#x27;s 交友 palace (friends).</li>⟦B_X2q7O⟧
+<li>London 1987&#x27;s birth-year stem 丁 turns 天同 into 化權 (power) in Test&#x27;s 子女 palace (children).</li>⟦wE5la3w⟧
+<li>London 1987&#x27;s birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Test&#x27;s 疾厄 palace (health).</li>⟦JQs3out⟧
+<li>Test&#x27;s birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987&#x27;s 子女 palace (children). Test brings London 1987 luck where it counts.</li>⟦aUKZ0qB⟧
+<li>Test&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>⟦qyGD3Co⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -591,7 +591,7 @@
 <summary>Details for Feng shui readers</summary>⟦kOUVkOz⟧
 <p>Compared: the two Ming Gua numbers in the Eight Mansions.</p>⟦Wfiyt98⟧
 <ul>
-<li>Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.</li>⟦pWcxdYT⟧
+<li>Test is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.</li>⟦4_xzxnb⟧
 <li>Both are in the West group, so the same directions suit you both.</li>⟦B26vnBl⟧
 <li>Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</li>⟦JBzun-Y⟧
 </ul>
@@ -613,7 +613,7 @@
 <ul class="mt-points">
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>⟦EM9mcWV⟧
+<span class="small">In your inner natures, Test feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>⟦8PxerEW⟧
 </span>
 </li>
 </ul>
@@ -627,7 +627,7 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-<span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>⟦WwI0n56⟧
+<span class="small">In how you meet the world, Test can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>⟦mETdrJI⟧
 </span>
 </li>
 </ul>
@@ -641,15 +641,15 @@
 <p class="small">Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.</p>⟦dRLj1P9⟧
 <div class="mt-now">
 <b class="small">Until 3 Feb 2027</b>⟦jv__pGZ⟧
-<p class="small">For Po it is a quiet, low-energy time. For London 1987 it is a time of change.</p>⟦mtlfdtn⟧
-<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>⟦krIENHt⟧
-<p class="small">For Po: get promises in writing and keep a spare date.</p>⟦iHpZoWe⟧
+<p class="small">For Test it is a quiet, low-energy time. For London 1987 it is a time of change.</p>⟦MSt09oL⟧
+<p class="small">Keep plans small. London 1987 has to tread carefully, and Test has little energy to spare.</p>⟦lcjXl5n⟧
+<p class="small">For Test: get promises in writing and keep a spare date.</p>⟦_wKafKT⟧
 <p class="small">No direction is good for you both on a long trip. For a short one, the month counts instead.</p>⟦qB9B_5w⟧
 </div>
 <div class="mt-now">
 <b class="small">From 4 Feb 2027</b>⟦FwaeSE9⟧
-<p class="small">For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>⟦J5OASPg⟧
-⟦krIENHt⟧
+<p class="small">For Test it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>⟦e4StSuf⟧
+⟦lcjXl5n⟧
 <p class="small">For London 1987: get promises in writing.</p>⟦kIJSlLQ⟧
 <p class="small">Good directions for you both on a long trip: north-west.</p>⟦syog32b⟧
 <p class="small">For moving home, pick a month that agrees too.</p>⟦fu0NO9_⟧
@@ -660,8 +660,8 @@
 <summary>Details for Nine Star Ki readers</summary>⟦VfjNL1H⟧
 <p>Compared: the elements of the two main stars and the two month stars.</p>⟦e9m8Axq⟧
 <ul>
-<li>Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po&#x27;s element controls London 1987&#x27;s, so Po can dominate without meaning to.</li>⟦Y5shrcG⟧
-<li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po&#x27;s element feeds London 1987&#x27;s.</li>⟦Wl_m-B6⟧
+<li>Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Test&#x27;s element controls London 1987&#x27;s, so Test can dominate without meaning to.</li>⟦FzsKv1p⟧
+<li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Test&#x27;s element feeds London 1987&#x27;s.</li>⟦LtP9WUR⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -700,12 +700,12 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-<span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>⟦X52vXg1⟧
+<span class="small">London 1987 feeds what wears Test down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Test&#x27;s 구신</span>⟦GD8i0DZ⟧
 </span>
 </li>
 <li class="hard">
 ⟦eOvrKgd⟧
-<span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>⟦rWP2ER4⟧
+<span class="small">Test feeds what wears London 1987 down.<span class="muted mt-term">Test&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>⟦F2OIrVA⟧
 </span>
 </li>
 </ul>
@@ -729,12 +729,12 @@
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>⟦UyH5uK8⟧
+<span class="small">To Test: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>⟦t9FJuSL⟧
 </span>
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>⟦ljUiXd6⟧
+<span class="small">To London 1987: Test is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>⟦SGhRdXc⟧
 </span>
 </li>
 </ul>
@@ -745,12 +745,12 @@
 <ul>
 <li>겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).</li>⟦PBu_9kN⟧
 <li>속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.</li>⟦-y_ENwS⟧
-<li>London 1987&#x27;s chart is strongest in 토(土), Po&#x27;s 구신 (feeds what works against).</li>⟦Ct2w8xQ⟧
-<li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>⟦YtPR3De⟧
+<li>London 1987&#x27;s chart is strongest in 토(土), Test&#x27;s 구신 (feeds what works against).</li>⟦9GuWeom⟧
+<li>Test&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>⟦Rgzz8-q⟧
 <li>납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.</li>⟦ozEkACh⟧
 <li>납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.</li>⟦ffYyPBS⟧
-<li>London 1987&#x27;s day stem is Po&#x27;s 정관(正官).</li>⟦xI1IDnD⟧
-<li>Po&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>⟦ObS_NYv⟧
+<li>London 1987&#x27;s day stem is Test&#x27;s 정관(正官).</li>⟦YKfydh_⟧
+<li>Test&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>⟦5vn1QPc⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -775,7 +775,7 @@
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>⟦WTXkFuD⟧
+<span class="small">London 1987 brings Test luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Test&#x27;s ศรี</span>⟦Cx6OmFT⟧
 </span>
 </li>
 <li class="good">
@@ -785,7 +785,7 @@
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>⟦IIVA-ap⟧
+<span class="small">Test and London 1987 work hard together.<span class="muted mt-term">ทักษา: Test&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>⟦822pBL-⟧
 </span>
 </li>
 </ul>
@@ -814,9 +814,9 @@
 <p>Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.</p>⟦JpXouFT⟧
 <ul>
 <li>Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.</li>⟦4cdvcGW⟧
-<li>In Po&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>⟦qIAMvgx⟧
-<li>In London 1987&#x27;s ทักษา, Po&#x27;s birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.</li>⟦4ULXIW3⟧
-<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>⟦k_Qxjld⟧
+<li>In Test&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>⟦EtS7Y93⟧
+<li>In London 1987&#x27;s ทักษา, Test&#x27;s birth day falls on อุตสาหะ (effort and work): Test makes for hard work together.</li>⟦u8Eq3HA⟧
+<li>Rising signs (ลัคนา): Test Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>⟦Z5tJ4D4⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -906,7 +906,7 @@
 <ul class="mt-points">
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>⟦sf-_Hxn⟧
+<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Test Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>⟦FaVay_4⟧
 </span>
 </li>
 <li class="note">
@@ -930,7 +930,7 @@
 <summary>Details for Indian readers</summary>⟦u-158Bx⟧
 <p>Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.</p>⟦qkkaB1d⟧
 <ul>
-<li>Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>⟦1T_iKP6⟧
+<li>Moon stars: Test Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>⟦vV-xk_o⟧
 <li>Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.</li>⟦puxyTgQ⟧
 <li>Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.</li>⟦I740ftK⟧
 <li>Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.</li>⟦4vXT2rf⟧
@@ -960,42 +960,42 @@
 <ul class="mt-points">
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>⟦Dv1T1D_⟧
+<span class="small">Test&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>⟦NtIHlTg⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>⟦rPev2Vl⟧
+<span class="small">Test&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>⟦tjfLEoS⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>⟦Alb1-61⟧
+<span class="small">Test&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>⟦1Z1G3hb⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>⟦dY_exac⟧
+<span class="small">Test&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>⟦oj0_j_S⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>⟦JK3sC4_⟧
+<span class="small">Test&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>⟦XO9C3h5⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>⟦lVghAHo⟧
+<span class="small">Test&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>⟦FiTY_gp⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>⟦nfcPaV-⟧
+<span class="small">Test&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>⟦AuuXFLH⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-<span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>⟦hFRvS5_⟧
+<span class="small">Test&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>⟦oegvIu8⟧
 </span>
 </li>
 <li class="good">
@@ -1024,12 +1024,12 @@
 <ul class="mt-points">
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>⟦GHz_v29⟧
+<span class="small">Test takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>⟦-0W9XC_⟧
 </span>
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>⟦xrvvecp⟧
+<span class="small">London 1987 brings out Test&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Test&#x27;s house 5</span>⟦17GxvkQ⟧
 </span>
 </li>
 </ul>
@@ -1038,18 +1038,18 @@
 <summary>Details for Western readers</summary>⟦SNKAqFd⟧
 <p>Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.</p>⟦TfFe4Zc⟧
 <ul>
-<li>Po&#x27;s Mars flows with London 1987&#x27;s Venus (trine, 0.3° from exact).</li>⟦XQOq8qy⟧
-<li>Po&#x27;s rising sign helps London 1987&#x27;s Moon (sextile, 0.5° from exact).</li>⟦tgSBRLt⟧
-<li>Po&#x27;s Sun meets London 1987&#x27;s Moon (conjunction, 6.2° from exact).</li>⟦OB1TjrK⟧
-<li>Po&#x27;s Moon helps London 1987&#x27;s rising sign (sextile, 1.9° from exact).</li>⟦wJlyKjG⟧
-<li>Po&#x27;s Saturn flows with London 1987&#x27;s Sun (trine, 2.2° from exact).</li>⟦cBVCW2A⟧
-<li>Po&#x27;s Sun flows with London 1987&#x27;s Saturn (trine, 6.1° from exact).</li>⟦0bbDFjL⟧
-<li>Po&#x27;s Jupiter meets London 1987&#x27;s Sun (conjunction, 0.7° from exact).</li>⟦cANoEU_⟧
-<li>Po&#x27;s Sun meets London 1987&#x27;s Jupiter (conjunction, 2.4° from exact).</li>⟦NFv8kmi⟧
+<li>Test&#x27;s Mars flows with London 1987&#x27;s Venus (trine, 0.3° from exact).</li>⟦GSHZ7wr⟧
+<li>Test&#x27;s rising sign helps London 1987&#x27;s Moon (sextile, 0.5° from exact).</li>⟦Y7TZkX0⟧
+<li>Test&#x27;s Sun meets London 1987&#x27;s Moon (conjunction, 6.2° from exact).</li>⟦Aqlu6Aw⟧
+<li>Test&#x27;s Moon helps London 1987&#x27;s rising sign (sextile, 1.9° from exact).</li>⟦w5yN2Lz⟧
+<li>Test&#x27;s Saturn flows with London 1987&#x27;s Sun (trine, 2.2° from exact).</li>⟦tH2v3NU⟧
+<li>Test&#x27;s Sun flows with London 1987&#x27;s Saturn (trine, 6.1° from exact).</li>⟦6QYHZ_j⟧
+<li>Test&#x27;s Jupiter meets London 1987&#x27;s Sun (conjunction, 0.7° from exact).</li>⟦K0kvbM7⟧
+<li>Test&#x27;s Sun meets London 1987&#x27;s Jupiter (conjunction, 2.4° from exact).</li>⟦m489zTN⟧
 <li>9 lighter contacts, mostly tense on balance.</li>⟦lF46R_5⟧
 <li>Moons in Air and Fire signs, elements that feed each other.</li>⟦ugedIhW⟧
-<li>Po&#x27;s Sun falls in London 1987&#x27;s house 10.</li>⟦y2_uxVc⟧
-<li>London 1987&#x27;s Sun falls in Po&#x27;s house 5.</li>⟦urg-ccC⟧
+<li>Test&#x27;s Sun falls in London 1987&#x27;s house 10.</li>⟦x2_Xhk5⟧
+<li>London 1987&#x27;s Sun falls in Test&#x27;s house 5.</li>⟦fIGloVd⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -1090,11 +1090,11 @@
 <ul class="mt-points">
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>⟦PbD6rCZ⟧
+<span class="small">To compare name numbers too, add the full birth name of Test and London 1987 on the Numerology page.</span>⟦hIcaEcN⟧
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-<span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>⟦aM9fU5N⟧
+<span class="small">This year Test is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>⟦Xh8wjwD⟧
 </span>
 </li>
 </ul>
@@ -1103,10 +1103,10 @@
 <summary>Details for Numerology readers</summary>⟦8H1VZO-⟧
 <p>Compared: Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years.</p>⟦DNybanj⟧
 <ul>
-<li>Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.</li>⟦h_KAH0J⟧
-<li>Birthday number: Po 15/6, London 1987 3. The same number family (3-6-9): a natural fit.</li>⟦yNcKY-z⟧
-<li>To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</li>⟦qC0iPzf⟧
-<li>In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>⟦Ax8GW1R⟧
+<li>Life Path: Test 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.</li>⟦ra4ro-e⟧
+<li>Birthday number: Test 15/6, London 1987 3. The same number family (3-6-9): a natural fit.</li>⟦gg8izSY⟧
+<li>To compare name numbers too, add the full birth name of Test and London 1987 on the Numerology page.</li>⟦U6hjCpo⟧
+<li>In 2026, Test is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>⟦-PN4Pcj⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -1143,12 +1143,12 @@
 ⟦z-5zgSu⟧
 ⟦8KGezDq⟧
 ⟦jWuyTNC⟧
-⟦0ToBSBN⟧
+⟦uqkeEuR⟧
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
-⟦3s5zKSV⟧
+⟦xqJ5ca7⟧
 ⟦Gu8R5t8⟧
-⟦miQ8JAU⟧
+⟦1afb4nj⟧
 </h3>
 ⟦YImP_OM⟧
 ⟦CeOlDfz⟧
@@ -1383,12 +1383,12 @@
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦fG81X1Z⟧
+⟦wvv28q-⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦uT4Q04M⟧
+⟦KKLAgKm⟧
 </span>
 </li>
 </ul>
@@ -1402,12 +1402,12 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦orNYVkk⟧
+⟦hVXm0-r⟧
 </span>
 </li>
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦GqgmEUE⟧
+⟦F3Qmwkn⟧
 </span>
 </li>
 </ul>
@@ -1444,7 +1444,7 @@
 <thead>
 <tr>
 ⟦BrgnXlE⟧
-<th scope="col">Po</th>
+⟦0uywzHx⟧
 ⟦IlefADg⟧
 </tr>
 </thead>
@@ -1582,10 +1582,10 @@
 ⟦Yy6oO6L⟧
 <ul>
 ⟦XKcUiZf⟧
-⟦xvr-v8G⟧
-⟦GT-3tCe⟧
-⟦nChLFnp⟧
-⟦ZVGl_Yo⟧
+⟦Wjc_xtW⟧
+⟦ptgCbII⟧
+⟦qBA-iH1⟧
+⟦qhQpgaP⟧
 ⟦-yYsbsJ⟧
 ⟦44A8HEy⟧
 ⟦OYVuZmQ⟧
@@ -1608,17 +1608,17 @@
 <ul class="mt-points">
 <li class="good">
 ⟦UHebJiP⟧
-⟦CwLrcJl⟧
+⟦6FtCETU⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦dc4zEVp⟧
+⟦MqAAWNh⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦mvKSWM_⟧
+⟦vPay-hH⟧
 </span>
 </li>
 </ul>
@@ -1632,12 +1632,12 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦ZVYLtbL⟧
+⟦MXKZ9N8⟧
 </span>
 </li>
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦QjHD2np⟧
+⟦f8U4xcn⟧
 </span>
 </li>
 </ul>
@@ -1650,7 +1650,7 @@
 ⟦_hyplKt⟧
 <div class="mt-two">
 <p class="small">
-⟦Tb0BsFl⟧
+⟦joSEKuM⟧
 <p class="small">
 ⟦CSS1sdX⟧
 </div>
@@ -1659,13 +1659,13 @@
 ⟦jyZcwHE⟧
 ⟦sehjc5d⟧
 <ul>
-⟦C88E3rE⟧
+⟦cVuTiBA⟧
 </li>
-⟦WFa5qzq⟧
+⟦wj3-zuE⟧
 </li>
-⟦6MsDIRg⟧
+⟦5Vl5C3l⟧
 </li>
-⟦Z7ubPoA⟧
+⟦OFf9wkY⟧
 </ul>
 ⟦FcfqfBm⟧
 </details>
@@ -1674,11 +1674,11 @@
 ⟦TqZCa90⟧
 ⟦k1TortW⟧
 <ul>
-⟦m_d_zRj⟧
-⟦Sliiv7n⟧
-⟦5ZGhZ1z⟧
-⟦0TI9ZJ2⟧
-⟦17Rpr9_⟧
+⟦B_X2q7O⟧
+⟦wE5la3w⟧
+⟦JQs3out⟧
+⟦aUKZ0qB⟧
+⟦qyGD3Co⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -1727,7 +1727,7 @@
 ⟦kOUVkOz⟧
 ⟦Wfiyt98⟧
 <ul>
-⟦pWcxdYT⟧
+⟦4_xzxnb⟧
 ⟦B26vnBl⟧
 ⟦JBzun-Y⟧
 </ul>
@@ -1749,7 +1749,7 @@
 <ul class="mt-points">
 <li class="good">
 ⟦UHebJiP⟧
-⟦EM9mcWV⟧
+⟦8PxerEW⟧
 </span>
 </li>
 </ul>
@@ -1763,7 +1763,7 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦WwI0n56⟧
+⟦mETdrJI⟧
 </span>
 </li>
 </ul>
@@ -1777,15 +1777,15 @@
 ⟦dRLj1P9⟧
 <div class="mt-now">
 ⟦jv__pGZ⟧
-⟦mtlfdtn⟧
-⟦krIENHt⟧
-⟦iHpZoWe⟧
+⟦MSt09oL⟧
+⟦lcjXl5n⟧
+⟦_wKafKT⟧
 ⟦qB9B_5w⟧
 </div>
 <div class="mt-now">
 ⟦FwaeSE9⟧
-⟦J5OASPg⟧
-⟦krIENHt⟧
+⟦e4StSuf⟧
+⟦lcjXl5n⟧
 ⟦kIJSlLQ⟧
 ⟦syog32b⟧
 ⟦fu0NO9_⟧
@@ -1796,8 +1796,8 @@
 ⟦VfjNL1H⟧
 ⟦e9m8Axq⟧
 <ul>
-⟦Y5shrcG⟧
-⟦Wl_m-B6⟧
+⟦FzsKv1p⟧
+⟦LtP9WUR⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -1836,12 +1836,12 @@
 <ul class="mt-points">
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦X52vXg1⟧
+⟦GD8i0DZ⟧
 </span>
 </li>
 <li class="hard">
 ⟦eOvrKgd⟧
-⟦rWP2ER4⟧
+⟦F2OIrVA⟧
 </span>
 </li>
 </ul>
@@ -1865,12 +1865,12 @@
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦UyH5uK8⟧
+⟦t9FJuSL⟧
 </span>
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦ljUiXd6⟧
+⟦SGhRdXc⟧
 </span>
 </li>
 </ul>
@@ -1881,12 +1881,12 @@
 <ul>
 ⟦PBu_9kN⟧
 ⟦-y_ENwS⟧
-⟦Ct2w8xQ⟧
-⟦YtPR3De⟧
+⟦9GuWeom⟧
+⟦Rgzz8-q⟧
 ⟦ozEkACh⟧
 ⟦ffYyPBS⟧
-⟦xI1IDnD⟧
-⟦ObS_NYv⟧
+⟦YKfydh_⟧
+⟦5vn1QPc⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -1911,7 +1911,7 @@
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦WTXkFuD⟧
+⟦Cx6OmFT⟧
 </span>
 </li>
 <li class="good">
@@ -1921,7 +1921,7 @@
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦IIVA-ap⟧
+⟦822pBL-⟧
 </span>
 </li>
 </ul>
@@ -1950,9 +1950,9 @@
 ⟦JpXouFT⟧
 <ul>
 ⟦4cdvcGW⟧
-⟦qIAMvgx⟧
-⟦4ULXIW3⟧
-⟦k_Qxjld⟧
+⟦EtS7Y93⟧
+⟦u8Eq3HA⟧
+⟦Z5tJ4D4⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -2042,7 +2042,7 @@
 <ul class="mt-points">
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦sf-_Hxn⟧
+⟦FaVay_4⟧
 </span>
 </li>
 <li class="note">
@@ -2066,7 +2066,7 @@
 ⟦u-158Bx⟧
 ⟦qkkaB1d⟧
 <ul>
-⟦1T_iKP6⟧
+⟦vV-xk_o⟧
 ⟦puxyTgQ⟧
 ⟦I740ftK⟧
 ⟦4vXT2rf⟧
@@ -2096,42 +2096,42 @@
 <ul class="mt-points">
 <li class="good">
 ⟦UHebJiP⟧
-⟦Dv1T1D_⟧
+⟦NtIHlTg⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦rPev2Vl⟧
+⟦tjfLEoS⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦Alb1-61⟧
+⟦1Z1G3hb⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦dY_exac⟧
+⟦oj0_j_S⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦JK3sC4_⟧
+⟦XO9C3h5⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦lVghAHo⟧
+⟦FiTY_gp⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦nfcPaV-⟧
+⟦AuuXFLH⟧
 </span>
 </li>
 <li class="good">
 ⟦UHebJiP⟧
-⟦hFRvS5_⟧
+⟦oegvIu8⟧
 </span>
 </li>
 <li class="good">
@@ -2160,12 +2160,12 @@
 <ul class="mt-points">
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦GHz_v29⟧
+⟦-0W9XC_⟧
 </span>
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦xrvvecp⟧
+⟦17GxvkQ⟧
 </span>
 </li>
 </ul>
@@ -2174,18 +2174,18 @@
 ⟦SNKAqFd⟧
 ⟦TfFe4Zc⟧
 <ul>
-⟦XQOq8qy⟧
-⟦tgSBRLt⟧
-⟦OB1TjrK⟧
-⟦wJlyKjG⟧
-⟦cBVCW2A⟧
-⟦0bbDFjL⟧
-⟦cANoEU_⟧
-⟦NFv8kmi⟧
+⟦GSHZ7wr⟧
+⟦Y7TZkX0⟧
+⟦Aqlu6Aw⟧
+⟦w5yN2Lz⟧
+⟦tH2v3NU⟧
+⟦6QYHZ_j⟧
+⟦K0kvbM7⟧
+⟦m489zTN⟧
 ⟦lF46R_5⟧
 ⟦ugedIhW⟧
-⟦y2_uxVc⟧
-⟦urg-ccC⟧
+⟦x2_Xhk5⟧
+⟦fIGloVd⟧
 </ul>
 </details>
 <div class="ask-ai">
@@ -2226,11 +2226,11 @@
 <ul class="mt-points">
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦PbD6rCZ⟧
+⟦hIcaEcN⟧
 </li>
 <li class="note">
 ⟦Tvr0MXY⟧
-⟦aM9fU5N⟧
+⟦Xh8wjwD⟧
 </span>
 </li>
 </ul>
@@ -2239,10 +2239,10 @@
 ⟦8H1VZO-⟧
 ⟦DNybanj⟧
 <ul>
-⟦h_KAH0J⟧
-⟦yNcKY-z⟧
-⟦qC0iPzf⟧
-⟦Ax8GW1R⟧
+⟦ra4ro-e⟧
+⟦gg8izSY⟧
+⟦U6hjCpo⟧
+⟦-PN4Pcj⟧
 </ul>
 </details>
 <div class="ask-ai">

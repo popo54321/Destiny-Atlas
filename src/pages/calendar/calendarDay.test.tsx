@@ -9,7 +9,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { PO, box, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, draw, reset, savePeople } from '../../testing/page.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import CalendarPage from './CalendarPage.tsx'
 import { ART_IDS } from '../../arts/registry.ts'
@@ -23,7 +23,7 @@ function show(art: string, lang: 'en' | 'th') {
   // Everything, combined: the view these tests were written for (ROADMAP J16).
   localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
   _resetLensCache()
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   draw(<CalendarPage />)
 }
 

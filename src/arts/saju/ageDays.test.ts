@@ -42,26 +42,26 @@ describe('lucky days by age (생기복덕)', () => {
 
   it('counts the age by the lunar year', () => {
     // 30 December 2026 is a 寅 day and 28 December a 子 day, both in lunar 2026.
-    const po = { year: 1994, month: 4, day: 15 }
-    expect(ageDay(po, 'male', 2026, '寅')).toBe('생기')
-    expect(ageDay(po, 'male', 2026, '子')).toBe('절명')
+    const testPerson = { year: 1994, month: 4, day: 15 }
+    expect(ageDay(testPerson, 'male', 2026, '寅')).toBe('생기')
+    expect(ageDay(testPerson, 'male', 2026, '子')).toBe('절명')
     const her = { year: 1990, month: 5, day: 5 }
     expect(ageDay(her, 'female', 2026, '子')).toBe('생기')
     expect(ageDay(her, 'female', 2026, '寅')).toBe('절명')
     // Born on 20 January 1990, before lunar New Year: a year older.
     expect(ageDay({ year: 1990, month: 1, day: 20 }, 'female', 2026, '子')).toBe(ageDayAt(38, 'female', '子'))
-    expect(ageDay(po, undefined, 2026, '寅')).toBeNull()
-    expect(ageDay(po, 'male', 1990, '寅')).toBeNull()
+    expect(ageDay(testPerson, undefined, 2026, '寅')).toBeNull()
+    expect(ageDay(testPerson, 'male', 1990, '寅')).toBeNull()
   })
 
   it('says so on Good days, in both languages, with the Korean word only as a note', () => {
-    const po = person(1994, 4, 15, 'male')
-    const good = koreanDay(ctx(2026, 12, 30, 'wedding', po, { plain: true }))
+    const testPerson = person(1994, 4, 15, 'male')
+    const good = koreanDay(ctx(2026, 12, 30, 'wedding', testPerson, { plain: true }))
     expect(good.reasons.join()).toMatch(/lively day for your age/)
-    const rest = koreanDay(ctx(2026, 12, 28, 'wedding', po, { plain: true }))
+    const rest = koreanDay(ctx(2026, 12, 28, 'wedding', testPerson, { plain: true }))
     expect(rest.warnings.join()).toMatch(/rest day for your age/)
     for (const plain of [true, false]) {
-      const th = koreanDay(ctx(2026, 12, 28, 'wedding', po, { plain, lang: 'th' })).warnings.join()
+      const th = koreanDay(ctx(2026, 12, 28, 'wedding', testPerson, { plain, lang: 'th' })).warnings.join()
       expect(th).toContain('วันพัก')
       expect(th).not.toMatch(/ตาย|絶/)
     }

@@ -52,7 +52,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Po&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>⟦JcJcemk⟧
+<p class="small muted">Each day shows the daily flying star in the centre (日家紫白), the Tong Shu day officer (建除十二神) and whether the almanac favours moving house, building work or starting work. Green tags show what the almanac favours that day: <span class="fs-leg good">Move</span> moving house, <span class="fs-leg good">Build</span> renovation or breaking ground, <span class="fs-leg good">Start</span> opening a business or starting work. <span class="fs-leg bad">Avoid</span> marks the month breaker (破) and days the almanac closes to everything. Click a day for what to avoid.<!-- --> A red corner marks days that clash <!-- -->Test&#x27;s<!-- --> birth animal (<!-- -->Dog<!-- -->): avoid big steps on those.</p>⟦r_p6xFP⟧
 <div class="grid">
 <div class="wd">Sun</div>⟦WlTlGH3⟧
 <div class="wd">Mon</div>⟦JDJR9jp⟧
@@ -759,7 +759,7 @@
 </select>
 </label>
 </div>
-⟦JcJcemk⟧
+⟦r_p6xFP⟧
 <div class="grid">
 ⟦WlTlGH3⟧
 ⟦JDJR9jp⟧

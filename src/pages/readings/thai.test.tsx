@@ -18,7 +18,7 @@ vi.mock('../../i18n/lang.ts', async (orig) => {
 
 afterAll(() => localStorage.clear())
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -55,9 +55,9 @@ describe('shared pages in Thai', () => {
   })
 
   it('reads every culture together in Thai, with and without a birth time', () => {
-    for (const chart of [po, noTime]) {
+    for (const chart of [testPerson, noTime]) {
       for (const g of GROUPS) {
-        const t = readTogether(g.id, g.arts, chart, { today, names: { birth: 'Po' } }, 'th')
+        const t = readTogether(g.id, g.arts, chart, { today, names: { birth: 'Test' } }, 'th')
         expect(t.arts).toHaveLength(g.arts.length)
         for (const a of t.arts) {
           expect(a.name).toBe(systemText(a.id, 'th').name)
@@ -77,8 +77,8 @@ describe('shared pages in Thai', () => {
   })
 
   it('leaves the English reading as it was', () => {
-    const en = readTogether('chinese', GROUPS[0].arts, po, { today })
-    expect(en).toEqual(readTogether('chinese', GROUPS[0].arts, po, { today }, 'en'))
+    const en = readTogether('chinese', GROUPS[0].arts, testPerson, { today })
+    expect(en).toEqual(readTogether('chinese', GROUPS[0].arts, testPerson, { today }, 'en'))
     expect(en.arts[0].name).toBe('Bazi')
   })
 
@@ -89,7 +89,7 @@ describe('shared pages in Thai', () => {
     for (const t of ['ที่มา', 'ดูอย่างไร', 'ข้อจำกัด']) expect(all).toContain(t)
     for (const t of ['Choose a tradition', 'How it works', 'Good at']) expect(all).not.toContain(t)
 
-    const group = renderToString(<GroupPage group={GROUPS[0]} chart={po} name="Po" personId="p1" />)
+    const group = renderToString(<GroupPage group={GROUPS[0]} chart={testPerson} name="Test" personId="p1" />)
     for (const t of ['อ่านรวมกัน', 'ดูดวงแบบเต็ม', 'ตรงไหนที่ตรงกัน', 'ที่มาของศาสตร์']) expect(group).toContain(t)
     for (const t of ['Read together', 'Full reading', 'Where they meet', 'Where it comes from']) expect(group).not.toContain(t)
 

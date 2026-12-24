@@ -4,7 +4,7 @@
 // is empty. Thai and English.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { PO, box, clear, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import CharmsPage from '../charms/CharmsPage.tsx'
 import DreamsPage from '../dreams/DreamsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
@@ -50,7 +50,7 @@ describe('Charms', () => {
     expect(box.textContent).toContain('people born on Sunday')
   })
   it('makes a bracelet from the chart: stones, a bead ring, the size and which wrist', () => {
-    savePeople(PO)
+    savePeople(TEST_PERSON)
     show(<CharmsPage />)
     click('Make a bracelet')
     const card = () => box.querySelector('.bracelet-card')!
@@ -104,7 +104,7 @@ describe('Charms', () => {
     expect(names()).toEqual(before)
   })
   it('makes the bracelet in Thai, from the Thai choice of what to see', () => {
-    savePeople(PO)
+    savePeople(TEST_PERSON)
     localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:thai', combine: false, chosen: true }))
     _resetLensCache()
     show(<CharmsPage />, 'th')
@@ -118,7 +118,7 @@ describe('Charms', () => {
     _resetLensCache()
   })
   it('says when the chosen tradition gives no colours or wrist custom', () => {
-    savePeople(PO)
+    savePeople(TEST_PERSON)
     const open = (lens: string) => {
       localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
       _resetLensCache()

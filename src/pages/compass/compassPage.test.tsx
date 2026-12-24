@@ -8,7 +8,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act, type ReactElement } from 'react'
-import { PO, box, choose, clear, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, choose, clear, draw, reset, savePeople } from '../../testing/page.tsx'
 import { homes } from '../../arts/flyingstars/homes.ts'
 import CompassPage from './CompassPage.tsx'
 import { COMPASS_WORLD } from '../../sections/compass/handle.ts'
@@ -28,7 +28,7 @@ afterEach(() => {
 
 function show(el: ReactElement, lang: 'en' | 'th' = 'en', lens = 'culture:chinese') {
   choose(lens, lang)
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   draw(el)
 }
 const button = (text: string) => {
@@ -84,7 +84,7 @@ describe('the feng shui compass page', () => {
     expect(card.textContent).toContain('For the front door, a desk and busy rooms, the best part is the north.')
     expect(card.textContent).toContain('For bedrooms and rest, the best part is the north.')
     expect(card.textContent).toContain('Keep the north-west calm')
-    expect(card.textContent).toContain('For Po: this house is in the other group')
+    expect(card.textContent).toContain('For Test: this house is in the other group')
     expect(card.textContent).toContain('子山午向')
     // "Why?" holds the art's own star chart and the full reading.
     const why = box.querySelector<HTMLDetailsElement>('details.fold-main')!

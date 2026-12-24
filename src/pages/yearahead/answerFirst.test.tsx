@@ -7,7 +7,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { PO, box, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, draw, reset, savePeople } from '../../testing/page.tsx'
 import YearAheadPage from './YearAheadPage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
@@ -19,7 +19,7 @@ afterEach(reset)
 function show(lang: 'en' | 'th', lens: object) {
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   draw(<YearAheadPage />)
 }
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent?.includes(text))!
@@ -53,7 +53,7 @@ describe('Year ahead, answer first', () => {
   it('moves the start month and the arts into the Adjust panel', () => {
     show('en', { lens: 'all', combine: true, chosen: true })
     expect(box.querySelector('select')).toBeNull()
-    expect(box.querySelector('.adjust-row')!.textContent).toContain('12 months for Po, from December 2026')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('12 months for Test, from December 2026')
     act(() => button('Adjust').click())
     const sheet = box.querySelector('.sheet')!
     expect(sheet.textContent).toContain('Adjust the year')
@@ -86,7 +86,7 @@ describe('Year ahead, answer first', () => {
   it('speaks Thai', () => {
     show('th', { lens: 'culture:thai', combine: false, chosen: true })
     expect(button('เปลี่ยนตัวเลือก')).toBeTruthy()
-    expect(box.querySelector('.adjust-row')!.textContent).toContain('12 เดือนของ Po')
+    expect(box.querySelector('.adjust-row')!.textContent).toContain('12 เดือนของ Test')
     expect(button('พิมพ์ทั้งปี')).toBeTruthy()
     expect(box.querySelector('.ya-tap')!.textContent).toBe('กดเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร')
   })

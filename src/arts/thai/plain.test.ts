@@ -13,7 +13,7 @@ const BANNED = [
 
 const base = { gender: 'female' as const, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 const charts: Record<string, ChartInput> = {
-  po: { ...base, gender: 'male', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 },
+  testPerson: { ...base, gender: 'male', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 },
   london: { ...base, date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.1278, latitude: 51.5074 },
   tokyo: { ...base, date: { year: 2000, month: 2, day: 29 }, time: { hour: 5, minute: 45 }, timeZone: 'Asia/Tokyo', longitude: 139.69, latitude: 35.68 },
   wedNight: { ...base, date: { year: 1991, month: 7, day: 17 }, time: { hour: 20, minute: 15 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 },
@@ -36,11 +36,11 @@ describe('Thai reading in plain English', () => {
     })
   }
   it('changes with the chart', () => {
-    expect(readings.po.plainHeadline).toContain('Friday')
+    expect(readings.testPerson.plainHeadline).toContain('Friday')
     expect(readings.wedNight.plainHeadline).toContain('Wednesday evening')
-    expect(readings.po.plainHeadline).not.toEqual(readings.london.plainHeadline)
+    expect(readings.testPerson.plainHeadline).not.toEqual(readings.london.plainHeadline)
     const core = (k: string) => readings[k].sections.find((s) => s.id === 'core')!.plain!.join(' ')
-    expect(core('po')).not.toEqual(core('tokyo'))
+    expect(core('testPerson')).not.toEqual(core('tokyo'))
   })
   it('covers the optional sections', () => {
     const ids = new Set(Object.values(readings).flatMap((r) => r.sections.map((s) => s.id)))

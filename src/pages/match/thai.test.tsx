@@ -91,7 +91,7 @@ describe('Compatibility in Thai', () => {
       'bazi.people.v1',
       JSON.stringify({
         people: [
-          { id: 'p1', form: form('Po', '1994-04-15', '09:31', 'male'), updated: 1 },
+          { id: 'p1', form: form('Test', '1994-04-15', '09:31', 'male'), updated: 1 },
           { id: 'p2', form: form('Qi', '1996-08-20', '14:00', 'female'), updated: 1 },
         ],
         activeId: 'p1',
@@ -103,7 +103,7 @@ describe('Compatibility in Thai', () => {
     const html = renderToString(<MatchPage />)
     expect(html).toContain('ดวงคู่')
     // The second person and what the match is for sit behind "เปลี่ยนตัวเลือก" (Adjust), named in the line beside it (J20).
-    expect(html).toContain('Po กับ Qi')
+    expect(html).toContain('Test กับ Qi')
     expect(html).toContain('แฟนหรือคู่ชีวิต')
     expect(html).toContain('>เปลี่ยนตัวเลือก<')
     expect(html).toContain('ดวงจีน')

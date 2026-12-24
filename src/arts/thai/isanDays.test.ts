@@ -97,7 +97,7 @@ describe('with Isan chosen', () => {
       })
     }
   })
-  it('changes the grades the research measured for Po in 2027', () => {
+  it('changes the grades the research measured for Test in 2027', () => {
     const got = ['wedding', 'move', 'business'].map((id) => {
       setThaiRegion(null)
       const off = read(id, 365)

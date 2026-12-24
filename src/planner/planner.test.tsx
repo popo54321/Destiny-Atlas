@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// Your year in plain words (ROADMAP J15): the month grid's facts for Po, the element guide, and the
+// Your year in plain words (ROADMAP J15): the month grid's facts for Test, the element guide, and the
 // three places it shows (Calendar, Readings, Year ahead's "Print my year"), in English and Thai.
 import { afterEach, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
@@ -7,7 +7,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { PO, box, choose, draw, savePeople, reset } from '../testing/page.tsx'
+import { TEST_PERSON, box, choose, draw, savePeople, reset } from '../testing/page.tsx'
 import { computeChart } from '../chart/engine/chart.ts'
 import { gdPerson } from '../calendar/gooddays/person.ts'
 import { _resetPeopleCache } from '../people/people.ts'
@@ -25,26 +25,26 @@ import YearAheadPage from '../pages/yearahead/YearAheadPage.tsx'
 
 vi.mock('../shared/useInSteps.ts', () => import('../shared/atOnce.ts'))
 
-const po = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Po')
+const testPerson = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Test')
 
 describe('month plan', () => {
-  const days = monthPlan(2026, 12, po, 7)
+  const days = monthPlan(2026, 12, testPerson, 7)
   const day = (n: number) => days[n - 1]
 
-  it('reads every day of December 2026 for Po', () => {
+  it('reads every day of December 2026 for Test', () => {
     expect(days).toHaveLength(31)
     expect(day(1)).toMatchObject({ iso: '2026-12-01', weekday: 2, officer: '开', god: '偏印', verdict: 'challenging', pillar: '己酉', direction: 'North-east' })
     expect(day(4)).toMatchObject({ officer: '除', god: '伤官', verdict: 'favourable' })
-    // 5 December is a 癸丑 day: 丑 clashes Po's 未 day branch.
+    // 5 December is a 癸丑 day: 丑 clashes Test's 未 day branch.
     expect(day(5).links).toEqual([{ kind: 'clash', with: 'day' }])
-    // 8 December, 丙辰: 辰 clashes Po's 戌 year branch.
+    // 8 December, 丙辰: 辰 clashes Test's 戌 year branch.
     expect(day(8).links).toEqual([{ kind: 'clash', with: 'year' }])
     // 7 December, 乙卯: 卯 combines with 戌 (六合) and joins 未 (亥卯未).
     expect(day(7).links).toEqual([{ kind: 'friend', with: 'day' }, { kind: 'friend', with: 'year' }])
     for (const d of days) expect(d.colours.length).toBeGreaterThan(0)
   })
 
-  it('lists the best days: good for Po, no clash, not a no-start day', () => {
+  it('lists the best days: good for Test, no clash, not a no-start day', () => {
     expect(bestDays(days, (o) => officerTone(o) !== 'bad').map((d) => d.day)).toEqual([4, 6, 7, 16, 28])
   })
 
@@ -65,14 +65,14 @@ describe('month plan', () => {
 
 describe('element guide', () => {
   it('calls an element’s direction one to face only when it is a good direction for the person', () => {
-    const g = elementGuide(po)
+    const g = elementGuide(testPerson)
     // Wood is east and south-east, Water north: none is good for Gua 6, so none is one to face.
     expect(g.helps.map((h) => g.faceToo(h))).toEqual([null, null])
     // Earth's sides are to be used less, but both are good for this person to face.
     expect(g.faceToo(g.less[0])!.en).toBe('north-east and south-west')
   })
-  it('gives Po Wood and Water to use, Earth to use less, and the Gua 6 directions', () => {
-    const g = elementGuide(po)
+  it('gives Test Wood and Water to use, Earth to use less, and the Gua 6 directions', () => {
+    const g = elementGuide(testPerson)
     expect(g.dayMaster.element).toBe('Metal')
     expect(g.helps.map((h) => h.element)).toEqual(['Wood', 'Water'])
     expect(g.less.map((h) => h.element)).toEqual(['Earth'])
@@ -86,7 +86,7 @@ afterEach(reset)
 function show(el: React.ReactNode, lang: 'en' | 'th', people = true) {
   localStorage.setItem('bazi.lang.v1', lang)
   if (people) {
-    savePeople(PO)
+    savePeople(TEST_PERSON)
     // Everything, combined: the view these tests were written for (ROADMAP J16).
     choose('all', lang, true)
   }
@@ -103,7 +103,7 @@ describe('Calendar: For you, in plain words', () => {
     show(<CalendarPage />, 'en')
     expect(box.querySelector('.plan-month h3')!.textContent).toBe('Your month: December 2026')
     expect(box.querySelectorAll('.mg-day')).toHaveLength(31)
-    // 5 December clashes Po's birth day: a red corner on the day, and the words in its panel.
+    // 5 December clashes Test's birth day: a red corner on the day, and the words in its panel.
     expect(cell(5).querySelector('.mg-clash')).not.toBeNull()
     act(() => cell(5).click())
     const sheet = box.querySelector('.mg-sheet')!
@@ -137,7 +137,7 @@ describe('Calendar: For you, in plain words', () => {
   })
 
   it('asks for birth details when the person has no usable birth date', () => {
-    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'x', form: { ...PO, date: '' }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'x', meId: 'x' }))
+    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'x', form: { ...TEST_PERSON, date: '' }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'x', meId: 'x' }))
     _resetPeopleCache()
     show(<CalendarPage />, 'en', false)
     expect(box.textContent).toContain('needs your birth details first')
@@ -179,7 +179,7 @@ describe('Year ahead: Print my year', () => {
   it('builds the year, then every month page', async () => {
     show(<YearAheadPage />, 'en')
     act(() => button('Print my year').click())
-    expect(box.querySelector('.print-year h2')!.textContent).toBe('Po’s year')
+    expect(box.querySelector('.print-year h2')!.textContent).toBe('Test’s year')
     for (let k = 0; k < 200 && box.querySelectorAll('.print-month .plan-grid').length < 12; k++) await act(() => sleep(50))
     expect(box.querySelectorAll('.print-month .plan-grid')).toHaveLength(12)
     expect(box.querySelector('.print-year .el-guide')).not.toBeNull()

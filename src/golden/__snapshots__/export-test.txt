@@ -1,18 +1,18 @@
 
 ==================== place: birth ====================
 
-# Divination calendar for Po: 2026-12-15 to 2026-12-21
+# Divination calendar for Test: 2026-12-15 to 2026-12-21
 
-This document was made by Po's divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds profile chart data, profile readings, periods (luck pillars, years, months, dashas) in the range, a day-by-day calendar, good days for any important matter for 9 arts. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.
+This document was made by Test's divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds profile chart data, profile readings, periods (luck pillars, years, months, dashas) in the range, a day-by-day calendar, good days for any important matter for 9 arts. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.
 
 - Made: 2026-12-15
 - Range: 2026-12-15 (Tue) to 2026-12-21 (Mon), 7 days
 - Calendar place and clock: birth place (Asia/Bangkok, UTC+07:00). Dates are ISO (YYYY-MM-DD) and times 24-hour local time unless an art says otherwise (the Thai calendar keeps Thai time, the Korean calendar Korean time).
 - Arts: Bazi 八字 with the Chinese almanac 通勝; Zi Wei Dou Shu 紫微斗數; Feng shui Flying Stars 玄空飛星; Nine Star Ki 九星気学 with the Japanese almanac 暦; Korean Saju 사주팔자 with the Korean almanac 만세력; Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย; Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग; Western astrology; Numerology
 
-## Person: Po
+## Person: Test
 
-- Name: Po
+- Name: Test
 - Born: 1994-04-15 09:31, Asia/Bangkok (UTC+07:00), lat 13.75, long 100.50
 - Gender: male
 - Birth moment (UTC): 1994-04-15 02:31
@@ -37,7 +37,7 @@ Timing: Day pillars and the almanac follow the calendar date. Solar-term times a
 
 ### Profile chart data
 
-Name: Po
+Name: Test
 Gender: male
 Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
@@ -273,7 +273,7 @@ Timing: Day lines follow the calendar date and the Chinese lunar date (lunar-typ
 
 ### Profile chart data
 
-Zi Wei Dou Shu (紫微斗數) chart for Po, 三合 school
+Zi Wei Dou Shu (紫微斗數) chart for Test, 三合 school
 Birth: 1994-04-15 09:31 (sun time 09:12); lunar 甲戌 year, month 3, day 5; hour 巳; male
 命宮 Life palace: 乙亥; 身宮 Body palace: 酉 (夫妻); 五行局: 火六局; 命主 巨門; 身主 文昌
 Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲化科 in 夫妻, 太陽化忌 in 兄弟
@@ -489,7 +489,7 @@ Timing: Day lines follow the calendar date; year and month charts change at the 
 
 ### Profile chart data
 
-Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Po
+Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Test
 Ming Gua 命卦: 6 乾 Qian, Heaven, West group (solar year 1994, male)
 Good: 生氣 west, 天醫 north-east, 延年 south-west, 伏位 north-west
 Bad: 禍害 south-east, 六煞 north, 五鬼 east, 絕命 south
@@ -660,7 +660,7 @@ Timing: Day lines follow the calendar date in Japan (UTC+9), midnight to midnigh
 
 ### Profile chart data
 
-Nine Star Ki (九星気学) profile for Po
+Nine Star Ki (九星気学) profile for Test
 Main star 本命星: 六白金星 (Six White Metal) (birth solar year 1994)
 Month star 月命星: 三碧木星 (Three Jade Wood)
 Day star 日命星: 二黒土星 (Two Black Earth)
@@ -795,7 +795,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 
 ### Profile chart data
 
-Korean Saju (사주팔자) chart for Po
+Korean Saju (사주팔자) chart for Test
 Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as 09:13 (-18 min from the clock)
 시주 계사(癸巳): 천간 식신, 지지 정관; 지장간 여기 무(戊) 7일 정인, 중기 경(庚) 7일 겁재, 정기 병(丙) 16일 정관; 12운성 사 (자좌 태); 12신살 망신살 (년지) / 역마살 (일지); 납음 长流水
 일주 신미(辛未): 천간 일간, 지지 편인; 지장간 여기 정(丁) 9일 편관, 중기 을(乙) 3일 편재, 정기 기(己) 18일 편인; 12운성 쇠 (자좌 쇠); 12신살 반안살 (년지) / 화개살 (일지); 납음 路旁土
@@ -1068,7 +1068,7 @@ Timing: The Thai calendar always runs on Thai time (UTC+07:00), whatever place i
 
 ### Profile chart data
 
-Thai astrology chart (สุริยยาตร์, sidereal) for Po
+Thai astrology chart (สุริยยาตร์, sidereal) for Test
 Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดือน 5, ปีจอ, BE 2537, CS 1356
 ลัคนา (rising): 28°06′ Taurus (พฤษภ), มฤคศิระ; a birth 7 min later would give Gemini
 1 อาทิตย์ (Sun): 1°12′ Aries (เมษ), house 12 วินาศ, อุจ, อัศวินี
@@ -1259,7 +1259,7 @@ Timing: Panchang times are local time in birth place (Asia/Bangkok, UTC+07:00); 
 
 ### Profile chart data
 
-Vedic astrology (Jyotish, Parashari) chart for Po
+Vedic astrology (Jyotish, Parashari) chart for Test
 Birth: 15 Apr 1994 09:31 (Asia/Bangkok), lat 13.75, long 100.50
 Ayanamsa: Lahiri (Chitrapaksha) 23°46′51″; whole-sign houses; mean nodes; dasha year 365.25 days
 Lagna: 24°27′ Taurus (Vrishabha), Mrigashira pada 1; D9 Leo; D10 Virgo
@@ -1491,7 +1491,7 @@ Timing: Times are local time in birth place (Asia/Bangkok, UTC+07:00); the Moon'
 
 ### Profile chart data
 
-Western natal chart (tropical, placidus houses) for Po
+Western natal chart (tropical, placidus houses) for Test
 Birth (UTC): 1994-04-15 02:31
 Ascendant 18°14′ Gemini; Midheaven 9°44′ Pisces
 Sun: 24°54′ Aries, house 11, exaltation
@@ -1638,7 +1638,7 @@ Timing: Calendar dates only: numerology has no time of day.
 
 ### Profile chart data
 
-Numerology chart for Po
+Numerology chart for Test
 Born 15 April 1994; today 15 December 2026 (age 32)
 Full name at birth: Somchai Jaidee
 
@@ -1880,7 +1880,7 @@ Days to avoid for this purpose: 2026-12-17, 2026-12-18, 2026-12-20.
 ## Suggested prompt (edit before sending)
 
 ```text
-I am Po.
+I am Test.
 1. Read this calendar against my profile charts above for 2026-12-15 to 2026-12-21. Treat every chart, date and time as correct.
 2. Start with the overall tone of the period for me, art by art, then where the arts agree and where they differ.
 3. Pick the best days (and times where given) for important starts, meetings, money and travel, and the hardest days to keep quiet, with the reasons each art gives.
@@ -1894,18 +1894,18 @@ My question: (write it here)
 
 ==================== place: bangkok ====================
 
-# Divination calendar for Po: 2026-12-15 to 2026-12-21
+# Divination calendar for Test: 2026-12-15 to 2026-12-21
 
-This document was made by Po's divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds profile chart data, profile readings, periods (luck pillars, years, months, dashas) in the range, a day-by-day calendar, good days for any important matter for 9 arts. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.
+This document was made by Test's divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds profile chart data, profile readings, periods (luck pillars, years, months, dashas) in the range, a day-by-day calendar, good days for any important matter for 9 arts. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.
 
 - Made: 2026-12-15
 - Range: 2026-12-15 (Tue) to 2026-12-21 (Mon), 7 days
 - Calendar place and clock: Bangkok (Asia/Bangkok, UTC+07:00). Dates are ISO (YYYY-MM-DD) and times 24-hour local time unless an art says otherwise (the Thai calendar keeps Thai time, the Korean calendar Korean time).
 - Arts: Bazi 八字 with the Chinese almanac 通勝; Zi Wei Dou Shu 紫微斗數; Feng shui Flying Stars 玄空飛星; Nine Star Ki 九星気学 with the Japanese almanac 暦; Korean Saju 사주팔자 with the Korean almanac 만세력; Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย; Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग; Western astrology; Numerology
 
-## Person: Po
+## Person: Test
 
-- Name: Po
+- Name: Test
 - Born: 1994-04-15 09:31, Asia/Bangkok (UTC+07:00), lat 13.75, long 100.50
 - Gender: male
 - Birth moment (UTC): 1994-04-15 02:31
@@ -1930,7 +1930,7 @@ Timing: Day pillars and the almanac follow the calendar date. Solar-term times a
 
 ### Profile chart data
 
-Name: Po
+Name: Test
 Gender: male
 Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
@@ -2166,7 +2166,7 @@ Timing: Day lines follow the calendar date and the Chinese lunar date (lunar-typ
 
 ### Profile chart data
 
-Zi Wei Dou Shu (紫微斗數) chart for Po, 三合 school
+Zi Wei Dou Shu (紫微斗數) chart for Test, 三合 school
 Birth: 1994-04-15 09:31 (sun time 09:12); lunar 甲戌 year, month 3, day 5; hour 巳; male
 命宮 Life palace: 乙亥; 身宮 Body palace: 酉 (夫妻); 五行局: 火六局; 命主 巨門; 身主 文昌
 Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲化科 in 夫妻, 太陽化忌 in 兄弟
@@ -2382,7 +2382,7 @@ Timing: Day lines follow the calendar date; year and month charts change at the 
 
 ### Profile chart data
 
-Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Po
+Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Test
 Ming Gua 命卦: 6 乾 Qian, Heaven, West group (solar year 1994, male)
 Good: 生氣 west, 天醫 north-east, 延年 south-west, 伏位 north-west
 Bad: 禍害 south-east, 六煞 north, 五鬼 east, 絕命 south
@@ -2553,7 +2553,7 @@ Timing: Day lines follow the calendar date in Japan (UTC+9), midnight to midnigh
 
 ### Profile chart data
 
-Nine Star Ki (九星気学) profile for Po
+Nine Star Ki (九星気学) profile for Test
 Main star 本命星: 六白金星 (Six White Metal) (birth solar year 1994)
 Month star 月命星: 三碧木星 (Three Jade Wood)
 Day star 日命星: 二黒土星 (Two Black Earth)
@@ -2688,7 +2688,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 
 ### Profile chart data
 
-Korean Saju (사주팔자) chart for Po
+Korean Saju (사주팔자) chart for Test
 Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as 09:13 (-18 min from the clock)
 시주 계사(癸巳): 천간 식신, 지지 정관; 지장간 여기 무(戊) 7일 정인, 중기 경(庚) 7일 겁재, 정기 병(丙) 16일 정관; 12운성 사 (자좌 태); 12신살 망신살 (년지) / 역마살 (일지); 납음 长流水
 일주 신미(辛未): 천간 일간, 지지 편인; 지장간 여기 정(丁) 9일 편관, 중기 을(乙) 3일 편재, 정기 기(己) 18일 편인; 12운성 쇠 (자좌 쇠); 12신살 반안살 (년지) / 화개살 (일지); 납음 路旁土
@@ -2961,7 +2961,7 @@ Timing: The Thai calendar always runs on Thai time (UTC+07:00), whatever place i
 
 ### Profile chart data
 
-Thai astrology chart (สุริยยาตร์, sidereal) for Po
+Thai astrology chart (สุริยยาตร์, sidereal) for Test
 Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดือน 5, ปีจอ, BE 2537, CS 1356
 ลัคนา (rising): 28°06′ Taurus (พฤษภ), มฤคศิระ; a birth 7 min later would give Gemini
 1 อาทิตย์ (Sun): 1°12′ Aries (เมษ), house 12 วินาศ, อุจ, อัศวินี
@@ -3152,7 +3152,7 @@ Timing: Panchang times are local time in Bangkok (Asia/Bangkok, UTC+07:00); a ti
 
 ### Profile chart data
 
-Vedic astrology (Jyotish, Parashari) chart for Po
+Vedic astrology (Jyotish, Parashari) chart for Test
 Birth: 15 Apr 1994 09:31 (Asia/Bangkok), lat 13.75, long 100.50
 Ayanamsa: Lahiri (Chitrapaksha) 23°46′51″; whole-sign houses; mean nodes; dasha year 365.25 days
 Lagna: 24°27′ Taurus (Vrishabha), Mrigashira pada 1; D9 Leo; D10 Virgo
@@ -3384,7 +3384,7 @@ Timing: Times are local time in Bangkok (Asia/Bangkok, UTC+07:00); the Moon's si
 
 ### Profile chart data
 
-Western natal chart (tropical, placidus houses) for Po
+Western natal chart (tropical, placidus houses) for Test
 Birth (UTC): 1994-04-15 02:31
 Ascendant 18°14′ Gemini; Midheaven 9°44′ Pisces
 Sun: 24°54′ Aries, house 11, exaltation
@@ -3531,7 +3531,7 @@ Timing: Calendar dates only: numerology has no time of day.
 
 ### Profile chart data
 
-Numerology chart for Po
+Numerology chart for Test
 Born 15 April 1994; today 15 December 2026 (age 32)
 Full name at birth: Somchai Jaidee
 
@@ -3773,7 +3773,7 @@ Days to avoid for this purpose: 2026-12-17, 2026-12-18, 2026-12-20.
 ## Suggested prompt (edit before sending)
 
 ```text
-I am Po.
+I am Test.
 1. Read this calendar against my profile charts above for 2026-12-15 to 2026-12-21. Treat every chart, date and time as correct.
 2. Start with the overall tone of the period for me, art by art, then where the arts agree and where they differ.
 3. Pick the best days (and times where given) for important starts, meetings, money and travel, and the hardest days to keep quiet, with the reasons each art gives.

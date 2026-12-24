@@ -11,13 +11,13 @@ import { type ArtDay, type Place, type TimeSlot } from './types.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { quickestOf3 } from './testTiming.ts'
 
-const po = gdPerson(
+const testPerson = gdPerson(
   computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }),
-  'Po',
+  'Test',
 )
 const LONDON: Place = { name: 'London', latitude: 51.5, longitude: -0.12, timeZone: 'Europe/London' }
 
-function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK, daytimeOnly = true): ArtDay {
+function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = testPerson, place: Place = BANGKOK, daytimeOnly = true): ArtDay {
   const [y, m, d] = iso.split('-').map(Number)
   const r = run(art, { date: { year: y, month: m, day: d }, iso: `${y}-${pad2(m)}-${pad2(d)}`, weekday: new Date(Date.UTC(y, m - 1, d)).getUTCDay(), purpose: PURPOSES.find((p) => p.id === purpose)!, person, place, daytimeOnly })
   if (!r) throw new Error(`${art} gave no verdict for ${iso}`)
@@ -51,8 +51,8 @@ describe('Western planetary hours', () => {
     ['2027-03-28', 'business'],
   ]
   for (const [iso, purpose] of cases)
-    for (const person of [po, null])
-      it(`${iso} ${purpose} ${person ? 'for Po' : 'without a person'}: whole day, best hour good`, () => {
+    for (const person of [testPerson, null])
+      it(`${iso} ${purpose} ${person ? 'for Test' : 'without a person'}: whole day, best hour good`, () => {
         for (const daytime of [true, false]) {
           const r = day('western', iso, purpose, person, BANGKOK, daytime)
           const s = wellFormed(r)
@@ -109,7 +109,7 @@ describe('Japanese 六曜 times of day', () => {
   // December 2026: 大安 15, 赤口 16, 先勝 17, 友引 18, 先負 19, 仏滅 20.
   it('gives every day whole, well-formed 刻 slots', () => {
     for (let d = 15; d <= 26; d++)
-      for (const person of [po, null]) for (const p of ['contract', 'wedding', 'funeral']) wellFormed(day('ninestar', `2026-12-${d}`, p, person))
+      for (const person of [testPerson, null]) for (const p of ['contract', 'wedding', 'funeral']) wellFormed(day('ninestar', `2026-12-${d}`, p, person))
   })
   it('赤口 (16 Dec 2026) is good only at the 午の刻, 11:00–13:00, the best time it names', () => {
     const r = day('ninestar', '2026-12-16', 'business')
@@ -152,7 +152,7 @@ describe('Japanese 六曜 times of day', () => {
 
 describe('Numerology', () => {
   it('has no hours, and says so', () => {
-    for (const person of [po, null]) {
+    for (const person of [testPerson, null]) {
       const r = day('numerology', '2026-12-20', 'contract', person)
       expect(r.slots).toBeUndefined()
       expect(r.slotsNote).toMatch(/whole days, not hours/)
@@ -165,7 +165,7 @@ describe('speed', () => {
     const purpose = PURPOSES.find((p) => p.id === 'contract')!
     for (const art of ['western', 'ninestar', 'numerology'] as ArtId[]) {
       const ms = quickestOf3((year) => {
-        const days = findDays([art], { purpose, from: { year, month: 6, day: 1 }, days: 120, person: po, place: BANGKOK })
+        const days = findDays([art], { purpose, from: { year, month: 6, day: 1 }, days: 120, person: testPerson, place: BANGKOK })
         expect(days).toHaveLength(120)
       })
       expect(ms).toBeLessThan(800)

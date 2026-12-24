@@ -13,7 +13,7 @@ import { DAY_WORDS } from './dayWords.ts'
 import { SHINSAL_TEXT, godText } from './texts.ts'
 import { SHINSAL_TEXT as SHINSAL_TEXT_TH } from './words.th.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -96,8 +96,8 @@ describe('Korean school tables', () => {
   })
 })
 
-describe("Po's saju", () => {
-  const c = sajuChart(po)
+describe("Test's saju", () => {
+  const c = sajuChart(testPerson)
   it('reuses the Bazi pillars', () => {
     expect(c.pillars.map((p) => p.stem + p.branch)).toEqual(['甲戌', '戊辰', '辛未', '癸巳'])
   })
@@ -135,7 +135,7 @@ describe("Po's saju", () => {
     expect(all).not.toMatch(/undefined|NaN|\[object/)
     expect(all).not.toMatch(/for women/)
     expect(r.sections.find((s) => s.id === 'year')?.title).toBe('This year: 2026')
-    const t = sajuText(c, 'Po', today)
+    const t = sajuText(c, 'Test', today)
     expect(t).toContain('일주 신미(辛未)')
     expect(t).toContain('용신 (억부): 목(木)')
   })
@@ -188,7 +188,7 @@ describe('the useful element: strength first, climate only when the chart lacks 
 describe('what the year text and the calendar say', () => {
   it('names the element that makes 2027 hard, in both languages', () => {
     // 2027 丁未: 未 is Earth, his 구신.
-    const c = sajuChart(po)
+    const c = sajuChart(testPerson)
     const [y] = seun(c, 2027, 1)
     expect(yearWhy(y, c.yongsin)).toMatchObject({ branch: { element: 'Earth', role: 'gu' }, bad: ['Earth'] })
     const next = (lang: 'en' | 'th') => sajuReading(c, new Date(2026, 11, 22), lang).sections.find((s) => s.id === 'nextyear')!
@@ -221,7 +221,7 @@ describe('the balance of good and hard years (audit E2)', () => {
     const stretches: Record<string, number> = { favourable: 0, mixed: 0, challenging: 0 }
     for (let k = 0; k < 120; k++) {
       const t = new Date(Date.UTC(1960, 0, 1) + k * 148.7 * 86400000)
-      const c = sajuChart(computeChart({ ...po.input, date: { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() }, time: { hour: (k * 7) % 24, minute: 10 }, gender: k % 2 ? 'male' : 'female' }))
+      const c = sajuChart(computeChart({ ...testPerson.input, date: { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() }, time: { hour: (k * 7) % 24, minute: 10 }, gender: k % 2 ? 'male' : 'female' }))
       for (const y of seun(c, 2026, 12)) years[y.verdict]++
       for (const d of c.daeun.pillars) stretches[d.verdict]++
     }
@@ -233,7 +233,7 @@ describe('the balance of good and hard years (audit E2)', () => {
 
   it('gives the money advice once', () => {
     // Companions are this chart's largest group, whose money line was also the second sentence.
-    const c = sajuChart(computeChart({ ...po.input, date: { year: 2000, month: 2, day: 29 }, time: null, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'female' }))
+    const c = sajuChart(computeChart({ ...testPerson.input, date: { year: 2000, month: 2, day: 29 }, time: null, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'female' }))
     const m = sajuReading(c, new Date('2026-12-22T05:00:00Z')).sections.find((s) => s.id === 'money')!
     expect(new Set(m.plain).size).toBe(m.plain!.length)
   })

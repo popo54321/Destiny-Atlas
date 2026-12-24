@@ -23,7 +23,7 @@ import {
 import { readSector, readSectors, type Home } from './home.ts'
 import { flyingStarsReading, flyingStarsText } from './reading.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -209,8 +209,8 @@ describe('Eight Mansions', () => {
     // East group's good directions are all east-group directions.
     for (const g of [1, 3, 4, 9] as const) expect(['shengQi', 'tianYi', 'yanNian', 'fuWei'].map((k) => mansions(g)[k as 'fuWei']).sort()).toEqual(['E', 'N', 'S', 'SE'])
   })
-  it('works out Po\'s Gua', () => {
-    const k = kuaProfile(solarYearMonth(po.utcMillis).year, 'male')
+  it('works out Test\'s Gua', () => {
+    const k = kuaProfile(solarYearMonth(testPerson.utcMillis).year, 'male')
     expect(k).toMatchObject({ kua: 6, group: 'West', dirs: { shengQi: 'W', tianYi: 'NE', yanNian: 'SW', fuWei: 'NW', jueMing: 'S' } })
   })
 })
@@ -278,7 +278,7 @@ describe('reading', () => {
     expect(r.headline).toContain('Gua 6')
     expect(r.headline).toContain('子山午向')
     expect(r.sections.find((s) => s.id === 'home-h-sectors')!.bullets).toHaveLength(9)
-    const t = flyingStarsText({ kua: k, homes: [home], today }, 'Po')
+    const t = flyingStarsText({ kua: k, homes: [home], today }, 'Test')
     expect(t).toContain('Ming Gua 命卦: 6')
     expect(t).toContain('雙星到向')
   })

@@ -12,20 +12,20 @@ import { pad2 } from '../../core/time/index.ts'
 import { ART_ORDER, type ArtDay } from './types.ts'
 import type { ArtId } from '../../arts/types.ts'
 
-const po = gdPerson(
+const testPerson = gdPerson(
   computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }),
-  'Po',
+  'Test',
 )
 const at = (t: number) => {
   const d = new Date(t)
   return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), weekday: d.getUTCDay() }
 }
-/** A second chart, for Zi Wei: whether an hour stem reaches a palace depends on the chart (no daytime hour reaches Po's 命宮 or 官祿). */
+/** A second chart, for Zi Wei: whether an hour stem reaches a palace depends on the chart (no daytime hour reaches Test's 命宮 or 官祿). */
 const mai = gdPerson(
   computeChart({ date: { year: 1988, month: 11, day: 3 }, time: { hour: 16, minute: 10 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' }),
   'Mai',
 )
-function judge(art: ArtId, t: number, purpose: string, person = po): ArtDay | null {
+function judge(art: ArtId, t: number, purpose: string, person = testPerson): ArtDay | null {
   const { weekday, ...date } = at(t)
   return run(art, { date, iso: `${date.year}-${pad2(date.month)}-${pad2(date.day)}`, weekday, purpose: purposeById(purpose)!, person, place: BANGKOK, daytimeOnly: true })
 }
@@ -104,7 +104,7 @@ describe('the modern purposes (games, luck and online)', () => {
         let best = 0
         let good = 0
         const days = Array.from({ length: 14 }, (_, i) => start + i * DAY)
-        for (const r of days.flatMap((t) => (art === 'ziwei' ? [po, mai] : [po]).map((who) => judge(art, t, id, who)))) {
+        for (const r of days.flatMap((t) => (art === 'ziwei' ? [testPerson, mai] : [testPerson]).map((who) => judge(art, t, id, who)))) {
           expect(r, `${art} ${id}`).not.toBeNull()
           expect(['Excellent', 'Good', 'Fair', 'Avoid'], `${art} ${id}`).toContain(r!.grade)
           // Mahabote marks the whole day too, but for the Wednesdays it splits at noon.

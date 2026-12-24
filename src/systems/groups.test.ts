@@ -5,7 +5,7 @@ import { GROUPS, loadGroupChoice } from './groups.ts'
 import { GROUP_THEME, THEMES, contrast, mix } from './themes.ts'
 import { ELEMENT_PALACES, readTogether } from './together.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -57,8 +57,8 @@ describe('themes meet WCAG AA on light paper', () => {
   })
 })
 
-describe('read together for Po (15 April 1994, 09:31, Bangkok, male)', () => {
-  const run = (g: (typeof GROUPS)[number]) => readTogether(g.id, g.arts, po, { today, names: { birth: 'Po' } })
+describe('read together for Test (15 April 1994, 09:31, Bangkok, male)', () => {
+  const run = (g: (typeof GROUPS)[number]) => readTogether(g.id, g.arts, testPerson, { today, names: { birth: 'Test' } })
   it('Chinese: Bazi, Zi Wei and Flying Stars side by side', () => {
     const t = run(GROUPS[0])
     expect(t.arts.map((a) => a.id)).toEqual(['bazi', 'ziwei', 'flyingstars'])
@@ -78,7 +78,7 @@ describe('read together for Po (15 April 1994, 09:31, Bangkok, male)', () => {
     for (const lang of ['en', 'th'] as const)
       for (const id of ['bazi', 'ziwei', 'flyingstars', 'saju', 'ninestar', 'thai', 'vedic', 'western', 'numerology'] as const) {
         const g = GROUPS.find((x) => (x.arts as string[]).includes(id))!
-        const a = readTogether(g.id, g.arts, po, { today }, lang).arts.find((x) => x.id === id)!
+        const a = readTogether(g.id, g.arts, testPerson, { today }, lang).arts.find((x) => x.id === id)!
         expect(a.headline, `${lang} ${id}`).not.toMatch(foreign[lang])
         // A term may follow in brackets, never come first or stand alone.
         for (const f of a.facts) for (const t of [f.label, f.value]) expect(t.replace(/\([^()]*(\([^()]*\)[^()]*)*\)/g, ''), `${lang} ${id}: ${t}`).not.toMatch(foreign[lang])

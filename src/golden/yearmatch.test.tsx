@@ -1,5 +1,5 @@
 // Golden output of the Year ahead (12 months from January 2027) for the three
-// people, and of the compatibility check (Po with London 1987 for love, Po with
+// people, and of the compatibility check (Test with London 1987 for love, Test with
 // Tokyo 2000 for business), in English and Thai, plus each page as HTML.
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
@@ -41,7 +41,7 @@ describe('golden: compatibility', () => {
     { b: 2, purpose: 'business' },
   ]
   for (const { b, purpose } of PAIRS) {
-    it(`Po with ${PEOPLE[b].name}, ${purpose}`, async () => {
+    it(`Test with ${PEOPLE[b].name}, ${purpose}`, async () => {
       const a = matchPerson(0)
       const other = matchPerson(b)
       const out: string[] = []

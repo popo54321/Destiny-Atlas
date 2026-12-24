@@ -47,7 +47,7 @@ function bareTerms(lang: Lang): string[] {
 
 describe('Today in plain words', () => {
   for (const [label, people] of [
-    ['Po', PEOPLE],
+    ['Test', PEOPLE],
     ['London 1987', [PEOPLE[1]]],
     ['Tokyo 2000, no birth time', [PEOPLE[2]]],
     ['nobody saved', []],

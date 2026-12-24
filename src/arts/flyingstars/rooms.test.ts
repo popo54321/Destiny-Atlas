@@ -22,19 +22,19 @@ afterEach(() => localStorage.clear())
 describe('saved homes', () => {
   it('opens a home saved before J42 exactly as it was, and reads it the same', () => {
     const old = [{ id: 'a', name: 'Old house', facing: 40, period: 8, year: 2010 }, { id: 'b', name: 'Office', facing: 180, period: 9 }]
-    localStorage.setItem(KEY, JSON.stringify({ po: old }))
-    expect(loadHomes('po')).toEqual(old)
-    const ids = flyingStarsReading({ kua, homes: loadHomes('po'), today }).sections.map((s) => s.id)
+    localStorage.setItem(KEY, JSON.stringify({ test: old }))
+    expect(loadHomes('test')).toEqual(old)
+    const ids = flyingStarsReading({ kua, homes: loadHomes('test'), today }).sections.map((s) => s.id)
     expect(ids.some((x) => x.endsWith('-rooms') || x.endsWith('-condo'))).toBe(false)
-    expect(flyingStarsText({ kua, homes: loadHomes('po'), today })).not.toMatch(/Rooms:|condo/)
+    expect(flyingStarsText({ kua, homes: loadHomes('test'), today })).not.toMatch(/Rooms:|condo/)
   })
 
   it('keeps the rooms, the condo and its entrance with the home, and drops what it cannot read', () => {
     const home: Home = { id: 'c', name: 'Condo', facing: 90, period: 9, kind: 'condo', entrance: 200, rooms: { S: ['bedroom', 'desk'] } }
-    saveHomes('po', [home])
-    expect(loadHomes('po')).toEqual([home])
-    localStorage.setItem(KEY, JSON.stringify({ po: [{ ...home, kind: 'boat', entrance: 'x', rooms: { S: ['bedroom', 'pool'], Q: ['desk'], N: 'desk' } }] }))
-    expect(loadHomes('po')).toEqual([{ id: 'c', name: 'Condo', facing: 90, period: 9, rooms: { S: ['bedroom'] } }])
+    saveHomes('test', [home])
+    expect(loadHomes('test')).toEqual([home])
+    localStorage.setItem(KEY, JSON.stringify({ test: [{ ...home, kind: 'boat', entrance: 'x', rooms: { S: ['bedroom', 'pool'], Q: ['desk'], N: 'desk' } }] }))
+    expect(loadHomes('test')).toEqual([{ id: 'c', name: 'Condo', facing: 90, period: 9, rooms: { S: ['bedroom'] } }])
   })
 })
 

@@ -187,8 +187,8 @@ describe('Thai เลขศาสตร์', () => {
   })
 })
 
-describe("Po's numbers", () => {
-  const po = computeChart({
+describe("Test's numbers", () => {
+  const testPerson = computeChart({
     date: { year: 1994, month: 4, day: 15 },
     time: { hour: 9, minute: 31 },
     timeZone: 'Asia/Bangkok',
@@ -214,19 +214,19 @@ describe("Po's numbers", () => {
     expect(ageOn(d.birth, { year: 2026, month: 12, day: 15 })).toBe(32)
   })
   it('builds a full reading and copy text', () => {
-    const c = numerologyChart(po, { birth: 'Thomas Cruise Mapother', current: 'Tom Cruise', thai: 'มิลิน ถิ่นไทใจดี' }, today)
+    const c = numerologyChart(testPerson, { birth: 'Thomas Cruise Mapother', current: 'Tom Cruise', thai: 'มิลิน ถิ่นไทใจดี' }, today)
     const r = numerologyReading(c)
     expect(r.sections.length).toBeGreaterThan(10)
     const ids = r.sections.map((s) => s.id)
     expect(ids).toEqual(expect.arrayContaining(['core', 'lifepath', 'expression', 'soul', 'timing', 'pinnacles', 'chaldean', 'thai', 'advice']))
     expect(r.headline).toContain('Life Path 15/6')
-    const t = numerologyText(c, 'Po')
+    const t = numerologyText(c, 'Test')
     expect(t).toContain('Life Path: 15/6')
     expect(t).toContain('Personal Year 2026: 11/2')
     for (const s of r.sections) for (const p of s.paragraphs) expect(p).not.toMatch(/undefined|NaN/)
   })
   it('works with a date only', () => {
-    const c = numerologyChart(po, {}, today)
+    const c = numerologyChart(testPerson, {}, today)
     const r = numerologyReading(c)
     expect(r.sections.find((s) => s.id === 'name-needed')).toBeDefined()
   })

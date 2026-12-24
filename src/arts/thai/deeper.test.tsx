@@ -109,9 +109,9 @@ describe('the same birth on another site', () => {
     expect(x.rows[0]).toEqual({ key: 'ascendant', ours: 5, theirs: 4, ourHouse: 1, theirHouse: 1 })
     expect(x.differ[0].key).toBe('ascendant')
     // 15 April 2537, 09:31: พฤษภ by all three.
-    const po = sites(born(1994, 4, 15, [9, 31], 13.75, 100.5))
-    expect(po.rows[0]).toMatchObject({ ours: 1, theirs: 1 })
-    expect(po.sixRising).toBeUndefined()
+    const testPerson = sites(born(1994, 4, 15, [9, 31], 13.75, 100.5))
+    expect(testPerson.rows[0]).toMatchObject({ ours: 1, theirs: 1 })
+    expect(testPerson.sixRising).toBeUndefined()
   })
 
   it('compares eight planets, and leaves the rising sign out when there is none', () => {

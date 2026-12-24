@@ -1,15 +1,15 @@
-# Divination calendar for Po: 2026-12-15 to 2026-12-21
+# Divination calendar for Test: 2026-12-15 to 2026-12-21
 
-This document was made by Po's divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds profile chart data, periods (luck pillars, years, months, dashas) in the range for 9 arts. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.
+This document was made by Test's divination app (Holy Moo), which works out each art in the browser by fixed classical rules. It holds profile chart data, periods (luck pillars, years, months, dashas) in the range for 9 arts. Please treat the charts, pillars, dates and times as correct and do not recalculate them; if something looks inconsistent, say so. Each "Day by day" list has one line per day with the fields in the order given above it; "-" means nothing that day. Readings in the app are rule-based summaries: weigh them, do not just repeat them.
 
 - Made: 2026-12-15
 - Range: 2026-12-15 (Tue) to 2026-12-21 (Mon), 7 days
 - Calendar place and clock: Bangkok (Asia/Bangkok, UTC+07:00). Dates are ISO (YYYY-MM-DD) and times 24-hour local time unless an art says otherwise (the Thai calendar keeps Thai time, the Korean calendar Korean time).
 - Arts: Bazi 八字 with the Chinese almanac 通勝; Zi Wei Dou Shu 紫微斗數; Feng shui Flying Stars 玄空飛星; Nine Star Ki 九星気学 with the Japanese almanac 暦; Korean Saju 사주팔자 with the Korean almanac 만세력; Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย; Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग; Western astrology; Numerology
 
-## Person: Po
+## Person: Test
 
-- Name: Po
+- Name: Test
 - Born: 1994-04-15 09:31, Asia/Bangkok (UTC+07:00), lat 13.75, long 100.50
 - Gender: male
 - Birth moment (UTC): 1994-04-15 02:31
@@ -42,9 +42,9 @@ Included for compatibility questions: birth details, profiles and periods below.
 
 Timing: Day pillars and the almanac follow the calendar date. Solar-term times are local time in Asia/Bangkok (UTC+07:00). 黃道 (Yellow Path) hours are given by branch: 子 23–01, 丑 01–03, 寅 03–05, 卯 05–07, 辰 07–09, 巳 09–11, 午 11–13, 未 13–15, 申 15–17, 酉 17–19, 戌 19–21, 亥 21–23.
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Name: Po
+Name: Test
 Gender: male
 Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
@@ -89,7 +89,7 @@ Calculation notes:
 - Day and hour pillars use true solar time (-18 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - Luck pillar 大運 辛未 from 2021-03-07 to 2031-03-07 (age 27): challenging (比肩 Friend / 偏印 Indirect Resource; 六破 year, 刑 year, 伏吟 day)
 - Year pillar 流年 丙午 in force at the start: challenging (正官 Direct Officer / 七杀 Seven Killings; 天干合 day, 六合 day, 半合 year, 三会 hour+day)
@@ -152,9 +152,9 @@ Calculation notes:
 
 Timing: Day lines follow the calendar date and the Chinese lunar date (lunar-typescript, Beijing time).
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Zi Wei Dou Shu (紫微斗數) chart for Po, 三合 school
+Zi Wei Dou Shu (紫微斗數) chart for Test, 三合 school
 Birth: 1994-04-15 09:31 (sun time 09:12); lunar 甲戌 year, month 3, day 5; hour 巳; male
 命宮 Life palace: 乙亥; 身宮 Body palace: 酉 (夫妻); 五行局: 火六局; 命主 巨門; 身主 文昌
 Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲化科 in 夫妻, 太陽化忌 in 兄弟
@@ -174,7 +174,7 @@ Patterns 格局: 府相朝垣
 Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移; birth good, ten years good, year good (大吉); later 化忌 on or opposite an earlier 化祿 in 遷移
 Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄; birth good, ten years good, year good (大吉); ten-year 化祿 and year 化祿 together in 交友; ten-year 化忌 and year 化忌 together in 疾厄
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - Lunar year 2026 丙午 (age 33): 大限 福德 Wellbeing (丑) (ages 26–35); 流年 疾厄 Health (午); 小限 父母 Parents (子); year 四化 天同化祿 in 子女, 天機化權 in 父母, 文昌化科 in 遷移, 廉貞化忌 in 遷移
 - 流月 lunar month 11 (in force on 2026-12-15, began 6 days before): 財帛 Wealth (未)
@@ -210,9 +210,9 @@ Lunar year 2027 丁未 (nominal age 41): 流年 palace 財帛 (未); 大限 in �
 
 Timing: Day lines follow the calendar date; year and month charts change at the 節 solar terms (around the 4th to 8th of each month).
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Po
+Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Test
 Ming Gua 命卦: 6 乾 Qian, Heaven, West group (solar year 1994, male)
 Good: 生氣 west, 天醫 north-east, 延年 south-west, 伏位 north-west
 Bad: 禍害 south-east, 六煞 north, 五鬼 east, 絕命 south
@@ -231,7 +231,7 @@ Grid rows (south at top: SE S SW / E C W / NE N NW):
 Year from 4 Feb 2026: 太歲 午, 歲破 子, 三煞 north, 五黃 south, 二黑 north-west
 Month 子: centre 7 七赤, 五黃 east, 二黑 south, 月破 午, 三煞 south
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - Year from 立春 2026 (午, Horse): centre 1 一白貪狼; 五黃 south, 二黑 north-west; 太歲 午, 歲破 子; 三煞 north (亥子丑)
 - Month 子 (in force on 2026-12-15): centre 7 七赤破軍; 五黃 east, 二黑 south; 月破 午; 三煞 south (巳午未); your good Gua directions free of the year and month afflictions: 生氣 west, 天醫 north-east, 延年 south-west, 伏位 north-west
@@ -270,9 +270,9 @@ Month 子: centre 7 七赤, 五黃 east, 二黑 south, 月破 午, 三煞 south
 
 Timing: Day lines follow the calendar date in Japan (UTC+9), midnight to midnight; the lunar date is Japan’s, not China’s. Year and month boards change at the 節 solar terms; here a term’s whole day has the new board.
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Nine Star Ki (九星気学) profile for Po
+Nine Star Ki (九星気学) profile for Test
 Main star 本命星: 六白金星 (Six White Metal) (birth solar year 1994)
 Month star 月命星: 三碧木星 (Three Jade Wood)
 Day star 日命星: 二黒土星 (Two Black Earth)
@@ -287,7 +287,7 @@ Month 卯 (from 6 Mar): centre 四緑木星, my star in west; best south-west; a
 Month 辰 (from 5 Apr): centre 三碧木星, my star in north-east; best none; avoid north-west (月破, 定位対冲), west (五黄殺), north-east (本命殺), south-west (本命的殺) and east (暗剣殺)
 Month 巳 (from 5 May): centre 二黒土星, my star in south; best none; avoid north-west (月破, 月命殺), north-east (五黄殺), south (本命殺), north (本命的殺) and south-west (暗剣殺, 定位対冲); not so good, teachers differ: south-east (月命的殺)
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in North (坎宮); directions: best -; good north-west, south-west; not so good west, east; avoid south, north
 - Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in South-east (巽宮); directions: best north-east; good -; not so good north; avoid north-west, west, south, east, south-east
@@ -318,9 +318,9 @@ Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid n
 
 Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time (KST, UTC+09:00); day lines follow the calendar date.
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Korean Saju (사주팔자) chart for Po
+Korean Saju (사주팔자) chart for Test
 Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as 09:13 (-18 min from the clock)
 시주 계사(癸巳): 천간 식신, 지지 정관; 지장간 여기 무(戊) 7일 정인, 중기 경(庚) 7일 겁재, 정기 병(丙) 16일 정관; 12운성 사 (자좌 태); 12신살 망신살 (년지) / 역마살 (일지); 납음 长流水
 일주 신미(辛未): 천간 일간, 지지 편인; 지장간 여기 정(丁) 9일 편관, 중기 을(乙) 3일 편재, 정기 기(己) 18일 편인; 12운성 쇠 (자좌 쇠); 12신살 반안살 (년지) / 화개살 (일지); 납음 路旁土
@@ -349,7 +349,7 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as
   2029 기유(己酉) 편인/비견 건록 육해살 눌삼재 주의 (needs care)
   2030 경술(庚戌) 겁재/정인 관대 화개살 날삼재 주의 (needs care)
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - 대운 신미(辛未) 2021–2030 (만 27세 from 3/7): 비견 over 편인, 12운성 쇠; 주의 (needs care); 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주
 - 세운 (from 입춘) 2026 병오(丙午), 말 year (세는나이 33): 정관(正官) over 편관(偏官), so post, title, rules and reputation; and pressure, challenge, power and risk. 12운성 병(病); 12신살 장성살 (by year branch). Overall 보통 (mixed). 천간합: 丙–辛 combine (Water) with your 일주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
@@ -394,9 +394,9 @@ Birth: 1987-11-03 22:10 Europe/London, female, birth time counted the Korean way
 
 Timing: The Thai calendar always runs on Thai time (UTC+07:00), whatever place is chosen. Moon ฤกษ์ change times are Thai time; ยามอัฐกาล watches are 1½ hours from 06:00 (day) and 18:00 (night).
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Thai astrology chart (สุริยยาตร์, sidereal) for Po
+Thai astrology chart (สุริยยาตร์, sidereal) for Test
 Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดือน 5, ปีจอ, BE 2537, CS 1356
 ลัคนา (rising): 28°06′ Taurus (พฤษภ), มฤคศิระ; a birth 7 min later would give Gemini
 1 อาทิตย์ (Sun): 1°12′ Aries (เมษ), house 12 วินาศ, อุจ, อัศวินี
@@ -413,7 +413,7 @@ Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดื�
 ทักษา: บริวาร ศุกร์, อายุ อาทิตย์, เดช จันทร์, ศรี อังคาร, มูละ พุธ, อุตสาหะ เสาร์, มนตรี พฤหัสบดี, กาลกิณี ราหู
 มหาทักษา now: จันทร์ (15 Apr 2021 to 15 Apr 2036), sub เสาร์ (4 Nov 2026 to 25 Mar 2028)
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - มหาทักษา on 2026-12-15: ruling Moon จันทร์ 2021-04-15 to 2036-04-15, within it Saturn เสาร์ 2026-11-04 to 2028-03-25
 - ทักษาจร for running age 33: the count lands on Mercury พุธ; places this year: บริวาร Mercury, อายุ Saturn, เดช Jupiter, ศรี Rahu, มูละ Venus, อุตสาหะ Sun, มนตรี Moon, กาลกิณี Mars
@@ -464,9 +464,9 @@ Born 3 Nov 1987, อังคาร (Tuesday), ขึ้น 13 ค่ำ เด�
 
 Timing: Panchang times are local time in Bangkok (Asia/Bangkok, UTC+07:00); a time with a date in front falls after midnight.
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Vedic astrology (Jyotish, Parashari) chart for Po
+Vedic astrology (Jyotish, Parashari) chart for Test
 Birth: 15 Apr 1994 09:31 (Asia/Bangkok), lat 13.75, long 100.50
 Ayanamsa: Lahiri (Chitrapaksha) 23°46′51″; whole-sign houses; mean nodes; dasha year 365.25 days
 Lagna: 24°27′ Taurus (Vrishabha), Mrigashira pada 1; D9 Leo; D10 Virgo
@@ -498,7 +498,7 @@ Ashtakavarga of Saturn, Aries to Pisces: 2 3 1 5 4 2 4 2 3 3 6 4
 Ashtakavarga of Jupiter, Aries to Pisces: 5 4 6 4 4 4 4 5 5 8 3 4
 Birth time: Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - Mahadasha Jupiter: 2025-03-01 04:35 to 2041-03-01 04:35
   - Antardasha Jupiter–Jupiter: 2025-03-01 04:35 to 2027-04-19 09:23
@@ -549,9 +549,9 @@ Birth time: Close to a border: the rising sign of the marriage chart (navamsa, D
 
 Timing: Times are local time in Bangkok (Asia/Bangkok, UTC+07:00); the Moon's sign and phase are at local noon. Planetary hours are not listed: the first hour after sunrise belongs to the weekday's ruler.
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Western natal chart (tropical, placidus houses) for Po
+Western natal chart (tropical, placidus houses) for Test
 Birth (UTC): 1994-04-15 02:31
 Ascendant 18°14′ Gemini; Midheaven 9°44′ Pisces
 Sun: 24°54′ Aries, house 11, exaltation
@@ -571,7 +571,7 @@ Born by day: Jupiter in Scorpio (whole-sign house 6) helps most easily, Mars in 
 Part of Fortune: 2°37′ Leo, whole-sign house 3; Lot of Spirit: 3°52′ Taurus, whole-sign house 12
 Aspects: Moon Sextile Mercury (0.08°); Moon Square Midheaven (0.45°); Moon Square Saturn (0.51°); Uranus Sextile North Node (0.66°); Sun Quincunx North Node (0.68°); Saturn Conjunction Midheaven (0.95°); Uranus Sextile Pluto (1.3°); Sun Square Uranus (1.33°); Sun Square Neptune (1.58°); Jupiter Trine Midheaven (1.95°); Pluto Conjunction North Node (1.96°); Neptune Sextile North Node (2.26°); Mercury Quincunx Jupiter (2.32°); Moon Quincunx Jupiter (2.4°); Sun Quincunx Pluto (2.64°); Mars Trine Pluto (2.74°); Jupiter Trine Saturn (2.91°); Uranus Conjunction Neptune (2.92°); Mars Sextile Uranus (4.04°); Neptune Sextile Pluto (4.22°); Venus Opposition Jupiter (4.68°); Sun Sextile Ascendant (6.66°); Venus Trine Neptune (6.96°); Moon Conjunction Ascendant (8.96°)
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - Birthday year 2026-04-15 to 2027-04-14, age 32: whole-sign house 9, Aquarius; lord of the year Saturn, born in Pisces (whole-sign house 10)
 - Slow planets on 2026-12-15: Jupiter 27°01′ Leo R, Saturn 7°57′ Aries, Uranus 2°53′ Gemini R, Neptune 1°37′ Aries, Pluto 3°53′ Aquarius, North Node 23°44′ Aquarius
@@ -607,9 +607,9 @@ Aspects: Moon Trine Saturn (0.13°); Venus Trine North Node (0.29°); Mars Oppos
 
 Timing: Calendar dates only: numerology has no time of day.
 
-### Profile chart data (Po)
+### Profile chart data (Test)
 
-Numerology chart for Po
+Numerology chart for Test
 Born 15 April 1994; today 15 December 2026 (age 32)
 Full name at birth: Somchai Jaidee
 
@@ -645,7 +645,7 @@ Chaldean (Cheiro)
 Birth number 6; birth date 33/6
 Name "SOMCHAI JAIDEE": 41 / 5
 
-### Periods in this range (Po)
+### Periods in this range (Test)
 
 - At age 32: Pinnacle 2 = 11/2 (ages 30–39), Challenge 2 = 1
 - 2026: Personal Year 11/2 (A year of patience and partnership); Universal Year 1
@@ -698,7 +698,7 @@ Name "ELEANOR MARY WHITFIELD": 73 (read as 10) / 1
 ## Suggested prompt (edit before sending)
 
 ```text
-I am Po.
+I am Test.
 1. Read this calendar against my profile charts above for 2026-12-15 to 2026-12-21. Treat every chart, date and time as correct.
 2. Start with the overall tone of the period for me, art by art, then where the arts agree and where they differ.
 3. Pick the best days (and times where given) for important starts, meetings, money and travel, and the hardest days to keep quiet, with the reasons each art gives.

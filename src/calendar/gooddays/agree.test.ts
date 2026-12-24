@@ -17,11 +17,11 @@ import { dayAgree, nearestAgreedDay, run, withTopics } from './agree.ts'
 import { gdPerson } from './person.ts'
 import { ART_ORDER, type ArtDay, type DayCtx } from './types.ts'
 
-const po = gdPerson(
+const testPerson = gdPerson(
   computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }),
-  'Po',
+  'Test',
 )
-const ctxOf = (purpose: string): DayCtx => ({ date: { year: 2027, month: 1, day: 6 }, iso: '2027-01-06', weekday: 3, purpose: PURPOSES.find((p) => p.id === purpose)!, person: po, place: BANGKOK, daytimeOnly: true })
+const ctxOf = (purpose: string): DayCtx => ({ date: { year: 2027, month: 1, day: 6 }, iso: '2027-01-06', weekday: 3, purpose: PURPOSES.find((p) => p.id === purpose)!, person: testPerson, place: BANGKOK, daytimeOnly: true })
 const read9 = (ctx: DayCtx) => ART_ORDER.map((a) => run(a, ctx)).filter((x): x is ArtDay => !!x)
 
 describe('the arts together, by tradition', () => {
@@ -84,7 +84,7 @@ describe('kept readings', () => {
   const mai = gdPerson(computeChart({ date: { year: 1988, month: 9, day: 11 }, time: { hour: 22, minute: 5 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Mai')
   const west = { ...BANGKOK, longitude: 97.5 }
   const asks: [string, Partial<DayCtx>, (() => void)?][] = [
-    ['Po', {}],
+    ['Test', {}],
     ['another person', { person: mai }],
     ['nobody', { person: null }],
     ['Thai', { lang: 'th' }],

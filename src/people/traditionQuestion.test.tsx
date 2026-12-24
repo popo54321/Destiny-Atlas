@@ -34,7 +34,7 @@ describe('Which tradition do you follow most?', () => {
 
 describe('the birth time, in Thai', () => {
   it('says the app adjusts it by itself', () => {
-    setActive(addPerson({ ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }))
+    setActive(addPerson({ ...DEFAULT_FORM, name: 'Test', date: '1994-04-15', time: '09:31' }))
     show(<ProfilePage onRead={() => {}} />, 'th')
     expect(box.querySelector('.time-auto')!.textContent).toContain('แอปปรับวันและเวลาเกิดให้เข้ากับแต่ละศาสตร์เอง')
     expect(box.querySelector('.time-auto li')!.textContent).toContain('เวลา 09:31 น. ตามนาฬิกา ตรงกับ 09:12 น. ตามดวงอาทิตย์')

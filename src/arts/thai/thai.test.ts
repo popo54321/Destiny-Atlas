@@ -7,7 +7,7 @@ import { plainProblems } from '../../reading/plainCheck.ts'
 import { EN } from './words.ts'
 import { TH } from './words.th.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -20,7 +20,7 @@ const po = computeChart({
 const today = new Date('2026-12-15T05:00:00Z')
 
 describe('Thai chart', () => {
-  const c = thaiChart(po, today)
+  const c = thaiChart(testPerson, today)
   it('matches the traditional calculation for a Friday birth in Bangkok', () => {
     expect(c.weekday.planet).toBe(6)
     expect(c.lagna?.sign).toBe(1) // Taurus
@@ -90,7 +90,7 @@ describe('Thai reading in Thai', () => {
   })
 
   it('writes years in พ.ศ.', () => {
-    const r = thaiReading(thaiChart(po, today), 'th')
+    const r = thaiReading(thaiChart(testPerson, today), 'th')
     expect(r.sections.find((s) => s.id === 'core')!.paragraphs[0]).toContain('พ.ศ. 2537')
     expect(r.sections.find((s) => s.id === 'periods')!.bullets!.join(' ')).toMatch(/25\d\d/)
   })
@@ -143,7 +143,7 @@ describe('Rising sign by birth place', () => {
   })
 
   it('warns when ten minutes would change the rising sign', () => {
-    const c = thaiChart(po, today) // Taurus 28°
+    const c = thaiChart(testPerson, today) // Taurus 28°
     expect(c.lagnaNear).toMatchObject({ sign: 2, when: 'later' })
     expect(thaiReading(c).sections[0].plain!.join(' ')).toContain('Check your exact birth time')
     expect(thaiReading(c, 'th').sections[0].plain!.join(' ')).toContain('เช็กเวลาเกิด')
@@ -154,19 +154,19 @@ describe('Rising sign by birth place', () => {
 
 describe('Thai wheel, star number and inner planet', () => {
   it('reads a year that lands on the centre as Jupiter', () => {
-    const c = thaiChart(po, new Date('2032-06-01T05:00:00Z'))
+    const c = thaiChart(testPerson, new Date('2032-06-01T05:00:00Z'))
     expect(c.taksaYear.landed).toBe(9)
     const p = thaiReading(c).sections.find((s) => s.id === 'periods')!
     expect(p.paragraphs[2]).toContain('Jupiter')
     expect(p.plain![2]).toContain('growth, learning, mentors')
   })
   it('counts the 27 birth stars from 1', () => {
-    const c = thaiChart(po, today)
+    const c = thaiChart(testPerson, today)
     expect(thaiReading(c).sections.find((s) => s.id === 'moon')!.paragraphs[0]).toContain('lunar mansion 4 of 27')
     expect(thaiReading(c, 'th').sections.find((s) => s.id === 'moon')!.paragraphs[0]).toContain('ฤกษ์ที่ 4 ใน 27')
   })
   it('reads ตนุเศษ as the inner self, not health', () => {
-    const s = thaiReading(thaiChart(po, today)).sections.find((x) => x.id === 'tanusesh')!
+    const s = thaiReading(thaiChart(testPerson, today)).sections.find((x) => x.id === 'tanusesh')!
     expect(s.plainTitle).toBe('What you want deep down')
     expect([...s.paragraphs, ...s.plain!].join(' ')).not.toMatch(/body|health|well\b|wellbeing/)
   })

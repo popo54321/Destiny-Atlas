@@ -10,7 +10,7 @@ import { ashtakoota, vashyaOf, vedicMatch } from '../../arts/vedic/match.ts'
 import type { ArtMatch } from '../../match/types.ts'
 
 const base = { timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
-const po = gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, gender: 'male' }), 'Po')
+const testPerson = gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, gender: 'male' }), 'Test')
 const qi = gdPerson(computeChart({ ...base, date: { year: 1996, month: 8, day: 20 }, time: { hour: 14, minute: 0 }, gender: 'female' }), 'Qi')
 const today = new Date(2026, 11, 15)
 
@@ -72,8 +72,8 @@ describe('Ashtakoota', () => {
   })
 
   it('puts the man on the groom side whichever person comes first', () => {
-    const one = vedicMatch(po, qi, 'love')!
-    const two = vedicMatch(qi, po, 'love')!
+    const one = vedicMatch(testPerson, qi, 'love')!
+    const two = vedicMatch(qi, testPerson, 'love')!
     expect(one.headline).toBe(two.headline)
     expect(one.headline.startsWith('15 of 36')).toBe(true)
     expect(one.tone).toBe('hard')
@@ -94,7 +94,7 @@ describe('Branch relations', () => {
 })
 
 describe('Compatibility', () => {
-  const love = compare(po, qi, 'love', today)
+  const love = compare(testPerson, qi, 'love', today)
   const art = (id: string) => love.arts.find((a) => a.art === id)!
 
   it('reads all nine arts when both birth times are known', () => {
@@ -107,14 +107,14 @@ describe('Compatibility', () => {
     }
   })
 
-  it('gives each art its own reading of Po and Qi', () => {
+  it('gives each art its own reading of Test and Qi', () => {
     // Day branches 未 and 丑 clash.
     expect(art('bazi').points.some((p) => p.tone === 'hard' && p.text.includes('六沖'))).toBe(true)
     // Gua 6 and Gua 2 meet as 延年.
     expect(art('flyingstars').points[0].text).toContain('延年')
     // 六白 metal controls 四緑 wood.
     expect(art('ninestar').tone).toBe('hard')
-    // Friday (Venus) and Tuesday (Mars) are คู่มิตร; Qi's Tuesday is ศรี in Po's ทักษา.
+    // Friday (Venus) and Tuesday (Mars) are คู่มิตร; Qi's Tuesday is ศรี in Test's ทักษา.
     expect(art('thai').points.some((p) => p.text.includes('คู่มิตร'))).toBe(true)
     expect(art('thai').points.some((p) => p.text.includes('ศรี'))).toBe(true)
     // Life Paths 6 and 8 sit in different number families.
@@ -122,16 +122,16 @@ describe('Compatibility', () => {
   })
 
   it('weighs a business match differently', () => {
-    const biz = compare(po, qi, 'business', today)
+    const biz = compare(testPerson, qi, 'business', today)
     expect(biz.arts.find((a) => a.art === 'vedic')!.headline).toContain('of 21')
     expect(biz.arts.find((a) => a.art === 'bazi')!.points.some((p) => p.text.includes('spouse'))).toBe(false)
   })
 
   it('leaves Zi Wei out only when neither birth time is known', () => {
     const noTime = gdPerson(computeChart({ ...base, date: { year: 1996, month: 8, day: 20 }, time: null, gender: 'female' }), 'Qi')
-    const one = compare(po, noTime, 'love', today)
+    const one = compare(testPerson, noTime, 'love', today)
     expect(one.arts.some((a) => a.art === 'ziwei')).toBe(true)
-    const noTimeA = gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: null, gender: 'male' }), 'Po')
+    const noTimeA = gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: null, gender: 'male' }), 'Test')
     const none = compare(noTimeA, noTime, 'love', today)
     expect(none.arts.some((a) => a.art === 'ziwei')).toBe(false)
     expect(none.skipped.map((s) => s.name)).toEqual(['Zi Wei'])
@@ -152,8 +152,8 @@ describe('Compatibility', () => {
   })
 
   it('writes the comparison as text', () => {
-    const t = matchText(love, po, qi)
-    expect(t).toContain('Compatibility (partner): Po and Qi')
+    const t = matchText(love, testPerson, qi)
+    expect(t).toContain('Compatibility (partner): Test and Qi')
     expect(t).toContain('Indian गुण मिलान: 15 of 36 gunas')
   })
 })
@@ -163,7 +163,7 @@ describe('Compatibility page', () => {
   const form = (name: string, date: string, time: string, gender: string) => ({ name, date, time, timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
 
   it('asks for a second person when only one is saved', () => {
-    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('Po', '1994-04-15', '09:31', 'male'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
+    localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p1', form: form('Test', '1994-04-15', '09:31', 'male'), updated: 1 }], activeId: 'p1', meId: 'p1' }))
     _resetPeopleCache()
     expect(renderToString(<MatchPage />)).toContain('needs two people')
   })
@@ -173,7 +173,7 @@ describe('Compatibility page', () => {
       'bazi.people.v1',
       JSON.stringify({
         people: [
-          { id: 'p1', form: form('Po', '1994-04-15', '09:31', 'male'), updated: 1 },
+          { id: 'p1', form: form('Test', '1994-04-15', '09:31', 'male'), updated: 1 },
           { id: 'p2', form: form('Qi', '1996-08-20', '14:00', 'female'), updated: 1 },
         ],
         activeId: 'p1',
@@ -182,7 +182,7 @@ describe('Compatibility page', () => {
     )
     _resetPeopleCache()
     const html = renderToString(<MatchPage />)
-    expect(html).toContain('Po and Qi')
+    expect(html).toContain('Test and Qi')
     for (const name of ['Bazi', 'Zi Wei', 'Feng shui', 'Nine Star Ki', 'Korean', 'Thai', 'Indian', 'Western', 'Numerology']) expect(html).toContain(name)
   })
 })

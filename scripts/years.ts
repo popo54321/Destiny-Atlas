@@ -13,7 +13,7 @@ import { chromium } from 'playwright'
 import { createServer } from 'vite'
 
 const TABS = 'home today read year calendar gooddays match charms pray chants vows chong birthday dreams signs house compass festivals names learn people export settings'.split(' ')
-const PO = { id: 'po', updated: '2026-12-01T00:00:00.000Z', form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } }
+const TEST_PERSON = { id: 'test', updated: '2026-12-01T00:00:00.000Z', form: { name: 'Test', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } }
 const [askedLang, askedYears] = process.argv.slice(2)
 
 function wrongYears(years: string): string[] {
@@ -46,7 +46,7 @@ const reports = await Promise.all(
         localStorage.setItem('bazi.people.v1', people)
         localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
       },
-      [lang, years, JSON.stringify({ people: [PO], activeId: 'po', meId: 'po' })],
+      [lang, years, JSON.stringify({ people: [TEST_PERSON], activeId: 'test', meId: 'test' })],
     )
     for (const tab of TABS) {
       await page.goto(`${url}#${tab}`)

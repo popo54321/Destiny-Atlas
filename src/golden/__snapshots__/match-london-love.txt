@@ -44,7 +44,7 @@
         "table": {
           "head": [
             "Year",
-            "Po",
+            "Test",
             "London 1987"
           ],
           "rows": [
@@ -225,9 +225,9 @@
           "about": [
             "family"
           ],
-          "plain": "London 1987 brings order to Po's life.",
-          "term": "Ten Gods: London 1987 is Po's Direct Officer 正官",
-          "text": "To Po, London 1987's day master is Direct Officer 正官: London 1987 brings order to Po's life.",
+          "plain": "London 1987 brings order to Test's life.",
+          "term": "Ten Gods: London 1987 is Test's Direct Officer 正官",
+          "text": "To Test, London 1987's day master is Direct Officer 正官: London 1987 brings order to Test's life.",
           "tone": "good",
           "weight": 2
         },
@@ -235,9 +235,9 @@
           "about": [
             "money"
           ],
-          "plain": "London 1987 feels responsible for Po.",
-          "term": "Ten Gods: Po is London 1987's Direct Wealth 正财",
-          "text": "To London 1987, Po's day master is Direct Wealth 正财: London 1987 feels responsible for Po.",
+          "plain": "London 1987 feels responsible for Test.",
+          "term": "Ten Gods: Test is London 1987's Direct Wealth 正财",
+          "text": "To London 1987, Test's day master is Direct Wealth 正财: London 1987 feels responsible for Test.",
           "tone": "good",
           "weight": 2
         },
@@ -245,9 +245,9 @@
           "about": [
             "family"
           ],
-          "plain": "London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.",
-          "term": "London 1987's strongest element, Earth 土, is too much for Po (忌神)",
-          "text": "London 1987's chart is rich in Earth 土, which Po's chart already has too much of: Po can feel crowded or drained.",
+          "plain": "London 1987 brings more of what Test already has too much of, so Test can feel crowded or drained.",
+          "term": "London 1987's strongest element, Earth 土, is too much for Test (忌神)",
+          "text": "London 1987's chart is rich in Earth 土, which Test's chart already has too much of: Test can feel crowded or drained.",
           "tone": "hard",
           "topic": "space",
           "weight": -6
@@ -256,9 +256,9 @@
           "about": [
             "family"
           ],
-          "plain": "Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.",
-          "term": "Po's strongest element, Earth 土, is too much for London 1987 (忌神)",
-          "text": "Po's chart is rich in Earth 土, which London 1987's chart already has too much of: London 1987 can feel crowded or drained.",
+          "plain": "Test brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.",
+          "term": "Test's strongest element, Earth 土, is too much for London 1987 (忌神)",
+          "text": "Test's chart is rich in Earth 土, which London 1987's chart already has too much of: London 1987 can feel crowded or drained.",
           "tone": "hard",
           "topic": "space",
           "weight": -6
@@ -303,7 +303,7 @@
         "note": "This part is not counted in the score.",
         "people": [
           {
-            "name": "Po",
+            "name": "Test",
             "text": "2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy."
           },
           {
@@ -315,18 +315,18 @@
           "lines": [
             {
               "term": "夫妻 → 武曲化祿 → 夫妻",
-              "text": "London 1987 tends to look after Po and give freely."
+              "text": "London 1987 tends to look after Test and give freely."
             },
             {
               "term": "命宮 → 文曲化科 → 夫妻",
-              "text": "London 1987 tends to admire Po and speak well of them."
+              "text": "London 1987 tends to admire Test and speak well of them."
             },
             {
               "term": "夫妻 → 文曲化忌 → 夫妻",
-              "text": "London 1987 tends to hold on to Po tightly."
+              "text": "London 1987 tends to hold on to Test tightly."
             },
             {
-              "text": "In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask."
+              "text": "In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Test can ask."
             }
           ],
           "note": "Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.",
@@ -343,9 +343,9 @@
           "about": [
             "talking"
           ],
-          "plain": "London 1987 brings Po luck when it comes to friendships.",
-          "term": "丁 turns 太陰 into 化祿, in Po's 交友 palace",
-          "text": "London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po's 交友 palace (friends).",
+          "plain": "London 1987 brings Test luck when it comes to friendships.",
+          "term": "丁 turns 太陰 into 化祿, in Test's 交友 palace",
+          "text": "London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Test's 交友 palace (friends).",
           "tone": "good",
           "weight": 3
         },
@@ -353,9 +353,9 @@
           "about": [
             "family"
           ],
-          "plain": "London 1987 gives Po more drive and more say when it comes to children.",
-          "term": "丁 turns 天同 into 化權, in Po's 子女 palace",
-          "text": "London 1987's birth-year stem 丁 turns 天同 into 化權 (power) in Po's 子女 palace (children).",
+          "plain": "London 1987 gives Test more drive and more say when it comes to children.",
+          "term": "丁 turns 天同 into 化權, in Test's 子女 palace",
+          "text": "London 1987's birth-year stem 丁 turns 天同 into 化權 (power) in Test's 子女 palace (children).",
           "tone": "good",
           "weight": 4
         },
@@ -363,9 +363,9 @@
           "about": [
             "family"
           ],
-          "plain": "London 1987 can be a source of worry for Po when it comes to health.",
-          "term": "丁 turns 巨門 into 化忌, in Po's 疾厄 palace",
-          "text": "London 1987's birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po's 疾厄 palace (health).",
+          "plain": "London 1987 can be a source of worry for Test when it comes to health.",
+          "term": "丁 turns 巨門 into 化忌, in Test's 疾厄 palace",
+          "text": "London 1987's birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Test's 疾厄 palace (health).",
           "tone": "hard",
           "topic": "worry",
           "weight": -2
@@ -374,9 +374,9 @@
           "about": [
             "family"
           ],
-          "plain": "Po brings London 1987 luck when it comes to children. This is where it counts for this bond.",
+          "plain": "Test brings London 1987 luck when it comes to children. This is where it counts for this bond.",
           "term": "甲 turns 廉貞 into 化祿, in London 1987's 子女 palace",
-          "text": "Po's birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987's 子女 palace (children). Po brings London 1987 luck where it counts.",
+          "text": "Test's birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987's 子女 palace (children). Test brings London 1987 luck where it counts.",
           "tone": "good",
           "weight": 10
         },
@@ -384,9 +384,9 @@
           "about": [
             "passion"
           ],
-          "plain": "Po can be a source of worry for London 1987 when it comes to peace of mind.",
+          "plain": "Test can be a source of worry for London 1987 when it comes to peace of mind.",
           "term": "甲 turns 太陽 into 化忌, in London 1987's 福德 palace",
-          "text": "Po's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).",
+          "text": "Test's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).",
           "tone": "hard",
           "topic": "worry",
           "weight": -8
@@ -414,7 +414,7 @@
           ],
           "plain": "Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.",
           "term": "Gua 6 + 2: 延年 Long Life, 八宅",
-          "text": "Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.",
+          "text": "Test is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.",
           "tone": "good",
           "weight": 18
         },
@@ -456,17 +456,17 @@
           {
             "head": "Until 3 Feb 2027",
             "lines": [
-              "For Po it is a quiet, low-energy time. For London 1987 it is a time of change.",
-              "Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.",
-              "For Po: get promises in writing and keep a spare date.",
+              "For Test it is a quiet, low-energy time. For London 1987 it is a time of change.",
+              "Keep plans small. London 1987 has to tread carefully, and Test has little energy to spare.",
+              "For Test: get promises in writing and keep a spare date.",
               "No direction is good for you both on a long trip. For a short one, the month counts instead."
             ]
           },
           {
             "head": "From 4 Feb 2027",
             "lines": [
-              "For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.",
-              "Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.",
+              "For Test it is a time for groundwork. For London 1987 it is a time in the spotlight.",
+              "Keep plans small. London 1987 has to tread carefully, and Test has little energy to spare.",
               "For London 1987: get promises in writing.",
               "Good directions for you both on a long trip: north-west.",
               "For moving home, pick a month that agrees too."
@@ -478,17 +478,17 @@
       },
       "points": [
         {
-          "plain": "In how you meet the world, Po can dominate London 1987 without meaning to.",
+          "plain": "In how you meet the world, Test can dominate London 1987 without meaning to.",
           "term": "本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋",
-          "text": "Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po's element controls London 1987's, so Po can dominate without meaning to.",
+          "text": "Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Test's element controls London 1987's, so Test can dominate without meaning to.",
           "tone": "hard",
           "topic": "pressure",
           "weight": -12
         },
         {
-          "plain": "In your inner natures, Po feeds and supports London 1987.",
+          "plain": "In your inner natures, Test feeds and supports London 1987.",
           "term": "月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生",
-          "text": "Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po's element feeds London 1987's.",
+          "text": "Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Test's element feeds London 1987's.",
           "tone": "good",
           "weight": 9
         }
@@ -529,9 +529,9 @@
             "money",
             "family"
           ],
-          "plain": "London 1987 feeds what wears Po down.",
-          "term": "London 1987's strongest element 토(土) is Po's 구신",
-          "text": "London 1987's chart is strongest in 토(土), Po's 구신 (feeds what works against).",
+          "plain": "London 1987 feeds what wears Test down.",
+          "term": "London 1987's strongest element 토(土) is Test's 구신",
+          "text": "London 1987's chart is strongest in 토(土), Test's 구신 (feeds what works against).",
           "tone": "hard",
           "topic": "space",
           "weight": -4
@@ -541,9 +541,9 @@
             "money",
             "family"
           ],
-          "plain": "Po feeds what wears London 1987 down.",
-          "term": "Po's strongest element 토(土) is London 1987's 구신",
-          "text": "Po's chart is strongest in 토(土), London 1987's 구신 (feeds what works against).",
+          "plain": "Test feeds what wears London 1987 down.",
+          "term": "Test's strongest element 토(土) is London 1987's 구신",
+          "text": "Test's chart is strongest in 토(土), London 1987's 구신 (feeds what works against).",
           "tone": "hard",
           "topic": "space",
           "weight": -4
@@ -563,16 +563,16 @@
           "weight": 0
         },
         {
-          "plain": "To Po: London 1987 is someone to respect, and to do right by.",
+          "plain": "To Test: London 1987 is someone to respect, and to do right by.",
           "term": "정관(正官)",
-          "text": "London 1987's day stem is Po's 정관(正官).",
+          "text": "London 1987's day stem is Test's 정관(正官).",
           "tone": "note",
           "weight": 0
         },
         {
-          "plain": "To London 1987: Po is someone steady, to share a home and plans with.",
+          "plain": "To London 1987: Test is someone steady, to share a home and plans with.",
           "term": "정재(正財)",
-          "text": "Po's day stem is London 1987's 정재(正財).",
+          "text": "Test's day stem is London 1987's 정재(正財).",
           "tone": "note",
           "weight": 0
         }
@@ -609,9 +609,9 @@
             "money",
             "passion"
           ],
-          "plain": "London 1987 brings Po luck and good fortune.",
-          "term": "ทักษา: London 1987's birth day is Po's ศรี",
-          "text": "In Po's ทักษา, London 1987's birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.",
+          "plain": "London 1987 brings Test luck and good fortune.",
+          "term": "ทักษา: London 1987's birth day is Test's ศรี",
+          "text": "In Test's ทักษา, London 1987's birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.",
           "tone": "good",
           "weight": 10
         },
@@ -619,9 +619,9 @@
           "about": [
             "money"
           ],
-          "plain": "Po and London 1987 work hard together.",
-          "term": "ทักษา: Po's birth day is London 1987's อุตสาหะ",
-          "text": "In London 1987's ทักษา, Po's birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.",
+          "plain": "Test and London 1987 work hard together.",
+          "term": "ทักษา: Test's birth day is London 1987's อุตสาหะ",
+          "text": "In London 1987's ทักษา, Test's birth day falls on อุตสาหะ (effort and work): Test makes for hard work together.",
           "tone": "good",
           "weight": 3
         },
@@ -632,7 +632,7 @@
           ],
           "plain": "In how you come across, you are friendly and helpful to each other.",
           "term": "ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค",
-          "text": "Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.",
+          "text": "Rising signs (ลัคนา): Test Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.",
           "tone": "good",
           "weight": 5
         }
@@ -660,8 +660,8 @@
       "points": [
         {
           "plain": "The Indian match compares your two Moons at birth: the star and the sign each one was in.",
-          "term": "Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).",
-          "text": "Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).",
+          "term": "Moon stars: Test Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).",
+          "text": "Moon stars: Test Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).",
           "tone": "note",
           "weight": 0
         },
@@ -785,9 +785,9 @@
           "about": [
             "passion"
           ],
-          "plain": "Po's drive flows easily with London 1987's way of loving.",
+          "plain": "Test's drive flows easily with London 1987's way of loving.",
           "term": "Mars trine Venus, 0.3°",
-          "text": "Po's Mars flows with London 1987's Venus (trine, 0.3° from exact).",
+          "text": "Test's Mars flows with London 1987's Venus (trine, 0.3° from exact).",
           "tone": "good",
           "weight": 6
         },
@@ -796,9 +796,9 @@
             "family",
             "passion"
           ],
-          "plain": "Po's outward manner gets on well with London 1987's emotional side.",
+          "plain": "Test's outward manner gets on well with London 1987's emotional side.",
           "term": "rising sign sextile Moon, 0.5°",
-          "text": "Po's rising sign helps London 1987's Moon (sextile, 0.5° from exact).",
+          "text": "Test's rising sign helps London 1987's Moon (sextile, 0.5° from exact).",
           "tone": "good",
           "weight": 3
         },
@@ -807,9 +807,9 @@
             "family",
             "passion"
           ],
-          "plain": "Po's core self is bound up with London 1987's emotional side.",
+          "plain": "Test's core self is bound up with London 1987's emotional side.",
           "term": "Sun conjunction Moon, 6.2°",
-          "text": "Po's Sun meets London 1987's Moon (conjunction, 6.2° from exact).",
+          "text": "Test's Sun meets London 1987's Moon (conjunction, 6.2° from exact).",
           "tone": "good",
           "weight": 3
         },
@@ -818,9 +818,9 @@
             "family",
             "passion"
           ],
-          "plain": "Po's emotional side gets on well with London 1987's outward manner.",
+          "plain": "Test's emotional side gets on well with London 1987's outward manner.",
           "term": "Moon sextile rising sign, 1.9°",
-          "text": "Po's Moon helps London 1987's rising sign (sextile, 1.9° from exact).",
+          "text": "Test's Moon helps London 1987's rising sign (sextile, 1.9° from exact).",
           "tone": "good",
           "weight": 3
         },
@@ -828,9 +828,9 @@
           "about": [
             "family"
           ],
-          "plain": "Po's sense of duty flows easily with London 1987's core self.",
+          "plain": "Test's sense of duty flows easily with London 1987's core self.",
           "term": "Saturn trine Sun, 2.2°",
-          "text": "Po's Saturn flows with London 1987's Sun (trine, 2.2° from exact).",
+          "text": "Test's Saturn flows with London 1987's Sun (trine, 2.2° from exact).",
           "tone": "good",
           "weight": 3
         },
@@ -838,9 +838,9 @@
           "about": [
             "family"
           ],
-          "plain": "Po's core self flows easily with London 1987's sense of duty.",
+          "plain": "Test's core self flows easily with London 1987's sense of duty.",
           "term": "Sun trine Saturn, 6.1°",
-          "text": "Po's Sun flows with London 1987's Saturn (trine, 6.1° from exact).",
+          "text": "Test's Sun flows with London 1987's Saturn (trine, 6.1° from exact).",
           "tone": "good",
           "weight": 2
         },
@@ -849,9 +849,9 @@
             "money",
             "family"
           ],
-          "plain": "Po's generosity is bound up with London 1987's core self.",
+          "plain": "Test's generosity is bound up with London 1987's core self.",
           "term": "Jupiter conjunction Sun, 0.7°",
-          "text": "Po's Jupiter meets London 1987's Sun (conjunction, 0.7° from exact).",
+          "text": "Test's Jupiter meets London 1987's Sun (conjunction, 0.7° from exact).",
           "tone": "good",
           "weight": 2
         },
@@ -860,9 +860,9 @@
             "family",
             "money"
           ],
-          "plain": "Po's core self is bound up with London 1987's generosity.",
+          "plain": "Test's core self is bound up with London 1987's generosity.",
           "term": "Sun conjunction Jupiter, 2.4°",
-          "text": "Po's Sun meets London 1987's Jupiter (conjunction, 2.4° from exact).",
+          "text": "Test's Sun meets London 1987's Jupiter (conjunction, 2.4° from exact).",
           "tone": "good",
           "weight": 2
         },
@@ -884,16 +884,16 @@
           "weight": 1
         },
         {
-          "plain": "Po takes an interest in London 1987's work and standing. Keep it even, so neither of you is the boss.",
+          "plain": "Test takes an interest in London 1987's work and standing. Keep it even, so neither of you is the boss.",
           "term": "the Sun in London 1987's house 10",
-          "text": "Po's Sun falls in London 1987's house 10.",
+          "text": "Test's Sun falls in London 1987's house 10.",
           "tone": "note",
           "weight": 0
         },
         {
-          "plain": "London 1987 brings out Po's playful side: fun, romance and creative things.",
-          "term": "the Sun in Po's house 5",
-          "text": "London 1987's Sun falls in Po's house 5.",
+          "plain": "London 1987 brings out Test's playful side: fun, romance and creative things.",
+          "term": "the Sun in Test's house 5",
+          "text": "London 1987's Sun falls in Test's house 5.",
           "tone": "note",
           "weight": 0
         }
@@ -918,21 +918,21 @@
         {
           "plain": "Your paths in life: a natural fit.",
           "term": "Life Path 15/6 + 21/3, 3-6-9 family",
-          "text": "Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.",
+          "text": "Life Path: Test 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.",
           "tone": "good",
           "weight": 14
         },
         {
           "plain": "Your birthdays: a natural fit.",
           "term": "Birthday number 15/6 + 3, 3-6-9 family",
-          "text": "Birthday number: Po 15/6, London 1987 3. The same number family (3-6-9): a natural fit.",
+          "text": "Birthday number: Test 15/6, London 1987 3. The same number family (3-6-9): a natural fit.",
           "tone": "good",
           "weight": 5
         },
         {
-          "plain": "Your names: different. Po's is about self-expression, creativity and social life, London 1987's about study, reflection and inner growth. You learn from the difference, but it takes give and take.",
+          "plain": "Your names: different. Test's is about self-expression, creativity and social life, London 1987's about study, reflection and inner growth. You learn from the difference, but it takes give and take.",
           "term": "Expression (from the full name) 12/3 + 16/7",
-          "text": "Expression (from the full name): Po 12/3, London 1987 16/7. Different number families: 3 is about self-expression, creativity and social life, 7 about study, reflection and inner growth. You learn from the difference, but it takes give and take.",
+          "text": "Expression (from the full name): Test 12/3, London 1987 16/7. Different number families: 3 is about self-expression, creativity and social life, 7 about study, reflection and inner growth. You learn from the difference, but it takes give and take.",
           "tone": "hard",
           "topic": "pace",
           "weight": -2
@@ -940,14 +940,14 @@
         {
           "plain": "What your hearts want: a natural fit.",
           "term": "Soul Urge (what the heart wants) 9 + 21/3, 3-6-9 family",
-          "text": "Soul Urge (what the heart wants): Po 9, London 1987 21/3. The same number family (3-6-9): a natural fit.",
+          "text": "Soul Urge (what the heart wants): Test 9, London 1987 21/3. The same number family (3-6-9): a natural fit.",
           "tone": "good",
           "weight": 8
         },
         {
-          "plain": "This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.",
+          "plain": "This year Test is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.",
           "term": "Personal Year 2 and 6 in 2026",
-          "text": "In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).",
+          "text": "In 2026, Test is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).",
           "tone": "note",
           "weight": 0
         }
@@ -959,9 +959,9 @@
   "cautions": [
     {
       "art": "Nine Star Ki",
-      "plain": "In how you meet the world, Po can dominate London 1987 without meaning to.",
+      "plain": "In how you meet the world, Test can dominate London 1987 without meaning to.",
       "term": "本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋",
-      "text": "Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po's element controls London 1987's, so Po can dominate without meaning to.",
+      "text": "Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Test's element controls London 1987's, so Test can dominate without meaning to.",
       "tone": "hard",
       "topic": "pressure",
       "weight": -12
@@ -971,9 +971,9 @@
         "passion"
       ],
       "art": "Zi Wei",
-      "plain": "Po can be a source of worry for London 1987 when it comes to peace of mind.",
+      "plain": "Test can be a source of worry for London 1987 when it comes to peace of mind.",
       "term": "甲 turns 太陽 into 化忌, in London 1987's 福德 palace",
-      "text": "Po's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).",
+      "text": "Test's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).",
       "tone": "hard",
       "topic": "worry",
       "weight": -8
@@ -992,9 +992,9 @@
         "family"
       ],
       "art": "Bazi",
-      "plain": "London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.",
-      "term": "London 1987's strongest element, Earth 土, is too much for Po (忌神)",
-      "text": "London 1987's chart is rich in Earth 土, which Po's chart already has too much of: Po can feel crowded or drained.",
+      "plain": "London 1987 brings more of what Test already has too much of, so Test can feel crowded or drained.",
+      "term": "London 1987's strongest element, Earth 土, is too much for Test (忌神)",
+      "text": "London 1987's chart is rich in Earth 土, which Test's chart already has too much of: Test can feel crowded or drained.",
       "tone": "hard",
       "topic": "space",
       "weight": -6
@@ -1014,7 +1014,7 @@
       "art": "Feng shui",
       "plain": "Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.",
       "term": "Gua 6 + 2: 延年 Long Life, 八宅",
-      "text": "Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.",
+      "text": "Test is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.",
       "tone": "good",
       "weight": 18
     },
@@ -1045,7 +1045,7 @@
       "art": "Numerology",
       "plain": "Your paths in life: a natural fit.",
       "term": "Life Path 15/6 + 21/3, 3-6-9 family",
-      "text": "Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.",
+      "text": "Life Path: Test 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.",
       "tone": "good",
       "weight": 14
     }
@@ -1062,17 +1062,17 @@
 
 ==================== matchText ====================
 
-Compatibility (partner): Po and London 1987
-Po: born 1994-04-15 09:31, male
+Compatibility (partner): Test and London 1987
+Test: born 1994-04-15 09:31, male
 London 1987: born 1987-11-03 22:10, female
 Overall: good (6 of 9 arts say good, 0 hard; average score 65 of 100)
 
 Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful elements each brings the other, and the day and year branches.
 - + The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.
-- + To Po, London 1987's day master is Direct Officer 正官: London 1987 brings order to Po's life.
-- + To London 1987, Po's day master is Direct Wealth 正财: London 1987 feels responsible for Po.
-- − London 1987's chart is rich in Earth 土, which Po's chart already has too much of: Po can feel crowded or drained.
-- − Po's chart is rich in Earth 土, which London 1987's chart already has too much of: London 1987 can feel crowded or drained.
+- + To Test, London 1987's day master is Direct Officer 正官: London 1987 brings order to Test's life.
+- + To London 1987, Test's day master is Direct Wealth 正财: London 1987 feels responsible for Test.
+- − London 1987's chart is rich in Earth 土, which Test's chart already has too much of: Test can feel crowded or drained.
+- − Test's chart is rich in Earth 土, which London 1987's chart already has too much of: London 1987 can feel crowded or drained.
 - · Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.
 - + Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.
 - · Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.
@@ -1081,50 +1081,50 @@ Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful e
 - Love comes up for both: 2031 and 2034: make time for a trip or a big step together.
 - Go easy together: 2029 asks care of you both. Leave big loans until 2031, which is lighter.
 - If you are choosing a wedding date: London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031). These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you. The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.
-- Year by year (Po / London 1987): 2027 needs care / mixed; 2028 needs care / mixed; 2029 needs care / needs care; 2030 needs care / mixed; 2031 mixed / mixed; 2032 good / mixed; 2033 mixed / mixed; 2034 mixed / good; 2035 good / good; 2036 needs care / mixed; 2037 mixed / good; 2038 needs care / mixed.
+- Year by year (Test / London 1987): 2027 needs care / mixed; 2028 needs care / mixed; 2029 needs care / needs care; 2030 needs care / mixed; 2031 mixed / mixed; 2032 good / mixed; 2033 mixed / mixed; 2034 mixed / good; 2035 good / good; 2036 needs care / mixed; 2037 mixed / good; 2038 needs care / mixed.
 - A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.
 
 Zi Wei 合盤: Some ease, some effort (mixed, 57 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.
-- + London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po's 交友 palace (friends).
-- + London 1987's birth-year stem 丁 turns 天同 into 化權 (power) in Po's 子女 palace (children).
-- − London 1987's birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po's 疾厄 palace (health).
-- + Po's birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987's 子女 palace (children). Po brings London 1987 luck where it counts.
-- − Po's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).
-- The ten years each of you is in: Po: 2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy. London 1987: 2020 to 2029, mostly about home and property. These years look fairly easy. These are good years for plans you share. Agree who does what before you start. Not counted in the score.
-- How another school reads the two of you: London 1987 tends to look after Po and give freely. (夫妻 → 武曲化祿 → 夫妻) London 1987 tends to admire Po and speak well of them. (命宮 → 文曲化科 → 夫妻) London 1987 tends to hold on to Po tightly. (夫妻 → 文曲化忌 → 夫妻) In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask. Not counted in the score.
+- + London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Test's 交友 palace (friends).
+- + London 1987's birth-year stem 丁 turns 天同 into 化權 (power) in Test's 子女 palace (children).
+- − London 1987's birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Test's 疾厄 palace (health).
+- + Test's birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987's 子女 palace (children). Test brings London 1987 luck where it counts.
+- − Test's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).
+- The ten years each of you is in: Test: 2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy. London 1987: 2020 to 2029, mostly about home and property. These years look fairly easy. These are good years for plans you share. Agree who does what before you start. Not counted in the score.
+- How another school reads the two of you: London 1987 tends to look after Test and give freely. (夫妻 → 武曲化祿 → 夫妻) London 1987 tends to admire Test and speak well of them. (命宮 → 文曲化科 → 夫妻) London 1987 tends to hold on to Test tightly. (夫妻 → 文曲化忌 → 夫妻) In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Test can ask. Not counted in the score.
 
 Feng shui 八宅: A good match (good, 74 of 100). Compared: the two Ming Gua numbers in the Eight Mansions.
-- + Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.
+- + Test is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.
 - + Both are in the West group, so the same directions suit you both.
 - · Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.
 
 Nine Star Ki 相性: Some ease, some effort (mixed, 47 of 100). Compared: the elements of the two main stars and the two month stars.
-- − Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po's element controls London 1987's, so Po can dominate without meaning to.
-- + Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po's element feeds London 1987's.
+- − Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Test's element controls London 1987's, so Test can dominate without meaning to.
+- + Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Test's element feeds London 1987's.
 - Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.
-- Until 3 Feb 2027: For Po it is a quiet, low-energy time. For London 1987 it is a time of change. Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare. For Po: get promises in writing and keep a spare date. No direction is good for you both on a long trip. For a short one, the month counts instead.
-- From 4 Feb 2027: For Po it is a time for groundwork. For London 1987 it is a time in the spotlight. Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare. For London 1987: get promises in writing. Good directions for you both on a long trip: north-west. For moving home, pick a month that agrees too.
+- Until 3 Feb 2027: For Test it is a quiet, low-energy time. For London 1987 it is a time of change. Keep plans small. London 1987 has to tread carefully, and Test has little energy to spare. For Test: get promises in writing and keep a spare date. No direction is good for you both on a long trip. For a short one, the month counts instead.
+- From 4 Feb 2027: For Test it is a time for groundwork. For London 1987 it is a time in the spotlight. Keep plans small. London 1987 has to tread carefully, and Test has little energy to spare. For London 1987: get promises in writing. Good directions for you both on a long trip: north-west. For moving home, pick a month that agrees too.
 - Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.
 
 Korean 궁합: A good match (good, 64 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).
 - + 겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).
 - + 속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.
-- − London 1987's chart is strongest in 토(土), Po's 구신 (feeds what works against).
-- − Po's chart is strongest in 토(土), London 1987's 구신 (feeds what works against).
+- − London 1987's chart is strongest in 토(土), Test's 구신 (feeds what works against).
+- − Test's chart is strongest in 토(土), London 1987's 구신 (feeds what works against).
 - · 납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.
 - · 납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.
-- · London 1987's day stem is Po's 정관(正官).
-- · Po's day stem is London 1987's 정재(正財).
+- · London 1987's day stem is Test's 정관(正官).
+- · Test's day stem is London 1987's 정재(正財).
 
 Thai ดวงคู่: A good match (good, 83 of 100). Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.
 - + Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.
-- + In Po's ทักษา, London 1987's birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.
-- + In London 1987's ทักษา, Po's birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.
-- + Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.
+- + In Test's ทักษา, London 1987's birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.
+- + In London 1987's ทักษา, Test's birth day falls on อุตสาหะ (effort and work): Test makes for hard work together.
+- + Rising signs (ลัคนา): Test Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.
 - Birth years: Dog and Rabbit. The old books say this pair start well. When there’s a problem, talk about where to begin. Not counted in the score.
 
 Indian गुण मिलान: 19 of 36 gunas: mixed (mixed, 53 of 100). Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.
-- · Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).
+- · Moon stars: Test Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).
 - − Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.
 - · Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.
 - · Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.
@@ -1137,25 +1137,25 @@ Indian गुण मिलान: 19 of 36 gunas: mixed (mixed, 53 of 100). Comp
 - · Neither has Mangal (Mars) dosha, so there is nothing to weigh here.
 
 Western ☉ ☽: A good match (good, 70 of 100). Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.
-- + Po's Mars flows with London 1987's Venus (trine, 0.3° from exact).
-- + Po's rising sign helps London 1987's Moon (sextile, 0.5° from exact).
-- + Po's Sun meets London 1987's Moon (conjunction, 6.2° from exact).
-- + Po's Moon helps London 1987's rising sign (sextile, 1.9° from exact).
-- + Po's Saturn flows with London 1987's Sun (trine, 2.2° from exact).
-- + Po's Sun flows with London 1987's Saturn (trine, 6.1° from exact).
-- + Po's Jupiter meets London 1987's Sun (conjunction, 0.7° from exact).
-- + Po's Sun meets London 1987's Jupiter (conjunction, 2.4° from exact).
+- + Test's Mars flows with London 1987's Venus (trine, 0.3° from exact).
+- + Test's rising sign helps London 1987's Moon (sextile, 0.5° from exact).
+- + Test's Sun meets London 1987's Moon (conjunction, 6.2° from exact).
+- + Test's Moon helps London 1987's rising sign (sextile, 1.9° from exact).
+- + Test's Saturn flows with London 1987's Sun (trine, 2.2° from exact).
+- + Test's Sun flows with London 1987's Saturn (trine, 6.1° from exact).
+- + Test's Jupiter meets London 1987's Sun (conjunction, 0.7° from exact).
+- + Test's Sun meets London 1987's Jupiter (conjunction, 2.4° from exact).
 - − 9 lighter contacts, mostly tense on balance.
 - + Moons in Air and Fire signs, elements that feed each other.
-- · Po's Sun falls in London 1987's house 10.
-- · London 1987's Sun falls in Po's house 5.
+- · Test's Sun falls in London 1987's house 10.
+- · London 1987's Sun falls in Test's house 5.
 
 Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years.
-- + Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.
-- + Birthday number: Po 15/6, London 1987 3. The same number family (3-6-9): a natural fit.
-- − Expression (from the full name): Po 12/3, London 1987 16/7. Different number families: 3 is about self-expression, creativity and social life, 7 about study, reflection and inner growth. You learn from the difference, but it takes give and take.
-- + Soul Urge (what the heart wants): Po 9, London 1987 21/3. The same number family (3-6-9): a natural fit.
-- · In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).
+- + Life Path: Test 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.
+- + Birthday number: Test 15/6, London 1987 3. The same number family (3-6-9): a natural fit.
+- − Expression (from the full name): Test 12/3, London 1987 16/7. Different number families: 3 is about self-expression, creativity and social life, 7 about study, reflection and inner growth. You learn from the difference, but it takes give and take.
+- + Soul Urge (what the heart wants): Test 9, London 1987 21/3. The same number family (3-6-9): a natural fit.
+- · In 2026, Test is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).
 
 ==================== compare (th) ====================
 
@@ -1202,7 +1202,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         "table": {
           "head": [
             "ปี",
-            "Po",
+            "Test",
             "London 1987"
           ],
           "rows": [
@@ -1383,9 +1383,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "London 1987 ทำให้ชีวิตของ Po เป็นระเบียบขึ้น",
-          "term": "สิบเทพ: London 1987 เป็นอำนาจตรง (正官) ของ Po",
-          "text": "สำหรับ Po ธาตุประจำตัวของ London 1987 เป็นอำนาจตรง (正官) London 1987 ทำให้ชีวิตของ Po เป็นระเบียบขึ้น",
+          "plain": "London 1987 ทำให้ชีวิตของ Test เป็นระเบียบขึ้น",
+          "term": "สิบเทพ: London 1987 เป็นอำนาจตรง (正官) ของ Test",
+          "text": "สำหรับ Test ธาตุประจำตัวของ London 1987 เป็นอำนาจตรง (正官) London 1987 ทำให้ชีวิตของ Test เป็นระเบียบขึ้น",
           "tone": "good",
           "weight": 2
         },
@@ -1393,9 +1393,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "money"
           ],
-          "plain": "London 1987 อยากดูแล Po ให้ดี",
-          "term": "สิบเทพ: Po เป็นทรัพย์ประจำ (正财) ของ London 1987",
-          "text": "สำหรับ London 1987 ธาตุประจำตัวของ Po เป็นทรัพย์ประจำ (正财) London 1987 อยากดูแล Po ให้ดี",
+          "plain": "London 1987 อยากดูแล Test ให้ดี",
+          "term": "สิบเทพ: Test เป็นทรัพย์ประจำ (正财) ของ London 1987",
+          "text": "สำหรับ London 1987 ธาตุประจำตัวของ Test เป็นทรัพย์ประจำ (正财) London 1987 อยากดูแล Test ให้ดี",
           "tone": "good",
           "weight": 2
         },
@@ -1403,9 +1403,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "London 1987 มีสิ่งที่ Po มีเกินอยู่แล้ว Po จึงอาจรู้สึกอึดอัดหรือหมดแรง",
-          "term": "ธาตุเด่นของ London 1987 คือธาตุดิน (土) ธาตุที่ดวงของ Po มีเกิน (忌神)",
-          "text": "ดวงของ London 1987 มีธาตุดิน (土) มาก ซึ่งดวงของ Po มีเกินอยู่แล้ว Po อาจรู้สึกอึดอัดหรือหมดแรง",
+          "plain": "London 1987 มีสิ่งที่ Test มีเกินอยู่แล้ว Test จึงอาจรู้สึกอึดอัดหรือหมดแรง",
+          "term": "ธาตุเด่นของ London 1987 คือธาตุดิน (土) ธาตุที่ดวงของ Test มีเกิน (忌神)",
+          "text": "ดวงของ London 1987 มีธาตุดิน (土) มาก ซึ่งดวงของ Test มีเกินอยู่แล้ว Test อาจรู้สึกอึดอัดหรือหมดแรง",
           "tone": "hard",
           "topic": "space",
           "weight": -6
@@ -1414,9 +1414,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "Po มีสิ่งที่ London 1987 มีเกินอยู่แล้ว London 1987 จึงอาจรู้สึกอึดอัดหรือหมดแรง",
-          "term": "ธาตุเด่นของ Po คือธาตุดิน (土) ธาตุที่ดวงของ London 1987 มีเกิน (忌神)",
-          "text": "ดวงของ Po มีธาตุดิน (土) มาก ซึ่งดวงของ London 1987 มีเกินอยู่แล้ว London 1987 อาจรู้สึกอึดอัดหรือหมดแรง",
+          "plain": "Test มีสิ่งที่ London 1987 มีเกินอยู่แล้ว London 1987 จึงอาจรู้สึกอึดอัดหรือหมดแรง",
+          "term": "ธาตุเด่นของ Test คือธาตุดิน (土) ธาตุที่ดวงของ London 1987 มีเกิน (忌神)",
+          "text": "ดวงของ Test มีธาตุดิน (土) มาก ซึ่งดวงของ London 1987 มีเกินอยู่แล้ว London 1987 อาจรู้สึกอึดอัดหรือหมดแรง",
           "tone": "hard",
           "topic": "space",
           "weight": -6
@@ -1461,7 +1461,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         "note": "ส่วนนี้ไม่ได้คิดเป็นคะแนน",
         "people": [
           {
-            "name": "Po",
+            "name": "Test",
             "text": "ปี 2562–2571 เรื่องหลักคือความสุขและความสงบในใจ ช่วงนี้ค่อนข้างราบรื่น"
           },
           {
@@ -1473,18 +1473,18 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "lines": [
             {
               "term": "夫妻 → 武曲化祿 → 夫妻",
-              "text": "London 1987 มักคอยดูแล Po และให้โดยไม่คิดมาก"
+              "text": "London 1987 มักคอยดูแล Test และให้โดยไม่คิดมาก"
             },
             {
               "term": "命宮 → 文曲化科 → 夫妻",
-              "text": "London 1987 มักชื่นชม Po และพูดถึงในทางที่ดี"
+              "text": "London 1987 มักชื่นชม Test และพูดถึงในทางที่ดี"
             },
             {
               "term": "夫妻 → 文曲化忌 → 夫妻",
-              "text": "London 1987 มักเป็นห่วงและอยากให้ Po อยู่ใกล้ตลอด"
+              "text": "London 1987 มักเป็นห่วงและอยากให้ Test อยู่ใกล้ตลอด"
             },
             {
-              "text": "ตามแนวนี้ London 1987 เป็นฝ่ายทุ่มเทมากกว่า อยากได้อะไรกลับมาบ้างก็บอกได้เลย ส่วน Po ลองถามดูก่อนก็ได้"
+              "text": "ตามแนวนี้ London 1987 เป็นฝ่ายทุ่มเทมากกว่า อยากได้อะไรกลับมาบ้างก็บอกได้เลย ส่วน Test ลองถามดูก่อนก็ได้"
             }
           ],
           "note": "อาจารย์แนวนี้ดูว่าแต่ละช่องในดวงส่งผลไปที่ช่องไหน คำทำนายหลักของแอปไม่ได้ใช้วิธีนี้ จึงไม่คิดเป็นคะแนน และไม่ว่าดวงจะว่าอย่างไร ใครอยากมีเวลาส่วนตัวหรืออยากตัดสินใจเองก็บอกกันได้เสมอ",
@@ -1501,9 +1501,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "talking"
           ],
-          "plain": "London 1987 นำโชคมาให้ Po เรื่องเพื่อน",
-          "term": "ก้าน 丁 ทำให้ 太陰 เป็น 化祿 ในตำหนัก交友ของ Po",
-          "text": "ก้านปีเกิด 丁 ของ London 1987 ทำให้ดาว 太陰 เป็น 化祿 (ลาภและเงินทอง) ในตำหนัก交友 (เพื่อน) ของ Po",
+          "plain": "London 1987 นำโชคมาให้ Test เรื่องเพื่อน",
+          "term": "ก้าน 丁 ทำให้ 太陰 เป็น 化祿 ในตำหนัก交友ของ Test",
+          "text": "ก้านปีเกิด 丁 ของ London 1987 ทำให้ดาว 太陰 เป็น 化祿 (ลาภและเงินทอง) ในตำหนัก交友 (เพื่อน) ของ Test",
           "tone": "good",
           "weight": 3
         },
@@ -1511,9 +1511,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "London 1987 ช่วยให้ Po มั่นใจและกล้าตัดสินใจมากขึ้นเรื่องลูก",
-          "term": "ก้าน 丁 ทำให้ 天同 เป็น 化權 ในตำหนัก子女ของ Po",
-          "text": "ก้านปีเกิด 丁 ของ London 1987 ทำให้ดาว 天同 เป็น 化權 (อำนาจ) ในตำหนัก子女 (ลูก) ของ Po",
+          "plain": "London 1987 ช่วยให้ Test มั่นใจและกล้าตัดสินใจมากขึ้นเรื่องลูก",
+          "term": "ก้าน 丁 ทำให้ 天同 เป็น 化權 ในตำหนัก子女ของ Test",
+          "text": "ก้านปีเกิด 丁 ของ London 1987 ทำให้ดาว 天同 เป็น 化權 (อำนาจ) ในตำหนัก子女 (ลูก) ของ Test",
           "tone": "good",
           "weight": 4
         },
@@ -1521,9 +1521,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "London 1987 อาจทำให้ Po กังวลเรื่องสุขภาพ",
-          "term": "ก้าน 丁 ทำให้ 巨門 เป็น 化忌 ในตำหนัก疾厄ของ Po",
-          "text": "ก้านปีเกิด 丁 ของ London 1987 ทำให้ดาว 巨門 เป็น 化忌 (อุปสรรคและความกังวล) ในตำหนัก疾厄 (สุขภาพ) ของ Po",
+          "plain": "London 1987 อาจทำให้ Test กังวลเรื่องสุขภาพ",
+          "term": "ก้าน 丁 ทำให้ 巨門 เป็น 化忌 ในตำหนัก疾厄ของ Test",
+          "text": "ก้านปีเกิด 丁 ของ London 1987 ทำให้ดาว 巨門 เป็น 化忌 (อุปสรรคและความกังวล) ในตำหนัก疾厄 (สุขภาพ) ของ Test",
           "tone": "hard",
           "topic": "worry",
           "weight": -2
@@ -1532,9 +1532,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "Po นำโชคมาให้ London 1987 เรื่องลูก และเป็นเรื่องสำคัญของคู่แบบนี้",
+          "plain": "Test นำโชคมาให้ London 1987 เรื่องลูก และเป็นเรื่องสำคัญของคู่แบบนี้",
           "term": "ก้าน 甲 ทำให้ 廉貞 เป็น 化祿 ในตำหนัก子女ของ London 1987",
-          "text": "ก้านปีเกิด 甲 ของ Po ทำให้ดาว 廉貞 เป็น 化祿 (ลาภและเงินทอง) ในตำหนัก子女 (ลูก) ของ London 1987 Po นำโชคมาให้ London 1987 เรื่องที่สำคัญ",
+          "text": "ก้านปีเกิด 甲 ของ Test ทำให้ดาว 廉貞 เป็น 化祿 (ลาภและเงินทอง) ในตำหนัก子女 (ลูก) ของ London 1987 Test นำโชคมาให้ London 1987 เรื่องที่สำคัญ",
           "tone": "good",
           "weight": 10
         },
@@ -1542,9 +1542,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "passion"
           ],
-          "plain": "Po อาจทำให้ London 1987 กังวลเรื่องความสบายใจ",
+          "plain": "Test อาจทำให้ London 1987 กังวลเรื่องความสบายใจ",
           "term": "ก้าน 甲 ทำให้ 太陽 เป็น 化忌 ในตำหนัก福德ของ London 1987",
-          "text": "ก้านปีเกิด 甲 ของ Po ทำให้ดาว 太陽 เป็น 化忌 (อุปสรรคและความกังวล) ในตำหนัก福德 (ความสุข) ของ London 1987",
+          "text": "ก้านปีเกิด 甲 ของ Test ทำให้ดาว 太陽 เป็น 化忌 (อุปสรรคและความกังวล) ในตำหนัก福德 (ความสุข) ของ London 1987",
           "tone": "hard",
           "topic": "worry",
           "weight": -8
@@ -1572,7 +1572,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           ],
           "plain": "ทิศประจำตัวของทั้งคู่เข้ากันดี ช่วยเรื่องความรัก ความกลมเกลียวในบ้าน และการอยู่ด้วยกันยืนยาว",
           "term": "กัว 6 กับ 2 เป็น 延年 (อายุยืน) 八宅",
-          "text": "Po เป็นกัว 6 และ London 1987 เป็นกัว 2 เจอกันเป็น 延年 (อายุยืน) บอกเรื่องความรัก ความกลมเกลียวในบ้าน และอายุยืน",
+          "text": "Test เป็นกัว 6 และ London 1987 เป็นกัว 2 เจอกันเป็น 延年 (อายุยืน) บอกเรื่องความรัก ความกลมเกลียวในบ้าน และอายุยืน",
           "tone": "good",
           "weight": 18
         },
@@ -1614,17 +1614,17 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           {
             "head": "ถึงวันที่ 3 ก.พ. 2570",
             "lines": [
-              "ของ Po เป็นช่วงเงียบและแรงน้อย ของ London 1987 เป็นช่วงเปลี่ยนแปลง",
-              "ทำแผนเล็กๆ ไปก่อน London 1987 ต้องระวังหน่อย ส่วน Po ยังไม่ค่อยมีแรง",
-              "Po ควรระวัง: ตกลงอะไรให้เขียนไว้ และเผื่อวันสำรอง",
+              "ของ Test เป็นช่วงเงียบและแรงน้อย ของ London 1987 เป็นช่วงเปลี่ยนแปลง",
+              "ทำแผนเล็กๆ ไปก่อน London 1987 ต้องระวังหน่อย ส่วน Test ยังไม่ค่อยมีแรง",
+              "Test ควรระวัง: ตกลงอะไรให้เขียนไว้ และเผื่อวันสำรอง",
               "เที่ยวหลายวันยังไม่มีทิศไหนดีกับทั้งคู่ ถ้าไปไม่กี่วันให้ดูเป็นรายเดือนแทน"
             ]
           },
           {
             "head": "ตั้งแต่วันที่ 4 ก.พ. 2570",
             "lines": [
-              "ของ Po เป็นช่วงวางรากฐาน ของ London 1987 เป็นช่วงอยู่ในสายตาคน",
-              "ทำแผนเล็กๆ ไปก่อน London 1987 ต้องระวังหน่อย ส่วน Po ยังไม่ค่อยมีแรง",
+              "ของ Test เป็นช่วงวางรากฐาน ของ London 1987 เป็นช่วงอยู่ในสายตาคน",
+              "ทำแผนเล็กๆ ไปก่อน London 1987 ต้องระวังหน่อย ส่วน Test ยังไม่ค่อยมีแรง",
               "London 1987 ควรระวัง: ตกลงอะไรให้เขียนไว้",
               "ทิศที่ดีกับทั้งคู่เวลาเที่ยวหลายวัน: ตะวันตกเฉียงเหนือ",
               "ถ้าจะย้ายบ้าน ให้เลือกเดือนที่ดีด้วย"
@@ -1636,17 +1636,17 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       },
       "points": [
         {
-          "plain": "เวลาอยู่กับคนอื่น Po อาจเผลอข่ม London 1987",
+          "plain": "เวลาอยู่กับคนอื่น Test อาจเผลอข่ม London 1987",
           "term": "本命星 (ดาวประจำปีเกิด) 六白金星 (หกขาว ธาตุทอง) กับ 四緑木星 (สี่เขียว ธาตุไม้) เป็น 相剋",
-          "text": "ดาวประจำปีเกิด (本命星 เวลาอยู่กับคนอื่น) 六白金星 (หกขาว ธาตุทอง) กับ 四緑木星 (สี่เขียว ธาตุไม้) เป็น 相剋 ธาตุของ Po ข่มธาตุของ London 1987 Po จึงอาจเผลอเป็นฝ่ายคุม",
+          "text": "ดาวประจำปีเกิด (本命星 เวลาอยู่กับคนอื่น) 六白金星 (หกขาว ธาตุทอง) กับ 四緑木星 (สี่เขียว ธาตุไม้) เป็น 相剋 ธาตุของ Test ข่มธาตุของ London 1987 Test จึงอาจเผลอเป็นฝ่ายคุม",
           "tone": "hard",
           "topic": "pressure",
           "weight": -12
         },
         {
-          "plain": "นิสัยข้างใน Po คอยช่วยและให้กำลังใจ London 1987",
+          "plain": "นิสัยข้างใน Test คอยช่วยและให้กำลังใจ London 1987",
           "term": "月命星 (ดาวประจำเดือนเกิด) 三碧木星 (สามเขียวหยก ธาตุไม้) กับ 九紫火星 (เก้าม่วง ธาตุไฟ) เป็น 相生",
-          "text": "ดาวประจำเดือนเกิด (月命星 นิสัยข้างใน) 三碧木星 (สามเขียวหยก ธาตุไม้) กับ 九紫火星 (เก้าม่วง ธาตุไฟ) เป็น 相生 คู่ที่ดีที่สุดในเก้าดาว ธาตุของ Po หนุนธาตุของ London 1987",
+          "text": "ดาวประจำเดือนเกิด (月命星 นิสัยข้างใน) 三碧木星 (สามเขียวหยก ธาตุไม้) กับ 九紫火星 (เก้าม่วง ธาตุไฟ) เป็น 相生 คู่ที่ดีที่สุดในเก้าดาว ธาตุของ Test หนุนธาตุของ London 1987",
           "tone": "good",
           "weight": 9
         }
@@ -1687,9 +1687,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "money",
             "family"
           ],
-          "plain": "บางเรื่องของ London 1987 อาจทำให้ Po เหนื่อย ค่อยๆ ปรับเข้าหากัน",
-          "term": "ธาตุเด่นของ London 1987 คือธาตุดิน 토(土) เป็น 구신 ของ Po",
-          "text": "ดวงของ London 1987 เด่นที่สุดในธาตุดิน 토(土) ซึ่งเป็น 구신 ของ Po (ธาตุที่ไปเสริมธาตุที่ไม่ถูกกัน)",
+          "plain": "บางเรื่องของ London 1987 อาจทำให้ Test เหนื่อย ค่อยๆ ปรับเข้าหากัน",
+          "term": "ธาตุเด่นของ London 1987 คือธาตุดิน 토(土) เป็น 구신 ของ Test",
+          "text": "ดวงของ London 1987 เด่นที่สุดในธาตุดิน 토(土) ซึ่งเป็น 구신 ของ Test (ธาตุที่ไปเสริมธาตุที่ไม่ถูกกัน)",
           "tone": "hard",
           "topic": "space",
           "weight": -4
@@ -1699,9 +1699,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "money",
             "family"
           ],
-          "plain": "บางเรื่องของ Po อาจทำให้ London 1987 เหนื่อย ค่อยๆ ปรับเข้าหากัน",
-          "term": "ธาตุเด่นของ Po คือธาตุดิน 토(土) เป็น 구신 ของ London 1987",
-          "text": "ดวงของ Po เด่นที่สุดในธาตุดิน 토(土) ซึ่งเป็น 구신 ของ London 1987 (ธาตุที่ไปเสริมธาตุที่ไม่ถูกกัน)",
+          "plain": "บางเรื่องของ Test อาจทำให้ London 1987 เหนื่อย ค่อยๆ ปรับเข้าหากัน",
+          "term": "ธาตุเด่นของ Test คือธาตุดิน 토(土) เป็น 구신 ของ London 1987",
+          "text": "ดวงของ Test เด่นที่สุดในธาตุดิน 토(土) ซึ่งเป็น 구신 ของ London 1987 (ธาตุที่ไปเสริมธาตุที่ไม่ถูกกัน)",
           "tone": "hard",
           "topic": "space",
           "weight": -4
@@ -1721,16 +1721,16 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
-          "plain": "สำหรับ Po แล้ว London 1987 เป็นคนที่นับถือ และอยากทำดีด้วย",
+          "plain": "สำหรับ Test แล้ว London 1987 เป็นคนที่นับถือ และอยากทำดีด้วย",
           "term": "정관 ดูจากก้านวัน",
-          "text": "ก้านวันของ London 1987 เป็น 정관 ของ Po",
+          "text": "ก้านวันของ London 1987 เป็น 정관 ของ Test",
           "tone": "note",
           "weight": 0
         },
         {
-          "plain": "สำหรับ London 1987 แล้ว Po เป็นคนที่มั่นคง แบ่งกันดูแลบ้านและวางแผนด้วยกันได้",
+          "plain": "สำหรับ London 1987 แล้ว Test เป็นคนที่มั่นคง แบ่งกันดูแลบ้านและวางแผนด้วยกันได้",
           "term": "정재 ดูจากก้านวัน",
-          "text": "ก้านวันของ Po เป็น 정재 ของ London 1987",
+          "text": "ก้านวันของ Test เป็น 정재 ของ London 1987",
           "tone": "note",
           "weight": 0
         }
@@ -1767,9 +1767,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "money",
             "passion"
           ],
-          "plain": "London 1987 ช่วยเสริมโชคลาภให้ Po",
-          "term": "ทักษาของ Po วันเกิดของ London 1987 ตกศรี",
-          "text": "ในทักษาของ Po วันเกิดของ London 1987 ตกที่ศรี (โชคลาภ) London 1987 ช่วยเสริมโชคลาภและความเป็นมงคล",
+          "plain": "London 1987 ช่วยเสริมโชคลาภให้ Test",
+          "term": "ทักษาของ Test วันเกิดของ London 1987 ตกศรี",
+          "text": "ในทักษาของ Test วันเกิดของ London 1987 ตกที่ศรี (โชคลาภ) London 1987 ช่วยเสริมโชคลาภและความเป็นมงคล",
           "tone": "good",
           "weight": 10
         },
@@ -1777,9 +1777,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "money"
           ],
-          "plain": "Po กับ London 1987 ช่วยกันทำงานหนักได้",
-          "term": "ทักษาของ London 1987 วันเกิดของ Po ตกอุตสาหะ",
-          "text": "ในทักษาของ London 1987 วันเกิดของ Po ตกที่อุตสาหะ (ความเพียร) Po ช่วยกันทำงานหนักได้",
+          "plain": "Test กับ London 1987 ช่วยกันทำงานหนักได้",
+          "term": "ทักษาของ London 1987 วันเกิดของ Test ตกอุตสาหะ",
+          "text": "ในทักษาของ London 1987 วันเกิดของ Test ตกที่อุตสาหะ (ความเพียร) Test ช่วยกันทำงานหนักได้",
           "tone": "good",
           "weight": 3
         },
@@ -1790,7 +1790,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           ],
           "plain": "เรื่องบุคลิก เป็นมิตรและช่วยเหลือกัน",
           "term": "ลัคนา ราศีพฤษภกับราศีกรกฎ โยค",
-          "text": "ลัคนา Po ราศีพฤษภ London 1987 ราศีกรกฎ เป็นโยคกัน (ห่างกันสามราศี) ช่วยเหลือและเป็นมิตร",
+          "text": "ลัคนา Test ราศีพฤษภ London 1987 ราศีกรกฎ เป็นโยคกัน (ห่างกันสามราศี) ช่วยเหลือและเป็นมิตร",
           "tone": "good",
           "weight": 5
         }
@@ -1818,8 +1818,8 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       "points": [
         {
           "plain": "ดวงคู่แบบอินเดียดูว่าตอนเกิดดวงจันทร์ของแต่ละคนอยู่กลุ่มดาวไหนและราศีไหน",
-          "term": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด Po นักษัตรโรหิณี ในราศีพฤษภ London 1987 นักษัตรเรวตี ในราศีมีน",
-          "text": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด Po นักษัตรโรหิณี ในราศีพฤษภ London 1987 นักษัตรเรวตี ในราศีมีน",
+          "term": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด Test นักษัตรโรหิณี ในราศีพฤษภ London 1987 นักษัตรเรวตี ในราศีมีน",
+          "text": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด Test นักษัตรโรหิณี ในราศีพฤษภ London 1987 นักษัตรเรวตี ในราศีมีน",
           "tone": "note",
           "weight": 0
         },
@@ -1943,9 +1943,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "passion"
           ],
-          "plain": "สิ่งที่อยากทำของ Po ไปด้วยกันได้ดีกับวิธีรักของ London 1987",
+          "plain": "สิ่งที่อยากทำของ Test ไปด้วยกันได้ดีกับวิธีรักของ London 1987",
           "term": "ดาวอังคาร ตรีโกณ ดาวศุกร์ 0.3°",
-          "text": "ดาวอังคารของ Po ส่งเสริมดาวศุกร์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 0.3°)",
+          "text": "ดาวอังคารของ Test ส่งเสริมดาวศุกร์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 0.3°)",
           "tone": "good",
           "weight": 6
         },
@@ -1954,9 +1954,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "family",
             "passion"
           ],
-          "plain": "บุคลิกที่คนอื่นเห็นของ Po เข้ากันได้ดีกับใจและอารมณ์ของ London 1987",
+          "plain": "บุคลิกที่คนอื่นเห็นของ Test เข้ากันได้ดีกับใจและอารมณ์ของ London 1987",
           "term": "ลัคนา โยค ดาวจันทร์ 0.5°",
-          "text": "ลัคนาของ Po ช่วยดาวจันทร์ของ London 1987 (โยค คลาดจากมุมตรง 0.5°)",
+          "text": "ลัคนาของ Test ช่วยดาวจันทร์ของ London 1987 (โยค คลาดจากมุมตรง 0.5°)",
           "tone": "good",
           "weight": 3
         },
@@ -1965,9 +1965,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "family",
             "passion"
           ],
-          "plain": "ตัวตนของ Po ผูกอยู่กับใจและอารมณ์ของ London 1987",
+          "plain": "ตัวตนของ Test ผูกอยู่กับใจและอารมณ์ของ London 1987",
           "term": "ดาวอาทิตย์ กุม ดาวจันทร์ 6.2°",
-          "text": "ดาวอาทิตย์ของ Po อยู่ตรงกับดาวจันทร์ของ London 1987 (กุม คลาดจากมุมตรง 6.2°)",
+          "text": "ดาวอาทิตย์ของ Test อยู่ตรงกับดาวจันทร์ของ London 1987 (กุม คลาดจากมุมตรง 6.2°)",
           "tone": "good",
           "weight": 3
         },
@@ -1976,9 +1976,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "family",
             "passion"
           ],
-          "plain": "ใจและอารมณ์ของ Po เข้ากันได้ดีกับบุคลิกที่คนอื่นเห็นของ London 1987",
+          "plain": "ใจและอารมณ์ของ Test เข้ากันได้ดีกับบุคลิกที่คนอื่นเห็นของ London 1987",
           "term": "ดาวจันทร์ โยค ลัคนา 1.9°",
-          "text": "ดาวจันทร์ของ Po ช่วยลัคนาของ London 1987 (โยค คลาดจากมุมตรง 1.9°)",
+          "text": "ดาวจันทร์ของ Test ช่วยลัคนาของ London 1987 (โยค คลาดจากมุมตรง 1.9°)",
           "tone": "good",
           "weight": 3
         },
@@ -1986,9 +1986,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "ความรับผิดชอบของ Po ไปด้วยกันได้ดีกับตัวตนของ London 1987",
+          "plain": "ความรับผิดชอบของ Test ไปด้วยกันได้ดีกับตัวตนของ London 1987",
           "term": "ดาวเสาร์ ตรีโกณ ดาวอาทิตย์ 2.2°",
-          "text": "ดาวเสาร์ของ Po ส่งเสริมดาวอาทิตย์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 2.2°)",
+          "text": "ดาวเสาร์ของ Test ส่งเสริมดาวอาทิตย์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 2.2°)",
           "tone": "good",
           "weight": 3
         },
@@ -1996,9 +1996,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "ตัวตนของ Po ไปด้วยกันได้ดีกับความรับผิดชอบของ London 1987",
+          "plain": "ตัวตนของ Test ไปด้วยกันได้ดีกับความรับผิดชอบของ London 1987",
           "term": "ดาวอาทิตย์ ตรีโกณ ดาวเสาร์ 6.1°",
-          "text": "ดาวอาทิตย์ของ Po ส่งเสริมดาวเสาร์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 6.1°)",
+          "text": "ดาวอาทิตย์ของ Test ส่งเสริมดาวเสาร์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 6.1°)",
           "tone": "good",
           "weight": 2
         },
@@ -2007,9 +2007,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "money",
             "family"
           ],
-          "plain": "ความใจกว้างของ Po ผูกอยู่กับตัวตนของ London 1987",
+          "plain": "ความใจกว้างของ Test ผูกอยู่กับตัวตนของ London 1987",
           "term": "ดาวพฤหัสบดี กุม ดาวอาทิตย์ 0.7°",
-          "text": "ดาวพฤหัสบดีของ Po อยู่ตรงกับดาวอาทิตย์ของ London 1987 (กุม คลาดจากมุมตรง 0.7°)",
+          "text": "ดาวพฤหัสบดีของ Test อยู่ตรงกับดาวอาทิตย์ของ London 1987 (กุม คลาดจากมุมตรง 0.7°)",
           "tone": "good",
           "weight": 2
         },
@@ -2018,9 +2018,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "family",
             "money"
           ],
-          "plain": "ตัวตนของ Po ผูกอยู่กับความใจกว้างของ London 1987",
+          "plain": "ตัวตนของ Test ผูกอยู่กับความใจกว้างของ London 1987",
           "term": "ดาวอาทิตย์ กุม ดาวพฤหัสบดี 2.4°",
-          "text": "ดาวอาทิตย์ของ Po อยู่ตรงกับดาวพฤหัสบดีของ London 1987 (กุม คลาดจากมุมตรง 2.4°)",
+          "text": "ดาวอาทิตย์ของ Test อยู่ตรงกับดาวพฤหัสบดีของ London 1987 (กุม คลาดจากมุมตรง 2.4°)",
           "tone": "good",
           "weight": 2
         },
@@ -2042,16 +2042,16 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 1
         },
         {
-          "plain": "Po สนใจเรื่องงานและชื่อเสียงของ London 1987 ระวังอย่าให้ใครกลายเป็นเจ้านายของอีกคน",
+          "plain": "Test สนใจเรื่องงานและชื่อเสียงของ London 1987 ระวังอย่าให้ใครกลายเป็นเจ้านายของอีกคน",
           "term": "ดาวอาทิตย์อยู่ในเรือนที่ 10 ของ London 1987",
-          "text": "ดาวอาทิตย์ของ Po อยู่ในเรือนที่ 10 ของ London 1987",
+          "text": "ดาวอาทิตย์ของ Test อยู่ในเรือนที่ 10 ของ London 1987",
           "tone": "note",
           "weight": 0
         },
         {
-          "plain": "London 1987 ทำให้ Po ขี้เล่นขึ้น ทั้งเรื่องสนุก ความรัก และงานสร้างสรรค์",
-          "term": "ดาวอาทิตย์อยู่ในเรือนที่ 5 ของ Po",
-          "text": "ดาวอาทิตย์ของ London 1987 อยู่ในเรือนที่ 5 ของ Po",
+          "plain": "London 1987 ทำให้ Test ขี้เล่นขึ้น ทั้งเรื่องสนุก ความรัก และงานสร้างสรรค์",
+          "term": "ดาวอาทิตย์อยู่ในเรือนที่ 5 ของ Test",
+          "text": "ดาวอาทิตย์ของ London 1987 อยู่ในเรือนที่ 5 ของ Test",
           "tone": "note",
           "weight": 0
         }
@@ -2076,21 +2076,21 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         {
           "plain": "เส้นทางชีวิต เข้ากันได้เอง",
           "term": "เลขเส้นทางชีวิต 15/6 กับ 21/3 ตระกูลเลข 3-6-9",
-          "text": "เลขเส้นทางชีวิต ของ Po คือ 15/6 ของ London 1987 คือ 21/3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
+          "text": "เลขเส้นทางชีวิต ของ Test คือ 15/6 ของ London 1987 คือ 21/3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
           "tone": "good",
           "weight": 14
         },
         {
           "plain": "วันเกิด เข้ากันได้เอง",
           "term": "เลขวันเกิด 15/6 กับ 3 ตระกูลเลข 3-6-9",
-          "text": "เลขวันเกิด ของ Po คือ 15/6 ของ London 1987 คือ 3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
+          "text": "เลขวันเกิด ของ Test คือ 15/6 ของ London 1987 คือ 3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
           "tone": "good",
           "weight": 5
         },
         {
-          "plain": "ชื่อ ต่างกัน ของ Po เป็นเรื่องการแสดงออก ความคิดสร้างสรรค์ และการเข้าสังคม ของ London 1987 เป็นเรื่องการเรียนรู้ การทบทวนตัวเอง และการเติบโตข้างใน ได้เรียนรู้จากกัน แต่ต้องปรับเข้าหากัน",
+          "plain": "ชื่อ ต่างกัน ของ Test เป็นเรื่องการแสดงออก ความคิดสร้างสรรค์ และการเข้าสังคม ของ London 1987 เป็นเรื่องการเรียนรู้ การทบทวนตัวเอง และการเติบโตข้างใน ได้เรียนรู้จากกัน แต่ต้องปรับเข้าหากัน",
           "term": "เลขชื่อ (จากชื่อเต็ม) 12/3 กับ 16/7",
-          "text": "เลขชื่อ (จากชื่อเต็ม) ของ Po คือ 12/3 ของ London 1987 คือ 16/7 อยู่คนละตระกูลเลข เลข 3 เป็นเรื่องการแสดงออก ความคิดสร้างสรรค์ และการเข้าสังคม ส่วนเลข 7 เป็นเรื่องการเรียนรู้ การทบทวนตัวเอง และการเติบโตข้างใน ได้เรียนรู้จากกัน แต่ต้องปรับเข้าหากัน",
+          "text": "เลขชื่อ (จากชื่อเต็ม) ของ Test คือ 12/3 ของ London 1987 คือ 16/7 อยู่คนละตระกูลเลข เลข 3 เป็นเรื่องการแสดงออก ความคิดสร้างสรรค์ และการเข้าสังคม ส่วนเลข 7 เป็นเรื่องการเรียนรู้ การทบทวนตัวเอง และการเติบโตข้างใน ได้เรียนรู้จากกัน แต่ต้องปรับเข้าหากัน",
           "tone": "hard",
           "topic": "pace",
           "weight": -2
@@ -2098,14 +2098,14 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         {
           "plain": "สิ่งที่ใจต้องการ เข้ากันได้เอง",
           "term": "เลขหัวใจ (สิ่งที่ใจต้องการ) 9 กับ 21/3 ตระกูลเลข 3-6-9",
-          "text": "เลขหัวใจ (สิ่งที่ใจต้องการ) ของ Po คือ 9 ของ London 1987 คือ 21/3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
+          "text": "เลขหัวใจ (สิ่งที่ใจต้องการ) ของ Test คือ 9 ของ London 1987 คือ 21/3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
           "tone": "good",
           "weight": 8
         },
         {
-          "plain": "ปีนี้ Po เด่นเรื่องความอดทน การมีคู่ และการร่วมมือ ส่วน London 1987 เด่นเรื่องบ้าน ครอบครัว ความรับผิดชอบ และความรัก",
+          "plain": "ปีนี้ Test เด่นเรื่องความอดทน การมีคู่ และการร่วมมือ ส่วน London 1987 เด่นเรื่องบ้าน ครอบครัว ความรับผิดชอบ และความรัก",
           "term": "เลขปีส่วนตัว 2 กับ 6 ปี 2569",
-          "text": "ปี 2569 Po มีเลขปีส่วนตัว 2 (ความอดทน การมีคู่ และการร่วมมือ) ส่วน London 1987 มีเลขปีส่วนตัว 6 (บ้าน ครอบครัว ความรับผิดชอบ และความรัก)",
+          "text": "ปี 2569 Test มีเลขปีส่วนตัว 2 (ความอดทน การมีคู่ และการร่วมมือ) ส่วน London 1987 มีเลขปีส่วนตัว 6 (บ้าน ครอบครัว ความรับผิดชอบ และความรัก)",
           "tone": "note",
           "weight": 0
         }
@@ -2117,9 +2117,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
   "cautions": [
     {
       "art": "เก้าดาว",
-      "plain": "เวลาอยู่กับคนอื่น Po อาจเผลอข่ม London 1987",
+      "plain": "เวลาอยู่กับคนอื่น Test อาจเผลอข่ม London 1987",
       "term": "本命星 (ดาวประจำปีเกิด) 六白金星 (หกขาว ธาตุทอง) กับ 四緑木星 (สี่เขียว ธาตุไม้) เป็น 相剋",
-      "text": "ดาวประจำปีเกิด (本命星 เวลาอยู่กับคนอื่น) 六白金星 (หกขาว ธาตุทอง) กับ 四緑木星 (สี่เขียว ธาตุไม้) เป็น 相剋 ธาตุของ Po ข่มธาตุของ London 1987 Po จึงอาจเผลอเป็นฝ่ายคุม",
+      "text": "ดาวประจำปีเกิด (本命星 เวลาอยู่กับคนอื่น) 六白金星 (หกขาว ธาตุทอง) กับ 四緑木星 (สี่เขียว ธาตุไม้) เป็น 相剋 ธาตุของ Test ข่มธาตุของ London 1987 Test จึงอาจเผลอเป็นฝ่ายคุม",
       "tone": "hard",
       "topic": "pressure",
       "weight": -12
@@ -2129,9 +2129,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         "passion"
       ],
       "art": "จื่อเวย",
-      "plain": "Po อาจทำให้ London 1987 กังวลเรื่องความสบายใจ",
+      "plain": "Test อาจทำให้ London 1987 กังวลเรื่องความสบายใจ",
       "term": "ก้าน 甲 ทำให้ 太陽 เป็น 化忌 ในตำหนัก福德ของ London 1987",
-      "text": "ก้านปีเกิด 甲 ของ Po ทำให้ดาว 太陽 เป็น 化忌 (อุปสรรคและความกังวล) ในตำหนัก福德 (ความสุข) ของ London 1987",
+      "text": "ก้านปีเกิด 甲 ของ Test ทำให้ดาว 太陽 เป็น 化忌 (อุปสรรคและความกังวล) ในตำหนัก福德 (ความสุข) ของ London 1987",
       "tone": "hard",
       "topic": "worry",
       "weight": -8
@@ -2150,9 +2150,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         "family"
       ],
       "art": "ดวงจีน",
-      "plain": "London 1987 มีสิ่งที่ Po มีเกินอยู่แล้ว Po จึงอาจรู้สึกอึดอัดหรือหมดแรง",
-      "term": "ธาตุเด่นของ London 1987 คือธาตุดิน (土) ธาตุที่ดวงของ Po มีเกิน (忌神)",
-      "text": "ดวงของ London 1987 มีธาตุดิน (土) มาก ซึ่งดวงของ Po มีเกินอยู่แล้ว Po อาจรู้สึกอึดอัดหรือหมดแรง",
+      "plain": "London 1987 มีสิ่งที่ Test มีเกินอยู่แล้ว Test จึงอาจรู้สึกอึดอัดหรือหมดแรง",
+      "term": "ธาตุเด่นของ London 1987 คือธาตุดิน (土) ธาตุที่ดวงของ Test มีเกิน (忌神)",
+      "text": "ดวงของ London 1987 มีธาตุดิน (土) มาก ซึ่งดวงของ Test มีเกินอยู่แล้ว Test อาจรู้สึกอึดอัดหรือหมดแรง",
       "tone": "hard",
       "topic": "space",
       "weight": -6
@@ -2172,7 +2172,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       "art": "ฮวงจุ้ย",
       "plain": "ทิศประจำตัวของทั้งคู่เข้ากันดี ช่วยเรื่องความรัก ความกลมเกลียวในบ้าน และการอยู่ด้วยกันยืนยาว",
       "term": "กัว 6 กับ 2 เป็น 延年 (อายุยืน) 八宅",
-      "text": "Po เป็นกัว 6 และ London 1987 เป็นกัว 2 เจอกันเป็น 延年 (อายุยืน) บอกเรื่องความรัก ความกลมเกลียวในบ้าน และอายุยืน",
+      "text": "Test เป็นกัว 6 และ London 1987 เป็นกัว 2 เจอกันเป็น 延年 (อายุยืน) บอกเรื่องความรัก ความกลมเกลียวในบ้าน และอายุยืน",
       "tone": "good",
       "weight": 18
     },
@@ -2203,7 +2203,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       "art": "เลขศาสตร์",
       "plain": "เส้นทางชีวิต เข้ากันได้เอง",
       "term": "เลขเส้นทางชีวิต 15/6 กับ 21/3 ตระกูลเลข 3-6-9",
-      "text": "เลขเส้นทางชีวิต ของ Po คือ 15/6 ของ London 1987 คือ 21/3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
+      "text": "เลขเส้นทางชีวิต ของ Test คือ 15/6 ของ London 1987 คือ 21/3 อยู่ตระกูลเลขเดียวกัน (3-6-9) เข้ากันได้เอง",
       "tone": "good",
       "weight": 14
     }

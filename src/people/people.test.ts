@@ -11,10 +11,10 @@ beforeEach(() => {
 
 describe('people store', () => {
   it('starts with one person and carries over the old form', () => {
-    localStorage.setItem('bazi.chartForm.v1', JSON.stringify({ name: 'Po', date: '1994-04-15', time: '09:31' }))
+    localStorage.setItem('bazi.chartForm.v1', JSON.stringify({ name: 'Test', date: '1994-04-15', time: '09:31' }))
     const s = getPeople()
     expect(s.people).toHaveLength(1)
-    expect(s.people[0].form.name).toBe('Po')
+    expect(s.people[0].form.name).toBe('Test')
   })
   it('adds, edits, removes, exports and imports', () => {
     const first = getPeople().people[0].id
@@ -121,19 +121,19 @@ describe('how each art counts a birth', () => {
 
 describe('locked people', () => {
   it('cannot be edited, removed or overwritten by a file until unlocked', () => {
-    const id = addPerson({ ...DEFAULT_FORM, name: 'Po', date: '1994-04-15' })
+    const id = addPerson({ ...DEFAULT_FORM, name: 'Test', date: '1994-04-15' })
     setLocked(id, true)
     updatePerson(id, { ...DEFAULT_FORM, name: 'Changed', date: '2000-01-01' })
-    expect(getPeople().people.find((p) => p.id === id)!.form.name).toBe('Po')
+    expect(getPeople().people.find((p) => p.id === id)!.form.name).toBe('Test')
     removePerson(id)
     expect(getPeople().people.some((p) => p.id === id)).toBe(true)
     const file = JSON.parse(exportPeople())
     expect(file.people.find((p: { id: string }) => p.id === id).locked).toBe(true)
     file.people.find((p: { id: string }) => p.id === id).form.name = 'From file'
     importPeople(JSON.stringify(file))
-    expect(getPeople().people.find((p) => p.id === id)!.form.name).toBe('Po')
+    expect(getPeople().people.find((p) => p.id === id)!.form.name).toBe('Test')
     setLocked(id, false)
-    updatePerson(id, { ...DEFAULT_FORM, name: 'Po Changed', date: '1994-04-15' })
-    expect(getPeople().people.find((p) => p.id === id)!.form.name).toBe('Po Changed')
+    updatePerson(id, { ...DEFAULT_FORM, name: 'Test Changed', date: '1994-04-15' })
+    expect(getPeople().people.find((p) => p.id === id)!.form.name).toBe('Test Changed')
   })
 })

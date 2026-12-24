@@ -21,10 +21,10 @@ beforeAll(() => {
   saveHomes(activePerson(getPeople()).id, [{ id: 'h', name: 'Home', facing: 182, period: 9, year: 2024 }])
 })
 
-const po = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+const testPerson = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
 const render = (lang: Lang) => {
   state.lang = lang
-  return [<NineStarView key="n" chart={po} />, <FlyingStarsView key="f" chart={po} />, <NumerologyView key="u" chart={po} name="Somchai David Jaidee" personId="p" />].map((v) => renderToString(v))
+  return [<NineStarView key="n" chart={testPerson} />, <FlyingStarsView key="f" chart={testPerson} />, <NumerologyView key="u" chart={testPerson} name="Somchai David Jaidee" personId="p" />].map((v) => renderToString(v))
 }
 
 describe('Nine Star Ki, Flying Stars and numerology cards in plain words', () => {

@@ -18,11 +18,11 @@ import { quickestOf3 } from './testTiming.ts'
 
 const chart = (time: { hour: number; minute: number } | null) =>
   computeChart({ date: { year: 1994, month: 4, day: 15 }, time, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
-// Po: 15 April 1994, 09:31 Bangkok, male.
-const po = gdPerson(chart({ hour: 9, minute: 31 }), 'Po')
+// Test: 15 April 1994, 09:31 Bangkok, male.
+const testPerson = gdPerson(chart({ hour: 9, minute: 31 }), 'Test')
 const SEOUL: Place = { name: 'Seoul', latitude: 37.57, longitude: 126.98, timeZone: 'Asia/Seoul' }
 
-function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK, daytimeOnly = true): ArtDay | null {
+function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = testPerson, place: Place = BANGKOK, daytimeOnly = true): ArtDay | null {
   const [y, m, d] = iso.split('-').map(Number)
   return run(art, {
     date: { year: y, month: m, day: d },
@@ -80,7 +80,7 @@ describe('slots for every date, purpose and person', () => {
       let named = 0
       for (const iso of DATES)
         for (const pid of PURPOSE_IDS)
-          for (const person of art === 'ziwei' ? [po] : [po, null])
+          for (const person of art === 'ziwei' ? [testPerson] : [testPerson, null])
             for (const daytime of [true, false]) {
               const r = day(art, iso, pid, person, BANGKOK, daytime)!
               checkSlots(r)
@@ -101,7 +101,7 @@ describe('Chinese double hours', () => {
     ['16:00', '金匮', true], ['18:00', '天德', true], ['20:00', '白虎', false], ['22:00', '玉堂', true], ['23:30', '白虎', false],
   ]
   it('names the hour gods of 20 Dec 2026 as the almanac does, and never rates a Black Path hour good', () => {
-    for (const person of [po, null]) {
+    for (const person of [testPerson, null]) {
       const r = day('bazi', '2026-12-20', 'contract', person)!
       expect(r.slots).toHaveLength(13)
       for (const [t, god, yellow] of gods) {
@@ -116,7 +116,7 @@ describe('Chinese double hours', () => {
       expect(at(r, '00:30').label).toMatch(/^壬子 Rat hour \(early 子/)
     }
   })
-  it('rates an hour that clashes Po’s day branch 未 poor', () => {
+  it('rates an hour that clashes Test’s day branch 未 poor', () => {
     const r = day('bazi', '2026-12-20', 'contract')!
     expect(at(r, '02:00').rating).toBe('poor')
     expect(at(r, '02:00').note).toContain('clashes your day branch 未')
@@ -200,8 +200,8 @@ describe('Feng shui hour stars', () => {
 })
 
 describe('Zi Wei 流時', () => {
-  it('rates hours whose stem puts 化忌 on Po’s 夫妻 palace poor for a wedding', () => {
-    // 壬 → 武曲 化忌, 己 → 文曲 化忌; Po's 夫妻 palace holds both.
+  it('rates hours whose stem puts 化忌 on Test’s 夫妻 palace poor for a wedding', () => {
+    // 壬 → 武曲 化忌, 己 → 文曲 化忌; Test's 夫妻 palace holds both.
     for (const iso of ['2026-12-21', '2026-12-23', '2026-12-25']) {
       const r = day('ziwei', iso, 'wedding')!
       const hits = r.slots!.filter((s) => /^[壬己]/.test(s.label))
@@ -219,9 +219,9 @@ describe('speed', () => {
   for (const art of ['bazi', 'saju', 'flyingstars', 'ziwei'] as ArtId[])
     it(`${art}: 120 days well under a second`, () => {
       const purpose = PURPOSES.find((p) => p.id === 'contract')!
-      findDays([art], { purpose, from: { year: 2027, month: 2, day: 1 }, days: 5, person: po, place: BANGKOK }) // warm up
+      findDays([art], { purpose, from: { year: 2027, month: 2, day: 1 }, days: 5, person: testPerson, place: BANGKOK }) // warm up
       const ms = quickestOf3((year) => {
-        const days = findDays([art], { purpose, from: { year, month: 3, day: 1 }, days: 120, person: po, place: BANGKOK })
+        const days = findDays([art], { purpose, from: { year, month: 3, day: 1 }, days: 120, person: testPerson, place: BANGKOK })
         expect(days).toHaveLength(120)
         expect(days.every((d) => d.arts[0].slots?.length)).toBe(true)
       })

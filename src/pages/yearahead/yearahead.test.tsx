@@ -6,14 +6,14 @@ import YearAheadPage from './YearAheadPage.tsx'
 import { filterYear, monthTone, yearAhead, yearArts, type ArtMonth } from '../../yearahead/yearAhead.ts'
 
 const base = { date: { year: 1994, month: 4, day: 15 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male' as const, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
-const po = gdPerson(computeChart({ ...base, time: { hour: 9, minute: 31 } }), 'Po')
-const ya = yearAhead(po, { year: 2027, month: 1 })
+const testPerson = gdPerson(computeChart({ ...base, time: { hour: 9, minute: 31 } }), 'Test')
+const ya = yearAhead(testPerson, { year: 2027, month: 1 })
 const at = (art: string) => ya.months.map((m) => m.arts.find((a) => a.art === art))
 
 describe('Year ahead', () => {
   it('gives twelve months in order, from the start month', () => {
     expect(ya.months.map((m) => m.label)).toEqual(['January 2027', 'February 2027', 'March 2027', 'April 2027', 'May 2027', 'June 2027', 'July 2027', 'August 2027', 'September 2027', 'October 2027', 'November 2027', 'December 2027'])
-    const late = yearAhead(po, { year: 2027, month: 11 }, 3)
+    const late = yearAhead(testPerson, { year: 2027, month: 11 }, 3)
     expect(late.months.map((m) => m.label)).toEqual(['November 2027', 'December 2027', 'January 2028'])
   })
 
@@ -67,7 +67,7 @@ describe('Year ahead', () => {
     localStorage.setItem(
       'bazi.people.v1',
       JSON.stringify({
-        people: [{ id: 'p1', form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 }],
+        people: [{ id: 'p1', form: { name: 'Test', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 }],
         activeId: 'p1',
         meId: 'p1',
       }),

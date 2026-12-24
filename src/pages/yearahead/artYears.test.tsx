@@ -23,7 +23,7 @@ let withTime = ''
 beforeAll(() => {
   const place = { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
   noTime = addPerson({ ...DEFAULT_FORM, name: 'No time', date: '1994-04-15', time: '12:00', timeUnknown: true, place })
-  withTime = addPerson({ ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place })
+  withTime = addPerson({ ...DEFAULT_FORM, name: 'Test', date: '1994-04-15', time: '09:31', timeUnknown: false, place })
 })
 afterEach(() => {
   setLang('en')

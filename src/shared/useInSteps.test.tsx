@@ -20,7 +20,7 @@ it('Festivals draws first, with the list a moment later', async () => {
 })
 
 it('Year ahead stops often, and gives the same year as all at once', () => {
-  const me = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Po')
+  const me = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }), 'Test')
   let stops = 0
   const steps = yearAheadInSteps(me, { year: 2027, month: 1 })
   const counted = (function* () {

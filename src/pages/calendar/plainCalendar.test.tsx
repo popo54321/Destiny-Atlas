@@ -99,13 +99,13 @@ describe('calendar day cells in plain words', () => {
 
 describe('calendar day details in plain words', () => {
   savePeople()
-  const po = PEOPLE[0]
-  const chart = chartOf(po)
+  const testPerson = PEOPLE[0]
+  const chart = chartOf(testPerson)
   const by = Object.fromEntries(chart.pillars.map((p) => [p.key, `${p.stem}${p.branch}`]))
   const natal = parseChart({ year: by.year, month: by.month, day: by.day, hour: by.hour })
   const mine = analyseMyChart({ gender: 'male', birthYear: 1994, birth: '', pillars: { year: by.year, month: by.month, day: by.day, hour: by.hour } })
   const personal = { pillars: mine.pillars, strength: mine.analysis.strength }
-  const g = gdOf(po)
+  const g = gdOf(testPerson)
   const day = chart.pillars.find((p) => p.key === 'day')!
   const year = chart.pillars.find((p) => p.key === 'year')!
   const zw = ziweiChart(chart)!
@@ -117,13 +117,13 @@ describe('calendar day details in plain words', () => {
     ...westernMonth(2026, 12).filter((d) => DAYS.includes(d.date.getDate())).map((d) => <WesternDayDetail key={`w${d.iso}`} d={d} me={null} lang={lang} />),
     ...nineStarMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <NineStarDetail key={`n${d.date.day}`} d={d} me={nineStarChart(chart)} w={pick(NINESTAR_WORDS, lang)} lang={lang} />),
     ...koreanMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <SajuDetail key={`s${d.date.day}`} d={d} me={{ name: 'you', dayStem: day.stem, dayBranch: day.branch, yearBranch: year.branch }} lang={lang} />),
-    ...numerologyMonth(2026, 12, { birth: g.birth, date: g.numerology! }).filter((d) => DAYS.includes(d.date.day)).map((d) => <NumerologyDetail key={`u${d.date.day}`} d={d} me={{ name: 'Po', birth: g.birth, date: g.numerology! }} w={pick(NUMEROLOGY_WORDS, lang)} />),
+    ...numerologyMonth(2026, 12, { birth: g.birth, date: g.numerology! }).filter((d) => DAYS.includes(d.date.day)).map((d) => <NumerologyDetail key={`u${d.date.day}`} d={d} me={{ name: 'Test', birth: g.birth, date: g.numerology! }} w={pick(NUMEROLOGY_WORDS, lang)} />),
     ...fsMonth(2026, 12, lang).filter((d) => DAYS.includes(d.date.day)).map((d) => <FlyingStarsDetail key={`f${d.date.day}`} d={d} clash={d.date.day === 7} w={pick(FLYINGSTARS_WORDS, lang)} lang={lang} />),
     ...flowMonth(zw, 2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <ZiweiDetail key={`z${d.date.day}`} d={d} c={zw} lang={lang} />),
     ...panchangMonth(2026, 12, BANGKOK)
       .filter((d) => DAYS.includes(d.date.day))
       .map((d) => {
-        const me = { name: 'Po', nak: 10, moonSign: 4, place: null }
+        const me = { name: 'Test', nak: 10, moonSign: 4, place: null }
         return <VedicDetail key={`v${d.iso}`} d={d} place={BANGKOK} me={me} lang={lang} />
       }),
   ]

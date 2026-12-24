@@ -33,18 +33,18 @@ function styleProblems(r: Reading): string[] {
 const base = { useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 const chart = (i: Omit<ChartInput, 'useTrueSolarTime' | 'ziHourRule'>) => computeChart({ ...base, ...i })
 
-const po = chart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, gender: 'male' })
+const testPerson = chart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, gender: 'male' })
 const london = chart({ date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.13, gender: 'female' })
 const tokyo = chart({ date: { year: 2000, month: 2, day: 29 }, time: { hour: 5, minute: 45 }, timeZone: 'Asia/Tokyo', longitude: 139.7, gender: 'female' })
 const noTime = chart({ date: { year: 2000, month: 2, day: 29 }, time: null, timeZone: 'Asia/Tokyo', longitude: 139.7, gender: 'male' })
 const today = new Date(2026, 11, 15)
 
 describe('Bazi reading in plain English', () => {
-  it("builds Po's chart from 甲戌 戊辰 辛未 癸巳", () => {
-    expect(po.pillars.map((p) => p.stem + p.branch)).toEqual(['甲戌', '戊辰', '辛未', '癸巳'])
+  it("builds Test's chart from 甲戌 戊辰 辛未 癸巳", () => {
+    expect(testPerson.pillars.map((p) => p.stem + p.branch)).toEqual(['甲戌', '戊辰', '辛未', '癸巳'])
   })
 
-  for (const [name, c] of [['Po', po], ['London 1987', london], ['Tokyo 2000', tokyo], ['Tokyo, time unknown', noTime]] as const) {
+  for (const [name, c] of [['Test', testPerson], ['London 1987', london], ['Tokyo 2000', tokyo], ['Tokyo, time unknown', noTime]] as const) {
     it(`is plain and complete for ${name}`, () => {
       const r = baziReading(c, today)
       expect(plainProblems(r, BANNED)).toEqual([])
@@ -57,7 +57,7 @@ describe('Bazi reading in plain English', () => {
   }
 
   it('gives different charts different plain text', () => {
-    const a = baziReading(po, today)
+    const a = baziReading(testPerson, today)
     const b = baziReading(london, today)
     expect(a.plainHeadline).not.toEqual(b.plainHeadline)
     const self = (r: Reading) => r.sections.find((s) => s.id === 'self')!.plain!.join(' ')
@@ -66,7 +66,7 @@ describe('Bazi reading in plain English', () => {
   })
 
   it('agrees with the detail on the verdicts for the decade and the years', () => {
-    const r = baziReading(po, today)
+    const r = baziReading(testPerson, today)
     const luck = r.sections.find((s) => s.id === 'luck')!
     const word = { favourable: 'a good ten-year stretch', mixed: 'a mixed ten-year stretch', challenging: 'a ten-year stretch that needs care' } as const
     if (luck.tone) expect(luck.plain![0]).toContain(word[luck.tone])

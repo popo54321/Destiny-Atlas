@@ -346,7 +346,7 @@ describe('everything a person has saved is in the file', () => {
   })
   it('a friend’s file brings their people and never touches anyone’s settings', async () => {
     const file = (await phone()).exportPeople()
-    saved = { [PEOPLE]: JSON.stringify({ people: [person('me', 'Po')], activeId: 'me', meId: 'me' }), 'bazi.lang.v1': 'en' }
+    saved = { [PEOPLE]: JSON.stringify({ people: [person('me', 'Test')], activeId: 'me', meId: 'me' }), 'bazi.lang.v1': 'en' }
     const app = await open()
     expect(app.importPeople(file)).toMatchObject({ loaded: 2, choices: false })
     expect(app.lang.getLang()).toBe('en')

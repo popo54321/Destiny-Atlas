@@ -18,7 +18,7 @@ vi.mock('../i18n/lang.ts', async (orig) => {
 
 localStorage.setItem('bazi.lang.v1', 'th')
 
-const po = computeChart({ gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 })
+const testPerson = computeChart({ gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 })
 
 /** Every string in a word set, functions called with sample values. */
 function strings(x: unknown): string[] {
@@ -36,19 +36,19 @@ function strings(x: unknown): string[] {
 
 describe('chart cards in plain words (Thai)', () => {
   it('Thai art', () => {
-    const html = renderToString(<ThaiView chart={po} />)
+    const html = renderToString(<ThaiView chart={testPerson} />)
     expect(jargonCells(html, TERMS_TH)).toEqual([])
     expect(html).toContain('สีมงคลของคุณในแต่ละเรื่อง')
     expect(html).toContain('คุณทุ่มเทให้เรื่องไหน')
     expect(html).toContain('ดูรายละเอียด<!-- --> · เจ้าเรือนลัคนา')
   })
   it('Vedic', () => {
-    const html = renderToString(<VedicView chart={po} />)
+    const html = renderToString(<VedicView chart={testPerson} />)
     expect(jargonCells(html, TERMS_TH)).toEqual([])
     expect(html).toContain('ช่วงต่างๆ ของชีวิต')
   })
   it('Western', () => {
-    const html = renderToString(<WesternView chart={po} />)
+    const html = renderToString(<WesternView chart={testPerson} />)
     expect(jargonCells(html, TERMS_TH)).toEqual([])
     expect(html).toContain('ดวงกำเนิดของคุณ')
   })

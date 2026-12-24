@@ -6,7 +6,7 @@ vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
-import { PO, box, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, draw, reset, savePeople } from '../../testing/page.tsx'
 import TodayPage from './TodayPage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
@@ -23,7 +23,7 @@ function show(width: number, lens: object) {
   resize(width)
   localStorage.setItem('bazi.lang.v1', 'en')
   localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   draw(<TodayPage />)
 }
 

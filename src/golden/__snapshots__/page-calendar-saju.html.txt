@@ -52,7 +52,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Lunar dates (음력) and solar terms (절기) follow Korean Standard Time, as the Korea Astronomy and Space Science Institute publishes them, so a few dates differ by a day from Chinese calendars. Each day shows its 일진 (日辰, day pillar) and its 12직 (十二直), the twelve day officers used to pick days.<!-- --> <!-- -->Days whose branch clashes (충) with Po&#x27;s day branch 미 (未) are marked 충; open a day to see how it meets that chart.</p>⟦-a_pgrv⟧
+<p class="small muted">Lunar dates (음력) and solar terms (절기) follow Korean Standard Time, as the Korea Astronomy and Space Science Institute publishes them, so a few dates differ by a day from Chinese calendars. Each day shows its 일진 (日辰, day pillar) and its 12직 (十二直), the twelve day officers used to pick days.<!-- --> <!-- -->Days whose branch clashes (충) with Test&#x27;s day branch 미 (未) are marked 충; open a day to see how it meets that chart.</p>⟦InuGdsT⟧
 <div class="legend">
 <span>
 <span class="sw" style="box-shadow:inset 0 -4px 0 var(--wood)">⟦c_4OgSn⟧
@@ -345,7 +345,7 @@
 </select>
 </label>
 </div>
-⟦-a_pgrv⟧
+⟦InuGdsT⟧
 <div class="legend">
 <span>
 ⟦c_4OgSn⟧

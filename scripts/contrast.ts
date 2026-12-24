@@ -20,14 +20,14 @@ import { createServer } from 'vite'
 
 const quick = process.argv.includes('--quick')
 
-/** Po and a second person (the golden fixtures' Po and London), so Compatibility has two. */
+/** Test and a second person (the golden fixtures' Test and London), so Compatibility has two. */
 const PEOPLE = {
   people: [
-    { id: 'po', updated: '2026-12-01T00:00:00.000Z', form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } },
+    { id: 'test', updated: '2026-12-01T00:00:00.000Z', form: { name: 'Test', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } },
     { id: 'london', updated: '2026-12-01T00:00:00.000Z', form: { name: 'London 1987', date: '1987-11-03', time: '22:10', timeUnknown: false, place: { name: 'London', country: 'United Kingdom', latitude: 51.5, longitude: -0.13, timeZone: 'Europe/London' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' } },
   ],
-  activeId: 'po',
-  meId: 'po',
+  activeId: 'test',
+  meId: 'test',
 }
 
 interface Offender {

@@ -222,16 +222,16 @@ describe('the old address of the test version', () => {
   })
 
   it('adds the people saved only in the test version, and changes no one else', async () => {
-    const mine = { people: [person('po', '2026-12-20T00:00:00.000Z')], activeId: 'po', meId: 'po' }
+    const mine = { people: [person('test', '2026-12-20T00:00:00.000Z')], activeId: 'test', meId: 'test' }
     const old = {
       people: [
-        person('po', '2026-12-16T12:00:00.000Z', 'older Po'),
+        person('test', '2026-12-16T12:00:00.000Z', 'older Test'),
         person('deleted since in the app', '2026-12-01T00:00:00.000Z'),
         person('empty example', '2026-12-16T12:00:00.000Z', ''),
         person('qi', '2026-12-16T12:00:00.000Z'),
       ],
       activeId: 'qi',
-      meId: 'po',
+      meId: 'test',
     }
     const { held, people } = await open({ [KEYS.people]: mine, 'next:bazi.people.v1': old, 'next:copied.v1': COPIED })
     expect(people()).toEqual({ ...mine, people: [mine.people[0], old.people[3]] })
@@ -241,7 +241,7 @@ describe('the old address of the test version', () => {
   })
 
   it('gives an installed test app, whose storage is its own on an iPhone, all its people', async () => {
-    const old = { people: [person('po', '2026-12-16T12:00:00.000Z')], activeId: 'po', meId: 'po' }
+    const old = { people: [person('test', '2026-12-16T12:00:00.000Z')], activeId: 'test', meId: 'test' }
     expect((await open({ 'next:bazi.people.v1': old, 'next:copied.v1': COPIED })).people()).toEqual(old)
   })
 })

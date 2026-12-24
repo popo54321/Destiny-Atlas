@@ -1,7 +1,7 @@
 // The month grid's traditional dates, festivals and choices (ROADMAP J19), checked on known days.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
-  // The Moon's phase is worked out for the device's day; Bangkok's, as for Po.
+  // The Moon's phase is worked out for the device's day; Bangkok's, as for Test.
   ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'Asia/Bangkok'
 })
 import { chineseDay } from '../../core/lunisolar/chineseDate.ts'

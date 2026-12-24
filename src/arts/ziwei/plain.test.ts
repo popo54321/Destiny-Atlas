@@ -11,7 +11,7 @@ const BANNED = [
   'patterns', 'decade', 'Prosperity', 'Obstacle', 'trigram',
 ]
 
-const po: ChartInput = {
+const testPerson: ChartInput = {
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -21,10 +21,10 @@ const po: ChartInput = {
   useTrueSolarTime: false,
   ziHourRule: 'next-day',
 }
-const london: ChartInput = { ...po, date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.5, gender: 'female' }
-const tokyo: ChartInput = { ...po, date: { year: 2000, month: 2, day: 29 }, time: { hour: 5, minute: 45 }, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'male' }
-const lateNight: ChartInput = { ...po, date: { year: 2000, month: 8, day: 16 }, time: { hour: 23, minute: 30 } }
-const toddler: ChartInput = { ...po, date: { year: 2024, month: 6, day: 1 }, time: { hour: 14, minute: 0 }, gender: 'female' }
+const london: ChartInput = { ...testPerson, date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.5, gender: 'female' }
+const tokyo: ChartInput = { ...testPerson, date: { year: 2000, month: 2, day: 29 }, time: { hour: 5, minute: 45 }, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'male' }
+const lateNight: ChartInput = { ...testPerson, date: { year: 2000, month: 8, day: 16 }, time: { hour: 23, minute: 30 } }
+const toddler: ChartInput = { ...testPerson, date: { year: 2024, month: 6, day: 1 }, time: { hour: 14, minute: 0 }, gender: 'female' }
 const today = new Date('2026-12-15T05:00:00Z')
 
 const chartOf = (i: ChartInput) => ziweiChart(computeChart(i))!
@@ -45,14 +45,14 @@ function check(c: ZiweiChart) {
 }
 
 describe('plain-English Zi Wei reading', () => {
-  it('reads Po’s chart plainly', () => {
-    const r = check(chartOf(po))
+  it('reads Test’s chart plainly', () => {
+    const r = check(chartOf(testPerson))
     expect(r.plainHeadline).toMatch(/^You are adaptable, and at heart a mix of /)
   })
   it('reads other charts plainly, with different text', () => {
     const a = check(chartOf(london))
     const b = check(chartOf(tokyo))
-    const p = check(chartOf(po))
+    const p = check(chartOf(testPerson))
     expect(new Set([a.plainHeadline, b.plainHeadline, p.plainHeadline]).size).toBe(3)
     expect(a.sections.find((s) => s.id === 'life')!.plain).not.toEqual(p.sections.find((s) => s.id === 'life')!.plain)
   })

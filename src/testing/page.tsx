@@ -72,7 +72,7 @@ export function savePeople(...forms: Partial<FormState>[]): void {
 }
 
 /** A man born in Bangkok on 15 April 1994 at 09:31, the first of the golden files' people. */
-export const PO = { ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }
+export const TEST_PERSON = { ...DEFAULT_FORM, name: 'Test', date: '1994-04-15', time: '09:31' }
 
 /** Takes the page away and empties the storage, as on a new phone. */
 export function reset(): void {

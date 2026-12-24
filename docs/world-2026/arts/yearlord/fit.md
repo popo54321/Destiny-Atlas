@@ -70,7 +70,7 @@ Under "Show the detail", or with "Full detail" chosen:
 
 - **`year`**: "9th house from the rising sign, Aquarius. Lord of the year: Saturn, in the 10th house (Pisces)", the planets born in the year's sign, and "strong here" or "needs more effort here".
 - **`helpers`**: the two teams in one sentence, both lots with sign and degree, and the note that one old book has a line saying the opposite.
-- **One note on the wheel**, needed for about nine charts in ten: "This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel." Po's own test chart shows it. The career part puts Saturn in the 9th house; the year part puts it in the 10th.
+- **One note on the wheel**, needed for about nine charts in ten: "This part uses an older way of dividing the chart, so a planet may sit in a different area here than on the wheel." The app's test chart shows it. The career part puts Saturn in the 9th house; the year part puts it in the 10th.
 - Notes shown only when they apply: born close to sunrise or sunset; rising sign near its edge. For Thai readers also: some Thai astrologers count in nearly the same way, and day and night here may not match พุธกลางวัน and พุธกลางคืน.
 
 The wheel, the planet table and the house choice stay as they are.
@@ -231,9 +231,9 @@ I put placeholder text in all these places, on a copy of `main` at `1cdc465`, an
 | `src/reading/__snapshots__/readings.txt` | Po and London: two new parts, Fortune moved. All three people: the new title of `now` |
 | `src/golden/__snapshots__/readings-th.txt` | The same in Thai |
 | `together-western.txt` | One fact each for Po and London |
-| `yearahead-po.txt`, `yearahead-london.txt` | `years`, the birthday text, the sentence in some months |
+| `yearahead-test.txt`, `yearahead-london.txt` | `years`, the birthday text, the sentence in some months |
 | `page-yearahead.html.txt` | The card, the "how" line |
-| `export-po.txt`, `export-london.txt`, `export-po-with-london.txt` | Profile, periods, reading, school |
+| `export-test.txt`, `export-london.txt`, `export-test-with-london.txt` | Profile, periods, reading, school |
 
 **These must not change:**
 

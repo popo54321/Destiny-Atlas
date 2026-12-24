@@ -1,4 +1,4 @@
-// Golden output of the Good days finder for Po in Bangkok, each art alone: 31 days
+// Golden output of the Good days finder for Test in Bangkok, each art alone: 31 days
 // from 1 January 2027, three purposes, English and Thai, with each art's time slots.
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'

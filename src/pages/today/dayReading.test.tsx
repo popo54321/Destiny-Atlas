@@ -57,8 +57,8 @@ describe('a day read ahead', () => {
     }
     expect(today).toContain('Sunday 20 December 2026')
     expect(ahead).toContain('Sunday 20 December 2026')
-    expect(today).toContain('for Po')
-    expect(ahead).toContain('for Po')
+    expect(today).toContain('for Test')
+    expect(ahead).toContain('for Test')
   })
 
   it('says what the Today tab says on that day, in Thai', () => {

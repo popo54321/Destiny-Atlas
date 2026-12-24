@@ -1,5 +1,5 @@
 
-==================== Po (en) ====================
+==================== Test (en) ====================
 
 <div class="calendar good-days today-page" data-ask="" data-ask-in="Tuesday 15 December 2026 · What for: Any important matter · times are for Bangkok">⟦nZzve5W⟧
 <h2>Today<!-- --> <span class="today-term">今日</span>⟦odhXMLt⟧
@@ -10,7 +10,7 @@
 <button class="person-chip" aria-pressed="false">7 days</button>⟦zjm_Dbm⟧
 </div>
 <p class="today-when">
-<b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for Po</span>
+<b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for Test</span>
 </p>
 <div class="adjust-row">⟦DUE3i2d⟧
 <span class="small adjust-summary">What for: Any important matter</span>⟦pt5_FUu⟧
@@ -2118,7 +2118,7 @@
 <summary>
 <h3>Lucky colours and numbers today</h3>⟦uembig-⟧
 </summary>
-<p class="small">Worked out for Po, from the birth details saved and today’s date.</p>
+<p class="small">Worked out for Test, from the birth details saved and today’s date.</p>
 <section class="card luck-card">⟦FERUygi⟧
 <h3>Thai colours for you today<span class="luck-term"> <!-- -->ทักษา</span>⟦VI8yc7v⟧
 </h3>
@@ -2538,7 +2538,7 @@
 </div>
 </div>
 
-==================== Po (th) ====================
+==================== Test (th) ====================
 
 <div class="calendar good-days today-page" data-ask="" data-ask-in="วันอังคารที่ 15 ธันวาคม 2569 · ดูวันสำหรับ: เรื่องสำคัญ · เวลาของกรุงเทพฯ">⟦9vO65DB⟧
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>⟦W7nQ3-l⟧
@@ -2549,7 +2549,7 @@
 ⟦zjm_Dbm⟧
 </div>
 <p class="today-when">
-<b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ Po</span>
+<b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ Test</span>
 </p>
 ⟦DUE3i2d⟧
 <span class="small adjust-summary">ดูวันสำหรับ: เรื่องสำคัญ</span>⟦gCmK3tj⟧
@@ -4657,7 +4657,7 @@
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>⟦oxtj0L2⟧
 </summary>
-<p class="small">คิดจากวันเกิดของ Po และวันที่วันนี้</p>
+<p class="small">คิดจากวันเกิดของ Test และวันที่วันนี้</p>
 ⟦FERUygi⟧
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>⟦YSaBWX7⟧
 </h3>

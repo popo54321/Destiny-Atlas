@@ -20,10 +20,10 @@ import { WESTERN_WORDS } from './words.ts'
 const LANGS: Lang[] = ['en', 'th']
 const TODAY = new Date('2026-12-15T05:00:00Z')
 const base = { gender: 'male', timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, useTrueSolarTime: false, ziHourRule: 'next-day' } as const
-const PO = { ...base, date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 } } as ChartInput
+const TEST_PERSON = { ...base, date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 } } as ChartInput
 const LONDON = { ...base, date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.5 } as ChartInput
 const chart = (i: ChartInput) => westernFromChart(computeChart(i))
-const po = chart(PO)
+const testPerson = chart(TEST_PERSON)
 const london = chart(LONDON)
 
 /** Births over the years, from babies to old age, at every hour. */
@@ -44,10 +44,10 @@ const everything = (c: WesternChart, lang: Lang): string[] => {
 }
 
 describe('the two people worked out in fit.md', () => {
-  it('Po', () => {
-    expect(helpers(po)).toMatchObject({ day: true, helper: 'Jupiter', helperAt: { house: 6 }, patience: 'Mars', patienceAt: { house: 11 } })
-    expect(yearLordOn(po, { year: 2026, month: 12, day: 15 })).toMatchObject({ age: 32, house: 9, sign: 'Aquarius', lord: 'Saturn', at: { house: 10 }, here: [], care: false })
-    expect(yearLordOn(po, { year: 2027, month: 4, day: 15 })).toMatchObject({ house: 10, sign: 'Pisces', lord: 'Jupiter', at: { house: 6 }, here: ['Saturn'], care: true })
+  it('Test', () => {
+    expect(helpers(testPerson)).toMatchObject({ day: true, helper: 'Jupiter', helperAt: { house: 6 }, patience: 'Mars', patienceAt: { house: 11 } })
+    expect(yearLordOn(testPerson, { year: 2026, month: 12, day: 15 })).toMatchObject({ age: 32, house: 9, sign: 'Aquarius', lord: 'Saturn', at: { house: 10 }, here: [], care: false })
+    expect(yearLordOn(testPerson, { year: 2027, month: 4, day: 15 })).toMatchObject({ house: 10, sign: 'Pisces', lord: 'Jupiter', at: { house: 6 }, here: ['Saturn'], care: true })
   })
   it('London', () => {
     expect(helpers(london)).toMatchObject({ day: false, helper: 'Venus', helperAt: { house: 4 }, patience: 'Saturn', patienceAt: { house: 5 } })
@@ -98,20 +98,20 @@ describe('the wording', () => {
     }
   })
   it('leaves the patience planet out for the second person of an export', () => {
-    expect(westernText(po, 'Po')).toContain('Mars in Aries (whole-sign house 11) teaches patience')
-    expect(westernText(po, 'Po', true)).not.toContain('patience')
-    expect(JSON.stringify(westernReading(po, TODAY, 'en', true).sections.find((s) => s.id === 'helpers'))).not.toMatch(/patience/)
+    expect(westernText(testPerson, 'Test')).toContain('Mars in Aries (whole-sign house 11) teaches patience')
+    expect(westernText(testPerson, 'Test', true)).not.toContain('patience')
+    expect(JSON.stringify(westernReading(testPerson, TODAY, 'en', true).sections.find((s) => s.id === 'helpers'))).not.toMatch(/patience/)
   })
   it('notes a wheel that differs, and only then', () => {
-    const whole = westernFromChart(computeChart(PO), 'whole')
-    expect(yearSection(po, TODAY, YEAR_LORD_WORDS.en)!.paragraphs).toContain(YEAR_LORD_WORDS.en.wheel)
+    const whole = westernFromChart(computeChart(TEST_PERSON), 'whole')
+    expect(yearSection(testPerson, TODAY, YEAR_LORD_WORDS.en)!.paragraphs).toContain(YEAR_LORD_WORDS.en.wheel)
     expect(yearSection(whole, TODAY, YEAR_LORD_WORDS.en)!.paragraphs).not.toContain(YEAR_LORD_WORDS.en.wheel)
   })
 })
 
 describe('no birth time, or no birth place', () => {
-  const noTime = { ...PO, time: null } as ChartInput
-  const noPlace = { ...PO, latitude: undefined, longitude: undefined } as ChartInput
+  const noTime = { ...TEST_PERSON, time: null } as ChartInput
+  const noPlace = { ...TEST_PERSON, latitude: undefined, longitude: undefined } as ChartInput
   it('says nothing of the three anywhere', () => {
     for (const input of [noTime, noPlace]) {
       const chart = computeChart(input)
@@ -137,7 +137,7 @@ describe('no birth time, or no birth place', () => {
 })
 
 describe('Year ahead', () => {
-  const p = gdPerson(computeChart(PO))
+  const p = gdPerson(computeChart(TEST_PERSON))
   const ya = yearAhead(p, { year: 2026, month: 12 })
   it('shows the year running now and the next', () => {
     expect(ya.years!.map((y) => [y.title, y.from, y.to])).toEqual([
@@ -148,7 +148,7 @@ describe('Year ahead', () => {
   })
   it('moves no mark, topic or best month', () => {
     // The same chart without its birth date has no year lord; everything rated must be equal.
-    for (const input of [PO, LONDON]) {
+    for (const input of [TEST_PERSON, LONDON]) {
       const full = gdPerson(computeChart(input))
       const bare = { ...full, western: { ...full.western!, birth: null } }
       const [a, b] = [full, bare].map((q) => yearAhead(q, { year: 2026, month: 12 }))
@@ -168,7 +168,7 @@ describe('Year ahead', () => {
     const line = YEAR_LORD_WORDS.en.month
     let seen = 0
     for (let y = 1960; y < 1980; y++) {
-      const q = gdPerson(computeChart({ ...PO, date: { year: y, month: 6, day: 10 } } as ChartInput))
+      const q = gdPerson(computeChart({ ...TEST_PERSON, date: { year: y, month: 6, day: 10 } } as ChartInput))
       for (const m of yearAhead(q, { year: 2027, month: 1 }).months) {
         const t = m.arts.find((a) => a.art === 'western')?.text
         if (!t?.includes(line)) continue
@@ -183,7 +183,7 @@ describe('Year ahead', () => {
 describe('readings by subject', () => {
   const ALL: ArtId[] = ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology']
   it('keeps the lines apart from what is compared and combined', () => {
-    for (const input of [PO, LONDON]) {
+    for (const input of [TEST_PERSON, LONDON]) {
       const read = subjectReader(computeChart(input), { today: TODAY })
       for (const s of SUBJECTS) {
         const r = read(s, ALL)
@@ -196,8 +196,8 @@ describe('readings by subject', () => {
       expect(read('health', ['thai']).also).toBeUndefined()
     }
   })
-  it('has the lines for Po', () => {
-    const read = subjectReader(computeChart(PO), { today: TODAY })
+  it('has the lines for Test', () => {
+    const read = subjectReader(computeChart(TEST_PERSON), { today: TODAY })
     // The year is about travel and study; its planet, Saturn, speaks for work.
     expect(read('work', ['western']).also!.western).toEqual(['This birthday year, slow work lasts. Do one thing at a time.', 'Support tends to come from people around your work.'])
     expect(read('love', ['western']).also).toBeUndefined()

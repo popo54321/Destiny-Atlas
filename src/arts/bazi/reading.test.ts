@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { baziReading } from './reading.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -13,7 +13,7 @@ const po = computeChart({
 })
 
 describe('baziReading', () => {
-  const r = baziReading(po, new Date(2026, 11, 15))
+  const r = baziReading(testPerson, new Date(2026, 11, 15))
   it('builds every main section', () => {
     const ids = r.sections.map((s) => s.id)
     for (const id of ['self', 'balance', 'pattern', 'tengods', 'career', 'love', 'health', 'family', 'stars', 'luck', 'years', 'advice']) expect(ids).toContain(id)

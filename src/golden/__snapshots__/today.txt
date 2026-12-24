@@ -1,5 +1,5 @@
 
-==================== Po, Bangkok, any matter, daytime only (en) ====================
+==================== Test, Bangkok, any matter, daytime only (en) ====================
 
 now: {
   "date": {
@@ -2637,40 +2637,40 @@ DTSTAMP:20261215T050000Z⟦vbvSPKm⟧
 DTSTART:20261215T040000Z⟦4tnAeIx⟧
 DTEND:20261215T085900Z
 SUMMARY:Any important matter: good time⟦caqnbAh⟧
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 to 6 
- of 8 arts say good\, 1 to 3 say it needs care. Times are for Bangkok.\n\nC
- hinese: Mixed. Best time 19:00–21:00 (壬戌 hour: Yellow Path hour (金⟦CGANL1o⟧
- 匮)) Day pillar 癸亥. Lucky mansion 尾. Good for you: Stem Water is fa⟦r-NmY0H⟧
- vourable\, Branch Water is favourable. Watch: Black Path day (朱雀).\nTh⟦oxAfqOQ⟧
- ai: Good. Best time 12:00–13:30 (day watch 5\, ruled by จันทร⟦YwwAIcd⟧
- ์ Moon: your เดช planet\, เทวีฤกษ์) Tuesday is you⟦moi5mai⟧
- r ศรี day (Fortune: luck\, money\, charm and blessings)\, which serv⟦4tMjZ90⟧
- es this purpose. Today the Moon gives เทวีฤกษ์ (the goddes⟦SNRcrjN⟧
- s's star: charm\, beauty\, arts and the favour of women)\, which suits thi⟦wsgzd8E⟧
- s purpose. Watch: Unlucky lunar-day names: วินาศ.\nWestern: Mixe⟦8VeEAVF⟧
- d. Best time 12:12–13:09 (hour of Jupiter) The Moon is waxing (37% of th⟦svbem4R⟧
- e way to full): good for things that should grow. Transiting Saturn sextil⟦5z3ru6U⟧
- e your natal Moon: a helpful link to you. Watch: The Moon is void of cours⟦G6TZdtg⟧
- e 05:39–11:36: do not start then.\nJapanese: Very good. Best time any ti⟦UwAcBNs⟧
- me of day (大安 is good all day) 大安 Great peace: the best of the six⟦oY_kh_c⟧
-  days\, good for everything. 一粒万倍日 One grain\, ten-thousandfold:⟦Ai6D2vI⟧
-  what starts today multiplies (also true of debts\, so do not borrow).\nKo⟦fVlqhq2⟧
- rean: Mixed. Watch: 12직 폐 閉 (Close) is a closing officer (avoid open⟦i4hfPgq⟧
- ings\, travel and starting treatment).\nNumerology: Mixed. Universal Day 1⟦F4MAhPD⟧
- : starting things\, applying\, launching\, taking the lead\, working alone⟦ZbNDw5Q⟧
- . The best number for this.\nFeng shui: Mixed. Day star 一白 One White: ⟦t_gteZ_⟧
- one of the three white stars\, auspicious for most matters. Watch: 闭 Clo⟦9zvFsUd⟧
- se day: poor for new starts.\nZi Wei: Good. Best time 11:00–13:00 (戊⟦NF7thzs⟧
- 午 hour: 貪狼 化祿) A good day in general: the day's 化祿 (gain) la⟦2yOL2Dw⟧
- nds on 破軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪⟦Qcs3mVY⟧
- 狼 presses on the day's palace\; helpful stars (天魁) sit in the day's ⟦Wj0hQ7z⟧
- palace.\nIndian: Good. Best time 10:48–12:12\, taking in Abhijit muhurta⟦h6d1EDC⟧
- \, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla ⟦EG6Xjtm⟧
- Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dha⟦sT3KCAl⟧
- nishtha\, a movable (Chara) nakshatra\, classically suited to this. It mov⟦IL2oRCu⟧
- es into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh weekday for a⟦Wov4wyN⟧
- uspicious starts.\n\nA tradition to reflect on\, not a promise of how thin⟦xMUgGkK⟧
- gs will go.
+DESCRIPTION:Picked by Holy Moo for Test\, for: Any important matter.\n3 to ⟦mm25yX9⟧
+ 6 of 8 arts say good\, 1 to 3 say it needs care. Times are for Bangkok.\n\
+ nChinese: Mixed. Best time 19:00–21:00 (壬戌 hour: Yellow Path hour (⟦fksNKLl⟧
+ 金匮)) Day pillar 癸亥. Lucky mansion 尾. Good for you: Stem Water is⟦s4lBUwq⟧
+  favourable\, Branch Water is favourable. Watch: Black Path day (朱雀).\⟦AOwEdFJ⟧
+ nThai: Good. Best time 12:00–13:30 (day watch 5\, ruled by จันท⟦v8OK_Wp⟧
+ ร์ Moon: your เดช planet\, เทวีฤกษ์) Tuesday is ⟦1fQiYdA⟧
+ your ศรี day (Fortune: luck\, money\, charm and blessings)\, which s⟦FZX9D37⟧
+ erves this purpose. Today the Moon gives เทวีฤกษ์ (the god⟦dBOTCyg⟧
+ dess's star: charm\, beauty\, arts and the favour of women)\, which suits ⟦68qLURn⟧
+ this purpose. Watch: Unlucky lunar-day names: วินาศ.\nWestern: M⟦4FPnqcx⟧
+ ixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is waxing (37% of⟦yZY13Bj⟧
+  the way to full): good for things that should grow. Transiting Saturn sex⟦52DOBPy⟧
+ tile your natal Moon: a helpful link to you. Watch: The Moon is void of co⟦_9L7HX8⟧
+ urse 05:39–11:36: do not start then.\nJapanese: Very good. Best time any⟦zD0XZNH⟧
+  time of day (大安 is good all day) 大安 Great peace: the best of the ⟦KFkqO2r⟧
+ six days\, good for everything. 一粒万倍日 One grain\, ten-thousandfo⟦0nsCQSN⟧
+ ld: what starts today multiplies (also true of debts\, so do not borrow).\⟦fP1nMeP⟧
+ nKorean: Mixed. Watch: 12직 폐 閉 (Close) is a closing officer (avoid o⟦ogj_-us⟧
+ penings\, travel and starting treatment).\nNumerology: Mixed. Universal Da⟦gZ7uBfY⟧
+ y 1: starting things\, applying\, launching\, taking the lead\, working al⟦3m_LJEq⟧
+ one. The best number for this.\nFeng shui: Mixed. Day star 一白 One Whit⟦pdIE6Wk⟧
+ e: one of the three white stars\, auspicious for most matters. Watch: 闭 ⟦nCgDVoW⟧
+ Close day: poor for new starts.\nZi Wei: Good. Best time 11:00–13:00 (⟦9U-gey9⟧
+ 戊午 hour: 貪狼 化祿) A good day in general: the day's 化祿 (gain)⟦QEwgN9f⟧
+  lands on 破軍 in the day's own palace\; the day's 化忌 (obstacle) on ⟦n4PODmM⟧
+ 貪狼 presses on the day's palace\; helpful stars (天魁) sit in the day⟦K3BSZ6f⟧
+ 's palace.\nIndian: Good. Best time 10:48–12:12\, taking in Abhijit muhu⟦aVFUCoB⟧
+ rta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33): Shuk⟦9wjsoFS⟧
+ la Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon is in ⟦VAEFmUK⟧
+ Dhanishtha\, a movable (Chara) nakshatra\, classically suited to this. It ⟦gYbgdIu⟧
+ moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh weekday fo⟦AyF8Evv⟧
+ r auspicious starts.\n\nA tradition to reflect on\, not a promise of how t⟦iFuSOoW⟧
+ hings will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas⟦pmJyLgw⟧
@@ -2678,45 +2678,45 @@ UID:20261215-any-today-1136@destiny-atlas⟦pmJyLgw⟧
 DTSTART:20261215T115600Z⟦mh56Iwr⟧
 DTEND:20261215T140000Z
 ⟦caqnbAh⟧
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 to 8 
- of 8 arts say good\, 0 to 4 say it needs care. Times are for Bangkok.\n\nC
- ⟦CGANL1o⟧
- ⟦r-NmY0H⟧
- ⟦oxAfqOQ⟧
- ⟦YwwAIcd⟧
- ⟦moi5mai⟧
- ⟦4tMjZ90⟧
- ⟦SNRcrjN⟧
- ⟦wsgzd8E⟧
- ⟦8VeEAVF⟧
- ⟦svbem4R⟧
- ⟦5z3ru6U⟧
- ⟦G6TZdtg⟧
- ⟦UwAcBNs⟧
- ⟦oY_kh_c⟧
-  ⟦Ai6D2vI⟧
-  ⟦fVlqhq2⟧
- ⟦i4hfPgq⟧
- ⟦F4MAhPD⟧
- ⟦ZbNDw5Q⟧
- ⟦t_gteZ_⟧
- ⟦9zvFsUd⟧
- ⟦NF7thzs⟧
- ⟦2yOL2Dw⟧
- ⟦Qcs3mVY⟧
- ⟦Wj0hQ7z⟧
- ⟦h6d1EDC⟧
- ⟦EG6Xjtm⟧
- ⟦sT3KCAl⟧
- ⟦IL2oRCu⟧
- ⟦Wov4wyN⟧
- ⟦xMUgGkK⟧
- gs will go.
+⟦mm25yX9⟧
+ 8 of 8 arts say good\, 0 to 4 say it needs care. Times are for Bangkok.\n\
+ ⟦fksNKLl⟧
+ ⟦s4lBUwq⟧
+  ⟦AOwEdFJ⟧
+ ⟦v8OK_Wp⟧
+ ⟦1fQiYdA⟧
+ ⟦FZX9D37⟧
+ ⟦dBOTCyg⟧
+ ⟦68qLURn⟧
+ ⟦4FPnqcx⟧
+ ⟦yZY13Bj⟧
+  ⟦52DOBPy⟧
+ ⟦_9L7HX8⟧
+ ⟦zD0XZNH⟧
+  ⟦KFkqO2r⟧
+ ⟦0nsCQSN⟧
+ ⟦fP1nMeP⟧
+ ⟦ogj_-us⟧
+ ⟦gZ7uBfY⟧
+ ⟦3m_LJEq⟧
+ ⟦pdIE6Wk⟧
+ ⟦nCgDVoW⟧
+ ⟦9U-gey9⟧
+ ⟦QEwgN9f⟧
+  ⟦n4PODmM⟧
+ ⟦K3BSZ6f⟧
+ ⟦aVFUCoB⟧
+ ⟦9wjsoFS⟧
+ ⟦VAEFmUK⟧
+ ⟦gYbgdIu⟧
+ ⟦AyF8Evv⟧
+ ⟦iFuSOoW⟧
+ hings will go.
 END:VEVENT
 END:VCALENDAR
 
 
-==================== Po, Bangkok, any matter, daytime only (th) ====================
+==================== Test, Bangkok, any matter, daytime only (th) ====================
 
 now: {
   "date": {
@@ -5342,7 +5342,7 @@ colours:
   }
 ]
 
-==================== Po, Bangkok, wedding, whole day (en) ====================
+==================== Test, Bangkok, wedding, whole day (en) ====================
 
 now: {
   "date": {
@@ -7993,12 +7993,12 @@ UID:20261215-wedding-today-660@destiny-atlas
 ⟦4tnAeIx⟧
 DTEND:20261215T105200Z
 SUMMARY:Wedding: good time⟦Y-k1EYr⟧
-DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 7 of 8 arts say⟦uiizjDL⟧
-  good\, 1 to 4 say it needs care. Times are for Bangkok.\n\nChinese: Needs
-  care. Best time 21:00–23:00 (癸亥 hour: Yellow Path hour (天德)\, s⟦Y3dhxM8⟧
- uits Wedding\, Water hour helps you)\; 23:00–24:00 (甲子 hour: Yellow ⟦svoG50V⟧
- Path hour (金匮)\, suits Wedding\, Water hour helps you)\; 19:00–21:00⟦35zScXP⟧
-  (壬戌 hour: Yellow Path hour (金匮)\, suits Wedding) Day pillar 癸⟦yj-DVTc⟧
+DESCRIPTION:Picked by Holy Moo for Test\, for: Wedding.\n3 to 7 of 8 arts s⟦gUk3IIq⟧
+ ay good\, 1 to 4 say it needs care. Times are for Bangkok.\n\nChinese: Nee
+ ds care. Best time 21:00–23:00 (癸亥 hour: Yellow Path hour (天德)\,⟦IIngTAL⟧
+  suits Wedding\, Water hour helps you)\; 23:00–24:00 (甲子 hour: Yello⟦jpcBXab⟧
+ w Path hour (金匮)\, suits Wedding\, Water hour helps you)\; 19:00–21:⟦4KME3F_⟧
+ 00 (壬戌 hour: Yellow Path hour (金匮)\, suits Wedding) Day pillar 癸⟦avgNgGC⟧
  亥. Lucky mansion 尾. Good for you: Stem Water is favourable\, Branch Wa⟦TTN5AwJ⟧
  ter is favourable. Watch: Lunar day 7\, a San Niang day (三娘煞): some ⟦ZhoeJNa⟧
  families avoid it for weddings.\nThai: Good. Best time 09:00–10:30 (day ⟦DQaU25I⟧
@@ -8043,12 +8043,12 @@ UID:20261215-wedding-today-1136@destiny-atlas
 ⟦mh56Iwr⟧
 DTEND:20261215T170000Z
 ⟦Y-k1EYr⟧
-⟦uiizjDL⟧
-  good\, 0 to 3 say it needs care. Times are for Bangkok.\n\nChinese: Needs
-  ⟦Y3dhxM8⟧
- ⟦svoG50V⟧
- ⟦35zScXP⟧
-  ⟦yj-DVTc⟧
+⟦gUk3IIq⟧
+ ay good\, 0 to 3 say it needs care. Times are for Bangkok.\n\nChinese: Nee
+ ⟦IIngTAL⟧
+  ⟦jpcBXab⟧
+ ⟦4KME3F_⟧
+ ⟦avgNgGC⟧
  ⟦TTN5AwJ⟧
  ⟦ZhoeJNa⟧
  ⟦DQaU25I⟧
@@ -8090,7 +8090,7 @@ END:VEVENT
 END:VCALENDAR
 
 
-==================== Po, Bangkok, wedding, whole day (th) ====================
+==================== Test, Bangkok, wedding, whole day (th) ====================
 
 now: {
   "date": {
@@ -18549,9 +18549,9 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan⟦YG
  a day of pressure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Clos⟦cActLtS⟧
  e) is a closing officer (avoid openings\, travel and starting treatment).\⟦e32YoiF⟧
  nNumerology: Mixed. Your Personal Month 8 also suits this. Universal Day 1⟦0-LHGHy⟧
- ⟦ZbNDw5Q⟧
- ⟦t_gteZ_⟧
- ⟦9zvFsUd⟧
+ : starting things\, applying\, launching\, taking the lead\, working alone⟦ZbNDw5Q⟧
+ . The best number for this.\nFeng shui: Mixed. Day star 一白 One White: ⟦t_gteZ_⟧
+ one of the three white stars\, auspicious for most matters. Watch: 闭 Clo⟦9zvFsUd⟧
  se day: poor for new starts.\nIndian: Mixed. Best time 10:48–12:12\, tak⟦IEuA783⟧
  ing in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at su⟦rcVru97⟧
  nrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava kara⟦gWpxUkM⟧
