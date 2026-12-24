@@ -11,6 +11,8 @@ export interface ShareCard {
   lines: string[]
   /** Rows of an answer: a day and its grade, an art and its score. */
   rows?: { text: string; value: string; tone?: Tone; /** 0 to 100, drawn as a bar. */ bar?: number; /** A colour, drawn as a round spot before the value. */ dot?: string }[]
+  /** Lists under a heading each, a mark before every line: a tick for good, an exclamation mark for care. */
+  marked?: { head: string; tone: 'good' | 'hard'; lines: string[] }[]
   /** Rows of figures under each other, such as the nine rows of เลข ๗ ตัว. */
   grid?: { label: string; cells: readonly (string | number)[] }[]
   /** A bar for each part, with its figure at the end; the bars are measured against `max`. */

@@ -8,6 +8,8 @@ import { Chips } from '../../shared/answer/Chips.tsx'
 import DateOnlyNote from '../../people/DateOnlyNote.tsx'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
+import { FlagsFold } from './Flags.tsx'
+import { LifeGlance } from './LifeGlance.tsx'
 import SubjectView from './SubjectView.tsx'
 import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
@@ -34,6 +36,7 @@ import '../../people/people.css'
 import './readings.css'
 import { SmallArtsBeside } from '../small/SmallArts.tsx'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import type { SubjectId } from '../../systems/subjects.types.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
 import { clearReadingAsk, peekReadingAsk } from './handoff.ts'
 import { goTo } from '../../core/ui/goTo.ts'
@@ -91,6 +94,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const arts = pageArts(lens, family, shownCulture)
   // The same arts read one by one, or subject by subject: love, work, money, health, family (ROADMAP J37).
   const [bySubject, setBySubject] = useState(false)
+  const [subject, setSubject] = useState<SubjectId>('love')
   const how = pick(SUBJECT_WORDS, lang).page
   const cultures: readonly GroupId[] = family ? (shownCulture === 'all' ? family.groups : [shownCulture]) : lensCultures(lens.lens)
 
@@ -170,7 +174,10 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
       {result.chart && (
         <div className="read-how" role="group" aria-label={how.how}>
-          <Chips options={[{ id: false, label: how.byArt }, { id: true, label: how.bySubject }]} value={bySubject} onChange={setBySubject} />
+          <Chips options={[{ id: false, label: how.byArt }, { id: true, label: how.bySubject }]} value={bySubject} onChange={(on) => {
+            setSubject('love')
+            setBySubject(on)
+          }} />
         </div>
       )}
       {result.chart && bySubject && (
@@ -180,11 +187,30 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
           arts={arts}
           name={name}
           personId={person.id}
+          start={subject}
           onArts={() => {
             setBySubject(false)
             window.scrollTo?.({ top: 0 })
           }}
         />
+      )}
+
+      {/* Pictures and short lines first, for someone with no background; the full text stays below (Po, 24 December 2026). */}
+      {result.chart && !bySubject && (
+        <>
+          <LifeGlance
+            chart={result.chart}
+            arts={arts}
+            name={name}
+            personId={person.id}
+            onSubject={(id) => {
+              setSubject(id)
+              setBySubject(true)
+              window.scrollTo?.({ top: 0 })
+            }}
+          />
+          <FlagsFold key={person.id} chart={result.chart} arts={arts} />
+        </>
       )}
 
       {result.chart && !bySubject && cultures.length > 1 && (

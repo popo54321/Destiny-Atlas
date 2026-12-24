@@ -1,0 +1,28 @@
+/* Life at a glance, and the green and red flags, at the top of Readings. */
+.life-glance h3 { margin: 0 0 0.4rem; }
+.life-glance > p { margin: 0.4rem 0; }
+.glance-rows { list-style: none; padding: 0; margin: 0.4rem 0; }
+.glance-row { display: grid; grid-template-columns: 1.6rem 7rem 18rem 1fr; align-items: center; gap: 0 0.5rem; width: 100%; min-height: 2.75rem; padding: 0.3rem 0.2rem; border: 0; border-radius: 0.6rem; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.glance-row:hover { background: color-mix(in srgb, var(--text) 6%, transparent); }
+.glance-name { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.glance-bar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.25rem; }
+.glance-bar i { height: 0.85rem; border-radius: 0.3rem; background: var(--border); }
+.glance-row { --mark: var(--earth); }
+.glance-row.easy { --mark: var(--wood); }
+.glance-row.care { --mark: var(--fire); }
+.glance-bar i.on { background: var(--mark); }
+.glance-word { white-space: nowrap; color: var(--mark); font-weight: 700; font-size: 0.9rem; }
+
+@media (max-width: 560px) {
+  .glance-row { grid-template-columns: 1.6rem 4.6rem minmax(2rem, 1fr) 4.9rem; }
+}
+
+.flags h4 { margin: 0.4rem 0; }
+.flag-list { list-style: none; padding: 0; margin: 0 0 0.8rem; display: grid; gap: 0.5rem; }
+.flag { display: grid; grid-template-columns: 1.7rem minmax(0, 1fr); gap: 0 0.7rem; padding: 0.6rem 0.8rem; border-radius: 0.8rem; border: 1px solid transparent; }
+.flag.good { background: var(--moo-green-soft); }
+/* A broken line and a square mark, so red and green are never told by colour alone. */
+.flag.care { background: var(--moo-pink); border: 1px dashed var(--fire); }
+.flag-mark { grid-row: span 2; width: 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 50%; background: var(--wood); color: #fff; font-weight: 700; line-height: 1; }
+.flag.care .flag-mark { border-radius: 0.3rem; background: var(--fire); }
+.flag-text, .flag small { grid-column: 2; min-width: 0; overflow-wrap: anywhere; }

@@ -43,6 +43,11 @@ export interface YearaheadPageWords {
   artsHidden: (n: number) => string
   /** The year card when several arts each answer on their own. */
   eachArtsYear: string
+  /** The graph of the twelve months: its heading, what a tap does, its name for a screen reader, and the row of arts to draw. */
+  yearGraph: string
+  tapGraph: string
+  graphLabel: string
+  graphOf: string
   goodIn: string
   hardIn: string
   noneStandsOut: string

@@ -1,3 +1,5 @@
+import type { FlagFrom } from '../../systems/flags.types.ts'
+
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
 
@@ -53,4 +55,26 @@ export interface ReadingsPageWords {
   moreAboutYou: string
   /** The row of links to each culture, on a page that shows several. */
   jumpTo: string
+  /** Life at a glance: five parts of life as bars. */
+  glance: {
+    title: string
+    /** Whose answer the bars are, when several arts are read as one. */
+    together: string
+    tap: string
+    pick: string
+    inShort: string
+    /** One sentence for the subjects with the same mark; `one` when there is a single subject. */
+    short: Record<'easy' | 'mixed' | 'care' | 'split', (subjects: string, one: boolean) => string>
+  }
+  flags: {
+    title: string
+    note: string
+    good: string
+    care: string
+    from: Record<FlagFrom, string>
+    /** The fold with every flag, art by art. */
+    all: string
+    share: string
+    pictureOver: string
+  }
 }

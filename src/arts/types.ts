@@ -15,6 +15,7 @@ import type { Purpose } from '../match/kinds.ts'
 import type { MatchNames } from '../match/names.ts'
 import type { ArtPeriods } from '../lifeperiods/types.ts'
 import type { ArtResult, Context, TogetherNote } from '../systems/context.ts'
+import type { ReadFlags } from '../systems/flags.types.ts'
 import type { ArtSubjects } from '../systems/subjectRead.ts'
 import type { SystemInfo } from '../systems/systems.types.ts'
 import type { SystemText } from '../systems/systems.th.ts'
@@ -120,6 +121,8 @@ export interface ArtAnswers {
   togetherNotes?: (x: Context) => TogetherNote[]
   /** Readings by subject (systems/subjects.ts): love, work, money, health and family. */
   subjects?: ArtSubjects
+  /** Green flags and red flags on Readings (systems/flags.ts): the person's best points and what to watch, for an art that describes a person's nature. */
+  flags?: ReadFlags
   /** Life periods (src/lifeperiods/): the art's long stretches of life. In ORDER.lifePeriods when it has them. */
   lifePeriods?: ArtPeriods
 }
