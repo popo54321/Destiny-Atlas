@@ -9,24 +9,91 @@
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
 <div class="card ya-year">⟦7bQvpSD⟧
+<h3>Your next 12 months</h3>⟦W-XepKk⟧
+<p class="small muted ya-graph-tap">Tap a month to read why.</p>⟦9Xc0CzF⟧
+<div class="ya-graph" role="group" aria-label="The next 12 months as a graph">⟦mRANsDW⟧
+<div class="ya-lanes" aria-hidden="true" data-no-ask="true">⟦PlrGUdz⟧
+<div class="ya-lane good">⟦vbpS45S⟧
+<span>Good</span>
+</div>
+<div class="ya-lane mixed">⟦w26NzQz⟧
+<span>Mixed</span>
+</div>
+<div class="ya-lane hard">⟦SepIcHJ⟧
+<span>Needs care</span>
+</div>
+</div>
+<div class="ya-plot">
+<svg viewBox="0 0 12 10.5" preserveAspectRatio="none" aria-hidden="true">⟦il6Bq4G⟧
+<polyline points="0.5,1.625 1.5,8.875 2.5,1.625 3.5,1.625 4.5,1.625 5.5,1.625 6.5,5.25 7.5,8.875 8.5,5.25 9.5,5.25 10.5,8.875 11.5,1.625">⟦KQ_Fn9F⟧
+</polyline>
+</svg>
+<button type="button" class="ya-col" aria-label="December 2026: Good" title="December 2026: Good" data-ask-as="line" data-ask-say="December 2026: Good">⟦VqQmkwx⟧
+<span class="ya-point good">⟦qaKfBZY⟧
+</span>
+<span class="ya-col-name">Dec</span>⟦7adELb5⟧
+</button>
+<button type="button" class="ya-col" aria-label="January 2027: Needs care" title="January 2027: Needs care" data-ask-as="line" data-ask-say="January 2027: Needs care">⟦c_2NBe0⟧
+<span class="ya-point hard">⟦FTIisu7⟧
+</span>
+<span class="ya-col-name">Jan</span>⟦EnHfe3Z⟧
+</button>
+<button type="button" class="ya-col" aria-label="February 2027: Very good" title="February 2027: Very good" data-ask-as="line" data-ask-say="February 2027: Very good">⟦5ANENei⟧
+⟦qaKfBZY⟧
+</span>
+<span class="ya-col-name">Feb</span>⟦LfaJ1Cm⟧
+</button>
+<button type="button" class="ya-col" aria-label="March 2027: Very good" title="March 2027: Very good" data-ask-as="line" data-ask-say="March 2027: Very good">⟦2VHb3ZU⟧
+⟦qaKfBZY⟧
+</span>
+<span class="ya-col-name">Mar</span>⟦xrPrNM3⟧
+</button>
+<button type="button" class="ya-col" aria-label="April 2027: Very good" title="April 2027: Very good" data-ask-as="line" data-ask-say="April 2027: Very good">⟦oXT6pHk⟧
+⟦qaKfBZY⟧
+</span>
+<span class="ya-col-name">Apr</span>⟦gJds3qM⟧
+</button>
+<button type="button" class="ya-col" aria-label="May 2027: Very good" title="May 2027: Very good" data-ask-as="line" data-ask-say="May 2027: Very good">⟦qobIkWV⟧
+⟦qaKfBZY⟧
+</span>
+<span class="ya-col-name">May</span>⟦ugUjcwK⟧
+</button>
+<button type="button" class="ya-col" aria-label="June 2027: Mixed" title="June 2027: Mixed" data-ask-as="line" data-ask-say="June 2027: Mixed">⟦e0tTm2L⟧
+<span class="ya-point mixed">⟦8nEaacC⟧
+</span>
+<span class="ya-col-name">Jun</span>⟦4gJwhRv⟧
+</button>
+<button type="button" class="ya-col" aria-label="July 2027: Needs care" title="July 2027: Needs care" data-ask-as="line" data-ask-say="July 2027: Needs care">⟦rotKcVZ⟧
+⟦FTIisu7⟧
+</span>
+<span class="ya-col-name">Jul</span>⟦VRKNr7z⟧
+</button>
+<button type="button" class="ya-col" aria-label="August 2027: Split" title="August 2027: Split" data-ask-as="line" data-ask-say="August 2027: Split">⟦nLEDiGe⟧
+⟦8nEaacC⟧
+</span>
+<span class="ya-col-name">Aug</span>⟦ENQWXsG⟧
+</button>
+<button type="button" class="ya-col" aria-label="September 2027: Split" title="September 2027: Split" data-ask-as="line" data-ask-say="September 2027: Split">⟦t6NApfu⟧
+⟦8nEaacC⟧
+</span>
+<span class="ya-col-name">Sep</span>⟦UGv85SB⟧
+</button>
+<button type="button" class="ya-col" aria-label="October 2027: Needs care" title="October 2027: Needs care" data-ask-as="line" data-ask-say="October 2027: Needs care">⟦E4mbGfh⟧
+⟦FTIisu7⟧
+</span>
+<span class="ya-col-name">Oct</span>⟦btAba-o⟧
+</button>
+<button type="button" class="ya-col" aria-label="November 2027: Very good" title="November 2027: Very good" data-ask-as="line" data-ask-say="November 2027: Very good">⟦8qwdKDo⟧
+⟦qaKfBZY⟧
+</span>
+<span class="ya-col-name">Nov</span>⟦z1yGfm8⟧
+</button>
+</div>
+</div>
 <p>
 <b>Best months:</b> <!-- -->February 2027, March 2027, May 2027.</p>⟦O48Wr3P⟧
 <p>
 <b>Months that need the most care:</b> <!-- -->January 2027, July 2027, October 2027.</p>⟦tsmV0kf⟧
-<div class="ya-strip" role="img" aria-label="Month by month: December 2026: Good, January 2027: Needs care, February 2027: Very good, March 2027: Very good, April 2027: Very good, May 2027: Very good, June 2027: Mixed, July 2027: Needs care, August 2027: Split, September 2027: Split, October 2027: Needs care, November 2027: Very good">⟦H3iB5s2⟧
-<span class="ya-cell good" data-ask-as="line" data-ask-say="December 2026: Good" title="December 2026: Good">Dec</span>⟦YyA8K_c⟧
-<span class="ya-cell hard" data-ask-as="line" data-ask-say="January 2027: Needs care" title="January 2027: Needs care">Jan</span>⟦SGlnKhY⟧
-<span class="ya-cell good" data-ask-as="line" data-ask-say="February 2027: Very good" title="February 2027: Very good">Feb</span>⟦ViNZHMy⟧
-<span class="ya-cell good" data-ask-as="line" data-ask-say="March 2027: Very good" title="March 2027: Very good">Mar</span>⟦tnoi01J⟧
-<span class="ya-cell good" data-ask-as="line" data-ask-say="April 2027: Very good" title="April 2027: Very good">Apr</span>⟦D_-e7YU⟧
-<span class="ya-cell good" data-ask-as="line" data-ask-say="May 2027: Very good" title="May 2027: Very good">May</span>⟦KiRcDuC⟧
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="June 2027: Mixed" title="June 2027: Mixed">Jun</span>⟦NS84as6⟧
-<span class="ya-cell hard" data-ask-as="line" data-ask-say="July 2027: Needs care" title="July 2027: Needs care">Jul</span>⟦J5ZEo6v⟧
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="August 2027: Split" title="August 2027: Split">Aug</span>⟦8vVuqH7⟧
-<span class="ya-cell mixed" data-ask-as="line" data-ask-say="September 2027: Split" title="September 2027: Split">Sep</span>⟦SYlEZcO⟧
-<span class="ya-cell hard" data-ask-as="line" data-ask-say="October 2027: Needs care" title="October 2027: Needs care">Oct</span>⟦ZHk_Sh3⟧
-<span class="ya-cell good" data-ask-as="line" data-ask-say="November 2027: Very good" title="November 2027: Very good">Nov</span>⟦2V3Welg⟧
-</div>
 <p class="ya-next">
 <b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->A new year begins: a year of expression and enjoyment</p>⟦GU5vOlm⟧
 <div class="print-offer" data-no-ask="true">⟦xb56ZfD⟧
@@ -116,7 +183,7 @@
 <h3>Month by month</h3>
 <p class="small muted ya-tap" data-no-ask="true">Tap a month to see what each art says.</p>
 <div class="ya-months" data-ask-in="Year ahead">
-<details class="card ya-month ya-good" data-ask="true">⟦B52QZgz⟧
+<details id="ya-month-2026-12" class="card ya-month ya-good" data-ask="true">⟦SkLOygq⟧
 <summary class="ya-month-head">⟦B7iw77h⟧
 <span class="ya-month-name">⟦6lCLu9n⟧
 <b>December 2026</b> <span class="ya-tone good">Good</span>⟦CtHtYS1⟧
@@ -295,7 +362,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-<details class="card ya-month ya-hard" data-ask="true">⟦7jguDNJ⟧
+<details id="ya-month-2027-1" class="card ya-month ya-hard" data-ask="true">⟦mgHZjaX⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>January 2027</b> <span class="ya-tone hard">Needs care</span>⟦N2ukQwd⟧
@@ -473,7 +540,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+<details id="ya-month-2027-2" class="card ya-month ya-good" data-ask="true">⟦W0rEbE0⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>February 2027</b> <span class="ya-tone good">Very good</span>⟦rYWBL1D⟧
@@ -645,7 +712,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+<details id="ya-month-2027-3" class="card ya-month ya-good" data-ask="true">⟦ldOuYHx⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>March 2027</b> <span class="ya-tone good">Very good</span>⟦9eaHWeh⟧
@@ -821,7 +888,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+<details id="ya-month-2027-4" class="card ya-month ya-good" data-ask="true">⟦FEjRTuC⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>April 2027</b> <span class="ya-tone good">Very good</span>⟦Fgcmx-x⟧
@@ -997,7 +1064,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+<details id="ya-month-2027-5" class="card ya-month ya-good" data-ask="true">⟦xSckgpa⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>May 2027</b> <span class="ya-tone good">Very good</span>⟦pnSle0g⟧
@@ -1167,7 +1234,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-<details class="card ya-month ya-mixed" data-ask="true">⟦_gJq8kc⟧
+<details id="ya-month-2027-6" class="card ya-month ya-mixed" data-ask="true">⟦SXpPOtK⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>June 2027</b> <span class="ya-tone mixed">Mixed</span>⟦nv_P6e-⟧
@@ -1342,7 +1409,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦7jguDNJ⟧
+<details id="ya-month-2027-7" class="card ya-month ya-hard" data-ask="true">⟦pSdvZFR⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>July 2027</b> <span class="ya-tone hard">Needs care</span>⟦H805MfM⟧
@@ -1521,7 +1588,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦_gJq8kc⟧
+<details id="ya-month-2027-8" class="card ya-month ya-mixed" data-ask="true">⟦u5mmFtt⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>August 2027</b> <span class="ya-tone mixed">Split</span>⟦QvOCE3i⟧
@@ -1713,7 +1780,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦_gJq8kc⟧
+<details id="ya-month-2027-9" class="card ya-month ya-mixed" data-ask="true">⟦nVg7125⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>September 2027</b> <span class="ya-tone mixed">Split</span>⟦0TyeJqr⟧
@@ -1907,7 +1974,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦7jguDNJ⟧
+<details id="ya-month-2027-10" class="card ya-month ya-hard" data-ask="true">⟦8-pp6A4⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>October 2027</b> <span class="ya-tone hard">Needs care</span>⟦O2EVRSb⟧
@@ -2090,7 +2157,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+<details id="ya-month-2027-11" class="card ya-month ya-good" data-ask="true">⟦Pbzgm7_⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 <b>November 2027</b> <span class="ya-tone good">Very good</span>⟦RNYKE64⟧
@@ -2457,24 +2524,91 @@
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 ⟦7bQvpSD⟧
+⟦W-XepKk⟧
+⟦9Xc0CzF⟧
+⟦mRANsDW⟧
+⟦PlrGUdz⟧
+⟦vbpS45S⟧
+<span>Good</span>
+</div>
+⟦w26NzQz⟧
+<span>Mixed</span>
+</div>
+⟦SepIcHJ⟧
+<span>Needs care</span>
+</div>
+</div>
+<div class="ya-plot">
+⟦il6Bq4G⟧
+⟦KQ_Fn9F⟧
+</polyline>
+</svg>
+⟦VqQmkwx⟧
+⟦qaKfBZY⟧
+</span>
+⟦7adELb5⟧
+</button>
+⟦c_2NBe0⟧
+⟦FTIisu7⟧
+</span>
+⟦EnHfe3Z⟧
+</button>
+⟦5ANENei⟧
+⟦qaKfBZY⟧
+</span>
+⟦LfaJ1Cm⟧
+</button>
+⟦2VHb3ZU⟧
+⟦qaKfBZY⟧
+</span>
+⟦xrPrNM3⟧
+</button>
+⟦oXT6pHk⟧
+⟦qaKfBZY⟧
+</span>
+⟦gJds3qM⟧
+</button>
+⟦qobIkWV⟧
+⟦qaKfBZY⟧
+</span>
+⟦ugUjcwK⟧
+</button>
+⟦e0tTm2L⟧
+⟦8nEaacC⟧
+</span>
+⟦4gJwhRv⟧
+</button>
+⟦rotKcVZ⟧
+⟦FTIisu7⟧
+</span>
+⟦VRKNr7z⟧
+</button>
+⟦nLEDiGe⟧
+⟦8nEaacC⟧
+</span>
+⟦ENQWXsG⟧
+</button>
+⟦t6NApfu⟧
+⟦8nEaacC⟧
+</span>
+⟦UGv85SB⟧
+</button>
+⟦E4mbGfh⟧
+⟦FTIisu7⟧
+</span>
+⟦btAba-o⟧
+</button>
+⟦8qwdKDo⟧
+⟦qaKfBZY⟧
+</span>
+⟦z1yGfm8⟧
+</button>
+</div>
+</div>
 <p>
 ⟦O48Wr3P⟧
 <p>
 ⟦tsmV0kf⟧
-⟦H3iB5s2⟧
-⟦YyA8K_c⟧
-⟦SGlnKhY⟧
-⟦ViNZHMy⟧
-⟦tnoi01J⟧
-⟦D_-e7YU⟧
-⟦KiRcDuC⟧
-⟦NS84as6⟧
-⟦J5ZEo6v⟧
-⟦8vVuqH7⟧
-⟦SYlEZcO⟧
-⟦ZHk_Sh3⟧
-⟦2V3Welg⟧
-</div>
 <p class="ya-next">
 ⟦GU5vOlm⟧
 ⟦xb56ZfD⟧
@@ -2564,7 +2698,7 @@
 <h3>ทีละเดือน</h3>
 <p class="small muted ya-tap" data-no-ask="true">กดเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร</p>
 <div class="ya-months" data-ask-in="ดวง 12 เดือนข้างหน้า">
-⟦B52QZgz⟧
+⟦SkLOygq⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦CtHtYS1⟧
@@ -2743,7 +2877,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦7jguDNJ⟧
+⟦mgHZjaX⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦N2ukQwd⟧
@@ -2921,7 +3055,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+⟦W0rEbE0⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦rYWBL1D⟧
@@ -3093,7 +3227,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+⟦ldOuYHx⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦9eaHWeh⟧
@@ -3269,7 +3403,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+⟦FEjRTuC⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦Fgcmx-x⟧
@@ -3445,7 +3579,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+⟦xSckgpa⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦pnSle0g⟧
@@ -3615,7 +3749,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦_gJq8kc⟧
+⟦SXpPOtK⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦nv_P6e-⟧
@@ -3790,7 +3924,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦7jguDNJ⟧
+⟦pSdvZFR⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦H805MfM⟧
@@ -3969,7 +4103,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦_gJq8kc⟧
+⟦u5mmFtt⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦QvOCE3i⟧
@@ -4161,7 +4295,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦_gJq8kc⟧
+⟦nVg7125⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦0TyeJqr⟧
@@ -4355,7 +4489,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦7jguDNJ⟧
+⟦8-pp6A4⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦O2EVRSb⟧
@@ -4538,7 +4672,7 @@
 ⟦D-UaFb9⟧
 </div>
 </details>
-⟦B52QZgz⟧
+⟦Pbzgm7_⟧
 ⟦B7iw77h⟧
 ⟦6lCLu9n⟧
 ⟦RNYKE64⟧

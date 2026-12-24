@@ -31,6 +31,25 @@ export const CHANGELOG: ChangeEntry[] = [
     },
   },
   {
+    date: '2026-12-24',
+    en: {
+      title: 'Graphs, and your green and red flags',
+      notes: [
+        'Your reading now opens with love, money, work, health and family as bars. Tap one to read why.',
+        'Year ahead shows your twelve months as a graph. Tap a month to read what it holds.',
+        'Green flags and red flags: three of your best points and three things to watch, with a picture to share. Your name is on it only if you switch it on.',
+      ],
+    },
+    th: {
+      title: 'ดูดวงเป็นกราฟ พร้อมข้อดีและเรื่องที่ต้องระวัง',
+      notes: [
+        'หน้าดวงของฉันมีภาพรวมความรัก การเงิน การงาน สุขภาพ และครอบครัวให้ดูก่อน กดเรื่องไหนก็อ่านเหตุผลของเรื่องนั้นได้',
+        'ดวง 12 เดือนข้างหน้าดูเป็นกราฟได้แล้ว กดเดือนไหนก็อ่านดวงของเดือนนั้นได้',
+        'มีข้อดี 3 ข้อและเรื่องที่ต้องระวัง 3 ข้อของคุณ แชร์เป็นรูปได้ ชื่อจะอยู่ในรูปก็ต่อเมื่อคุณเลือกเปิดเอง',
+      ],
+    },
+  },
+  {
     date: '2026-12-23',
     en: {
       title: 'A welcome screen to start with',

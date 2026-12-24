@@ -4,6 +4,8 @@
 
 `#read` (`src/pages/readings/`). Each culture has a card of main results, then one closed row an art. The plain reading comes first and the chart after it: an art's view draws `<ReadingView chartBelow>`, then its chart inside `<ChartPart>`.
 
+- **Life at a glance** (`LifeGlance.tsx`, `src/systems/glance.ts`), at the top: love, money, work, health and family as bars of three levels, never a percentage. The marks are the ones "By subject" gives, and a tap opens that subject there. Combined, one set of bars; otherwise one art at a time, the reader's own tradition first. An art with fewer than two marks has no bars (Western, numerology, Nine Star Ki, feng shui), and no mark is made up for it.
+- **Green flags and red flags** (`Flags.tsx`, `src/systems/flags.ts`), folded under it: three of each, one art in turn, and all of them art by art in a fold. Each art's lines are in `arts/<id>/flags.ts` (the `flags` slot of `ArtAnswers`), taken from its own texts. In Thai they are ข้อดี and เรื่องที่ต้องระวัง: ธงเขียว and ธงแดง are dating slang. Keep a line short; `flags.test.ts` holds the length.
 - The words come from each art's `reading.ts`: sections with an id, paragraphs (detail) and `plain` ones. `ReadingSection` may also have `note` (a small line), `fold` (starts closed) and `rows` (a heading and a text each); they show in the plain view only.
 - The AI texts print the detail, so a change there changes exports and golden files.
 - **Opening Readings on something:** `askReading({ culture, art? })` in `src/pages/readings/handoff.ts`, for one visit. With an art, that art opens. Use it, not `saveGroupChoice`, from other pages. `openHouseChart` first adds feng shui to "What to see" with `withArt`.
@@ -29,7 +31,8 @@
 
 `#year`: twelve months (`src/yearahead/yearAhead.ts`), the year in one card, dates to note.
 
-- `YearAheadPage.tsx` keeps the choices and the order of the page; `YearCard.tsx` is the answer, `MonthCard.tsx` a month.
+- `YearAheadPage.tsx` keeps the choices and the order of the page; `YearCard.tsx` is the answer, `YearGraph.tsx` its graph, `MonthCard.tsx` a month.
+- **The graph** has three lanes and a point a month, with a shape for each mark. A month without a mark has no point and the line stops there. A tap opens the month's card. With several arts not combined it shows one art at a time, and the list under it keeps every art's good and hard months. The heights in `yearahead.css` and `YearGraph.tsx` must match.
 - Each art fills `yearAhead`: `month` (a tone, a title, a text and a `term`), `keyDates`, and `year` (a card of its own, `ArtYear[]`). The month is read at the 15th; `month` is also given the window. An art with `year` and no `month` is `yearOnly`.
 - `withRanks` builds a new object, so a new field on `YearAhead` must be passed through it and `filterYear`.
 - Feng shui is shown and never rated: it judges a part of the home, not a person's month.

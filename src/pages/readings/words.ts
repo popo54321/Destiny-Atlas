@@ -46,6 +46,29 @@ const EN: ReadingsPageWords = {
   howEachArtWorksNote: 'What each one is good at, and its limits',
   moreAboutYou: 'More about you',
   jumpTo: 'Jump to:',
+  glance: {
+    title: 'Life at a glance',
+    together: 'Your arts combined',
+    tap: 'Tap a row to read why.',
+    pick: 'Which art to show',
+    inShort: 'In short:',
+    short: {
+      easy: (s, one) => `${s} ${one ? 'comes' : 'come'} most easily.`,
+      mixed: (s, one) => `${s} ${one ? 'gives' : 'give'} back what you put in.`,
+      care: (s, one) => `${s} ${one ? 'needs' : 'need'} more care and patience.`,
+      split: (s, one) => `The arts disagree about ${one ? 'one part' : 'some parts'} of life: ${s.toLowerCase()}.`,
+    },
+  },
+  flags: {
+    title: 'Green flags and red flags',
+    note: 'Your best points, and what to watch',
+    good: 'Green flags',
+    care: 'Red flags',
+    from: { day: 'the day you were born', year: 'the year you were born', heart: 'who you are at heart', love: 'you in love', work: 'you at work', number: 'your main number', star: 'your main star', strong: 'a strong planet in your chart', weak: 'a weak planet in your chart' },
+    all: 'All your flags, art by art',
+    share: 'Share my flags as a picture',
+    pictureOver: 'What my stars say about me',
+  },
 }
 
 export const READINGS_PAGE_WORDS = { en: EN, th: TH }
