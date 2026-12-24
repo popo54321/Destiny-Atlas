@@ -342,7 +342,7 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 
 - **J12 Make Holy Moo the live app.** When Po says so, `next` replaces `main` (HANDOVER "Test version (next)"). Rename the Android app's label to Holy Moo without changing its package id `io.github.popo54321.destinyatlas`, and make a new signed release.
 - **J13 Buttons inside the art pages.** Done (#132), 17 December 2026. Po chose the Holy Moo look, so every button and choice chip inside an art's section is now a berry pink pill like the rest of the app. The art's frame, headings and cards keep its own style.
-- **J14 Check on a real phone.** Po installs the web app and the Android app and checks them on their own phone. Done (#152), 21 December 2026: Po checked both on a real phone and said they work.
+- **J14 Check on a real phone.** Po installs the web app and the Android app and checks them on his own phone. Done (#152), 21 December 2026: Po checked both on a real phone and said they work.
 
 ## Where things stand
 

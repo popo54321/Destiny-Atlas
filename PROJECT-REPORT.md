@@ -39,6 +39,13 @@ As of 24 December 2026:
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
 
+### 2026-12-24: Po is he/him
+
+- **Asked for:** "Fix all my pronounce to he/him" (Po).
+- **Changed:** the documents that called Po "they" now say "he". Two of these lines are in `docs/history/`, which is otherwise left as it stood on 23 December. One line in `CLAUDE.md` tells every AI to do the same.
+- **Kept:** "they" for other people and for things, and every quotation. Nothing in the app changed.
+- **Checked:** a search of the repository's text files for "they", "them" and "their" near Po, "the owner" and "the user". **Not checked:** old commit messages, which can't be changed without rewriting the history.
+
 ### 2026-12-24: This report
 
 - **Asked for:** a report of all the movement of the project, kept from now on by every AI, and written backwards for everything done so far.

@@ -27,6 +27,7 @@ Every piece of text a person reads (readings, notes, labels, help, README, pull 
 The full guide is PO-WORKING-GUIDE.md in the private repository popo54321/central-working-memory-for-ai. Read it first if you can open it. If you can't, these are the core rules. This project's own rules win where they differ.
 
 - **Keep `PROJECT-REPORT.md` up to date** in the same pull request or push as the work: what was asked, added, changed, removed and kept, each decision with its reason, what was checked and what wasn't. Newest first. Never guess a reason.
+- Po is he/him.
 - Finish the whole job. Look things up before asking. Ask in one numbered list, each with your suggestion.
 - Show a big design and wait for a yes. Do fixes and small changes straight away.
 - Done means a new person can use it, live, on a phone and a computer. Say what you didn't check.
