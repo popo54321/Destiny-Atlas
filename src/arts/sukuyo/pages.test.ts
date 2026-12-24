@@ -83,7 +83,7 @@ describe('the reading', () => {
   })
   it('gives the card its facts, and the copied text its station', () => {
     expect(sukuyoText(stationOf(ANN.chart), 'Ann')).toContain('San 参宿, matching Ardra')
-    expect(Object.keys(ART_ANSWERS.sukuyo!)).toEqual(['together'])
+    expect(Object.keys(ART_ANSWERS.sukuyo!)).toEqual(['together', 'flags'])
   })
 })
 

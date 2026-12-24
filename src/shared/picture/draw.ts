@@ -162,6 +162,43 @@ function layout(ctx: CanvasRenderingContext2D, c: ShareCard, k: number): Item[] 
         }),
     })
   }
+  for (const group of c.marked ?? []) {
+    const size = px(42)
+    const ink = TONE_INK[group.tone]
+    items.push(text(ctx, group.head, `600 ${px(48)}px ${HEAD}`, px(48), HEADING, px(26), 'left'))
+    for (const l of group.lines) {
+      ctx.font = `400 ${size}px ${BODY}`
+      const side = size * 2.1
+      const lines = wrapText(l, INNER - side - size, (t) => ctx.measureText(t).width)
+      const h = (lines.length * 1.45 + 0.7) * size
+      items.push({
+        h,
+        gap: px(12),
+        draw: (y) => {
+          ctx.fillStyle = ink.bg
+          ctx.beginPath()
+          ctx.roundRect(PAD, y, INNER, h, 20)
+          ctx.fill()
+          // The shape says it as well as the colour: a circle for good, a square for care.
+          const mid = y + size * 1.075
+          const r = size * 0.55
+          ctx.fillStyle = ink.fg
+          ctx.beginPath()
+          ctx.roundRect(PAD + size * 1.05 - r, mid - r, r * 2, r * 2, group.tone === 'good' ? r : 6)
+          ctx.fill()
+          ctx.fillStyle = '#ffffff'
+          ctx.font = `600 ${size * 0.75}px ${BODY}`
+          ctx.textAlign = 'center'
+          ctx.textBaseline = 'middle'
+          ctx.fillText(group.tone === 'good' ? '✓' : '!', PAD + size * 1.05, mid)
+          ctx.font = `400 ${size}px ${BODY}`
+          ctx.fillStyle = INK
+          ctx.textAlign = 'left'
+          lines.forEach((t, i) => ctx.fillText(t, PAD + side, y + size * (1.075 + i * 1.45)))
+        },
+      })
+    }
+  }
   for (const r of c.rows ?? []) {
     const size = px(38)
     ctx.font = `600 ${size}px ${BODY}`

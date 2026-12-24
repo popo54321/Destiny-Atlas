@@ -32,16 +32,18 @@ interface SubjectViewProps {
   arts: readonly ArtId[]
   name?: string
   personId: string
+  /** The subject to open on: the row tapped in Life at a glance. */
+  start?: SubjectId
   /** Back to the readings art by art. */
   onArts: () => void
 }
 
-export default function SubjectView({ chart, person, arts: given, name, personId, onArts }: SubjectViewProps) {
+export default function SubjectView({ chart, person, arts: given, name, personId, start = 'love', onArts }: SubjectViewProps) {
   const artKey = given.join(',')
   const arts = useMemo(() => artKey.split(',') as ArtId[], [artKey])
   const [lang] = useLang()
   const w = pick(SUBJECT_WORDS, lang)
-  const [subject, setSubject] = useState<SubjectId>('love')
+  const [subject, setSubject] = useState<SubjectId>(start)
   const [today] = useState(() => new Date())
   const lens = useLens()
   const [own] = useTradition()

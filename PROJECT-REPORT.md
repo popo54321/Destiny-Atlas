@@ -24,7 +24,7 @@ As of 24 December 2026:
 - **Live:** the web app was last changed by #229 on 23 December. The last merge, #230 the same day, changed documents only.
 - **Android:** version 2.2.0 came out on 23 December (release `android-v2.2.0`). It must be installed by hand once, over the old app. After that most updates arrive by themselves (#229, #138).
 - **Contents:** thirteen arts, 25 short readings, and sections for charms, places, chants, dreams, signs, the home, festivals, numbers, a compass, reminders and wallpaper (`README.md`).
-- **Work waiting:** none. Jobs J1 to J125 are done and the job board is empty (#230). There are no open pull requests. Of 230, 224 were merged and 6 were closed without merging.
+- **Work waiting:** the graphs and flags (#234) wait for Po's go-ahead to go live. Otherwise none. Jobs J1 to J125 are done and the job board is empty (#230). Of 230, 224 were merged and 6 were closed without merging.
 - **Old branches:** about 100 remain on GitHub. Most work was merged as single combined commits, so an old branch can look unmerged when its content is in. The half-built year setting and newcomer rewrite went in through #186 and #190.
 - **Tests:** 3,723 automatic tests passed at #229.
 
@@ -38,6 +38,22 @@ As of 24 December 2026:
 ## Latest changes
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
+
+### 2026-12-24: Graphs, and green and red flags (#234)
+
+- **Asked for:** ideas from two other astrology sites, astroanalysts.com and starsgetme.com, that a commenter had pointed to. Po: "Suggest first don't build right away since our app already mature". After the suggestions and a sketch: "Leave out your life so far. everything else sound good".
+- **Added:** Life at a glance at the top of Readings (love, money, work, health and family as bars); green flags and red flags under it, with a picture to share; the twelve months as a graph on Year ahead. All three are in English and Thai.
+- **Changed:** when the arts are not combined, Year ahead shows one art's graph at a time, with buttons to change art, in place of a list of every art's good and hard months.
+- **Removed:** the strip of twelve coloured months on Year ahead. The graph says the same.
+- **Kept:** every reading in full, below the new parts, and the marks themselves. The app works out nothing new: the bars and the graph draw the marks it already gave.
+- **Decisions:**
+  - Graphs first, because Po thinks people with no background understand a graph better than text.
+  - Three levels and no percentages, because the arts say good, mixed or needs care and nothing finer.
+  - An art with too few marks keeps its text and gets no bars, so nothing is made up.
+  - The Thai names are ข้อดี and เรื่องที่ต้องระวัง, because ธงเขียว and ธงแดง are dating slang and the app uses none.
+  - Left out by Po: "Your life so far", two people side by side, and "when it gets easier".
+- **Checked:** the automatic tests, the code check and the colour contrast check; the pages in a browser at 320, 390 and 1,280 pixels wide in both languages; the shared picture in both languages; a tap on the graph opening its month.
+- **Not checked:** a real phone, and sharing the picture from the Android app. The two sites were read as text only, so no reading was tried on them.
 
 ### 2026-12-24: The test person no longer carries Po's name
 

@@ -24,7 +24,7 @@
 - A page makes a `ShareCard` (its `shareCard.ts`) with no name in it. `withPeople` adds names or birthdays only when their switch is on; both are off each time the panel opens. Birth time and place are never offered.
 - `draw.ts` paints 1080 by 1350 on a canvas with the app's fonts and makes the text smaller until it fits. `wrap.ts` breaks Thai between words with `Intl.Segmenter`.
 - `PictureBox` draws before any tap, because an iPhone opens its share sheet only straight from a tap. Android: a file in the cache and the share sheet (`shareFile` in `native.ts`). Browsers: share sheet where it takes pictures, and always a download.
-- `ShareCard` can hold `grid`, `chart` and a `dot` on a row. Two buttons on one page need a `label` each. Leave out what would hint at a birth date (the person's own column of colours, an age).
+- `ShareCard` can hold `marked` (lists with a tick or an exclamation mark), `grid`, `chart` and a `dot` on a row. Two buttons on one page need a `label` each. Leave out what would hint at a birth date (the person's own column of colours, an age).
 
 ## Lucky wallpaper
 

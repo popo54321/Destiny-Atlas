@@ -10,6 +10,7 @@ import { AskAi } from '../../shared/askai/AskAi.tsx'
 import type { Repeat } from '../../yearahead/repeats.ts'
 import type { YaMonth } from '../../yearahead/types.ts'
 import { YA_WORDS } from '../../yearahead/words.ts'
+import { monthCardId } from './monthCardId.ts'
 import { monthWord } from './monthWord.ts'
 import { YEARAHEAD_PAGE_WORDS as W } from './words.ts'
 
@@ -90,7 +91,7 @@ export function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: 
   const marks = m.arts.map((a) => `${w.art[a.art]?.name ?? a.art}: ${toneWord(a.tone)}`).join(', ')
   const line = !one ? null : m.arts.length > 1 ? overallSentence(m.together.overall, lang) : m.arts[0]?.title
   return (
-    <details className={`card ya-month ya-${one ? m.tone : 'neutral'}`} data-ask>
+    <details id={monthCardId(m)} className={`card ya-month ya-${one ? m.tone : 'neutral'}`} data-ask>
       <summary className="ya-month-head">
         <span className="ya-month-name">
           <b>{m.label}</b> {one && m.arts.length > 0 && <span className={`ya-tone ${m.tone}`}>{mark}</span>}
