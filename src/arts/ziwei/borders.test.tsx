@@ -48,7 +48,7 @@ describe('the hour', () => {
 
 describe('the two charts', () => {
   it('are not offered to a birth well inside its two hours', () => {
-    // Po's own birth is one: 09:31 on the clock is 09:13 by the sun, 13 minutes after a change.
+    // Test's own birth is one: 09:31 on the clock is 09:13 by the sun, 13 minutes after a change.
     expect(ziweiBorders(chartOf(form('1994-04-15', '10:20')))).toEqual([])
     expect(ziweiBorders(chartOf(form('1994-04-15', '09:31'))).map((b) => b.kind)).toEqual(['hour'])
   })

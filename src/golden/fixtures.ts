@@ -38,11 +38,11 @@ export interface GoldenPerson {
 // The same three people as src/reading/snapshot.test.ts.
 export const PEOPLE: GoldenPerson[] = [
   {
-    id: 'po',
-    name: 'Po',
+    id: 'test',
+    name: 'Test',
     birthName: 'Somchai Jaidee',
     input: { date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: true, ziHourRule: 'next-day' },
-    form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male' },
+    form: { name: 'Test', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male' },
   },
   {
     id: 'london',

@@ -48,7 +48,7 @@ const BANNED = [
 const base = (date: ChartInput['date'], time: ChartInput['time'], timeZone: string, gender: ChartInput['gender']) =>
   computeChart({ date, time, timeZone, gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
 
-const po = base({ year: 1994, month: 4, day: 15 }, { hour: 9, minute: 31 }, 'Asia/Bangkok', 'male')
+const testPerson = base({ year: 1994, month: 4, day: 15 }, { hour: 9, minute: 31 }, 'Asia/Bangkok', 'male')
 const london = base({ year: 1987, month: 11, day: 3 }, { hour: 22, minute: 10 }, 'Europe/London', 'female')
 const tokyo = base({ year: 2000, month: 2, day: 29 }, { hour: 5, minute: 45 }, 'Asia/Tokyo', 'male')
 const today = new Date('2026-12-15T05:00:00Z')
@@ -68,8 +68,8 @@ function check(r: Reading) {
 }
 
 const cases: [string, ReturnType<typeof base>, NameEntry][] = [
-  ['Po, name, nickname and Thai name', po, { birth: 'Somchai Jaidee', current: 'Po Jaidee', thai: 'สมชาย ใจดี' }],
-  ['Po, date only', po, {}],
+  ['Test, name, nickname and Thai name', testPerson, { birth: 'Somchai Jaidee', current: 'Test Jaidee', thai: 'สมชาย ใจดี' }],
+  ['Test, date only', testPerson, {}],
   ['London, three names', london, { birth: 'Eleanor Mary Whitfield', current: 'Ellie Carter' }],
   ['Tokyo, leap day', tokyo, { birth: 'Kenji Yamamoto' }],
   ['Tokyo, Thai script only', tokyo, { thai: 'มิลิน ถิ่นไทใจดี' }],
@@ -83,7 +83,7 @@ describe('numerology plain English', () => {
     })
 
   it('different people get different plain text', () => {
-    const a = numerologyReading(numerologyChart(po, { birth: 'Somchai Jaidee' }, today))
+    const a = numerologyReading(numerologyChart(testPerson, { birth: 'Somchai Jaidee' }, today))
     const b = numerologyReading(numerologyChart(london, { birth: 'Eleanor Mary Whitfield' }, today))
     const c = numerologyReading(numerologyChart(tokyo, { birth: 'Kenji Yamamoto' }, today))
     expect(new Set([a.plainHeadline, b.plainHeadline, c.plainHeadline]).size).toBe(3)
@@ -93,8 +93,8 @@ describe('numerology plain English', () => {
     expect(lp(a)).not.toBe(lp(b))
   })
 
-  it("Po's plain reading matches the detail", () => {
-    const r = numerologyReading(numerologyChart(po, { birth: 'Somchai Jaidee' }, today))
+  it("Test's plain reading matches the detail", () => {
+    const r = numerologyReading(numerologyChart(testPerson, { birth: 'Somchai Jaidee' }, today))
     expect(r.headline).toContain('Life Path 15/6')
     expect(r.plainHeadline).toContain('natural carer')
     expect(r.plainHeadline).toContain('2026 is a slower year for patience and teamwork')

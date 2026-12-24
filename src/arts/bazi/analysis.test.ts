@@ -15,7 +15,7 @@ import { computeChart, type ChartInput } from '../../chart/engine/chart.ts'
 
 // Reference chart: 15 April 1994, 09:31, Bangkok, male. 甲戌 戊辰 辛未 癸巳.
 // The Ten Gods percentages, strength and useful elements below match bazi.fengshuix.com.
-const po: SimplePillar[] = [
+const testPerson: SimplePillar[] = [
   { key: 'year', stem: '甲', branch: '戌' },
   { key: 'month', stem: '戊', branch: '辰' },
   { key: 'day', stem: '辛', branch: '未' },
@@ -23,7 +23,7 @@ const po: SimplePillar[] = [
 ]
 
 describe('chart analysis', () => {
-  const a = analyseChart(po, { gender: 'male', birthYear: 1994 })
+  const a = analyseChart(testPerson, { gender: 'male', birthYear: 1994 })
 
   it('scores Ten Gods like the reference site', () => {
     const pct = Object.fromEntries(a.tenGods.map((g) => [g.key, g.percent]))
@@ -76,7 +76,7 @@ describe('chart analysis', () => {
 
   it('rates yearly pillars against the chart', () => {
     expect(yearPillar(2026)).toEqual({ stem: '丙', branch: '午' })
-    const ys = flowYears(2024, 2028, 1994, po, a.strength)
+    const ys = flowYears(2024, 2028, 1994, testPerson, a.strength)
     expect(ys).toHaveLength(5)
     // 2024 甲辰 clashes the year branch 戌
     expect(ys[0].relations.some((r) => r.type === 'clash')).toBe(true)
@@ -107,7 +107,7 @@ describe('patterns, stars and stretches checked against the books', () => {
 
   it('counts a frame by the element it builds', () => {
     // 2026 completes 巳午未, a full Fire frame, and Fire is an element this chart should avoid.
-    const f = assessPillar('丙', '午', po, analyseChart(po).strength)
+    const f = assessPillar('丙', '午', testPerson, analyseChart(testPerson).strength)
     expect(f.relations.some((r) => r.type === 'directional' && r.note === 'Fire')).toBe(true)
     expect(f.score).toBeLessThan(-2.5)
     expect(f.verdict).toBe('challenging')
@@ -128,7 +128,7 @@ describe('patterns, stars and stretches checked against the books', () => {
   })
 
   it('gives a true reason for a colour that is not for its occasion', () => {
-    const s = analyseChart(po).strength
+    const s = analyseChart(testPerson).strength
     const career = chineseLuck('Metal', s, 'male').rows.find((r) => r.occasion.en.startsWith('Work'))!
     expect(career.why!.en).toBe('your element for work and rank (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead')
     for (const st of ['甲子 丙寅 乙丑 丁亥', '丁卯 丙午 癸卯 甲寅', '壬申 壬子 丙子 癸巳']) {

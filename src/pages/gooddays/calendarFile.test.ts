@@ -53,10 +53,10 @@ describe('calendar file', () => {
   })
 
   it('makes one event per day, timed at the best stretch or all day when there is none', () => {
-    const common = { purpose: { id: 'contract', en: 'Sign a contract' }, place: BKK, name: 'Po', waking: true, key: 'all' }
+    const common = { purpose: { id: 'contract', en: 'Sign a contract' }, place: BKK, name: 'Test', waking: true, key: 'all' }
     const timed = dayEvents([day([art({ slots: [slot(540, 660, 'good')], best: '09:00–11:00' })])], { ...common, shape: 'best' })[0]
     expect(timed).toMatchObject({ from: 540, to: 660, title: 'Sign a contract: good time', uid: '20270108-contract-all@destiny-atlas' })
-    expect(timed.description).toContain('for Po')
+    expect(timed.description).toContain('for Test')
     expect(timed.description).toContain('Chinese: Good. Best time 09:00–11:00. A good day.')
     const noSlots = dayEvents([day([art({ art: 'numerology' })])], { ...common, shape: 'best' })[0]
     expect(noSlots.from).toBeUndefined()

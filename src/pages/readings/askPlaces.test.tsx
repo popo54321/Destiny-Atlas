@@ -22,7 +22,7 @@ afterEach(reset)
 
 function show(el: ReactElement, lens: string) {
   choose(lens)
-  const people = [form('Po', '1994-04-15'), form('Qi', '1996-08-20')].map((f, i) => ({ id: `p${i}`, form: f, updated: '2026-12-01T00:00:00.000Z' }))
+  const people = [form('Test', '1994-04-15'), form('Qi', '1996-08-20')].map((f, i) => ({ id: `p${i}`, form: f, updated: '2026-12-01T00:00:00.000Z' }))
   localStorage.setItem('bazi.people.v1', JSON.stringify({ people, activeId: 'p0', meId: 'p0' }))
   _resetPeopleCache()
   _resetLensCache()
@@ -82,9 +82,9 @@ describe('Ask AI on the reading pages', () => {
     for (const c of cards) {
       const [{ text }, ...more] = asked(c)
       expect(more).toEqual([])
-      expect(text).toContain('Po: born 1994-04-15')
+      expect(text).toContain('Test: born 1994-04-15')
       expect(text).toContain('Qi: born 1996-08-20')
-      expect(text).toContain('Part of: Po and Qi · Partner or marriage')
+      expect(text).toContain('Part of: Test and Qi · Partner or marriage')
       expect(text).not.toContain('see the advice above')
     }
     const whole = asked(box.querySelector('.mt-summary')!)

@@ -13,7 +13,7 @@ const BANNED = [
 
 const base = { gender: 'female' as const, useTrueSolarTime: false, ziHourRule: 'next-day' as const }
 const inputs: Record<string, ChartInput> = {
-  po: { ...base, gender: 'male', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 },
+  testPerson: { ...base, gender: 'male', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 },
   london: { ...base, date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.1278, latitude: 51.5074 },
   tokyo: { ...base, date: { year: 2000, month: 2, day: 29 }, time: { hour: 5, minute: 45 }, timeZone: 'Asia/Tokyo', longitude: 139.69, latitude: 35.68 },
   newYork: { ...base, date: { year: 1969, month: 7, day: 20 }, time: { hour: 16, minute: 17 }, timeZone: 'America/New_York', longitude: -74.006, latitude: 40.7128 },
@@ -40,11 +40,11 @@ describe('Western reading in plain English', () => {
     })
   }
   it('changes with the chart', () => {
-    expect(readings.po.plainHeadline).toContain('Aries')
+    expect(readings.testPerson.plainHeadline).toContain('Aries')
     expect(readings.london.plainHeadline).toContain('Scorpio')
     expect(readings.tokyo.plainHeadline).toContain('Pisces')
     const love = (k: string) => readings[k].sections.find((s) => s.id === 'love')!.plain!.join(' ')
-    expect(love('po')).not.toEqual(love('london'))
+    expect(love('testPerson')).not.toEqual(love('london'))
   })
   it('says when there is no birth time', () => {
     const core = readings.noTime.sections.find((s) => s.id === 'core')!.plain!.join(' ')
@@ -54,7 +54,7 @@ describe('Western reading in plain English', () => {
 
 describe('the audit of December 2026 (J37)', () => {
   const now = (d: string, lang: 'en' | 'th' = 'en') => {
-    const b = computeChart(inputs.po)
+    const b = computeChart(inputs.testPerson)
     return westernReading(westernChart(b.utcMillis, { timeKnown: true, latitude: 13.75, longitude: 100.5 }), new Date(d), lang).sections.find((s) => s.id === 'now')!
   }
   it('says which of the big turning points is already past', () => {

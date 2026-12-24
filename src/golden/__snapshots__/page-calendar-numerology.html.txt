@@ -46,8 +46,8 @@
 </select>
 </label>
 </div>
-<p class="small">2026 is a Universal Year 1 and December a Universal Month 4: the mood everyone shares.<!-- --> <!-- -->For Po (Life Path 15/6): Personal Year<!-- --> <b>11/2</b>, a year of patience and partnership; Personal Month <b>5</b>, expect change, movement and new contacts.</p>
-<p class="small muted">Each day shows its Universal Day number (U), the same for everyone.<!-- --> <!-- -->The large number is Po&#x27;s Personal Day (birth month + birth day + the date, reduced). Gold marks days that equal the Life Path; green edges mark days in the same number family (1-5-7, 2-4-8 or 3-6-9), which flow easily; broken red edges mark days that equal the current Challenge number, when that lesson tends to show up. Numerology has no truly bad days, only days that suit some things better than others.</p>
+<p class="small">2026 is a Universal Year 1 and December a Universal Month 4: the mood everyone shares.<!-- --> <!-- -->For Test (Life Path 15/6): Personal Year<!-- --> <b>11/2</b>, a year of patience and partnership; Personal Month <b>5</b>, expect change, movement and new contacts.</p>
+<p class="small muted">Each day shows its Universal Day number (U), the same for everyone.<!-- --> <!-- -->The large number is Test&#x27;s Personal Day (birth month + birth day + the date, reduced). Gold marks days that equal the Life Path; green edges mark days in the same number family (1-5-7, 2-4-8 or 3-6-9), which flow easily; broken red edges mark days that equal the current Challenge number, when that lesson tends to show up. Numerology has no truly bad days, only days that suit some things better than others.</p>
 <div class="grid">
 <div class="wd">Sun</div>⟦WlTlGH3⟧
 <div class="wd">Mon</div>⟦JDJR9jp⟧
@@ -307,8 +307,8 @@
 </select>
 </label>
 </div>
-<p class="small">ปี 2569 เป็นเลขปีสากล 1 และเดือนDecemberเป็นเลขเดือนสากล 4 มีผลกับทุกคนเหมือนกัน<!-- --> <!-- -->สำหรับ Po (เลขเส้นทางชีวิต 15/6) เลขปีส่วนตัว<!-- --> <b>11/2</b> a year of patience and partnership เลขเดือนส่วนตัว <b>5</b> เหมาะจะexpect change, movement and new contacts</p>
-<p class="small muted">แต่ละวันแสดงเลขวันสากล (U) ซึ่งเหมือนกันทุกคน<!-- --> <!-- -->เลขตัวใหญ่คือเลขวันส่วนตัวของPo (เดือนเกิด + วันเกิด + วันที่นั้น แล้วลดเป็นเลขหลักเดียว) สีทองคือวันที่ตรงกับเลขเส้นทางชีวิต ขอบเขียวคือวันที่อยู่กลุ่มเลขเดียวกัน (1-5-7 2-4-8 หรือ 3-6-9) ทำอะไรมักราบรื่น เส้นประสีแดงคือวันที่ตรงกับเลขบททดสอบตอนนี้ อาจเจอเรื่องที่ต้องฝึก เลขศาสตร์ไม่มีวันร้ายจริงๆ มีแต่วันที่เหมาะกับบางเรื่องมากกว่า</p>
+<p class="small">ปี 2569 เป็นเลขปีสากล 1 และเดือนDecemberเป็นเลขเดือนสากล 4 มีผลกับทุกคนเหมือนกัน<!-- --> <!-- -->สำหรับ Test (เลขเส้นทางชีวิต 15/6) เลขปีส่วนตัว<!-- --> <b>11/2</b> a year of patience and partnership เลขเดือนส่วนตัว <b>5</b> เหมาะจะexpect change, movement and new contacts</p>
+<p class="small muted">แต่ละวันแสดงเลขวันสากล (U) ซึ่งเหมือนกันทุกคน<!-- --> <!-- -->เลขตัวใหญ่คือเลขวันส่วนตัวของTest (เดือนเกิด + วันเกิด + วันที่นั้น แล้วลดเป็นเลขหลักเดียว) สีทองคือวันที่ตรงกับเลขเส้นทางชีวิต ขอบเขียวคือวันที่อยู่กลุ่มเลขเดียวกัน (1-5-7 2-4-8 หรือ 3-6-9) ทำอะไรมักราบรื่น เส้นประสีแดงคือวันที่ตรงกับเลขบททดสอบตอนนี้ อาจเจอเรื่องที่ต้องฝึก เลขศาสตร์ไม่มีวันร้ายจริงๆ มีแต่วันที่เหมาะกับบางเรื่องมากกว่า</p>
 <div class="grid">
 ⟦WlTlGH3⟧
 ⟦JDJR9jp⟧

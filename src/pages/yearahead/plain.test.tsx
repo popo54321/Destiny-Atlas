@@ -47,7 +47,7 @@ describe('Year ahead in plain words', () => {
     localStorage.setItem(
       'bazi.people.v1',
       JSON.stringify({
-        people: [{ id: 'p1', form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 }],
+        people: [{ id: 'p1', form: { name: 'Test', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 }],
         activeId: 'p1',
         meId: 'p1',
       }),

@@ -28,7 +28,7 @@ function show(el: ReactElement, lang: 'en' | 'th', lens: object) {
   localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
   localStorage.setItem(
     'bazi.people.v1',
-    JSON.stringify({ people: [{ id: 'po', form: form('Po', '1994-04-15', '09:31', 'male'), updated: '2026-12-01T00:00:00.000Z' }, { id: 'qi', form: form('Qi', '1996-08-20', '14:00', 'female'), updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }),
+    JSON.stringify({ people: [{ id: 'test', form: form('Test', '1994-04-15', '09:31', 'male'), updated: '2026-12-01T00:00:00.000Z' }, { id: 'qi', form: form('Qi', '1996-08-20', '14:00', 'female'), updated: '2026-12-01T00:00:00.000Z' }], activeId: 'test', meId: 'test' }),
   )
   _resetPeopleCache()
   _resetLensCache()
@@ -120,7 +120,7 @@ describe('Readings, answer first', () => {
 describe('Compatibility, answer first', () => {
   it('opens on one card, with the people behind Adjust and the detail under Why?', () => {
     show(<MatchPage />, 'en', { lens: 'all', combine: true, chosen: true })
-    expect(box.querySelector('.mt-adjust')!.textContent).toContain('Po and Qi · Partner or marriage')
+    expect(box.querySelector('.mt-adjust')!.textContent).toContain('Test and Qi · Partner or marriage')
     expect([...box.querySelectorAll('select')]).toEqual([])
     const cards = [...box.querySelectorAll('.match-page > .card, .match-page > [data-ask] > .card')]
     expect(cards).toHaveLength(1)
@@ -144,7 +144,7 @@ describe('Compatibility, answer first', () => {
     const card = box.querySelector('.mt-summary')!
     expect(card.querySelector('.mt-tone')).toBeNull()
     expect(card.querySelectorAll('.mt-bar-row').length).toBeGreaterThan(1)
-    expect(box.querySelector('.mt-adjust')!.textContent).toContain('Po กับ Qi')
+    expect(box.querySelector('.mt-adjust')!.textContent).toContain('Test กับ Qi')
   })
 })
 

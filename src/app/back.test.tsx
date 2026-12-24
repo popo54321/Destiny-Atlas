@@ -48,7 +48,7 @@ describe('the places', () => {
 
 describe('the avatar letter', () => {
   it('takes the first letter, or a Thai syllable start', () => {
-    expect(initialOf('po')).toBe('P')
+    expect(initialOf('test')).toBe('T')
     expect(initialOf('  Qiqi ')).toBe('Q')
     expect(initialOf('เอ')).toBe('เอ')
     expect(initialOf('สมชาย')).toBe('ส')

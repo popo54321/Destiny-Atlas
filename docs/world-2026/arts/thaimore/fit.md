@@ -273,7 +273,7 @@ In `FestivalDetail` (`FestivalsPage.tsx`), a part of its own after "When", only 
 
 ### Your birthday
 
-In `BirthdayPage.tsx`, a part after the chedi: "นางสงกรานต์ตอนคุณเกิด" / "Your Songkran lady". For Po, born 15 April 1994: มณฑาเทวี, of Songkran 2537.
+In `BirthdayPage.tsx`, a part after the chedi: "นางสงกรานต์ตอนคุณเกิด" / "Your Songkran lady". For the test person, born 15 April 1994: มณฑาเทวี, of Songkran 2537.
 
 - **"คนละเรื่องกับวันเกิดของคุณ" / "This isn't your weekday of birth"** must be the second line. The whole page is about the weekday you were born, and she has a weekday of her own.
 - **It is the third year change on this page.** Someone born on 10 January 1990 has the lady of 1989. Someone born on 13 April can have the new animal and last year's lady. Say "ปีของเธอเริ่มตอนดวงอาทิตย์ย้ายเข้าราศีเมษ" in the small print.

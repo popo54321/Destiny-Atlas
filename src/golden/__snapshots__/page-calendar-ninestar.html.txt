@@ -52,7 +52,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Po<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a broken red edge days whose star presses on yours.</p>⟦1LwXbeD⟧
+<p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Test<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a broken red edge days whose star presses on yours.</p>⟦9f1RSzY⟧
 <details class="fold jp-lucky">⟦7pkY6L0⟧
 <summary class="fold-summary">⟦Hs-_0rx⟧
 <span class="fold-title">Next lucky days in Japan</span>⟦88XmgXm⟧
@@ -450,7 +450,7 @@
 </select>
 </label>
 </div>
-⟦1LwXbeD⟧
+⟦9f1RSzY⟧
 ⟦7pkY6L0⟧
 ⟦Hs-_0rx⟧
 ⟦88XmgXm⟧

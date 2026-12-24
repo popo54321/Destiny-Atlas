@@ -8,16 +8,16 @@ import { westernPerson } from './lucky.ts'
 import { westernReading } from './reading.ts'
 import { SIGNS, angles, place, pointLon } from '../../astro/ephemeris.ts'
 
-const po = westernChart(Date.UTC(1994, 3, 15, 2, 31), { timeKnown: true, latitude: 13.75, longitude: 100.5 })
+const testPerson = westernChart(Date.UTC(1994, 3, 15, 2, 31), { timeKnown: true, latitude: 13.75, longitude: 100.5 })
 
 describe('western chart', () => {
   it('places the Sun, Moon and rising sign', () => {
-    const sun = po.planets[0]
+    const sun = testPerson.planets[0]
     expect(sun.sign).toBe('Aries')
     expect(sun.degree).toBe(24)
-    expect(po.planets[1].sign).toBe('Gemini')
-    expect(po.asc!.sign).toBe('Gemini')
-    expect(po.mc!.sign).toBe('Pisces')
+    expect(testPerson.planets[1].sign).toBe('Gemini')
+    expect(testPerson.asc!.sign).toBe('Gemini')
+    expect(testPerson.mc!.sign).toBe('Pisces')
   })
   it('gives the standard ascendant for Greenwich at J2000', () => {
     const a = angles(new Date(Date.UTC(2000, 0, 1, 12)), 51.4769, 0)
@@ -25,15 +25,15 @@ describe('western chart', () => {
     expect(a.asc).toBeLessThan(25)
   })
   it('marks Jupiter retrograde and Mars at home in Aries', () => {
-    expect(po.planets.find((p) => p.key === 'Jupiter')!.retrograde).toBe(true)
-    expect(po.planets.find((p) => p.key === 'Mars')!.dignity).toBe('domicile')
+    expect(testPerson.planets.find((p) => p.key === 'Jupiter')!.retrograde).toBe(true)
+    expect(testPerson.planets.find((p) => p.key === 'Mars')!.dignity).toBe('domicile')
   })
   it('finds house cusps that run in order', () => {
-    const c = po.cusps!
+    const c = testPerson.cusps!
     for (let i = 0; i < 12; i++) expect(((c[(i + 1) % 12] - c[i] + 360) % 360)).toBeLessThan(90)
   })
   it('writes a full reading', () => {
-    const r = westernReading(po, new Date(2026, 11, 15))
+    const r = westernReading(testPerson, new Date(2026, 11, 15))
     expect(r.headline).toContain('Sun in Aries')
     expect(r.headline).toContain('Gemini rising')
     for (const s of r.sections) for (const p of [...s.paragraphs, ...(s.bullets ?? [])]) expect(p.length).toBeGreaterThan(10)
@@ -60,15 +60,15 @@ describe('points and dates that were wrong', () => {
   })
   it('gives the moment Jupiter and Saturn come back, not the end of a five-day step', () => {
     for (const body of ['Jupiter', 'Saturn'] as const) {
-      const target = po.planets.find((p) => p.key === body)!.lon
-      const back = returns(po, body, 2000, 2060)
+      const target = testPerson.planets.find((p) => p.key === body)!.lon
+      const back = returns(testPerson, body, 2000, 2060)
       expect(back.length).toBeGreaterThan(1)
       for (const d of back) expect(Math.abs(((pointLon(body, d) - target + 540) % 360) - 180)).toBeLessThan(0.001)
     }
   })
   it('dates the solar return by the Sun', () => {
-    expect(solarReturn(po, 2028).toISOString().slice(0, 10)).toBe('2028-04-14')
-    for (let y = 1990; y < 2060; y++) expect(Math.abs(pointLon('Sun', solarReturn(po, y)) - po.planets[0].lon)).toBeLessThan(0.002)
+    expect(solarReturn(testPerson, 2028).toISOString().slice(0, 10)).toBe('2028-04-14')
+    for (let y = 1990; y < 2060; y++) expect(Math.abs(pointLon('Sun', solarReturn(testPerson, y)) - testPerson.planets[0].lon)).toBeLessThan(0.002)
   })
   it('calls it a day birth by the horizon in every house system', () => {
     for (let m = 0; m < 1440; m += 5) {
@@ -80,13 +80,13 @@ describe('points and dates that were wrong', () => {
     }
   })
   it('says an even split is even', () => {
-    expect(po.hemispheres).toMatchObject({ east: 5, west: 5 })
-    const plain = westernReading(po).sections.find((s) => s.id === 'balance')!.plain!.join(' ')
+    expect(testPerson.hemispheres).toMatchObject({ east: 5, west: 5 })
+    const plain = westernReading(testPerson).sections.find((s) => s.id === 'balance')!.plain!.join(' ')
     expect(plain).not.toContain('You grow most through other people')
     expect(plain).toContain('about half and half')
   })
   it('reads the strength of the Sun and the Moon', () => {
-    const r = westernReading(po)
+    const r = westernReading(testPerson)
     expect(r.sections.find((s) => s.id === 'core')!.paragraphs[0]).toContain('exalted')
     expect(r.sections.find((s) => s.id === 'planets')!.plain!.join(' ')).toContain('core self')
   })

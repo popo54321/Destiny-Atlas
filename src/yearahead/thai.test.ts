@@ -41,7 +41,7 @@ describe('Year ahead in Thai', () => {
   })
 
   it('keeps the English for English', () => {
-    const p = gdPerson(computeChart({ ...base, ...people[0] }), 'Po')
+    const p = gdPerson(computeChart({ ...base, ...people[0] }), 'Test')
     const en = yearAhead(p, { year: 2027, month: 1 })
     expect(en.months[0].label).toBe('January 2027')
     expect(en.months[0].arts.find((a) => a.art === 'numerology')!.term).toBe('Personal Month 4')

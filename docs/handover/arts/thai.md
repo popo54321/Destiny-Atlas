@@ -73,7 +73,7 @@ Code: `src/arts/thai/`. Pages take its rules from `src/arts/thaiRules.ts` and `p
 
 ## Checks
 
-Po's chart: a Friday birth, Taurus rising, Sun in Aries, Saturn เกษตร, ขึ้น 5 ค่ำ เดือน 5, ปีจอ.
+The test chart: a Friday birth, Taurus rising, Sun in Aries, Saturn เกษตร, ขึ้น 5 ค่ำ เดือน 5, ปีจอ.
 
 ## Limits
 

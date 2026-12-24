@@ -52,7 +52,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">For Po. Each day falls in one palace of the chart (流日), counted from the month&#x27;s palace (流月). The day&#x27;s heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day&#x27;s palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day&#x27;s palace. This is a simple guide built on the classical method.</p>⟦q4VTmku⟧
+<p class="small muted">For Test. Each day falls in one palace of the chart (流日), counted from the month&#x27;s palace (流月). The day&#x27;s heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day&#x27;s palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day&#x27;s palace. This is a simple guide built on the classical method.</p>⟦mDCSFk-⟧
 <div class="grid">
 <div class="wd">Sun</div>⟦WlTlGH3⟧
 <div class="wd">Mon</div>⟦JDJR9jp⟧
@@ -293,7 +293,7 @@
 </select>
 </label>
 </div>
-⟦q4VTmku⟧
+⟦mDCSFk-⟧
 <div class="grid">
 ⟦WlTlGH3⟧
 ⟦JDJR9jp⟧

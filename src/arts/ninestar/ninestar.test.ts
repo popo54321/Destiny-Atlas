@@ -4,7 +4,7 @@ import { STARS, board, dayInfo, japaneseDayStar, monthPeriod, monthStar, nineSta
 import { dayStar } from '../../core/luoshu/index.ts'
 import { nineStarReading, nineStarText } from './reading.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -97,8 +97,8 @@ describe('Japanese calendar days, December 2026', () => {
 })
 
 describe('Nine Star Ki profile', () => {
-  const c = nineStarChart(po)
-  it('works out Po\'s stars', () => {
+  const c = nineStarChart(testPerson)
+  it('works out Test\'s stars', () => {
     expect(c).toMatchObject({ honmei: 6, getsumei: 3, keisha: 'NE', solarYear: 1994 })
   })
   it('gives the usual tilt when the year and month stars are the same', () => {
@@ -106,7 +106,7 @@ describe('Nine Star Ki profile', () => {
     const tilt: Record<number, string | null> = {}
     for (let y = 1980; y < 1989; y++)
       for (let m = 1; m <= 12; m++) {
-        const p = nineStarChart(computeChart({ ...po.input, date: { year: y, month: m, day: 20 } }))
+        const p = nineStarChart(computeChart({ ...testPerson.input, date: { year: y, month: m, day: 20 } }))
         if (p.honmei === p.getsumei) tilt[p.honmei] = p.keisha
       }
     expect(tilt).toEqual({ 1: 'S', 2: 'NW', 3: 'SE', 4: 'E', 5: null, 6: 'SW', 7: 'NE', 8: 'W', 9: 'N' })
@@ -157,6 +157,6 @@ describe('Nine Star Ki profile', () => {
     const r = nineStarReading(c, today)
     expect(r.sections.map((s) => s.id)).toEqual(['core', 'character', 'life', 'compat', 'year', 'nextyear', 'months', 'advice'])
     expect(r.sections.find((s) => s.id === 'months')!.bullets).toHaveLength(12)
-    expect(nineStarText(c, 'Po', today)).toContain('六白金星')
+    expect(nineStarText(c, 'Test', today)).toContain('六白金星')
   })
 })

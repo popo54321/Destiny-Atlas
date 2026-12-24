@@ -5,7 +5,7 @@
 <h2>Year ahead<span class="small muted plain-term" lang="zh">流年</span>
 </h2>
 <div class="adjust-row">⟦DUE3i2d⟧
-<span class="small adjust-summary">12 months for Po, from December 2026</span>
+<span class="small adjust-summary">12 months for Test, from December 2026</span>
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
 <div class="card ya-year">⟦7bQvpSD⟧
@@ -2453,7 +2453,7 @@
 <h2>ดวง 12 เดือนข้างหน้า<span class="small muted plain-term" lang="zh">流年</span>
 </h2>
 ⟦DUE3i2d⟧
-<span class="small adjust-summary">12 เดือนของ Po เริ่มตั้งแต่December 2026</span>
+<span class="small adjust-summary">12 เดือนของ Test เริ่มตั้งแต่December 2026</span>
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 ⟦7bQvpSD⟧

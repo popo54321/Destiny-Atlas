@@ -39,6 +39,14 @@ As of 24 December 2026:
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
 
+### 2026-12-24: The test person no longer carries Po's name
+
+- **Asked for:** take Po's birth details out of the public notes; for the tests, "Just change the test name to "Test" will be fine" (Po).
+- **Changed:** the app's test person is now called "Test" in the test code, the scripts and the saved test outputs. Notes that said "Po's chart" beside birth details now say "the test chart" or "the test person". Three saved output files were renamed to match.
+- **Kept:** the test date, time and place, as a plain example with nobody's name on it, because the checked answers in the tests depend on them. The app itself is unchanged.
+- **Checked:** apart from the name and line wrapping, the saved outputs are the same as before.
+- **Not done:** the git history still holds the old text. Removing it means rewriting the history.
+
 ### 2026-12-24: Po is he/him
 
 - **Asked for:** "Fix all my pronounce to he/him" (Po).

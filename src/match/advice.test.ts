@@ -11,7 +11,7 @@ const person = (name: string, date: [number, number, number], time: [number, num
   return { ...gdPerson(chart, name)!, name } as MatchPerson
 }
 const today = new Date('2026-12-16T05:00:00Z')
-const po = person('Po', [1994, 4, 15], [9, 31], 'male')
+const testPerson = person('Test', [1994, 4, 15], [9, 31], 'male')
 const qi = person('Qi', [1996, 8, 20], [14, 0], 'female')
 const kim = person('Kim', [1988, 10, 3], [6, 15], 'female')
 
@@ -27,7 +27,7 @@ describe('compatibility advice', () => {
   })
 
   it('gives every hard point a topic, so each warning gets advice', () => {
-    for (const [a, b] of [[po, qi], [po, kim], [qi, kim]])
+    for (const [a, b] of [[testPerson, qi], [testPerson, kim], [qi, kim]])
       for (const purpose of PURPOSES)
         for (const art of compare(a, b, purpose, today).arts)
           for (const p of art.points) if (p.tone === 'hard' && !/lighter contacts|ติดต่อ/i.test(p.text)) expect(p.topic, `${art.name}: ${p.text}`).toBeTruthy()
@@ -35,12 +35,12 @@ describe('compatibility advice', () => {
 
   it('groups warnings with tips for the bond, and names roles', () => {
     for (const purpose of PURPOSES) {
-      const m = compare(po, kim, purpose, today)
-      const v = matchAdvice(m, po, kim)
+      const m = compare(testPerson, kim, purpose, today)
+      const v = matchAdvice(m, testPerson, kim)
       for (const x of v.watch) expect(x.tip).toBe(ADVICE_WORDS.en.tip[x.topic][bondOf(purpose)])
       expect(v.works.length + v.watch.length).toBeGreaterThan(0)
       expect(v.roles.flatMap((r) => r.roles).length + v.roleNotes.length).toBeGreaterThan(0)
-      const text = matchText(m, po, kim, adviceText(v))
+      const text = matchText(m, testPerson, kim, adviceText(v))
       if (v.watch.length) expect(text).toContain('What to watch:')
       expect(text).toContain('Who does what:')
     }

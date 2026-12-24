@@ -18,7 +18,7 @@ import { TH } from './words.th.ts'
 const today = new Date('2026-12-22T05:00:00Z')
 const born = (year: number, month: number, day: number, hour: number, minute: number, gender: 'male' | 'female'): ZiweiChart =>
   ziweiChart(computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' }))!
-const po = born(1994, 4, 15, 9, 31, 'male')
+const testPerson = born(1994, 4, 15, 9, 31, 'male')
 const w1965 = born(1965, 8, 20, 23, 40, 'female')
 const w2001 = born(2001, 6, 10, 14, 5, 'female')
 const met = (c: ZiweiChart, y: number) => overlaps(c, periodFor(c, y)).map((o) => `${o.id} ${c.palaces[o.pos].name}`)
@@ -29,15 +29,15 @@ const many = (n: number) => Array.from({ length: n }, (_, i) => {
 
 describe('birth, ten years and year', () => {
   it('finds where they meet, for the research’s own cases', () => {
-    expect(met(po, 2027)).toEqual(['doubleLu 交友', 'doubleJi 疾厄'])
-    expect(met(po, 2026)).toEqual(['jiOnLu 遷移'])
+    expect(met(testPerson, 2027)).toEqual(['doubleLu 交友', 'doubleJi 疾厄'])
+    expect(met(testPerson, 2026)).toEqual(['jiOnLu 遷移'])
     for (let y = 2023; y <= 2032; y++) expect(met(w2001, y), String(y)).toContain('jiOnJi 官祿')
     // The thing she is luckiest in is the thing under strain for ten years.
     const stem = decadeStem(w1965, periodFor(w1965, 2026))!
     expect(decadeOverlaps(w1965, stem).map((o) => `${o.id} ${w1965.palaces[o.pos].name}`)).toEqual(['jiOnLu 官祿'])
   })
   it('opens next year with the double luck and the double snag', () => {
-    const next = ziweiReading(po, today).sections.find((s) => s.id === 'nextyear')!
+    const next = ziweiReading(testPerson, today).sections.find((s) => s.id === 'nextyear')!
     expect(next.plain![1]).toContain('good luck comes twice in friends, colleagues')
     expect(next.plain![1]).toContain('snag comes twice in health and energy')
   })
@@ -67,8 +67,8 @@ describe('birth, ten years and year', () => {
   })
   it('names a half only when the stars are of one side', () => {
     // 1994: 天機 (south) alone in 父母; 紫微 (both) with 破軍 in 福德.
-    expect(halfOf(po, palaceOf(po, '父母').pos)).toBe('second')
-    expect(halfOf(po, palaceOf(po, '福德').pos)).toBeNull()
+    expect(halfOf(testPerson, palaceOf(testPerson, '父母').pos)).toBe('second')
+    expect(halfOf(testPerson, palaceOf(testPerson, '福德').pos)).toBeNull()
   })
   it('never says one area twice, or luck and a snag of it in two lines', () => {
     for (const c of many(200)) for (let y = 2026; y < 2030; y++) {
@@ -88,7 +88,7 @@ describe('birth, ten years and year', () => {
 
 describe('the year’s own twelve boxes', () => {
   it('counts anticlockwise from the year’s branch', () => {
-    const per = periodFor(po, 2027)
+    const per = periodFor(testPerson, 2027)
     expect(BRANCHES[yearBox(per, '命宮')]).toBe('未')
     expect(BRANCHES[yearBox(per, '兄弟')]).toBe('午')
     expect(BRANCHES[yearBox(per, '夫妻')]).toBe('巳')
@@ -120,11 +120,11 @@ describe('the year’s own twelve boxes', () => {
     expect([...seen].sort()).toEqual(['care', 'fairly', 'good', 'mixed', 'quiet', 'slow'])
   })
   it('gives love, work and money a line for this year and for next', () => {
-    const s = ziweiReading(po, today).sections.find((x) => x.id === 'yearareas')!
+    const s = ziweiReading(testPerson, today).sections.find((x) => x.id === 'yearareas')!
     expect(s.plain).toHaveLength(3)
     for (const [i, start] of ['In love', 'At work', 'With money'].entries()) expect(s.plain![i]).toMatch(new RegExp(`^${start}, this year .+\\. Next year .+\\.$`))
     expect(s.bullets).toHaveLength(24)
-    expect(yearArea(po, periodFor(po, 2026), '財帛').mark).toBe('good')
+    expect(yearArea(testPerson, periodFor(testPerson, 2026), '財帛').mark).toBe('good')
   })
 })
 
@@ -143,7 +143,7 @@ describe('areas with the boxes that reach them', () => {
     expect(new Set(texts).size).toBe(texts.length)
   })
   it('joins 武曲 and 七殺 in love into one answer', () => {
-    expect(readArea(po, palaceOf(po, '夫妻'), EN).like).toBe('You are drawn to capable, strong-minded people, so agree early who decides what.')
+    expect(readArea(testPerson, palaceOf(testPerson, '夫妻'), EN).like).toBe('You are drawn to capable, strong-minded people, so agree early who decides what.')
   })
   it('reads every box of many charts, and keeps health to rest and habits', () => {
     for (const c of many(200)) for (const n of PALACE_NAMES) {

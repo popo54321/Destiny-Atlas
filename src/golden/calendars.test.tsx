@@ -1,6 +1,6 @@
 // Golden output of the nine calendars for December 2026 and February 2027: each
 // calendar's month data, and each calendar page rendered to HTML in English and
-// Thai (Po saved as "me"; the pages open on the current month, December 2026).
+// Thai (Test saved as "me"; the pages open on the current month, December 2026).
 // See fixtures.ts for how to update after a meant change.
 import { describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
@@ -28,9 +28,9 @@ const MONTHS = [
   { year: 2027, month: 2 },
 ]
 const tag = (ym: { year: number; month: number }) => `${ym.year}-${String(ym.month).padStart(2, '0')}`
-const po = PEOPLE[0]
-const poChart = () => {
-  const by = Object.fromEntries(chartOf(po).pillars.map((p) => [p.key, `${p.stem}${p.branch}`]))
+const testPerson = PEOPLE[0]
+const testChart = () => {
+  const by = Object.fromEntries(chartOf(testPerson).pillars.map((p) => [p.key, `${p.stem}${p.branch}`]))
   return parseChart({ year: by.year, month: by.month, day: by.day, hour: by.hour })
 }
 const birthPlace = (p: (typeof PEOPLE)[number]): Place => ({ name: p.form.place!.name, latitude: p.input.latitude!, longitude: p.input.longitude!, timeZone: p.input.timeZone })
@@ -41,8 +41,8 @@ describe('golden: calendar month data', () => {
       const days = getCalendar(ym.year, { utcOffset: 7, month: ym.month })
       const terms = getSolarTerms(ym.year, 7).filter((t) => t.at.month === ym.month)
       const plainIn = { year: ym.year, utcOffset: 7, days, terms }
-      const withChart = { ...plainIn, chart: poChart() }
-      const out = [head('Markdown, no chart'), toMarkdown(plainIn), head('Markdown, Po'), toMarkdown(withChart), head('CSV, Po'), toCsv(withChart), head('Days'), stable(days)]
+      const withChart = { ...plainIn, chart: testChart() }
+      const out = [head('Markdown, no chart'), toMarkdown(plainIn), head('Markdown, Test'), toMarkdown(withChart), head('CSV, Test'), toCsv(withChart), head('Days'), stable(days)]
       await expect(out.join('\n')).toMatchFileSnapshot(`__snapshots__/calendar-chinese-${tag(ym)}.txt`)
     })
 

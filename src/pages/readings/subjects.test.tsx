@@ -3,7 +3,7 @@
 // its own when they are not, only the arts chosen under "What to see", and every answer with its why.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
-import { PO, box, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, draw, reset, savePeople } from '../../testing/page.tsx'
 import ReadPage from './ReadPage.tsx'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
@@ -22,7 +22,7 @@ function show(lang: 'en' | 'th', lens: object, timeUnknown = false) {
   vi.useFakeTimers({ now: new Date('2026-12-22T05:00:00Z') })
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
-  savePeople({ ...PO, timeUnknown })
+  savePeople({ ...TEST_PERSON, timeUnknown })
   draw(<ReadPage onEdit={() => {}} />)
 }
 const click = (text: string) => act(() => [...box.querySelectorAll<HTMLElement>('button, a')].find((b) => b.textContent?.trim() === text)!.click())

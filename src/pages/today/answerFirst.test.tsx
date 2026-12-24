@@ -7,7 +7,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { PO, box, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, draw, reset, savePeople } from '../../testing/page.tsx'
 import TodayPage from './TodayPage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
@@ -19,7 +19,7 @@ afterEach(reset)
 function show(lang: 'en' | 'th', lens: object) {
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.lens.v1', JSON.stringify(lens))
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   draw(<TodayPage />)
 }
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent?.includes(text))!

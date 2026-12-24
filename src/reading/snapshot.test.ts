@@ -28,7 +28,7 @@ const today = new Date('2026-12-15T05:00:00Z')
 
 const PEOPLE: { name: string; birthName: string; input: ChartInput }[] = [
   {
-    name: 'Po',
+    name: 'Test',
     birthName: 'Somchai Jaidee',
     input: { date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' },
   },

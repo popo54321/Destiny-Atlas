@@ -14,11 +14,11 @@ import { quickestOf3 } from './testTiming.ts'
 
 const birth = (year: number, month: number, day: number, hour: number, minute: number, gender: 'male' | 'female') =>
   computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
-const po = gdPerson(birth(1994, 4, 15, 9, 31, 'male'), 'Po') // a Friday birth
+const testPerson = gdPerson(birth(1994, 4, 15, 9, 31, 'male'), 'Test') // a Friday birth
 const sundayBorn = gdPerson(birth(1990, 1, 7, 10, 0, 'female'), 'Sunday')
 const DELHI: Place = { name: 'New Delhi', latitude: 28.61, longitude: 77.21, timeZone: 'Asia/Kolkata' }
 
-function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK, daytimeOnly = true): ArtDay {
+function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = testPerson, place: Place = BANGKOK, daytimeOnly = true): ArtDay {
   const [y, m, d] = iso.split('-').map(Number)
   const r = run(art, { date: { year: y, month: m, day: d }, iso: `${y}-${pad2(m)}-${pad2(d)}`, weekday: new Date(Date.UTC(y, m - 1, d)).getUTCDay(), purpose: PURPOSES.find((p) => p.id === purpose)!, person, place, daytimeOnly })
   if (!r) throw new Error(`${art} gave no verdict for ${iso}`)
@@ -57,18 +57,18 @@ describe.each(['thai', 'vedic'] as ArtId[])('%s slots', (art) => {
   it('cover the whole day in order and put the best time on good slots, with and without a person', () => {
     for (const iso of DATES)
       for (const purpose of PURPOSES_TRIED)
-        for (const person of [po, null])
+        for (const person of [testPerson, null])
           for (const daytimeOnly of [true, false]) {
             const r = day(art, iso, purpose, person, BANGKOK, daytimeOnly)
             wellFormed(r)
             bestOnGood(r)
           }
-    wellFormed(day(art, '2026-03-02', 'business', po, DELHI))
+    wellFormed(day(art, '2026-03-02', 'business', testPerson, DELHI))
   })
   it('stay quick over 120 days', () => {
     const purpose = PURPOSES.find((p) => p.id === 'contract')!
     const ms = quickestOf3((year) => {
-      const days = findDays([art], { purpose, from: { year, month: 2, day: 1 }, days: 120, person: po, place: BANGKOK })
+      const days = findDays([art], { purpose, from: { year, month: 2, day: 1 }, days: 120, person: testPerson, place: BANGKOK })
       expect(days.every((d) => d.arts[0].slots?.length)).toBe(true)
     })
     expect(ms).toBeLessThan(1000)
@@ -134,13 +134,13 @@ describe('Hindu choghadiya', () => {
   })
   it('marks Bhadra from 17:56 IST on 2 Mar 2026 poor and keeps the best window before it', () => {
     // goodreturns.in: Bhadra 2 Mar 17:55 – 3 Mar 05:28 IST (the case gooddays.test checks).
-    const r = day('vedic', '2026-03-02', 'business', po, DELHI)
+    const r = day('vedic', '2026-03-02', 'business', testPerson, DELHI)
     const v = slotAt(r.slots!, min('18:30'))
     expect(v.label).toContain('Vishti (Bhadra)')
     expect(v.rating).toBe('poor')
     expect(Math.abs(v.from - min('17:56'))).toBeLessThanOrEqual(1)
     // It runs on to 05:28 the next morning.
-    const next = day('vedic', '2026-03-03', 'business', po, DELHI).slots!
+    const next = day('vedic', '2026-03-03', 'business', testPerson, DELHI).slots!
     expect(next[0].label).toContain('Vishti (Bhadra)')
     expect(Math.abs(next[0].to - min('05:28'))).toBeLessThanOrEqual(2)
   })

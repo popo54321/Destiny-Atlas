@@ -46,7 +46,7 @@
 </select>
 </label>
 <label>Place<select>
-<option value="person" selected="">Bangkok (Po’s birth place)</option>⟦pMf6dEp⟧
+<option value="person" selected="">Bangkok (Test’s birth place)</option>⟦T-jhTlt⟧
 <option value="bangkok">Bangkok</option>
 <option value="pick">Where I live now…</option>⟦JudhOCH⟧
 </select>
@@ -62,10 +62,10 @@
 </i> <!-- -->avoid new starts (empty tithi, new moon, Bhadra or harsh yoga)</span>
 <span>
 <i class="vd-key good">
-</i> <!-- -->good for Po (Tara Bala and Chandra Bala both strong)</span>⟦ORwrIQb⟧
+</i> <!-- -->good for Test (Tara Bala and Chandra Bala both strong)</span>⟦3wTdHpo⟧
 <span>
 <i class="vd-key bad">
-</i> <!-- -->difficult for Po (bad star or Moon 8th)</span>⟦M0P0PW1⟧
+</i> <!-- -->difficult for Test (bad star or Moon 8th)</span>⟦JD1K_WV⟧
 <span>
 <b class="vd-mark holy">Ekadashi</b> <!-- -->fasting day and other holy days</span>
 <span>
@@ -353,7 +353,7 @@
 </select>
 </label>
 <label>สถานที่<select>
-⟦pMf6dEp⟧
+⟦T-jhTlt⟧
 <option value="bangkok">กรุงเทพฯ</option>
 ⟦JudhOCH⟧
 </select>
@@ -369,10 +369,10 @@
 </i> <!-- -->ไม่ควรเริ่มเรื่องใหม่</span>
 <span>
 <i class="vd-key good">
-⟦ORwrIQb⟧
+⟦3wTdHpo⟧
 <span>
 <i class="vd-key bad">
-⟦M0P0PW1⟧
+⟦JD1K_WV⟧
 <span>
 <b class="vd-mark holy">เอกาทศี</b> <!-- -->วันถือศีลอดและวันศักดิ์สิทธิ์อื่นๆ</span>
 <span>

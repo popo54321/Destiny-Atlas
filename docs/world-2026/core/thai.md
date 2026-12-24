@@ -308,7 +308,7 @@ Without a birth time, use A and ทักษา and invite the time: "ใส่�
 - **On the chart, one line:** "คำนวณแบบสุริยยาตร์ ซึ่งโหรไทยใช้กันมาแต่เดิม บางเว็บใช้แบบลาหิรี ลัคนาหรือดาวบางดวงจึงต่างกันได้". Tapping opens a two-column table: planet, sign by สุริยยาตร์, sign by ลาหิรี, with differences marked. The app already has both sums (`siderealLon`, `siderealAscendant` in `src/arts/vedic/vedic.ts`).
 - **If the rising sign differs:** say it first, and offer both descriptions, as the border warning does.
 - **Setting** "ปฏิทินดาว": สุริยยาตร์ (แบบไทยเดิม) or ลาหิรี (ตำแหน่งดาวจริง). With ลาหิรี, planets, ลัคนา, houses, standings, ตนุเศษ and transits change. **Never change** the lunar date, year animal, ทักษา, มหาทักษา, กาลโยค or ดิถี: they don't come from the planets' places. ฤกษ์บน does, so Good days stays on สุริยยาตร์ and says so.
-- **Rising sign, under Details:** show the 06:00 result when it differs. For Po's 15 April 2537, 09:31: พฤษภ 28°06′ by true sunrise, 24°07′ by 06:00, 24°27′ by ลาหิรี; all one sign. For 2 April 2504, 16:30: กันย์ 3°28′ and สิงห์ 20°28′ by ลาหิรี.
+- **Rising sign, under Details:** show the 06:00 result when it differs. For the test person's 15 April 2537, 09:31: พฤษภ 28°06′ by true sunrise, 24°07′ by 06:00, 24°27′ by ลาหิรี; all one sign. For 2 April 2504, 16:30: กันย์ 3°28′ and สิงห์ 20°28′ by ลาหิรี.
 - **Times:** where a move or ฤกษ์ has a time, a small note: "ปฏิทินโหรอาจเขียนเร็วกว่านี้ 18 นาที เพราะใช้เวลาเดิมของกรุงเทพฯ".
 
 ### 4. Jupiter, Saturn and Rahu through your houses

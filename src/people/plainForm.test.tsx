@@ -71,7 +71,7 @@ describe('Birth details in plain words', () => {
   })
 
   for (const [label, person] of [
-    ['Po', PEOPLE[0]],
+    ['Test', PEOPLE[0]],
     ['London 1987', PEOPLE[1]],
     ['Tokyo 2000, no birth time', PEOPLE[2]],
   ] as const) {

@@ -21,7 +21,7 @@ const base: ChartInput = {
   useTrueSolarTime: false,
   ziHourRule: 'next-day',
 }
-const po = ziweiChart(computeChart(base))!
+const testPerson = ziweiChart(computeChart(base))!
 const today = new Date('2026-12-15T05:00:00Z')
 
 describe('published example charts', () => {
@@ -65,57 +65,57 @@ describe('published example charts', () => {
   })
 })
 
-describe("Po's chart (15 April 1994, 09:31 Bangkok, male)", () => {
+describe("Test's chart (15 April 1994, 09:31 Bangkok, male)", () => {
   it('has the expected frame', () => {
-    expect(po.birth?.lunarText).toBe('甲戌 year, month 3, day 5')
-    expect(po.input.hourBranch).toBe('巳')
-    expect(`${po.palaces[po.ming].stem}${BRANCHES[po.ming]}`).toBe('乙亥')
-    expect(BRANCHES[po.body]).toBe('酉')
-    expect(po.palaces[po.body].name).toBe('夫妻')
-    expect(po.bureau.name).toBe('火六局')
-    expect([po.mingZhu, po.shenZhu]).toEqual(['巨門', '文昌'])
+    expect(testPerson.birth?.lunarText).toBe('甲戌 year, month 3, day 5')
+    expect(testPerson.input.hourBranch).toBe('巳')
+    expect(`${testPerson.palaces[testPerson.ming].stem}${BRANCHES[testPerson.ming]}`).toBe('乙亥')
+    expect(BRANCHES[testPerson.body]).toBe('酉')
+    expect(testPerson.palaces[testPerson.body].name).toBe('夫妻')
+    expect(testPerson.bureau.name).toBe('火六局')
+    expect([testPerson.mingZhu, testPerson.shenZhu]).toEqual(['巨門', '文昌'])
   })
   it('places the stars', () => {
-    expect(MAIN.map((s) => at(po, s)).join('')).toBe('丑子戌酉申巳卯辰巳午未申酉丑')
-    expect(['左輔', '右弼', '文昌', '文曲', '天魁', '天鉞', '祿存', '擎羊', '陀羅', '天馬', '火星', '鈴星', '地空', '地劫'].map((s) => at(po, s)).join('')).toBe('午申巳酉丑未寅卯丑申午申午辰')
-    expect(po.palaces[po.ming].stars.filter((s) => s.kind === 'main')).toEqual([])
-    const hua = po.palaces.flatMap((p) => p.stars.filter((s) => s.hua).map((s) => `${s.name}${s.hua}${p.branch}`))
+    expect(MAIN.map((s) => at(testPerson, s)).join('')).toBe('丑子戌酉申巳卯辰巳午未申酉丑')
+    expect(['左輔', '右弼', '文昌', '文曲', '天魁', '天鉞', '祿存', '擎羊', '陀羅', '天馬', '火星', '鈴星', '地空', '地劫'].map((s) => at(testPerson, s)).join('')).toBe('午申巳酉丑未寅卯丑申午申午辰')
+    expect(testPerson.palaces[testPerson.ming].stars.filter((s) => s.kind === 'main')).toEqual([])
+    const hua = testPerson.palaces.flatMap((p) => p.stars.filter((s) => s.hua).map((s) => `${s.name}${s.hua}${p.branch}`))
     expect(hua.sort()).toEqual(['廉貞祿巳', '破軍權丑', '武曲科酉', '太陽忌戌'].sort())
-    const zw = po.palaces[1].stars.find((s) => s.name === '紫微')
+    const zw = testPerson.palaces[1].stars.find((s) => s.name === '紫微')
     expect(zw?.brightness).toBe('廟')
-    expect(po.palaces[10].stars.find((s) => s.name === '太陽')?.brightness).toBe('不')
+    expect(testPerson.palaces[10].stars.find((s) => s.name === '太陽')?.brightness).toBe('不')
   })
   it('runs the periods clockwise from 6 (yang man, 火六局)', () => {
-    expect(po.forward).toBe(true)
-    expect(po.palaces[11].decade).toMatchObject({ start: 6, end: 15 })
-    expect(po.palaces[1].decade).toMatchObject({ start: 26, end: 35 })
-    expect(po.palaces[2].changsheng).toBe('長生')
-    expect(po.palaces[2].boshi).toBe('博士')
+    expect(testPerson.forward).toBe(true)
+    expect(testPerson.palaces[11].decade).toMatchObject({ start: 6, end: 15 })
+    expect(testPerson.palaces[1].decade).toMatchObject({ start: 26, end: 35 })
+    expect(testPerson.palaces[2].changsheng).toBe('長生')
+    expect(testPerson.palaces[2].boshi).toBe('博士')
     // 小限 for a 戌 year starts in 辰 at age 1 and runs clockwise for a man
-    expect(po.palaces[4].ages?.[0]).toBe(1)
-    const now = periodFor(po, 2026)
+    expect(testPerson.palaces[4].ages?.[0]).toBe(1)
+    const now = periodFor(testPerson, 2026)
     expect(now).toMatchObject({ age: 33, yearStem: '丙', yearBranch: '午', year: 6, minor: 0 })
     expect(now.decade?.pos).toBe(1)
     expect(now.yearHua.map((h) => `${h.star}${BRANCHES[h.pos]}`)).toEqual(['天同申', '天機子', '文昌巳', '廉貞巳'])
   })
   it('finds the 流月 and 流日 palaces (斗君 rule)', () => {
     // 斗君 for the 午 year: from 午 count back to month 3, then forward to 巳 hour → 酉 holds the first month.
-    expect(BRANCHES[monthPalace(po, '午', 1)]).toBe('酉')
-    const d = flowDay(po, 2026, 12, 15) // lunar 11/7, 癸亥 day
+    expect(BRANCHES[monthPalace(testPerson, '午', 1)]).toBe('酉')
+    const d = flowDay(testPerson, 2026, 12, 15) // lunar 11/7, 癸亥 day
     expect(d.lunar).toMatchObject({ month: 11, day: 7 })
     expect(BRANCHES[d.monthPos]).toBe('未')
     expect(BRANCHES[d.dayPos]).toBe('丑')
     expect(`${d.dayStem}${d.dayBranch}`).toBe('癸亥')
     expect(d.hua[0]).toMatchObject({ hua: '祿', star: '破軍' })
-    expect(flowMonth(po, 2026, 12)).toHaveLength(31)
+    expect(flowMonth(testPerson, 2026, 12)).toHaveLength(31)
   })
   it('writes a reading and chart text', () => {
-    const r = ziweiReading(po, today)
+    const r = ziweiReading(testPerson, today)
     expect(r.sections.map((s) => s.id)).toEqual(['core', 'life', 'body', 'palaces', 'areas', 'sihua', 'patterns', 'decade', 'year', 'nextyear', 'yearareas', 'advice'])
     expect(r.sections.find((s) => s.id === 'life')!.paragraphs[0]).toContain('no main star')
     expect(r.sections.find((s) => s.id === 'palaces')!.paragraphs).toHaveLength(12)
     expect(r.sections.find((s) => s.id === 'year')!.title).toContain('丙午')
-    const t = ziweiText(po, 'Po', today)
+    const t = ziweiText(testPerson, 'Test', today)
     expect(t).toContain('命宮 Life palace: 乙亥')
     expect(t).not.toContain('undefined')
     expect(JSON.stringify(r)).not.toContain('undefined')
@@ -172,7 +172,7 @@ describe('rules and settings', () => {
     const d = buildZiwei({ yearStem: '甲', yearBranch: '子', lunarMonth: 1, isLeap: false, lunarDay: 6, hourBranch: '子', gender: 'male', lunarYear: 1984 })
     expect([BRANCHES[d.ming], d.bureau.name, BRANCHES[d.ziwei], BRANCHES[d.tianfu]]).toEqual(['寅', '火六局', '寅', '寅'])
     expect(findPatterns(d).map((p) => p.id)).toContain('zifu-tong')
-    expect(findPatterns(po).map((p) => p.id)).not.toContain('zifu-tong')
+    expect(findPatterns(testPerson).map((p) => p.id)).not.toContain('zifu-tong')
   })
 })
 
@@ -182,7 +182,7 @@ describe('views', () => {
     const { createElement } = await import('react')
     const { default: ZiweiView } = await import('./ZiweiView.tsx')
     const { default: ZiweiCalendar } = await import('./ZiweiCalendar.tsx')
-    const html = renderToString(createElement(ZiweiView, { chart: computeChart(base), name: 'Po' }))
+    const html = renderToString(createElement(ZiweiView, { chart: computeChart(base), name: 'Test' }))
     expect(html).toContain('紫微斗數')
     expect(html).toContain('命宮')
     expect(renderToString(createElement(ZiweiView, { chart: computeChart({ ...base, time: null }) }))).toContain('needs the birth time')
@@ -197,8 +197,8 @@ describe('harsh stars and what 七殺 faces', () => {
     expect([brightMark('廟'), brightMark('陷')]).toEqual(['▲', '▼'])
     expect(brightWord({ name: '火星', kind: 'malefic', brightness: '廟' }, ZIWEI_VIEW.en)).toBe('well behaved')
     expect(brightWord({ name: '紫微', kind: 'main', brightness: '廟' }, ZIWEI_VIEW.en)).toBe('at its best')
-    const text = ziweiReading(po, today).sections.flatMap((x) => [...x.paragraphs, ...(x.bullets ?? [])]).join(' ')
-    const fallen = po.palaces.flatMap((p) => p.stars).filter((x) => x.kind === 'malefic' && (x.brightness === '陷' || x.brightness === '不'))
+    const text = ziweiReading(testPerson, today).sections.flatMap((x) => [...x.paragraphs, ...(x.bullets ?? [])]).join(' ')
+    const fallen = testPerson.palaces.flatMap((p) => p.stars).filter((x) => x.kind === 'malefic' && (x.brightness === '陷' || x.brightness === '不'))
     expect(fallen.length).toBeGreaterThan(0)
     expect(text).toContain('at its harshest here, so take care')
   })

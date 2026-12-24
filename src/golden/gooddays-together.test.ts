@@ -1,4 +1,4 @@
-// Golden output of the Good days finder for Po in Bangkok, every art together:
+// Golden output of the Good days finder for Test in Bangkok, every art together:
 // 31 days from 1 January 2027, three purposes (any matter, wedding, moving house),
 // daytime only on and off, English and Thai; the ranking; and the calendar file
 // of the chosen days. Each art alone is in gooddays-alone.test.ts.
@@ -56,7 +56,7 @@ describe('golden: good days, every art together', () => {
       const purpose = purposeById(purposeId)!
       const days = rankDays(run(firstNine(ART_ORDER), purposeId, true, 'en')).slice(0, 5).sort((a, b) => a.iso.localeCompare(b.iso))
       for (const shape of ['best', 'day'] as const) {
-        const events = dayEvents(days, { purpose, place: BANGKOK, name: 'Po', waking: true, shape, key: 'all' })
+        const events = dayEvents(days, { purpose, place: BANGKOK, name: 'Test', waking: true, shape, key: 'all' })
         out.push(head(`${purposeId}, ${shape}`), toIcs(events, `Good days: ${purpose.en}`, TODAY))
       }
     }

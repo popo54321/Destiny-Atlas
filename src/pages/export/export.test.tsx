@@ -1,4 +1,4 @@
-// The calendar export: Po over 15–21 December 2026 with every art, the date ranges,
+// The calendar export: Test over 15–21 December 2026 with every art, the date ranges,
 // the size estimate, and the Export page rendered to HTML.
 import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
@@ -11,7 +11,7 @@ import { PREVIEW_MAX, previewBlocks } from './options.ts'
 import { EXPORT_ARTS, buildExport, checkRequest, estimateChars, exportTasks, type ExportRequest } from '../../export/calendar/document.ts'
 import { presetRange, spanDays } from '../../export/calendar/range.ts'
 
-const po = computeChart({
+const testPerson = computeChart({
   date: { year: 1994, month: 4, day: 15 },
   time: { hour: 9, minute: 31 },
   timeZone: 'Asia/Bangkok',
@@ -26,7 +26,7 @@ const po = computeChart({
 const ALL = EXPORT_ARTS.map((a) => a.id)
 const today = new Date(Date.UTC(2026, 11, 15, 5))
 const week: ExportRequest = {
-  person: { id: 'po', name: 'Po', chart: po },
+  person: { id: 'test', name: 'Test', chart: testPerson },
   arts: ALL,
   from: { year: 2026, month: 12, day: 15 },
   to: { year: 2026, month: 12, day: 21 },
@@ -45,11 +45,11 @@ function section(doc: string, title: string): string {
 }
 const dayLine = (text: string, iso: string) => text.split('\n').find((l) => l.startsWith(`- ${iso} `)) ?? ''
 
-describe('Po, 15–21 December 2026, all arts', () => {
+describe('Test, 15–21 December 2026, all arts', () => {
   const doc = buildExport(week)
 
   it('has the header, birth details and school choices', () => {
-    expect(doc.startsWith('# Divination calendar for Po: 2026-12-15 to 2026-12-21')).toBe(true)
+    expect(doc.startsWith('# Divination calendar for Test: 2026-12-15 to 2026-12-21')).toBe(true)
     expect(doc).toContain('- Born: 1994-04-15 09:31, Asia/Bangkok (UTC+07:00)')
     expect(doc).toContain('Bangkok (Asia/Bangkok, UTC+07:00)')
     expect(doc).toContain('## School choices')
@@ -104,11 +104,11 @@ describe('Po, 15–21 December 2026, all arts', () => {
 
 describe('options', () => {
   it('adds good days, readings and a second person', () => {
-    const other = computeChart({ ...po.input, date: { year: 1995, month: 8, day: 3 } })
+    const other = computeChart({ ...testPerson.input, date: { year: 1995, month: 8, day: 3 } })
     const doc = buildExport({ ...week, arts: ['bazi', 'numerology'], second: { id: 'qq', name: 'Qiqi', chart: other }, include: { profile: true, reading: true, periods: true, days: true, goodDays: 'wedding' } })
     expect(doc).toContain('## Second person: Qiqi')
     expect(doc).toContain('### Profile chart data (Qiqi)')
-    expect(doc).toContain('### Profile reading (Po)')
+    expect(doc).toContain('### Profile reading (Test)')
     expect(doc).toContain('## Good days for: Wedding')
     const gd = section(doc, 'Good days for: Wedding')
     expect(gd.split('\n').filter((l) => /^- 2026-12-\d\d \w{3} \| /.test(l))).toHaveLength(7)
@@ -117,14 +117,14 @@ describe('options', () => {
   })
 
   it('copes with an unknown birth time', () => {
-    const noTime = computeChart({ ...po.input, time: null })
+    const noTime = computeChart({ ...testPerson.input, time: null })
     const doc = buildExport({ ...week, person: { id: 'x', name: 'X', chart: noTime }, to: { year: 2026, month: 12, day: 17 } })
     expect(doc).toContain('time unknown')
     for (const a of EXPORT_ARTS) expect(doc).toContain(`## ${a.title}`)
   })
 
   it('uses Bangkok when asked, and says so', () => {
-    const london = computeChart({ ...po.input, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.51, placeName: 'London' })
+    const london = computeChart({ ...testPerson.input, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.51, placeName: 'London' })
     const req = { ...week, arts: ['vedic' as const], person: { id: 'l', name: 'L', chart: london }, to: week.from }
     expect(buildExport(req)).toContain('London (Europe/London, UTC+00:00)')
     expect(buildExport({ ...req, place: 'bangkok' })).toContain('Bangkok (Asia/Bangkok, UTC+07:00)')
@@ -159,11 +159,11 @@ describe('ranges', () => {
 describe('Export page renders', () => {
   it('with the saved person and every art ticked', () => {
     _resetPeopleCache()
-    const id = addPerson({ ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' })
+    const id = addPerson({ ...DEFAULT_FORM, name: 'Test', date: '1994-04-15', time: '09:31' })
     setActive(id)
     const html = renderToString(<ExportPage />)
     expect(html).toContain('Ask AI about your charts')
-    expect(html).toMatch(/Whose calendar: <b>Po<\/b> · <!-- -->15 Apr 1994<!-- --> 09:31/)
+    expect(html).toMatch(/Whose calendar: <b>Test<\/b> · <!-- -->15 Apr 1994<!-- --> 09:31/)
     for (const label of ['Bazi', 'Zi Wei', 'Feng shui', 'Nine Star Ki', 'Saju', 'Thai', 'Indian', 'Western', 'Numerology']) expect(html).toContain(label)
     for (const p of ['This week', 'Next 12 months', 'Choose dates']) expect(html).toContain(p)
     expect(html).toContain('Make the file')

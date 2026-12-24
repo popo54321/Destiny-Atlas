@@ -38,7 +38,7 @@ describe('golden: export', () => {
   }
 
   it('calendar export with a second person', async () => {
-    await expect(buildExport({ ...request(PEOPLE[0], 'bangkok', PEOPLE[1]), include: { profile: true, reading: false, periods: true, days: false, goodDays: null } })).toMatchFileSnapshot('__snapshots__/export-po-with-london.txt')
+    await expect(buildExport({ ...request(PEOPLE[0], 'bangkok', PEOPLE[1]), include: { profile: true, reading: false, periods: true, days: false, goodDays: null } })).toMatchFileSnapshot('__snapshots__/export-test-with-london.txt')
   }, 60_000)
 
   it('formatChartForClaude', async () => {

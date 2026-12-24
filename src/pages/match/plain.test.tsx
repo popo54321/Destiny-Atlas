@@ -71,7 +71,7 @@ describe('Compatibility in plain words', () => {
           'bazi.people.v1',
           JSON.stringify({
             people: [
-              { id: 'p1', form: form('Po', '1994-04-15', '09:31', 'male'), updated: 1 },
+              { id: 'p1', form: form('Test', '1994-04-15', '09:31', 'male'), updated: 1 },
               { id: 'p2', form: form('Qi', '1996-08-20', '14:00', 'female'), updated: 1 },
             ],
             activeId: 'p1',

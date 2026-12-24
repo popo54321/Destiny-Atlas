@@ -1,5 +1,5 @@
 
-==================== Po, reply in en ====================
+==================== Test, reply in en ====================
 
 You are an experienced Bazi (Four Pillars of Destiny) reader. Below is my chart, calculated by my Bazi app.
 
@@ -19,7 +19,7 @@ What does 2027 hold?
 
 ## My Bazi chart
 
-Name: Po
+Name: Test
 Gender: male
 Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
@@ -70,7 +70,7 @@ Calculation notes:
   "schema": "bazi-chart/v1",
   "generatedAt": "2026-12-15T05:00:00.000Z",
   "subject": {
-    "name": "Po",
+    "name": "Test",
     "gender": "male",
     "birth": {
       "localDateTime": "1994-04-15T09:31",
@@ -167,7 +167,7 @@ Calculation notes:
 }
 ```
 
-==================== Po, reply in th ====================
+==================== Test, reply in th ====================
 
 You are an experienced Bazi (Four Pillars of Destiny) reader. Below is my chart, calculated by my Bazi app.
 
@@ -187,7 +187,7 @@ What does 2027 hold?
 
 ## My Bazi chart
 
-Name: Po
+Name: Test
 Gender: male
 Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
@@ -238,7 +238,7 @@ Calculation notes:
   "schema": "bazi-chart/v1",
   "generatedAt": "2026-12-15T05:00:00.000Z",
   "subject": {
-    "name": "Po",
+    "name": "Test",
     "gender": "male",
     "birth": {
       "localDateTime": "1994-04-15T09:31",

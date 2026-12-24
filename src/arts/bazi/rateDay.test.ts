@@ -7,7 +7,7 @@ import { rateDay } from './rateDay.ts'
 import { analyseChart } from './analysis.ts'
 import type { SimplePillar } from './pillars.ts'
 
-const po: SimplePillar[] = [
+const testPerson: SimplePillar[] = [
   { key: 'year', stem: '甲', branch: '戌' },
   { key: 'month', stem: '戊', branch: '辰' },
   { key: 'day', stem: '辛', branch: '未' },
@@ -36,13 +36,13 @@ describe('almanac', () => {
 })
 
 describe('good day finder', () => {
-  const strength = analyseChart(po).strength
+  const strength = analyseChart(testPerson).strength
   const contract = PURPOSES.find((p) => p.id === 'contract')!
   const days = Array.from({ length: 60 }, (_, i) => {
     const { year, month, day } = addDays({ year: 2027, month: 1, day: 1 }, i)
     const { stem, branch } = dayPillar(year, month, day)
     const almanac = almanacFor(year, month, day)
-    return { ...rateDay(almanac, stem, branch, { purpose: contract, chart: { pillars: po, strength } }), almanac }
+    return { ...rateDay(almanac, stem, branch, { purpose: contract, chart: { pillars: testPerson, strength } }), almanac }
   })
 
   it('never recommends a day that clashes the day branch or that the almanac rules out', () => {

@@ -13,7 +13,7 @@ import { gdWords } from './wordSet.ts'
 
 const birth = (year: number, month: number, day: number, hour: number, minute: number, gender: 'male' | 'female') =>
   computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender, useTrueSolarTime: false, ziHourRule: 'next-day' })
-const PEOPLE = [gdPerson(birth(1994, 4, 15, 9, 31, 'male'), 'Po'), gdPerson(birth(1990, 1, 7, 10, 0, 'female'), 'S'), gdPerson(birth(1975, 9, 30, 22, 15, 'female'), 'T'), null]
+const PEOPLE = [gdPerson(birth(1994, 4, 15, 9, 31, 'male'), 'Test'), gdPerson(birth(1990, 1, 7, 10, 0, 'female'), 'S'), gdPerson(birth(1975, 9, 30, 22, 15, 'female'), 'T'), null]
 const DELHI: Place = { name: 'New Delhi', latitude: 28.61, longitude: 77.21, timeZone: 'Asia/Kolkata' }
 
 // Common English words that should never show in Thai text. The `use` field is left out: hourUse.ts owns it.

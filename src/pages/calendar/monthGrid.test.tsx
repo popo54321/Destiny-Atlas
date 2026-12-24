@@ -8,7 +8,7 @@ vi.hoisted(() => {
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
 import { act } from 'react'
-import { PO, box, choose, draw, reset, savePeople } from '../../testing/page.tsx'
+import { TEST_PERSON, box, choose, draw, reset, savePeople } from '../../testing/page.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import CalendarPage from './CalendarPage.tsx'
@@ -19,7 +19,7 @@ vi.mock('../../shared/useInSteps.ts', () => import('../../shared/atOnce.ts'))
 afterEach(reset)
 
 function show(lang: 'en' | 'th', lens: Lens, combine = false) {
-  savePeople(PO)
+  savePeople(TEST_PERSON)
   choose(lens, lang, combine)
   draw(<CalendarPage />)
 }

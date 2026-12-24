@@ -5,7 +5,7 @@ import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
 import App from '../App.tsx'
 import html from '../../index.html?raw'
-import { PO, box, choose, drawLoaded, reset, savePeople } from '../testing/page.tsx'
+import { TEST_PERSON, box, choose, drawLoaded, reset, savePeople } from '../testing/page.tsx'
 import { TABS } from './tabs.tsx'
 import { APP_WORDS } from './words.ts'
 
@@ -20,7 +20,7 @@ describe('a new page', () => {
   }, { timeout: 20000 })
   async function open(hash: string, lang: 'en' | 'th' = 'en') {
     choose('culture:thai', lang)
-    savePeople(PO)
+    savePeople(TEST_PERSON)
     history.replaceState(null, '', hash)
     await drawLoaded(<App />)
     await until(() => expect(box.querySelector('main h2')).not.toBeNull())

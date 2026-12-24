@@ -51,7 +51,7 @@ Code: `src/arts/bazi/`, `src/core/almanac/` (黃曆; also run by `node scripts/c
 
 協紀辨方書 卷三, 卷六, 卷十; 歲破 today.line.me/tw/v3/article/jMNGaL; 三娘煞 skillon.com topic 2702; ฤกษ์ komchadluek.net/amulet/518448 and atime.live/chillon/templeandmutelu/2565; กาลโยค clash horoverse.org/auspicious/2026-09/business; body parts en.wikipedia.org/wiki/Zodiac_Man; New Moon cafeastrology.com/timingwiththemoon2.html. pro360.com.tw puts 四離 and 四絕 on the day itself; we follow the classic, which puts them the day before.
 
-協紀辨方書, 玉匣記, 窮通寶鑑 and 滴天髓闡微 on Wikisource. Po's chart (15 April 1994, 09:31, Bangkok: 甲戌 戊辰 辛未 癸巳) agrees with bazi.fengshuix.com. `contradictions.test.ts` reads 2,000 charts.
+協紀辨方書, 玉匣記, 窮通寶鑑 and 滴天髓闡微 on Wikisource. The test chart (15 April 1994, 09:31, Bangkok: 甲戌 戊辰 辛未 癸巳) agrees with bazi.fengshuix.com. `contradictions.test.ts` reads 2,000 charts.
 
 ## Limits
 

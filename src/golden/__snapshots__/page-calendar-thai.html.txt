@@ -55,7 +55,7 @@
 <span> · <!-- -->worst day (โลกาวินาศ)<!-- --> <b>Mon</b>⟦USQ-ru1⟧
 </span>
 </p>
-<p class="small muted">For Po (Friday-born): a green edge marks your Fortune, Power and Support weekdays in ทักษา, a red edge your Misfortune weekday.</p>⟦U6o08d2⟧
+<p class="small muted">For Test (Friday-born): a green edge marks your Fortune, Power and Support weekdays in ทักษา, a red edge your Misfortune weekday.</p>⟦w2GRCeL⟧
 <div class="grid">
 <div class="wd">Sun</div>⟦WlTlGH3⟧
 <div class="wd">Mon</div>⟦JDJR9jp⟧
@@ -321,7 +321,7 @@
 ⟦USQ-ru1⟧
 </span>
 </p>
-⟦U6o08d2⟧
+⟦w2GRCeL⟧
 <div class="grid">
 ⟦WlTlGH3⟧
 ⟦JDJR9jp⟧

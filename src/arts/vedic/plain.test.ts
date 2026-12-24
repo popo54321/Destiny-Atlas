@@ -21,10 +21,10 @@ const input = (date: ChartInput['date'], time: ChartInput['time'], timeZone: str
 })
 
 const PEOPLE: [string, ChartInput][] = [
-  ['Po, Bangkok 1994', input({ year: 1994, month: 4, day: 15 }, { hour: 9, minute: 31 }, 'Asia/Bangkok', 13.75, 100.5, 'male')],
+  ['Test, Bangkok 1994', input({ year: 1994, month: 4, day: 15 }, { hour: 9, minute: 31 }, 'Asia/Bangkok', 13.75, 100.5, 'male')],
   ['woman, London 1987', input({ year: 1987, month: 11, day: 3 }, { hour: 22, minute: 10 }, 'Europe/London', 51.51, -0.13, 'female')],
   ['Tokyo, leap day 2000', input({ year: 2000, month: 2, day: 29 }, { hour: 5, minute: 45 }, 'Asia/Tokyo', 35.69, 139.69, 'male')],
-  ['Po without a birth time', input({ year: 1994, month: 4, day: 15 }, null, 'Asia/Bangkok', 13.75, 100.5, 'male')],
+  ['Test without a birth time', input({ year: 1994, month: 4, day: 15 }, null, 'Asia/Bangkok', 13.75, 100.5, 'male')],
 ]
 
 const readingFor = (i: ChartInput) => vedicReading(vedicFromChart(computeChart(i)), { gender: i.gender === 'female' ? 'female' : 'male', today })
@@ -57,7 +57,7 @@ describe('Vedic plain-English mode', () => {
     expect(new Set(heads).size).toBe(3)
   })
 
-  it('reads Po as steady and in a chapter of growth', () => {
+  it('reads Test as steady and in a chapter of growth', () => {
     const r = readingFor(PEOPLE[0][1])
     expect(r.plainHeadline).toContain('steady and patient')
     expect(r.plainHeadline).toContain('growth and learning')

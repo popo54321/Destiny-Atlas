@@ -23,13 +23,13 @@ const birth = (year: number, month: number, day: number, hour: number, minute: n
     useTrueSolarTime: false,
     ziHourRule: 'next-day',
   })
-// Po: 15 April 1994, 09:31 Bangkok, a Friday.
-const po = gdPerson(birth(1994, 4, 15, 9, 31, 'male'), 'Po')
+// Test: 15 April 1994, 09:31 Bangkok, a Friday.
+const testPerson = gdPerson(birth(1994, 4, 15, 9, 31, 'male'), 'Test')
 // A Sunday-born person: 7 January 1990 was a Sunday.
 const sundayBorn = gdPerson(birth(1990, 1, 7, 10, 0, 'female'), 'Sunday')
 const DELHI: Place = { name: 'New Delhi', latitude: 28.61, longitude: 77.21, timeZone: 'Asia/Kolkata' }
 
-function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = po, place: Place = BANGKOK): ArtDay {
+function day(art: ArtId, iso: string, purpose: string, person: GdPerson | null = testPerson, place: Place = BANGKOK): ArtDay {
   const [y, m, d] = iso.split('-').map(Number)
   const r = run(art, {
     date: { year: y, month: m, day: d },
@@ -83,7 +83,7 @@ describe('Thai', () => {
     const r = day('thai', '2026-12-25', 'business', sundayBorn)
     expect(r.grade).toBe('Avoid')
     expect(text(r)).toContain('วันกาลกิณี')
-    // Po, born on a Friday, is not blocked on that Friday.
+    // Test, born on a Friday, is not blocked on that Friday.
     expect(text(day('thai', '2026-12-25', 'business'))).not.toContain('วันกาลกิณี')
   })
   it('gives a ยามอัฐกาล best watch', () => {
@@ -180,7 +180,7 @@ describe('Korean', () => {
 })
 
 describe('Numerology', () => {
-  it('gives Po Personal Day 6 on 2 Jan 2027, the moving number', () => {
+  it('gives Test Personal Day 6 on 2 Jan 2027, the moving number', () => {
     // Pythagorean method (Decoz): Personal Year = 4 + 1+5 + 2+0+2+7 → 3; Personal Month (Jan) = 3 + 1 = 4; Personal Day = 4 + 2 = 6.
     const r = day('numerology', '2027-01-02', 'move')
     expect(text(r)).toContain('Personal Day 6')
@@ -201,8 +201,8 @@ describe('Flying Stars', () => {
 })
 
 describe('Zi Wei', () => {
-  it('blocks a wedding when the day stem puts 化忌 on Po’s 夫妻 palace', () => {
-    // 四化 table (全書): 壬 → 武曲 化忌, 己 → 文曲 化忌. Po's 夫妻 palace holds 武曲 and 文曲.
+  it('blocks a wedding when the day stem puts 化忌 on Test’s 夫妻 palace', () => {
+    // 四化 table (全書): 壬 → 武曲 化忌, 己 → 文曲 化忌. Test's 夫妻 palace holds 武曲 and 文曲.
     for (const iso of ['2026-12-21', '2026-12-24']) {
       const r = day('ziwei', iso, 'wedding')
       expect(r.grade).toBe('Avoid')
@@ -219,7 +219,7 @@ describe('Zi Wei', () => {
 describe('Vedic', () => {
   it('finds Bhadra (Vishti) from 17:56 IST on 2 Mar 2026 and offers no best window on a day whose every good hour is spoilt', () => {
     // goodreturns.in (Holika Dahan 2026): Bhadra 2 Mar 17:55 – 3 Mar 05:28 IST. Rahu Kalam on Monday is the 2nd eighth of daylight.
-    const r = day('vedic', '2026-03-02', 'business', po, DELHI)
+    const r = day('vedic', '2026-03-02', 'business', testPerson, DELHI)
     const v = r.warnings.find((w) => w.startsWith('Vishti'))!
     expect(v).toMatch(/17:5[5-7]/)
     expect(text(r)).toContain('Rikta') // Shukla Chaturdashi
@@ -229,7 +229,7 @@ describe('Vedic', () => {
     expect(r.slots!.find((s) => s.from <= 1080 && s.to > 1080)).toMatchObject({ rating: 'poor' })
   })
   it('blocks a start on Naidhana tara', () => {
-    // Po's birth star is Rohini (4); Ashwini (1) is the 25th from it, 25 mod 9 = 7, Naidhana.
+    // Test's birth star is Rohini (4); Ashwini (1) is the 25th from it, 25 mod 9 = 7, Naidhana.
     const r = day('vedic', '2026-12-20', 'business')
     expect(r.grade).toBe('Avoid')
     expect(text(r)).toContain('Naidhana')
@@ -262,13 +262,13 @@ describe('combining the arts', () => {
   })
   it('runs every art over a month, keeps the filters, and ranks without Avoid days', () => {
     const purpose = PURPOSES.find((p) => p.id === 'move')!
-    const days = findDays(ART_ORDER, { purpose, from: { year: 2026, month: 12, day: 15 }, days: 30, person: po, place: BANGKOK })
+    const days = findDays(ART_ORDER, { purpose, from: { year: 2026, month: 12, day: 15 }, days: 30, person: testPerson, place: BANGKOK })
     expect(days).toHaveLength(30)
     expect(days.every((d) => d.arts.length === 13)).toBe(true)
     const ranked = rankDays(days)
     expect(ranked.every((d) => d.grade !== 'Avoid')).toBe(true)
     for (let i = 1; i < ranked.length; i++) expect(ranked[i - 1].score).toBeGreaterThanOrEqual(ranked[i].score)
-    const weekends = findDays(['numerology'], { purpose, from: { year: 2026, month: 12, day: 15 }, days: 14, person: po, place: BANGKOK, weekendsOnly: true })
+    const weekends = findDays(['numerology'], { purpose, from: { year: 2026, month: 12, day: 15 }, days: 14, person: testPerson, place: BANGKOK, weekendsOnly: true })
     expect(weekends.map((d) => d.weekday).every((w) => w === 0 || w === 6)).toBe(true)
     expect(weekends).toHaveLength(4)
   })

@@ -212,11 +212,11 @@ describe('the house reading is the Flying Stars chart', () => {
     expect(a.fit).toBeNull()
   })
   it('checks the house against a person’s own directions', () => {
-    const po = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
-    // Po is Gua 6, West group; a house sitting north is an East house, facing his 絕命 south with his 六煞 north behind it.
-    const a = houseAnswer(180, 9, 'en', po)
+    const testPerson = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+    // Test is Gua 6, West group; a house sitting north is an East house, facing his 絕命 south with his 六煞 north behind it.
+    const a = houseAnswer(180, 9, 'en', testPerson)
     expect(a.fit).toEqual({ fits: false, houseGroup: 'East', personGroup: 'West', front: 'jueMing', back: 'liuSha' })
-    expect(houseSections(a, 'Home', 'en', po).map((s) => s.id)).toContain('home-compass-layout')
+    expect(houseSections(a, 'Home', 'en', testPerson).map((s) => s.id)).toContain('home-compass-layout')
     expect(houseSections(a, 'Home', 'en').map((s) => s.id)).not.toContain('home-compass-layout')
     expect(houseSections(a, 'Home', 'en').map((s) => s.id)).toContain('home-compass-sectors')
   })
