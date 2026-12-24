@@ -39,6 +39,22 @@ As of 24 December 2026:
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
 
+### 2026-12-24: A new front page, to compare first (#235)
+
+- **Asked for:** "how about new version of front page you suggested for me? Try make it and compare first" (Po).
+- **Where it comes from:** the review of 22 December 2026 (`docs/audit-2026-12/whole-app.md`, part 4) called Home "a five-screen menu repeating the bottom bar and More". It suggested leading with a "Your day" card, then four or five tiles by need, and moving the install and update notes to Settings. The card was built in December (J30); the rest had not been.
+- **Added:** five tiles by need (a big day, a worry, a dream, us two, my year ahead); the day's hours as a small graph on the "Your day" card.
+- **Changed:** the list of every page is now small tiles with a picture and a name. The season card and the new-art card stand under the tiles by need.
+- **Moved:** the "App and updates" card is on Settings only, where it also was before. A button at the foot of Home opens it there, and the install button is beside it.
+- **Removed from Home:** the one-line descriptions under each page's name. Pages under More still have a description on the More page. Those of the seven main pages, such as Readings and Calendar, are no longer shown anywhere.
+- **Kept:** everything on the "Your day" card, and a link to every page Home linked to before.
+- **Decisions:**
+  - The graph was not in the suggestion. It was added because Po thinks graphs help people with no background more than text.
+  - In the graph the height says how good an hour is, so it can be read without telling the colours apart.
+  - On 17 December Po asked for the "App and updates" card on Home. Moving it changes that, so Po decides it with the rest.
+- **Checked:** the automatic tests, the code check and the colour contrast check; the page in a browser at 320, 390 and 1,280 pixels wide in both languages; every link and line of the old page against the new one, for one sample person.
+- **Not checked:** a real phone, and the Android app.
+
 ### 2026-12-24: The test person no longer carries Po's name
 
 - **Asked for:** take Po's birth details out of the public notes; for the tests, "Just change the test name to "Test" will be fine" (Po).

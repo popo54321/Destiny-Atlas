@@ -79,7 +79,8 @@ export const readsHours = (arts: DayAnswer['arts']): boolean => arts.some((x) =>
 /** Minutes between two good stretches that are told as one. */
 const SMALL_GAP = 10
 
-const slotsOf = (a: Pick<DayAnswer, 'arts' | 'ctx'>, own: TraditionId | null) => combinedSlots(a.arts, a.ctx.lang ?? 'en', { person: a.ctx.person, purpose: a.ctx.purpose, own })
+/** The day's hours, every art read laid over each other, as Today shows them. */
+export const slotsOf = (a: Pick<DayAnswer, 'arts' | 'ctx'>, own: TraditionId | null) => combinedSlots(a.arts, a.ctx.lang ?? 'en', { person: a.ctx.person, purpose: a.ctx.purpose, own })
 
 /** A day's good stretches. Those a few minutes apart (where two arts' hours change) read as one. */
 export function goodStretches(a: Pick<DayAnswer, 'arts' | 'ctx'>, own: TraditionId | null, slots: TimeSlot[] = slotsOf(a, own)): TimeSlot[] {

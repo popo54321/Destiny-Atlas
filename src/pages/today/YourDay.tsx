@@ -21,12 +21,13 @@ import { useInSteps } from '../../shared/useInSteps.ts'
 import '../../lucky/lucky.css'
 import { answerOfOne, dayAnswer, dayAnswerWork, placeOfSaved, type DayAsk } from './dayAnswer.ts'
 import { ColourRows, HolyToday, Row } from './YourDayRows.tsx'
-import { artShown, dayActs, dayHours, dayLucky, gradeText, luckOrder, type Act } from './dayCard.ts'
+import { artShown, dayActs, dayHours, dayLucky, gradeText, luckOrder, slotsOf, type Act } from './dayCard.ts'
 import { artName, load } from './dayParts.ts'
 import { hm, noViewLine } from '../../calendar/gooddays/types.ts'
 import { dailyOf } from './daily.ts'
 import { DAILY_WORDS } from './dailyWords.ts'
 import DayOwn from './DayOwn.tsx'
+import HoursGraph from './HoursGraph.tsx'
 import DayTabs, { type DayView } from './DayTabs.tsx'
 import WeekView from './WeekView.tsx'
 import NextGoodDay from './NextGoodDay.tsx'
@@ -178,6 +179,7 @@ function DayCard({ ask, when, minute, clock, artOf, pickArt, seeTomorrow }: Card
         <span>{on(noViewLine(answer.arts) ?? (ag.purpose ? tr(artDayLine(grade, aim), lang) : w.mood[acts.mood]))}</span>
       </div>
       {daily && <DayOwn daily={daily} iso={iso} when={when} lang={lang} named={!solo} best={ownBest} />}
+      {hours.read && <HoursGraph slots={slotsOf(answer, own)} waking={ask.saved.waking} now={minute} />}
 
       <dl className="yd-rows">
         <HolyToday iso={iso} when={when} lens={lens.lens} />

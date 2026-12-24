@@ -37,3 +37,21 @@
   .next-good-day { text-align: left; }
 }
 .yd-date { margin: 0; font-weight: 600; color: var(--heading); }
+
+/* The day's hours as a graph: the height says how good an hour is, as well as the colour. */
+.hours-graph { display: grid; gap: 0.3rem; min-width: 0; }
+.hours-graph .hours-title { margin: 0; font-weight: 600; font-size: 0.92rem; color: var(--heading); }
+.hours-plot { position: relative; height: 4rem; border-bottom: 2px solid var(--border); }
+.hours-bar { position: absolute; bottom: 0; border-right: 1px solid var(--card); border-radius: 0.25rem 0.25rem 0 0; }
+.hours-bar.good { height: 100%; background: var(--wood); }
+.hours-bar.fair { height: 58%; background: color-mix(in srgb, var(--gold) 45%, var(--card)); }
+.hours-bar.poor { height: 24%; background: color-mix(in srgb, var(--fire) 70%, var(--card)); }
+.hours-now { position: absolute; top: -0.25rem; bottom: 0; width: 3px; margin-left: -1px; background: var(--heading); box-shadow: 0 0 0 1px var(--card); }
+.hours-scale { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
+.hours-key { display: flex; flex-wrap: wrap; gap: 0.1rem 1rem; font-size: 0.85rem; }
+.hours-key > span { display: inline-flex; align-items: flex-end; gap: 0.35rem; }
+.hours-dot { display: inline-block; width: 0.7rem; margin-bottom: 0.3rem; border-radius: 0.15rem 0.15rem 0 0; }
+.hours-dot.good { height: 0.9rem; background: var(--wood); }
+.hours-dot.fair { height: 0.55rem; background: color-mix(in srgb, var(--gold) 45%, var(--card)); }
+.hours-dot.poor { height: 0.25rem; background: color-mix(in srgb, var(--fire) 70%, var(--card)); }
+.hours-dot.line { width: 3px; height: 0.9rem; background: var(--heading); }

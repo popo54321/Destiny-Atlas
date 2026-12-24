@@ -45,7 +45,6 @@ const EN: InstallWords = {
   get movingFromOldApp() {
     return `Had the Android app before 17 December ${yearIn(2026, 'en')}? The people you saved do not move to the new app by themselves. Move them once: in the old app, go to Birth details and tap “Save people to a file”. Then install the new app, go to Birth details there and tap “Open people from a file”.`
   },
-  jumpToGetTheApp: 'Get the app for Android or iPhone',
 }
 
 export const INSTALL_WORDS = { en: EN, th: TH }
