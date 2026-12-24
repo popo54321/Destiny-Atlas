@@ -19,18 +19,24 @@ import { monthWord } from './monthWord.ts'
 import { YEARAHEAD_PAGE_WORDS as W } from './words.ts'
 import { YearGraph } from './YearGraph.tsx'
 
-/** "Best months: April 2027, August 2027." Nothing when no month is that. `short`: "Apr, Aug", for a list that can be long. */
-function MonthsLine({ head, months, short, lang }: { head: string; months: YaMonth[]; short?: boolean; lang: Lang }) {
+/** Short month names. */
+const SHORT = { en: SHORT_MONTHS_EN, th: SHORT_MONTHS_TH }
+
+/** Short month names ("Mar", "มี.ค.") for a list of months. */
+const shortMonths = (ms: YaMonth[], lang: Lang) => ms.map((m) => SHORT[lang][m.month - 1]).join(lang === 'th' ? ' ' : ', ')
+
+/** "Best months: April 2027, August 2027." Nothing when no month is that. */
+function MonthsLine({ head, months, lang }: { head: string; months: YaMonth[]; lang: Lang }) {
   if (!months.length) return null
-  const labels = months.map((m) => (short ? (lang === 'th' ? SHORT_MONTHS_TH : SHORT_MONTHS_EN)[m.month - 1] : m.label))
+  const labels = months.map((m) => m.label)
   return (
     <p>
-      <b>{head}</b> {lang === 'th' ? (short ? labels.join(' ') : thaiList(labels)) : `${labels.join(', ')}.`}
+      <b>{head}</b> {lang === 'th' ? thaiList(labels) : `${labels.join(', ')}.`}
     </p>
   )
 }
 
-/** Several arts, each on its own: one art's graph at a time, the reader's own tradition first. Arts that don't rate months say so in a line. */
+/** Several arts, each on its own: one art's graph at a time, the reader's own tradition first, and under it every art's good and hard months. */
 function EachArt({ ya, arts, lang }: { ya: YearAhead; arts: ArtId[]; lang: Lang }) {
   const w = pick(YA_WORDS, lang)
   const p = pick(W, lang)
@@ -40,8 +46,6 @@ function EachArt({ ya, arts, lang }: { ya: YearAhead; arts: ArtId[]; lang: Lang 
   const toneOf = (m: YaMonth, art: ArtId) => m.arts.find((x) => x.art === art)?.tone ?? 'neutral'
   const rated = arts.filter((art) => ya.months.some((m) => toneOf(m, art) !== 'neutral'))
   const art = picked && rated.includes(picked) ? picked : (rated.find((a) => ART_BASE[a].tradition === own) ?? rated[0])
-  const of = (tone: 'good' | 'hard') => ya.months.filter((m) => toneOf(m, art) === tone)
-  const rest = arts.filter((a) => !rated.includes(a))
   return (
     <>
       <h3>{p.eachArtsYear}</h3>
@@ -56,20 +60,45 @@ function EachArt({ ya, arts, lang }: { ya: YearAhead; arts: ArtId[]; lang: Lang 
             <b>{name(art)}</b> · {p.tapGraph}
           </p>
           <YearGraph months={ya.months.map((m) => ({ month: m, tone: toneOf(m, art), word: tr(YEAR_TONE_WORD[toneOf(m, art)], lang) }))} lang={lang} />
-          {!of('good').length && !of('hard').length && <p>{p.noneStandsOut}</p>}
-          <MonthsLine head={p.goodIn} months={of('good')} short lang={lang} />
-          <MonthsLine head={p.hardIn} months={of('hard')} short lang={lang} />
         </>
       )}
-      {rest.length > 0 && (
-        <ul className="ya-art-year">
-          {rest.map((a) => (
-            <li key={a}>
-              <b>{name(a)}</b> <span className="small">{yearOnly(a) ? p.wholeYear : p.notRated}</span>
+      {/* Every art's months at once, to compare: the graph shows one art at a time. */}
+      <ul className="ya-art-year">
+        {arts.map((art) => {
+          const own = ya.months.map((m) => ({ m, a: m.arts.find((x) => x.art === art) })).filter((x) => x.a)
+          const good = own.filter((x) => x.a!.tone === 'good').map((x) => x.m)
+          const hard = own.filter((x) => x.a!.tone === 'hard').map((x) => x.m)
+          const rated = own.some((x) => x.a!.tone !== 'neutral')
+          return (
+            <li key={art}>
+              <b>{w.art[art]?.name ?? art}</b>{' '}
+              <span className="small">
+                {yearOnly(art) ? (
+                  p.wholeYear
+                ) : !rated ? (
+                  p.notRated
+                ) : good.length || hard.length ? (
+                  <>
+                    {good.length > 0 && (
+                      <span className="ya-tone good">
+                        {p.goodIn} {shortMonths(good, lang)}
+                      </span>
+                    )}
+                    {good.length > 0 && hard.length > 0 && ' · '}
+                    {hard.length > 0 && (
+                      <span className="ya-tone hard">
+                        {p.hardIn} {shortMonths(hard, lang)}
+                      </span>
+                    )}
+                  </>
+                ) : (
+                  p.noneStandsOut
+                )}
+              </span>
             </li>
-          ))}
-        </ul>
-      )}
+          )
+        })}
+      </ul>
     </>
   )
 }

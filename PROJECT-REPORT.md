@@ -43,7 +43,7 @@ Newest first. Every pull request or push adds an entry here, with what was asked
 
 - **Asked for:** ideas from two other astrology sites, astroanalysts.com and starsgetme.com, that a commenter had pointed to. Po: "Suggest first don't build right away since our app already mature". After the suggestions and a sketch: "Leave out your life so far. everything else sound good".
 - **Added:** Life at a glance at the top of Readings (love, money, work, health and family as bars); green flags and red flags under it, with a picture to share; the twelve months as a graph on Year ahead. All three are in English and Thai.
-- **Changed:** when the arts are not combined, Year ahead shows one art's graph at a time, with buttons to change art, in place of a list of every art's good and hard months.
+- **Changed:** when the arts are not combined, Year ahead shows one art's graph at a time, with buttons to change art, above the list of every art's good and hard months. The first version replaced that list; it was put back when Po asked whether the new pages would "make us lost our detailed work".
 - **Removed:** the strip of twelve coloured months on Year ahead. The graph says the same.
 - **Kept:** every reading in full, below the new parts, and the marks themselves. The app works out nothing new: the bars and the graph draw the marks it already gave.
 - **Decisions:**
@@ -52,7 +52,7 @@ Newest first. Every pull request or push adds an entry here, with what was asked
   - An art with too few marks keeps its text and gets no bars, so nothing is made up.
   - The Thai names are ข้อดี and เรื่องที่ต้องระวัง, because ธงเขียว and ธงแดง are dating slang and the app uses none.
   - Left out by Po: "Your life so far", two people side by side, and "when it gets easier".
-- **Checked:** the automatic tests, the code check and the colour contrast check; the pages in a browser at 320, 390 and 1,280 pixels wide in both languages; the shared picture in both languages; a tap on the graph opening its month.
+- **Checked:** the automatic tests, the code check and the colour contrast check; the pages in a browser at 320, 390 and 1,280 pixels wide in both languages; the shared picture in both languages; a tap on the graph opening its month; every line of text on the old Readings and Year ahead pages against the new ones, for one sample person in four set-ups, with none missing.
 - **Not checked:** a real phone, and sharing the picture from the Android app. The two sites were read as text only, so no reading was tried on them.
 
 ### 2026-12-24: The test person no longer carries Po's name

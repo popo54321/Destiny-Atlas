@@ -32,7 +32,7 @@
 `#year`: twelve months (`src/yearahead/yearAhead.ts`), the year in one card, dates to note.
 
 - `YearAheadPage.tsx` keeps the choices and the order of the page; `YearCard.tsx` is the answer, `YearGraph.tsx` its graph, `MonthCard.tsx` a month.
-- **The graph** has three lanes and a point a month, with a shape for each mark. A month without a mark has no point and the line stops there. A tap opens the month's card. With several arts not combined it shows one art at a time; arts that don't rate months get a line of text. The heights in `yearahead.css` and `YearGraph.tsx` must match.
+- **The graph** has three lanes and a point a month, with a shape for each mark. A month without a mark has no point and the line stops there. A tap opens the month's card. With several arts not combined it shows one art at a time, and the list under it keeps every art's good and hard months. The heights in `yearahead.css` and `YearGraph.tsx` must match.
 - Each art fills `yearAhead`: `month` (a tone, a title, a text and a `term`), `keyDates`, and `year` (a card of its own, `ArtYear[]`). The month is read at the 15th; `month` is also given the window. An art with `year` and no `month` is `yearOnly`.
 - `withRanks` builds a new object, so a new field on `YearAhead` must be passed through it and `filterYear`.
 - Feng shui is shown and never rated: it judges a part of the home, not a person's month.
