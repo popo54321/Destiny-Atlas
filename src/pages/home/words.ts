@@ -13,10 +13,19 @@ const EN: HomePageWords = {
   seeToday: 'See today’s good times',
   enterBirthDetails: 'Enter birth details',
   entertainmentOnly: 'For entertainment only: these are the old arts’ own rules, worked out for you. They cannot tell what will happen.',
-  pickTopic: 'What would you like to look at?',
+  needTitle: 'What’s on your mind?',
+  need: {
+    bigDay: { label: 'I have a big day', note: 'Find a good day to marry, move or open a shop' },
+    worry: { label: 'I have a worry', note: 'Where to pray for love, work, money or health' },
+    dream: { label: 'I had a dream', note: 'What it means, and its lucky numbers' },
+    two: { label: 'Us two', note: 'How you get on, as a couple, friends or at work' },
+    year: { label: 'My year ahead', note: 'Which of the next 12 months look good, and which need care' },
+  },
+  pickTopic: 'Everything in Holy Moo',
   byCulture: 'Read your chart the way one culture does',
   cultureReadings: (name) => `${name} readings`,
   more: 'More',
+  appAndUpdates: 'Android, iPhone and updates',
   cowHello: 'The Holy Moo cow, with a gold halo, waving hello',
 }
 

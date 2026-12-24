@@ -21,10 +21,10 @@ It is built with Vite, React and TypeScript. The live site is https://popo54321.
 
 As of 24 December 2026:
 
-- **Live:** the web app was last changed by #229 on 23 December. The last merge, #230 the same day, changed documents only.
+- **Live:** the web app was last changed by #235 on 24 December.
 - **Android:** version 2.2.0 came out on 23 December (release `android-v2.2.0`). It must be installed by hand once, over the old app. After that most updates arrive by themselves (#229, #138).
 - **Contents:** thirteen arts, 25 short readings, and sections for charms, places, chants, dreams, signs, the home, festivals, numbers, a compass, reminders and wallpaper (`README.md`).
-- **Work waiting:** the graphs and flags (#234) wait for Po's go-ahead to go live. Otherwise none. Jobs J1 to J125 are done and the job board is empty (#230). Of 230, 224 were merged and 6 were closed without merging.
+- **Work waiting:** none. The graphs and flags (#234) and the new front page (#235) went live on 24 December. Jobs J1 to J125 are done and the job board is empty (#230). Of 230, 224 were merged and 6 were closed without merging.
 - **Old branches:** about 100 remain on GitHub. Most work was merged as single combined commits, so an old branch can look unmerged when its content is in. The half-built year setting and newcomer rewrite went in through #186 and #190.
 - **Tests:** 3,723 automatic tests passed at #229.
 
@@ -38,6 +38,23 @@ As of 24 December 2026:
 ## Latest changes
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
+
+### 2026-12-24: A new front page (#235)
+
+- **Asked for:** "how about new version of front page you suggested for me? Try make it and compare first" (Po).
+- **Where it comes from:** the review of 22 December 2026 (`docs/audit-2026-12/whole-app.md`, part 4) called Home "a five-screen menu repeating the bottom bar and More". It suggested leading with a "Your day" card, then four or five tiles by need, and moving the install and update notes to Settings. The card was built in December (J30); the rest had not been.
+- **Added:** five tiles by need (a big day, a worry, a dream, us two, my year ahead); the day's hours as a small graph on the "Your day" card.
+- **Changed:** the list of every page is now small tiles with a picture and a name. The season card and the new-art card stand under the tiles by need.
+- **Moved:** the "App and updates" card is on Settings only, where it also was before. A button at the foot of Home opens it there, and the install button is beside it.
+- **Removed from Home:** the one-line descriptions under each page's name. Pages under More still have a description on the More page. Those of the seven main pages, such as Readings and Calendar, are no longer shown anywhere.
+- **Kept:** everything on the "Your day" card, and a link to every page Home linked to before.
+- **Decisions:**
+  - The graph was not in the suggestion. It was added because Po thinks graphs help people with no background more than text.
+  - In the graph the height says how good an hour is, so it can be read without telling the colours apart.
+  - On 17 December Po asked for the "App and updates" card on Home. Moving it changes that, and Po was told so beside the comparison.
+  - Po saw whole-page pictures and a preview, then chose "Put both live": this and the graphs and flags (#234) go live together.
+- **Checked:** the automatic tests, the code check and the colour contrast check; the page in a browser at 320, 390 and 1,280 pixels wide in both languages; every link and line of the old page against the new one, for one sample person.
+- **Not checked:** a real phone, and the Android app.
 
 ### 2026-12-24: Graphs, and green and red flags (#234)
 

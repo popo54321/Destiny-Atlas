@@ -16,6 +16,8 @@ const EN: YourDayWords = {
   },
   bestHours: 'Best hours',
   saferHours: 'Safer hours',
+  hoursGraph: 'Good and poor hours',
+  hoursNow: 'Now',
   doIt: 'Do today',
   stillFine: 'Still fine today',
   leave: 'Leave for another day',

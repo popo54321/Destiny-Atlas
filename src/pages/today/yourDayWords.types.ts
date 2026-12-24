@@ -14,6 +14,9 @@ export interface YourDayWords {
   /** Row labels. */
   bestHours: string
   saferHours: string
+  /** Over the graph of the day's hours, and its mark for the present moment. */
+  hoursGraph: string
+  hoursNow: string
   doIt: string
   stillFine: string
   leave: string

@@ -96,7 +96,7 @@ describe('shared pages in Thai', () => {
     const home = renderToString(
       <HomePage sections={[{ id: 'charts', name: 'ดวงชะตา', note: 'x', links: [] }]} more={[]} onGo={() => {}} />,
     )
-    for (const t of ['สวัสดีจ้า', 'ดวงวันนี้', 'อยากดูเรื่องไหนดี', 'โปรดใช้วิจารณญาณ']) expect(home).toContain(t)
+    for (const t of ['สวัสดีจ้า', 'ดวงวันนี้', 'วันนี้มีเรื่องอะไรในใจ', 'โปรดใช้วิจารณญาณ']) expect(home).toContain(t)
     for (const g of lensCultures('all')) expect(home).toContain(`ดูดวงแบบ${groupText(groupInfo(g), 'th').name}`)
     for (const t of [' readings', 'Hello']) expect(home).not.toContain(t)
     localStorage.removeItem('bazi.lang.v1')

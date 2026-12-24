@@ -12,6 +12,27 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-24',
     en: {
+      title: 'A shorter front page',
+      notes: [
+        'Under your day there are five buttons for what you came for: a big day, a worry, a dream, the two of you, or your year ahead.',
+        'Your day shows its good and poor hours as a graph, with a line for the time now.',
+        'Every page is still on Home, in small tiles with a picture and a name.',
+        '“App and updates” is now in Settings. A button at the foot of Home takes you there.',
+      ],
+    },
+    th: {
+      title: 'หน้าแรกสั้นลง หาเรื่องที่อยากดูง่ายขึ้น',
+      notes: [
+        'ใต้ดวงวันนี้มี 5 ปุ่มให้เลือกตามเรื่องที่มีในใจ: มีงานสำคัญ มีเรื่องไม่สบายใจ เมื่อคืนฝัน เราสองคน และปีข้างหน้าของฉัน',
+        'ดวงวันนี้มีกราฟบอกว่าช่วงไหนดี ช่วงไหนควรระวัง พร้อมเส้นบอกเวลาตอนนี้',
+        'ทุกหน้ายังอยู่ที่หน้าแรกครบ เป็นปุ่มเล็กๆ มีรูปกับชื่อ',
+        '“แอปและการอัปเดต” ย้ายไปอยู่ในตั้งค่า กดปุ่มท้ายหน้าแรกไปได้เลย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-24',
+    en: {
       title: 'Graphs, and your green and red flags',
       notes: [
         'Your reading now opens with love, money, work, health and family as bars. Tap one to read why.',

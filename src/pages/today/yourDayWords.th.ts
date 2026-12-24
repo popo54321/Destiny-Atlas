@@ -14,6 +14,8 @@ export const TH: YourDayWords = {
   },
   bestHours: 'ช่วงเวลาดี',
   saferHours: 'ช่วงที่สบายใจกว่า',
+  hoursGraph: 'ช่วงไหนดี ช่วงไหนควรระวัง',
+  hoursNow: 'ตอนนี้',
   doIt: 'วันนี้น่าทำ',
   stillFine: 'วันนี้ยังทำได้',
   leave: 'เก็บไว้วันอื่น',

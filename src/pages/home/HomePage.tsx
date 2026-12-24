@@ -1,16 +1,14 @@
 // The home page: the Holy Moo cow says hello with "Your day" (today for the person, in one card),
-// then the sections (from the sections registry): the charts across the whole width, a card to tap
-// for each section with one page, a wider card for each with more, a
-// smaller tile for each planned section, and the shell's other tabs.
+// then five tiles by what people come with (a big day, a worry, a dream…), the season, and every
+// page of the app by name in small tiles: the sections (from the sections registry), each with its
+// cow, and the shell's other tabs. The app and its updates are on Settings, one line away.
 import { Suspense, lazy, useState } from 'react'
 import InstallButton from '../../install/InstallButton.tsx'
-import AppCard, { APP_CARD_ID } from '../../install/AppCard.tsx'
+import { askAppCard } from '../../install/appCardAsk.ts'
 import NewApkCard from '../../install/NewApkCard.tsx'
-import { INSTALL_WORDS } from '../../install/words.ts'
 import '../../install/install.css'
 import { groupInfo, groupText, type GroupId } from '../../systems/groups.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { goTo } from '../../core/ui/goTo.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import { personLabel } from '../../people/people.ts'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
@@ -22,11 +20,21 @@ import type { DayView } from '../today/DayTabs.tsx'
 import { SectionPicture } from './pictures.tsx'
 import './home.css'
 import { HOME_PAGE_WORDS as W } from './words.ts'
+import type { HomeNeed } from './words.types.ts'
 
 // "Your day" reads the arts for today, so its code loads after the page and works in small steps.
 const YourDay = lazy(() => import('../today/YourDay.tsx'))
 // The season (New Year, the clash year, Songkran) brings the festivals' calendars, so it loads after the page too.
 const SeasonCard = lazy(() => import('./SeasonCard.tsx'))
+
+/** What people come with, and the page that answers it. */
+const NEEDS: readonly { id: HomeNeed; tab: string; icon: string }[] = [
+  { id: 'bigDay', tab: 'gooddays', icon: '💍' },
+  { id: 'worry', tab: 'pray', icon: '🕯️' },
+  { id: 'dream', tab: 'dreams', icon: '😴' },
+  { id: 'two', tab: 'match', icon: '💞' },
+  { id: 'year', tab: 'year', icon: '📈' },
+]
 
 /** A link to one tab, in the reader's language. */
 interface HomeLink {
@@ -59,10 +67,7 @@ function Links({ links, onGo }: { links: HomeLink[]; onGo: (tab: string) => void
           <span className="moo-link-icon" aria-hidden="true">
             {l.icon}
           </span>
-          <span>
-            <strong>{l.label}</strong>
-            <span className="small muted">{l.note}</span>
-          </span>
+          <strong>{l.label}</strong>
         </button>
       ))}
     </div>
@@ -90,10 +95,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
     <section key={s.id} className={`moo-tile moo-tile-${s.id} card`}>
       <div className="moo-tile-head">
         <SectionPicture id={s.id} />
-        <div>
-          <h3>{s.name}</h3>
-          <p className="small muted">{s.note}</p>
-        </div>
+        <h3>{s.name}</h3>
       </div>
       <Links links={s.links} onGo={onGo} />
       {s.id === 'charts' && cultures.length > 1 && (
@@ -145,15 +147,22 @@ export default function HomePage({ sections, more, onGo }: Props) {
           </div>
         </div>
       </section>
+      <h2 className="moo-h">{w.needTitle}</h2>
+      <div className="moo-needs">
+        {NEEDS.map((n) => (
+          <button key={n.id} className="moo-need card" onClick={() => onGo(n.tab)}>
+            <span className="moo-need-icon" aria-hidden="true">
+              {n.icon}
+            </span>
+            <strong>{w.need[n.id].label}</strong>
+            <span className="small muted">{w.need[n.id].note}</span>
+          </button>
+        ))}
+      </div>
       <Suspense fallback={null}>
         <SeasonCard onGo={onGo} />
       </Suspense>
       <NewArtCard />
-      <p className="moo-fun small">{w.entertainmentOnly}</p>
-      <InstallButton />
-      <a className="get-app-link small" href={`#${APP_CARD_ID}`} onClick={(e) => (e.preventDefault(), goTo(APP_CARD_ID))}>
-        🤖 {pick(INSTALL_WORDS, lang).jumpToGetTheApp} ↓
-      </a>
 
       <h2 className="moo-h">{w.pickTopic}</h2>
       {wide.map(tile)}
@@ -162,10 +171,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
           {single.map((s) => (
             <button key={s.id} className={`moo-single moo-tile-${s.id} card`} onClick={() => onGo(s.links[0].id)}>
               <SectionPicture id={s.id} />
-              <span>
-                <strong>{s.name}</strong>
-                <span className="small muted">{s.note}</span>
-              </span>
+              <strong>{s.name}</strong>
             </button>
           ))}
         </div>
@@ -179,7 +185,13 @@ export default function HomePage({ sections, more, onGo }: Props) {
         </>
       )}
 
-      <AppCard />
+      <p className="moo-fun small">{w.entertainmentOnly}</p>
+      <div className="moo-app">
+        <InstallButton compact />
+        <button className="btn secondary" onClick={() => (askAppCard(), onGo('settings'))}>
+          🤖 {w.appAndUpdates}
+        </button>
+      </div>
     </div>
   )
 }

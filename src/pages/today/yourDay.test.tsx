@@ -200,6 +200,17 @@ describe('the card', () => {
     act(() => button().click())
     expect(box.querySelector('.luck-day')).toBeNull()
   })
+  it('draws the day’s hours as a graph, and none for an art that reads no hours', async () => {
+    await show('art:thai')
+    const bars = [...box.querySelectorAll<HTMLElement>('.hours-bar')]
+    expect(bars.length).toBeGreaterThan(1)
+    // The pieces fill the day, with the present moment marked.
+    expect(bars.reduce((n, b) => n + parseFloat(b.style.width), 0)).toBeCloseTo(100, 1)
+    expect(parseFloat(box.querySelector<HTMLElement>('.hours-now')!.style.left)).toBeCloseTo((600 / 1440) * 100, 1)
+    clear()
+    await show('art:numerology')
+    expect(box.querySelector('.hours-graph')).toBeNull()
+  })
   it('says when to set out next, only when the card reads Thai (J66)', async () => {
     const rows = () => [...box.querySelectorAll('.yd-row')].filter((r) => r.querySelector('dt')!.textContent!.includes('Set out'))
     await show('art:thai')

@@ -23,7 +23,12 @@
 
 ## Home
 
-`src/pages/home/HomePage.tsx`: the cow's hello, the "Your day" card, the season, one tile a section, then "More".
+`src/pages/home/HomePage.tsx`: the cow's hello, the "Your day" card, five tiles by what people come with, the season, then every page by name ("Everything in Holy Moo"), and one line to the app and its updates.
+
+- **Tiles by need** (`NEEDS`): a big day opens Good days, a worry Places to pray, a dream Dream meanings, "Us two" Compatibility, the year Year ahead. They are plain links, with nothing filled in for the person.
+- **The list of pages** shows a picture and a name, no description. The descriptions (`note`) still stand on the More page.
+- **App and updates** is on Settings. Home's button calls `askAppCard()` (`src/install/appCardAsk.ts`), so Settings opens at the card.
+- **The hours as a graph:** `src/pages/today/HoursGraph.tsx`, from `slotsOf` in `dayCard.ts`, the same hours Today lists. Height says good, mixed or needs care as well as colour. An art that reads no hours has no graph.
 
 - **Card:** `src/pages/today/YourDay.tsx`. It takes its answer from `dayAnswer.ts`, as Today does, with Today's saved purpose, place and hidden arts, so the two can't disagree. Words: `yourDayWords.ts` / `.th.ts`.
 - **What it says:** `dayCard.ts`, facts only.

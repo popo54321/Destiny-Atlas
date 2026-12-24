@@ -43,5 +43,4 @@ export interface InstallWords {
   newApkGet: string
   newApkLater: string
   movingFromOldApp: string
-  jumpToGetTheApp: string
 }

@@ -1,4 +1,4 @@
-// "App and updates" (bottom of the home page, on every device): which version this is, a
+// "App and updates" (at the foot of Settings, on every device; Home has a line that opens it): which version this is, a
 // check for a new one, the update history, and the Android and iPhone downloads with the
 // steps for each. Built like the same card in Po's Money Tracking and Tally apps.
 import { useEffect, useState } from 'react'
@@ -13,7 +13,7 @@ import { downloadPeople } from '../people/people.ts'
 import { savingData, storeApp, useOffline } from './offline.ts'
 import { useNativeUpdate } from './useNativeUpdate.ts'
 
-/** The card's id, for the "Get the app" link near the top of the home page. */
+/** The card's id, for the line on Home that opens it. */
 export const APP_CARD_ID = 'app-and-updates'
 
 function onAndroidBrowser(): boolean {
