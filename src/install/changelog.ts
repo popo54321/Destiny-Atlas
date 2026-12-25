@@ -10,6 +10,29 @@ export interface ChangeEntry {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: '2026-12-25',
+    en: {
+      title: 'Only your traditions in the list, and a new web address',
+      notes: [
+        '“Which tradition do you follow most?” now lists only the traditions you chose to see. With one chosen, the question is gone.',
+        'If you follow a tradition that you no longer have on show, it stops counting until you add it again.',
+        'The app has moved to popo54321.github.io/holy-moo. If you put it on your home screen before today, open the new address and add it again.',
+        'On iPhone, save your people to a file in the old app first, then open that file in the new one.',
+        'On Android, install version 2.2.1 once, over the app you have. Your people and settings stay.',
+      ],
+    },
+    th: {
+      title: 'มีให้เลือกเฉพาะตำราที่ดูอยู่ และเว็บย้ายที่อยู่ใหม่',
+      notes: [
+        'ช่อง “เชื่อตำราไหนมากที่สุด” มีเฉพาะตำราที่คุณเลือกดูอยู่ ถ้าดูตำราเดียวจะไม่มีช่องนี้',
+        'ถ้าตำราที่เชื่อที่สุดไม่ได้อยู่ในตำราที่เลือกดู จะยังไม่นับจนกว่าจะเลือกกลับมา',
+        'เว็บย้ายไปที่ popo54321.github.io/holy-moo ถ้าเคยเพิ่มแอปไว้ที่หน้าจอโฮม ให้เปิดที่อยู่ใหม่แล้วเพิ่มอีกครั้ง',
+        'ถ้าใช้ iPhone ให้บันทึกรายชื่อเป็นไฟล์จากแอปเดิมก่อน แล้วเปิดไฟล์นั้นในแอปใหม่',
+        'ถ้าใช้แอปบน Android ให้ติดตั้งเวอร์ชัน 2.2.1 ทับแอปเดิมครั้งเดียว รายชื่อและการตั้งค่ายังอยู่ครบ',
+      ],
+    },
+  },
+  {
     date: '2026-12-24',
     en: {
       title: 'A shorter front page',

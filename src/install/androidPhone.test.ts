@@ -39,7 +39,7 @@ vi.mock('@capacitor/filesystem', () => {
       rmdir: async ({ path }: { path: string }) => [...phone.fs.keys()].filter((k) => k.startsWith(path + '/')).forEach((k) => phone.fs.delete(k)),
       getUri: async ({ path }: { path: string }) => ({ uri: `file:///data/files/${path}` }),
       downloadFile: async ({ url, path }: { url: string; path: string }) => {
-        const f = url.replace(/^.*Destiny-Atlas\//, '').split('?')[0]
+        const f = url.replace(/^.*holy-moo\//, '').split('?')[0]
         phone.downloads.push(f)
         phone.fs.set(path, phone.site[f])
       },

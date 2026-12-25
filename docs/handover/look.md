@@ -78,4 +78,4 @@ From 1024 px. Below that nothing changes.
 
 ## Names that stay though the app is called Holy Moo
 
-The storage keys (`bazi.…`, `bazi-calendar-settings`), the people file's kind `bazi-iching-people`, download file names, calendar event ids (`@destiny-atlas`), the cache `destiny-atlas-v1`, the repository's address and the Android package id.
+The storage keys (`bazi.…`, `bazi-calendar-settings`), the people file's kind `bazi-iching-people`, download file names, calendar event ids (`@destiny-atlas`), the cache `destiny-atlas-v1`, the APK's file name and the Android package id.

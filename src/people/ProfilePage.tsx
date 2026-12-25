@@ -71,11 +71,7 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
       <ChartForm key={person.id} value={form} onChange={(f, given) => updatePerson(person.id, f, given)} count={count} locked={locked} />
 
       {/* It only counts in the combined answer, so it shows only while the arts are combined (J47). */}
-      {combined && (
-        <section className="card">
-          <TraditionPicker lang={lang} />
-        </section>
-      )}
+      {combined && <TraditionPicker lang={lang} />}
 
       {result.error && <div className="card error">{result.error}</div>}
       {c && (

@@ -1,6 +1,6 @@
 // Whose day and which arts the reminders are for, read from what is saved on the device. The
 // person is the one marked "me", or else the one chosen in the header.
-import { getTradition } from '../shared/tradition.ts'
+import { followedIn } from '../shared/tradition.ts'
 import type { ArtId } from '../arts/ids.ts'
 import { chosenArts, loadArt, pageChoice } from '../calendar/gooddays/choices.ts'
 import { getLensState, lensArts, lensCultures, lensView, shownOrigins, type LensState } from '../shared/lens/lens.ts'
@@ -37,7 +37,7 @@ export function planInput(): PlanInput {
     arts: lensArts(lens),
     goodDayArts: goodDayArts(state),
     cultures: settings.followed ? shownOrigins(lens) : lensCultures(lens),
-    own: getTradition(),
+    own: followedIn(lensView(state).arts),
     lang: getLang(),
     vows: vowDays(p.id),
   }

@@ -1,4 +1,4 @@
-# Holy Moo (the repository is Destiny-Atlas)
+# Holy Moo (the repository is holy-moo, called Destiny-Atlas until December 2026)
 
 Before any work, read `ROADMAP.md` (what to do next, in order) and `HANDOVER.md` (how the app is built), then the topic file in `docs/handover/` that its table names for your job. Do the job Po names from the job board in `ROADMAP.md`, or else the first open one there (claim it first, as the board says), and mark it Done there, in the same pull request. When a rule or a file changes, change its line in `HANDOVER.md` or the topic file where it stands; don't add a part about the job. When a job is done, end with the reply the job board asks for: what was done, which jobs can start now, what is still waiting, and how many jobs are left.
 

@@ -8,7 +8,7 @@ One set of web files runs as a website, as an iPhone or Android home-screen app,
 
 - Every change must work in, and reach, both the web app and the Android app (Po, 17 December 2026).
 - Never change the Android package id, `io.github.popo54321.destinyatlas`: Android treats a new id as a different app. `android.test.tsx` checks its three places.
-- A new APK is needed only when `android/`, `capacitor.config.ts` or a Capacitor plugin changes. Then raise `version` and `config.minNativeVersion` in `package.json` together. Everyone has to install it by hand once.
+- A new APK is needed only when `android/`, `capacitor.config.ts` or a Capacitor plugin changes. Then raise `version` and `config.minNativeVersion` in `package.json` together. (2.2.1 raised `version` alone: only the web address inside it changed.) Everyone has to install it by hand once.
 - No Google or Apple registration and no app store (Po). What Google plans for 2027: `docs/phone-widget.md`.
 - Nothing may ask an address on the internet but the town search and the app's own updates. `src/outside.test.ts` holds this. Fonts come from the app.
 - Every change people notice gets an entry at the top of `src/install/changelog.ts`, in both languages (`updates.test.ts`).
@@ -19,6 +19,8 @@ One set of web files runs as a website, as an iPhone or Android home-screen app,
 - `public/manifest.webmanifest`: `start_url`, `scope` and `id` are `./`, so it works at any address. Icons come from `node scripts/make-icons.ts` (the cow's face); run it again after changing the cow.
 - `src/install/InstallButton.tsx` uses the browser's own install question where there is one, and shows the steps on iPhone. On iPhone the home-screen app has a storage of its own, so people saved in Safari are moved once by file.
 - **Desktop-site mode** (`src/install/phoneFix.ts`, first in `main.tsx`). A phone set to "Desktop site" lays the page out about 980 px wide. The app then sets the viewport to the phone's width, or zooms `<html>` and adds the class `phone-fix`. The build copies every top-level `@media (max-width: …px)` rule under that class (`scripts/phoneFixRules.ts`), so a new phone rule needs nothing extra. Tablets are left alone.
+
+**The address.** The repository was renamed from Destiny-Atlas to holy-moo in December 2026. GitHub passes on old links to the repository and its releases, but not the web address: popo54321.github.io/Destiny-Atlas gives "not found". Never make a new repository with the old name, or those links and the APK download in old versions break. Android 2.2.0 and older ask the old address for updates (`LIVE_WEB_APP` is inside them), so they get none until 2.2.1 is installed by hand. A home-screen app from the old address keeps working with what it stored.
 
 ## Being found
 

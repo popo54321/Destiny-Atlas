@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import html from '../../index.html?raw'
 
-const SITE = 'https://popo54321.github.io/Destiny-Atlas/'
+const SITE = 'https://popo54321.github.io/holy-moo/'
 const meta = (name: string) => html.match(new RegExp(`<meta (?:name|property)="${name}" content="([^"]*)" />`))?.[1]
 const title = html.match(/<title>(.*)<\/title>/)![1]
 

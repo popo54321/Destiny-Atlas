@@ -4,7 +4,7 @@
 /** The Android app's package id. Never change it: phones treat a new id as a different app. */
 export const ANDROID_PACKAGE = 'io.github.popo54321.destinyatlas'
 
-const RELEASES = 'https://github.com/popo54321/Destiny-Atlas/releases'
+const RELEASES = 'https://github.com/popo54321/holy-moo/releases'
 
 /** Always the newest release's APK. */
 export const ANDROID_APK_URL = `${RELEASES}/latest/download/destiny-atlas.apk`
@@ -13,7 +13,7 @@ export const ANDROID_APK_URL = `${RELEASES}/latest/download/destiny-atlas.apk`
 export const ANDROID_RELEASES_PAGE = `${RELEASES}/latest`
 
 /** The live web app, which iPhones add to the home screen. */
-export const LIVE_WEB_APP = 'https://popo54321.github.io/Destiny-Atlas/'
+export const LIVE_WEB_APP = 'https://popo54321.github.io/holy-moo/'
 
 /**
  * True in a browser on an Android phone or tablet, and not inside the installed app (opened

@@ -25,6 +25,10 @@ Shown only with "Combine the arts" on. The engine is `src/core/agree/` (types, e
 - Matches: each art tags its points with `about` (match/types.ts `on`), and `topicsOf` turns the tagged weights into topic scores (every 6 points one step). Hindu gives its kootas directly. Nine Star Ki and numerology are `mood`. Overall reads the art's 0–100 score: 50 is 0, every 10 points one step.
 - Half weight: a one-mood art (numerology on days; Nine Star Ki and numerology on matches, per topic) and an art that needs the birth hour (`topics.hour`: Zi Wei, Hindu, Western) when the hour is not known.
 
+## Which tradition the person follows
+
+"Which tradition do you follow most?" (`TraditionPicker`) offers only the traditions in "What to see", each with only the arts chosen (Po, 25 December 2026). With one tradition chosen it isn't drawn. A saved tradition outside the choice stays saved and counts for nothing until it is chosen again: `useTradition` and `followedIn` (`src/shared/tradition.ts`) see to that, so ask them for an answer, never `getTradition`.
+
 ## Rules
 
 - **One art alone** (`solo: true`, `soloVerdict`): the art's own grade, never lifted to "Very good", with no count of arts. `speaksAlone`: an art with no view doesn't turn the one beside it into a combined answer.
