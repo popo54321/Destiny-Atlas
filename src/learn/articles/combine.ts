@@ -34,7 +34,7 @@ export const COMBINE_EN: Article = {
       heading: 'Some traditions count double',
       paras: [
         'When you pick a purpose, traditions known for it count double. Chinese and Thai and Indian count double for love and marriage, home and building, opening a business and funerals; Japanese counts double as well for love and marriage and for funerals; Korean counts double as well for moving house. Thai and Indian count double for faith and merit-making.',
-        'When “Combine the arts into one answer” is on, you can also say which tradition you follow most, under Birth details or on the Today page. Your tradition counts double too.',
+        'When “Combine the arts into one answer” is on, you can also say which tradition you follow most, under Birth details or on the Today page. Your tradition counts double too. The list holds only the traditions you have chosen to see, and with just one chosen it isn’t there.',
       ],
     },
     {

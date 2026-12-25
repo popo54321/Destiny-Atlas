@@ -23,7 +23,7 @@ const words = new Set(text.match(/[\p{L}\p{M}\p{N}_$]+/gu))
 const EXAMPLE = /<|…|\*|^(\.\/)?(x|words|View)\.|^\.[\w.]+$|\\|^(npm|npx|node|keytool|faketime|base64|gh) /
 const isPath = (t: string) => /^[\w.@/-]+$/.test(t) && (t.includes('/') || /\.(tsx?|md|css|js|json|html|yml|py|java|txt|xml)$/.test(t))
 /** What the build writes, and what isn't a file or a name of ours. */
-const ELSEWHERE = ['version.json', 'stored.json', 'app/src/main/assets/public', 'popo54321/Destiny-Atlas', 'import/no-cycle', 'bazi-chart/v1', 'OFFICIAL_YEAR_TYPES']
+const ELSEWHERE = ['version.json', 'stored.json', 'app/src/main/assets/public', 'popo54321/holy-moo', 'import/no-cycle', 'bazi-chart/v1', 'OFFICIAL_YEAR_TYPES']
 const isThere = (t: string) => {
   if (ELSEWHERE.includes(t) || (t.startsWith('@') && text.includes(`"${t}"`))) return true
   const p = `/${t.replace(/^\.?\//, '')}`

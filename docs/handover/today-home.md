@@ -50,6 +50,7 @@ Until somebody's birth date is saved, every page and link shows one welcome scre
 - `noOneYet(people)` in `src/people/people.ts` decides. `App.tsx` then draws `SavedNotes` and `src/pages/welcome/WelcomePage.tsx` in place of the header, bars and page. A new page needs nothing for this.
 - The address is left alone, so the page the link asked for opens next. When the last person is removed it becomes `#home`.
 - The form holds what is typed until the button is pressed, then calls `startWith(form, given)`: the empty person's own record is filled, so anything saved under it stays. `given` says whether sex and place were chosen.
+- The second step asks which traditions to see (`what-to-see.md`). Nobody is saved until its button is pressed, so nobody gets past it. Back, in the page, the browser or Android, returns to the birth date with everything typed.
 - `NewApkCard` stands above it as well as on Home.
 - A test that draws `<App />` saves a person first.
 

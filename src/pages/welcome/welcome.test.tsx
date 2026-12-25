@@ -11,7 +11,7 @@ import { KEYS } from '../../core/store/index.ts'
 import { _resetPeopleCache, activePerson, addPerson, exportPeople, getPeople, removePerson, startWith } from '../../people/people.ts'
 import { PRIVACY_NOTE } from '../../people/privacyNote.ts'
 import { EMPTY_VOW, addVow, vowsOf } from '../../people/vows.ts'
-import { _resetLensCache } from '../../shared/lens/lens.ts'
+import { _resetLensCache, getLensState } from '../../shared/lens/lens.ts'
 
 const native = vi.hoisted(() => ({ on: false, back: null as null | (() => void), exit: vi.fn() }))
 vi.mock('../../install/native.ts', async (load) => ({ ...(await load<typeof import('../../install/native.ts')>()), isNative: () => native.on }))
@@ -62,6 +62,13 @@ const typeDate = (d: string, m: string, y: string) => {
   set(box.querySelector<HTMLInputElement>('.date-field input')!, y)
 }
 const send = () => act(() => box.querySelector<HTMLButtonElement>('button[type=submit]')!.click())
+const row = (text: string) => [...box.querySelectorAll<HTMLButtonElement>('.lens-row')].find((b) => b.querySelector('b')!.textContent === text)!
+/** The birth date's button, then the question about traditions, answered with "Everything". */
+const sendBoth = (tradition = 'Everything') => {
+  send()
+  act(() => row(tradition).click())
+  send()
+}
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes(text))!
 const chooseFile = (text: string) =>
   act(async () => {
@@ -111,14 +118,15 @@ describe('with nobody saved', () => {
     await until(welcome)
     const entries = history.length
     typeDate('14', '02', '1997')
-    send()
+    sendBoth()
     expect(welcome()).toBeNull()
     expect(location.hash).toBe('#read')
     expect(document.title).toBe('Readings · Holy Moo')
     expect(history.length).toBe(entries)
+    expect(getLensState()).toMatchObject({ lens: 'world', chosen: true })
     expect(document.activeElement).toBe(box.querySelector('main'))
-    // English readers are asked which tradition they follow, after it.
-    expect(box.querySelector('.lens-welcome')).not.toBeNull()
+    // They have been asked which traditions to see, so no card asks again.
+    expect(box.querySelector('.lens-welcome')).toBeNull()
     expect(getPeople().people).toHaveLength(1)
     expect(activePerson()).toMatchObject({ dateOnly: true, form: { date: '1997-02-14', time: '', timeUnknown: true } })
     await until(() => box.querySelector('.date-only'))
@@ -128,7 +136,7 @@ describe('with nobody saved', () => {
     await open()
     await until(welcome)
     typeDate('14', '02', '1997')
-    send()
+    sendBoth('Thai') // with Everything, React's test queue leaves the loading cow up when the arts came in an earlier test; a browser doesn't
     await until(() => box.querySelector('.moo-home'))
   })
   it('keeps everything given, and a tap on Male is an answer', async () => {
@@ -141,7 +149,7 @@ describe('with nobody saved', () => {
     typeDate('14', '02', '1997')
     set(box.querySelector<HTMLInputElement>('input[type=time]')!, '09:31')
     set(box.querySelector<HTMLInputElement>('input[placeholder="e.g. Po"]')!, 'Bee')
-    send()
+    sendBoth()
     expect(activePerson()).toMatchObject({ dateOnly: 'place', form: { name: 'Bee', time: '09:31', timeUnknown: false, gender: 'male' } })
   })
   it('says why a time zone typed by hand can’t be used, beside it', async () => {
@@ -154,7 +162,7 @@ describe('with nobody saved', () => {
     expect(document.activeElement).toBe(zone)
     expect(document.getElementById(zone.getAttribute('aria-describedby')!)!.textContent).toContain('Enter a time zone')
     set(zone, 'Asia/Tokyo')
-    send()
+    sendBoth()
     expect(activePerson()).toMatchObject({ dateOnly: 'sex', form: { place: null, manualZone: 'Asia/Tokyo' } })
   })
   it('changes the language at once and keeps what is typed, with the year in the new count', async () => {
@@ -164,7 +172,7 @@ describe('with nobody saved', () => {
     act(() => button('English').click())
     expect(box.querySelector('h1')!.textContent).toContain('welcome')
     expect(box.querySelector<HTMLInputElement>('.date-field input')!.value).toBe('1997')
-    send()
+    sendBoth()
     expect(activePerson().form.date).toBe('1997-02-14')
   })
   it('says beside the birth time that it can be left out and never leaves the phone', async () => {
@@ -183,6 +191,67 @@ describe('with nobody saved', () => {
     await until(() => native.back)
     act(() => native.back!())
     await until(() => native.exit.mock.calls.length)
+  })
+})
+
+describe('which traditions to see (Po, 25 December 2026)', () => {
+  const ask = async (lang: string, year: string) => {
+    await open('read', lang)
+    await until(welcome)
+    typeDate('14', '02', year)
+    send()
+  }
+  it('is asked after the birth date, and nobody gets in without an answer', async () => {
+    await ask('en', '1997')
+    expect(box.querySelector('h1')!.textContent).toBe('Which traditions do you want to see?')
+    expect(document.activeElement).toBe(box.querySelector('h1'))
+    expect([...box.querySelectorAll('.lens-row')]).toHaveLength(10)
+    expect(box.querySelectorAll('.lens-row.on')).toHaveLength(0)
+    send()
+    expect(box.querySelector('[role=alert]')!.textContent).toContain('Tick at least one')
+    expect(welcome()).not.toBeNull()
+    expect(getLensState().chosen).toBe(false)
+    act(() => row('Chinese').click())
+    act(() => row('Japanese').click())
+    expect(box.querySelector('[role=alert]')!.textContent).toBe('')
+    send()
+    expect(welcome()).toBeNull()
+    // Japanese comes with its later art, as a tap in "What to see" gives it.
+    expect(getLensState()).toMatchObject({ lens: 'mix:chinese+japanese+art.sukuyo', combine: false, chosen: true })
+  })
+  it('has Thai first and ticked for a Thai reader, who can take it off', async () => {
+    await ask('th', '2540')
+    const rows = () => [...box.querySelectorAll<HTMLButtonElement>('.lens-row')]
+    expect(rows().map((r) => r.getAttribute('aria-pressed'))).toEqual(['false', 'true', ...Array(8).fill('false')])
+    expect(rows()[1].textContent).toContain('ไทย')
+    act(() => rows()[1].click())
+    act(() => row('เกาหลี').click())
+    send()
+    expect(getLensState()).toMatchObject({ lens: 'culture:korean', chosen: true })
+  })
+  it('“Everything” and single traditions take each other’s place', async () => {
+    await ask('en', '1997')
+    act(() => row('Thai').click())
+    act(() => row('Everything').click())
+    expect(row('Thai').getAttribute('aria-pressed')).toBe('false')
+    act(() => row('Thai').click())
+    expect(row('Everything').getAttribute('aria-pressed')).toBe('false')
+    send()
+    expect(getLensState().lens).toBe('culture:thai')
+  })
+  it('goes back to the birth date with everything still there, by its own button and by Android’s', async () => {
+    native.on = true
+    native.exit.mockClear()
+    await ask('en', '1997')
+    act(() => button('Back to the birth date').click())
+    const year = () => box.querySelector<HTMLInputElement>('.date-field input')!.value
+    expect(year()).toBe('1997')
+    expect(document.activeElement).toBe(box.querySelector('button[type=submit]'))
+    send()
+    await until(() => native.back)
+    act(() => native.back!())
+    expect(year()).toBe('1997')
+    expect(native.exit).not.toHaveBeenCalled()
   })
 })
 
@@ -207,7 +276,7 @@ describe('people from a file', () => {
     await chooseFile(text)
     expect(welcome()!.textContent).toContain('Nobody in the file has a birth date')
     typeDate('15', '04', '1994')
-    send()
+    sendBoth()
     expect(box.querySelector('.time-note')).toBeNull()
     expect(activePerson().form).toMatchObject({ name: 'Ann', date: '1994-04-15' })
   })
@@ -260,7 +329,7 @@ describe('who meets it', () => {
     await until(welcome)
     expect(location.hash).toBe('#home')
     typeDate('14', '02', '1997')
-    send()
+    sendBoth()
     await until(() => box.querySelector('.moo-home'))
   })
   it('an empty person beside a real one never locks the app; both empty does', async () => {

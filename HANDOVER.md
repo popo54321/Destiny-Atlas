@@ -7,7 +7,7 @@ How the app is built and how to work on it. **What to do next is at the top of `
 Holy Moo (มู as in มูเตลู; "Destiny Atlas" until December 2026) reads a person through thirteen traditional arts, and holds charms, places to pray, dreams, signs, festivals, numbers, chants and customs from around the world. English and Thai. Tagline: "Good fortune from every tradition", รวมทุกเรื่องมู จากทั่วโลก.
 
 - Owner: Po (GitHub `popo54321`), in Bangkok. Prefers plain, direct British English.
-- Live: https://popo54321.github.io/Destiny-Atlas/, published at every push to `main`. Repository `popo54321/Destiny-Atlas`. An Android app with the same files inside.
+- Live: https://popo54321.github.io/holy-moo/, published at every push to `main`. Repository `popo54321/holy-moo`. An Android app with the same files inside.
 - Everything runs on the device: no server, no paid AI, nothing sent about a person.
 - Built with Vite, React, TypeScript, Vitest and oxlint. Sums: `lunar-typescript` (Chinese calendar), `astronomy-engine` (planets), `suriyayatra` (Thai).
 

@@ -240,6 +240,9 @@ export function toggled(lens: Lens, tap: `region:${RegionId}` | `culture:${Cultu
   return tickedLens(next) ?? lens
 }
 
+/** Several cultures ticked at once, each as a tap in the panel would add it: with its later arts. */
+export const pickedLens = (cultures: readonly CultureId[]): Lens => cultures.reduce<Lens>((lens, c) => toggled(lens, `culture:${c}`), EVERYTHING)
+
 /** The choice with one more art in it, for "Add it" on the card for a new art. */
 export const withArt = (lens: Lens, art: ArtId): Lens => tickedLens([...tickedArts(lens), art]) ?? lens
 /** The choice without an art, for "Leave it out". The last art stays. */

@@ -1,4 +1,4 @@
-# Checks and deploys the app from `main` to https://popo54321.github.io/Destiny-Atlas/.
+# Checks and deploys the app from `main` to https://popo54321.github.io/holy-moo/.
 # The test version on the branch `next` was retired on 17 December 2026: all work is on
 # `main`, and its old address is public/next/index.html, which opens the app.
 name: Test and deploy to GitHub Pages

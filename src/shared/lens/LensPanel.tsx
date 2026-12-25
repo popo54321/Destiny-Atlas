@@ -21,8 +21,8 @@ import { Native } from '../Native.tsx'
 /** The Short readings page (J98), when the app has one: its small arts are not ticked here, so its row only opens it. */
 const SHORT = SECTIONS.flatMap((s) => s.tabs).find((t) => t.id === 'short')
 
-/** One thing to tick, across the whole width. 'some' is a culture with only some of its arts chosen. */
-function Row({ on, onTap, label, native, note, culture, sub }: { on: boolean | 'some'; onTap: () => void; label: string; native?: string; note?: string; culture?: CultureId; sub?: boolean }) {
+/** One thing to tick, across the whole width; the welcome screen's question uses it too. 'some' is a culture with only some of its arts chosen. */
+export function Row({ on, onTap, label, native, note, culture, sub }: { on: boolean | 'some'; onTap: () => void; label: string; native?: string; note?: string; culture?: CultureId; sub?: boolean }) {
   return (
     <button type="button" className={`lens-row${sub ? ' sub' : ''}${on ? ' on' : ''}`} aria-pressed={on === 'some' ? 'mixed' : on} style={culture ? groupThemeStyle(culture) : undefined} onClick={onTap}>
       <span className="lens-tick" aria-hidden="true">

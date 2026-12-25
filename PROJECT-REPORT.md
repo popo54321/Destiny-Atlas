@@ -1,10 +1,10 @@
-# Project report: Holy Moo (Destiny-Atlas)
+# Project report: Holy Moo (once Destiny-Atlas)
 
 What was asked, decided, added, changed, removed and kept in this project, from the first day. **Update it in every pull request or push** (the rule is in `CLAUDE.md`). To catch up, read as far as "Complete log"; the log is for looking things up.
 
 ## What this project is
 
-Holy Moo is a free web app and Android app about fortune and belief, in Thai and English. The repository is still called Destiny-Atlas, an earlier name. "Moo" plays on มู, as in มูเตลู (belief in luck, charms and the unseen), and the mascot is a cow with a gold halo.
+Holy Moo is a free web app and Android app about fortune and belief, in Thai and English. The repository was called Destiny-Atlas, an earlier name, until Po renamed it holy-moo in December 2026. "Moo" plays on มู, as in มูเตลู (belief in luck, charms and the unseen), and the mascot is a cow with a gold halo.
 
 You give a birth date. The app then reads it through up to thirteen traditional arts, such as Chinese Bazi, Thai astrology, Korean Saju and Western astrology. It says how today looks, finds good days for a plan, looks at the year ahead and compares two people. It also holds charms, places to pray, dream meanings, festivals and other customs from around the world.
 
@@ -15,7 +15,7 @@ Some facts that shape everything else:
 - **It is entertainment.** Every page says it cannot predict the future (#65).
 - **One person owns and directs it.** AI coding agents wrote almost all of the code and the pull requests, following the owner's requests.
 
-It is built with Vite, React and TypeScript. The live site is https://popo54321.github.io/Destiny-Atlas/.
+It is built with Vite, React and TypeScript. The live site is https://popo54321.github.io/holy-moo/.
 
 ## Where it stands now
 
@@ -38,6 +38,24 @@ As of 24 December 2026:
 ## Latest changes
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
+
+### 2026-12-25: Only the chosen traditions in the drop-down, a question for new people, and the new address (#236)
+
+- **Asked for:** "First of all I change repo name to holy-moo", and, with a picture of "Which tradition do you follow most?", "this part should only have drop down for the art you select instead of everything" (Po). Then: "for new user, shouldn't you also have next page ask them what arts to choose too after input their personal data?" and "just merge once everything is finish".
+- **Added:** a second step on the welcome screen: which traditions to see. Any number can be ticked, or Everything. Before, only English readers were asked, on a card above the pages, and Thai readers started on Thai without a question.
+- **Changed:** the drop-down lists only the traditions chosen in "What to see", and names only the chosen arts of each. This holds on Today, Good days, Year ahead and Birth details.
+- **Changed:** every address in the app, the Android updater, the tests and the guides is now popo54321.github.io/holy-moo. Android's version is 2.2.1.
+- **Removed:** the drop-down where one tradition is chosen, and its empty card on Birth details.
+- **Kept:** the saved choice, the storage names, the APK's file name and key, and the old addresses in the log below (GitHub passes them on).
+- **Decisions:**
+  - A followed tradition that isn't among those chosen no longer counts, in reminders too. Otherwise a choice nobody can see would still change answers. It counts again when the tradition is chosen again.
+  - With one tradition there is nothing to weigh it against, so the question is hidden. For someone who follows the only tradition they see, one strict rule now warns without holding the result at Mixed.
+  - The new step lists whole traditions only. Single arts, customs and combining stay in "What to see", so the first minute stays short. Thai is ticked beforehand for Thai readers, as they started there until now.
+  - People already using the app aren't asked again.
+  - Android 2.2.1 raises `version` but not `minNativeVersion`, because the same files still run in 2.2.0.
+- **Found:** the rename took the old web address away: it gives "not found". GitHub passes on old links to the repository and the APK, but not the site. Android 2.2.0 looks for updates at the old address, so it gets none until 2.2.1 is installed by hand.
+- **Checked:** all the tests, with new ones for the drop-down, and the drop-down and the new step in a browser at phone and computer width, in both languages.
+- **Not checked:** installing 2.2.1 over 2.2.0 on a real phone, and an iPhone home-screen app from the old address.
 
 ### 2026-12-24: A new front page (#235)
 
@@ -258,7 +276,7 @@ The owner asked for a last check, attempts to break the app, and a clean-up that
 
 **For the owner**
 
-1. Try the app on a real phone, using the list in `docs/last-check.md`: the Android 2.2.0 update, reminders, sharing, the compass, large text and a screen reader.
+1. Try the app on a real phone, using the list in `docs/last-check.md`: the Android 2.2.1 update, reminders, sharing, the compass, large text and a screen reader.
 2. Should "Naming a baby" and "Changing your name" stay in Good days, now that names are no longer judged?
 3. Are the Balinese days for each task wanted? They are left out for now (#213).
 4. Are any of the six optional additions to the Western year reading wanted?

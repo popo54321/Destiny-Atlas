@@ -6,7 +6,7 @@ Every art has its own calendar and its own light colour theme. A bar at the bott
 
 Besides the birth charts there are 25 short readings, charms and stones, a bracelet maker, places to pray, chants and promises, dream meanings, signs and everyday beliefs, lucky home, festivals and offerings, lucky numbers, the feng shui compass, reminders, a lucky wallpaper, and pages on your birth day and year, with customs from around the world. A "What to see" choice narrows the whole app to one art, one culture, any mix of them, or everything. Everything works with no internet after the first visit, and nothing about a person leaves the device.
 
-Live: https://popo54321.github.io/Destiny-Atlas/ · What to do next: [ROADMAP.md](ROADMAP.md) · How it is built, and where to find each rule: [HANDOVER.md](HANDOVER.md) · Documents: [docs/README.md](docs/README.md)
+Live: https://popo54321.github.io/holy-moo/ · What to do next: [ROADMAP.md](ROADMAP.md) · How it is built, and where to find each rule: [HANDOVER.md](HANDOVER.md) · Documents: [docs/README.md](docs/README.md)
 
 Stack: Vite + React + TypeScript, tests with Vitest, calendar maths with [lunar-typescript](https://github.com/6tail/lunar-typescript), planets with [astronomy-engine](https://github.com/cosinekitty/astronomy), Thai calculations with [suriyayatra](https://www.npmjs.com/package/suriyayatra).
 

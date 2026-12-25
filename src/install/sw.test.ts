@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest'
 import nextPage from '../../public/next/index.html?raw'
 import { KEYS } from '../core/store/index.ts'
 
-const SITE = 'https://popo54321.github.io/Destiny-Atlas/'
+const SITE = 'https://popo54321.github.io/holy-moo/'
 
 type Handler = (e: unknown) => void
 interface Phone {

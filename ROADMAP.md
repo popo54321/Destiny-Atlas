@@ -4,11 +4,11 @@ What to do next, what Po has decided, and what is still open. `HANDOVER.md` expl
 
 ## Start here
 
-**Paste this into a new Claude Code chat with `popo54321/Destiny-Atlas` attached:**
+**Paste this into a new Claude Code chat with `popo54321/holy-moo` attached:**
 
 > Read "Start here" at the top of ROADMAP.md, then HANDOVER.md, and do what I ask next.
 
-**Live now** at https://popo54321.github.io/Destiny-Atlas/ : thirteen fortune arts, 25 short readings, and festivals, charms, dreams, signs, chants and places from around the world, in Thai and English. All of it works with no internet after the first visit. The Android app has the same files inside and updates itself.
+**Live now** at https://popo54321.github.io/holy-moo/ : thirteen fortune arts, 25 short readings, and festivals, charms, dreams, signs, chants and places from around the world, in Thai and English. All of it works with no internet after the first visit. The Android app has the same files inside and updates itself.
 
 **Where the work stands.** Jobs J1 to J125 are done. The last sixteen (J110 to J125, 23 December 2026) were Po's clean-up: "sweeping the app on the code base and structure, clean all the technical debt", "without messing everything up". Their reports are in `docs/audit-2026-12-23/`.
 
@@ -46,7 +46,7 @@ Nothing here is a job yet. Take one when Po says so, or when you are changing th
 **Only Po, or a real phone**
 
 - Nobody has opened the app on a real phone since 21 December 2026: the list is in `docs/last-check.md`. First: the Android update, reminders arriving while the phone sleeps, pictures to share, the compass, large letters, a screen reader.
-- Android 2.2.0 has to be installed by hand once, over the app that is there.
+- Android 2.2.1 has to be installed by hand once, over the app that is there. Older ones look for updates at the old web address, which is gone.
 - Six optional ideas for the year lord (`docs/world-2026/arts/yearlord/fit.md`, part 8).
 - The Balinese days for each task, left out by Po's decision (`docs/world-2026/arts/javabali/rules.md`, part 8).
 - "Naming a baby" and "Changing your name" are still choices in Good days, though the name checker is gone. Po hasn't been asked.
@@ -151,3 +151,4 @@ The newest lines. When you add one at the end, move the oldest to `docs/history/
 - 24 December 2026 (#231): `PROJECT-REPORT.md` added, the whole story of the project so far. Every pull request now adds an entry to it (Po's rule, in `CLAUDE.md`). Documents only; nothing in the app changed.
 - 24 December 2026 (#234): **graphs and flags.** Readings opens with Life at a glance (five parts of life as bars) and folded green and red flags with a picture to share; Year ahead shows the twelve months as a graph. Po chose these from suggestions made after a comment about two other sites, and left out "Your life so far", two people side by side and "when it gets easier".
 - 24 December 2026 (#235): **a new front page**, live after Po compared it with the old one. After "Your day", five tiles by what people come with, then every page by name in small tiles. The day's hours are a graph, and the app and updates card is on Settings only. The idea is from the review of 22 December 2026 (`docs/audit-2026-12/whole-app.md`, part 4).
+- 25 December 2026 (#236): **only the chosen traditions in the drop-down, and the new address.** "Which tradition do you follow most?" lists only what is chosen in "What to see", and isn't there with one tradition. Po renamed the repository to holy-moo, so every address in the app is now popo54321.github.io/holy-moo, with Android 2.2.1 to carry it. Somebody new is now asked which traditions to see, right after their birth date, in Thai as well.

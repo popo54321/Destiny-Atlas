@@ -31,7 +31,7 @@ describe('addresses outside the app', () => {
   it('are never loaded as a picture, a font, a style or a script', () => {
     expect([...own, ...Object.entries(styles)].flatMap(([f, text]) => [...text.matchAll(LOADS)].map((m) => `${f}: ${m[0]}`))).toEqual([])
     // index.html names the app's own address, for search results and shared links.
-    for (const html of [page, oldTest]) for (const [url] of html.matchAll(/https?:[^"' )]+/g)) expect(url).toMatch(/^https:\/\/popo54321\.github\.io\/Destiny-Atlas\//)
+    for (const html of [page, oldTest]) for (const [url] of html.matchAll(/https?:[^"' )]+/g)) expect(url).toMatch(/^https:\/\/popo54321\.github\.io\/holy-moo\//)
     expect(worker).not.toMatch(/https?:/)
   })
 })
