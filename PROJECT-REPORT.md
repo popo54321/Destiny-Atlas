@@ -39,9 +39,10 @@ As of 24 December 2026:
 
 Newest first. Every pull request or push adds an entry here, with what was asked, added, changed, removed and kept, the decisions and their reasons, and what was and wasn't checked.
 
-### 2026-12-25: Only the chosen traditions in the drop-down, and the new address (#236)
+### 2026-12-25: Only the chosen traditions in the drop-down, a question for new people, and the new address (#236)
 
-- **Asked for:** "First of all I change repo name to holy-moo", and, with a picture of "Which tradition do you follow most?", "this part should only have drop down for the art you select instead of everything" (Po).
+- **Asked for:** "First of all I change repo name to holy-moo", and, with a picture of "Which tradition do you follow most?", "this part should only have drop down for the art you select instead of everything" (Po). Then: "for new user, shouldn't you also have next page ask them what arts to choose too after input their personal data?" and "just merge once everything is finish".
+- **Added:** a second step on the welcome screen: which traditions to see. Any number can be ticked, or Everything. Before, only English readers were asked, on a card above the pages, and Thai readers started on Thai without a question.
 - **Changed:** the drop-down lists only the traditions chosen in "What to see", and names only the chosen arts of each. This holds on Today, Good days, Year ahead and Birth details.
 - **Changed:** every address in the app, the Android updater, the tests and the guides is now popo54321.github.io/holy-moo. Android's version is 2.2.1.
 - **Removed:** the drop-down where one tradition is chosen, and its empty card on Birth details.
@@ -49,9 +50,11 @@ Newest first. Every pull request or push adds an entry here, with what was asked
 - **Decisions:**
   - A followed tradition that isn't among those chosen no longer counts, in reminders too. Otherwise a choice nobody can see would still change answers. It counts again when the tradition is chosen again.
   - With one tradition there is nothing to weigh it against, so the question is hidden. For someone who follows the only tradition they see, one strict rule now warns without holding the result at Mixed.
+  - The new step lists whole traditions only. Single arts, customs and combining stay in "What to see", so the first minute stays short. Thai is ticked beforehand for Thai readers, as they started there until now.
+  - People already using the app aren't asked again.
   - Android 2.2.1 raises `version` but not `minNativeVersion`, because the same files still run in 2.2.0.
 - **Found:** the rename took the old web address away: it gives "not found". GitHub passes on old links to the repository and the APK, but not the site. Android 2.2.0 looks for updates at the old address, so it gets none until 2.2.1 is installed by hand.
-- **Checked:** all the tests, with new ones for the drop-down, and the drop-down in a browser at phone and computer width.
+- **Checked:** all the tests, with new ones for the drop-down, and the drop-down and the new step in a browser at phone and computer width, in both languages.
 - **Not checked:** installing 2.2.1 over 2.2.0 on a real phone, and an iPhone home-screen app from the old address.
 
 ### 2026-12-24: A new front page (#235)

@@ -14,6 +14,7 @@ export const CHANGELOG: ChangeEntry[] = [
     en: {
       title: 'Only your traditions in the list, and a new web address',
       notes: [
+        'New here? After the birth date, the app asks which traditions you want to see. Tick one, several or everything.',
         '“Which tradition do you follow most?” now lists only the traditions you chose to see. With one chosen, the question is gone.',
         'If you follow a tradition that you no longer have on show, it stops counting until you add it again.',
         'The app has moved to popo54321.github.io/holy-moo. If you put it on your home screen before today, open the new address and add it again.',
@@ -24,6 +25,7 @@ export const CHANGELOG: ChangeEntry[] = [
     th: {
       title: 'มีให้เลือกเฉพาะตำราที่ดูอยู่ และเว็บย้ายที่อยู่ใหม่',
       notes: [
+        'คนที่เพิ่งเริ่มใช้ ใส่วันเกิดแล้วแอปจะถามว่าอยากดูตามตำราไหน เลือกตำราเดียว หลายตำรา หรือทั้งหมดก็ได้',
         'ช่อง “เชื่อตำราไหนมากที่สุด” มีเฉพาะตำราที่คุณเลือกดูอยู่ ถ้าดูตำราเดียวจะไม่มีช่องนี้',
         'ถ้าตำราที่เชื่อที่สุดไม่ได้อยู่ในตำราที่เลือกดู จะยังไม่นับจนกว่าจะเลือกกลับมา',
         'เว็บย้ายไปที่ popo54321.github.io/holy-moo ถ้าเคยเพิ่มแอปไว้ที่หน้าจอโฮม ให้เปิดที่อยู่ใหม่แล้วเพิ่มอีกครั้ง',

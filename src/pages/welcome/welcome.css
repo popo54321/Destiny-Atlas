@@ -20,3 +20,6 @@
   .welcome .date-boxes { gap: 0.3rem; }
   .welcome .date-year input { width: 4.2em; } /* so day, month and year stand in one row on a phone */
 }
+/* The second step: which traditions to see. */
+.welcome-traditions { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.welcome-back { justify-self: start; min-height: 2.75rem; }
